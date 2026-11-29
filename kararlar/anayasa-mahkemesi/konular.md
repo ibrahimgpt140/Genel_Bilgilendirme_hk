@@ -1003,7 +1003,7 @@ Bir karar birden çok başlıkta yer alabilir. Başlıklar karar konusundaki (it
 | 2011-05-18 | Norm | [E.2008/80 K.2011/81](norm-denetimi/2011/E2008-80_K2011-81.md) | Esas - İptal | İTİRAZIN KONUSU: 10.7.2008 günlü, 5786 sayılı Serbest Muhasebecilik, Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Kanununda |
 | 1996-06-26 | Norm | [E.1996/5 K.1996/26](norm-denetimi/1996/E1996-5_K1996-26.md) | Esas - Ret | İTİRAZIN KONUSU : 24.6.1994 günlü, 4008 sayılı Yasa ile Vergi Usul Yasası'na eklenen "Mükerrer 227. Madde"nin Anayasa'nın 7., 10., 73. ve 48 |
 
-## Mülkiyet hakkı (vergi) (222)
+## Mülkiyet hakkı (vergi) (224)
 
 | Tarih | Tür | Karar | Sonuç | Konu / Başvurucu |
 |---|---|---|---|---|
@@ -1012,6 +1012,8 @@ Bir karar birden çok başlıkta yer alabilir. Başlıklar karar konusundaki (it
 | 2026-07-01 | Bireysel | [2020/33199](bireysel-basvuru/2026/2020-33199_69aec71e.md) | Kabul Edilemezlik vd. | AHMET MELİH TÜRKMEN VE AYŞE MELİKE TÜRKMEN |
 | 2026-06-17 | Bireysel | [2021/63635](bireysel-basvuru/2026/2021-63635_de2256c1.md) | Esas (İhlal Olmadığı) | BİLGİN GÜÇ SANTRALLERİ ENERJİ ÜRETİM A.Ş. |
 | 2026-05-18 | Bireysel | [2021/22795](bireysel-basvuru/2026/2021-22795_0a5b712f.md) | Esas (İhlal) | EMİNE OYA YÜKSEL |
+| 2026-05-06 | Bireysel | [2020/39845](bireysel-basvuru/2026/2020-39845_42b62cbd.md) | Esas (İhlal) | LG ELECTRONICS TİCARET A.Ş. |
+| 2026-05-06 | Bireysel | [2021/833](bireysel-basvuru/2026/2021-833_4cec3bd7.md) | Esas (İhlal) | LG ELECTRONICS TİCARET A.Ş. (2) |
 | 2026-05-05 | Bireysel | [2021/26568](bireysel-basvuru/2026/2021-26568_11ea0dce.md) | Esas (İhlal Olmadığı) | AYLA SANCI KUYUCU |
 | 2026-05-05 | Bireysel | [2021/2547](bireysel-basvuru/2026/2021-2547_c6f30d10.md) | Esas (İhlal) | AYŞE BIRMAN |
 | 2026-02-18 | Bireysel | [2022/95981](bireysel-basvuru/2026/2022-95981_d491175e.md) | Esas (İhlal) | KAMİL TEK VE YETER TEK |

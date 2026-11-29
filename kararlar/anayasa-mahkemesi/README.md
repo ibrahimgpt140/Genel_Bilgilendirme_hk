@@ -1,12 +1,12 @@
 # Anayasa Mahkemesi — vergiyle ilgili kararlar
 
 Kaynak: Anayasa Mahkemesi Kararlar Bilgi Bankası (normkararlarbilgibankasi.anayasa.gov.tr,
-kararlarbilgibankasi.anayasa.gov.tr). Tarama: 24.11.2026.
+kararlarbilgibankasi.anayasa.gov.tr). Tarama: 24.11.2026; son güncelleme: 29.11.2026.
 
 | Tür | Karar | Dönem | Klasör |
 |---|---|---|---|
 | Norm denetimi (iptal / itiraz) | 595 | 1962–2026 | [norm-denetimi/](norm-denetimi/README.md) |
-| Bireysel başvuru | 379 | 2013–2026 | [bireysel-basvuru/](bireysel-basvuru/README.md) |
+| Bireysel başvuru | 381 | 2013–2026 | [bireysel-basvuru/](bireysel-basvuru/README.md) |
 
 **Konu başlıklarına göre dizin:** [konular.md](konular.md) (KDV iadesi, vergi ziyaı, 6183 tahsilat, harçlar, mülkiyet hakkı vb.).
 

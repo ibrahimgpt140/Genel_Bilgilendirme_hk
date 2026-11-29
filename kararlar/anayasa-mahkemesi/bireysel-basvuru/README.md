@@ -1,4 +1,4 @@
-# Anayasa Mahkemesi — bireysel başvuru (vergi) — 379 karar
+# Anayasa Mahkemesi — bireysel başvuru (vergi) — 381 karar
 
 | Tarih | Karar | Sonuç | Konu / Başvurucu |
 |---|---|---|---|
@@ -9,6 +9,8 @@
 | 2026-06-18 | [2021/42538](2026/2021-42538_9b88db1b.md) | Esas (İhlal) | EMİNE BAYKARA |
 | 2026-06-17 | [2021/63635](2026/2021-63635_de2256c1.md) | Esas (İhlal Olmadığı) | BİLGİN GÜÇ SANTRALLERİ ENERJİ ÜRETİM A.Ş. |
 | 2026-05-18 | [2021/22795](2026/2021-22795_0a5b712f.md) | Esas (İhlal) | EMİNE OYA YÜKSEL |
+| 2026-05-06 | [2020/39845](2026/2020-39845_42b62cbd.md) | Esas (İhlal) | LG ELECTRONICS TİCARET A.Ş. |
+| 2026-05-06 | [2021/833](2026/2021-833_4cec3bd7.md) | Esas (İhlal) | LG ELECTRONICS TİCARET A.Ş. (2) |
 | 2026-05-05 | [2021/26568](2026/2021-26568_11ea0dce.md) | Esas (İhlal Olmadığı) | AYLA SANCI KUYUCU |
 | 2026-05-05 | [2021/2547](2026/2021-2547_c6f30d10.md) | Esas (İhlal) | AYŞE BIRMAN |
 | 2026-05-05 | [2020/26457](2026/2020-26457_5b316167.md) | Esas (İhlal) | SELAHATTİN SIDDIKOĞLU |

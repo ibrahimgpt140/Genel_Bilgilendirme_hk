@@ -58,7 +58,7 @@ Kaynak: https://gib.gov.tr/mevzuat/kanun/442 (GİB). Resmî Gazete: 1953-07-28 /
 | 52 | [Madde 48/A:](0052-7349-madde-48-a.md) | 2025-04-10 |
 | 53 | [Madde 49 İcranın kaza mercilerince tehiri: (1)](0053-8333-madde-49-icranin-kaza-mercilerince-tehiri-1.md) | 2025-03-24 |
 | 54 | [Madde 50 Ölüm halinde takibin geri bırakılması:](0054-8272-madde-50-olum-halinde-takibin-geri-birakilmasi.md) | 2025-03-24 |
-| 55 | [Madde 51 Gecikme Zammı, Nispet ve Hesabı:](0055-7350-madde-51-gecikme-zammi-nispet-ve-hesabi.md) | 2025-11-13 |
+| 55 | [Madde 51 Gecikme Zammı, Nispet ve Hesabı:](0055-7350-madde-51-gecikme-zammi-nispet-ve-hesabi.md) | 2026-11-27 |
 | 56 | [Madde 52 Gecikme zammında tatbik müddeti ve diğer hükümler:](0056-8334-madde-52-gecikme-zamminda-tatbik-muddeti-ve-diger.md) | 2025-03-24 |
 | 57 | [Madde 53 Köylerde gecikme zammı:](0057-8337-madde-53-koylerde-gecikme-zammi.md) | 2025-03-24 |
 | 58 | [Madde 54 Cebren tahsil ve şekilleri:](0058-8267-madde-54-cebren-tahsil-ve-sekilleri.md) | 2025-03-24 |

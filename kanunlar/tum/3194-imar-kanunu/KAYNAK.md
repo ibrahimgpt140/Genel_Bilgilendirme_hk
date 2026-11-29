@@ -6,9 +6,9 @@
 | Kaynak | https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=3194&MevzuatTur=1&MevzuatTertip=5 |
 | Resmî Gazete | 09.05.1985 / 18749 |
 | Kabul | 03.05.1985 |
-| Alınma | 18.11.2026 (mevzuat.gov.tr güncel metni) |
+| Alınma | 29.11.2026 (mevzuat.gov.tr güncel metni) |
 | PDF | `kaynak-dosyalar/kanun-pdf/1.5.3194.pdf` |
-| SHA-256 | `5557b139186efcd6d61af58e563f29cae0e9fe383d0e2ef264be5d6f289fd70d` |
+| SHA-256 | `b9d434bb0d73a39fd532c4e264eef5b9a7226b0ab528d8bd5f364a4bc772f02b` |
 | Madde bölme | bölündü |
 
 Bölme betiği çıktısı:

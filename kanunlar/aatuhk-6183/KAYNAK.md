@@ -3,11 +3,11 @@
 | | |
 |---|---|
 | Kaynak | https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6183.pdf |
-| İndirme tarihi | 18.11.2026 (kullanıcının tarayıcısında açık mevzuat.gov.tr oturumundan) |
-| PDF'in mevzuat.gov.tr'deki oluşturulma tarihi | Tue Jun 30 10:56:59 2026 +03 |
+| İndirme tarihi | 29.11.2026 |
+| PDF'in mevzuat.gov.tr'deki oluşturulma tarihi | Fri Nov 27 10:51:34 2026 +03 |
 | Sayfa sayısı | 57 |
 | PDF dosyası | `kaynak-dosyalar/AATUHK-6183.pdf` |
-| SHA-256 | `b286b3b7342d5e5bf3db5c640554d830148ee38675e921cd60776756318e5fa2` |
+| SHA-256 | `2b1c09f45ac8c7e3633e480ebc183ead90cbad6edb4265b710ad6a0f3d98f8eb` |
 
 ## İçerik
 

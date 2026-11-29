@@ -1,9 +1,11 @@
-# GİB Cumhurbaşkanı Kararı dizini (244 kayıt)
+# GİB Cumhurbaşkanı Kararı dizini (246 kayıt)
 
 Kaynak: gib.gov.tr mevzuat. En yeni üstte.
 
 | Tarih | Sayı | Kanun | Başlık |
 |---|---|---|---|
+| 2026-11-27 | 12027 | 4684 BAZI KANUN VE KANUN HÜKMÜNDE KARARNAMELERDE DEĞİŞİKLİK YAPILMASINA DAİR KANUN | [Kaynak Kullanımını Destekleme Fonu Kesintisi Hakkındaki Ekli Kararın Yürürlüğe Konulması Hakkında Karar (Karar Sayısı: 12027)](470-kaynak-kullanimini-destekleme-fonu-kesintisi-hakkindaki-ekli-kararin-y.md) |
+| 2026-11-27 | 12028 | 6183 AMME ALACAKLARININ TAHSİL USULÜ HAKKINDA KANUN | [6183 Sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 51 inci Maddesinin Birinci Fıkrasında Yer Alan Gecikme Zammı Oranının, Her Ay İçin Ayrı Ayrı Uygulanmak Üzere %3,2 Olarak Belirlenmesi Hakkında Karar (Karar Sayısı: 12028)](469-6183-sayili-amme-alacaklarinin-tahsil-usulu-hakkinda-kanunun-51-inci-m.md) |
 | 2026-10-01 | 11822 | 4760 ÖZEL TÜKETİM VERGİSİ KANUNU | [Bazı Mallara Uygulanan Özel Tüketim Vergisi Tutarlarının Yeniden Belirlenmesi Hakkında Karar (Karar Sayısı: 11822)](436-bazi-mallara-uygulanan-ozel-tuketim-vergisi-tutarlarinin-yeniden-belir.md) |
 | 2026-09-05 | 11734 | 193 GELİR VERGİSİ KANUNU | [193 Sayılı Gelir Vergisi Kanununun Geçici 67 nci Maddesinde Yer Alan Tevkifat Oranları Hakkında Karar (Karar Sayısı: 11734)](435-193-sayili-gelir-vergisi-kanununun-gecici-67-nci-maddesinde-yer-alan-t.md) |
 | 2026-08-13 | 11606 | 4760 ÖZEL TÜKETİM VERGİSİ KANUNU | [Bazı Mallara Uygulanan Özel Tüketim Vergisi Tutarlarının Yeniden Belirlenmesi Hakkında Karar (Karar Sayısı: 11606)](434-bazi-mallara-uygulanan-ozel-tuketim-vergisi-tutarlarinin-yeniden-belir.md) |

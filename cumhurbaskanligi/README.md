@@ -7,13 +7,19 @@ kullanmadan önce resmî metinle teyit ediniz.
 | Klasör | İçerik | Dosya |
 |---|---|---|
 | `kararnameler/` | Cumhurbaşkanlığı Kararnameleri, işlenmiş güncel metin (her gün değişiklik kontrolü) | 33 |
-| `kararlar/<yıl>/` | Cumhurbaşkanı Kararları, PDF'ten çıkarılan metin (yeni kararlar her gün, değişiklik kontrolü haftalık) | 4388 |
+| `kararlar/<yıl>/` | Cumhurbaşkanı Kararları, PDF'ten çıkarılan metin (yeni kararlar her gün, değişiklik kontrolü haftalık) | 4394 |
 | `genelgeler/<yıl>/` | Cumhurbaşkanlığı Genelgeleri, PDF'ten çıkarılan metin | 159 |
 
 ## Cumhurbaşkanı Kararları dizini (en yeni önce)
 
 | RG tarihi | Sayı | Karar | Dosya |
 |---|---|---|---|
+| 27.11.2026 | 12031 | TÜRKİYE ELEKTRİK İLETİM ANONİM ŞİRKETİ GENEL MÜDÜRLÜĞÜNE AİT 400/154 KV ELBİSTAN-A GIS YENİLEME (FARKLI SAHADA) TRANSFORMATÖR MERKEZİ SAHASI PROJESİ KAPSAMINDA  | `kararlar/2026/12031-turkiye-elektrik-iletim-anonim-sirketi-genel-mudurlugune-ait-400-154-k.txt` |
+| 27.11.2026 | 12030 | BAĞLANTI ANLAŞMASI UYARINCA TESİS EDİLECEK 154 KV SAVES DEPOLAMALI DİYARBAKIR GES TM-ÇINAR TM ENERJİ İLETİM HATTI PROJESİ KAPSAMINDA BAZI TAŞINMAZLARIN TÜRKİYE  | `kararlar/2026/12030-baglanti-anlasmasi-uyarinca-tesis-edilecek-154-kv-saves-depolamali-diy.txt` |
+| 27.11.2026 | 12029 | ELAZIĞ İLİ, KARAKOCAN İLÇESİ, KIZILCA MAHALLESİ SINIRLARI İÇERİSİNDE TESİS EDİLECEK OLAN ENERJİ NAKİL HATTININ YAPIMI AMACIYLA EKLİ (I) SAYILI LİSTE VE HARİTADA | `kararlar/2026/12029-elazig-ili-karakocan-ilcesi-kizilca-mahallesi-sinirlari-icerisinde-tes.txt` |
+| 27.11.2026 | 12028 | 6183 SAYILI AMME ALACAKLARININ TAHSİL USULÜ HAKKINDA KANUNUN 51 İNCİ MADDESİNİN BİRİNCİ FIKRASINDA YER ALAN GECİKME ZAMMI ORANININ, HER AY İÇİN AYRI AYRI UYGULA | `kararlar/2026/12028-6183-sayili-amme-alacaklarinin-tahsil-usulu-hakkinda-kanunun-51-inci-m.txt` |
+| 27.11.2026 | 12027 | KAYNAK KULLANIMINI DESTEKLEME FONU KESİNTİSİ HAKKINDAKİ EKLİ KARARIN YÜRÜRLÜĞE KONULMASI HAKKINDA KARAR (KARAR SAYISI: 12027) | `kararlar/2026/12027-kaynak-kullanimini-destekleme-fonu-kesintisi-hakkindaki-ekli-kararin-y.txt` |
+| 27.11.2026 | 12026 | TÜRKİYE CUMHURİYETİ HÜKÜMETİ İLE KARADAĞ HÜKÜMETİ ARASINDA KARŞILIKLI VİZE MUAFİYETİ ANLAŞMASI HÜKÜMLERİNİN KARADAĞ'IN UMUMA MAHSUS PASAPORT HAMİLİ VATANDAŞLARI | `kararlar/2026/12026-turkiye-cumhuriyeti-hukumeti-ile-karadag-hukumeti-arasinda-karsilikli.txt` |
 | 21.11.2026 | 12016 | GAZİANTEP ÜNİVERSİTESİ REKTÖRLÜĞÜ İLE SAĞLIK BİLİMLERİ ÜNİVERSİTESİ REKTÖRLÜĞÜNE BAĞLI OLARAK SURİYE?DE KURULAN BAZI FAKÜLTE VE YÜKSEKOKULLARIN KAPATILMASI HAKK | `kararlar/2026/12016-gaziantep-universitesi-rektorlugu-ile-saglik-bilimleri-universitesi-re.txt` |
 | 18.11.2026 | 11994 | YABANCI YATIRIMCILARA DÜZENLENECEK İKAMET İZİNLERİNE DAİR KARAR (KARAR SAYISI: 11994) | `kararlar/2026/11994-yabanci-yatirimcilara-duzenlenecek-ikamet-izinlerine-dair-karar-karar.txt` |
 | 18.11.2026 | 11993 | OSMANİYE ZORKUN YAYLASI YABAN HAYATI GELİŞTİRME SAHASININ SINIRLARININ DEĞİŞTİRİLMESİ HAKKINDA KARAR (KARAR SAYISI: 11993) | `kararlar/2026/11993-osmaniye-zorkun-yaylasi-yaban-hayati-gelistirme-sahasinin-sinirlarinin.txt` |

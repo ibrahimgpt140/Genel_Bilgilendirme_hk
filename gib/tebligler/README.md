@@ -1,9 +1,10 @@
-# GİB Tebliğ dizini (2495 kayıt)
+# GİB Tebliğ dizini (2496 kayıt)
 
 Kaynak: gib.gov.tr mevzuat. En yeni üstte.
 
 | Tarih | Sayı | Kanun | Başlık |
 |---|---|---|---|
+| 2026-11-27 | 33443 | 6183 AMME ALACAKLARININ TAHSİL USULÜ HAKKINDA KANUN | [TAHSİLAT GENEL TEBLİĞİ (SERİ:C SIRA NO:10)](11922-tahsilat-genel-tebligi-seri-c-sira-no-10.md) |
 | 2026-11-24 | 33440 | 213 VERGİ USUL KANUNU | [598 Sıra Nolu Vergi Usul Kanunu Genel Tebliği (Sıra No: 509)’nde Değişiklik Yapılmasına Dair Tebliğ](11920-598-sira-nolu-vergi-usul-kanunu-genel-tebligi-sira-no-509-nde-degisikl.md) |
 | 2026-11-24 | 33440 | 213 VERGİ USUL KANUNU | [599 Sıra Nolu Vergi Usul Kanunu Genel Tebliği](11921-599-sira-nolu-vergi-usul-kanunu-genel-tebligi.md) |
 | 2026-11-10 | 33426 | 213 VERGİ USUL KANUNU | [597 SIRA NOLU VERGİ USUL KANUNU GENEL TEBLİĞİ](11919-597-sira-nolu-vergi-usul-kanunu-genel-tebligi.md) |

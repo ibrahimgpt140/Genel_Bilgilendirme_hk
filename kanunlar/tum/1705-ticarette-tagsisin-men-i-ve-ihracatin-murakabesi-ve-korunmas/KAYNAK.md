@@ -6,9 +6,9 @@
 | Kaynak | https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1705&MevzuatTur=1&MevzuatTertip=3 |
 | Resmî Gazete | 19.06.1930 / 1524 |
 | Kabul | 10.06.1930 |
-| Alınma | 18.11.2026 (mevzuat.gov.tr güncel metni) |
+| Alınma | 29.11.2026 (mevzuat.gov.tr güncel metni) |
 | PDF | `kaynak-dosyalar/kanun-pdf/1.3.1705.pdf` |
-| SHA-256 | `92e3e0a0b2b0f0c720f96a7d165462a583534d1b160b86c7ffc60930f96cc800` |
+| SHA-256 | `575505cc3946387f06e1aad7e4b61ad7d23cd16e3190cdac4f10f9c27758a87b` |
 | Madde bölme | bölündü |
 
 Bölme betiği çıktısı:

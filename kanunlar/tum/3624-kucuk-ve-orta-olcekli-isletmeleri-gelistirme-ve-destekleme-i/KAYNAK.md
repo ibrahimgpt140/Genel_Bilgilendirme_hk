@@ -6,9 +6,9 @@
 | Kaynak | https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=3624&MevzuatTur=1&MevzuatTertip=5 |
 | Resmî Gazete | 20.04.1990 / 20498 |
 | Kabul | 12.04.1990 |
-| Alınma | 18.11.2026 (mevzuat.gov.tr güncel metni) |
+| Alınma | 29.11.2026 (mevzuat.gov.tr güncel metni) |
 | PDF | `kaynak-dosyalar/kanun-pdf/1.5.3624.pdf` |
-| SHA-256 | `8b22f68f0c78f61dc2ac0315eca4d412474eeba89a593eab29dca7d63b77f410` |
+| SHA-256 | `cf7ec4cbd91902efaa7611e48833106f608522e027c1c080426f4725d1569ecc` |
 | Madde bölme | bölündü |
 
 Bölme betiği çıktısı:

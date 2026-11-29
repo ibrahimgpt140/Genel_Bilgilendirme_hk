@@ -2,6 +2,33 @@
 
 `araclar/mevzuat/mevzuat_tara.py` her çalıştığında değişen ve yeni eklenen kayıtları buraya yazar (en yeni üstte).
 
+## 29.11.2026 (haftalik)
+
+**Değişen (5)**
+
+- `kanunlar/aatuhk-6183` (Kanun, +32 karakter, bölündü)
+- `kanunlar/tum/6362-sermaye-piyasasi-kanunu` (Kanun, +576 karakter, bölündü)
+- `kanunlar/tum/1705-ticarette-tagsisin-men-i-ve-ihracatin-murakabesi-ve-korunmas` (Kanun, +208 karakter, bölündü)
+- `kanunlar/tum/3624-kucuk-ve-orta-olcekli-isletmeleri-gelistirme-ve-destekleme-i` (Kanun, +420 karakter, bölündü)
+- `kanunlar/tum/3194-imar-kanunu` (Kanun, +212 karakter, bölündü)
+
+**Yeni (7)**
+
+- Tebliğ 47393 — TAHSİLAT GENEL TEBLİĞİ (SERİ:C SIRA NO:10) (RG 27.11.2026) → `tebligler/genel-tebligler/tahsilat/47393-tahsilat-genel-tebligi-seri-c-sira-no-10.txt`
+- Cumhurbaşkanı Kararı 12031 — TÜRKİYE ELEKTRİK İLETİM ANONİM ŞİRKETİ GENEL MÜDÜRLÜĞÜNE AİT 400/154 KV ELBİSTAN-A GIS YENİLEME (FARKLI SAHADA) TRANSFORMATÖR MERKEZİ SAHASI PROJESİ KAPSAMINDA BAZI TAŞINMAZLARIN TÜRKİYE ELEKTRİK İLETİM ANONİM ŞİRKETİ GENEL MÜDÜRLÜĞÜ TARAFINDAN ACELE KAMULAŞTIRILMASI HAKKINDA KARAR (KARAR SAYISI: 12031) (RG 27.11.2026) → `cumhurbaskanligi/kararlar/2026/12031-turkiye-elektrik-iletim-anonim-sirketi-genel-mudurlugune-ait-400-154-k.txt`
+- Cumhurbaşkanı Kararı 12030 — BAĞLANTI ANLAŞMASI UYARINCA TESİS EDİLECEK 154 KV SAVES DEPOLAMALI DİYARBAKIR GES TM-ÇINAR TM ENERJİ İLETİM HATTI PROJESİ KAPSAMINDA BAZI TAŞINMAZLARIN TÜRKİYE ELEKTRİK İLETİM ANONİM ŞİRKETİ GENEL MÜDÜRLÜĞÜ TARAFINDAN ACELE KAMULAŞTIRILMASI HAKKINDA KARAR (KARAR SAYISI: 12030) (RG 27.11.2026) → `cumhurbaskanligi/kararlar/2026/12030-baglanti-anlasmasi-uyarinca-tesis-edilecek-154-kv-saves-depolamali-diy.txt`
+- Cumhurbaşkanı Kararı 12029 — ELAZIĞ İLİ, KARAKOCAN İLÇESİ, KIZILCA MAHALLESİ SINIRLARI İÇERİSİNDE TESİS EDİLECEK OLAN ENERJİ NAKİL HATTININ YAPIMI AMACIYLA EKLİ (I) SAYILI LİSTE VE HARİTADA KAMULAŞTIRMA BİLGİSİ VE GÜZERGÂHI BELİRTİLEN TAŞINMAZIN, EKLİ (II) SAYILI LİSTE İLE HARİTALARDA KAMULAŞTIRMA BİLGİLERİ VE GÜZERGÂHLARI GÖSTERİLEN ENERJİ NAKİL HATLARININ YAPIMI AMACIYLA SÖZ KONUSU GÜZERGÂHLARA İSABET EDEN TAŞINMAZLARDA ELEKTRİK DAĞITIM TESİS YERLERİNİN MÜLKİYET ŞEKLİNDE, HAT EMNİYET SAHALARININ İSE İRTİFAK HAKKI KURULMAK SURETİYLE, TÜRKİYE ELEKTRİK DAĞITIM ANONİM ŞİRKETİ GENEL MÜDÜRLÜĞÜ TARAFINDAN ACELE KAMULAŞTIRILMASI HAKKINDA KARAR (KARAR SAYISI: 12029) (RG 27.11.2026) → `cumhurbaskanligi/kararlar/2026/12029-elazig-ili-karakocan-ilcesi-kizilca-mahallesi-sinirlari-icerisinde-tes.txt`
+- Cumhurbaşkanı Kararı 12028 — 6183 SAYILI AMME ALACAKLARININ TAHSİL USULÜ HAKKINDA KANUNUN 51 İNCİ MADDESİNİN BİRİNCİ FIKRASINDA YER ALAN GECİKME ZAMMI ORANININ, HER AY İÇİN AYRI AYRI UYGULANMAK ÜZERE %3,2 OLARAK BELİRLENMESİ HAKKINDA KARAR (KARAR SAYISI: 12028) (RG 27.11.2026) → `cumhurbaskanligi/kararlar/2026/12028-6183-sayili-amme-alacaklarinin-tahsil-usulu-hakkinda-kanunun-51-inci-m.txt`
+- Cumhurbaşkanı Kararı 12027 — KAYNAK KULLANIMINI DESTEKLEME FONU KESİNTİSİ HAKKINDAKİ EKLİ KARARIN YÜRÜRLÜĞE KONULMASI HAKKINDA KARAR (KARAR SAYISI: 12027) (RG 27.11.2026) → `cumhurbaskanligi/kararlar/2026/12027-kaynak-kullanimini-destekleme-fonu-kesintisi-hakkindaki-ekli-kararin-y.txt`
+- Cumhurbaşkanı Kararı 12026 — TÜRKİYE CUMHURİYETİ HÜKÜMETİ İLE KARADAĞ HÜKÜMETİ ARASINDA KARŞILIKLI VİZE MUAFİYETİ ANLAŞMASI HÜKÜMLERİNİN KARADAĞ'IN UMUMA MAHSUS PASAPORT HAMİLİ VATANDAŞLARI BAKIMINDAN UYGULANMASININ DURDURULMASI HAKKINDA KARAR (KARAR SAYISI: 12026) (RG 27.11.2026) → `cumhurbaskanligi/kararlar/2026/12026-turkiye-cumhuriyeti-hukumeti-ile-karadag-hukumeti-arasinda-karsilikli.txt`
+
+**mevzuat.gov.tr listesinde artık görünmeyenler (4, silinmedi; mülga olabilir)**
+
+- `tebligler/genel-tebligler/vergi-usul-kanunu/22653-vergi-usul-kanunu-genel-tebligi-sira-no-334.txt`
+- `tebligler/genel-tebligler/vergi-usul-kanunu/39523-vergi-usul-kanunu-genel-tebligi-sira-no-537.txt`
+- `tebligler/genel-tebligler/vergi-usul-kanunu/19032-vergi-usul-kanunu-genel-tebligi-sira-no-430.txt`
+- `tebligler/genel-tebligler/diger/11724-transfer-fiyatlandirmasi-yoluyla-ortulu-kazanc-dagitimi-hakkinda-genel.txt`
+
 ## 26.11.2026 (guncelle)
 
 **Değişen (2)**

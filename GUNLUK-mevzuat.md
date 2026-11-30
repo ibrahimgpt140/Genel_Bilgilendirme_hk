@@ -2,6 +2,28 @@
 
 `araclar/mevzuat/mevzuat_tara.py` her çalıştığında değişen ve yeni eklenen kayıtları buraya yazar (en yeni üstte).
 
+## 30.11.2026 (KAYSİS — SGK, artımlı)
+
+**Yeni (17)**
+
+- Genelge 2017/4 — "684 SAYILI KHK UYGULAMALARI" HAKKINDA "26/01/2017" TARİHLİ VE "2017/4" SAYILI GENELGE → `sgk/kaysis/genelgeler/2017-4-684-sayili-khk-uygulamalari-hakkinda-26-01-2017-tarihli-ve-2017-4-sayi.txt`
+- Genel Yazı 02/05/2016 — "ÖĞRENCİ ÇOCUKLARIN ÖĞRENİM BİLGİLERİNİN MEB VE YÖK'TEN TEMİNİ İLE TAHSİS TALEP BELGELERİNİN ALINMASI" HAKKINDA "02/05/2016" TARİHLİ VE "6490922" SAYILI GENEL YAZI → `sgk/kaysis/genel-yazilar/02-05-2016-ogrenci-cocuklarin-ogrenim-bilgilerinin-meb-ve-yok-ten-temini-ile-tahs.txt`
+- Genel Yazı 17948398 — "ENGELLİĞİ NEDENİYLE VERGİ İNDİRİMİNDEN YARARLANMAYA HAK KAZANANLAR HAKKINDA GELİR İDARESİ BAŞKANLIĞI İLE YAPILACAK YAZIŞMALAR" HAKKINDA "28/12/2018" TARİHLİ VE "17948398" SAYILI GENEL YAZI → `sgk/kaysis/genel-yazilar/17948398-engelligi-nedeniyle-vergi-indiriminden-yararlanmaya-hak-kazananlar-hak.txt`
+- Genel Yazı 15747848 — "GÜVENLİK KORUCULARININ 2330 SAYILI KANUN KAPSAMINDA AYLIK BAĞLAMA İŞLEMLERİ" HAKKINDA "21/11/2018" TARİHLİ VE "15747848" SAYILI GENEL YAZI → `sgk/kaysis/genel-yazilar/15747848-guvenlik-korucularinin-2330-sayili-kanun-kapsaminda-aylik-baglama-isle.txt`
+- Genel Yazı 15476783 — "DYS VE EVRAK AKIŞINDA YAŞANAN SORUNLAR" HAKKINDA "16.11.2018" TARİHLİ VE "15476783" SAYILI GENEL YAZI → `sgk/kaysis/genel-yazilar/15476783-dys-ve-evrak-akisinda-yasanan-sorunlar-hakkinda-16-11-2018-tarihli-ve.txt`
+- Genel Yazı 6005163 — "7103 SAYILI KANUN İLE EMEKLİLİK MEVZUATINDA YAPILAN DÜZENLEMELER" HAKKINDA "18/06/2018" TARİHLİ VE "6005163" SAYILI GENEL YAZI → `sgk/kaysis/genel-yazilar/6005163-7103-sayili-kanun-ile-emeklilik-mevzuatinda-yapilan-duzenlemeler-hakki.txt`
+- Genel Yazı 5001142 — "KÖMÜR VE LİNYİT MADENLERİNİN YER ALTI İŞLERİNDE MEYDANA GELEN İŞ KAZASI SONUCUNDA HAYATINI KAYBEDEN SİGORTALILARIN YAKINLARININ KAMUDA SÜREKLİ İŞÇİ KADROLARINA ATANMALARI" HAKKINDA "209/05/2018" TARİHLİ VE "5001142" SAYILI GENEL YAZI → `sgk/kaysis/genel-yazilar/5001142-komur-ve-linyit-madenlerinin-yer-alti-islerinde-meydana-gelen-is-kazas.txt`
+- Genel Yazı 90053 — "ENGELLİLİĞİ NEDENİYLE VERGİ İNDİRİMİNDEN YARARLANMAYA HAK KAZANMIŞ OLANLAR" HAKKINDA " 04.01.2018" TARİHLİ VE "90053" SAYILI GENEL YAZI → `sgk/kaysis/genel-yazilar/90053-engelliligi-nedeniyle-vergi-indiriminden-yararlanmaya-hak-kazanmis-ola.txt`
+- Genel Yazı 36900 — "HAKSAHİBİ ERKEK ÇOCUKLARIN ÖĞRENİM DURUMLARI" HAKKINDA "22/11/2017" TARİHLİ VE "36900" SAYILI GENEL YAZI → `sgk/kaysis/genel-yazilar/36900-haksahibi-erkek-cocuklarin-ogrenim-durumlari-hakkinda-22-11-2017-tarih.txt`
+- Genel Yazı 5640432 — "MUHTAR SİGORTALILARA AYLIK BAGLANMASI" HAKKINDA "08/11/2017" TARİHLİ VE "5640432" SAYILI GENEL YAZI → `sgk/kaysis/genel-yazilar/5640432-muhtar-sigortalilara-aylik-baglanmasi-hakkinda-08-11-2017-tarihli-ve-5.txt`
+- Genel Yazı 3434148 — "YAŞLILIK, MALULLÜK VE ÖLÜM AYLIĞI SIRA TAKİPLİ DOSYA İŞLEMLERİ İLE HAKSAHİBİ TANIMLAMA DEVRİ" HAKKINDA "23/06/2017" TARİHLİ VE "3434148" SAYILI GENEL YAZI → `sgk/kaysis/genel-yazilar/3434148-yaslilik-malulluk-ve-olum-ayligi-sira-takipli-dosya-islemleri-ile-haks.txt`
+- Genel Yazı 2665484 — "GÜVENLİK KORUCULARININ SİGORTALILIĞI" HAKKINDA "12.05.2017" TARİHLİ VE "2665484" SAYILI GENEL YAZI → `sgk/kaysis/genel-yazilar/2665484-guvenlik-korucularinin-sigortaliligi-hakkinda-12-05-2017-tarihli-ve-26.txt`
+- Genel Yazı 5040387 — "4/1-B HAK SAHİBİ KIZ ÇOCUKLARININ GELİR TESPİTİ İŞLEMLERİ" HAKKINDAKİ "22/09/2016" TARİHLİ VE "5040387" SAYILI GENEL YAZI → `sgk/kaysis/genel-yazilar/5040387-4-1-b-hak-sahibi-kiz-cocuklarinin-gelir-tespiti-islemleri-hakkindaki-2.txt`
+- Genel Yazı 4099674 — "667 SAYILI KHK DA ÖNGÖRÜLEN VAZİFE MALULLÜĞÜ AYLIĞI BAĞLANMASI VEDİĞER HAKLAR" HAKKINDAKİ "27/07/2016" TARİHLİ VE "4099674" SAYILI GENEL YAZI → `sgk/kaysis/genel-yazilar/4099674-667-sayili-khk-da-ongorulen-vazife-malullugu-ayligi-baglanmasi-vediger.txt`
+- Genel Yazı 8346101 — "18 YAŞINI DOLDURAN HAK SAHİBİ ÇOCUKLARDAN TAHSİS TALEP BELGESİ ALINMAMASI" HAKKINDAKİ "10/06/2016" TARİHLİ VE "8346101" SAYILI GENEL YAZI → `sgk/kaysis/genel-yazilar/8346101-18-yasini-dolduran-hak-sahibi-cocuklardan-tahsis-talep-belgesi-alinmam.txt`
+- Genel Yazı 3489562 — "5510 SAYILI KANUNUN GEÇİCİ 63 ÜNCÜ MADDESİ İLE EMEKLİLİK UYGULAMALARINDA MEYDANA GELEN DEĞİŞİKLİKLER" HAKKINDAKİ "04/03/2016" TARİHLİ VE "3489562" SAYILI GENEL YAZI → `sgk/kaysis/genel-yazilar/3489562-5510-sayili-kanunun-gecici-63-uncu-maddesi-ile-emeklilik-uygulamalarin.txt`
+- Genel Yazı 98547999 — "ÖĞRENCİ ÇOCUKLARA SAĞLIK YARDIMI YAPILMASI İLE ÖLÜM GELİR/AYLIĞI BAĞLANMASI" HAKKINDA "31/07/2015" TARİHLİ VE "98547999" SAYILI GENEL YAZI → `sgk/kaysis/genel-yazilar/98547999-ogrenci-cocuklara-saglik-yardimi-yapilmasi-ile-olum-gelir-ayligi-bagla.txt`
+
 ## 29.11.2026 (haftalik)
 
 **Değişen (5)**

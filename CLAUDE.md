@@ -41,3 +41,16 @@ Her yanıtın ve her raporun **son kısmında** kullanılan dayanaklar listeleni
 - Bu depo genel yapıda oluşturulmuştur ve herkese açık olabilir.
 - **VKN, TCKN, unvan, adres, beyanname, defter veya herhangi bir mükellefe ait bilgi depoya girmez.**
 - Depoya eklenecek her bilgi anonimleştirilir. Önemli olan ham bilgidir, kişiye ait detay değildir.
+
+## 7. Depoda hızlı arama (önerilen ilk adım)
+
+Depoda 88.000'i aşkın metin dosyası vardır; tek tek `grep` yerine yerel arama dizini kullanılır:
+
+```bash
+python3 araclar/ara/ara.py kur              # oturumda bir kez (~2-3 dk); dizin .dizin/ altında, depoya girmez
+python3 araclar/ara/ara.py ara "kdv iadesi teminat" --yol gib/ozelgeler
+python3 araclar/ara/ara.py atif "KDVK 29"   # bu maddeye atıf yapan tebliğ, özelge ve kararlar
+python3 araclar/ara/ara.py madde "VUK 359"  # depodaki madde metni
+```
+
+Arama sonucu yalnızca nereye bakılacağını gösterir. Dayanak olarak kullanılmadan önce ilgili dosya açılıp okunur ve 3. bölümdeki çift doğrulama yapılır. Atıf haritası kural tabanlıdır (düzenli ifade); yanlış eşleşme olabileceği için atıf, kaynak metinde görülmeden dayanak gösterilmez.

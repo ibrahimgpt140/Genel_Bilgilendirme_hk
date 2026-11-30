@@ -29,7 +29,7 @@ dosyanın geçmişinden (History) görülebilir.
 | `kararlar/anayasa-mahkemesi/` | Anayasa Mahkemesinin vergiyle ilgili 595 norm denetimi ve 379 bireysel başvuru kararı, konu başlıklarına göre dizinli (anayasa.gov.tr) |
 | `kilavuzlar/` | GİB kılavuzları ve analizleri |
 | `GUNLUK-mevzuat.md` | mevzuat.gov.tr kaynaklı içerikte (kanunlar, tüzükler, genel tebliğler, yönetmelikler, KDVGUT, Cumhurbaşkanlığı mevzuatı) her gün bulunan değişiklikler ve yeni kayıtlar (`araclar/mevzuat/mevzuat_tara.py`) |
-| `araclar/` | mevzuat.gov.tr günlük güncelleme (`mevzuat/mevzuat_tara.py`), toplu paket işleme (`toplu_isle.py`), maddelere bölme (`bol.py`), yapısal analiz (`analiz.py`), eski GİB KDVGUT PDF metni için bölüm ayırma (`bol_kdvgut.py`) ve Danıştay Karar Arama tarama betikleri (`danistay/`) |
+| `araclar/` | yerel tam metin arama ve atıf haritası (`ara/ara.py`, bkz. `araclar/ara/README.md`), mevzuat.gov.tr günlük güncelleme (`mevzuat/mevzuat_tara.py`), toplu paket işleme (`toplu_isle.py`), maddelere bölme (`bol.py`), yapısal analiz (`analiz.py`), eski GİB KDVGUT PDF metni için bölüm ayırma (`bol_kdvgut.py`) ve Danıştay Karar Arama tarama betikleri (`danistay/`) |
 
 > **Claude ve diğer yapay zekâ asistanları:** Bu depoyla çalışmadan önce [`CLAUDE.md`](CLAUDE.md) dosyasındaki talimatı okuyun ve uygulayın.
 

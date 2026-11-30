@@ -6,9 +6,9 @@
 | Kaynak | https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=3201&MevzuatTur=1&MevzuatTertip=3 |
 | Resmî Gazete | 12.06.1937 / 3629 |
 | Kabul | 04.06.1937 |
-| Alınma | 18.11.2026 (mevzuat.gov.tr güncel metni) |
+| Alınma | 30.11.2026 (mevzuat.gov.tr güncel metni) |
 | PDF | `kaynak-dosyalar/kanun-pdf/1.3.3201.pdf` |
-| SHA-256 | `bef8b76ec5b408cc04e00d9ce154ecc2f5549ad10632ca98cf107bdbbf3f8ee7` |
+| SHA-256 | `1e6ab5c2498844a5748baf1762fe8458127def59525788017834e4efca83a862` |
 | Madde bölme | bölündü |
 
 Bölme betiği çıktısı:

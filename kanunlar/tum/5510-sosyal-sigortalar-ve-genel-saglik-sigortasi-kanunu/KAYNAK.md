@@ -6,9 +6,9 @@
 | Kaynak | https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5 |
 | Resmî Gazete | 16.06.2006 / 26200 |
 | Kabul | 31.05.2006 |
-| Alınma | 18.11.2026 (mevzuat.gov.tr güncel metni) |
+| Alınma | 30.11.2026 (mevzuat.gov.tr güncel metni) |
 | PDF | `kaynak-dosyalar/kanun-pdf/1.5.5510.pdf` |
-| SHA-256 | `4437a2d33bc61b08787822fbf4670d23ffb7efb10ad334ae6be594759be2c530` |
+| SHA-256 | `92db25c7466223573e781cb1c1db91953d1ddf316a6bfd67f40a85ade7172c78` |
 | Madde bölme | bölündü |
 
 Bölme betiği çıktısı:

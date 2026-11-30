@@ -11,7 +11,7 @@ Kaynak: https://gib.gov.tr/mevzuat/kanun/445 (GİB). Resmî Gazete: 1956-07-23 /
 | 5 | [Madde 31 Matrah:](0005-8473-madde-31-matrah.md) | 2025-03-24 |
 | 6 | [Madde 32 Yabancı Para İle Olan Muameleler:](0006-8477-madde-32-yabanci-para-ile-olan-muameleler.md) | 2025-03-24 |
 | 7 | [Madde 33 Nispet:](0007-8478-madde-33-nispet.md) | 2025-03-24 |
-| 8 | [MADDE 34 Konaklama vergisi (7194 sayılı kanunun 9 uncu maddesiyle değişen madde; Yürürlük: 01.01.2023 (4))](0008-8479-madde-34-konaklama-vergisi-7194-sayili-kanunun-9-u.md) | 2026-05-12 |
+| 8 | [MADDE 34 Konaklama vergisi (7194 sayılı kanunun 9 uncu maddesiyle değişen madde; Yürürlük: 01.01.2023 (4))](0008-8479-madde-34-konaklama-vergisi-7194-sayili-kanunun-9-u.md) | 2026-11-30 |
 | 9 | [Madde 35-38, Mükerrer madde 38 Nakliyat Vergisi](0009-8480-madde-35-38-mukerrer-madde-38-nakliyat-vergisi.md) | 2025-04-10 |
 | 10 | [Madde 39 Özel iletişim vergisi](0010-8481-madde-39-ozel-iletisim-vergisi.md) | 2026-01-05 |
 | 11 | [Madde 40 Şans oyunları vergisi](0011-8482-madde-40-sans-oyunlari-vergisi.md) | 2025-03-24 |

@@ -6,9 +6,9 @@
 | Kaynak | https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=3294&MevzuatTur=1&MevzuatTertip=5 |
 | Resmî Gazete | 14.06.1986 / 19134 |
 | Kabul | 29.05.1986 |
-| Alınma | 18.11.2026 (mevzuat.gov.tr güncel metni) |
+| Alınma | 30.11.2026 (mevzuat.gov.tr güncel metni) |
 | PDF | `kaynak-dosyalar/kanun-pdf/1.5.3294.pdf` |
-| SHA-256 | `3057b99425dd5e71646a51735b09ffdd268705b1b82e2f2e00c208b1663623c6` |
+| SHA-256 | `67ecd0cc4e464a534fe2dfbcd88f4e52d4fbdafab0cd30c03442a0f2768aa051` |
 | Madde bölme | bölündü |
 
 Bölme betiği çıktısı:

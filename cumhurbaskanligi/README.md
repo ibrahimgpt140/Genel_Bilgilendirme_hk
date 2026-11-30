@@ -7,13 +7,26 @@ kullanmadan önce resmî metinle teyit ediniz.
 | Klasör | İçerik | Dosya |
 |---|---|---|
 | `kararnameler/` | Cumhurbaşkanlığı Kararnameleri, işlenmiş güncel metin (her gün değişiklik kontrolü) | 33 |
-| `kararlar/<yıl>/` | Cumhurbaşkanı Kararları, PDF'ten çıkarılan metin (yeni kararlar her gün, değişiklik kontrolü haftalık) | 4394 |
+| `kararlar/<yıl>/` | Cumhurbaşkanı Kararları, PDF'ten çıkarılan metin (yeni kararlar her gün, değişiklik kontrolü haftalık) | 4407 |
 | `genelgeler/<yıl>/` | Cumhurbaşkanlığı Genelgeleri, PDF'ten çıkarılan metin | 159 |
 
 ## Cumhurbaşkanı Kararları dizini (en yeni önce)
 
 | RG tarihi | Sayı | Karar | Dosya |
 |---|---|---|---|
+| 28.11.2026 | 12069 | CNG İSTASYON YERİ YAPIMI AMACIYLA RİZE İLİNDE BULUNAN TAŞINMAZIN ENERJİ PİYASASI DÜZENLEME KURUMU TARAFINDAN ACELE KAMULAŞTIRILMASI HAKKINDA KARAR (KARAR SAYISI | `kararlar/2026/12069-cng-istasyon-yeri-yapimi-amaciyla-rize-ilinde-bulunan-tasinmazin-enerj.txt` |
+| 28.11.2026 | 12068 | KAMULAŞTIRMA BİLGİLERİ YER ALAN TAŞINMAZIN, İZMİR İLİ, ÖDEMİŞ İLÇESİ, SUÇIKTI MAHALLESİNDE MEYDANA GELEN AFET NEDENİYLE HAK SAHİBİ OLAN AFETZEDELERİN BARINMA İH | `kararlar/2026/12068-kamulastirma-bilgileri-yer-alan-tasinmazin-izmir-ili-odemis-ilcesi-suc.txt` |
+| 28.11.2026 | 12067 | 154 KV PARMAKÖREN MÜSTAKİL DGES TM-GEDİZ TM ENERJİ İLETİM HATTI PROJESİ KAPSAMINDA BAZI TAŞINMAZLARIN TÜRKİYE ELEKTRİK İLETİM ANONİM ŞİRKETİ GENEL MÜDÜRLÜĞÜ TAR | `kararlar/2026/12067-154-kv-parmakoren-mustakil-dges-tm-gediz-tm-enerji-iletim-hatti-projes.txt` |
+| 28.11.2026 | 12066 | 154 KV DEMİRLİ RES TM-(KIZILIRMAK TM-KIRŞEHİR 2 TM) GİRDİ-ÇIKTI (A) ENERJİ İLETİM HATTI VE 154 KV DEMİRLİ RES TM-(KIZILIRMAK TM-KIRŞEHİR 2 TM) GİRDİ-ÇIKTI (B) E | `kararlar/2026/12066-154-kv-demirli-res-tm-kizilirmak-tm-kirsehir-2-tm-girdi-cikti-a-enerji.txt` |
+| 28.11.2026 | 12065 | 154 KV YENİ MAĞAZACILIK AFYON GES (PİRİBEYLİ GES) TM-YUNAK TM ENERJİ İLETİM HATTI PROJESİ KAPSAMINDA BAZI TAŞINMAZLARIN TÜRKİYE ELEKTRİK İLETİM ANONİM ŞİRKETİ G | `kararlar/2026/12065-154-kv-yeni-magazacilik-afyon-ges-piribeyli-ges-tm-yunak-tm-enerji-ile.txt` |
+| 28.11.2026 | 12064 | 154 KV (ÇİFTELER TM-KIRKA TM) BRŞ.N.-ADATOPRAKPINAR DGES TM GİRDİ-ÇIKTI ENERJİ İLETİM HATTI PROJESİ KAPSAMINDA BAZI TAŞINMAZLARIN TÜRKİYE ELEKTRİK İLETİM ANONİM | `kararlar/2026/12064-154-kv-cifteler-tm-kirka-tm-brs-n-adatoprakpinar-dges-tm-girdi-cikti-e.txt` |
+| 28.11.2026 | 12063 | 154 KV (PINARHİSAR-TRAÇİM) BRŞ.N.-PAGDER ASLAN OSB ENERJİ İLETİM HATTI PROJESİ KAPSAMINDA BAZI TAŞINMAZLARIN TÜRKİYE ELEKTRİK İLETİM ANONİM ŞİRKETİ GENEL MÜDÜRL | `kararlar/2026/12063-154-kv-pinarhisar-tracim-brs-n-pagder-aslan-osb-enerji-iletim-hatti-pr.txt` |
+| 28.11.2026 | 12062 | 154 KV (BEYLİKKÖPRÜ-DDY BEYLİKKÖPRÜ) BRŞ.N. GÜRSÖĞÜT HES ENERJİ İLETİM HATTI PROJESİ KAPSAMINDA BAZI TAŞINMAZLARIN TÜRKİYE ELEKTRİK İLETİM ANONİM ŞİRKETİ GENEL  | `kararlar/2026/12062-154-kv-beylikkopru-ddy-beylikkopru-brs-n-gursogut-hes-enerji-iletim-ha.txt` |
+| 28.11.2026 | 12061 | 154 KV KİLİS-ELBEYLİ ENERJİ İLETİM HATTI PROJESİ KAPSAMINDA BAZI TAŞINMAZLARIN TÜRKİYE ELEKTRİK İLETİM ANONİM ŞİRKETİ GENEL MÜDÜRLÜĞÜ TARAFINDAN ACELE KAMULAŞTI | `kararlar/2026/12061-154-kv-kilis-elbeyli-enerji-iletim-hatti-projesi-kapsaminda-bazi-tasin.txt` |
+| 28.11.2026 | 12060 | 400 KV (GÖLBAŞI-SİNCAN BRŞ.N.)-(BAĞLUM-SİNCAN BRŞ.N.) ENERJİ İLETİM HATTI PROJESİ KAPSAMINDA BAZI TAŞINMAZLARIN TÜRKİYE ELEKTRİK İLETİM ANONİM ŞİRKETİ GENEL MÜD | `kararlar/2026/12060-400-kv-golbasi-sincan-brs-n-baglum-sincan-brs-n-enerji-iletim-hatti-pr.txt` |
+| 28.11.2026 | 12058 | SINIR VE KOORDİNATLARI GÖSTERİLEN ALANIN BURSA TEKNİK ÜNİVERSİTESİ TEKNOLOJİ GELİŞTİRME BÖLGESİ BURSA INNOHUB EK ALANI OLARAK TESPİT EDİLMESİ HAKKINDA KARAR (KA | `kararlar/2026/12058-sinir-ve-koordinatlari-gosterilen-alanin-bursa-teknik-universitesi-tek.txt` |
+| 28.11.2026 | 12057 | SINIR VE KOORDİNATLARI GÖSTERİLEN ALANIN BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ TEKNOLOJİ GELİŞTİRME BÖLGESİ DOĞANPINAR EK ALANI OLARAK TESPİT EDİLMESİ HAKKINDA KAR | `kararlar/2026/12057-sinir-ve-koordinatlari-gosterilen-alanin-bandirma-onyedi-eylul-univers.txt` |
+| 28.11.2026 | 12056 | ADANA, AFYONKARAHİSAR, ARTVİN, BİNGÖL, DENİZLİ, ESKİŞEHİR, HATAY, İSTANBUL, KARAMAN, MERSİN VE SİNOP İLLERİNDE BULUNAN BAZI ALANLARIN ORMAN SINIRLARI DIŞINA ÇIK | `kararlar/2026/12056-adana-afyonkarahisar-artvin-bingol-denizli-eskisehir-hatay-istanbul-ka.txt` |
 | 27.11.2026 | 12031 | TÜRKİYE ELEKTRİK İLETİM ANONİM ŞİRKETİ GENEL MÜDÜRLÜĞÜNE AİT 400/154 KV ELBİSTAN-A GIS YENİLEME (FARKLI SAHADA) TRANSFORMATÖR MERKEZİ SAHASI PROJESİ KAPSAMINDA  | `kararlar/2026/12031-turkiye-elektrik-iletim-anonim-sirketi-genel-mudurlugune-ait-400-154-k.txt` |
 | 27.11.2026 | 12030 | BAĞLANTI ANLAŞMASI UYARINCA TESİS EDİLECEK 154 KV SAVES DEPOLAMALI DİYARBAKIR GES TM-ÇINAR TM ENERJİ İLETİM HATTI PROJESİ KAPSAMINDA BAZI TAŞINMAZLARIN TÜRKİYE  | `kararlar/2026/12030-baglanti-anlasmasi-uyarinca-tesis-edilecek-154-kv-saves-depolamali-diy.txt` |
 | 27.11.2026 | 12029 | ELAZIĞ İLİ, KARAKOCAN İLÇESİ, KIZILCA MAHALLESİ SINIRLARI İÇERİSİNDE TESİS EDİLECEK OLAN ENERJİ NAKİL HATTININ YAPIMI AMACIYLA EKLİ (I) SAYILI LİSTE VE HARİTADA | `kararlar/2026/12029-elazig-ili-karakocan-ilcesi-kizilca-mahallesi-sinirlari-icerisinde-tes.txt` |

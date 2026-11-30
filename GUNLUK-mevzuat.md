@@ -2,6 +2,40 @@
 
 `araclar/mevzuat/mevzuat_tara.py` her çalıştığında değişen ve yeni eklenen kayıtları buraya yazar (en yeni üstte).
 
+## 30.11.2026 (guncelle)
+
+**Değişen (5)**
+
+- `kanunlar/tum/3294-sosyal-yardimlasma-ve-dayanismayi-tesvik-kanunu` (Kanun, +354 karakter, bölündü)
+- `kanunlar/tum/2004-icra-ve-iflas-kanunu` (Kanun, +250 karakter, bölündü)
+- `kanunlar/tum/2330-nakdi-tazminat-ve-aylik-baglanmasi-hakkinda-kanun` (Kanun, +786 karakter, bölündü)
+- `kanunlar/tum/5510-sosyal-sigortalar-ve-genel-saglik-sigortasi-kanunu` (Kanun, +302 karakter, bölündü)
+- `kanunlar/tum/3201-emniyet-teskilat-kanunu` (Kanun, +313 karakter, bölündü)
+
+**Yeni (14)**
+
+- Kanun 7598 — TÜRK KIZILAY KANUNU (RG 28.11.2026) → `kanunlar/tum/7598-turk-kizilay-kanunu`
+- Cumhurbaşkanı Kararı 12069 — CNG İSTASYON YERİ YAPIMI AMACIYLA RİZE İLİNDE BULUNAN TAŞINMAZIN ENERJİ PİYASASI DÜZENLEME KURUMU TARAFINDAN ACELE KAMULAŞTIRILMASI HAKKINDA KARAR (KARAR SAYISI: 12069) (RG 28.11.2026) → `cumhurbaskanligi/kararlar/2026/12069-cng-istasyon-yeri-yapimi-amaciyla-rize-ilinde-bulunan-tasinmazin-enerj.txt`
+- Cumhurbaşkanı Kararı 12068 — KAMULAŞTIRMA BİLGİLERİ YER ALAN TAŞINMAZIN, İZMİR İLİ, ÖDEMİŞ İLÇESİ, SUÇIKTI MAHALLESİNDE MEYDANA GELEN AFET NEDENİYLE HAK SAHİBİ OLAN AFETZEDELERİN BARINMA İHTİYACININ KARŞILANMASI AMACIYLA AFET VE ACİL DURUM YÖNETİMİ BAŞKANLIĞI TARAFINDAN ACELE KAMULAŞTIRILMASI HAKKINDA KARAR (KARAR SAYISI: 12068) (RG 28.11.2026) → `cumhurbaskanligi/kararlar/2026/12068-kamulastirma-bilgileri-yer-alan-tasinmazin-izmir-ili-odemis-ilcesi-suc.txt`
+- Cumhurbaşkanı Kararı 12067 — 154 KV PARMAKÖREN MÜSTAKİL DGES TM-GEDİZ TM ENERJİ İLETİM HATTI PROJESİ KAPSAMINDA BAZI TAŞINMAZLARIN TÜRKİYE ELEKTRİK İLETİM ANONİM ŞİRKETİ GENEL MÜDÜRLÜĞÜ TARAFINDAN ACELE KAMULAŞTIRILMASI HAKKINDA KARAR (KARAR SAYISI: 12067) (RG 28.11.2026) → `cumhurbaskanligi/kararlar/2026/12067-154-kv-parmakoren-mustakil-dges-tm-gediz-tm-enerji-iletim-hatti-projes.txt`
+- Cumhurbaşkanı Kararı 12066 — 154 KV DEMİRLİ RES TM-(KIZILIRMAK TM-KIRŞEHİR 2 TM) GİRDİ-ÇIKTI (A) ENERJİ İLETİM HATTI VE 154 KV DEMİRLİ RES TM-(KIZILIRMAK TM-KIRŞEHİR 2 TM) GİRDİ-ÇIKTI (B) ENERJİ İLETİM HATTI PROJELERİ KAPSAMINDA BAZI TAŞINMAZLARIN TÜRKİYE ELEKTRİK İLETİM ANONİM ŞİRKETİ GENEL MÜDÜRLÜĞÜ TARAFINDAN ACELE KAMULAŞTIRILMASI HAKKINDA KARAR (KARAR SAYISI: 12066) (RG 28.11.2026) → `cumhurbaskanligi/kararlar/2026/12066-154-kv-demirli-res-tm-kizilirmak-tm-kirsehir-2-tm-girdi-cikti-a-enerji.txt`
+- Cumhurbaşkanı Kararı 12065 — 154 KV YENİ MAĞAZACILIK AFYON GES (PİRİBEYLİ GES) TM-YUNAK TM ENERJİ İLETİM HATTI PROJESİ KAPSAMINDA BAZI TAŞINMAZLARIN TÜRKİYE ELEKTRİK İLETİM ANONİM ŞİRKETİ GENEL MÜDÜRLÜĞÜ TARAFINDAN ACELE KAMULAŞTIRILMASI HAKKINDA KARAR (KARAR SAYISI: 12065) (RG 28.11.2026) → `cumhurbaskanligi/kararlar/2026/12065-154-kv-yeni-magazacilik-afyon-ges-piribeyli-ges-tm-yunak-tm-enerji-ile.txt`
+- Cumhurbaşkanı Kararı 12064 — 154 KV (ÇİFTELER TM-KIRKA TM) BRŞ.N.-ADATOPRAKPINAR DGES TM GİRDİ-ÇIKTI ENERJİ İLETİM HATTI PROJESİ KAPSAMINDA BAZI TAŞINMAZLARIN TÜRKİYE ELEKTRİK İLETİM ANONİM ŞİRKETİ GENEL MÜDÜRLÜĞÜ TARAFINDAN ACELE KAMULAŞTIRILMASI HAKKINDA KARAR (KARAR SAYISI: 12064) (RG 28.11.2026) → `cumhurbaskanligi/kararlar/2026/12064-154-kv-cifteler-tm-kirka-tm-brs-n-adatoprakpinar-dges-tm-girdi-cikti-e.txt`
+- Cumhurbaşkanı Kararı 12063 — 154 KV (PINARHİSAR-TRAÇİM) BRŞ.N.-PAGDER ASLAN OSB ENERJİ İLETİM HATTI PROJESİ KAPSAMINDA BAZI TAŞINMAZLARIN TÜRKİYE ELEKTRİK İLETİM ANONİM ŞİRKETİ GENEL MÜDÜRLÜĞÜ TARAFINDAN ACELE KAMULAŞTIRILMASI HAKKINDA KARAR (KARAR SAYISI: 12063) (RG 28.11.2026) → `cumhurbaskanligi/kararlar/2026/12063-154-kv-pinarhisar-tracim-brs-n-pagder-aslan-osb-enerji-iletim-hatti-pr.txt`
+- Cumhurbaşkanı Kararı 12062 — 154 KV (BEYLİKKÖPRÜ-DDY BEYLİKKÖPRÜ) BRŞ.N. GÜRSÖĞÜT HES ENERJİ İLETİM HATTI PROJESİ KAPSAMINDA BAZI TAŞINMAZLARIN TÜRKİYE ELEKTRİK İLETİM ANONİM ŞİRKETİ GENEL MÜDÜRLÜĞÜ TARAFINDAN ACELE KAMULAŞTIRILMASI HAKKINDA KARAR (KARAR SAYISI: 12062) (RG 28.11.2026) → `cumhurbaskanligi/kararlar/2026/12062-154-kv-beylikkopru-ddy-beylikkopru-brs-n-gursogut-hes-enerji-iletim-ha.txt`
+- Cumhurbaşkanı Kararı 12061 — 154 KV KİLİS-ELBEYLİ ENERJİ İLETİM HATTI PROJESİ KAPSAMINDA BAZI TAŞINMAZLARIN TÜRKİYE ELEKTRİK İLETİM ANONİM ŞİRKETİ GENEL MÜDÜRLÜĞÜ TARAFINDAN ACELE KAMULAŞTIRILMASI HAKKINDA KARAR (KARAR SAYISI: 12061) (RG 28.11.2026) → `cumhurbaskanligi/kararlar/2026/12061-154-kv-kilis-elbeyli-enerji-iletim-hatti-projesi-kapsaminda-bazi-tasin.txt`
+- Cumhurbaşkanı Kararı 12060 — 400 KV (GÖLBAŞI-SİNCAN BRŞ.N.)-(BAĞLUM-SİNCAN BRŞ.N.) ENERJİ İLETİM HATTI PROJESİ KAPSAMINDA BAZI TAŞINMAZLARIN TÜRKİYE ELEKTRİK İLETİM ANONİM ŞİRKETİ GENEL MÜDÜRLÜĞÜ TARAFINDAN ACELE KAMULAŞTIRILMASI HAKKINDA KARAR (KARAR SAYISI: 12060) (RG 28.11.2026) → `cumhurbaskanligi/kararlar/2026/12060-400-kv-golbasi-sincan-brs-n-baglum-sincan-brs-n-enerji-iletim-hatti-pr.txt`
+- Cumhurbaşkanı Kararı 12058 — SINIR VE KOORDİNATLARI GÖSTERİLEN ALANIN BURSA TEKNİK ÜNİVERSİTESİ TEKNOLOJİ GELİŞTİRME BÖLGESİ BURSA INNOHUB EK ALANI OLARAK TESPİT EDİLMESİ HAKKINDA KARAR (KARAR SAYISI: 12058) (RG 28.11.2026) → `cumhurbaskanligi/kararlar/2026/12058-sinir-ve-koordinatlari-gosterilen-alanin-bursa-teknik-universitesi-tek.txt`
+- Cumhurbaşkanı Kararı 12057 — SINIR VE KOORDİNATLARI GÖSTERİLEN ALANIN BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ TEKNOLOJİ GELİŞTİRME BÖLGESİ DOĞANPINAR EK ALANI OLARAK TESPİT EDİLMESİ HAKKINDA KARAR (KARAR SAYISI: 12057) (RG 28.11.2026) → `cumhurbaskanligi/kararlar/2026/12057-sinir-ve-koordinatlari-gosterilen-alanin-bandirma-onyedi-eylul-univers.txt`
+- Cumhurbaşkanı Kararı 12056 — ADANA, AFYONKARAHİSAR, ARTVİN, BİNGÖL, DENİZLİ, ESKİŞEHİR, HATAY, İSTANBUL, KARAMAN, MERSİN VE SİNOP İLLERİNDE BULUNAN BAZI ALANLARIN ORMAN SINIRLARI DIŞINA ÇIKARTILMASI HAKKINDA KARAR (KARAR SAYISI: 12056) (RG 28.11.2026) → `cumhurbaskanligi/kararlar/2026/12056-adana-afyonkarahisar-artvin-bingol-denizli-eskisehir-hatay-istanbul-ka.txt`
+
+**mevzuat.gov.tr listesinde artık görünmeyenler (4, silinmedi; mülga olabilir)**
+
+- `tebligler/genel-tebligler/vergi-usul-kanunu/22653-vergi-usul-kanunu-genel-tebligi-sira-no-334.txt`
+- `tebligler/genel-tebligler/vergi-usul-kanunu/39523-vergi-usul-kanunu-genel-tebligi-sira-no-537.txt`
+- `tebligler/genel-tebligler/vergi-usul-kanunu/19032-vergi-usul-kanunu-genel-tebligi-sira-no-430.txt`
+- `tebligler/genel-tebligler/diger/11724-transfer-fiyatlandirmasi-yoluyla-ortulu-kazanc-dagitimi-hakkinda-genel.txt`
+
 ## 30.11.2026 (KAYSİS — SGK, artımlı)
 
 **Yeni (17)**

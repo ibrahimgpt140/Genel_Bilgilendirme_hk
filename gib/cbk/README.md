@@ -1,9 +1,10 @@
-# GİB Cumhurbaşkanı Kararı dizini (246 kayıt)
+# GİB Cumhurbaşkanı Kararı dizini (247 kayıt)
 
 Kaynak: gib.gov.tr mevzuat. En yeni üstte.
 
 | Tarih | Sayı | Kanun | Başlık |
 |---|---|---|---|
+| 2026-11-28 | 12059 | 6802 GİDER VERGİLERİ KANUNU | [6802 Sayılı Gider Vergileri Kanununun 34 üncü Maddesinin Beşinci Fıkrasında Belirtilen Vergi Oranının Yeniden Belirlenmesi Hakkındaki 30/4/2026 Tarihli ve 11263 Sayılı Cumhurbaşkanı Kararının Eki Kararda Değişiklik Yapılması Hakkında Karar (Karar Sayısı: 12059)](471-6802-sayili-gider-vergileri-kanununun-34-uncu-maddesinin-besinci-fikra.md) |
 | 2026-11-27 | 12027 | 4684 BAZI KANUN VE KANUN HÜKMÜNDE KARARNAMELERDE DEĞİŞİKLİK YAPILMASINA DAİR KANUN | [Kaynak Kullanımını Destekleme Fonu Kesintisi Hakkındaki Ekli Kararın Yürürlüğe Konulması Hakkında Karar (Karar Sayısı: 12027)](470-kaynak-kullanimini-destekleme-fonu-kesintisi-hakkindaki-ekli-kararin-y.md) |
 | 2026-11-27 | 12028 | 6183 AMME ALACAKLARININ TAHSİL USULÜ HAKKINDA KANUN | [6183 Sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 51 inci Maddesinin Birinci Fıkrasında Yer Alan Gecikme Zammı Oranının, Her Ay İçin Ayrı Ayrı Uygulanmak Üzere %3,2 Olarak Belirlenmesi Hakkında Karar (Karar Sayısı: 12028)](469-6183-sayili-amme-alacaklarinin-tahsil-usulu-hakkinda-kanunun-51-inci-m.md) |
 | 2026-10-01 | 11822 | 4760 ÖZEL TÜKETİM VERGİSİ KANUNU | [Bazı Mallara Uygulanan Özel Tüketim Vergisi Tutarlarının Yeniden Belirlenmesi Hakkında Karar (Karar Sayısı: 11822)](436-bazi-mallara-uygulanan-ozel-tuketim-vergisi-tutarlarinin-yeniden-belir.md) |

@@ -6,9 +6,9 @@
 | Kaynak | https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2330&MevzuatTur=1&MevzuatTertip=5 |
 | Resmî Gazete | 06.11.1980 / 17152 |
 | Kabul | 03.11.1980 |
-| Alınma | 18.11.2026 (mevzuat.gov.tr güncel metni) |
+| Alınma | 30.11.2026 (mevzuat.gov.tr güncel metni) |
 | PDF | `kaynak-dosyalar/kanun-pdf/1.5.2330.pdf` |
-| SHA-256 | `bd5e2beb0fd4c2f76f93bc581d60623746b4092cc6f6f9cef83566469dd38b77` |
+| SHA-256 | `a82851608bfd81676d50221e265ee48e1b60b0b4bc36f5c1ccbc4d81737f7cb8` |
 | Madde bölme | bölündü |
 
 Bölme betiği çıktısı:

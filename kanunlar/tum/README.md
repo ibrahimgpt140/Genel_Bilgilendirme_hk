@@ -911,3 +911,4 @@ Madde madde bölünen: 902, yalnızca tam metin: 2, PDF'i olmayıp HTML metni al
 | `7589-yarginin-etkin-ve-verimli-islemesine-yonelik-bazi-kanunlarda/` | YARGININ ETKİN VE VERİMLİ İŞLEMESİNE YÖNELİK BAZI KANUNLARDA DEĞİŞİKLİK YAPILMASINA DAİR KANUN | 31.07.2026 | madde madde |
 | `7595-milli-dayanisma-ve-toplumsal-butunlesmenin-guclendirilmesine/` | MİLLÎ DAYANIŞMA VE TOPLUMSAL BÜTÜNLEŞMENİN GÜÇLENDİRİLMESİNE DAİR KANUN | 18.08.2026 | madde madde |
 | `7596-tasfiyesine-karar-verilen-bazi-yatirim-fonlari-hakkinda-kanu/` | TASFİYESİNE KARAR VERİLEN BAZI YATIRIM FONLARI HAKKINDA KANUN | 27.10.2026 | madde madde |
+| `7598-turk-kizilay-kanunu/` | TÜRK KIZILAY KANUNU | 28.11.2026 | yeni (30.11.2026) |

@@ -5,8 +5,8 @@ gib_kanun_id: 445
 gib_madde_id: 8479
 madde: "MADDE 34 Konaklama vergisi (7194 sayılı kanunun 9 uncu maddesiyle değişen madde; Yürürlük: 01.01.2023 (4))"
 kaynak: https://gib.gov.tr/mevzuat/kanun/445/madde/8479
-gib_guncelleme: 2026-05-12T15:15:29
-alindi: 2026-11-23
+gib_guncelleme: 2026-11-30T10:10:38
+alindi: 2026-11-30
 ---
 
 # 6802 sayılı GİDER VERGİLERİ KANUNU — MADDE 34 Konaklama vergisi (7194 sayılı kanunun 9 uncu maddesiyle değişen madde; Yürürlük: 01.01.2023 (4))
@@ -19,7 +19,7 @@ Vergiyi doğuran olay, birinci fıkrada belirtilen hizmetlerin sunulması ile me
 
 Konaklama vergisinin matrahı, verginin konusuna giren hizmetler karşılığında, katma değer vergisi hariç, her ne suretle olursa olsun alınan veya bu hizmetler için borçlanılan para, mal ve diğer suretlerde sağlanan ve para ile temsil edilebilen menfaat, hizmet ve değerler toplamıdır.
 
-Konaklama vergisinin oranı % 2'dir.(11263 sayılı Cumhurbaşkanı Kararı gereği 31/12/2026 tarihine kadar (bu tarih dâhil) %1 olarak uygulanır. Yürürlük; 01.05.2026) Cumhurbaşkanı, bu oranı bir katına kadar artırmaya, yarısına kadar indirmeye, bu sınırlar içinde farklı oranlar tespit etmeye yetkilidir.
+Konaklama vergisinin oranı % 2'dir.(12059 sayılı Cumhurbaşkanı Kararı gereği 31/12/2027 tarihine kadar (bu tarih dâhil) %1 olarak uygulanır. Yürürlük; 01.01.2027) Cumhurbaşkanı, bu oranı bir katına kadar artırmaya, yarısına kadar indirmeye, bu sınırlar içinde farklı oranlar tespit etmeye yetkilidir.
 
 Konaklama vergisi, konaklama tesislerince düzenlenen fatura ve benzeri belgelerde ayrıca gösterilir. Bu vergiden herhangi bir ad altında indirim yapılamaz. Bu vergi, katma değer vergisi matrahına dahil edilmez.
 

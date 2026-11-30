@@ -6,9 +6,9 @@
 | Kaynak | https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2004&MevzuatTur=1&MevzuatTertip=3 |
 | Resmî Gazete | 19.06.1932 / 2128 |
 | Kabul | 09.06.1932 |
-| Alınma | 18.11.2026 (mevzuat.gov.tr güncel metni) |
+| Alınma | 30.11.2026 (mevzuat.gov.tr güncel metni) |
 | PDF | `kaynak-dosyalar/kanun-pdf/1.3.2004.pdf` |
-| SHA-256 | `1365a10578f7a12cd77cd067fcb15dc43969fa5762b7c23a4151651d3baef5b8` |
+| SHA-256 | `b53dbdcefce346f0750f2c3a57713445e854d063e0a524cd6c147df03e646d43` |
 | Madde bölme | bölündü |
 
 Bölme betiği çıktısı:

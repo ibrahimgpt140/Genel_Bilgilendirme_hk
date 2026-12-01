@@ -2,6 +2,14 @@
 
 `araclar/mevzuat/mevzuat_tara.py` her çalıştığında değişen ve yeni eklenen kayıtları buraya yazar (en yeni üstte).
 
+## 01.12.2026 (ilgili)
+
+**Yeni (172)**
+
+- Tebliğ: 129
+- Kurum yönetmeliği: 40
+- CB / BK yönetmeliği: 3
+
 ## 01.12.2026 (guncelle)
 
 **Değişen (5)**

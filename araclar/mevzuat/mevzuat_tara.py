@@ -11,11 +11,14 @@ Kapsam
         (tüzükler, genel tebliğler, yönetmelikler, KDVGUT, diğer tebliğler, CB kararnameleri).
   - Listeye yeni giren kayıtlar eklenir: kanunlar, tüzükler, başlığında "GENEL TEBLİĞ" geçen
     tebliğler, Cumhurbaşkanlığı kararnameleri, Cumhurbaşkanı kararları ve Cumhurbaşkanlığı genelgeleri.
+  - SGK tebliğ/yönetmelikleri ve meslekle ilgili diğer tebliğ/yönetmelikler (Ticaret Bakanlığı, KGK, 3568,
+    teşvik, gümrük/ihracat rejimi, tahsilat) başlığa göre seçilip tebligler/ilgili ve yonetmelikler/ilgili altına eklenir.
   - Listeden çıkan (mülga olabilecek) kayıtlar silinmez, raporlanır.
 
 Kullanım
   python3 araclar/mevzuat/mevzuat_tara.py guncelle [--kuru] [--sinir N]
   python3 araclar/mevzuat/mevzuat_tara.py haftalik   # guncelle + CB kararlarının değişiklik kontrolü
+  python3 araclar/mevzuat/mevzuat_tara.py ilgili     # yalnızca meslekle ilgili diğer tebliğ ve yönetmelikler
 Çıktı: son satırda JSON özet; değişiklikler GUNLUK-mevzuat.md dosyasına eklenir.
 """
 import argparse, concurrent.futures as cf, datetime, hashlib, json, os, pathlib, re, subprocess, sys, threading, time, unicodedata
@@ -65,6 +68,51 @@ SGK_TUR = {"sgk-teblig": ("Teblig", "tebligler", "Tebliğ (SGK)"),
 def sgk_mi(ad):
     u = re.sub(r"\s+", " ", ad.upper())
     return bool(SGK_AL.search(u)) and not SGK_ATLA.search(u)
+
+
+# Meslekle ilgili diğer mevzuat (Ticaret Bakanlığı, KGK, 3568, teşvik, gümrük/ihracat rejimi, tahsilat):
+# başlığa göre dar kalıplarla seçilir; ayrıca ilgili_ek.json'daki elle onaylanmış kayıtlar (mevzuatNo -> grup) her zaman alınır.
+ILGILI_GRUP = [
+    ("ttk-ticaret", r"TİCARET SİCİL|ANONİM VE LİMİTED ŞİRKETLER|ANONİM ŞİRKETLERİN GENEL KURUL|ANONİM ŞİRKETLERDE ELEKTRONİK|"
+                    r"TİCARİ DEFTER|SERMAYE ŞİRKETLERİNİN|ŞİRKETLERİN YILLIK FAALİYET RAPORU|TİCARET ŞİRKETLERİ|ŞİRKET KURULUŞ SÖZLEŞME|"
+                    r"HALKA AÇIK OLMAYAN|4054 SAYILI KANUN UYARINCA|MERKEZİ TÜZEL KİŞİLİK|ŞİRKETLERDE YAPI DEĞİŞİKLİĞİ"),
+    ("kgk-denetim", r"TÜRKİYE DENETİM STANDARTLARI|BAĞIMSIZ DENETİM YÖNETMELİĞİ|BAĞIMSIZ DENETİM YETKİLENDİRME|BAĞIMSIZ DENETİM RESMİ SİCİL|"
+                    r"BAĞIMSIZ DENETÇİ|TÜRKİYE MUHASEBE STANDARD|TÜRKİYE FİNANSAL RAPORLAMA STANDARD|BÜYÜK VE ORTA BOY İŞLETMELER|"
+                    r"KÜÇÜK VE MİKRO İŞLETMELER|KOBİ.LER İÇİN|SÜRDÜRÜLEBİLİRLİK STANDARD|ENFLASYON DÜZELTMESİ|KAMU GÖZETİMİ|MUHASEBE MESLEK MENSUP"),
+    ("3568-meslek", r"SERBEST MUHASEBECİ|YEMİNLİ MALİ MÜŞAVİR"),
+    ("tesvik-yatirim", r"YATIRIMLARDA DEVLET YARDIM|YATIRIM TEŞVİK BELGESİ|TEKNOLOJİ GELİŞTİRME BÖLGELERİ|SERBEST BÖLGELER|DÖVİZ KAZANDIRICI|"
+                       r"TÜRK PARASI KIYMETİNİ|TÜRK PARASININ KIYMETİNİ|İHRACATA YÖNELİK DEVLET YARDIM|İHRACAT, TRANSİT TİCARET|"
+                       r"ARAŞTIRMA, GELİŞTİRME VE TASARIM FAALİYET"),
+    ("gumruk-ihracat", r"DAHİLDE İŞLEME|HARİÇTE İŞLEME|GERİ İTHAL EDİLEN|İHRACAT SAYILAN|BEDELSİZ İHRACAT|GÜMRÜK ALACAKLARININ YENİDEN YAPILANDIR|"
+                       r"YENİDEN YAPILANDIRILACAK GÜMRÜK|GÜMRÜK UZLAŞMA|GÜMRÜK MUAFİYETİ|GÜMRÜK İŞLEMLERİNİN KOLAYLAŞTIRILMASI|DIŞ TİCARET SERMAYE ŞİRKETİ|"
+                       r"SEKTÖREL DIŞ TİCARET"),
+    ("tahsilat-hazine", r"6183 SAYILI AMME|AMME ALACAKLARININ TAHSİL|HAZİNE ALACAKLARININ|KAMU ZARARLARININ TAHSİL|BELEDİYE TAHSİLAT|EMLAK VERGİSİ DEĞERİ"),
+]
+ILGILI_DIS = re.compile(r"SERMAYE PİYASASINDA|\(III-|\(II-|ENERJİ PİYASASINDA|FİNANSAL KİRALAMA|FAKTORİNG|TASARRUF FİNANSMAN|SPOR |"
+                        r"ÜNİVERSİTE|DİSİPLİN|GÖREVDE YÜKSELME|PERSONEL|TEŞKİLAT|SAYIŞTAY|ONAYLANMIŞ KURULUŞ")
+ILGILI_TURLER = {"Teblig": "tebligler", "KurumVeKurulusYonetmeligi": "yonetmelikler",
+                 "CumhurbaskanligiVeBakanlarKuruluYonetmelik": "yonetmelikler"}
+ILGILI_ETIKET = {"Teblig": "Tebliğ", "KurumVeKurulusYonetmeligi": "Kurum yönetmeliği",
+                 "CumhurbaskanligiVeBakanlarKuruluYonetmelik": "CB / BK yönetmeliği"}
+
+
+def ilgili_ek():
+    try:
+        return json.loads((KOK / "araclar" / "mevzuat" / "ilgili_ek.json").read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return {}
+
+
+def ilgili_grup(ad, no=None, ek=None):
+    if ek and str(no) in ek:
+        return ek[str(no)]["grup"]
+    u = re.sub(r"\s+", " ", ad.upper())
+    if ILGILI_DIS.search(u):
+        return None
+    for g, r in ILGILI_GRUP:
+        if re.search(r, u):
+            return g
+    return None
 
 
 MADDE_DOSYA = re.compile(r"^(madde-|ek-madde-|gecici-madde-|00-baslik\.txt$|zz-islenemeyen)")
@@ -445,6 +493,11 @@ def paralel(fonk, isler, n=6):
 def calistir(kip, kuru, sinir):
     rapor = {"tarih": BUGUN_TR, "kip": kip, "kuru": kuru, "degisen": [], "yeni": [], "hata": [], "listede_yok": [],
              "metinsiz": []}
+    if kip == "ilgili":  # yalnızca meslekle ilgili diğer mevzuat bölümü
+        ilgili_tara(rapor, {}, kuru, sinir)
+        if not kuru:
+            gunluk(rapor)
+        return rapor
     htmls, pdfler = envanter()
     print(f"envanter: {len(htmls)} metin dosyası, {len(pdfler)} PDF kaynaklı kanun", file=sys.stderr, flush=True)
 
@@ -542,6 +595,9 @@ def calistir(kip, kuru, sinir):
             var_html.add((int(k["mevzuatTur"]), str(k["mevzuatNo"]), str(k["mevzuatTertip"])))
         rapor["hata"] += [{"yol": f"yeni:{etiket}:{k['mevzuatNo']}", "hata": e} for k, e in hata]
 
+    # 2c) meslekle ilgili diğer tebliğ ve yönetmelikler (Ticaret, KGK, 3568, teşvik, gümrük, tahsilat)
+    ilgili_tara(rapor, listeler, kuru, sinir)
+
     # 3) haftalık: CB kararlarının değişiklik kontrolü (PDF metni)
     if kip == "haftalik" and "cbkarar" in listeler:
         env = pdf_kayit_envanteri("kararlar")
@@ -576,6 +632,54 @@ def calistir(kip, kuru, sinir):
     return rapor
 
 
+def ilgili_tara(rapor, listeler, kuru, sinir):
+    ek = ilgili_ek()
+    var_html = {(k["tur"], str(k["no"]), str(k["tertip"])) for k in envanter()[0]}
+    for tur_ad, klasor in ILGILI_TURLER.items():
+        try:
+            lst = listeler.get("teblig") if tur_ad == "Teblig" and "teblig" in listeler else liste(tur_ad)
+        except Exception as e:
+            rapor["hata"].append({"yol": f"liste:{tur_ad}", "hata": str(e)[:300]})
+            continue
+        if tur_ad == "Teblig":  # genel tebliğler ve SGK başka bölümlerde
+            lst = [k for k in lst if "GENEL TEBLİĞ" not in k["mevAdi"].upper()]
+        lst = [k for k in lst if not sgk_mi(k["mevAdi"])]
+        sec = [(k, ilgili_grup(k["mevAdi"], k["mevzuatNo"], ek)) for k in lst]
+        sec = [(k, g) for k, g in sec if g]
+        yeniler = [(k, g) for k, g in sec if (int(k["mevzuatTur"]), str(k["mevzuatNo"]), str(k["mevzuatTertip"])) not in var_html]
+        if sinir:
+            yeniler = yeniler[:sinir]
+        print(f"İlgili {tur_ad}: seçilen {len(sec)}, yeni {len(yeniler)}", file=sys.stderr, flush=True)
+        etiket = ILGILI_ETIKET[tur_ad]
+        if kuru:
+            rapor["yeni"] += [{"tur": etiket, "no": k["mevzuatNo"], "ad": re.sub(r"\s+", " ", k["mevAdi"]).strip(),
+                               "rg": k.get("resmiGazeteTarihi"), "yol": f"(kuru çalıştırma: {g})"} for k, g in yeniler]
+            continue
+
+        def ekle_ilgili(kg, klasor=klasor, etiket=etiket):
+            k, g = kg
+            hedef = KOK / klasor / "ilgili" / g / f"{slug(str(k['mevzuatNo']), 20)}-{slug(k['mevAdi'].strip(), 70)}.txt"
+            try:
+                return yeni_html(k, hedef, etiket), False
+            except Exception:  # HTML metni olmayan eski kayıtlar: PDF'ten metin
+                url = f"{SITE}/MevzuatMetin/{k['mevzuatTur']}.{k['mevzuatTertip']}.{k['mevzuatNo']}.pdf"
+                veri = getir(url, ikili=True)
+                metin = pdf_metin(veri)
+                not_ = "" if len(norm(metin)) >= 100 else "METİN ÇIKARILAMADI (PDF taranmış görüntü olabilir; kaynak PDF'e bakınız)\n"
+                hedef.parent.mkdir(parents=True, exist_ok=True)
+                hedef.write_text(baslik_satirlari(k, etiket, kaynak_url(k["mevzuatTur"], k["mevzuatNo"], k["mevzuatTertip"]))
+                                 + f"PDF: {url}\nPDF SHA-256: {hashlib.sha256(veri).hexdigest()}\n\n" + not_ + metin, encoding="utf-8")
+                return hedef.relative_to(KOK).as_posix(), bool(not_)
+        ok, hata = paralel(ekle_ilgili, yeniler)
+        for (k, g), (yol, metinsiz) in ok:
+            rapor["yeni"].append({"tur": etiket, "no": k["mevzuatNo"], "ad": re.sub(r"\s+", " ", k["mevAdi"]).strip(),
+                                  "rg": k.get("resmiGazeteTarihi"), "yol": yol})
+            if metinsiz:
+                rapor["metinsiz"].append(yol)
+            var_html.add((int(k["mevzuatTur"]), str(k["mevzuatNo"]), str(k["mevzuatTertip"])))
+        rapor["hata"] += [{"yol": f"yeni:{etiket}:{kg[0]['mevzuatNo']}", "hata": e} for kg, e in hata]
+
+
 def gunluk(rapor):
     if not (rapor["degisen"] or rapor["yeni"]):  # yalnızca "listede_yok" varsa her gün tekrar yazılmaz
         return
@@ -602,7 +706,7 @@ def gunluk(rapor):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("kip", choices=["guncelle", "haftalik"])
+    ap.add_argument("kip", choices=["guncelle", "haftalik", "ilgili"])
     ap.add_argument("--kuru", action="store_true", help="hiçbir dosyaya yazma, yalnızca raporla")
     ap.add_argument("--sinir", type=int, default=0, help="tür başına en çok N yeni kayıt (deneme için)")
     a = ap.parse_args()

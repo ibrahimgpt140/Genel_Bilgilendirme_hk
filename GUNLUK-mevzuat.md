@@ -2,6 +2,10 @@
 
 `araclar/mevzuat/mevzuat_tara.py` her çalıştığında değişen ve yeni eklenen kayıtları buraya yazar (en yeni üstte).
 
+## 01.12.2026 (ilgili, 2. parti)
+
+**Yeni (2.083)** — öncelik listesi dışında kalan ilgili tebliğ ve yönetmelikler (`tebligler/ilgili/`, `yonetmelikler/ilgili/`): ithalat ve ticaret politikası önlemleri 1.466, teşvik/destek/kambiyo 169, şirketler 127, hazine/tahsilat 90, gümrük-ihracat 71, ücret tarifeleri 57, muhasebe-defter-belge 48, vergi-harç 38, sermaye piyasası 13, MASAK 4. Alınamayan: 1 (MevzuatNo 14638, kaynak dosya PDF değil). Eki açılmayan: 4 (dosyada belirtildi).
+
 ## 01.12.2026 (ilgili)
 
 **Yeni (172)**

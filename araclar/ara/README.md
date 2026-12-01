@@ -14,6 +14,6 @@
 
 Türkçe karakter ve büyük/küçük harf duyarsızdır (İ/ı/I/i, ş/s, ğ/g, ç/c, ö/o, ü/u).
 
-**Sınırlar.** Atıf çıkarma kural tabanlıdır: "Kanunun 29 uncu maddesi" gibi kanun adı geçmeyen ifadeler en yakın önceki kanuna bağlanır ve tırnak içi alıntılarda yanlış eşleşebilir. Atıf listesi araştırma başlangıcıdır; dayanak gösterilmeden önce kaynak metin okunur (bkz. `CLAUDE.md` 3. ve 7. bölüm). `.pdf`, `.doc`, `.xls` dosyaları dizine girmez.
+**Sınırlar.** Atıf çıkarma kural tabanlıdır: "Kanunun 29 uncu maddesi" gibi kanun adı geçmeyen ifadeler en yakın önceki kanuna bağlanır ve tırnak içi alıntılarda yanlış eşleşebilir. Atıf listesi araştırma başlangıcıdır; dayanak gösterilmeden önce kaynak metin okunur (bkz. `CLAUDE.md` 3. ve 7. bölüm). `.pdf`, `.doc`, `.xls` dosyaları doğrudan dizine girmez; Word, Excel ve PowerPoint dosyaları `araclar/donustur/office_md.py` ile yanlarına `<dosya>.md` olarak çevrildiği, taranmış PDF metinleri de `araclar/ocr/ocr_cevir.py` ile metne döküldüğü için aranabilir.
 
 `.dizin/` klasörü `.gitignore`'dadır; dizin her makinede yerelde kurulur.

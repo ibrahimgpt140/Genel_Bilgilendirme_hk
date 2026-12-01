@@ -13,7 +13,7 @@ Bunlar fihristte başlık ve bağlantıyla yer alır.
 
 Kullanım:
   python3 araclar/rg/rg_cek.py --bas 2022-01-01 --bit 2026-12-01 [--is 4] [--yeniden]
-  python3 araclar/rg/rg_cek.py --son 7        # son 7 gün (günlük görev)
+  python3 araclar/rg/rg_cek.py --son 3 --eksik 7 --ocr 20   # günlük görev: son 3 gün, 7 gün içindeki boşluklar, yeni taranmış metinlere OCR
 Sonuç özeti son satırda JSON olarak yazılır.
 """
 import argparse, concurrent.futures as cf, csv, datetime as dt, html, io, json, os, re, subprocess, sys, tempfile, time
@@ -57,7 +57,8 @@ def coz(b):
 
 
 def duz(s):
-    s = re.sub(r"(?is)<(script|style).*?</\1>", " ", s)
+    s = re.sub(r"(?is)<(script|style|xml)\b.*?</\1>", " ", s)
+    s = re.sub(r"(?is)<!--.*?-->", " ", s)  # Word'den üretilmiş sayfalardaki koşullu yorumlar ve biçim artıkları
     s = re.sub(r"(?i)<br\s*/?>|</p>|</tr>|</div>|</h\d>", "\n", s)
     s = re.sub(r"<[^>]+>", " ", s)
     s = html.unescape(s).replace("\xa0", " ")
@@ -138,6 +139,8 @@ def madde_metni(url):
     kod, b = getir(url)
     if kod == 404:
         return "KAYNAKTA BULUNAMADI (404)"
+    if re.search(r"\.(jpe?g|png|tiff?|gif|bmp)$", url, re.I) or b[:3] in (b"\xff\xd8\xff", b"\x89PN"):
+        return "METİN ÇIKARILAMADI — OCR BEKLİYOR (görsel dosya; kaynak bağlantıya bakınız)"
     if url.lower().endswith(".pdf") or b[:5] == b"%PDF-":
         t = pdf_metni(b)
         sayfa = max(1, t.count("\f") + 1)
@@ -234,6 +237,8 @@ def main():
     ap.add_argument("--bas"); ap.add_argument("--bit"); ap.add_argument("--son", type=int)
     ap.add_argument("--is", type=int, default=4); ap.add_argument("--gun-is", type=int, default=3)
     ap.add_argument("--yeniden", action="store_true")
+    ap.add_argument("--eksik", type=int, help="son N gün içinde depoda olmayan günleri de tamamla (ör. --son 3 --eksik 7)")
+    ap.add_argument("--ocr", type=float, default=0, help="yeni yazılan günlerdeki taranmış metinleri OCR'la (dakika bütçesi)")
     a = ap.parse_args()
     bugun = dt.date.today()
     if a.son:
@@ -241,6 +246,11 @@ def main():
     else:
         bas = dt.date.fromisoformat(a.bas); bit = dt.date.fromisoformat(a.bit) if a.bit else bugun
     gunler = [bas + dt.timedelta(days=i) for i in range((bit - bas).days + 1)]
+    if a.eksik and a.son and a.eksik > a.son:  # 3 günün dışında kalan günlerden yalnızca depoda olmayanlar
+        for i in range(a.son, a.eksik):
+            g = bugun - dt.timedelta(days=i)
+            if not os.path.exists(os.path.join(HEDEF, f"{g:%Y}", f"{g:%m}", f"{g:%Y%m%d}.md")):
+                gunler.append(g)
     gunler.sort(reverse=True)  # en yeniden eskiye
     sonuc, t0 = [], time.time()
     with cf.ThreadPoolExecutor(getattr(a, "gun_is")) as ex:
@@ -256,6 +266,17 @@ def main():
             "yayin_yok": sum(1 for x in sonuc if x["durum"] == "yayın yok"), "var": sum(1 for x in sonuc if x["durum"] == "var"),
             "hata": [x for x in sonuc if x["durum"] == "hata"], "sorunlu_metin": sum(x.get("sorunlu", 0) for x in sonuc),
             "madde": sum(x.get("madde", 0) for x in sonuc), "metin": sum(x.get("metin", 0) for x in sonuc), "sure_sn": int(time.time() - t0)}
+    if a.ocr and ozet["yazildi"]:
+        sys.path.insert(0, os.path.join(KOK, "araclar", "ocr"))
+        import ocr_cevir
+        bitis, cev, hat = time.time() + a.ocr * 60, 0, 0
+        for x in sonuc:
+            if x["durum"] != "yazıldı" or time.time() > bitis:
+                continue
+            g = dt.date.fromisoformat(x["gun"])
+            r = f"resmi-gazete/{g:%Y}/{g:%m}/{g:%Y%m%d}.md"
+            c, h = ocr_cevir.dosya_isle(r, "bolum", 80, bitis); cev += c; hat += h
+        ozet["ocr_cevrilen"], ozet["ocr_hata"] = cev, hat
     print(json.dumps(ozet, ensure_ascii=False))
 
 

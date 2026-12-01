@@ -1,0 +1,31 @@
+{
+  "tarih": "ÖRNEK RAPOR — 27.11.2026",
+  "taranan": "Resmî Gazete 27.11.2026 / 33443 (örnek; biçimi göstermek için)",
+  "one_cikanlar": [
+    {"baslik": "Tecil faizi yıllık %39'dan %29'a indirildi",
+     "ozet": "6183 sayılı Kanunun 48 inci maddesine göre tecil edilen amme alacaklarına uygulanan tecil faizi oranı yıllık %29 olarak belirlendi. Tebliğin yayımından önceki başvurularda, yayım tarihine kadar eski oran, yayım tarihinden itibaren %29 uygulanır.",
+     "etkilenen": ["Mükellef/Müşteri", "İşveren"],
+     "yururluk": "27.11.2026 (yayımı tarihinde)",
+     "yapilacak": "Yeni tecil başvurularında taksit hesabı %29 ile yapılmalı; devam eden tecillerde kalan taksitler Seri:A Sıra No:1 Tahsilat Genel Tebliği (A/11) açıklamalarına göre yeniden hesaplanmalı.",
+     "dayanak": "Tahsilat Genel Tebliği (Seri:C Sıra No:10), RG 27.11.2026/33443",
+     "baglanti": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-22.htm"},
+    {"baslik": "Gecikme zammı oranı aylık %3,2 olarak belirlendi",
+     "ozet": "6183 sayılı Kanunun 51 inci maddesindeki gecikme zammı oranı, her ay için ayrı ayrı uygulanmak üzere %3,2 olarak belirlendi. Bu oran VUK 371 uyarınca pişmanlık zammında da uygulanır.",
+     "etkilenen": ["Mükellef/Müşteri", "İşveren"],
+     "yapilacak": "Vadesinde ödenmeyen amme alacaklarında ve pişmanlık zammı hesaplarında yeni oran kullanılmalı.",
+     "dayanak": "Cumhurbaşkanı Kararı (Karar Sayısı: 12028), RG 27.11.2026/33443",
+     "baglanti": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-15.pdf"},
+    {"baslik": "Asya Altyapı Yatırım Bankası kredilerinde KKDF kesintisi %0",
+     "ozet": "Bankalar ve finansman şirketleri dışındaki Türkiye'de yerleşik kişilerin Asya Altyapı Yatırım Bankasından sağladıkları kredilerde KKDF kesintisi oranı %0 (sıfır) olarak tespit edildi.",
+     "etkilenen": ["İşveren"],
+     "yururluk": "27.11.2026 (yayımı tarihinde)",
+     "dayanak": "Cumhurbaşkanı Kararı (Karar Sayısı: 12027), RG 27.11.2026/33443",
+     "baglanti": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-14.pdf"}
+  ],
+  "diger": [
+    {"baslik": "Güvence Hesabı Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik", "dayanak": "RG 27.11.2026/33443", "baglanti": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-3.htm"},
+    {"baslik": "Bina Yangın Yönetmeliği (Karar Sayısı: 12041)", "dayanak": "RG 27.11.2026/33443", "baglanti": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-21.pdf"}
+  ],
+  "depo": ["Örnek satır: Resmî Gazete arşivine 1 gün eklendi; 21 taranmış metin OCR ile çevrildi."],
+  "notlar": ["Örnek rapordur: biçimi göstermek için 27.11.2026 sayısındaki maddelerle hazırlanmıştır.", "OCR ile okunan metinlerde oranlar kaynak PDF'ten teyit edilmiştir (OCR çıktısında %3,2 → \"03,2\", %0 → \"900\" olarak okunmuştu)."]
+}

@@ -1,4 +1,4 @@
-# Bu depoyu kullanan yapay zekâ asistanları için çalışma talimatı
+# Bu depoyu kullanan Claude için çalışma talimatı
 
 > Depo sahibinin talimatıdır. Bu depoyla çalışan her Claude oturumu bu dosyayı ilk iş olarak okur ve oturum boyunca uygular. Kullanıcı bu kuralların belleğe kaydedilmesini isterse kaydedilir.
 
@@ -51,6 +51,9 @@ python3 araclar/ara/ara.py kur              # oturumda bir kez (~2-3 dk); dizin 
 python3 araclar/ara/ara.py ara "kdv iadesi teminat" --yol gib/ozelgeler
 python3 araclar/ara/ara.py atif "KDVK 29"   # bu maddeye atıf yapan tebliğ, özelge ve kararlar
 python3 araclar/ara/ara.py madde "VUK 359"  # depodaki madde metni
+python3 araclar/ara/ara.py ara "tecil faizi" --yol resmi-gazete   # Resmî Gazete arşivi (2022-)
 ```
+
+Resmî Gazete 01.01.2022'den itibaren günlük olarak `resmi-gazete/YYYY/AA/YYYYAAGG.md` dosyalarındadır (fihrist + metin). Taranmış PDF'ler `araclar/ocr/ocr_cevir.py` ile OCR'lanır; "OCR İLE ÇEVRİLDİ" notlu metinlerde rakam ve tarihler kaynak PDF'ten teyit edilmeden dayanak gösterilmez.
 
 Arama sonucu yalnızca nereye bakılacağını gösterir. Dayanak olarak kullanılmadan önce ilgili dosya açılıp okunur ve 3. bölümdeki çift doğrulama yapılır. Atıf haritası kural tabanlıdır (düzenli ifade); yanlış eşleşme olabileceği için atıf, kaynak metinde görülmeden dayanak gösterilmez.

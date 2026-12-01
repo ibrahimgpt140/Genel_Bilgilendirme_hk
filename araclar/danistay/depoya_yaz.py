@@ -1,6 +1,7 @@
-# Kullanım: python3 depoya_yaz.py REPO ALINMA_TARIHI dizin1.jsonl [dizin2.jsonl ...] -- metin_klasoru1 [...]
+# Kullanım: python3 depoya_yaz.py [--tum] REPO ALINMA_TARIHI dizin1.jsonl [dizin2.jsonl ...] -- metin_klasoru1 [...]
+# --tum: 3./7./9. Dairede konu dışı kararlar da yazılır (varsayılan: yalnızca konu kelimesi geçenler).
 import sys, os, json, csv, re, html, glob
-args=sys.argv[1:]; REPO, ALINMA = args[0], args[1]; rest=args[2:]
+args=sys.argv[1:]; TUM='--tum' in args; args=[a for a in args if a!='--tum']; REPO, ALINMA = args[0], args[1]; rest=args[2:]
 sep=rest.index('--'); dizinler=rest[:sep]; metinler=rest[sep+1:]
 OUT=os.path.join(REPO,'kararlar','danistay')
 def slug(d):
@@ -44,7 +45,7 @@ for id_,x in kayit.items():
     if os.path.exists(yol): continue   # önceki aktarımın özetli dosyası korunur
     t=metne(open(htmls[id_],encoding='utf-8').read())
     x['konular']|=konu_tespit(t)
-    if x['daire'] not in TUM_METIN and not x['konular']: continue   # konu dışı karar: yalnızca dizinde
+    if not TUM and x['daire'] not in TUM_METIN and not x['konular']: continue   # konu dışı karar: yalnızca dizinde
     tn=re.sub(r'\s+','',t)
     ok=(x['esas'].replace(' ','') in tn and x['karar'].replace(' ','') in tn)
     if not ok: dogrulanmayan.append(id_)
@@ -87,5 +88,5 @@ for (s,y),xs in gr.items():
         w=csv.writer(f); w.writerow(['daire','esas_no','karar_no','karar_tarihi','belge_no','konular','tam_metin','kaynak','alinma_tarihi'])
         for x in xs:
             p=os.path.join(s,y,ad(x)+'.md')
-            w.writerow([x['daire'],x['esas'],x['karar'],x['tarih'],x['id'],'; '.join(sorted(x['konular'])),p if os.path.exists(os.path.join(OUT,p)) else '',f"https://karararama.danistay.gov.tr/karar/{x['id']}",ALINMA])
+            w.writerow([x['daire'],x['esas'],x['karar'],x['tarih'],x['id'],'; '.join(sorted(x['konular'])),p if os.path.exists(os.path.join(OUT,p)) else '',f"https://karararama.danistay.gov.tr/karar/{x['id']}",x.get('alinma') or ALINMA])
 print('yazılan',yazilan,'doğrulanmayan',len(dogrulanmayan),dogrulanmayan[:10]); print({f'{s}-{y}':len(v) for (s,y),v in sorted(gr.items())})

@@ -2,6 +2,27 @@
 
 `araclar/mevzuat/mevzuat_tara.py` her çalıştığında değişen ve yeni eklenen kayıtları buraya yazar (en yeni üstte).
 
+## 01.12.2026 (guncelle)
+
+**Değişen (5)**
+
+- `kanunlar/tum/3201-emniyet-teskilat-kanunu` (Kanun, +237 karakter, bölündü)
+- `kanunlar/tum/5403-toprak-koruma-ve-arazi-kullanimi-kanunu` (Kanun, +207 karakter, bölündü)
+- `kanunlar/tum/6802-gider-vergileri-kanunu` (Kanun, +128 karakter, bölündü)
+- `kanunlar/otv-4760` (Kanun, +2 karakter, bölündü)
+- `cumhurbaskanligi/kararnameler/2-genel-kadro-ve-usulu-hakkinda-cumhurbaskanligi-kararnamesi-kararname-n.txt` (Metin, +415 karakter)
+
+**Yeni (1)**
+
+- Cumhurbaşkanı Kararı 2026414 — BAZI KAMU İKTİSADİ TEŞEBBÜSLERİNE AİT KADRO VE POZİSYONLARIN İPTALİ VE İHDASI HAKKINDA KARAR (KARAR: 2026/414) (RG 28.11.2026) → `cumhurbaskanligi/kararlar/2026/2026414-bazi-kamu-iktisadi-tesebbuslerine-ait-kadro-ve-pozisyonlarin-iptali-ve.txt`
+
+**mevzuat.gov.tr listesinde artık görünmeyenler (4, silinmedi; mülga olabilir)**
+
+- `tebligler/genel-tebligler/vergi-usul-kanunu/22653-vergi-usul-kanunu-genel-tebligi-sira-no-334.txt`
+- `tebligler/genel-tebligler/vergi-usul-kanunu/39523-vergi-usul-kanunu-genel-tebligi-sira-no-537.txt`
+- `tebligler/genel-tebligler/vergi-usul-kanunu/19032-vergi-usul-kanunu-genel-tebligi-sira-no-430.txt`
+- `tebligler/genel-tebligler/diger/11724-transfer-fiyatlandirmasi-yoluyla-ortulu-kazanc-dagitimi-hakkinda-genel.txt`
+
 ## 30.11.2026 (guncelle)
 
 **Değişen (5)**

@@ -7,13 +7,14 @@ kullanmadan önce resmî metinle teyit ediniz.
 | Klasör | İçerik | Dosya |
 |---|---|---|
 | `kararnameler/` | Cumhurbaşkanlığı Kararnameleri, işlenmiş güncel metin (her gün değişiklik kontrolü) | 33 |
-| `kararlar/<yıl>/` | Cumhurbaşkanı Kararları, PDF'ten çıkarılan metin (yeni kararlar her gün, değişiklik kontrolü haftalık) | 4407 |
+| `kararlar/<yıl>/` | Cumhurbaşkanı Kararları, PDF'ten çıkarılan metin (yeni kararlar her gün, değişiklik kontrolü haftalık) | 4408 |
 | `genelgeler/<yıl>/` | Cumhurbaşkanlığı Genelgeleri, PDF'ten çıkarılan metin | 159 |
 
 ## Cumhurbaşkanı Kararları dizini (en yeni önce)
 
 | RG tarihi | Sayı | Karar | Dosya |
 |---|---|---|---|
+| 28.11.2026 | 2026414 | BAZI KAMU İKTİSADİ TEŞEBBÜSLERİNE AİT KADRO VE POZİSYONLARIN İPTALİ VE İHDASI HAKKINDA KARAR (KARAR: 2026/414) | `kararlar/2026/2026414-bazi-kamu-iktisadi-tesebbuslerine-ait-kadro-ve-pozisyonlarin-iptali-ve.txt` |
 | 28.11.2026 | 12069 | CNG İSTASYON YERİ YAPIMI AMACIYLA RİZE İLİNDE BULUNAN TAŞINMAZIN ENERJİ PİYASASI DÜZENLEME KURUMU TARAFINDAN ACELE KAMULAŞTIRILMASI HAKKINDA KARAR (KARAR SAYISI | `kararlar/2026/12069-cng-istasyon-yeri-yapimi-amaciyla-rize-ilinde-bulunan-tasinmazin-enerj.txt` |
 | 28.11.2026 | 12068 | KAMULAŞTIRMA BİLGİLERİ YER ALAN TAŞINMAZIN, İZMİR İLİ, ÖDEMİŞ İLÇESİ, SUÇIKTI MAHALLESİNDE MEYDANA GELEN AFET NEDENİYLE HAK SAHİBİ OLAN AFETZEDELERİN BARINMA İH | `kararlar/2026/12068-kamulastirma-bilgileri-yer-alan-tasinmazin-izmir-ili-odemis-ilcesi-suc.txt` |
 | 28.11.2026 | 12067 | 154 KV PARMAKÖREN MÜSTAKİL DGES TM-GEDİZ TM ENERJİ İLETİM HATTI PROJESİ KAPSAMINDA BAZI TAŞINMAZLARIN TÜRKİYE ELEKTRİK İLETİM ANONİM ŞİRKETİ GENEL MÜDÜRLÜĞÜ TAR | `kararlar/2026/12067-154-kv-parmakoren-mustakil-dges-tm-gediz-tm-enerji-iletim-hatti-projes.txt` |

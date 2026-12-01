@@ -7,8 +7,8 @@ sayi: "19208162-120[7370967993]-12430"
 kanun: "193 GELİR VERGİSİ KANUNU"
 kaynak: https://gib.gov.tr/mevzuat/kanun/433/ozelge/21394
 gib_guncelleme: 2025-03-24T19:28:40
-bes_yil: gecerli
-alindi: 2026-11-23
+bes_yil: ASILDI
+alindi: 2026-12-01
 ---
 
 # Toprak altı maden işletmelerinde çalışan personellerin maaş ödemelerinde, bordrolarında gelir vergisi, damga vergisi ve asgari geçim indirimi uygulaması hk.

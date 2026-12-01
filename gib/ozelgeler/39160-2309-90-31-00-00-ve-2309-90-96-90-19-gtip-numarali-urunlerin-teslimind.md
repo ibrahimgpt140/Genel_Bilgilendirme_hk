@@ -1,17 +1,17 @@
 ---
 tur: Özelge
 gib_id: 39160
-baslik: "2309.90.31.00.00 ve 2309.90.96.90.19 GTİP numaralı ürünlerin (Proteus, Leiber BS, Perforza ve Nucleo Plus) tesliminde KDV istisnası"
+baslik: "2309.90.31.00.00 ve 2309.90.96.90.19 GTİP numaralı ürünlerin tesliminde KDV istisnası"
 tarih: 2026-08-10
 sayi: "1052971"
 kanun: "3065 KATMA DEĞER VERGİSİ KANUNU"
 kaynak: https://gib.gov.tr/mevzuat/kanun/436/ozelge/39160
-gib_guncelleme: 2026-11-18T15:50:10
+gib_guncelleme: 2026-11-30T15:16:26
 bes_yil: gecerli
-alindi: 2026-11-23
+alindi: 2026-12-01
 ---
 
-# 2309.90.31.00.00 ve 2309.90.96.90.19 GTİP numaralı ürünlerin (Proteus, Leiber BS, Perforza ve Nucleo Plus) tesliminde KDV istisnası
+# 2309.90.31.00.00 ve 2309.90.96.90.19 GTİP numaralı ürünlerin tesliminde KDV istisnası
 
 **İlgili maddeler:** Madde 13 Araçlar, kıymetli maden ve petrol aramaları ile ulusal güvenlik harcamaları ve yatırımlarda istisna (4)
 

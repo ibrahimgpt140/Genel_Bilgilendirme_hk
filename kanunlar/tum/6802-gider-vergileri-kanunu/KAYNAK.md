@@ -6,9 +6,9 @@
 | Kaynak | https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6802&MevzuatTur=1&MevzuatTertip=3 |
 | Resmî Gazete | 23.07.1956 / 9362 |
 | Kabul | 13.07.1956 |
-| Alınma | 18.11.2026 (mevzuat.gov.tr güncel metni) |
+| Alınma | 01.12.2026 (mevzuat.gov.tr güncel metni) |
 | PDF | `kaynak-dosyalar/kanun-pdf/1.3.6802.pdf` |
-| SHA-256 | `898739f9696ccb217643b7e12fd5eea81ce28e002f23a1a0e7ee58613bfce100` |
+| SHA-256 | `257e62716c122bf53e3ce14c04e40c11cc096d4dfae1432f6e4f0534cd283807` |
 | Madde bölme | bölündü |
 
 Bölme betiği çıktısı:

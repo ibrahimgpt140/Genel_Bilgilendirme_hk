@@ -1,5 +1,15 @@
 # GİB mevzuat değişiklik günlüğü
 
+## 2026-12-01 taraması (3 yeni/güncellenen)
+
+- **Özelge** 2026-08-10 — [2309.90.31.00.00 ve 2309.90.96.90.19 GTİP numaralı ürünlerin tesliminde KDV istisnası](ozelgeler/39160-2309-90-31-00-00-ve-2309-90-96-90-19-gtip-numarali-urunlerin-teslimind.md)
+- **Özelge** 2026-07-29 — [2309.90.51.00.00 GTİP numaralı ürünlerin tesliminde KDV istisnası](ozelgeler/39159-2309-90-51-00-00-gtip-numarali-urunlerin-tesliminde-kdv-istisnasi.md)
+- **Özelge** 2021-11-30 — [Toprak altı maden işletmelerinde çalışan personellerin maaş ödemelerinde, bordrolarında gelir vergisi, damga vergisi ve asgari geçim indirimi uygulaması hk.](ozelgeler/21394-toprak-alti-maden-isletmelerinde-calisan-personellerin-maas-odemelerin.md)
+
+**5 yılı dolan belgeler (1):**
+
+- ⚠ Özelge 2021-11-30 — 21394-toprak-alti-maden-isletmelerinde-calisan-personellerin-maas-odemelerin.md
+
 ## 2026-11-30 taraması (2 yeni/güncellenen)
 
 - **Cumhurbaşkanı Kararı** 2026-11-28 — [6802 Sayılı Gider Vergileri Kanununun 34 üncü Maddesinin Beşinci Fıkrasında Belirtilen Vergi Oranının Yeniden Belirlenmesi Hakkındaki 30/4/2026 Tarihli ve 11263 Sayılı Cumhurbaşkanı Kararının Eki Kararda Değişiklik Yapılması Hakkında Karar (Karar Sayısı: 12059)](cbk/471-6802-sayili-gider-vergileri-kanununun-34-uncu-maddesinin-besinci-fikra.md)

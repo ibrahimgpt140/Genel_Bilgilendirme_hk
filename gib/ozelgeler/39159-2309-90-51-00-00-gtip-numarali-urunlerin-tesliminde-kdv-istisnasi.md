@@ -1,17 +1,17 @@
 ---
 tur: Özelge
 gib_id: 39159
-baslik: "2309.90.51.00.00 GTİP numaralı \"yem katkı diakur plus powde/100g24/tr\" ve “ yem katkı diakur plus powde/3kg 1/tr” ticari isimli ürünlerin tesliminde KDV istisnası"
+baslik: "2309.90.51.00.00 GTİP numaralı ürünlerin tesliminde KDV istisnası"
 tarih: 2026-07-29
 sayi: "991070"
 kanun: "3065 KATMA DEĞER VERGİSİ KANUNU"
 kaynak: https://gib.gov.tr/mevzuat/kanun/436/ozelge/39159
-gib_guncelleme: 2026-11-18T15:48:19
+gib_guncelleme: 2026-11-30T15:15:47
 bes_yil: gecerli
-alindi: 2026-11-23
+alindi: 2026-12-01
 ---
 
-# 2309.90.51.00.00 GTİP numaralı "yem katkı diakur plus powde/100g24/tr" ve “ yem katkı diakur plus powde/3kg 1/tr” ticari isimli ürünlerin tesliminde KDV istisnası
+# 2309.90.51.00.00 GTİP numaralı ürünlerin tesliminde KDV istisnası
 
 **İlgili maddeler:** Madde 13 Araçlar, kıymetli maden ve petrol aramaları ile ulusal güvenlik harcamaları ve yatırımlarda istisna (4)
 

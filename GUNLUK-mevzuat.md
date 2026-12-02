@@ -2,6 +2,22 @@
 
 `araclar/mevzuat/mevzuat_tara.py` her çalıştığında değişen ve yeni eklenen kayıtları buraya yazar (en yeni üstte).
 
+## 02.12.2026 (guncelle)
+
+**Değişen (4)**
+
+- `kanunlar/tum/2942-kamulastirma-kanunu` (Kanun, +210 karakter, bölündü)
+- `kanunlar/tum/5326-kabahatler-kanunu` (Kanun, -48 karakter, bölündü)
+- `kanunlar/tum/6361-finansal-kiralama-faktoring-finansman-ve-tasarruf-finansman` (Kanun, +229 karakter, bölündü)
+- `tebligler/ilgili/ithalat-ticaret-politikasi/10878-ithalatta-gozetim-uygulanmasina-iliskin-teblig-teblig-no-2006-21.txt` (Metin, -145 karakter)
+
+**mevzuat.gov.tr listesinde artık görünmeyenler (4, silinmedi; mülga olabilir)**
+
+- `tebligler/genel-tebligler/vergi-usul-kanunu/22653-vergi-usul-kanunu-genel-tebligi-sira-no-334.txt`
+- `tebligler/genel-tebligler/vergi-usul-kanunu/39523-vergi-usul-kanunu-genel-tebligi-sira-no-537.txt`
+- `tebligler/genel-tebligler/vergi-usul-kanunu/19032-vergi-usul-kanunu-genel-tebligi-sira-no-430.txt`
+- `tebligler/genel-tebligler/diger/11724-transfer-fiyatlandirmasi-yoluyla-ortulu-kazanc-dagitimi-hakkinda-genel.txt`
+
 ## 01.12.2026 (ilgili, 2. parti)
 
 **Yeni (2.083)** — öncelik listesi dışında kalan ilgili tebliğ ve yönetmelikler (`tebligler/ilgili/`, `yonetmelikler/ilgili/`): ithalat ve ticaret politikası önlemleri 1.466, teşvik/destek/kambiyo 169, şirketler 127, hazine/tahsilat 90, gümrük-ihracat 71, ücret tarifeleri 57, muhasebe-defter-belge 48, vergi-harç 38, sermaye piyasası 13, MASAK 4. Alınamayan: 1 (MevzuatNo 14638, kaynak dosya PDF değil). Eki açılmayan: 4 (dosyada belirtildi).

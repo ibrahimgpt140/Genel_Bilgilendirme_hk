@@ -1,5 +1,9 @@
 # GİB mevzuat değişiklik günlüğü
 
+## 2026-12-03 taraması (1 yeni/güncellenen)
+
+- **Tebliğ** 2026-12-03 — [TAHSİLAT GENEL TEBLİĞİ  (SERİ:B SIRA NO:21)](tebligler/11923-tahsilat-genel-tebligi-seri-b-sira-no-21.md)
+
 ## 2026-12-01 taraması (3 yeni/güncellenen)
 
 - **Özelge** 2026-08-10 — [2309.90.31.00.00 ve 2309.90.96.90.19 GTİP numaralı ürünlerin tesliminde KDV istisnası](ozelgeler/39160-2309-90-31-00-00-ve-2309-90-96-90-19-gtip-numarali-urunlerin-teslimind.md)

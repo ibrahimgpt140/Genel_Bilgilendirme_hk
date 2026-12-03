@@ -1,7 +1,8 @@
-# Anayasa Mahkemesi — norm denetimi (vergi) — 595 karar
+# Anayasa Mahkemesi — norm denetimi (vergi) — 596 karar
 
 | Tarih | Karar | Sonuç | Konu / Başvurucu |
 |---|---|---|---|
+| 2026-09-08 | [E.2026/206 K.2026/186](2026/E2026-206_K2026-186.md) | İlk - Ret vd. | İTİRAZIN KONUSU: 13/6/2006 tarihli ve 5520 sayılı Kurumlar Vergisi Kanunu’na 28/7/2024 tarihli ve 7524 sayılı Kanun’un 36. maddesiyle eklene |
 | 2026-06-04 | [E.2026/32 K.2026/129](2026/E2026-32_K2026-129.md) | Esas - Ret | İTİRAZIN KONUSU: 4/1/1961 tarihli ve 213 sayılı Vergi Usul Kanunu’nun 22/7/1998 tarihli ve 4369 sayılı Kanun’un 13. maddesiyle değiştirilen  |
 | 2026-05-13 | [E.2025/246 K.2026/108](2026/E2025-246_K2026-108.md) | Esas - Ret | İTİRAZIN KONUSU: 2/7/1964 tarihli ve 492 sayılı Harçlar Kanunu’nun 30. maddesinin birinci fıkrasının birinci cümlesinde yer alan “Muhakeme s |
 | 2026-04-16 | [E.2025/260 K.2026/85](2026/E2025-260_K2026-85.md) | Esas - Ret | İTİRAZIN KONUSU: 29/7/1970 tarihli ve 1319 sayılı Emlak Vergisi Kanunu’nun 7/3/2002 tarihli ve 4751 sayılı Kanun’un 2. maddesiyle değiştiril |

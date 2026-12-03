@@ -2,6 +2,26 @@
 
 `araclar/mevzuat/mevzuat_tara.py` her çalıştığında değişen ve yeni eklenen kayıtları buraya yazar (en yeni üstte).
 
+## 03.12.2026 (KAYSİS — SGK, artımlı)
+
+**Yeni (15)**
+
+- Genel Yazı 146113907 — "4/1-(A) VE 4/1-(B) KAPSAMINDA GELİR/AYLIK ALANLARIN 2026/TEMMUZ ARTIŞLARI" HAKKINDA "04/08/2026" TARİHLİ VE "146113907" SAYILI GENEL YAZI → `sgk/kaysis/genel-yazilar/146113907-4-1-a-ve-4-1-b-kapsaminda-gelir-aylik-alanlarin-2026-temmuz-artislari.txt`
+- Genel Yazı 124110403 — "TAKİP UYGULAMASI TESCİL KONTROL İŞLEMLERİ" HAKKINDA "18/08/2025" TARİHLİ VE "124110403" SAYILI GENEL YAZI → `sgk/kaysis/genel-yazilar/124110403-takip-uygulamasi-tescil-kontrol-islemleri-hakkinda-18-08-2025-tarihli.txt`
+- Genel Yazı 111688330 — "EK İHYA İŞLEMLERİ" HAKKINDA "09/02/2025" TARİHLİ VE "111688330 → `sgk/kaysis/genel-yazilar/111688330-ek-ihya-islemleri-hakkinda-09-02-2025-tarihli-ve-111688330.txt`
+- Genel Yazı 100215901 — "5335 SAYILI KANUNUN 30 UNCU MADDESİNİN DÖRDÜNCÜ FIKRASINA TÜRKİYE KIZILAY DERNEĞİNİN EKLENMESİNE İLİŞKİN YAPILACAK İŞLEMLER" HAKKINDA "16/08/2024" TARİHLİ VE "100215901" SAYILI GENEL YAZI → `sgk/kaysis/genel-yazilar/100215901-5335-sayili-kanunun-30-uncu-maddesinin-dorduncu-fikrasina-turkiye-kizi.txt`
+- Genel Yazı 98404863 — "2024/TEMMUZ AYLIK ARTIŞLARI VE GELİR/AYLIK ALT SINIRLARI" HAKKINDA "17/07/2024" TARİHLİ VE "98404863" SAYILI GENEL YAZI → `sgk/kaysis/genel-yazilar/98404863-2024-temmuz-aylik-artislari-ve-gelir-aylik-alt-sinirlari-hakkinda-17-0.txt`
+- Genel Yazı 86755238 — "DEPREM BÖLGESİ TEDBİRLERİ " HAKKINDA "22/12/2023" TARİHLİ VE "86755238" SAYILI GENEL YAZI → `sgk/kaysis/genel-yazilar/86755238-deprem-bolgesi-tedbirleri-hakkinda-22-12-2023-tarihli-ve-86755238-sayi.txt`
+- Genel Yazı 44738770 — "RÜCU ALACAKLARININ TAKSİTLENDİRİLMESİ" HAKKINDA "27/04/2022" TARİHLİ VE "44738770" SAYILI GENEL YAZI → `sgk/kaysis/genel-yazilar/44738770-rucu-alacaklarinin-taksitlendirilmesi-hakkinda-27-04-2022-tarihli-ve-4.txt`
+- Genel Yazı 41565016 — "KONTROL MUAYENESİ TEBLİGATLARININ 7201 SAYILI KANUNA GÖRE YAPILMASI" HAKKINDA "09/03/2022" TARİHLİ VE "41565016" SAYILI GENEL YAZI → `sgk/kaysis/genel-yazilar/41565016-kontrol-muayenesi-tebligatlarinin-7201-sayili-kanuna-gore-yapilmasi-ha.txt`
+- Genel Yazı 37784658 — "EMEKLİ VEYA YAŞLILIK AYLIĞI ALANLARDAN YUNUS EMRE VAKFI, TÜRKİYE MAARİF VAKFI, TÜRKİYE KIZILAY DERNEĞİ, YEŞİLAY VAKFI VE YEŞİLAY CEMİYETİNDE ÇALIŞANLAR" HAKKINDA "30/12/2021" TARİHLİ VE "37784658" SAYILI GENEL YAZI → `sgk/kaysis/genel-yazilar/37784658-emekli-veya-yaslilik-ayligi-alanlardan-yunus-emre-vakfi-turkiye-maarif.txt`
+- Genel Yazı 33916821 — "2022 SAYILI KANUNA GÖRE FARK AYLIĞI ALAN HAK SAHİPLERİ" HAKKINDA "25/10/2021" TARİHLİ VE "33916821" SAYILI GENEL YAZI → `sgk/kaysis/genel-yazilar/33916821-2022-sayili-kanuna-gore-fark-ayligi-alan-hak-sahipleri-hakkinda-25-10.txt`
+- Genel Yazı 23045128 — "AYLIK/GELİR ÖDEME GÜNLERİ" HAKKINDA "30/03/2021" TARİHLİ VE "23045128" SAYILI GENEL YAZI → `sgk/kaysis/genel-yazilar/23045128-aylik-gelir-odeme-gunleri-hakkinda-30-03-2021-tarihli-ve-23045128-sayi.txt`
+- Genel Yazı 2339831 — "KONTROL MUAYENE İŞLEMLERİ" HAKKINDA "09/02/2020" TARİHLİ VE "2339831" SAYILI GENEL YAZI → `sgk/kaysis/genel-yazilar/2339831-kontrol-muayene-islemleri-hakkinda-09-02-2020-tarihli-ve-2339831-sayil-212772.txt`
+- Genel Yazı 17002236 — "VERGİ İNDİRİMİNDEN YARARLANMAYA ESAS SAĞLIK KURULU RAPORLARININ EMEKTAR 4A PROGRAMINDA GÖRÜNTÜLEMESİ" HAKKINDA "05/11/2019 TARİHLİ VE "17002236" → `sgk/kaysis/genel-yazilar/17002236-vergi-indiriminden-yararlanmaya-esas-saglik-kurulu-raporlarinin-emekta.txt`
+- Genel Yazı 638252 — "4/1-(A) VE 4/1-(B) KAPSAMINDA GELİR/AYLIK ALANLARIN 2019/OCAK ARTIŞLARI" HAKKINDA "11/01/2019" TARİHLİ VE "638252" SAYILI GENEL YAZI → `sgk/kaysis/genel-yazilar/638252-4-1-a-ve-4-1-b-kapsaminda-gelir-aylik-alanlarin-2019-ocak-artislari-ha.txt`
+- Genel Yazı 14213133 — "EMEKLİ AYLIKLARI" HAKKINDA "24/10/2018" TARİHLİ VE "14213133" SAYILI GENEL YAZI → `sgk/kaysis/genel-yazilar/14213133-emekli-ayliklari-hakkinda-24-10-2018-tarihli-ve-14213133-sayili-genel.txt`
+
 ## 03.12.2026 (guncelle)
 
 **Yeni (2)**

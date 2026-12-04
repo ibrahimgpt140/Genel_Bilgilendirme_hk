@@ -2,6 +2,12 @@
 
 `araclar/mevzuat/mevzuat_tara.py` her çalıştığında değişen ve yeni eklenen kayıtları buraya yazar (en yeni üstte).
 
+## 04.12.2026 (KAYSİS — SGK, artımlı)
+
+**Yeni (1)**
+
+- Kurum Genelgeleri 2026/24 — %18 TECİL FAİZ ORANIYLA UYGULANACAK TECİL İŞLEMLERİ HAKKINDA 03.12.2026 TARİHLİ VE 2026/24 SAYILI GENELGE → `sgk/kaysis/genelgeler/2026-24-18-tecil-faiz-oraniyla-uygulanacak-tecil-islemleri-hakkinda-03-12-2026.txt`
+
 ## 03.12.2026 (KAYSİS — SGK, artımlı)
 
 **Yeni (15)**

@@ -16,15 +16,15 @@ arka ucu bedesten.adalet.gov.tr) sisteminden alınır.
 | `vddk-bultenleri/` | **VDDK gündem karar bültenleri** (49 bülten, 2019–2026) ve bültenlerde bağlantısı verilen **644 Kurul kararının** tam metni (`vddk-bultenleri/kararlar/`; 2019–2020 kararları dahil). Kaynak: danistay.gov.tr → Yayınlar → Kararlar Bülteni |
 | `../../araclar/danistay/` | Tarama betikleri: `sayim.js` (daire × yıl sayımı), `dizin_tara.js` (künye dizini), `metin_cek.js` (tam metin), `depoya_yaz.py` (depoya yazma), `guncelle.py` (haftalık güncelleme), `ibk_bulten_cek.py` (İBK ve VDDK bültenleri) |
 
-## Kapsam (01.12.2026 itibarıyla)
+## Kapsam (07.12.2026 itibarıyla)
 
 | Daire | Dizindeki karar (2024 / 2025 / 2026) | Tam metin | Tam metin kuralı |
 |---|---|---|---|
-| Vergi Dava Daireleri Kurulu | 1.012 / 933 / 112 | 2.057 kayıt (2.042 tekil karar) | Tamamı |
+| Vergi Dava Daireleri Kurulu | 1.012 / 933 / 123 | 2.068 kayıt | Tamamı |
 | 3. Daire | 7.709 / 3.863 / 97 | 6.609 | Konu bazında + konu dışı aktarım sürüyor |
-| 7. Daire | 4.929 / 2.591 / 12 | 1.621 | Konu bazında + konu dışı aktarım sürüyor |
+| 7. Daire | 4.929 / 2.606 / 32 | 1.627 | Konu bazında + konu dışı aktarım sürüyor |
 | 9. Daire | 7.939 / 4.639 / 20 | 4.546 | Konu bazında + konu dışı aktarım sürüyor |
-| **Toplam** | **33.856** | **14.833 kayıt** | |
+| **Toplam** | **33.902** | **14.850 kayıt** | |
 
 **Konu dışı kararlar (01.12.2026'dan itibaren):** 3., 7. ve 9. Dairenin dizindeki konu dışı kararlarının tam metni de aşamalı olarak alınmaktadır (`depoya_yaz.py --tum`); bu dosyalarda `konular: []` olabilir. Kalan kararlar dizin CSV'lerinde `tam_metin` sütunu boş olanlardır.
 
@@ -112,6 +112,7 @@ Ardından kısa özet ve karar metni gelir.
 - **29.11.2026 – Günlük güncelleme.** VDDK 2026: 98 → 112; 7. Daire 2025: 2.546 → 2.576; 9. Daire 2025: 4.638 → 4.639 (dizine 45 künye). 17 kararın tam metni eklendi (VDDK 14, 7. Daire 2, 9. Daire 1); doğrulanmayan künye yok. 3. Daire değişmedi.
 - **01.12.2026 – Günlük güncelleme.** 7. Daire 2025: 2.576 → 2.591 (dizine 15 künye). Konu kelimesi geçen 1 kararın tam metni eklendi (7. Daire, KDV iadesi); doğrulanmayan künye yok. VDDK, 3. ve 9. Daire değişmedi.
 - **01.12.2026 – Konu dışı kararlar (1. parti) ve 9. Daire 2026 dizini.** 3., 7. ve 9. Dairenin konu dışı 1.507 kararının tam metni eklendi (esas ve karar numarası her kararda metinde doğrulandı); 9. Daire 2026 dizini (20 karar) oluşturuldu. Kalan ≈19.000 konu dışı karar, Karar Arama sayfası üzerinden yavaş tempoda aşamalı alınacaktır.
+- **07.12.2026 – Haftalık güncelleme.** VDDK 2026: 112 → 123; 7. Daire 2025: 2.591 → 2.606; 7. Daire 2026: 12 → 32 (dizine 46 künye). 17 kararın tam metni eklendi (VDDK 11, 7. Daire 6); doğrulanmayan künye yok. 3. Daire 2026'da Karar Arama 98 karar gösteriyor, dizinde 97 (1 künye alınamadı); 9. Daire değişmedi.
 
 ## İlk aktarımdaki özetli kararlar (44)
 

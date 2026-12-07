@@ -6,9 +6,9 @@
 | Kaynak | https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5651&MevzuatTur=1&MevzuatTertip=5 |
 | Resmî Gazete | 23.05.2007 / 26530 |
 | Kabul | 04.05.2007 |
-| Alınma | 18.11.2026 (mevzuat.gov.tr güncel metni) |
+| Alınma | 07.12.2026 (mevzuat.gov.tr güncel metni) |
 | PDF | `kaynak-dosyalar/kanun-pdf/1.5.5651.pdf` |
-| SHA-256 | `033899dd12aa78563fa910e756b0b3be2d87ab70e14d986985f0d13875ea9947` |
+| SHA-256 | `cab36d3316832d37e2728c8c4e583c728a0358d78025eff008643cf58fbf3280` |
 | Madde bölme | bölündü |
 
 Bölme betiği çıktısı:

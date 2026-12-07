@@ -1,9 +1,10 @@
-# GİB İç Genelge dizini (325 kayıt)
+# GİB İç Genelge dizini (326 kayıt)
 
 Kaynak: gib.gov.tr mevzuat. En yeni üstte.
 
 | Tarih | Sayı | Kanun | Başlık |
 |---|---|---|---|
+| 2026-12-04 | E-92723040-110[6802-148]-147066 | 6183 AMME ALACAKLARININ TAHSİL USULÜ HAKKINDA KANUN | [TAHSİLAT İÇ GENELGESİ  SERİ NO: 2026/3](755-tahsilat-ic-genelgesi-seri-no-2026-3.md) |
 | 2026-08-04 | 92723040-110[6802-145] | 6183 AMME ALACAKLARININ TAHSİL USULÜ HAKKINDA KANUN | [TAHSİLAT İÇ GENELGESİ  SERİ NO: 2026/2](722-tahsilat-ic-genelgesi-seri-no-2026-2.md) |
 | 2026-06-18 | 92723040-010.06[6802-143] – 64063  | 6183 AMME ALACAKLARININ TAHSİL USULÜ HAKKINDA KANUN | [TAHSİLAT İÇ GENELGESİ  SERİ NO: 2026/1](721-tahsilat-ic-genelgesi-seri-no-2026-1.md) |
 | 2025-05-16 | E-73305916-105[344-1140]-43058 | 213 VERGİ USUL KANUNU | [VERGİ USUL KANUNU İÇ GENELGESİ  SIRA NO: 2025/1](717-vergi-usul-kanunu-ic-genelgesi-sira-no-2025-1.md) |

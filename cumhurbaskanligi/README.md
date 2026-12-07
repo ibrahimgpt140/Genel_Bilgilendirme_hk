@@ -7,13 +7,17 @@ kullanmadan önce resmî metinle teyit ediniz.
 | Klasör | İçerik | Dosya |
 |---|---|---|
 | `kararnameler/` | Cumhurbaşkanlığı Kararnameleri, işlenmiş güncel metin (her gün değişiklik kontrolü) | 33 |
-| `kararlar/<yıl>/` | Cumhurbaşkanı Kararları, PDF'ten çıkarılan metin (yeni kararlar her gün, değişiklik kontrolü haftalık) | 4408 |
+| `kararlar/<yıl>/` | Cumhurbaşkanı Kararları, PDF'ten çıkarılan metin (yeni kararlar her gün, değişiklik kontrolü haftalık) | 4412 |
 | `genelgeler/<yıl>/` | Cumhurbaşkanlığı Genelgeleri, PDF'ten çıkarılan metin | 160 |
 
 ## Cumhurbaşkanı Kararları dizini (en yeni önce)
 
 | RG tarihi | Sayı | Karar | Dosya |
 |---|---|---|---|
+| 05.12.2026 | 12091 | BAYBURT-GÜMÜŞHANE HAVALİMANI ÜSTYAPI TESİSLERİ VE MÜTEFERRİK İŞLER İNŞAATI İŞİ KAPSAMINDA, HAVALİMANI GİRİŞİNİN D052 BAYBURT-ERZİNCAN DEVLET YOLU ÜZERİNDEN SAĞL | `kararlar/2026/12091-bayburt-gumushane-havalimani-ustyapi-tesisleri-ve-muteferrik-isler-ins.txt` |
+| 05.12.2026 | 12090 | AKSARAY-ULUKIŞLA-YENİCE KESİMİ 2. KISIM (KM: 20+400.00-55+001.00) YÜKSEK STANDARTLI DEMİRYOLU HATTI PROJESİNİN BELİRLENEN İŞ PROGRAMINA VE TAAHHÜT EDİLEN SÜRELE | `kararlar/2026/12090-aksaray-ulukisla-yenice-kesimi-2-kisim-km-20-400-00-55-001-00-yuksek-s.txt` |
+| 05.12.2026 | 12089 | HALKALI-ISPARTAKULE-ÇERKEZKÖY YÜKSEK STANDARTLI DEMİRYOLU PROJESİNİN KM:41+120-60+435 ARASINDAKİ KESİMİNDE GERÇEKLEŞTİRİLEN GÜZERGÂH REVİZYONU NEDENİYLE BAZI TA | `kararlar/2026/12089-halkali-ispartakule-cerkezkoy-yuksek-standartli-demiryolu-projesinin-k.txt` |
+| 05.12.2026 | 12088 | ÇUKUROVA TEKNOLOJİ GELİŞTİRME BÖLGESİNİN SINIR VE KOORDİNATLARININ DEĞİŞTİRİLMESİ HAKKINDA KARAR (KARAR SAYISI: 12088) | `kararlar/2026/12088-cukurova-teknoloji-gelistirme-bolgesinin-sinir-ve-koordinatlarinin-deg.txt` |
 | 28.11.2026 | 2026414 | BAZI KAMU İKTİSADİ TEŞEBBÜSLERİNE AİT KADRO VE POZİSYONLARIN İPTALİ VE İHDASI HAKKINDA KARAR (KARAR: 2026/414) | `kararlar/2026/2026414-bazi-kamu-iktisadi-tesebbuslerine-ait-kadro-ve-pozisyonlarin-iptali-ve.txt` |
 | 28.11.2026 | 12069 | CNG İSTASYON YERİ YAPIMI AMACIYLA RİZE İLİNDE BULUNAN TAŞINMAZIN ENERJİ PİYASASI DÜZENLEME KURUMU TARAFINDAN ACELE KAMULAŞTIRILMASI HAKKINDA KARAR (KARAR SAYISI | `kararlar/2026/12069-cng-istasyon-yeri-yapimi-amaciyla-rize-ilinde-bulunan-tasinmazin-enerj.txt` |
 | 28.11.2026 | 12068 | KAMULAŞTIRMA BİLGİLERİ YER ALAN TAŞINMAZIN, İZMİR İLİ, ÖDEMİŞ İLÇESİ, SUÇIKTI MAHALLESİNDE MEYDANA GELEN AFET NEDENİYLE HAK SAHİBİ OLAN AFETZEDELERİN BARINMA İH | `kararlar/2026/12068-kamulastirma-bilgileri-yer-alan-tasinmazin-izmir-ili-odemis-ilcesi-suc.txt` |

@@ -2,6 +2,21 @@
 
 `araclar/mevzuat/mevzuat_tara.py` her çalıştığında değişen ve yeni eklenen kayıtları buraya yazar (en yeni üstte).
 
+## 07.12.2026 (haftalik)
+
+**Değişen (1)**
+
+- Kanun 5651 — İnternet Ortamında Yapılan Yayınların Düzenlenmesi ve Bu Yayınlar Yoluyla İşlenen Suçlarla Mücadele Edilmesi Hakkında Kanun (7590 sayılı Kanunla "Kurum" → "Başkanlık" değişiklikleri ve dipnotlar) → `kanunlar/tum/5651-internet-ortaminda-yapilan-yayinlarin-duzenlenmesi-ve-bu-yay/`
+
+**Yeni (4)**
+
+- Cumhurbaşkanı Kararı 12088 — Çukurova Teknoloji Geliştirme Bölgesinin Sınır ve Koordinatlarının Değiştirilmesi Hakkında Karar (RG 05.12.2026) → `cumhurbaskanligi/kararlar/2026/12088-cukurova-teknoloji-gelistirme-bolgesinin-sinir-ve-koordinatlarinin-deg.txt`
+- Cumhurbaşkanı Kararı 12089 — Halkalı-Ispartakule-Çerkezköy Yüksek Standartlı Demiryolu Projesi acele kamulaştırma (RG 05.12.2026) → `cumhurbaskanligi/kararlar/2026/12089-halkali-ispartakule-cerkezkoy-yuksek-standartli-demiryolu-projesinin-k.txt`
+- Cumhurbaşkanı Kararı 12090 — Aksaray-Ulukışla-Yenice Kesimi 2. Kısım demiryolu acele kamulaştırma (RG 05.12.2026) → `cumhurbaskanligi/kararlar/2026/12090-aksaray-ulukisla-yenice-kesimi-2-kisim-km-20-400-00-55-001-00-yuksek-s.txt`
+- Cumhurbaşkanı Kararı 12091 — Bayburt-Gümüşhane Havalimanı bağlantı yolu acele kamulaştırma (RG 05.12.2026) → `cumhurbaskanligi/kararlar/2026/12091-bayburt-gumushane-havalimani-ustyapi-tesisleri-ve-muteferrik-isler-ins.txt`
+
+**Yazılmayanlar:** Betik 4.181 Cumhurbaşkanı kararı metnini OCR'sız metinle değiştirmeye çalıştı (OCR metni kaybolacağı için geri alındı). "Metin kısaldı" kuralıyla reddedilenler: 7578 sayılı Kanun, 2012–2014 SMMM/YMM tebliğleri, Dışişleri Bakanlığı SAM yönetmeliği (RG 06.12.2026'da yeni yönetmelik yayımlandı; elle güncellenmeli).
+
 ## 04.12.2026 (KAYSİS — SGK, artımlı)
 
 **Yeni (1)**

@@ -1,5 +1,9 @@
 # GİB mevzuat değişiklik günlüğü
 
+## 2026-12-07 taraması (1 yeni/güncellenen)
+
+- **İç Genelge** 2026-12-04 — [TAHSİLAT İÇ GENELGESİ  SERİ NO: 2026/3](ic-genelgeler/755-tahsilat-ic-genelgesi-seri-no-2026-3.md)
+
 ## 2026-12-03 taraması (1 yeni/güncellenen)
 
 - **Tebliğ** 2026-12-03 — [TAHSİLAT GENEL TEBLİĞİ  (SERİ:B SIRA NO:21)](tebligler/11923-tahsilat-genel-tebligi-seri-b-sira-no-21.md)

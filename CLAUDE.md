@@ -52,3 +52,12 @@ python3 araclar/ara/ara.py ara "tecil faizi" --yol resmi-gazete   # Resmî Gazet
 - Resmî Gazete 01.01.2022'den itibaren `resmi-gazete/YYYY/AA/YYYYAAGG.md` dosyalarındadır (fihrist + metin).
 - Taranmış PDF'ler `araclar/ocr/ocr_cevir.py` ile, Word/Excel dosyaları `araclar/donustur/office_md.py` ile yanlarına `.md` olarak metne çevrilir. "OCR İLE ÇEVRİLDİ" notlu metinlerde rakam ve tarihler kaynak PDF'ten teyit edilmeden dayanak gösterilmez.
 - Arama sonucu yalnızca nereye bakılacağını gösterir: dosya açılıp okunur ve 3. bölümdeki çift doğrulama yapılır. Atıf haritası kural tabanlıdır (düzenli ifade); atıf, kaynak metinde görülmeden dayanak gösterilmez.
+
+## 8. Yazım ve noktalama
+
+Üretilen her metin (yanıt, rapor, dilekçe, makale, görsel metni, sosyal medya metni, e-posta) Türk Dil Kurumu (TDK) yazım kılavuzuna ve noktalama kurallarına uygun yazılır:
+
+- Cümle biçimindeki metinler uygun noktalama işaretiyle biter (ör. çağrı cümlesi "… birlikte değerlendirelim." diye noktayla biter).
+- Başlıklar, rozetler, etiketler ve tablo başlıkları nokta almaz.
+- Büyük harfle yazılan başlıklarda Türkçe büyük harf kuralı elle uygulanır ("İ", "I", "Ş", "Ğ" vb.).
+- Teslimden önce metin noktalama ve yazım yönünden bir kez daha taranır; bu kontrol "müfettiş gözüyle denetim" adımının parçasıdır.

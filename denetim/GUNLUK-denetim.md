@@ -1,5 +1,16 @@
 # Günlük tarama denetimi
 
+## 07.12.2026 — 1 kritik, 3 hata, 3 uyarı
+
+- KRİTİK (yanlış bilgi): Docs 5/12 Tek Kullanımlık Plastikler Yönetmeliği — "hazır gıda kapları 1/7/2029'dan yasak" yazılmış; md. 5/2-(g),(ğ) yalnızca EPS'den yapılmış gıda/içecek kaplarını yasaklar; işaretleme (md. 8, 1/1/2028) içecek kapları için değil, bardak/mendil/ped/tütün filtresi için.
+- HATA (yeni, betik): `araclar/mevzuat/mevzuat_tara.py` haftalik `cb_kontrol` — taranmış PDF'ten çöp metin (denetim karakterleri) çıkınca 4.181 OCR'lı CB kararını "değişen" sayıp üzerine yazmaya çalışıyor; PDF SHA-256 aynı (teyit: 20.5.10020). Görev geri aldı; `_durum.json` degisen 4182 / hata 6 gösteriyor.
+- HATA (TEKRARLAYAN, 6. gün): betik_hatasi — "metin kısaldı" reddi: 7578 s. Kanun, 2012–2014 SMMM/YMM tebliğleri + Dışişleri SAM yönetmeliği (RG 06.12.2026).
+- HATA (görev talimatı, TEKRARLAYAN 4. gün): B3b `uluslararasi_cek.py <depo>` — betik argüman almıyor; etkisi yok.
+- UYARI: Docs 5/12 ilgisiz kırılımı "6 Cumhurbaşkanı kararı" — doğrusu 5.
+- UYARI: GUNLUK-mevzuat.md 12089–12091 ve 5651 başlıkları ADI satırıyla birebir değil (elle kısaltılmış).
+- UYARI: görev 10:41 yerine 15:15'te tetiklendi.
+- KAPANDI: Docs 4/12 "%10 ceza indirimi" ve 2/12 AYM "oyçokluğuyla iptal" düzeltildi; 05.12 ve 06.12 RG günleri depoya ve Docs'a yazıldı.
+
 ## 06.12.2026 — 2 kritik, 5 hata, 0 uyarı
 
 - HATA (TEKRARLAYAN, 2. gün): gorev_calismadi — "Mevzuat günlük tarama" 05.12 ve 06.12'de tetiklenmedi (enabled false, suspension_reason: device_absent; last_run 04.12.2026 10:41); depoda görev commit'i yok. Kök neden: görev bilgisayara bağlı.

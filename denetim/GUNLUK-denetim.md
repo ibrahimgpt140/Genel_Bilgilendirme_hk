@@ -1,5 +1,15 @@
 # Günlük tarama denetimi
 
+## 08.12.2026 — 0 kritik, 3 hata, 3 uyarı
+
+- HATA (TEKRARLAYAN, 7. gün): betik_hatasi · `araclar/mevzuat/_durum.json` — "metin kısaldı" reddi (--kuru ile teyit): 7578 s. Kanun, 2012–2014 SMMM/YMM tebliğleri, 6796 SAM Yönetmeliği (RG 06.12.2026/33452 md. 8 ile yürürlükten kaldırıldı; kısalma mülga gösterimi).
+- HATA (yeni): OCR geçmiş arşiv bugün işlenmedi — commit yok; `ocr_cevir.py --say` bekleyen 2150 (dünkü ile aynı). Ayrıntı görev oturumunda.
+- HATA (görev talimatı, TEKRARLAYAN 5. gün): B3b `uluslararasi_cek.py <depo>` — betik argüman almıyor; etkisi yok.
+- UYARI: Docs 8/12 kaydı 7/12 metninin kopyası; döviz kurları anılmıyor (sayı ve sonuç doğru).
+- UYARI: `araclar/sgk/kaysis_isle.py` Kullanım satırında `--desen`/`--ekle` yok.
+- UYARI: SAM yönetmelikleri `yonetmelikler/ilgili/tesvik-yatirim/` altında (yanlış sınıf).
+- KAPANDI: Docs 5/12 Plastikler Yönetmeliği KRİTİK'i ve "5 Cumhurbaşkanı kararı" sayısı düzeltildi; görev 10:41'de zamanında tetiklendi.
+
 ## 07.12.2026 — 1 kritik, 3 hata, 3 uyarı
 
 - KRİTİK (yanlış bilgi): Docs 5/12 Tek Kullanımlık Plastikler Yönetmeliği — "hazır gıda kapları 1/7/2029'dan yasak" yazılmış; md. 5/2-(g),(ğ) yalnızca EPS'den yapılmış gıda/içecek kaplarını yasaklar; işaretleme (md. 8, 1/1/2028) içecek kapları için değil, bardak/mendil/ped/tütün filtresi için.

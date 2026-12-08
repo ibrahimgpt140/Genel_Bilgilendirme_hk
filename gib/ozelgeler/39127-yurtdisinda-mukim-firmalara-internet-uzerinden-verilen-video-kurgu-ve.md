@@ -6,9 +6,9 @@ tarih: 2026-09-17
 sayi: "E-62030549-120[37-2024]-1235968"
 kanun: "193 GELİR VERGİSİ KANUNU"
 kaynak: https://gib.gov.tr/mevzuat/kanun/433/ozelge/39127
-gib_guncelleme: 2026-11-10T10:52:49
+gib_guncelleme: 2026-12-07T17:10:27
 bes_yil: gecerli
-alindi: 2026-11-23
+alindi: 2026-12-08
 ---
 
 # Yurtdışında mukim firmalara internet üzerinden verilen video kurgu ve montaj hizmetinin vergilendirilmesi.

@@ -1,5 +1,9 @@
 # GİB mevzuat değişiklik günlüğü
 
+## 2026-12-08 taraması (1 yeni/güncellenen)
+
+- **Özelge** 2026-09-17 — [Yurtdışında mukim firmalara internet üzerinden verilen video kurgu ve montaj hizmetinin vergilendirilmesi.](ozelgeler/39127-yurtdisinda-mukim-firmalara-internet-uzerinden-verilen-video-kurgu-ve.md)
+
 ## 2026-12-07 taraması (1 yeni/güncellenen)
 
 - **İç Genelge** 2026-12-04 — [TAHSİLAT İÇ GENELGESİ  SERİ NO: 2026/3](ic-genelgeler/755-tahsilat-ic-genelgesi-seri-no-2026-3.md)

@@ -2,6 +2,14 @@
 
 `araclar/mevzuat/mevzuat_tara.py` her çalıştığında değişen ve yeni eklenen kayıtları buraya yazar (en yeni üstte).
 
+## 09.12.2026 (KAYSİS — SGK, artımlı)
+
+**Yeni (3)**
+
+- Genel Yazılar 2964013 — 24052016 T. İL MÜDÜRLÜKLERİNE 4C SİGORTALILARININ HİZMET BİRLEŞTİRME İŞLEMLERİ HK. GENEL YAZI → `sgk/kaysis/genel-yazilar/2964013-24052016-t-il-mudurluklerine-4c-sigortalilarinin-hizmet-birlestirme-is.txt`
+- Genel Yazılar 6661749 — 30122015 T. 4C HİZMET BİLDİRİM İŞLEMLERİ HK. GENEL YAZI → `sgk/kaysis/genel-yazilar/6661749-30122015-t-4c-hizmet-bildirim-islemleri-hk-genel-yazi.txt`
+- Genel Yazılar 67630850 — 682014 T. KURUMLARA 4C SİGORTALILARININ HİZMET BİRLEŞTİRME İŞLEMLERİ HK. GENEL YAZI → `sgk/kaysis/genel-yazilar/67630850-682014-t-kurumlara-4c-sigortalilarinin-hizmet-birlestirme-islemleri-hk.txt`
+
 ## 07.12.2026 (haftalik)
 
 **Değişen (1)**

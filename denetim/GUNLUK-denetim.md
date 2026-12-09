@@ -1,5 +1,17 @@
 # Günlük tarama denetimi
 
+## 09.12.2026 — 0 kritik, 3 hata, 5 uyarı
+
+- HATA (TEKRARLAYAN, 8. gün): betik_hatasi · `araclar/mevzuat/_durum.json` hata 6 — --kuru ile aynı 5 "metin kısaldı" reddi (7578 s. Kanun, 2012–2014 SMMM/YMM tebliğleri, 6796 SAM Yönetmeliği); 6. hata ayrıntısı görev oturumunda.
+- HATA (TEKRARLAYAN, 2. gün): OCR geçmiş arşiv commit'i yok (16:55 itibarıyla); `ocr_cevir.py --say` bekleyen 2150, 07.12'den beri aynı.
+- HATA (görev talimatı, TEKRARLAYAN 6. gün): B3b `uluslararasi_cek.py <depo>` — betik argüman almıyor; etkisi yok.
+- UYARI (TEKRARLAYAN, 2. gün): Docs 8/12 kaydında döviz kurları anılmıyor (sayı ve sonuç doğru).
+- UYARI (TEKRARLAYAN, 2. gün): `kaysis_isle.py` Kullanım satırında `--desen`/`--ekle` yok.
+- UYARI (TEKRARLAYAN, 2. gün): SAM yönetmeliği `yonetmelikler/ilgili/tesvik-yatirim/` altında.
+- UYARI: commit 16:20'de (tetikleme 10:41; 5,5 saat).
+- UYARI: --kuru'da 6731 s. CBK (RG 26.01.2023, acele kamulaştırma) "yeni" görünüyor; görev 0 yeni yazdı.
+- DOĞRU: Docs 9/12 Danıştay 4. D. E:2026/1385 K:2026/3935 özeti PDF'ten teyit edildi (23/09/2026, oybirliği); 7–9/12 kayıtları tek, sayılar doğru; KAYSİS 3 yeni kayıt başlıkları ADI satırıyla aynı.
+
 ## 08.12.2026 — 0 kritik, 3 hata, 3 uyarı
 
 - HATA (TEKRARLAYAN, 7. gün): betik_hatasi · `araclar/mevzuat/_durum.json` — "metin kısaldı" reddi (--kuru ile teyit): 7578 s. Kanun, 2012–2014 SMMM/YMM tebliğleri, 6796 SAM Yönetmeliği (RG 06.12.2026/33452 md. 8 ile yürürlükten kaldırıldı; kısalma mülga gösterimi).

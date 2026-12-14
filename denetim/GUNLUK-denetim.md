@@ -1,5 +1,15 @@
 # Günlük tarama denetimi
 
+## 14.12.2026 — 0 kritik, 2 hata, 3 uyarı
+
+- HATA (TEKRARLAYAN, 9. gün; bu kez neden farklı): betik_hatasi · `araclar/mevzuat/_durum.json` hata 12 — mevzuat.gov.tr görev ortamında HTTP 403; "mevzuat" tarihi 09.12'de kaldı. Öneri: ortamın izinli alan adlarına www.mevzuat.gov.tr eklenmeli.
+- HATA (yeni, betik): `araclar/rg/rg_cek.py` madde_metni() — çöp metin katmanlı PDF bölümleri "OCR BEKLİYOR" işaretlenmiyor, --ocr bunlara girmiyor; 10–14.12'de 14 bölüm metinsiz (12107 s. CBK dahil). Öneri: eşik harf sayısıyla uygulanmalı.
+- UYARI: SGK KAYSİS taranmadı (bilgisayara bağlantı yok).
+- UYARI: denetim ortamında resmigazete.gov.tr / mevzuat.gov.tr / cdn.gib.gov.tr 403; 12107 (Bahamalar/Curaçao %0/%30) ve 12129 (%63) resmî PDF'ten teyit edilemedi.
+- UYARI: görev oturum kaydı okunamadı; --gun/--eksik dolaylı kontrol (RG 10–14.12, GİB 2 kayıt; tam tarama izi yok).
+- DOĞRU: Docs 10–14.12 kayıtları tek, sayılar 33456–33460 doğru, Seviye A; TTK, Gümrük, 7599, Rekabet, Danıştay KYB rakamları depo metniyle aynı; görev talimatı komutları argparse ile uyumlu.
+- KAPANDI: B3b `uluslararasi_cek.py` talimat hatası (talimattan çıkarıldı); OCR arşiv commit'i var (653 belge, bekleyen 635); "metin kısaldı" reddi bugün görülmedi (mevzuat.gov.tr taranamadı).
+
 ## 09.12.2026 — 0 kritik, 3 hata, 5 uyarı
 
 - HATA (TEKRARLAYAN, 8. gün): betik_hatasi · `araclar/mevzuat/_durum.json` hata 6 — --kuru ile aynı 5 "metin kısaldı" reddi (7578 s. Kanun, 2012–2014 SMMM/YMM tebliğleri, 6796 SAM Yönetmeliği); 6. hata ayrıntısı görev oturumunda.

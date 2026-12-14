@@ -2,10 +2,11 @@
 
 Bir karar birden çok başlıkta yer alabilir. Başlıklar karar konusundaki (itiraz/iptal konusu, başvuru konusu) ifadelere, konudan çıkmadığında karar metninde en az 5 kez geçen ifadelere göre otomatik atanmıştır; kesin değerlendirme için karar metnine bakınız.
 
-## KDV iadesi (7)
+## KDV iadesi (8)
 
 | Tarih | Tür | Karar | Sonuç | Konu / Başvurucu |
 |---|---|---|---|---|
+| 2026-09-24 | Bireysel | [2021/27951](bireysel-basvuru/2026/2021-27951_9e36e77c.md) | Esas (İhlal Olmadığı) | HAKAN ÖZDEMİR VE OSMAN KALPAKLIOĞLU |
 | 2025-12-23 | Bireysel | [2019/29704](bireysel-basvuru/2025/2019-29704_5ba23fee.md) | Kabul Edilemezlik vd. | TÜRKİYE SINIRLI SORUMLU YAPI KOOPERATİFLERİ MERKEZ BİRLİĞİ |
 | 2025-07-22 | Norm | [E.2024/54 K.2025/163](norm-denetimi/2025/E2024-54_K2025-163.md) | Esas - İptal | İPTAL DAVASININ KONUSU: 27/12/2023 tarihli ve 7491 sayılı Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılması Hakkında Kanun’un |
 | 2023-04-13 | Bireysel | [2019/9399](bireysel-basvuru/2023/2019-9399_5ed1ace0.md) | Esas (İhlal) | UÇAR GAYRİMENKUL EMLAK İNŞAAT TAAHHÜT VE TURİZM TİCARET  A.Ş. |
@@ -14,10 +15,11 @@ Bir karar birden çok başlıkta yer alabilir. Başlıklar karar konusundaki (it
 | 2013-03-05 | Bireysel | [2012/73](bireysel-basvuru/2013/2012-73_ffd86067.md) | Kabul Edilemezlik vd. | HASAN ÇELEN |
 | 2011-11-17 | Norm | [E.2010/11 K.2011/153](norm-denetimi/2011/E2010-11_K2011-153.md) | Esas - İptal | İTİRAZIN KONUSU : 25.10.1984 günlü, 3065 sayılı Katma Değer Vergisi Kanunu'nun 29. maddesinin (2) numaralı fıkrasının, 4.6.2008 günlü, 5766  |
 
-## Katma değer vergisi (84)
+## Katma değer vergisi (85)
 
 | Tarih | Tür | Karar | Sonuç | Konu / Başvurucu |
 |---|---|---|---|---|
+| 2026-09-24 | Bireysel | [2021/27951](bireysel-basvuru/2026/2021-27951_9e36e77c.md) | Esas (İhlal Olmadığı) | HAKAN ÖZDEMİR VE OSMAN KALPAKLIOĞLU |
 | 2026-09-02 | Bireysel | [2021/12411](bireysel-basvuru/2026/2021-12411_921f9bc3.md) | Kabul Edilemezlik vd. | YÖRÜKOĞLU İNŞAAT VE YAPI MALZEMELERİ SAN. TİC. LTD. ŞTİ. |
 | 2026-06-18 | Bireysel | [2021/42538](bireysel-basvuru/2026/2021-42538_9b88db1b.md) | Esas (İhlal) | EMİNE BAYKARA |
 | 2026-05-05 | Bireysel | [2020/26457](bireysel-basvuru/2026/2020-26457_5b316167.md) | Esas (İhlal) | SELAHATTİN SIDDIKOĞLU |
@@ -666,10 +668,11 @@ Bir karar birden çok başlıkta yer alabilir. Başlıklar karar konusundaki (it
 | 1969-10-25 | Norm | [E.1967/42 K.1969/58](norm-denetimi/1969/E1967-42_K1969-58.md) | Esas - Ret | DAVANIN KONUSU : 933 sayılı ve 28.7.1967 günlü, Kalkınma Plânının uygulanması Esaslarına Dair Kanunun tümünün, gerek şekil, gerekse esas yön |
 | 1962-09-05 | Norm | [E.1962/6 K.1962/15](norm-denetimi/1962/E1962-6_K1962-15.md) | İlk - Ret vd. | İstemin konusu : İstemde bulunan, Anayasa'ya aykırı olarak uzun zamandanberi aleyhine tatbik olunan 193 sayılı Gelir Vergisi Kanunu hükümler |
 
-## Kurumlar vergisi (27)
+## Kurumlar vergisi (28)
 
 | Tarih | Tür | Karar | Sonuç | Konu / Başvurucu |
 |---|---|---|---|---|
+| 2026-09-08 | Norm | [E.2026/206 K.2026/186](norm-denetimi/2026/E2026-206_K2026-186.md) | İlk - Ret vd. | İTİRAZIN KONUSU: 13/6/2006 tarihli ve 5520 sayılı Kurumlar Vergisi Kanunu’na 28/7/2024 tarihli ve 7524 sayılı Kanun’un 36. maddesiyle eklene |
 | 2025-06-17 | Norm | [E.2022/91 K.2025/133](norm-denetimi/2025/E2022-91_K2025-133.md) | Esas - İptal | İPTAL DAVASININ KONUSU: 26/5/2022 tarihli ve 7407 sayılı Bankacılık Kanunu ile Bazı Kanunlarda ve 655 Sayılı Kanun Hükmünde Kararnamede Deği |
 | 2025-05-07 | Norm | [E.2024/136 K.2025/108](norm-denetimi/2025/E2024-136_K2025-108.md) | Esas - Ret | İTİRAZIN KONUSU: 9/3/2023 tarihli ve 7440 sayılı Bazı Alacakların Yeniden Yapılandırılması ile Bazı Kanunlarda Değişiklik Yapılmasına Dair K |
 | 2024-11-05 | Norm | [E.2023/9 K.2024/183](norm-denetimi/2024/E2023-9_K2024-183.md) | Esas - İptal | İPTAL DAVASININ KONUSU: 3/11/2022 tarihli ve 7420 sayılı Gelir Vergisi Kanunu ile Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yap |
@@ -1003,11 +1006,12 @@ Bir karar birden çok başlıkta yer alabilir. Başlıklar karar konusundaki (it
 | 2011-05-18 | Norm | [E.2008/80 K.2011/81](norm-denetimi/2011/E2008-80_K2011-81.md) | Esas - İptal | İTİRAZIN KONUSU: 10.7.2008 günlü, 5786 sayılı Serbest Muhasebecilik, Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Kanununda |
 | 1996-06-26 | Norm | [E.1996/5 K.1996/26](norm-denetimi/1996/E1996-5_K1996-26.md) | Esas - Ret | İTİRAZIN KONUSU : 24.6.1994 günlü, 4008 sayılı Yasa ile Vergi Usul Yasası'na eklenen "Mükerrer 227. Madde"nin Anayasa'nın 7., 10., 73. ve 48 |
 
-## Mülkiyet hakkı (vergi) (225)
+## Mülkiyet hakkı (vergi) (226)
 
 | Tarih | Tür | Karar | Sonuç | Konu / Başvurucu |
 |---|---|---|---|---|
 | 2026-10-14 | Bireysel | [2022/47243](bireysel-basvuru/2026/2022-47243_03e716e8.md) | Esas (İhlal) | ADEM ATEŞ VE DİĞERLERİ |
+| 2026-09-24 | Bireysel | [2021/27951](bireysel-basvuru/2026/2021-27951_9e36e77c.md) | Esas (İhlal Olmadığı) | HAKAN ÖZDEMİR VE OSMAN KALPAKLIOĞLU |
 | 2026-09-15 | Bireysel | [2021/1909](bireysel-basvuru/2026/2021-1909_0b80058d.md) | Esas (İhlal) | TUNCER ÇETİN |
 | 2026-09-02 | Bireysel | [2021/12411](bireysel-basvuru/2026/2021-12411_921f9bc3.md) | Kabul Edilemezlik vd. | YÖRÜKOĞLU İNŞAAT VE YAPI MALZEMELERİ SAN. TİC. LTD. ŞTİ. |
 | 2026-07-01 | Bireysel | [2020/33199](bireysel-basvuru/2026/2020-33199_69aec71e.md) | Kabul Edilemezlik vd. | AHMET MELİH TÜRKMEN VE AYŞE MELİKE TÜRKMEN |
@@ -1233,10 +1237,11 @@ Bir karar birden çok başlıkta yer alabilir. Başlıklar karar konusundaki (it
 | 1969-01-30 | Norm | [E.1967/47 K.1969/9](norm-denetimi/1969/E1967-47_K1969-9.md) | Esas - İptal | İtiraz konusu: hüküm, mahlûl vakıf mal paylarının paydaşlara satışlarında bunlann yapı olmaları durumunda bina vergisine ve üzerinde yapı bu |
 | 1963-05-17 | Norm | [E.1963/175 K.1963/114](norm-denetimi/1963/E1963-175_K1963-114.md) | Esas - Ret | İtirazın konusu: : 6335 sayılı kanunun Anayasa'ya aykırılığı ileri sürülmüştür. |
 
-## Kanunilik ilkesi (Anayasa md. 73) (104)
+## Kanunilik ilkesi (Anayasa md. 73) (105)
 
 | Tarih | Tür | Karar | Sonuç | Konu / Başvurucu |
 |---|---|---|---|---|
+| 2026-09-08 | Norm | [E.2026/206 K.2026/186](norm-denetimi/2026/E2026-206_K2026-186.md) | İlk - Ret vd. | İTİRAZIN KONUSU: 13/6/2006 tarihli ve 5520 sayılı Kurumlar Vergisi Kanunu’na 28/7/2024 tarihli ve 7524 sayılı Kanun’un 36. maddesiyle eklene |
 | 2026-04-16 | Norm | [E.2025/260 K.2026/85](norm-denetimi/2026/E2025-260_K2026-85.md) | Esas - Ret | İTİRAZIN KONUSU: 29/7/1970 tarihli ve 1319 sayılı Emlak Vergisi Kanunu’nun 7/3/2002 tarihli ve 4751 sayılı Kanun’un 2. maddesiyle değiştiril |
 | 2026-01-15 | Norm | [E.2025/167 K.2026/13](norm-denetimi/2026/E2025-167_K2026-13.md) | Esas - İptal | İTİRAZIN KONUSU: 10/7/2018 tarihli ve 30474 sayılı Resmî Gazete’de yayımlanan (1) numaralı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanl |
 | 2025-10-08 | Norm | [E.2025/152 K.2025/195](norm-denetimi/2025/E2025-152_K2025-195.md) | Esas - Ret | İTİRAZIN KONUSU: 6/6/2002 tarihli ve 4760 sayılı Özel Tüketim Vergisi Kanunu’nun 4. maddesine 4/6/2008 tarihli ve 5766 sayılı Kanun’un 19. m |

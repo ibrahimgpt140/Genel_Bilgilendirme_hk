@@ -1,9 +1,10 @@
-# Anayasa Mahkemesi — bireysel başvuru (vergi) — 382 karar
+# Anayasa Mahkemesi — bireysel başvuru (vergi) — 383 karar
 
 | Tarih | Karar | Sonuç | Konu / Başvurucu |
 |---|---|---|---|
 | 2026-10-14 | [2022/47243](2026/2022-47243_03e716e8.md) | Esas (İhlal) | ADEM ATEŞ VE DİĞERLERİ |
 | 2026-10-14 | [2023/19960](2026/2023-19960_e16bec02.md) | Kabul Edilemezlik vd. | K.Ü. |
+| 2026-09-24 | [2021/27951](2026/2021-27951_9e36e77c.md) | Esas (İhlal Olmadığı) | HAKAN ÖZDEMİR VE OSMAN KALPAKLIOĞLU |
 | 2026-09-15 | [2021/1909](2026/2021-1909_0b80058d.md) | Esas (İhlal) | TUNCER ÇETİN |
 | 2026-09-02 | [2021/12411](2026/2021-12411_921f9bc3.md) | Kabul Edilemezlik vd. | YÖRÜKOĞLU İNŞAAT VE YAPI MALZEMELERİ SAN. TİC. LTD. ŞTİ. |
 | 2026-07-01 | [2020/33199](2026/2020-33199_69aec71e.md) | Kabul Edilemezlik vd. | AHMET MELİH TÜRKMEN VE AYŞE MELİKE TÜRKMEN |

@@ -1,19 +1,13 @@
 """Haftalık Danıştay güncellemesi.
 Vergi daireleri (VDDK, 3., 7., 9. Daire) için içinde bulunulan ve önceki yılın karar sayısını
 depodaki dizinle karşılaştırır; artış varsa o daire-yılın künyelerini yeniden tarar, yeni VDDK
-kararlarının tam metnini çeker ve depoya yazar. Kullanım: python3 guncelle.py REPO_KOKU [--gun N]
---gun N: tam metni yalnızca karar tarihi son N gün içinde olan yeni kararlar için çekilir
-(kullanıcı talimatı, 14.12.2026: görevler 4 günden eskiyi taramaz). Dizin satırları yine yazılır.
+kararlarının tam metnini çeker ve depoya yazar. Kullanım: python3 guncelle.py REPO_KOKU
 """
 import sys, os, json, csv, subprocess, datetime, glob
 REPO=os.path.abspath(sys.argv[1]); HERE=os.path.dirname(os.path.abspath(__file__))
 DANISTAY=os.path.join(REPO,'kararlar','danistay'); IS=os.path.join(HERE,'_calisma'); os.makedirs(IS,exist_ok=True)
 DAIRE={'Vergi Dava Daireleri Kurulu':'vddk','3. Daire':'3-daire','7. Daire':'7-daire','9. Daire':'9-daire'}
 TAM_METIN=set(DAIRE)   # yeni kararların metni çekilir; 3./7./9. Dairede yalnızca konu kelimesi geçenler yazılır (depoya_yaz.py)
-GUN=int(sys.argv[sys.argv.index('--gun')+1]) if '--gun' in sys.argv else 0
-def _t(s):
-    try: return datetime.datetime.strptime((s or '').strip()[:10],'%d.%m.%Y').date()
-    except ValueError: return None
 bugun=datetime.date.today(); yillar=[bugun.year-1,bugun.year]; alinma=bugun.strftime('%d.%m.%Y')
 def node(*a): subprocess.run(['node',*a],cwd=HERE,check=True)
 sayim=os.path.join(IS,'sayim.json')
@@ -39,7 +33,6 @@ if hedef:
         o=json.loads(l)
         if 'id' in o and o['daire'] in TAM_METIN and o['id'] not in eski_ids:
             y=o['karar'].split('/')[0]; p=os.path.join(DANISTAY,DAIRE[o['daire']],y,f"E{o['esas'].replace('/','-')}_K{o['karar'].replace('/','-')}.md")
-            if GUN and (_t(o.get('tarih')) or datetime.date.min) < bugun-datetime.timedelta(days=GUN): continue
             if not os.path.exists(p): ids.append(o['id'])
     open(os.path.join(IS,'ids.txt'),'w').write('\n'.join(ids))
     if ids: node('metin_cek.js',os.path.join(IS,'ids.txt'),os.path.join(IS,'metin'))

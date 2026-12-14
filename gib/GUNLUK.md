@@ -1,5 +1,17 @@
 # GİB mevzuat değişiklik günlüğü
 
+## 2026-12-14 taraması (2 yeni/güncellenen)
+
+- **Cumhurbaşkanı Kararı** 2026-12-13 — [Bazı Mallara Uygulanan Özel Tüketim Vergisi Tutarlarının Yeniden Belirlenmesi Hakkında Karar (Karar Sayısı: 12129)](cbk/473-bazi-mallara-uygulanan-ozel-tuketim-vergisi-tutarlarinin-yeniden-belir.md)
+- **Cumhurbaşkanı Kararı** 2026-12-10 — [193 Sayılı Gelir Vergisi Kanununun 94 üncü Maddesinin İkinci Fıkrası ile 5520 Sayılı Kurumlar Vergisi Kanununun 30 uncu Maddesinin Yedinci Fıkrası Kapsamında Vergi Kesintisi Yapılacak Ülkeler ile Uygulanacak Vergi Kesintisi Oranlarının Belirlenmesine İlişkin Karar (Karar Sayısı: 12107)](cbk/472-193-sayili-gelir-vergisi-kanununun-94-uncu-maddesinin-ikinci-fikrasi-i.md)
+
+**5 yılı dolan belgeler (4):**
+
+- ⚠ Özelge 2021-12-13 — 25540-vergi-mukellefi-olmayan-kisiler-tarafindan-vakif-iktisadi-isletmesine.md
+- ⚠ Özelge 2021-12-13 — 26862-finansal-kiralama-yoluyla-temin-edilen-makine-ve-techizat-borclari-ici.md
+- ⚠ Özelge 2021-12-13 — 26692-ikamet-amacli-binalarin-insasi-faaliyetinde-bulunan-sirketin-aktifine.md
+- ⚠ Özelge 2021-12-13 — 27257-gecmiste-sat-kirala-geri-al-islemine-konu-edilen-ve-2021-yilinda-mulki.md
+
 ## 2026-12-08 taraması (1 yeni/güncellenen)
 
 - **Özelge** 2026-09-17 — [Yurtdışında mukim firmalara internet üzerinden verilen video kurgu ve montaj hizmetinin vergilendirilmesi.](ozelgeler/39127-yurtdisinda-mukim-firmalara-internet-uzerinden-verilen-video-kurgu-ve.md)

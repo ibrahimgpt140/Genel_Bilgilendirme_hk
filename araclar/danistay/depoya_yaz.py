@@ -26,7 +26,7 @@ for f in dizinler:
     for l in open(f,encoding='utf-8'):
         o=json.loads(l)
         if 'id' not in o: continue
-        k=kayit.setdefault(o['id'],dict(o,konular=set()))
+        k=kayit.setdefault(o['id'],dict(o,konular=set()))   # ilk görülen kayıt esas: mevcut dizin önce verilirse eski alinma tarihi korunur
         if o.get('konu'): k['konular'].add(GRUP.get(o['konu'],o['konu']))
         for g in o.get('konular') or []: k['konular'].add(g)
 htmls={}

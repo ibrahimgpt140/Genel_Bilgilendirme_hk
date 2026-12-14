@@ -42,9 +42,18 @@
       idx.push({kat, id, sayi, baslik, rg: rgA ? rgA.textContent.replace(/\s+/g, ' ').trim() : '', rg_url: rgA ? rgA.href : '', ek: ''});
     }
   }
-  const yeni = idx.filter(x => !BILINEN.has(`${x.kat}|${x.id}`));
+  let yeni = idx.filter(x => !BILINEN.has(`${x.kat}|${x.id}`));
+  // window.__kaysis_gun = N verilirse yalnızca başlık/RG bilgisindeki tarihi son N gün içinde olan yeni kayıtlar indirilir
+  // (kullanıcı talimatı, 14.12.2026: görevler 4 günden eskiyi taramaz). Tarihi okunamayanlar da atlanır ve sayılır.
+  let gunDisi = [];
+  if (window.__kaysis_gun) {
+    const sinir = new Date(); sinir.setHours(0, 0, 0, 0); sinir.setDate(sinir.getDate() - window.__kaysis_gun);
+    const tarihOku = (s) => { const m = (s || '').match(/(\d{1,2})[./](\d{1,2})[./](\d{4})/); return m ? new Date(+m[3], +m[2] - 1, +m[1]) : null; };
+    gunDisi = yeni.filter(x => { const t = tarihOku(x.baslik) || tarihOku(x.rg); return !t || t < sinir; });
+    yeni = yeni.filter(x => !gunDisi.includes(x));
+  }
   const tarih = new Date().toISOString().slice(0, 10).replace(/-/g, '');
-  window.__kdurum = {bitti: false, toplam_sayfa: idx.length, yeni: yeni.map(x => `${x.kat} | ${x.sayi} | ${x.baslik}`), paket: 0, hata: [], dosyalar: []};
+  window.__kdurum = {bitti: false, toplam_sayfa: idx.length, yeni: yeni.map(x => `${x.kat} | ${x.sayi} | ${x.baslik}`), paket: 0, hata: [], dosyalar: [], gun_disi: gunDisi.map(x => `${x.kat} | ${x.sayi} | ${x.baslik}`)};
   if (!yeni.length) { window.__kdurum.bitti = true; return; }
   const b64 = (buf) => { let s = ''; const u = new Uint8Array(buf); for (let i = 0; i < u.length; i += 32768) s += String.fromCharCode.apply(null, u.subarray(i, i + 32768)); return btoa(s); };
   const indir = (obj, ad) => { const u = URL.createObjectURL(new Blob([JSON.stringify(obj)], {type: 'application/json'})); const a = document.createElement('a'); a.href = u; a.download = ad; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(u), 60000); window.__kdurum.dosyalar.push(ad); };

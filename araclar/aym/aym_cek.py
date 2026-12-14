@@ -17,7 +17,9 @@ Kapsam ("vergiyle ilgili" karar):
 Çıktı: kararlar/anayasa-mahkemesi/{norm-denetimi,bireysel-basvuru}/<yıl>/<no>.md,
        kararlar/anayasa-mahkemesi/README.md ve konular.md (konu başlıklarına göre dizin).
 
-Kullanım: python3 araclar/aym/aym_cek.py <depo kökü> [--yeni]
+Kullanım: python3 araclar/aym/aym_cek.py <depo kökü> [--yeni] [--gun N]
+  --gun N: --yeni ile birlikte; yalnızca karar tarihi veya Resmî Gazete tarihi son N gün içinde olan
+           yeni kararlar çekilir (kullanıcı talimatı, 14.12.2026: görevler 4 günden eskiyi taramaz).
   --yeni: yalnızca depoda dosyası olmayan (yeni) kararların metni çekilir; var olan kararlar yeniden
           indirilmez ve yeniden yazılmaz. Yeni karar yoksa hiçbir dosyaya dokunulmaz. Dizinler
           (_dizin.json, konular.md, README'ler) yalnızca yeni karar eklendiğinde güncellenir.
@@ -214,7 +216,18 @@ def yaz(kok, k, x, neden):
             "konular": etiket, "metin": len(metin)}
 
 
-def main(yeni_kip=False):
+def _tarih(s):
+    import datetime as _dt
+    s = (s or "").strip()[:10]
+    for f in ("%Y-%m-%d", "%d.%m.%Y", "%d/%m/%Y"):
+        try:
+            return _dt.datetime.strptime(s, f).date()
+        except ValueError:
+            pass
+    return None
+
+
+def main(yeni_kip=False, gun=0):
     depo = sys.argv[1]
     kok = os.path.join(depo, "kararlar", "anayasa-mahkemesi")
     os.makedirs(kok, exist_ok=True)
@@ -224,6 +237,11 @@ def main(yeni_kip=False):
     kayit, hata = [], []
     if yeni_kip:
         hepsi = [k for k in hepsi if not os.path.exists(os.path.join(kok, dosya_adi(k)))]
+        if gun:
+            import datetime as _dt
+            sinir = _dt.date.today() - _dt.timedelta(days=gun)
+            hepsi = [k for k in hepsi if any((_tarih(k.get(a)) or _dt.date.min) >= sinir
+                                             for a in ("kararTarihi", "resmiGazeteTarihi"))]
         print(f"yeni (depoda olmayan): {len(hepsi)}", flush=True)
         if not hepsi:
             print(json.dumps({"yeni": 0, "hata": 0}, ensure_ascii=False))
@@ -311,4 +329,5 @@ if __name__ == "__main__":
         k = yeniden_dizin(sys.argv[1])
         konu_dizini(os.path.join(sys.argv[1], "kararlar", "anayasa-mahkemesi"), k)
     else:
-        main(yeni_kip="--yeni" in sys.argv[2:])
+        g = sys.argv[sys.argv.index("--gun") + 1] if "--gun" in sys.argv else "0"
+        main(yeni_kip="--yeni" in sys.argv[2:] or g != "0", gun=int(g))

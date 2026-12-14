@@ -9,7 +9,10 @@ VDDK: api.danistay.gov.tr/api/v1/tr/yayin/kararlarBultenler listesindeki tüm b�
 
 Çıktı: kararlar/danistay/ibk/<sıra>.pdf + .md, ibk/README.md
        kararlar/danistay/vddk-bultenleri/<gündem tarihi>.pdf + .md, README.md
-Kullanım: python3 araclar/danistay/ibk_bulten_cek.py <depo kökü>
+Kullanım: python3 araclar/danistay/ibk_bulten_cek.py <depo kökü> [--gun N]
+  --gun N: İBK bülteni (sabit, 1965–2024) yeniden indirilmez; VDDK listesinden yalnızca depoda
+           olmayan ve gündem tarihi son N gün içinde olan bültenler indirilir. Yeni bülten yoksa
+           hiçbir dosyaya dokunulmaz. Kullanıcı talimatı (14.12.2026): görevler 4 günden eskiyi taramaz.
 """
 import json, os, re, subprocess, sys, time, urllib.request
 
@@ -104,17 +107,25 @@ def ibk(depo):
     return kayit
 
 
-def vddk(depo):
+def vddk(depo, gun_siniri=None):
     kok = os.path.join(depo, "kararlar", "danistay", "vddk-bultenleri")
     os.makedirs(kok, exist_ok=True)
     liste = json.loads(getir(VDDK_LISTE))
-    kayit = []
+    kayit, yeni = [], 0
     for x in liste:
         baslik = re.sub(r"\s+", " ", x["baslik"]).strip()
         g = re.match(r"(\d{1,2})/(\d{1,2})/(\d{4})", baslik)
         ad = f"{g.group(3)}-{int(g.group(2)):02d}-{int(g.group(1)):02d}" if g else f"id-{x['id']}"
         url = VDDK_DOSYA + x["dokuman"].strip()
         pdf = os.path.join(kok, f"{ad}_{x['id']}.pdf")
+        if gun_siniri:
+            if os.path.exists(pdf[:-4] + ".md"):  # depoda var: indirilmez
+                kayit.append({"ad": ad, "baslik": baslik, "url": url, "dosya": os.path.basename(pdf)[:-4] + ".md", "metin": 1})
+                continue
+            if not g or ad < gun_siniri:  # gündem tarihi sınırdan eski: taranmaz
+                if os.path.exists(pdf):
+                    kayit.append({"ad": ad, "baslik": baslik, "url": url, "dosya": os.path.basename(pdf)[:-4] + ".md", "metin": 1})
+                continue
         b = getir(url)
         if not b or not b.startswith(b"%PDF"):
             kayit.append({"ad": ad, "baslik": baslik, "url": url, "hata": True})
@@ -126,7 +137,10 @@ def vddk(depo):
             f"gundem_tarihi: {ad}", f"yayim: {x.get('tarih','')}", f"kaynak: {url}", f"alindi: {time.strftime('%Y-%m-%d')}",
             "---", "", f"# {baslik}", "", metin or "_(Metin çıkarılamadı.)_", ""]))
         kayit.append({"ad": ad, "baslik": baslik, "url": url, "dosya": os.path.basename(pdf)[:-4] + ".md", "metin": len(metin)})
+        yeni += 1
         print(f"VDDK {ad}: {len(metin)}", flush=True)
+    if gun_siniri and not yeni:
+        return kayit, 0
     kayit.sort(key=lambda k: k["ad"], reverse=True)
     with open(os.path.join(kok, "README.md"), "w", encoding="utf-8") as o:
         o.write(f"# Danıştay Vergi Dava Daireleri Kurulu gündem karar bültenleri ({sum(1 for k in kayit if not k.get('hata'))} bülten)\n\n"
@@ -134,12 +148,19 @@ def vddk(depo):
                 "kararların künye ve özetlerini içerir. En yeni üstte.\n\n| Gündem tarihi | Bülten |\n|---|---|\n")
         for k in kayit:
             o.write(f"| {k['ad']} | " + (f"[{k['baslik']}]({k['dosya']})" if not k.get("hata") else f"{k['baslik']} (indirilemedi: {k['url']})") + " |\n")
-    return kayit
+    return kayit, yeni
 
 
 if __name__ == "__main__":
-    d = sys.argv[1]
-    a = ibk(d)
-    v = vddk(d)
+    import argparse, datetime
+    ap = argparse.ArgumentParser()
+    ap.add_argument("depo")
+    ap.add_argument("--gun", type=int, default=0, help="İBK bültenini atla; yalnızca son N günün yeni VDDK bültenleri")
+    a_ = ap.parse_args()
+    d = a_.depo
+    sinir = (datetime.date.today() - datetime.timedelta(days=a_.gun)).isoformat() if a_.gun else None
+    a = [] if sinir else ibk(d)
+    v, yeni = vddk(d, sinir)
     print(json.dumps({"ibk": len(a), "ibk_vergi": sum(1 for k in a if k["vergi"]), "ibk_metinsiz": sum(1 for k in a if k["metin"] < 300),
-                      "vddk_bulten": sum(1 for k in v if not k.get("hata")), "vddk_hata": sum(1 for k in v if k.get("hata"))}, ensure_ascii=False))
+                      "vddk_bulten": sum(1 for k in v if not k.get("hata")), "vddk_yeni": yeni,
+                      "vddk_hata": sum(1 for k in v if k.get("hata")), "gun_siniri": sinir}, ensure_ascii=False))

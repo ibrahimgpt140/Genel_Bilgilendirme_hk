@@ -17,7 +17,11 @@ Kapsam ("vergiyle ilgili" karar):
 Çıktı: kararlar/anayasa-mahkemesi/{norm-denetimi,bireysel-basvuru}/<yıl>/<no>.md,
        kararlar/anayasa-mahkemesi/README.md ve konular.md (konu başlıklarına göre dizin).
 
-Kullanım: python3 araclar/aym/aym_cek.py <depo kökü>
+Kullanım: python3 araclar/aym/aym_cek.py <depo kökü> [--yeni]
+  --yeni: yalnızca depoda dosyası olmayan (yeni) kararların metni çekilir; var olan kararlar yeniden
+          indirilmez ve yeniden yazılmaz. Yeni karar yoksa hiçbir dosyaya dokunulmaz. Dizinler
+          (_dizin.json, konular.md, README'ler) yalnızca yeni karar eklendiğinde güncellenir.
+          Kullanıcı talimatı (14.12.2026): görevler eski kayıtları yeniden taramaz.
 """
 import concurrent.futures as cf, html as htmlmod, json, os, re, sys, time, urllib.request
 from bs4 import BeautifulSoup
@@ -210,7 +214,7 @@ def yaz(kok, k, x, neden):
             "konular": etiket, "metin": len(metin)}
 
 
-def main():
+def main(yeni_kip=False):
     depo = sys.argv[1]
     kok = os.path.join(depo, "kararlar", "anayasa-mahkemesi")
     os.makedirs(kok, exist_ok=True)
@@ -218,6 +222,14 @@ def main():
     print(f"aday: norm {len(norm)}, bireysel {len(bb)}", flush=True)
     hepsi = list(norm.values()) + list(bb.values())
     kayit, hata = [], []
+    if yeni_kip:
+        hepsi = [k for k in hepsi if not os.path.exists(os.path.join(kok, dosya_adi(k)))]
+        print(f"yeni (depoda olmayan): {len(hepsi)}", flush=True)
+        if not hepsi:
+            print(json.dumps({"yeni": 0, "hata": 0}, ensure_ascii=False))
+            return
+        onceki = json.load(open(os.path.join(kok, "_dizin.json")))
+        kayit = onceki.get("kayit", [])
 
     def isle(k):
         try:
@@ -254,7 +266,9 @@ def main():
                     "| Tarih | Karar | Sonuç | Konu / Başvurucu |\n|---|---|---|---|\n")
             for x in liste:
                 o.write(f"| {x['tarih']} | [{x['no']}]({os.path.relpath(x['yol'], klasor)}) | {x['sonuc']} | {x['ad'].replace('|','/')} |\n")
-    print(json.dumps({"norm": sum(1 for x in kayit if x["tur"] == "Norm"), "bireysel": sum(1 for x in kayit if x["tur"] == "Bireysel"),
+    if yeni_kip:  # konu dizini, "Başlık atanamayanlar" bölümü dahil, yeniden_dizin ile aynı biçimde
+        konu_dizini(kok, kayit)
+    print(json.dumps({"yeni": len(hepsi) - len(hata) if yeni_kip else None, "norm": sum(1 for x in kayit if x["tur"] == "Norm"), "bireysel": sum(1 for x in kayit if x["tur"] == "Bireysel"),
                       "hata": len(hata), "metinsiz": sum(1 for x in kayit if x["metin"] < 500)}, ensure_ascii=False))
 
 
@@ -297,4 +311,4 @@ if __name__ == "__main__":
         k = yeniden_dizin(sys.argv[1])
         konu_dizini(os.path.join(sys.argv[1], "kararlar", "anayasa-mahkemesi"), k)
     else:
-        main()
+        main(yeni_kip="--yeni" in sys.argv[2:])

@@ -7,6 +7,11 @@ Her kayıt gib/<klasor>/<id>-<baslik>.md olarak yazılır (künye + tam metin).
 Kullanım:
   python3 araclar/gib/gib_tara.py tam [--ozelge-baslangic 2025-09-01]
       Tüm türleri baştan çeker. Özelgeler yalnızca verilen tarihten itibaren.
+  python3 araclar/gib/gib_tara.py guncelle --gun 4
+      Yalnızca son N gün: tarihi son N gün içinde olan kayıtlar yazılır; sayfalar yeniden eskiye
+      okunur ve tamamı sınırdan eski bir sayfada durulur. Tarih alanı olmayan türlerde yalnızca
+      ilk sayfa okunur. Kanun maddeleri taranmaz (değişiklikler Resmî Gazete taramasıyla izlenir).
+      Kullanıcı talimatı (14.12.2026): kullanıcı aksini söylemedikçe görevler 4 günden eskiyi taramaz.
   python3 araclar/gib/gib_tara.py guncelle
       Tümünü yeniden tarar (API güncellenme tarihine göre sıralamaya izin
       vermiyor), yalnızca yeni/değişen dosyaları yazar ve gib/GUNLUK.md'ye ekler.
@@ -14,7 +19,7 @@ Kullanım:
       dizinde ⚠ ile işaretlenir, o gün 5 yılı dolanlar günlüğe yazılır.
 """
 import argparse, json, os, re, sys, time, urllib.request, html as htmlmod
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 try:
     from bs4 import BeautifulSoup
@@ -184,19 +189,29 @@ def durum_yaz(d):
     json.dump(d, open(os.path.join(KOK, "_durum.json"), "w"), ensure_ascii=False, indent=1)
 
 
-def tara(ozelge_bas):
-    """Tüm türleri çeker; yalnızca yeni/değişen dosyaları yazar ve listesini döndürür."""
+def tara(ozelge_bas, gun_siniri=None):
+    """Tüm türleri çeker; yalnızca yeni/değişen dosyaları yazar ve listesini döndürür.
+    gun_siniri (YYYY-AA-GG) verilirse yalnızca tarihi bu günden yeni olan kayıtlar işlenir."""
     degisen = []
     for tur, (_, ad, ta, _) in TURLER.items():
         sirala = ta if tur == "ozelge" else "id"
         sayfa, n = 0, 0
+        boyut = 100 if gun_siniri else 500
         while True:
-            rc = istek(tur, sayfa, 500, sirala)
+            rc = istek(tur, sayfa, boyut, sirala)
             dur = False
-            for k in rc.get("content") or []:
+            icerik = rc.get("content") or []
+            if gun_siniri:
+                if not ta:  # tarih alanı yok: yalnızca ilk sayfa
+                    dur = True
+                elif icerik and all(tarih(k, ta) and tarih(k, ta) < gun_siniri for k in icerik):
+                    dur = True
+            for k in icerik:
                 if tur == "ozelge" and tarih(k, ta) and tarih(k, ta) < ozelge_bas:
                     dur = True
                     break
+                if gun_siniri and ta and (not tarih(k, ta) or tarih(k, ta) < gun_siniri):
+                    continue
                 yol, d = yaz(tur, k)
                 n += 1
                 if d:
@@ -291,12 +306,13 @@ def kanunlari_tara():
     return degisen
 
 
-def calistir(ozelge_bas, gunluk):
+def calistir(ozelge_bas, gunluk, gun=0):
     durum = durum_oku()
+    gun_siniri = (datetime.now(timezone.utc).date() - timedelta(days=gun)).isoformat() if gun else None
     sinir = bes_yil_siniri()
     ozelge_bas = ozelge_bas or min(durum.get("ozelge_baslangic", sinir), sinir)
     onceki_sinir = durum.get("bes_yil_siniri", sinir)
-    degisen = tara(ozelge_bas) + kanunlari_tara()
+    degisen = tara(ozelge_bas, gun_siniri) + ([] if gun_siniri else kanunlari_tara())
     # son taramadan bu yana 5 yılı dolan belgeler
     yeni_asan = []
     for tur in BES_YIL_TURLER:
@@ -322,7 +338,7 @@ def calistir(ozelge_bas, gunluk):
             blok += f"\n**5 yılı dolan belgeler ({len(yeni_asan)}):**\n\n" + "".join(
                 f"- ⚠ {a} {t} — {f}\n" for a, t, f in yeni_asan)
         open(g, "w", encoding="utf-8").write(bas + "\n" + blok + govde)
-    print(json.dumps({"degisen": len(degisen), "liste": degisen[:50], "bes_yil_siniri": sinir,
+    print(json.dumps({"degisen": len(degisen), "liste": degisen[:50], "bes_yil_siniri": sinir, "gun_siniri": gun_siniri,
                       "bes_yili_yeni_dolan": yeni_asan}, ensure_ascii=False, indent=1))
 
 
@@ -330,8 +346,9 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("kip", choices=["tam", "guncelle", "dizin"])
     ap.add_argument("--ozelge-baslangic", default=None)
+    ap.add_argument("--gun", type=int, default=0, help="yalnızca son N günün kayıtları (0: tümü)")
     a = ap.parse_args()
     if a.kip in ("tam", "guncelle"):
-        calistir(a.ozelge_baslangic, gunluk=(a.kip == "guncelle"))
+        calistir(a.ozelge_baslangic, gunluk=(a.kip == "guncelle"), gun=a.gun)
     else:
         print(dizin_yaz())

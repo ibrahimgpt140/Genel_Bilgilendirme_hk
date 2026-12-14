@@ -16,7 +16,11 @@ Kapsam
   - Listeden çıkan (mülga olabilecek) kayıtlar silinmez, raporlanır.
 
 Kullanım
-  python3 araclar/mevzuat/mevzuat_tara.py guncelle [--kuru] [--sinir N]
+  python3 araclar/mevzuat/mevzuat_tara.py guncelle [--kuru] [--sinir N] [--gun N]
+      --gun N: yalnızca son N gün. Depodaki metinlerin siteyle yeniden karşılaştırılması (değişiklik
+      kontrolü) ve haftalık CB kararı kontrolü yapılmaz; yalnızca Resmî Gazete tarihi son N gün içinde
+      olan yeni kayıtlar eklenir. Kullanıcı talimatı (14.12.2026): kullanıcı aksini söylemedikçe
+      görevler 4 günden eskiyi taramaz.
   python3 araclar/mevzuat/mevzuat_tara.py haftalik   # guncelle + CB kararlarının değişiklik kontrolü
   python3 araclar/mevzuat/mevzuat_tara.py ilgili     # yalnızca meslekle ilgili diğer tebliğ ve yönetmelikler
 Çıktı: son satırda JSON özet; değişiklikler GUNLUK-mevzuat.md dosyasına eklenir.
@@ -490,9 +494,31 @@ def paralel(fonk, isler, n=6):
     return sonuc, hata
 
 
+GUN_SINIRI = None  # --gun verilirse datetime.date
+
+
+def rg_tarihi(k):
+    t = (k.get("resmiGazeteTarihi") or "").strip()[:10]
+    for f in ("%d.%m.%Y", "%Y-%m-%d", "%d/%m/%Y"):
+        try:
+            return datetime.datetime.strptime(t, f).date()
+        except ValueError:
+            pass
+    return None
+
+
+def gun_suz(yeniler, rapor, anahtar=lambda x: x):
+    """--gun verildiyse yalnızca RG tarihi sınırdan yeni olanları bırakır."""
+    if not GUN_SINIRI:
+        return yeniler
+    kalan = [x for x in yeniler if (rg_tarihi(anahtar(x)) or datetime.date.min) >= GUN_SINIRI]
+    rapor["gun_disi_atlanan"] = rapor.get("gun_disi_atlanan", 0) + len(yeniler) - len(kalan)
+    return kalan
+
+
 def calistir(kip, kuru, sinir):
     rapor = {"tarih": BUGUN_TR, "kip": kip, "kuru": kuru, "degisen": [], "yeni": [], "hata": [], "listede_yok": [],
-             "metinsiz": []}
+             "metinsiz": [], "gun_siniri": GUN_SINIRI.isoformat() if GUN_SINIRI else None}
     if kip == "ilgili":  # yalnızca meslekle ilgili diğer mevzuat bölümü
         ilgili_tara(rapor, {}, kuru, sinir)
         if not kuru:
@@ -501,13 +527,14 @@ def calistir(kip, kuru, sinir):
     htmls, pdfler = envanter()
     print(f"envanter: {len(htmls)} metin dosyası, {len(pdfler)} PDF kaynaklı kanun", file=sys.stderr, flush=True)
 
-    # 1) değişiklik kontrolü
-    ok, hata = paralel(lambda k: pdf_kontrol(k, kuru), pdfler)
-    rapor["degisen"] += [dict(r, tur="Kanun") for _, r in ok if r]
-    rapor["hata"] += [{"yol": k["dir"].relative_to(KOK).as_posix(), "hata": e} for k, e in hata]
-    ok, hata = paralel(lambda k: html_kontrol(k, kuru), htmls)
-    rapor["degisen"] += [dict(r, tur="Metin") for _, r in ok if r]
-    rapor["hata"] += [{"yol": k["yol"].relative_to(KOK).as_posix(), "hata": e} for k, e in hata]
+    # 1) değişiklik kontrolü (--gun verildiyse yapılmaz: değişiklikler Resmî Gazete taramasıyla izlenir)
+    if not GUN_SINIRI:
+        ok, hata = paralel(lambda k: pdf_kontrol(k, kuru), pdfler)
+        rapor["degisen"] += [dict(r, tur="Kanun") for _, r in ok if r]
+        rapor["hata"] += [{"yol": k["dir"].relative_to(KOK).as_posix(), "hata": e} for k, e in hata]
+        ok, hata = paralel(lambda k: html_kontrol(k, kuru), htmls)
+        rapor["degisen"] += [dict(r, tur="Metin") for _, r in ok if r]
+        rapor["hata"] += [{"yol": k["yol"].relative_to(KOK).as_posix(), "hata": e} for k, e in hata]
 
     # 2) yeni kayıtlar
     var_html = {(k["tur"], str(k["no"]), str(k["tertip"])) for k in htmls}
@@ -541,6 +568,7 @@ def calistir(kip, kuru, sinir):
                 if anahtar == "teblig":  # yalnızca genel tebliğ klasöründekiler takip edilir
                     eksik = [k for k in eksik if "genel-tebligler" in k["yol"].parts]
                 rapor["listede_yok"] += [k["yol"].relative_to(KOK).as_posix() for k in eksik]
+        yeniler = gun_suz(yeniler, rapor)
         if sinir:
             yeniler = yeniler[:sinir]
         print(f"{tur_ad}: listede {len(lst)}, yeni {len(yeniler)}", file=sys.stderr, flush=True)
@@ -578,6 +606,7 @@ def calistir(kip, kuru, sinir):
             continue
         sec = [k for k in lst if sgk_mi(k["mevAdi"])]
         yeniler = [k for k in sec if (int(k["mevzuatTur"]), str(k["mevzuatNo"]), str(k["mevzuatTertip"])) not in var_html]
+        yeniler = gun_suz(yeniler, rapor)
         if sinir:
             yeniler = yeniler[:sinir]
         print(f"SGK {tur_ad}: seçilen {len(sec)}, yeni {len(yeniler)}", file=sys.stderr, flush=True)
@@ -599,7 +628,7 @@ def calistir(kip, kuru, sinir):
     ilgili_tara(rapor, listeler, kuru, sinir)
 
     # 3) haftalık: CB kararlarının değişiklik kontrolü (PDF metni)
-    if kip == "haftalik" and "cbkarar" in listeler:
+    if kip == "haftalik" and "cbkarar" in listeler and not GUN_SINIRI:
         env = pdf_kayit_envanteri("kararlar")
 
         def cb_kontrol(k):
@@ -647,6 +676,7 @@ def ilgili_tara(rapor, listeler, kuru, sinir):
         sec = [(k, ilgili_grup(k["mevAdi"], k["mevzuatNo"], ek)) for k in lst]
         sec = [(k, g) for k, g in sec if g]
         yeniler = [(k, g) for k, g in sec if (int(k["mevzuatTur"]), str(k["mevzuatNo"]), str(k["mevzuatTertip"])) not in var_html]
+        yeniler = gun_suz(yeniler, rapor, anahtar=lambda x: x[0])
         if sinir:
             yeniler = yeniler[:sinir]
         print(f"İlgili {tur_ad}: seçilen {len(sec)}, yeni {len(yeniler)}", file=sys.stderr, flush=True)
@@ -709,7 +739,11 @@ def main():
     ap.add_argument("kip", choices=["guncelle", "haftalik", "ilgili"])
     ap.add_argument("--kuru", action="store_true", help="hiçbir dosyaya yazma, yalnızca raporla")
     ap.add_argument("--sinir", type=int, default=0, help="tür başına en çok N yeni kayıt (deneme için)")
+    ap.add_argument("--gun", type=int, default=0, help="yalnızca RG tarihi son N gün içinde olan yeni kayıtlar; değişiklik kontrolü yok")
     a = ap.parse_args()
+    global GUN_SINIRI
+    if a.gun:
+        GUN_SINIRI = BUGUN - datetime.timedelta(days=a.gun)
     r = calistir(a.kip, a.kuru, a.sinir)
     ozet = dict(r)
     ozet["yeni_sayi"] = len(r["yeni"])

@@ -1,5 +1,12 @@
 # GİB mevzuat değişiklik günlüğü
 
+## 2026-12-15 taraması (0 yeni/güncellenen)
+
+
+**5 yılı dolan belgeler (1):**
+
+- ⚠ Özelge 2021-12-14 — 32047-bina-insaat-harci-uzerinden-kdv-hesaplanip-hesaplanmayacagi-hk.md
+
 ## 2026-12-14 taraması (2 yeni/güncellenen)
 
 - **Cumhurbaşkanı Kararı** 2026-12-13 — [Bazı Mallara Uygulanan Özel Tüketim Vergisi Tutarlarının Yeniden Belirlenmesi Hakkında Karar (Karar Sayısı: 12129)](cbk/473-bazi-mallara-uygulanan-ozel-tuketim-vergisi-tutarlarinin-yeniden-belir.md)

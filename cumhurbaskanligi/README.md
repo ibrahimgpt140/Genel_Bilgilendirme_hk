@@ -7,13 +7,23 @@ kullanmadan önce resmî metinle teyit ediniz.
 | Klasör | İçerik | Dosya |
 |---|---|---|
 | `kararnameler/` | Cumhurbaşkanlığı Kararnameleri, işlenmiş güncel metin (her gün değişiklik kontrolü) | 33 |
-| `kararlar/<yıl>/` | Cumhurbaşkanı Kararları, PDF'ten çıkarılan metin (yeni kararlar her gün, değişiklik kontrolü haftalık) | 4412 |
-| `genelgeler/<yıl>/` | Cumhurbaşkanlığı Genelgeleri, PDF'ten çıkarılan metin | 160 |
+| `kararlar/<yıl>/` | Cumhurbaşkanı Kararları, PDF'ten çıkarılan metin (yeni kararlar her gün, değişiklik kontrolü haftalık) | 4422 |
+| `genelgeler/<yıl>/` | Cumhurbaşkanlığı Genelgeleri, PDF'ten çıkarılan metin | 161 |
 
 ## Cumhurbaşkanı Kararları dizini (en yeni önce)
 
 | RG tarihi | Sayı | Karar | Dosya |
 |---|---|---|---|
+| 13.12.2026 | 12129 | 4760 SAYILI ÖZEL TÜKETİM VERGİSİ KANUNUNA EKLİ (III) SAYILI LİSTENİN (A) CETVELİNDE YER ALAN BAZI MALLARA UYGULANACAK ASGARİ MAKTU VERGİ TUTARININ YENİDEN BELİR | `kararlar/2026/12129-4760-sayili-ozel-tuketim-vergisi-kanununa-ekli-iii-sayili-listenin-a-c.txt` |
+| 13.12.2026 | 12128 | BİRLEŞMİŞ MİLLETLER GÜVENLİK KONSEYİNİN 1267 (1999), 1988 (2011), 1989 (2011) VE 2253 (2015) SAYILI KARARLARIYLA LİSTELENEN KİŞİ, KURULUŞ VEYA ORGANİZASYONLARIN | `kararlar/2026/12128-birlesmis-milletler-guvenlik-konseyinin-1267-1999-1988-2011-1989-2011.txt` |
+| 12.12.2026 | 2026433 | KAMU GÖZETİMİ, MUHASEBE VE DENETİM STANDARTLARI KURUMUNA AİT BOŞ KADROLARDA DEĞİŞİKLİK YAPILMASI HAKKINDA KARAR (KARAR: 2026/433) | `kararlar/2026/2026433-kamu-gozetimi-muhasebe-ve-denetim-standartlari-kurumuna-ait-bos-kadrol.txt` |
+| 11.12.2026 | 12117 | POLİETİLEN TEREFTALAT CİPS İTHALATINDA KORUNMA ÖNLEMİ UYGULANMASINA İLİŞKİN KARAR (KARAR SAYISI: 12117) | `kararlar/2026/12117-polietilen-tereftalat-cips-ithalatinda-korunma-onlemi-uygulanmasina-il.txt` |
+| 11.12.2026 | 12116 | ŞANLIURFA İLİ, HALİLİYE İLÇESİ SINIRLARI İÇERİSİNDE BULUNAN BAZI TAŞINMAZLAR İLE ÜZERLERİNDEKİ MUHDESATIN, EYYÜBİYE-HALİLİYE HAFİF RAYLI SİSTEM 1. AŞAMA HATTI İ | `kararlar/2026/12116-sanliurfa-ili-haliliye-ilcesi-sinirlari-icerisinde-bulunan-bazi-tasinm.txt` |
+| 11.12.2026 | 12115 | 154 KV EMİRGAZİ-TUZGÖLÜ ENERJİ İLETİM HATTI PROJESİ KAPSAMINDA BAZI TAŞINMAZLARIN TÜRKİYE ELEKTRİK İLETİM ANONİM ŞİRKETİ GENEL MÜDÜRLÜĞÜ TARAFINDAN ACELE KAMULA | `kararlar/2026/12115-154-kv-emirgazi-tuzgolu-enerji-iletim-hatti-projesi-kapsaminda-bazi-ta.txt` |
+| 11.12.2026 | 12114 | MERSİN İLİ, TOROSLAR İLÇESİ RESULKÖY MAHALLESİ SINIRLARI İÇERİSİNDE BULUNAN BAZI TAŞINMAZLARIN, "MERSİN-TARSUS PROJESİ (PAMUKLUK)" KAPSAMINDA BULUNAN MERSİN PAM | `kararlar/2026/12114-mersin-ili-toroslar-ilcesi-resulkoy-mahallesi-sinirlari-icerisinde-bul.txt` |
+| 11.12.2026 | 12113 | ŞANLIURFA İLİ, EYYÜBİYE İLÇESİ, ONİKİLER VE ŞIHMAKSUT MAHALLELERİ SINIRLARI İÇERİSİNDE BULUNAN BAZI TAŞINMAZLAR İLE ÜZERLERİNDEKİ MUHDESATIN, EYYÜP PEYGAMBER CA | `kararlar/2026/12113-sanliurfa-ili-eyyubiye-ilcesi-onikiler-ve-sihmaksut-mahalleleri-sinirl.txt` |
+| 11.12.2026 | 12112 | ÇORUM İLİ, ALACA İLÇESİNDE BULUNAN BAZI YERLERDE ARAZİ TOPLULAŞTIRMASI VE TARLA İÇİ GELİŞTİRME HİZMETLERİ YAPILMASI HAKKINDA KARAR (KARAR SAYISI: 12112) | `kararlar/2026/12112-corum-ili-alaca-ilcesinde-bulunan-bazi-yerlerde-arazi-toplulastirmasi.txt` |
+| 10.12.2026 | 12108 | TARIM SİGORTALARI HAVUZU TARAFINDAN 2026 YILINDA KAPSAMA ALINACAK RİSKLER, ÜRÜNLER VE BÖLGELER İLE PRİM DESTEĞİ ORANLARINA İLİŞKİN KARARDA DEĞİŞİKLİK YAPILMASIN | `kararlar/2026/12108-tarim-sigortalari-havuzu-tarafindan-2026-yilinda-kapsama-alinacak-risk.txt` |
 | 05.12.2026 | 12091 | BAYBURT-GÜMÜŞHANE HAVALİMANI ÜSTYAPI TESİSLERİ VE MÜTEFERRİK İŞLER İNŞAATI İŞİ KAPSAMINDA, HAVALİMANI GİRİŞİNİN D052 BAYBURT-ERZİNCAN DEVLET YOLU ÜZERİNDEN SAĞL | `kararlar/2026/12091-bayburt-gumushane-havalimani-ustyapi-tesisleri-ve-muteferrik-isler-ins.txt` |
 | 05.12.2026 | 12090 | AKSARAY-ULUKIŞLA-YENİCE KESİMİ 2. KISIM (KM: 20+400.00-55+001.00) YÜKSEK STANDARTLI DEMİRYOLU HATTI PROJESİNİN BELİRLENEN İŞ PROGRAMINA VE TAAHHÜT EDİLEN SÜRELE | `kararlar/2026/12090-aksaray-ulukisla-yenice-kesimi-2-kisim-km-20-400-00-55-001-00-yuksek-s.txt` |
 | 05.12.2026 | 12089 | HALKALI-ISPARTAKULE-ÇERKEZKÖY YÜKSEK STANDARTLI DEMİRYOLU PROJESİNİN KM:41+120-60+435 ARASINDAKİ KESİMİNDE GERÇEKLEŞTİRİLEN GÜZERGÂH REVİZYONU NEDENİYLE BAZI TA | `kararlar/2026/12089-halkali-ispartakule-cerkezkoy-yuksek-standartli-demiryolu-projesinin-k.txt` |

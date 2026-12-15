@@ -2,6 +2,22 @@
 
 `araclar/mevzuat/mevzuat_tara.py` her çalıştığında değişen ve yeni eklenen kayıtları buraya yazar (en yeni üstte).
 
+## 15.12.2026 (guncelle)
+
+**Yeni (11)**
+
+- Cumhurbaşkanı Kararı 12129 — 4760 SAYILI ÖZEL TÜKETİM VERGİSİ KANUNUNA EKLİ (III) SAYILI LİSTENİN (A) CETVELİNDE YER ALAN BAZI MALLARA UYGULANACAK ASGARİ MAKTU VERGİ TUTARININ YENİDEN BELİRLENMESİ HAKKINDA KARAR (KARAR SAYISI: 12129) (RG 13.12.2026) → `cumhurbaskanligi/kararlar/2026/12129-4760-sayili-ozel-tuketim-vergisi-kanununa-ekli-iii-sayili-listenin-a-c.txt`
+- Cumhurbaşkanı Kararı 12128 — BİRLEŞMİŞ MİLLETLER GÜVENLİK KONSEYİNİN 1267 (1999), 1988 (2011), 1989 (2011) VE 2253 (2015) SAYILI KARARLARIYLA LİSTELENEN KİŞİ, KURULUŞ VEYA ORGANİZASYONLARIN TASARRUFUNDA BULUNAN MALVARLIĞININ DONDURULMASI HAKKINDAKİ 30/9/2013 TARİHLİ VE 2013/5428 SAYILI BAKANLAR KURULU KARARININ EKİ (1) SAYILI LİSTEDE DEĞİŞİKLİK YAPILMASINA İLİŞKİN KARAR (KARAR SAYISI: 12128) (RG 13.12.2026) → `cumhurbaskanligi/kararlar/2026/12128-birlesmis-milletler-guvenlik-konseyinin-1267-1999-1988-2011-1989-2011.txt`
+- Cumhurbaşkanı Kararı 2026433 — KAMU GÖZETİMİ, MUHASEBE VE DENETİM STANDARTLARI KURUMUNA AİT BOŞ KADROLARDA DEĞİŞİKLİK YAPILMASI HAKKINDA KARAR (KARAR: 2026/433) (RG 12.12.2026) → `cumhurbaskanligi/kararlar/2026/2026433-kamu-gozetimi-muhasebe-ve-denetim-standartlari-kurumuna-ait-bos-kadrol.txt`
+- Cumhurbaşkanı Kararı 12117 — POLİETİLEN TEREFTALAT CİPS İTHALATINDA KORUNMA ÖNLEMİ UYGULANMASINA İLİŞKİN KARAR (KARAR SAYISI: 12117) (RG 11.12.2026) → `cumhurbaskanligi/kararlar/2026/12117-polietilen-tereftalat-cips-ithalatinda-korunma-onlemi-uygulanmasina-il.txt`
+- Cumhurbaşkanı Kararı 12116 — ŞANLIURFA İLİ, HALİLİYE İLÇESİ SINIRLARI İÇERİSİNDE BULUNAN BAZI TAŞINMAZLAR İLE ÜZERLERİNDEKİ MUHDESATIN, EYYÜBİYE-HALİLİYE HAFİF RAYLI SİSTEM 1. AŞAMA HATTI İLE ŞANLIURFA EĞİTİM VE ARAŞTIRMA HASTANESİ ÖNÜ KATLI KAVŞAK PROJESİ KAPSAMINDA ŞANLIURFA BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI TARAFINDAN ACELE KAMULAŞTIRILMASI HAKKINDA KARAR (KARAR SAYISI: 12116) (RG 11.12.2026) → `cumhurbaskanligi/kararlar/2026/12116-sanliurfa-ili-haliliye-ilcesi-sinirlari-icerisinde-bulunan-bazi-tasinm.txt`
+- Cumhurbaşkanı Kararı 12115 — 154 KV EMİRGAZİ-TUZGÖLÜ ENERJİ İLETİM HATTI PROJESİ KAPSAMINDA BAZI TAŞINMAZLARIN TÜRKİYE ELEKTRİK İLETİM ANONİM ŞİRKETİ GENEL MÜDÜRLÜĞÜ TARAFINDAN ACELE KAMULAŞTIRILMASI HAKKINDA KARAR (KARAR SAYISI: 12115) (RG 11.12.2026) → `cumhurbaskanligi/kararlar/2026/12115-154-kv-emirgazi-tuzgolu-enerji-iletim-hatti-projesi-kapsaminda-bazi-ta.txt`
+- Cumhurbaşkanı Kararı 12114 — MERSİN İLİ, TOROSLAR İLÇESİ RESULKÖY MAHALLESİ SINIRLARI İÇERİSİNDE BULUNAN BAZI TAŞINMAZLARIN, "MERSİN-TARSUS PROJESİ (PAMUKLUK)" KAPSAMINDA BULUNAN MERSİN PAMUKLUK BARAJI İÇMESUYU İSALE HATTININ GERÇEKLEŞTİRİLMESİ AMACIYLA MERSİN SU VE KANALİZASYON İDARESİ GENEL MÜDÜRLÜĞÜ TARAFINDAN ACELE KAMULAŞTIRILMASI HAKKINDA KARAR (KARAR SAYISI: 12114) (RG 11.12.2026) → `cumhurbaskanligi/kararlar/2026/12114-mersin-ili-toroslar-ilcesi-resulkoy-mahallesi-sinirlari-icerisinde-bul.txt`
+- Cumhurbaşkanı Kararı 12113 — ŞANLIURFA İLİ, EYYÜBİYE İLÇESİ, ONİKİLER VE ŞIHMAKSUT MAHALLELERİ SINIRLARI İÇERİSİNDE BULUNAN BAZI TAŞINMAZLAR İLE ÜZERLERİNDEKİ MUHDESATIN, EYYÜP PEYGAMBER CADDESİNDE UYGULAMA İMAR PLANINA GÖRE YAPILACAK YOL GENİŞLETME ÇALIŞMALARI KAPSAMINDA ŞANLIURFA BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI TARAFINDAN ACELE KAMULAŞTIRILMASI HAKKINDA KARAR (KARAR SAYISI: 12113) (RG 11.12.2026) → `cumhurbaskanligi/kararlar/2026/12113-sanliurfa-ili-eyyubiye-ilcesi-onikiler-ve-sihmaksut-mahalleleri-sinirl.txt`
+- Cumhurbaşkanı Kararı 12112 — ÇORUM İLİ, ALACA İLÇESİNDE BULUNAN BAZI YERLERDE ARAZİ TOPLULAŞTIRMASI VE TARLA İÇİ GELİŞTİRME HİZMETLERİ YAPILMASI HAKKINDA KARAR (KARAR SAYISI: 12112) (RG 11.12.2026) → `cumhurbaskanligi/kararlar/2026/12112-corum-ili-alaca-ilcesinde-bulunan-bazi-yerlerde-arazi-toplulastirmasi.txt`
+- Cumhurbaşkanı Kararı 12108 — TARIM SİGORTALARI HAVUZU TARAFINDAN 2026 YILINDA KAPSAMA ALINACAK RİSKLER, ÜRÜNLER VE BÖLGELER İLE PRİM DESTEĞİ ORANLARINA İLİŞKİN KARARDA DEĞİŞİKLİK YAPILMASINA DAİR KARAR (KARAR SAYISI: 12108) (RG 10.12.2026) → `cumhurbaskanligi/kararlar/2026/12108-tarim-sigortalari-havuzu-tarafindan-2026-yilinda-kapsama-alinacak-risk.txt`
+- Cumhurbaşkanlığı Genelgesi 15 — Eğitim Süreçlerinin Güvenliği ile İlgili (RG 12/12/2026) → `cumhurbaskanligi/genelgeler/2026/15-egitim-sureclerinin-guvenligi-ile-ilgili.txt`
+
 ## 09.12.2026 (KAYSİS — SGK, artımlı)
 
 **Yeni (3)**

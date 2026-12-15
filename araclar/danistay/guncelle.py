@@ -43,7 +43,7 @@ if hedef:
             f=os.path.join(DANISTAY,'dizin',f"{DAIRE[x['daire']]}-{x['yil']}.csv")
             if os.path.exists(f):
                 for r in csv.DictReader(open(f,encoding='utf-8-sig')):
-                    w.write(json.dumps({'id':r['belge_no'],'daire':r['daire'],'esas':r['esas_no'],'karar':r['karar_no'],'tarih':r['karar_tarihi'],'ksira':int(r['karar_no'].split('/')[1]),'konular':[k for k in r.get('konular','').split('; ') if k]},ensure_ascii=False)+'\n')
+                    w.write(json.dumps({'id':r['belge_no'],'daire':r['daire'],'esas':r['esas_no'],'karar':r['karar_no'],'tarih':r['karar_tarihi'],'ksira':int(r['karar_no'].split('/')[1]),'konular':[k for k in r.get('konular','').split('; ') if k],'alinma':r.get('alinma_tarihi','')},ensure_ascii=False)+'\n')
     subprocess.run([sys.executable,'-I',os.path.join(HERE,'depoya_yaz.py'),REPO,alinma,mevcut,jl,'--',os.path.join(IS,'metin')],check=True)
 print('\n'.join(rapor))
 open(os.path.join(IS,'rapor.txt'),'w').write('\n'.join(rapor))

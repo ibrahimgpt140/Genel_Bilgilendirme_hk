@@ -144,7 +144,12 @@ def madde_metni(url):
     if url.lower().endswith(".pdf") or b[:5] == b"%PDF-":
         t = pdf_metni(b)
         sayfa = max(1, t.count("\f") + 1)
-        if len(re.sub(r"\s", "", t)) < 150 * sayfa:  # metin katmanı yok ya da yalnızca başlık satırı var
+        dolu = len(re.sub(r"\s", "", t))
+        harf = len(re.findall(r"[A-Za-zÇĞİÖŞÜçğıöşüÂâÎîÛû]", t))
+        # Metin katmanı yok, yalnızca başlık satırı var ya da katman bozuk (yazı tipi eşlemesi olmadığı için
+        # harf yerine "$ # !" gibi işaretler çıkıyor). Boşluksuz karakter sayısı bozuk katmanı yakalamadığı için
+        # eşik harf sayısıyla ve harf oranıyla uygulanır.
+        if harf < 150 * sayfa or harf < 0.5 * dolu:
             return ("METİN ÇIKARILAMADI — OCR BEKLİYOR (PDF taranmış görüntü; kaynak PDF'e bakınız)\n\n"
                     + (f"[PDF'ten çıkan kısmi metin]\n{t}" if t else ""))
         return t

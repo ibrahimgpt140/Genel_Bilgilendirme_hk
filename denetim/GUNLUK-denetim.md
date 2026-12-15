@@ -1,5 +1,14 @@
 # Günlük tarama denetimi
 
+## 15.12.2026 — 0 kritik, 1 hata, 2 uyarı
+
+- HATA (TEKRARLAYAN, 10. gün; TEYİT EDİLDİ — dosyadan): betik_hatasi · `araclar/mevzuat/_durum.json` hata 4 (e34f9f0, 10:58) — 11 yeni kayıt yazıldı ama 4 kayıt hatalı; görev "mevzuat" tarihini doğru biçimde 09.12'de bıraktı. Aynı gün ayrı oturumda `--gun 7 --kuru` 0 yeni / 0 hata verdi ve tarih elle 15.12'ye getirildi (5e80053, 16:11). Hata ayrıntısı görev oturumunda; kök neden büyük olasılıkla mevzuat.gov.tr erişimi (dün 403). Öneri: betik hata listesini `_durum.json`'a künyeyle yazmalı ki denetim görebilsin.
+- UYARI (TEKRARLAYAN, 2. gün): görev oturum kaydı okunamadı (list_trigger_runs aracı yok); --gun/--eksik dolaylı kontrol: pencere RG 14→15.12 (1 gün), GİB 14→15.12, mevzuat.gov.tr 09→15.12 (7 gün); tam tarama izi yok.
+- UYARI (TEKRARLAYAN, 2. gün): denetim ortamında resmigazete.gov.tr ve mevzuat.gov.tr 403; Docs 15/12 Danıştay 4. D. E:2026/1500 K:2026/3933 (OCR) resmî PDF'ten teyit edilemedi (depodaki OCR metniyle aynı).
+- DOĞRU: Docs 15/12 kaydı tek, sayı 33461, Seviye A; 5957 s. Kanun tebliği (%27,83; 1.422.886,56 TL; 1/1/2027), Gümrük Seri No 220 (102 md. 3/2 tablo, yayımı tarihinde yürürlük), Milli Emlak 427 (1+3 yıl, toplam 4 yıl) resmî metinle aynı; Yüksek başlıklar fihristte, bağlantılar doğru (-7, -8, -6). GUNLUK-mevzuat.md 15.12 başlıkları ADI satırlarıyla aynı. Görev talimatı komutları argparse ile uyumlu.
+- BİLGİ: SGK KAYSİS commit'te "0 yeni"; ayrı oturumda tarayıcıdan 1039/1039 karşılaştırıldı, eksik yok. Günlük Word raporu depoya yazılmadığı için içeriği denetlenemedi.
+- KAPANDI: `rg_cek.py` çöp metin katmanı hatası düzeltildi (281b48e; 10–15.12 arası 29 bölüm OCR'landı, 12107 s. CBK dahil). OCR geçmiş arşiv tamamlandı (da7d435: 647 belge, bekleyen 0).
+
 ## 14.12.2026 — 0 kritik, 2 hata, 3 uyarı
 
 - HATA (TEKRARLAYAN, 9. gün; bu kez neden farklı): betik_hatasi · `araclar/mevzuat/_durum.json` hata 12 — mevzuat.gov.tr görev ortamında HTTP 403; "mevzuat" tarihi 09.12'de kaldı. Öneri: ortamın izinli alan adlarına www.mevzuat.gov.tr eklenmeli.

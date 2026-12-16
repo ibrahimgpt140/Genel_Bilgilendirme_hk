@@ -2,6 +2,19 @@
 
 `araclar/mevzuat/mevzuat_tara.py` her çalıştığında değişen ve yeni eklenen kayıtları buraya yazar (en yeni üstte).
 
+## 16.12.2026 (guncelle)
+
+**Yeni (1)**
+
+- Cumhurbaşkanı Kararı 12131 — BAZI MALLARA UYGULANAN ÖZEL TÜKETİM VERGİSİ TUTARLARININ YENİDEN BELİRLENMESİ HAKKINDA KARAR (KARAR SAYISI: 12131) (RG 16.12.2026) → `cumhurbaskanligi/kararlar/2026/12131-bazi-mallara-uygulanan-ozel-tuketim-vergisi-tutarlarinin-yeniden-belir.txt`
+
+**mevzuat.gov.tr listesinde artık görünmeyenler (4, silinmedi; mülga olabilir)**
+
+- `tebligler/genel-tebligler/vergi-usul-kanunu/22653-vergi-usul-kanunu-genel-tebligi-sira-no-334.txt`
+- `tebligler/genel-tebligler/vergi-usul-kanunu/39523-vergi-usul-kanunu-genel-tebligi-sira-no-537.txt`
+- `tebligler/genel-tebligler/vergi-usul-kanunu/19032-vergi-usul-kanunu-genel-tebligi-sira-no-430.txt`
+- `tebligler/genel-tebligler/diger/11724-transfer-fiyatlandirmasi-yoluyla-ortulu-kazanc-dagitimi-hakkinda-genel.txt`
+
 ## 15.12.2026 (guncelle)
 
 **Yeni (11)**

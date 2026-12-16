@@ -7,13 +7,14 @@ kullanmadan önce resmî metinle teyit ediniz.
 | Klasör | İçerik | Dosya |
 |---|---|---|
 | `kararnameler/` | Cumhurbaşkanlığı Kararnameleri, işlenmiş güncel metin (her gün değişiklik kontrolü) | 33 |
-| `kararlar/<yıl>/` | Cumhurbaşkanı Kararları, PDF'ten çıkarılan metin (yeni kararlar her gün, değişiklik kontrolü haftalık) | 4422 |
+| `kararlar/<yıl>/` | Cumhurbaşkanı Kararları, PDF'ten çıkarılan metin (yeni kararlar her gün, değişiklik kontrolü haftalık) | 4423 |
 | `genelgeler/<yıl>/` | Cumhurbaşkanlığı Genelgeleri, PDF'ten çıkarılan metin | 161 |
 
 ## Cumhurbaşkanı Kararları dizini (en yeni önce)
 
 | RG tarihi | Sayı | Karar | Dosya |
 |---|---|---|---|
+| 16.12.2026 | 12131 | BAZI MALLARA UYGULANAN ÖZEL TÜKETİM VERGİSİ TUTARLARININ YENİDEN BELİRLENMESİ HAKKINDA KARAR (KARAR SAYISI: 12131) | `kararlar/2026/12131-bazi-mallara-uygulanan-ozel-tuketim-vergisi-tutarlarinin-yeniden-belir.txt` |
 | 13.12.2026 | 12129 | 4760 SAYILI ÖZEL TÜKETİM VERGİSİ KANUNUNA EKLİ (III) SAYILI LİSTENİN (A) CETVELİNDE YER ALAN BAZI MALLARA UYGULANACAK ASGARİ MAKTU VERGİ TUTARININ YENİDEN BELİR | `kararlar/2026/12129-4760-sayili-ozel-tuketim-vergisi-kanununa-ekli-iii-sayili-listenin-a-c.txt` |
 | 13.12.2026 | 12128 | BİRLEŞMİŞ MİLLETLER GÜVENLİK KONSEYİNİN 1267 (1999), 1988 (2011), 1989 (2011) VE 2253 (2015) SAYILI KARARLARIYLA LİSTELENEN KİŞİ, KURULUŞ VEYA ORGANİZASYONLARIN | `kararlar/2026/12128-birlesmis-milletler-guvenlik-konseyinin-1267-1999-1988-2011-1989-2011.txt` |
 | 12.12.2026 | 2026433 | KAMU GÖZETİMİ, MUHASEBE VE DENETİM STANDARTLARI KURUMUNA AİT BOŞ KADROLARDA DEĞİŞİKLİK YAPILMASI HAKKINDA KARAR (KARAR: 2026/433) | `kararlar/2026/2026433-kamu-gozetimi-muhasebe-ve-denetim-standartlari-kurumuna-ait-bos-kadrol.txt` |
@@ -178,7 +179,6 @@ kullanmadan önce resmî metinle teyit ediniz.
 | 16.08.2026 | 11626 | EKLİ HARİTA İLE KOORDİNAT LİSTESİNDE SINIRLARI BELİRTİLEN ALANIN "FETHİYE-KAŞ DENİZ MİLLİ PARKI" OLARAK BELİRLENMESİ HAKKINDA KARAR (KARAR SAYISI: 11626) | `kararlar/2026/11626-ekli-harita-ile-koordinat-listesinde-sinirlari-belirtilen-alanin-fethi.txt` |
 | 15.08.2026 | 11625 | 2026-2027 EĞİTİM-ÖĞRETİM YILINDA YÜKSEKÖĞRETİM KURUMLARINDA CARİ HİZMET MALİYETLERİNE ÖĞRENCİ KATKISI OLARAK ALINACAK KATKI PAYLARI VE ÖĞRENİM ÜCRETLERİNİN TESP | `kararlar/2026/11625-2026-2027-egitim-ogretim-yilinda-yuksekogretim-kurumlarinda-cari-hizme.txt` |
 | 15.08.2026 | 11624 | BİRLEŞMİŞ MİLLETLER GÜVENLİK KONSEYİNİN 1267 (1999), 1988 (2011), 1989 (2011) VE 2253 (2015) SAYILI KARARLARIYLA LİSTELENEN KİŞİ, KURULUŞ VEYA ORGANİZASYONLARIN | `kararlar/2026/11624-birlesmis-milletler-guvenlik-konseyinin-1267-1999-1988-2011-1989-2011.txt` |
-| 13.08.2026 | 11606 | BAZI MALLARA UYGULANAN ÖZEL TÜKETİM VERGİSİ TUTARLARININ YENİDEN BELİRLENMESİ HAKKINDA KARAR (KARAR SAYISI: 11606) | `kararlar/2026/11606-bazi-mallara-uygulanan-ozel-tuketim-vergisi-tutarlarinin-yeniden-belir.txt` |
 | 09.08.2026 | 11580 | 400/33 KV BAŞKENT OSB TRANSFORMATÖR MERKEZİ SAHASI PROJESİ KAPSAMINDA BAZI TAŞINMAZLARIN TÜRKİYE ELEKTRİK İLETİM ANONİM ŞİRKETİ GENEL MÜDÜRLÜĞÜ TARAFINDAN ACELE | `kararlar/2026/11580-400-33-kv-baskent-osb-transformator-merkezi-sahasi-projesi-kapsaminda.txt` |
 | 09.08.2026 | 11579 | ERZİNCAN İLİ, MERKEZ İLÇESİ, KARAAĞAÇ MAHALLESİ SINIRLARI İÇERİSİNDE BULUNAN BAZI TAŞINMAZLARIN, BÖLGEDE YÜRÜTÜLEN KENTSEL DÖNÜŞÜM VE GELİŞİM PROJESİ KAPSAMINDA | `kararlar/2026/11579-erzincan-ili-merkez-ilcesi-karaagac-mahallesi-sinirlari-icerisinde-bul.txt` |
 | 09.08.2026 | 11578 | ŞANLIURFA İLİ, EYYÜBİYE İLÇESİ, BATIKENT MAHALLESİ SINIRLARI İÇERİSİNDE BULUNAN TAŞINMAZLAR İLE ÜZERLERİNDEKİ MUHDESATIN, EVREN SANAYİ SİTESİ KÖPRÜLÜ KAVŞAK PRO | `kararlar/2026/11578-sanliurfa-ili-eyyubiye-ilcesi-batikent-mahallesi-sinirlari-icerisinde.txt` |

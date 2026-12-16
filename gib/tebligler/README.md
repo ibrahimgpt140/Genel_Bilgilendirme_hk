@@ -1,9 +1,11 @@
-# GİB Tebliğ dizini (2497 kayıt)
+# GİB Tebliğ dizini (2499 kayıt)
 
 Kaynak: gib.gov.tr mevzuat. En yeni üstte.
 
 | Tarih | Sayı | Kanun | Başlık |
 |---|---|---|---|
+| 2026-12-16 | 33462 | 213 VERGİ USUL KANUNU | [601 SIRA NOLU VERGİ USUL KANUNU GENEL TEBLİĞİ (SIRA NO: 465)’NDE DEĞİŞİKLİK YAPILMASINA DAİR TEBLİĞ](11925-601-sira-nolu-vergi-usul-kanunu-genel-tebligi-sira-no-465-nde-degisikl.md) |
+| 2026-12-16 | 33462 | 213 VERGİ USUL KANUNU | [600 SIRA NOLU VERGİ USUL KANUNU GENEL TEBLİĞİ (SIRA NO: 435)’NDE DEĞİŞİKLİK YAPILMASINA DAİR TEBLİĞ](11924-600-sira-nolu-vergi-usul-kanunu-genel-tebligi-sira-no-435-nde-degisikl.md) |
 | 2026-12-03 | 33449 | 6183 AMME ALACAKLARININ TAHSİL USULÜ HAKKINDA KANUN | [TAHSİLAT GENEL TEBLİĞİ  (SERİ:B SIRA NO:21)](11923-tahsilat-genel-tebligi-seri-b-sira-no-21.md) |
 | 2026-11-27 | 33443 | 6183 AMME ALACAKLARININ TAHSİL USULÜ HAKKINDA KANUN | [TAHSİLAT GENEL TEBLİĞİ (SERİ:C SIRA NO:10)](11922-tahsilat-genel-tebligi-seri-c-sira-no-10.md) |
 | 2026-11-24 | 33440 | 213 VERGİ USUL KANUNU | [598 Sıra Nolu Vergi Usul Kanunu Genel Tebliği (Sıra No: 509)’nde Değişiklik Yapılmasına Dair Tebliğ](11920-598-sira-nolu-vergi-usul-kanunu-genel-tebligi-sira-no-509-nde-degisikl.md) |

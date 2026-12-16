@@ -1,9 +1,10 @@
-# GİB Cumhurbaşkanı Kararı dizini (249 kayıt)
+# GİB Cumhurbaşkanı Kararı dizini (250 kayıt)
 
 Kaynak: gib.gov.tr mevzuat. En yeni üstte.
 
 | Tarih | Sayı | Kanun | Başlık |
 |---|---|---|---|
+| 2026-12-16 | 12131 | 4760 ÖZEL TÜKETİM VERGİSİ KANUNU | [Bazı Mallara Uygulanan Özel Tüketim Vergisi Tutarlarının Yeniden Belirlenmesi Hakkında Karar (Karar Sayısı: 12131)](474-bazi-mallara-uygulanan-ozel-tuketim-vergisi-tutarlarinin-yeniden-belir.md) |
 | 2026-12-13 | 12129 | 4760 ÖZEL TÜKETİM VERGİSİ KANUNU | [Bazı Mallara Uygulanan Özel Tüketim Vergisi Tutarlarının Yeniden Belirlenmesi Hakkında Karar (Karar Sayısı: 12129)](473-bazi-mallara-uygulanan-ozel-tuketim-vergisi-tutarlarinin-yeniden-belir.md) |
 | 2026-12-10 | 12107 | 193 GELİR VERGİSİ KANUNU | [193 Sayılı Gelir Vergisi Kanununun 94 üncü Maddesinin İkinci Fıkrası ile 5520 Sayılı Kurumlar Vergisi Kanununun 30 uncu Maddesinin Yedinci Fıkrası Kapsamında Vergi Kesintisi Yapılacak Ülkeler ile Uygulanacak Vergi Kesintisi Oranlarının Belirlenmesine İlişkin Karar (Karar Sayısı: 12107)](472-193-sayili-gelir-vergisi-kanununun-94-uncu-maddesinin-ikinci-fikrasi-i.md) |
 | 2026-11-28 | 12059 | 6802 GİDER VERGİLERİ KANUNU | [6802 Sayılı Gider Vergileri Kanununun 34 üncü Maddesinin Beşinci Fıkrasında Belirtilen Vergi Oranının Yeniden Belirlenmesi Hakkındaki 30/4/2026 Tarihli ve 11263 Sayılı Cumhurbaşkanı Kararının Eki Kararda Değişiklik Yapılması Hakkında Karar (Karar Sayısı: 12059)](471-6802-sayili-gider-vergileri-kanununun-34-uncu-maddesinin-besinci-fikra.md) |

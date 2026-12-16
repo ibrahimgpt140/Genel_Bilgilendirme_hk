@@ -1,5 +1,16 @@
 # GİB mevzuat değişiklik günlüğü
 
+## 2026-12-16 taraması (3 yeni/güncellenen)
+
+- **Tebliğ** 2026-12-16 — [601 SIRA NOLU VERGİ USUL KANUNU GENEL TEBLİĞİ (SIRA NO: 465)’NDE DEĞİŞİKLİK YAPILMASINA DAİR TEBLİĞ](tebligler/11925-601-sira-nolu-vergi-usul-kanunu-genel-tebligi-sira-no-465-nde-degisikl.md)
+- **Tebliğ** 2026-12-16 — [600 SIRA NOLU VERGİ USUL KANUNU GENEL TEBLİĞİ (SIRA NO: 435)’NDE DEĞİŞİKLİK YAPILMASINA DAİR TEBLİĞ](tebligler/11924-600-sira-nolu-vergi-usul-kanunu-genel-tebligi-sira-no-435-nde-degisikl.md)
+- **Cumhurbaşkanı Kararı** 2026-12-16 — [Bazı Mallara Uygulanan Özel Tüketim Vergisi Tutarlarının Yeniden Belirlenmesi Hakkında Karar (Karar Sayısı: 12131)](cbk/474-bazi-mallara-uygulanan-ozel-tuketim-vergisi-tutarlarinin-yeniden-belir.md)
+
+**5 yılı dolan belgeler (2):**
+
+- ⚠ Özelge 2021-12-15 — 33558-konut-yapi-kooperatiflerinin-kurumlar-vergisi-ve-katma-deger-vergisi-k.md
+- ⚠ Özelge 2021-12-15 — 27474-konut-yapi-kooperatiflerinin-kurumlar-vergisi-ve-katma-deger-vergisi-k.md
+
 ## 2026-12-15 taraması (0 yeni/güncellenen)
 
 

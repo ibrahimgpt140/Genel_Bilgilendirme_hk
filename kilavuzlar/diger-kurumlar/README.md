@@ -69,5 +69,5 @@ Arama anahtar kelimeleri: KDV iadesi, istisna, indirim, gider, tevkifat, tasdik,
 | BOBİ FRS eğitim modülü | [BOBİ FRS MODÜL.pdf](kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/BOBİ_FRS/BOBİ%20FRS%20MODÜL.pdf.md) |
 | BOBİ FRS Modül 22: Konsolide finansal tablolar | [Modul_22_Konsolide_Finansal_Tablolar.pdf](kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/BOBİ_FRS/Modul_22_Konsolide_Finansal_Tablolar.pdf.md) |
 | BOBİ FRS ve KÜMİ FRS Kurul kararı (nihai) | [KK_Nihai_(BOBI_KUMI).pdf](kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/KUMI/KK_Nihai_%28BOBI_KUMI%29.pdf.md) |
-| Kamu Gözetimi, Muhasebe ve Denetim Standartları Kurumundan: | [KÜMİ FRS (Web Kurul Kararı enf adj).pdf](kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/KUMI/KÜMİ%20FRS%20%28Web%20Kurul%20Kararı%20enf%20adj%29.pdf.md) |
+| KÜMİ FRS enflasyon düzeltmesi Kurul kararı | [KÜMİ FRS (Web Kurul Kararı enf adj).pdf](kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/KUMI/KÜMİ%20FRS%20%28Web%20Kurul%20Kararı%20enf%20adj%29.pdf.md) |
 | TMS 29 uygulama rehberi (TDS) | [TMS_29_Uygulama_Rehberi.pdf](kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/TDS/TMS_29_Uygulama_Rehberi.pdf.md) |

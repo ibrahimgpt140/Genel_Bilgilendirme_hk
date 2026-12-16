@@ -9,6 +9,7 @@ Gelir İdaresi Başkanlığının yayımladığı rehber, broşür ve kılavuzla
 | `e-ymm/` | e-YMM Tasdik Raporu Teknik Kılavuzu (v5) ve e-YMM Tam Tasdik Raporu Teknik Kılavuzu (v3), metin | intvrg.gib.gov.tr/ymmrapor |
 | `dijital-vd/` | Dijital Vergi Dairesi duyurularına ekli kılavuzlar: 49 No.lu Tebliğ tasdik raporu kılavuzu (27.03.2026), KDV iade listeleri gönderme kılavuzu, defter-beyan 2026, varlık barışı, YMM/SMMM alt kullanıcı | dijital.gib.gov.tr duyuruları |
 | `kdv-iade-rehberleri/` | GİB "KDV İade Rehberleri": iade türüne göre (tam/kısmi istisna, indirimli oran, tevkifat) nakden/mahsuben 149 Word rehberi ve metinleri; dizin `kdv-iade-rehberleri/README.md` | gib.gov.tr › KDV İadeleri Rehberi |
+| `gib-site/` | GİB sitesindeki A grubu belgeler (16.12.2026): 555 açıklayıcı bilgi notu ve mevzuat eki, 211 oran/had tablosu (yararlı bilgiler), 164 duyuru eki, 65 rehber, 48 infografik, 47 beyanname formu, 30 İVD/e-Beyanname kılavuzu; dizin `gib-site/README.md` | gib.gov.tr, cdn.gib.gov.tr, intvrg/ivd/ebeyanname.gib.gov.tr |
 | `ivd-iade-dilekceleri/` | İnternet Vergi Dairesi iade talep dilekçeleri kılavuzları (1A-7), mahsup listesi, hata mesajları, SSS, liste formatları. **Kullanıcı yüklemesi; GİB adresiyle doğrulanmadı** | Kullanıcı (16.12.2026) |
 | `gib-kdv-iade-listeleri-2022-03/` | KDV iade listeleri kılavuzu (Mart 2022) ve analizi | gib.gov.tr |
 

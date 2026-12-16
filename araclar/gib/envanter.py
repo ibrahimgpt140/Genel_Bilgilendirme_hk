@@ -15,6 +15,8 @@ Bu araç dört kaynağı birlikte okur:
   site_dosyalari.csv  sitede bulunan tüm dosya bağlantıları ve depodaki durumu
   eksik.csv           depoda olmayanlar, önceliğe göre (A ilgili, B eski/tarihsel, C ilgisiz)
   sayfalar.csv        taranan sayfalar ve HTTP durumu
+Elle tutulan: depodaki_kopyalar.csv (adres -> depodaki dosya; SHA-256 eşleşmesi, mükerrer adres,
+bilerek atlanan) okunur ve bu adresler VAR sayılır.
 Ham indirmeler --gecici klasöründe tutulur (depoya girmez).
 
 Kullanım:
@@ -144,12 +146,14 @@ def tara(g):
         json.dump({p: dict(sayfalar[p], http=durum.get(p)) for p in sayfalar}, f, ensure_ascii=False)
 
 
-DOSYA = re.compile(r"objectKey=([^\"'\s\\)<>&]+)|(https?://[a-z0-9.\-]*gib\.gov\.tr/[^\"'\s\\)<>]+?"
+DOSYA = re.compile(r"objectKey=([^\"'\s\\<>&]+)|(https?://[a-z0-9.\-]*gib\.gov\.tr/[^\"'\s\\)<>]+?"
                    r"\.(?:pdf|docx?|xlsx?|zip|rar|pptx?|txt|xml|xsd|htm|html))", re.I)
 GORSEL = re.compile(r"\.(png|jpe?g|gif|svg|webp|ico|css|js)$", re.I)
 
 
 def anahtar(s):
+    while s.endswith(")") and s.count(")") > s.count("("):  # Markdown/JS kapanış parantezi
+        s = s[:-1]
     s = urllib.parse.unquote(urllib.parse.unquote(s)).replace("\\u002F", "/").strip()
     return re.sub(r"(?<!:)/{2,}", "/", s)
 
@@ -201,6 +205,10 @@ def depo_durumu(bag):
                           os.path.join(DEPO, "kilavuzlar"), os.path.join(DEPO, "gib", "uluslararasi")],
                          capture_output=True, text=True).stdout.splitlines()
     kaynak = {anahtar(x.split("objectKey=", 1)[1]).lower() for x in kay}
+    kopya = os.path.join(DEPO, "gib", "_envanter", "depodaki_kopyalar.csv")
+    if os.path.exists(kopya):  # aynı belgenin başka adresi veya depoda başka klasördeki kopyası (SHA-256 ile)
+        for r in csv.DictReader(open(kopya)):
+            kaynak.add(anahtar(r["anahtar"]).lower())
     sonuc = {}
     for k in bag:
         kl = k.lower()

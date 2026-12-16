@@ -1,5 +1,7 @@
 # 49 No.lu Tebliğ: tasdik işinde bakılacak GİB belgeleri
 
+> **Önce bakılacak dosya:** [TEMEL-INDIRIM-ISTISNA-MADDELERI.md](TEMEL-INDIRIM-ISTISNA-MADDELERI.md): tasdike bağlı her istisna ve indirimin kanun maddesi, GİB ve mevzuat.gov.tr metinleri, sınırlar, süreler ve GVK 89 bentlerinin durumu.
+
 Bu dosya yalnızca yer gösterir; yorum içermez. Dayanak, Tebliğ metni ve ilgili kanun maddesidir. Alınma ve eşleme: 15.12.2026.
 
 ## Tebliğ ve resmî ekleri

@@ -1,6 +1,6 @@
 # kilavuzlar
 
-Gelir İdaresi Başkanlığının yayımladığı rehber, broşür ve kılavuzlar. Yalnızca gov.tr kaynaklarından alınmıştır.
+Gelir İdaresi Başkanlığının yayımladığı rehber, broşür ve kılavuzlar. Kaynakları gov.tr'dir; yalnızca `ivd-iade-dilekceleri/` kullanıcı yüklemesidir ve ayrıca işaretlenmiştir.
 
 | Klasör | İçerik | Kaynak |
 |---|---|---|
@@ -8,6 +8,7 @@ Gelir İdaresi Başkanlığının yayımladığı rehber, broşür ve kılavuzla
 | `gib-rehberler/` | Gelir vergisi (2021-2026) ve kurumlar vergisi (tamamı) rehber ve broşürlerinin metni; dizin `gib-rehberler/README.md` | gib.gov.tr › Rehberler ve Broşürler |
 | `e-ymm/` | e-YMM Tasdik Raporu Teknik Kılavuzu (v5) ve e-YMM Tam Tasdik Raporu Teknik Kılavuzu (v3), metin | intvrg.gib.gov.tr/ymmrapor |
 | `dijital-vd/` | Dijital Vergi Dairesi duyurularına ekli kılavuzlar: 49 No.lu Tebliğ tasdik raporu kılavuzu (27.03.2026), KDV iade listeleri gönderme kılavuzu, defter-beyan 2026, varlık barışı, YMM/SMMM alt kullanıcı | dijital.gib.gov.tr duyuruları |
+| `ivd-iade-dilekceleri/` | İnternet Vergi Dairesi iade talep dilekçeleri kılavuzları (1A-7), mahsup listesi, hata mesajları, SSS, liste formatları. **Kullanıcı yüklemesi; GİB adresiyle doğrulanmadı** | Kullanıcı (16.12.2026) |
 | `gib-kdv-iade-listeleri-2022-03/` | KDV iade listeleri kılavuzu (Mart 2022) ve analizi | gib.gov.tr |
 
 Metinler PDF'ten otomatik çıkarılmıştır. "OCR İLE ÇEVRİLDİ" notlu metinlerde rakam ve tarihler kaynak PDF'ten teyit edilmeden dayanak gösterilmez. Büyük PDF'ler depoya konmamıştır; her metnin başında kaynak adresi ve SHA-256 değeri vardır.

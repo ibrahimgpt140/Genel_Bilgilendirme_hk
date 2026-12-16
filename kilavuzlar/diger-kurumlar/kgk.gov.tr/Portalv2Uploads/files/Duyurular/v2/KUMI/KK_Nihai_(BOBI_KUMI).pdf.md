@@ -1,6 +1,6 @@
 ---
 tur: "Kamu Gözetimi Kurumu (BOBİ FRS, KÜMİ FRS, TMS 29, hesap planı)"
-baslik: "KÜMİ FRS enflasyon düzeltmesi Kurul kararı"
+baslik: "BOBİ FRS ve KÜMİ FRS Kurul kararı (nihai)"
 kaynak: "https://kgk.gov.tr/Portalv2Uploads/files/Duyurular/v2/KUMI/KK_Nihai_(BOBI_KUMI).pdf"
 gib_sayfa: "kgk.gov.tr (arama sonucu)"
 sayfa: 10
@@ -10,7 +10,7 @@ donusturme: "pdftotext"
 alindi: 2026-12-16
 ---
 
-# KÜMİ FRS enflasyon düzeltmesi Kurul kararı
+# BOBİ FRS ve KÜMİ FRS Kurul kararı (nihai)
 
 > Kaynak PDF depoya konmadı; adres ve SHA-256 yukarıda.
 

@@ -1,0 +1,44 @@
+KAYNAK DOSYA: kilavuzlar/kdv-iade-rehberleri/istisnalar/Gecici30madde/5000_TL_Asmayan_Nakden_Iade.docx
+DÖNÜŞTÜRME: MarkItDown, 16.12.2026. Biçim ve sayılar için kaynak dosyaya bakınız.
+
+**BÜYÜK VE STRATEJİK YATIRIMLARA İLİŞKİN 5.000 TL’Yİ AŞMAYAN NAKDEN İADE REHBERİ**
+
+3065 sayılı KDV Kanununun geçici 30 uncu maddesi kapsamında yapılan büyük ve stratejik yatırımlara ilişkin 5.000 TL’yi aşmayan nakden iade taleplerinde, mükelleflerin takip etmeleri gereken yol ve iade sürecine ilişkin hususlara aşağıda yer verilmiştir.
+
+**1) Beyan Döneminin Tespiti**
+
+Söz konusu istisna, verginin önce uygulanıp sonra iade edilmesi şeklinde düzenlenmiş olduğundan, inşaat işleri nedeniyle yüklenilen ve takvim yılı sonuna kadar indirim yoluyla telafi edilemeyen KDV iade tutarı, en erken izleyen yılın Ocak dönemine en geç izleyen yılın Kasım dönemine ait KDV beyannamesi ile beyan edilerek talep edilebilir.
+
+**2) İade Talep Süreci**
+
+Mükellefler, 1 No.lu KDV Beyannamesini vergilendirme dönemini takip eden ayın yirmidördüncü günü akşamına kadar vermekle yükümlüdürler. Bu istisna 1 No.lu KDV Beyannamesinin “İstisnalar-Diğer İade Hakkı Doğuran İşlemler” kulakçığının "Diğer İade Hakkı Doğuran İşlemler" tablosunda 440 kod numaralı satır aracılığıyla beyan edilir. “Yüklenilen KDV” sütununa işlemin bünyesine giren KDV tutarı yazılır. Mükellefler, 1 No.lu KDV Beyannamesini verdikten sonra standart iade talep dilekçesi ile iade talebinde bulunabilir.
+
+İade talebinde aşağıda belirtilen belgeler aranır:
+
+- [Standart iade talep dilekçesi](http://www.gib.gov.tr/sites/default/files/fileadmin/kdv_iade/Ekler/2B.xlsx)
+
+- İade talep edilen döneme ilişkin [indirilecek KDV listesi](http://www.gib.gov.tr/sites/default/files/fileadmin/kdv_iade/Ekler/EK_31.xls)
+
+- İade hakkı doğuran işleme ait [yüklenilen KDV listesi](http://www.gib.gov.tr/sites/default/files/fileadmin/kdv_iade/Ekler/EK_32.xls)
+
+- [İadesi talep edilen KDV hesaplama tablosu](http://www.gib.gov.tr/sites/default/files/fileadmin/kdv_iade/Ekler/EK_19.pdf)
+
+- Yatırım teşvik belgesi ve eki listenin onaylı örneği
+
+-Yatırım teşvik belgesinde belirtilmemiş olması halinde, yatırımın stratejik yatırım kapsamında olduğunu tevsik eden belgenin onaylı örneği (Yatırım tamamlanıncaya kadar, değişiklik olmaması kaydıyla, bir defa verilir.)
+
+- İade uygulaması kapsamındaki harcamalara ait fatura ve benzeri belgelerin listesi.
+
+Mükellefler Ba ve Bs formlarını, aylık dönemler halinde düzenleyerek takip eden ayın birinci gününden itibaren son günü akşamına kadar göndermekle yükümlüdürler.
+
+Örneğin; mükellef 2014 takvim yılında gerçekleştirmiş olduğu istisna kapsamındaki büyük ve stratejik yatırımlara ilişkin inşaat işleri nedeniyle yüklendiği ve takvim yılı sonuna kadar indirim yoluyla telafi edemediği KDV’yi, en erken Ocak 2015 dönemine ilişkin, 1- 24 Şubat 2015, tarihleri arasında vereceği standart iade talep dilekçesi ile iade talebinde bulunabilir. Bu döneme ilişkin Ba ve Bs formlarının en geç 28 Şubat 2015 tarihinde verilmesi üzerine KDVİRA sistemi yaklaşık 2 iş günü içerisinde rapor üretmekte ve ilgili vergi dairesine göndermektedir. Dolayısıyla mükellefin 2014 takvim yılında gerçekleştirmiş olduğu istisna kapsamındaki inşaat işlerine ilişkin yüklendiği KDV’nin iade talebi KDVİRA raporunun 2 iş günü içerisinde üretilmesi halinde yaklaşık olarak Mart/2015 ayının ilk haftasında değerlendirmeye alınabilecektir.
+
+**3) İade Talebinin Değerlendirilmesi**
+
+Mükelleflerin bu işlemden kaynaklanan 5.000 TL’yi aşmayan nakden iade talepleri vergi inceleme raporu, YMM raporu ve teminat aranmadan yerine getirilir.
+
+Nakden iade için, iade talep dilekçesi ve iade için aranan belgelerin eksiksiz ve tam olarak verilmiş olması gerekir.
+
+Talep, iade talep dilekçesi ve yukarıda sayılan belgelerin tamamlanıp, KDVİRA sistemi tarafından “KDV İadesi Kontrol Raporu”nun üretilmesinden ve teyidi gereken belgelerin teyidinden sonra yerine getirilir. Özel Esaslar kapsamında olumsuzluk bulunan mükelleflerin iade talepleri, KDV Genel Uygulama Tebliğinin (IV/E.ÖZEL ESASLAR) bölümünde yapılan açıklamalara göre yerine getirilir.
+
+HİS Sertifikası sahibi mükelleflerin nakden iade taleplerinde, ibraz edilen belgelere ilişkin olarak KDVİRA sistemi tarafından yapılan sorgulama neticesinde olumsuzluk tespit edilmeyen tutarlar raporun tamamlanma sürecini izleyen beş iş günü içinde iade edilir.

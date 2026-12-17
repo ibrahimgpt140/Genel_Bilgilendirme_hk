@@ -49,6 +49,7 @@ python3 araclar/ara/ara.py madde "VUK 359"  # depodaki madde metni
 python3 araclar/ara/ara.py ara "tecil faizi" --yol resmi-gazete   # Resmî Gazete arşivi (2022-)
 ```
 
+- Gelir/kurumlar vergisi istisna, indirim ve tasdik işlerinde ilk bakılacak dosya `kilavuzlar/teblig-49/TEMEL-INDIRIM-ISTISNA-MADDELERI.md`'dir (49 No.lu Tebliğ tabloları, sınırlar, süreler, GVK 89 bentleri ve madde metinlerine bağlantılar).
 - Resmî Gazete 01.01.2022'den itibaren `resmi-gazete/YYYY/AA/YYYYAAGG.md` dosyalarındadır (fihrist + metin).
 - Taranmış PDF'ler `araclar/ocr/ocr_cevir.py` ile, Word/Excel dosyaları `araclar/donustur/office_md.py` ile yanlarına `.md` olarak metne çevrilir. "OCR İLE ÇEVRİLDİ" notlu metinlerde rakam ve tarihler kaynak PDF'ten teyit edilmeden dayanak gösterilmez.
 - Arama sonucu yalnızca nereye bakılacağını gösterir: dosya açılıp okunur ve 3. bölümdeki çift doğrulama yapılır. Atıf haritası kural tabanlıdır (düzenli ifade); atıf, kaynak metinde görülmeden dayanak gösterilmez.

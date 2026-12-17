@@ -27,7 +27,7 @@ dosyanın geçmişinden (History) görülebilir.
 | `gib/` | gib.gov.tr mevzuatı: 221 kanun madde madde, tüm tebliğ, sirküler, iç genelge, genel yazı, BKK/CBK, gerekçe ve tüm özelgeler (5 yılı aşanlar işaretli); günlük güncellenir (`araclar/gib/gib_tara.py`) |
 | `gib/uluslararasi/cvoa/` | Çifte vergilendirmeyi önleme anlaşmaları: 94 ülke, ÇVÖA özelgeleri ve tebliğleri (gib.gov.tr) |
 | `kararlar/anayasa-mahkemesi/` | Anayasa Mahkemesinin vergiyle ilgili 595 norm denetimi ve 379 bireysel başvuru kararı, konu başlıklarına göre dizinli (anayasa.gov.tr) |
-| `kilavuzlar/` | GİB kılavuzları ve analizleri |
+| `kilavuzlar/` | GİB kılavuzları ve analizleri. Tasdik işlerinde önce [`kilavuzlar/teblig-49/TEMEL-INDIRIM-ISTISNA-MADDELERI.md`](kilavuzlar/teblig-49/TEMEL-INDIRIM-ISTISNA-MADDELERI.md): 49 No.lu Tebliğ'e göre tasdike bağlı indirim ve istisna maddeleri, GVK 89 dahil |
 | `GUNLUK-mevzuat.md` | mevzuat.gov.tr kaynaklı içerikte (kanunlar, tüzükler, genel tebliğler, yönetmelikler, KDVGUT, Cumhurbaşkanlığı mevzuatı) her gün bulunan değişiklikler ve yeni kayıtlar (`araclar/mevzuat/mevzuat_tara.py`) |
 | `araclar/` | yerel tam metin arama ve atıf haritası (`ara/ara.py`, bkz. `araclar/ara/README.md`), mevzuat.gov.tr günlük güncelleme (`mevzuat/mevzuat_tara.py`), toplu paket işleme (`toplu_isle.py`), maddelere bölme (`bol.py`), yapısal analiz (`analiz.py`), eski GİB KDVGUT PDF metni için bölüm ayırma (`bol_kdvgut.py`) ve Danıştay Karar Arama tarama betikleri (`danistay/`) |
 

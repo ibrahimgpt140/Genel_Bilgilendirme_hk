@@ -1,5 +1,14 @@
 # GİB mevzuat değişiklik günlüğü
 
+## 2026-12-17 taraması (0 yeni/güncellenen)
+
+
+**5 yılı dolan belgeler (3):**
+
+- ⚠ Özelge 2021-12-16 — 32154-hara-asim-istasyonlarinda-verilen-asim-hizmetlerinde-kdv-orani.md
+- ⚠ Özelge 2021-12-16 — 27256-faaliyet-konusu-gayrimenkul-acenteligi-olan-mukellefin-aktifinde-yer-a.md
+- ⚠ Özelge 2021-12-16 — 32153-tarim-ve-orman-bakanligi-tarafindan-ruhsatlandirilan-veteriner-ispenci.md
+
 ## 2026-12-16 taraması (3 yeni/güncellenen)
 
 - **Tebliğ** 2026-12-16 — [601 SIRA NOLU VERGİ USUL KANUNU GENEL TEBLİĞİ (SIRA NO: 465)’NDE DEĞİŞİKLİK YAPILMASINA DAİR TEBLİĞ](tebligler/11925-601-sira-nolu-vergi-usul-kanunu-genel-tebligi-sira-no-465-nde-degisikl.md)

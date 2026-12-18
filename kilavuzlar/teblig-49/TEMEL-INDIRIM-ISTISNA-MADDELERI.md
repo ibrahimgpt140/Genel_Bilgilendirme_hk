@@ -7,7 +7,7 @@ not: "Yalnızca yer gösterir ve tebliğ tablosunu madde metinlerine bağlar. Yo
 
 # 49 No.lu Tebliğ ve GVK 89: tasdike bağlı indirim ve istisna maddeleri
 
-Bu dosya, tasdik işlerinde en çok bakılan maddeleri tek yerde toplar. Her satırda iki kaynak vardır: **GİB** (gib.gov.tr, değişiklik notlarıyla madde) ve **mevzuat.gov.tr** (konsolide metin). Çift doğrulama için ikisi de açılır.
+Bu dosya, tasdik işlerinde en çok bakılan maddeleri tek yerde toplar. Usul, süre, ceza, sözleşme, İVD ve çözülmemiş sorular için [TEBLIG-49-TAM-REHBER.md](TEBLIG-49-TAM-REHBER.md); her kalemde raporda bulunacak tespitler için [EK2-KONTROL-LISTESI.md](EK2-KONTROL-LISTESI.md). Her satırda iki kaynak vardır: **GİB** (gib.gov.tr, değişiklik notlarıyla madde) ve **mevzuat.gov.tr** (konsolide metin). Çift doğrulama için ikisi de açılır.
 
 ## 1. Tasdik sınırları ve süreler (Tebliğ md. 4/3-5, 5, 8/3-6, 9, 13)
 

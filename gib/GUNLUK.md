@@ -1,5 +1,13 @@
 # GİB mevzuat değişiklik günlüğü
 
+## 2026-12-18 taraması (1 yeni/güncellenen)
+
+- **Tebliğ** 2026-12-18 — [336 SERİ NOLU GELİR VERGİSİ GENEL TEBLİĞİ (SERİ NO: 309)’NDE DEĞİŞİKLİK  YAPILMASINA DAİR TEBLİĞ](tebligler/11926-336-seri-nolu-gelir-vergisi-genel-tebligi-seri-no-309-nde-degisiklik-y.md)
+
+**5 yılı dolan belgeler (1):**
+
+- ⚠ Özelge 2021-12-17 — 30239-reklama-aracilik-hizmetinde-uygulanan-ciro-priminde-kdv-tevkifati.md
+
 ## 2026-12-17 taraması (0 yeni/güncellenen)
 
 

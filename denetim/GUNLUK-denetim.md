@@ -1,5 +1,14 @@
 # Günlük tarama denetimi
 
+## 19.12.2026 — 0 kritik, 2 hata, 2 uyarı
+
+- HATA (TEKRARLAYAN, 3. gün; TEYİT EDİLDİ — depo içi; açık): betik_hatasi · `araclar/gib/gib_tara.py` calistir() — README sınırı "2021-12-18 tarihinden eski", sayaç 16297; tarihi 2021-12-13…17 olan 11 özelge (ör. 32154, 33558, 27256) hâlâ `bes_yil: gecerli` / "✓ geçerli" (yanlış bilgi niteliğinde). Bugün GİB taranmadı (Cumartesi), durum değişmedi. Öneri: calistir() yeni_asan dosyalarında `bes_yil:` satırını ASILDI yapıp dizin_yaz()'ı sonra çağırmalı.
+- HATA (TEKRARLAYAN, 4. gün; açık): metin_kisa · `cumhurbaskanligi/kararlar/2026/12131-...txt` — 720 bayt, yalnızca kapak; ÖTV tutarları eki yok. Kök neden: `araclar/mevzuat/mevzuat_tara.py` görüntü PDF'i OCR'a almıyor. Öneri: kısa metinli PDF'ler "OCR BEKLİYOR" işaretlenmeli.
+- UYARI (TEKRARLAYAN, 6. gün): denetim ortamında www.resmigazete.gov.tr 403 (ağ izni); 19.12 Docs özetleri depodaki resmî metinden (`resmi-gazete/2026/12/20261219.md`) teyit edildi, canlı siteyle karşılaştırılamadı.
+- UYARI (TEKRARLAYAN, 6. gün): görev oturum kaydı okunamadı (list_trigger_runs aracı yok); dolaylı kontrol: durum/son-tarama.json rg 18.12→19.12, gib/mevzuat 18.12'de kaldı (Cumartesi, iş günü değil — doğru); RG dizinine yalnız 19.12 (11 satır) eklendi; tam tarama izi yok.
+- DOĞRU: görev 10:41'de tetiklendi, SUCCEEDED (10:48); commit dc2ccf4 10:47, push başarılı. Docs 19/12 kaydı tek, sayı 33465, Seviye A, Seviye B/C kalan gün yok; 0 Yüksek + 3 Orta satırı (Yapı Müteahhitleri, Resmî İlan ve Reklam, EPDK yönetmelik + kurul kararları) + 3 İlgisiz + 4 ilan satırı = 11 fihrist satırı. Yapı Müteahhitleri (bilanço/gelir tablosu/ciro, ücretler; md. 20: 1/1/2027) ve Resmî İlan (5953, banka aracılığıyla ödeme, SGK bildirimi/vergi tahakkuku; yayım, 1/1/2027, 1/7/2027) depodaki resmî metinle aynı; bağlantılar (-2, -5, -4, -7.pdf) doğru. Vergi/SGK/gümrük maddesi İlgisiz sayılmamış. Görev talimatı komutları argparse ile uyumlu (araclar'da değişiklik yok).
+- BİLGİ: denetle.py: 0/0/0, 1 bilgi (resmigazete.gov.tr 403). GUNLUK-mevzuat.md'ye bugün bölüm eklenmedi (doğru; mevzuat.gov.tr/KAYSİS taranmadı). Günlük Word raporu depoya yazılmadığı için içeriği denetlenemedi.
+
 ## 18.12.2026 — 0 kritik, 2 hata, 2 uyarı
 
 - HATA (TEKRARLAYAN, 2. gün; TEYİT EDİLDİ — depo içi): betik_hatasi · `araclar/gib/gib_tara.py` calistir() — README sınırı "2021-12-18 tarihinden eski" diye ilerledi ama sayaç hâlâ 16297; tarihi 2021-12-13…17 olan 11 özelge (bugün dolan 30239 dahil; ör. 32154, 33558, 27256) dosyada `bes_yil: gecerli`, dizinde "✓ geçerli" görünüyor (yanlış bilgi niteliğinde). Öneri: calistir() yeni_asan dosyalarında `bes_yil:` satırını ASILDI yapıp dizin_yaz()'ı sonra çağırmalı.

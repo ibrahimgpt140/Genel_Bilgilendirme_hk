@@ -15,7 +15,7 @@ dosyanın geçmişinden (History) görülebilir.
 | `kanunlar/tum/` | mevzuat.gov.tr'deki diğer tüm yürürlükteki kanunlar (905), dizin: `kanunlar/tum/README.md` |
 | `tuzukler/` | Yürürlükteki tüm tüzükler (107) |
 | `tebligler/genel-tebligler/` | Yürürlükteki tüm genel tebliğler (916), konu klasörlerine ayrılmış; dizin: `README.md` |
-| `yonetmelikler/` | YMM tasdik, çalışma usul ve esasları, vergi incelemesi, ticaret sicili, belge basım, gümrük yönetmelikleri |
+| `yonetmelikler/` | YMM tasdik, çalışma usul ve esasları, vergi incelemesi, ticaret sicili, belge basım, gümrük, resmî yazışma ve gizlilik dereceli belge yönetmelikleri |
 | `tebligler/` | Genel tebliğler, sirküler ve özelgeler |
 | `kararlar/danistay/` | Danıştay vergi daireleri ve VDDK kararları (künye + özet + tam metin), karar dizini (`dizin/`), İçtihatları Birleştirme Kurulu kararları (`ibk/`, 98 karar) ve VDDK karar bültenleri ile bültenlerdeki 644 Kurul kararı (`vddk-bultenleri/`) |
 | `cumhurbaskanligi/` | mevzuat.gov.tr'deki Cumhurbaşkanlığı Kararnameleri (işlenmiş güncel metin), Cumhurbaşkanı Kararları ve Cumhurbaşkanlığı Genelgeleri (PDF'ten çıkarılan metin); dizin: `cumhurbaskanligi/README.md` |

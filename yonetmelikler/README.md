@@ -10,3 +10,5 @@ Metinler mevzuat.gov.tr'deki işlenmiş (güncel) halinden alınmıştır (18.11
 | `ticaret-sicili-yonetmeligi/` | Ticaret Sicili Yönetmeliği | RG 27.01.2013 |
 | `vuk-belge-basim-dagitim/` | VUK Uyarınca Kullanılan Belgelerin Basım ve Dağıtımı Hakkında Yönetmelik | RG 02.02.1985 |
 | `gumruk-yonetmeligi/` | Gümrük Yönetmeliği | RG 07.10.2009 |
+| `resmi-yazisma-usul-esaslari/` | Resmî Yazışmalarda Uygulanacak Usul ve Esaslar Hakkında Yönetmelik (kullanıcı yüklemesi, 20.12.2026, DOĞRULANMADI) | RG 10.06.2020 |
+| `gizlilik-dereceli-belgeler/` | Gizlilik Dereceli Belgelerde Uygulanacak Usul ve Esaslar Hakkında Yönetmelik (kullanıcı yüklemesi, 20.12.2026, DOĞRULANMADI) | RG 26.04.2022 |

@@ -1,5 +1,14 @@
 # Günlük tarama denetimi
 
+## 20.12.2026 — 0 kritik, 2 hata, 2 uyarı
+
+- HATA (TEKRARLAYAN, 4. gün; açık): betik_hatasi · `araclar/gib/gib_tara.py` calistir() — `gib/ozelgeler/README.md` sınırı "2021-12-18 tarihinden eski", sayaç hâlâ 16297; 13–17.12.2021 tarihli 11 özelge `bes_yil: gecerli` görünüyor. Bugün GİB taranmadı (Pazar), araclar'da değişiklik yok. Öneri: calistir() yeni_asan dosyalarında `bes_yil:` satırını ASILDI yapıp dizin_yaz()'ı sonra çağırmalı.
+- HATA (TEKRARLAYAN, 5. gün; açık): metin_kisa · `cumhurbaskanligi/kararlar/2026/12131-...txt` — 720 bayt, yalnızca kapak; ÖTV tutarları eki yok. Kök neden: `araclar/mevzuat/mevzuat_tara.py` görüntü PDF'i OCR'a almıyor. Öneri: kısa metinli PDF'ler "OCR BEKLİYOR" işaretlenmeli.
+- UYARI (TEKRARLAYAN, 7. gün): denetim ortamında www.resmigazete.gov.tr 403 (ağ izni); 20.12 Docs özeti depodaki resmî metinden (`resmi-gazete/2026/12/20261220.md`) teyit edildi, canlı siteyle karşılaştırılamadı.
+- UYARI (TEKRARLAYAN, 7. gün): görev oturum kaydı okunamadı (list_trigger_runs aracı yok); dolaylı kontrol: durum/son-tarama.json rg 19.12→20.12, gib/mevzuat 18.12'de kaldı (Pazar, iş günü değil — doğru); RG dizinine yalnız 20.12 (6 satır) eklendi; tam tarama izi yok.
+- DOĞRU: görev 10:41'de tetiklendi, SUCCEEDED (10:44); commit 0f9efd0 10:43, push başarılı. Docs 20/12 kaydı tek, sayı 33466, Seviye A, Seviye B/C kalan gün yok; 0 Yüksek + 1 Orta (Hafif Çelik Binalar yönetmeliği: md. 5 "1/1/2027"→"1/1/2028", md. 2 (ek) 1/1/2028'de yürürlükte — resmî metinle aynı, bağlantı -1 doğru) + 5 İlgisiz (KSÜ lisansüstü yönetmeliği, 3 ilan bölümü, DİBS değerleri) = 6 fihrist satırı. Vergi/SGK/gümrük maddesi yok. Görev talimatı komutları argparse ile uyumlu (araclar'da değişiklik yok).
+- BİLGİ: denetle.py: 0/0/0, 1 bilgi (resmigazete.gov.tr 403). GUNLUK-mevzuat.md'ye bugün bölüm eklenmedi (doğru). Günlük Word raporu depoya yazılmadığı için içeriği denetlenemedi.
+
 ## 19.12.2026 — 0 kritik, 2 hata, 2 uyarı
 
 - HATA (TEKRARLAYAN, 3. gün; TEYİT EDİLDİ — depo içi; açık): betik_hatasi · `araclar/gib/gib_tara.py` calistir() — README sınırı "2021-12-18 tarihinden eski", sayaç 16297; tarihi 2021-12-13…17 olan 11 özelge (ör. 32154, 33558, 27256) hâlâ `bes_yil: gecerli` / "✓ geçerli" (yanlış bilgi niteliğinde). Bugün GİB taranmadı (Cumartesi), durum değişmedi. Öneri: calistir() yeni_asan dosyalarında `bes_yil:` satırını ASILDI yapıp dizin_yaz()'ı sonra çağırmalı.

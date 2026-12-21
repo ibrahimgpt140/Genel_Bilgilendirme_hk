@@ -224,6 +224,20 @@ def pdf_metin(veri):
     return r.stdout.decode("utf-8", "replace")
 
 
+def harf_say(t):
+    return len(re.findall(r"[A-Za-zÇĞİÖŞÜçğıöşüÂâÎîÛû]", t))
+
+
+def metin_zayif(metin, veri):
+    """rg_cek.py ile aynı ölçüt: sayfa başına 150 harften az ya da harf oranı %50'nin altı."""
+    m = re.search(r"Pages:\s+(\d+)", subprocess.run(["pdfinfo", "-"], input=veri, capture_output=True)
+                  .stdout.decode("utf-8", "replace"))
+    sayfa = int(m.group(1)) if m else 1
+    dolu = len(re.sub(r"\s", "", metin))
+    harf = harf_say(metin)
+    return harf < 150 * sayfa or harf < 0.5 * dolu
+
+
 def pdf_tarih(veri):
     r = subprocess.run(["pdfinfo", "-"], input=veri, capture_output=True)
     m = re.search(r"CreationDate:\s*(.+)", r.stdout.decode("utf-8", "replace"))
@@ -356,17 +370,37 @@ def yeni_html(kayit, hedef, tur_ad):
     return hedef.relative_to(KOK).as_posix()
 
 
+def pdf_metin_ocr(veri, url):
+    """PDF metni; metin katmanı zayıfsa OCR'lı metin. (metin, başa eklenecek not) döndürür."""
+    metin = pdf_metin(veri)
+    not_ = ""
+    if metin_zayif(metin, veri):
+        # Metin katmanı yok, yalnızca kapak/imza sayfası okunuyor ya da katman bozuk: OCR'a al
+        # (ör. CBK 12131, 16.12.2026: yalnızca imza sayfası alınmış, ekteki maddeler görüntüydü).
+        try:
+            sys.path.insert(0, str(KOK / "araclar" / "ocr"))
+            from ocr_cevir import ocr, NOT
+            ocr_metin, sayfa = ocr(veri, url, 80)
+            if harf_say(ocr_metin) > harf_say(metin):
+                metin = ocr_metin
+                not_ = NOT.format(sayfa=sayfa, tarih=BUGUN.strftime("%d.%m.%Y")) + "\n\n"
+        except Exception as e:
+            print(f"  OCR yapılamadı ({url}): {e}", file=sys.stderr)
+        if not not_ and len(norm(metin)) < 100:
+            not_ = "METİN ÇIKARILAMADI (PDF taranmış görüntü olabilir; kaynak PDF'e bakınız)\n"
+    return metin, not_
+
+
 def yeni_pdf_metin(kayit, hedef, tur_ad):
     url = kayit.get("url") or ""
     if not url.startswith("http"):
         url = f"{SITE}/MevzuatMetin/{kayit['mevzuatTur']}.{kayit['mevzuatTertip']}.{kayit['mevzuatNo']}.pdf"
     veri = getir(url, ikili=True)
-    metin = pdf_metin(veri)
-    not_ = "" if len(norm(metin)) >= 100 else "METİN ÇIKARILAMADI (PDF taranmış görüntü olabilir; kaynak PDF'e bakınız)\n"
+    metin, not_ = pdf_metin_ocr(veri, url)
     hedef.parent.mkdir(parents=True, exist_ok=True)
     hedef.write_text(baslik_satirlari(kayit, tur_ad, url) + f"PDF SHA-256: {hashlib.sha256(veri).hexdigest()}\n\n" + not_ + metin,
                      encoding="utf-8")
-    return hedef.relative_to(KOK).as_posix(), bool(not_)
+    return hedef.relative_to(KOK).as_posix(), "METİN ÇIKARILAMADI" in not_
 
 
 def yeni_kanun(kayit):
@@ -636,8 +670,11 @@ def calistir(kip, kuru, sinir):
             if not p:
                 return None
             veri = getir(k["url"], ikili=True)
+            eski_metin = p.read_text(encoding="utf-8", errors="replace")
+            if f"PDF SHA-256: {hashlib.sha256(veri).hexdigest()}" in eski_metin:
+                return None  # PDF değişmemiş (OCR'lı metinler pdftotext çıktısıyla karşılaştırılmaz)
             yeni = pdf_metin(veri)
-            bas, govde = ayir(p.read_text(encoding="utf-8", errors="replace"))
+            bas, govde = ayir(eski_metin)
             govde = govde.split("\n\n", 1)[1] if govde.startswith("PDF SHA-256:") and "\n\n" in govde else govde
             if len(norm(yeni)) < 100 or norm(yeni) == norm(govde.replace("METİN ÇIKARILAMADI", "")):
                 return None
@@ -694,12 +731,11 @@ def ilgili_tara(rapor, listeler, kuru, sinir):
             except Exception:  # HTML metni olmayan eski kayıtlar: PDF'ten metin
                 url = f"{SITE}/MevzuatMetin/{k['mevzuatTur']}.{k['mevzuatTertip']}.{k['mevzuatNo']}.pdf"
                 veri = getir(url, ikili=True)
-                metin = pdf_metin(veri)
-                not_ = "" if len(norm(metin)) >= 100 else "METİN ÇIKARILAMADI (PDF taranmış görüntü olabilir; kaynak PDF'e bakınız)\n"
+                metin, not_ = pdf_metin_ocr(veri, url)
                 hedef.parent.mkdir(parents=True, exist_ok=True)
                 hedef.write_text(baslik_satirlari(k, etiket, kaynak_url(k["mevzuatTur"], k["mevzuatNo"], k["mevzuatTertip"]))
                                  + f"PDF: {url}\nPDF SHA-256: {hashlib.sha256(veri).hexdigest()}\n\n" + not_ + metin, encoding="utf-8")
-                return hedef.relative_to(KOK).as_posix(), bool(not_)
+                return hedef.relative_to(KOK).as_posix(), "METİN ÇIKARILAMADI" in not_
         ok, hata = paralel(ekle_ilgili, yeniler)
         for (k, g), (yol, metinsiz) in ok:
             rapor["yeni"].append({"tur": etiket, "no": k["mevzuatNo"], "ad": re.sub(r"\s+", " ", k["mevAdi"]).strip(),

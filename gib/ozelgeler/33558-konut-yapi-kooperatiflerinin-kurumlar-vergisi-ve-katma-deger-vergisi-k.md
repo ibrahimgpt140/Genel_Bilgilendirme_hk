@@ -7,7 +7,7 @@ sayi: "42152853-125-19386"
 kanun: "5520 KURUMLAR VERGİSİ KANUNU"
 kaynak: https://gib.gov.tr/mevzuat/kanun/435/ozelge/33558
 gib_guncelleme: 2025-03-24T20:13:22
-bes_yil: gecerli
+bes_yil: ASILDI
 alindi: 2026-11-23
 ---
 

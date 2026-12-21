@@ -11,7 +11,7 @@ KAYSİS dizinindeki sayı (ör. 2026/23) ya da başlığın ilk kelimeleri geçe
 
 Kullanım: python3 araclar/sgk/kaysis_isle.py <paket klasörü> [--pdf-sakla]
 """
-import base64, csv, hashlib, json, pathlib, re, subprocess, sys, unicodedata, datetime, collections
+import base64, csv, hashlib, json, os, pathlib, re, subprocess, sys, unicodedata, datetime, collections
 
 KOK = pathlib.Path(__file__).resolve().parents[2]
 HEDEF = KOK / "sgk" / "kaysis"
@@ -45,12 +45,31 @@ def ocr(veri, sha):
         pdf = pathlib.Path(d) / "a.pdf"; pdf.write_bytes(veri)
         subprocess.run(["pdftoppm", "-r", "200", "-gray", "-png", str(pdf), str(pathlib.Path(d) / "s")], capture_output=True)
         sayfalar = sorted(pathlib.Path(d).glob("s-*.png"))
-        def tek(png):
-            return subprocess.run(["tesseract", str(png), "-", "-l", "tur", "--psm", "6"], capture_output=True).stdout.decode("utf-8", "replace")
+        def tek(png, psm="6"):
+            m = subprocess.run(["tesseract", str(png), "-", "-l", "tur", "--psm", psm], capture_output=True,
+                               env=dict(os.environ, OMP_THREAD_LIMIT="1")).stdout.decode("utf-8", "replace")
+            if psm == "6" and harf_say(m) < 300:
+                # çerçeveli tablo sayfalarında (ör. SUT fiyat listeleri) psm 6 yalnızca başlığı okuyor; psm 4 dene
+                m4 = tek(png, "4")
+                if harf_say(m4) > harf_say(m):
+                    return m4
+            return m
         with cf.ThreadPoolExecutor(4) as ex:
             metin = "\n\f".join(ex.map(tek, sayfalar))
     on.write_text(metin, encoding="utf-8")
     return metin
+
+
+def harf_say(t):
+    return len(re.findall(r"[A-Za-zÇĞİÖŞÜçğıöşüÂâÎîÛû]", t))
+
+
+def metin_zayif(metin, veri):
+    """Metin katmanı yok, yalnızca RG başlık satırları var ya da katman bozuk (yazı tipi eşlemesi olmadığı
+    için harf yerine rakam/işaret çıkıyor). rg_cek.py ile aynı ölçüt: sayfa başına 150 harf, %50 harf oranı."""
+    dolu = len(re.sub(r"\s", "", metin))
+    harf = harf_say(metin)
+    return harf < 150 * max(1, sayfa_sayisi(veri)) or harf < 0.5 * dolu
 
 
 def sayfa_sayisi(veri):
@@ -114,9 +133,11 @@ def main():
         ocrlu = dosya_yok = False
         if veri.startswith(b"%PDF"):
             metin = subprocess.run(["pdftotext", "-layout", "-", "-"], input=veri, capture_output=True).stdout.decode("utf-8", "replace")
-            if len(re.sub(r"\s+", "", metin)) < 100:
-                metin = ocr(veri, sha); ocrlu = True
-                rapor.setdefault("ocr", []).append(f"{klasor.name}/{ad}")
+            if metin_zayif(metin, veri):  # eskiden yalnızca 100 karakterden kısa metin OCR'a gidiyordu
+                m2 = ocr(veri, sha)
+                if harf_say(m2) > harf_say(metin):
+                    metin = m2; ocrlu = True
+                    rapor.setdefault("ocr", []).append(f"{klasor.name}/{ad}")
             uzanti = "pdf"
         else:
             kod = (re.search(r"charset=([\w-]+)", d["ct"]) or re.search(rb"charset=([\w-]+)", veri[:3000]))
@@ -146,7 +167,7 @@ def main():
         kelimeler = [w for w in re.findall(r"\w+", x["baslik"]) if len(w) > 3][:6]
         baslik_ok = bool(kelimeler) and sum(tr_low(w) in bas for w in kelimeler) >= max(2, len(kelimeler) - 1)
         k2 = sayi_ok or baslik_ok
-        if not k2 and not ocrlu and not dosya_yok and veri.startswith(b"%PDF") and sayfa_sayisi(veri) <= 30:
+        if not k2 and not ocrlu and not dosya_yok and veri.startswith(b"%PDF"):  # sayfa sınırı kaldırıldı (21.12.2026)
             # metin katmanı bozuk olabilir: OCR ile yeniden dene, kontrol tutarsa OCR metnini kullan
             m2 = ocr(veri, sha); b2 = tr_low(m2[:20000]); b2n = re.sub(r"[/\-.]", "", b2)
             if any(re.sub(r"[/\-.]", "", tr_low(q)) in b2n for q in parcalar) or (kelimeler and sum(tr_low(w) in b2 for w in kelimeler) >= max(2, len(kelimeler) - 1)):

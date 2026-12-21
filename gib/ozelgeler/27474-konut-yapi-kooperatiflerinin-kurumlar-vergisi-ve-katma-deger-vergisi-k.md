@@ -7,7 +7,7 @@ sayi: "84974990-130-219792"
 kanun: "3065 KATMA DEĞER VERGİSİ KANUNU"
 kaynak: https://gib.gov.tr/mevzuat/kanun/436/ozelge/27474
 gib_guncelleme: 2025-03-24T19:47:05
-bes_yil: gecerli
+bes_yil: ASILDI
 alindi: 2026-11-23
 ---
 

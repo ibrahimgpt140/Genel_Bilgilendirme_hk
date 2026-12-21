@@ -306,6 +306,30 @@ def kanunlari_tara():
     return degisen
 
 
+def bes_yil_guncelle(sinir, onceki_sinir):
+    """Özelge dosyalarındaki "bes_yil:" satırını bugünkü 5 yıl sınırına göre düzeltir ve
+    önceki taramadan bu yana 5 yılı dolanları döndürür. (Eskiden satır yalnızca dosya yazılırken
+    belirleniyordu; süresi sonradan dolan özelge dizinde "geçerli" görünmeye devam ediyordu.)"""
+    yeni_asan = []
+    for tur in BES_YIL_TURLER:
+        kl = TURLER[tur][0]
+        for f in os.listdir(os.path.join(KOK, kl)):
+            if not (f[0].isdigit() and f.endswith(".md")):
+                continue
+            yol = os.path.join(KOK, kl, f)
+            tam = open(yol, encoding="utf-8").read()
+            bas = tam.split("\n---", 1)[0]
+            t = (re.search(r"\ntarih: (.*)", bas) or [None, ""])[1].strip()
+            if t and onceki_sinir <= t < sinir:
+                yeni_asan.append((TURLER[tur][1], t, f))
+            beklenen = ("ASILDI" if t < sinir else "gecerli") if t else "TARIHSIZ"
+            m = re.search(r"\nbes_yil: (.*)", bas)
+            if m and m.group(1).strip() != beklenen:
+                open(yol, "w", encoding="utf-8").write(
+                    tam.replace(f"\nbes_yil: {m.group(1)}", f"\nbes_yil: {beklenen}", 1))
+    return yeni_asan
+
+
 def calistir(ozelge_bas, gunluk, gun=0):
     durum = durum_oku()
     gun_siniri = (datetime.now(timezone.utc).date() - timedelta(days=gun)).isoformat() if gun else None
@@ -313,16 +337,7 @@ def calistir(ozelge_bas, gunluk, gun=0):
     ozelge_bas = ozelge_bas or min(durum.get("ozelge_baslangic", sinir), sinir)
     onceki_sinir = durum.get("bes_yil_siniri", sinir)
     degisen = tara(ozelge_bas, gun_siniri) + ([] if gun_siniri else kanunlari_tara())
-    # son taramadan bu yana 5 yılı dolan belgeler
-    yeni_asan = []
-    for tur in BES_YIL_TURLER:
-        kl = TURLER[tur][0]
-        for f in os.listdir(os.path.join(KOK, kl)):
-            if f[0].isdigit():
-                bas = open(os.path.join(KOK, kl, f), encoding="utf-8").read(1500)
-                t = (re.search(r"\ntarih: (.*)", bas) or [None, ""])[1].strip()
-                if t and onceki_sinir <= t < sinir:
-                    yeni_asan.append((TURLER[tur][1], t, f))
+    yeni_asan = bes_yil_guncelle(sinir, onceki_sinir)
     durum["bes_yil_siniri"] = sinir
     simdi = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S")
     durum.update(son_tarama=simdi, ozelge_baslangic=min(ozelge_bas, durum.get("ozelge_baslangic", ozelge_bas)))
@@ -351,4 +366,5 @@ if __name__ == "__main__":
     if a.kip in ("tam", "guncelle"):
         calistir(a.ozelge_baslangic, gunluk=(a.kip == "guncelle"), gun=a.gun)
     else:
-        print(dizin_yaz())
+        s = bes_yil_siniri()
+        print(len(bes_yil_guncelle(s, s)), "yeni dolan;", dizin_yaz())

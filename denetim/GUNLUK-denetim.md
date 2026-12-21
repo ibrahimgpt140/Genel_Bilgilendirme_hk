@@ -1,5 +1,15 @@
 # Günlük tarama denetimi
 
+## 21.12.2026 — 0 kritik, 2 hata, 3 uyarı
+
+- HATA (TEKRARLAYAN, 5. gün; TEYİT EDİLDİ — depo içi; açık): betik_hatasi · `araclar/gib/gib_tara.py` calistir() — `gib/ozelgeler/README.md` sınırı bugün "2021-12-21 tarihinden eski" oldu, sayaç hâlâ 16297; tarihi 2021-12-13…20 olan 11 özelge `bes_yil: gecerli` / "✓ geçerli" görünüyor (yanlış bilgi niteliğinde). Öneri: calistir() yeni_asan dosyalarında `bes_yil:` satırını ASILDI yapıp dizin_yaz()'ı sonra çağırmalı.
+- HATA (TEKRARLAYAN, 6. gün; açık): metin_kisa · `cumhurbaskanligi/kararlar/2026/12131-...txt` — 720 bayt, yalnızca kapak; ÖTV tutarları eki yok. Kök neden: `araclar/mevzuat/mevzuat_tara.py` görüntü PDF'i OCR'a almıyor. Öneri: kısa metinli PDF'ler "OCR BEKLİYOR" işaretlenmeli.
+- UYARI (yeni): günlük commit 6acf7c1 GitHub'a 07:08:36Z (10:08) push edilmiş — zamanlanmış görev ise 10:41'de tetiklendi (SUCCEEDED, 10:54) ve commit üretmedi; oturumda "unpushed_work" işareti var. Commit'i hangi oturumun yaptığı denetimden görülemiyor (elle/erken çalıştırma olasılığı). Öneri: görev özetinde "değişiklik yok" gerekçesi ve itilmemiş dosyalar (büyük olasılıkla `_durum.json` zaman damgaları) kontrol edilmeli.
+- UYARI (TEKRARLAYAN, 8. gün): denetim ortamında www.resmigazete.gov.tr 403 (ağ izni); 21.12 Docs kaydı depodaki fihristten (`resmi-gazete/2026/12/20261221.md`) teyit edildi, canlı siteyle karşılaştırılamadı.
+- UYARI (TEKRARLAYAN, 8. gün): görev oturum kaydı okunamadı (list_trigger_runs aracı yok); dolaylı kontrol: durum/son-tarama.json rg 20.12→21.12, gib/mevzuat 18.12→21.12 (Pazartesi, iş günü — doğru; pencere 4 gün); RG dizinine yalnız 21.12 (6 satır); mevzuat `_durum.json` yeni 0, hata yok; tam tarama izi yok.
+- DOĞRU: Docs 21/12 kaydı tek, sayı 33467, Seviye A, Seviye B/C kalan gün yok; "YMM işini etkileyen düzenleme yok" — 2 üniversite yönetmeliği (Ağrı İbrahim Çeçen Üni. lisansüstü, KTÜ Medikal Cihaz merkezi) + ilan bölümü + DİBS = 6 fihrist satırı; vergi/SGK/gümrük maddesi yok, İlgisiz sınıflaması doğru. Görev talimatı değişmedi (14.12), araclar'da betik değişikliği yok → komutlar argparse ile uyumlu. KAYSİS: commit'te "0 yeni"; ayrı KAYSİS görevi 11:07'de SUCCEEDED, yeni PR/commit yok.
+- BİLGİ: denetle.py: 0/0/0, 1 bilgi (resmigazete.gov.tr 403). GUNLUK-mevzuat.md'ye bugün bölüm eklenmedi (doğru; mevzuat.gov.tr/KAYSİS 0 yeni). Günlük Word raporu depoya yazılmadığı için içeriği denetlenemedi.
+
 ## 20.12.2026 — 0 kritik, 2 hata, 2 uyarı
 
 - HATA (TEKRARLAYAN, 4. gün; açık): betik_hatasi · `araclar/gib/gib_tara.py` calistir() — `gib/ozelgeler/README.md` sınırı "2021-12-18 tarihinden eski", sayaç hâlâ 16297; 13–17.12.2021 tarihli 11 özelge `bes_yil: gecerli` görünüyor. Bugün GİB taranmadı (Pazar), araclar'da değişiklik yok. Öneri: calistir() yeni_asan dosyalarında `bes_yil:` satırını ASILDI yapıp dizin_yaz()'ı sonra çağırmalı.

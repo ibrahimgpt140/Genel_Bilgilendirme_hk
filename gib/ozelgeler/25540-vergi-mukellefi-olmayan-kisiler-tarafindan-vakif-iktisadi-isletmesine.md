@@ -7,7 +7,7 @@ sayi: "31977385-105[227-2019/31]-156906"
 kanun: "213 VERGİ USUL KANUNU"
 kaynak: https://gib.gov.tr/mevzuat/kanun/434/ozelge/25540
 gib_guncelleme: 2025-03-24T19:40:11
-bes_yil: gecerli
+bes_yil: ASILDI
 alindi: 2026-11-23
 ---
 

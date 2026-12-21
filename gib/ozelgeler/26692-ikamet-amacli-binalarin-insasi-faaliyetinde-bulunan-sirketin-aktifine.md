@@ -7,7 +7,7 @@ sayi: "E-11395140-105[VUK-3-7326-3-23]-1103008"
 kanun: "213 VERGİ USUL KANUNU"
 kaynak: https://gib.gov.tr/mevzuat/kanun/434/ozelge/26692
 gib_guncelleme: 2025-03-24T19:43:37
-bes_yil: gecerli
+bes_yil: ASILDI
 alindi: 2026-11-23
 ---
 

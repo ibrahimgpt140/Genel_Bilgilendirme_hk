@@ -7,7 +7,7 @@ sayi: "E-39044742-130[Özelge]-1125149"
 kanun: "3065 KATMA DEĞER VERGİSİ KANUNU"
 kaynak: https://gib.gov.tr/mevzuat/kanun/436/ozelge/32154
 gib_guncelleme: 2025-03-24T20:07:14
-bes_yil: gecerli
+bes_yil: ASILDI
 alindi: 2026-11-23
 ---
 

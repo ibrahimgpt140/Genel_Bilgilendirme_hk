@@ -15,13 +15,14 @@ Bir karar birden çok başlıkta yer alabilir. Başlıklar karar konusundaki (it
 | 2013-03-05 | Bireysel | [2012/73](bireysel-basvuru/2013/2012-73_ffd86067.md) | Kabul Edilemezlik vd. | HASAN ÇELEN |
 | 2011-11-17 | Norm | [E.2010/11 K.2011/153](norm-denetimi/2011/E2010-11_K2011-153.md) | Esas - İptal | İTİRAZIN KONUSU : 25.10.1984 günlü, 3065 sayılı Katma Değer Vergisi Kanunu'nun 29. maddesinin (2) numaralı fıkrasının, 4.6.2008 günlü, 5766  |
 
-## Katma değer vergisi (85)
+## Katma değer vergisi (86)
 
 | Tarih | Tür | Karar | Sonuç | Konu / Başvurucu |
 |---|---|---|---|---|
 | 2026-09-24 | Bireysel | [2021/27951](bireysel-basvuru/2026/2021-27951_9e36e77c.md) | Esas (İhlal Olmadığı) | HAKAN ÖZDEMİR VE OSMAN KALPAKLIOĞLU |
 | 2026-09-02 | Bireysel | [2021/12411](bireysel-basvuru/2026/2021-12411_921f9bc3.md) | Kabul Edilemezlik vd. | YÖRÜKOĞLU İNŞAAT VE YAPI MALZEMELERİ SAN. TİC. LTD. ŞTİ. |
 | 2026-06-18 | Bireysel | [2021/42538](bireysel-basvuru/2026/2021-42538_9b88db1b.md) | Esas (İhlal) | EMİNE BAYKARA |
+| 2026-06-17 | Bireysel | [2024/59944](bireysel-basvuru/2026/2024-59944_2c457f15.md) | Esas (İhlal Olmadığı) | SEVCAN GÖKALP İRAZ (2) |
 | 2026-05-05 | Bireysel | [2020/26457](bireysel-basvuru/2026/2020-26457_5b316167.md) | Esas (İhlal) | SELAHATTİN SIDDIKOĞLU |
 | 2026-02-17 | Bireysel | [2022/24617](bireysel-basvuru/2026/2022-24617_746bdc65.md) | Esas (İhlal) | DÜNYAPC ELEKTRONİK BİLGİSAYAR SİSTEMLERİ SANAYİ VE TİCARET LTD. ŞTİ. |
 | 2025-12-23 | Bireysel | [2019/29704](bireysel-basvuru/2025/2019-29704_5ba23fee.md) | Kabul Edilemezlik vd. | TÜRKİYE SINIRLI SORUMLU YAPI KOOPERATİFLERİ MERKEZ BİRLİĞİ |
@@ -1006,7 +1007,7 @@ Bir karar birden çok başlıkta yer alabilir. Başlıklar karar konusundaki (it
 | 2011-05-18 | Norm | [E.2008/80 K.2011/81](norm-denetimi/2011/E2008-80_K2011-81.md) | Esas - İptal | İTİRAZIN KONUSU: 10.7.2008 günlü, 5786 sayılı Serbest Muhasebecilik, Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Kanununda |
 | 1996-06-26 | Norm | [E.1996/5 K.1996/26](norm-denetimi/1996/E1996-5_K1996-26.md) | Esas - Ret | İTİRAZIN KONUSU : 24.6.1994 günlü, 4008 sayılı Yasa ile Vergi Usul Yasası'na eklenen "Mükerrer 227. Madde"nin Anayasa'nın 7., 10., 73. ve 48 |
 
-## Mülkiyet hakkı (vergi) (226)
+## Mülkiyet hakkı (vergi) (227)
 
 | Tarih | Tür | Karar | Sonuç | Konu / Başvurucu |
 |---|---|---|---|---|
@@ -1016,6 +1017,7 @@ Bir karar birden çok başlıkta yer alabilir. Başlıklar karar konusundaki (it
 | 2026-09-02 | Bireysel | [2021/12411](bireysel-basvuru/2026/2021-12411_921f9bc3.md) | Kabul Edilemezlik vd. | YÖRÜKOĞLU İNŞAAT VE YAPI MALZEMELERİ SAN. TİC. LTD. ŞTİ. |
 | 2026-07-01 | Bireysel | [2020/33199](bireysel-basvuru/2026/2020-33199_69aec71e.md) | Kabul Edilemezlik vd. | AHMET MELİH TÜRKMEN VE AYŞE MELİKE TÜRKMEN |
 | 2026-06-17 | Bireysel | [2021/63635](bireysel-basvuru/2026/2021-63635_de2256c1.md) | Esas (İhlal Olmadığı) | BİLGİN GÜÇ SANTRALLERİ ENERJİ ÜRETİM A.Ş. |
+| 2026-06-17 | Bireysel | [2024/59944](bireysel-basvuru/2026/2024-59944_2c457f15.md) | Esas (İhlal Olmadığı) | SEVCAN GÖKALP İRAZ (2) |
 | 2026-05-18 | Bireysel | [2021/22795](bireysel-basvuru/2026/2021-22795_0a5b712f.md) | Esas (İhlal) | EMİNE OYA YÜKSEL |
 | 2026-05-06 | Bireysel | [2020/39845](bireysel-basvuru/2026/2020-39845_42b62cbd.md) | Esas (İhlal) | LG ELECTRONICS TİCARET A.Ş. |
 | 2026-05-06 | Bireysel | [2021/833](bireysel-basvuru/2026/2021-833_4cec3bd7.md) | Esas (İhlal) | LG ELECTRONICS TİCARET A.Ş. (2) |

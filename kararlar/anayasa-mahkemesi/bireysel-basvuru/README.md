@@ -1,4 +1,4 @@
-# Anayasa Mahkemesi — bireysel başvuru (vergi) — 383 karar
+# Anayasa Mahkemesi — bireysel başvuru (vergi) — 384 karar
 
 | Tarih | Karar | Sonuç | Konu / Başvurucu |
 |---|---|---|---|
@@ -10,6 +10,7 @@
 | 2026-07-01 | [2020/33199](2026/2020-33199_69aec71e.md) | Kabul Edilemezlik vd. | AHMET MELİH TÜRKMEN VE AYŞE MELİKE TÜRKMEN |
 | 2026-06-18 | [2021/42538](2026/2021-42538_9b88db1b.md) | Esas (İhlal) | EMİNE BAYKARA |
 | 2026-06-17 | [2021/63635](2026/2021-63635_de2256c1.md) | Esas (İhlal Olmadığı) | BİLGİN GÜÇ SANTRALLERİ ENERJİ ÜRETİM A.Ş. |
+| 2026-06-17 | [2024/59944](2026/2024-59944_2c457f15.md) | Esas (İhlal Olmadığı) | SEVCAN GÖKALP İRAZ (2) |
 | 2026-05-18 | [2021/22795](2026/2021-22795_0a5b712f.md) | Esas (İhlal) | EMİNE OYA YÜKSEL |
 | 2026-05-06 | [2020/39845](2026/2020-39845_42b62cbd.md) | Esas (İhlal) | LG ELECTRONICS TİCARET A.Ş. |
 | 2026-05-06 | [2021/833](2026/2021-833_4cec3bd7.md) | Esas (İhlal) | LG ELECTRONICS TİCARET A.Ş. (2) |

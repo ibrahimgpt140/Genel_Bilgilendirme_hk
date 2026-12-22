@@ -1,6 +1,6 @@
 # genel-tebligler
 
-mevzuat.gov.tr'de başlığında "GENEL TEBLİĞ" geçen ve yürürlükte görünen tüm tebliğler (919), 18.11.2026 itibarıyla güncel (işlenmiş) metin.
+mevzuat.gov.tr'de başlığında "GENEL TEBLİĞ" geçen ve yürürlükte görünen tüm tebliğler (920), 18.11.2026 itibarıyla güncel (işlenmiş) metin.
 Tebliğler başlıklarına göre otomatik olarak klasörlere ayrılmıştır. Her dosyanın başında kaynak adresi ve Resmî Gazete bilgisi vardır; ekler `ekler/<no>/` altındadır.
 
 Not: KDV Genel Uygulama Tebliği başlığında "GENEL TEBLİĞ" geçmediği için burada değil, `tebligler/kdv-genel-uygulama-28983/` klasöründedir.
@@ -8,7 +8,7 @@ Not: KDV Genel Uygulama Tebliği başlığında "GENEL TEBLİĞ" geçmediği iç
 | Klasör | Adet |
 |---|---|
 | `vergi-usul-kanunu/` | 189 |
-| `gumruk/` | 115 |
+| `gumruk/` | 116 |
 | `gelir-vergisi/` | 76 |
 | `harclar/` | 61 |
 | `milli-emlak/` | 56 |

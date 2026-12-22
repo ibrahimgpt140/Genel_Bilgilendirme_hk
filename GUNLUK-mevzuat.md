@@ -2,6 +2,15 @@
 
 `araclar/mevzuat/mevzuat_tara.py` her çalıştığında değişen ve yeni eklenen kayıtları buraya yazar (en yeni üstte).
 
+## 22.12.2026 (guncelle)
+
+**Yeni (4)**
+
+- Tebliğ 47413 — GÜMRÜK GENEL TEBLİĞİ (GÜMRÜK İŞLEMLERİ) (SERİ NO: 219) (RG 10.12.2026) → `tebligler/genel-tebligler/gumruk/47413-gumruk-genel-tebligi-gumruk-islemleri-seri-no-219.txt`
+- Cumhurbaşkanı Kararı 12118 — RESMİ İLAN FİYATLARININ EKLİ TARİFEDE GÖSTERİLDİĞİ ŞEKİLDE TESPİT EDİLMESİ İLE 24/12/2025 TARİHLİ VE 10768 SAYILI CUMHURBAŞKANI KARARININ YÜRÜRLÜKTEN KALDIRILMASI HAKKINDA KARAR (KARAR SAYISI: 12118) (RG 11.12.2026) → `cumhurbaskanligi/kararlar/2026/12118-resmi-ilan-fiyatlarinin-ekli-tarifede-gosterildigi-sekilde-tespit-edil.txt`
+- Cumhurbaşkanı Kararı 12107 — 9/12/2026 TARİHLİ VE 12107 SAYILI CUMHURBAŞKANI KARARININ EKİ KARAR (RG 10.12.2026) → `cumhurbaskanligi/kararlar/2026/12107-9-12-2026-tarihli-ve-12107-sayili-cumhurbaskani-kararinin-eki-karar.txt`
+- Cumhurbaşkanı Kararı 12087 — İÇİŞLERİ BAKANLIĞI (JANDARMA GENEL KOMUTANLIĞI VE SAHİL GÜVENLİK KOMUTANLIĞI) TARAFINDAN, 30/5/1985 TARİHLİ VE 3212 SAYILI KANUN KAPSAMINDA 2027 YILINDA ANLAŞMA AKDEDİLMEKSİZİN VERİLEBİLECEK MAL VEYA HİZMETLERİN PARASAL LİMİTİ İLE CİNSİNİN BELİRLENMESİNE İLİŞKİN KARAR (KARAR SAYISI: 12087) (RG 05.12.2026) → `cumhurbaskanligi/kararlar/2026/12087-icisleri-bakanligi-jandarma-genel-komutanligi-ve-sahil-guvenlik-komuta.txt`
+
 ## 16.12.2026 (guncelle)
 
 **Yeni (1)**

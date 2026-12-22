@@ -1,0 +1,21 @@
+---
+tur: Duyuru
+kurum: Sosyal Güvenlik Kurumu (SGK)
+birim: "GENEL SAĞLIK SİGORTASI GENEL MÜDÜRLÜĞÜ"
+baslik: "Kronik Hastalığı Nedeniyle Sağlık Raporu Olan Hastaların İlaç ve Tıbbi Cihaz Temini Hakkında"
+tarih: 2024-06-25
+kaynak: https://www.sgk.gov.tr/duyuru/detay/Kronik-Hastaligi-Nedeniyle-Saglik-Raporu-Olan-Hastalarin-Ilac-ve-Tibbi-Cihaz-Temini-Hakkinda-2024-06-25-06-49-32
+alindi: 2026-12-22
+---
+
+# Kronik Hastalığı Nedeniyle Sağlık Raporu Olan Hastaların İlaç ve Tıbbi Cihaz Temini Hakkında
+
+Bilindiği üzere Koronavirüs (Covid-19) nedeniyle vatandaşlarımızın sağlık hizmetine erişiminde aksamaya neden olunmaması ve olası bulaş riskinin azaltılması amacıyla Kurumumuz tarafından yapılan düzenlemelerle 01.01.2020 tarihi itibarı ile sonlanmış veya bu tarihten sonra sonlanacak olan kronik hastalık raporlarının süreleri uzatılmıştır.
+
+Kurumumuz internet sitesinde yayımlanan 29.11.2021 ve 21.01.2022 tarihli duyurularda yer alan Tebliğ maddeleri dışında kalan hastalıklara ilişkin tüm ilaç/sürekli kullanılan tıbbi malzemelerin rapor süreleri 30.06.2025 tarihine kadar uzatılacak olup bir yıl ve daha uzun süre ilaç/tıbbi malzeme temin edilmemiş olan raporların ise geçerliliği sona erdirilecektir.
+
+Tüm ilgililere önemle duyurulur.
+
+## Ekler
+
+- [Duyuru Metni.pdf](<https://www.sgk.gov.tr/Download/DownloadFile?f=d7d01daa-f4e4-4950-8b21-62ca424bb667.pdf&d=32fb66ec-abb0-4514-bd8f-f82e843258c5>) — metni: [2024-06-25-kronik-hastaligi-nedeniyle-saglik-raporu-olan-hastalarin-ila-ek1.md](<2024-06-25-kronik-hastaligi-nedeniyle-saglik-raporu-olan-hastalarin-ila-ek1.md>)

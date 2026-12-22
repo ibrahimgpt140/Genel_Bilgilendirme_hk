@@ -1,0 +1,17 @@
+---
+tur: Duyuru
+kurum: Kamu Gözetimi, Muhasebe ve Denetim Standartları Kurumu (KGK)
+kgk_no: 4929
+baslik: "Sürekli İşçi Alımı Sözlü Sınav Sonucu"
+tarih: 2023-11-24
+kaynak: https://www.kgk.gov.tr/ContentAssignmentDetail/4929/
+alindi: 2026-12-22
+---
+
+# Sürekli İşçi Alımı Sözlü Sınav Sonucu
+
+Kurumumuz sürekli işçi alımı kapsamında, 07-08/11/2023 tarihlerinde düzenlenen sözlü sınavda başarılı olarak Kurumumuz sürekli işçi kadrosuna atanmaya hak kazanan adaylara ilişkin liste asağıda yer almaktadır.
+
+SÖZLÜ SINAV SONUÇ LİSTESİ <href:Portalv2Uploads/files/Duyurular/v2/Diger/EK-2%20(S%C3%B6zl%C3%BC%20S%C4%B1nav%20Sonu%C3%A7%20Listesi).pdf>
+
+İlanen duyurulur. 24.11.2023

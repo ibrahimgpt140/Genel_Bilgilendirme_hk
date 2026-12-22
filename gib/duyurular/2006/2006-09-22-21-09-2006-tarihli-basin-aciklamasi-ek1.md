@@ -1,0 +1,17 @@
+---
+tur: Duyuru eki
+baslik: "BasBult21092006.htm"
+duyuru: "21.09.2006 Tarihli Basın Açıklaması"
+tarih: 2006-09-22
+kaynak: https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv/fileadmin/user_upload/BasinBultenleri/BasBult21092006.htm
+sha256: 045ebaa0fb1de9d8382be94fc54281d38cfd98956f925d8de64ee09e463670e9
+yontem: html
+alindi: 2026-12-22
+---
+
+# BasBult21092006.htm
+
+Untitled Document
+
+[Görsel: </fileadmin/user_upload/BasinBultenleri/Gelir_Idaresi1resim.jpg>] Tel : (312) 415 35 50 Faks : (312) 415 28
+47 [Görsel: </fileadmin/user_upload/BasinBultenleri/Gelir_Idaresi2resim.gif>] Ankara/ 21 Eylül 2006 KIYI BANKACILIĞINDAN FAİZ GELİRİ ELDE EDENLERİN VERGİ İLİŞİĞİ İLE İLGİLİ YAPILACAK İŞLEMLERİ ZİRAAT BANKASI’NA VE VERGİ DAİRELERİNE BİLDİRİLDİ Gelir İdaresi Başkanlığı, İmar Bankası’nda hesabı bulunan ve kıyı bankacılığından (off-shore bankacılık) faiz geliri elde edenlerin vergi ilişiğiyle ilgili yapacakları işlemlere açıklık getirdi. Gelir İdaresi Başkanlığı’ndan yapılan yazılı açıklamada; Bakanlar Kurulu Kararı ile Bankacılık İşlemleri Yapma ve Mevduat Kabul Etme İzni Kaldırılan İmar Bankası’nda hesabı bulunan kişilere yapılacak ödemelere ilişkin usullerin düzenlendiği ve kıyı bankacılığından elde edilen faiz gelirleri için ilgili vergi dairesinden vergi ilişiğinin olmadığına dair belgenin, ödemeyi yapacak görevli bankaya ibrazının zorunluluğu hatırlatıldı. Bu hüküm uyarınca; Ziraat Bankası’nca kendilerine ödeme yapılacak kişilere kıyı bankacılığından elde edilen faiz gelirleriyle ilgili vergi ilişiği olmadığına dair belge verilebilmesi için hak sahiplerince elde edilen faiz gelirlerinin beyan edilip ödenmiş olması gerektiği belirtilen açıklamada şöyle denildi: “ Başkanlığımızca Ziraat Bankası ile işbirliği yapılarak anılan Kararname kapsamında ödeme yapılacak kişiler tespit edilmiş, vergi uygulamaları çerçevesinde durumları tek tek değerlendirilerek vergi ilişiği olmadığına ilişkin belge talep eden kişilerin başvuruları üzerine yapılacak işlemler 3 grupta toplanmış ve vergi dairelerinin bilgisayar sistemlerine aktarılmıştır. Birinci grupta yer alan hesap sahiplerinin vergi uygulamaları bakımından her hangi bir sorunu olmadığından başvuruları üzerine talep ettikleri belgeler ilgili vergi dairelerince verilecektir. Bu grupta toplam 3.589 hesap sahibi yer almaktadır. İkinci grupta yer alan 6.171 hesap sahibinin ise kıyı bankacılığından elde ettikleri faiz gelirlerini beyan ederek tahakkuk edecek vergileri ödemeleri halinde vergi ilişikleri kalmayacak ve kendilerine ilgili Banka tarafından ödeme yapılabilecektir. Bu grupta yer alan mükelleflerin hesaplanan vergi borçlarını; vergi dairelerine ödemeleri mümkün bulunduğu gibi Ziraat Bankası’ndaki hesaplarından ödemelerine de imkan sağlanmıştır. Banka tarafından yapılan tahsilatın vergi dairesi kayıtlarına intikali varılan mutabakat sonucu en geç 3 gün içinde sağlanacak ve müteakiben kendilerine vergi ilişiği olmadığına ilişkin belge verilecektir. Üçüncü grupta yer alan hesap sahipleri hakkında ise vergi incelemeleri henüz tamamlanmadığından bu kişilere bu aşamada vergi ilişiği olmadığına ilişkin belge verilemeyecek ve Banka tarafından kendilerine ödeme yapılamayacaktır. Vergi ilişiği ile ilgili olarak başvuruda bulunmamış hesap sahiplerinin ilgili vergi dairelerine başvurmaları, daha önce başvuranların ise haklarında yapılacak işlemi öğrenmeleri için başvurularını yaptıkları vergi daireleri ile irtibata geçmeleri gerekmektedir.” denildi. Kamuoyuna saygıyla duyurulur.

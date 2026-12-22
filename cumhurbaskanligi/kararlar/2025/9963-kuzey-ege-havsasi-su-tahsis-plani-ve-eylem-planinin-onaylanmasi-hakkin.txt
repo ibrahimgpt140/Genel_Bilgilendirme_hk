@@ -139,13 +139,13 @@ Tablo 1 Kuzey Ege Havzası'nda Yer Alan İller ve Alansal Dağılımı
 
 7 Toplam Alanı | İlin Havza İçindeki | İlin Havzaya Giren Havzanın İllere Göre
 
-(ha) Alanı (ha) Kısmı (96) Alansal Dağılımı (90)
+(ha) Alanı (ha) Kısmı (%) Alansal Dağılımı (%)
 Manisa 1.333.900 154.613 11,59 15,68
 İzmir 1.189.100 305.229 25,67 31,14
 Balıkesir 1.458.300 217.199 14.89 22,02
 Çanakkale 981.700 309.089 3149 31,34
 
-Havzanın mevcut durumda toplam nüfusu 876.788 kişi olup, bu nüfusun 9078'i kentsel nüfusu Y622'si
+Havzanın mevcut durumda toplam nüfusu 876.788 kişi olup, bu nüfusun %78'i kentsel nüfusu Y622'si
 kırsal nüfusu temsil etmektedir. 2007-2020 dönemi nüfus verisi beş farklı nüfus projeksiyon yöntemi
 (İller Bankası, Aritmetik Artış, Geometrik Artış, Azalan Hızlı Artış ve Birleşmiş Milletler Kalkınma
 Programı Nüfus Projeksiyon Yöntemleri) kullanılarak 2053 yılına kadar ilçe bazlı kırsal ve kentsel nüfus
@@ -281,8 +281,8 @@ Kuzey Ege Havzası'nda su talepleri analizi çalışmaları kapsamında, çevres
 kullanma suyu, hayvancılık, balıkçılık ve su ürünleri yetiştiriciliği, turizm, ambalajlı su, ormancılık,
 sanayi, maden, enerji ve tarım sektörlerinin havza bazında su kullanımları incelenmiştir. Kuzey Ege
 Havzası konumu ve iklimi nedeniyle tarım sektöründe oldukça gelişmiş bir havzadır ve su
-kullanımlarının 9674'ünü tarım sektörü oluşturmaktadır. Havzadaki nüfusun ve sanayileşmenin
-yoğunluğu nedeni ile içme suyu sektörü 9010 ile ikinci sırada, sanayi sektörü ise üçüncü sırada yer
+kullanımlarının %74'ünü tarım sektörü oluşturmaktadır. Havzadaki nüfusun ve sanayileşmenin
+yoğunluğu nedeni ile içme suyu sektörü %10 ile ikinci sırada, sanayi sektörü ise üçüncü sırada yer
 almaktadır. Bu sektörler dışındaki 6 sektörün (enerji, madencilik, turizm, hayvancılık, ambalajlı su,
 ormancılık sektörleri) toplam su ihtiyacı ise Yo6”lık bir kısmı oluşturmaktadır.
 
@@ -340,9 +340,9 @@ Havza Su Tahsis Planı
 
 Kuzey Ege Havzası'nda yer alan alt havzaların yer üstü su kaynakları ile depolama tesisleri için
 hesaplanan doğal akımlar kullanılarak 8 farklı yönteme göre çevresel akış hesapları yapılmıştır. Çevresel
-Akış Hesaplamaları; Debi Süreklilik Eğrisi-9090; ABF Metodu, Islak Çevre Metodu; GEFC Metodu;
+Akış Hesaplamaları; Debi Süreklilik Eğrisi-%90; ABF Metodu, Islak Çevre Metodu; GEFC Metodu;
 Tennat Metodu (kötü ekolojik kalite sınıfı için); Tennat Metodu (iyi ekolojik kalite sınıfı için) ve Aylık
-Ortalama Akımın (9010) Metodu ve Son 10 Yıllık Akımın 9010 Metodu'na göre yapılmıştır. Her alt
+Ortalama Akımın (%10) Metodu ve Son 10 Yıllık Akımın %10 Metodu'na göre yapılmıştır. Her alt
 havzada bulunan ana kol ve önemli yan kolların mansabındaki açık debi ölçümü olan akım gözlem
 istasyonlarında ve havzadaki tüm barajlar için çevresel su ihtiyacı hesaplanmıştır.
 
@@ -424,14 +424,14 @@ alanı net gelir değerleri hesaplanmıştır.
 Havzada toplam 149 adet sulama işletmesi ve 25 adet sulama grubu yer almaktadır. Sulama alanlarının
 değerlendirilmesinde mevcut durum 2020 yılı olarak kabul edilmiş olup, su tahsis modelinde
 kullanılacak yıllar; 2024, 2025, 2026, 2027, 2028, 2029, 2035 ve 2041 şeklinde düzenlenmiştir.
-Aylık sulama suyu ihtiyaçları sulama suyu kaynağının 90100 olduğu koşullarda en yüksek, 9020
+Aylık sulama suyu ihtiyaçları sulama suyu kaynağının %100 olduğu koşullarda en yüksek, %20
 olduğu koşullarda en düşük çıkmıştır. Diğer yandan, gelecek dönemler için işletmeye açılan
 sulamalar olmasına karşın, işletmeden çıkacak olan sulamaların varlığı ve artan sulama randımanları
 nedeniyle aylık sulama suyu ihtiyaçları ya benzer ya da daha düşük seviyede elde edilmiştir.
 
 Tablo 7 Tarımsal Sulama Alan ve Randıman Değerleri
 
-Dönem | Net Sulama Alanı (ha) | Ortalama Sulama Randımanı (20)
+Dönem | Net Sulama Alanı (ha) | Ortalama Sulama Randımanı (%)
 2020 108.937 0,67
 2025 109.261 0,69
 2026 112.260 0,72
@@ -766,7 +766,7 @@ Kuzey Ege Havzası genelinde balıkçılık faaliyetleri ağırlıklı olarak sa
 biçimi genel olarak beton havuzu ve ağ kafestir. Gelecek dönem analizleri yapılırken Tarım ve Orman
 Bakanlığı Balıkçılık ve Su Ürünleri Genel Müdürlüğünün Yönlendirme ve Çalışma Grubu
 toplantılarındaki görüşü doğrultusunda havzada yapılacak muhtemel yatırımlar göz önünde
-bulundurularak 2041 Projeksiyon yılında sektörün su ihtiyacında 2420 oranında artış sağlanmıştır.
+bulundurularak 2041 Projeksiyon yılında sektörün su ihtiyacında %20 oranında artış sağlanmıştır.
 
 Kuzey Ege Havzası'nın balıkçılık ve su ürünleri yetiştiriciliği sektörü 2020 yılı toplam su kullanımı
 39,93 hm/yıl, 2041 yılı toplam su kullanımı 47,91 hm3/yıl olarak hesaplanmıştır.
@@ -859,7 +859,7 @@ Yıllar
 
 Kuzey Ege Havzası'nda 3 adet ambalajlı su tesisi mevcut olup bu tesisler Orta Kuzey Ege Alt
 Havzası'nda yer almaktadır. Sektörde geleceğe yönelik yapılması muhtemel yeni yatırımlar göz önüne
-alınarak 2041 yılındaki su ihtiyaçlarında 9425 oranında artış gerçekleşeceği öngörülmüştür.
+alınarak 2041 yılındaki su ihtiyaçlarında %25 oranında artış gerçekleşeceği öngörülmüştür.
 
 Kuzey Ege Havzası'nın ambalajlı su sektörü 2020 yılı toplam su ihtiyacı 0,29 hm/yıl, 2041 yılı toplam
 su ihtiyacı 0,36 hm“/yıl olarak hesaplanmıştır.
@@ -1054,21 +1054,21 @@ Havza Su Tahsis Planı
 
 Tablo 20 Kuraklık Şartlarına Göre Sektörel Su Tahsisleri (2025 ve 2041 Yılları)
 
-Su Talebi (hm3/yıl), Tahsisi (am?/yıl) ve Karşılanma Oranı (94)
+Su Talebi (hm3/yıl), Tahsisi (am?/yıl) ve Karşılanma Oranı (%)
 Yıl | Kuraklık Şartı Çevresel Su İçme ve Kullanma Suyu Tarım
 Talep | Tahsis | Karşılanma | Talep | Tahsis | Karşılanma| Talep | Tahsis | Karşılama
 | Normal | 11508)11508) ooo Jiisil 147) 95 7829 | 5869 | 75
 Hair | (115,08) 115,08) ©4100 (113,1 | 1042 | o 855 | 5653 | 66
-2025 115,08 | 115,08 | 96100 | 113,1 | 1018 | 906 926 | 4829 | 529
+2025 115,08 | 115,08 | %100 | 113,1 | 1018 | 906 926 | 4829 | 529
 115,08) 115,08) “100 (izi s6 7694 968,2 | 3183 | 325
-115.08 | 115.08 | 96100 | 113,1 | 817 m İ|loel3158| >
+115.08 | 115.08 | %100 | 113,1 | 817 m İ|loel3158| >
 n 134,94) 134,94) oöl00 (149,68) 13923) 03 | 63655 |52061( 82
-Hatt o | 13494)13494) 96100 (149,68) 15580) si | 70053 (54988) 7995
+Hatt o | 13494)13494) %100 (149,68) 15580) si | 70053 (54988) 7995
 2041 134.94) 134.94) “ooo (149,68) islis ) sew | 75307 (sizi7) sw
 134,94) 134,94) 95100 (14968) 11711) 789 | 78697 | 33847) 49
 134,94) 134,94) ©öo0 (149,68) 11401) 76 | 87245 (38303) 44
 
-Su Talebi (hm”/yıl), Tahsisi (ım”/yıl) ve Karşılanma Oranı (94)
+Su Talebi (hm”/yıl), Tahsisi (ım”/yıl) ve Karşılanma Oranı (%)
 
 Yıl Kuraklık Şartı Sanayi Enerji
 
@@ -1096,15 +1096,15 @@ Hafif 104,92 77,98 740 36,00 34,15 954
 
 Kuzey Ege Havzası'nda sektörel su taleplerinin karşılanma oranları her projeksiyon yılı ve her kuraklık
 durumunda farklılık göstermektedir. Normal dönemlerde havzanın tüm su ihtiyaçları 076-9084
-oranlarında, en kötü senaryo olan çok şiddetli kurak dönemlerde ise 9637-9051 oranlarında
+oranlarında, en kötü senaryo olan çok şiddetli kurak dönemlerde ise %37-9051 oranlarında
 karşılanmaktadır.
 
 Havzanın sadece Üst Kuzey Ege Alt Havzasında normal durumda içme ve kullanma suyu sektörü
-ihtiyacı tüm projeksiyon yılları ve kuraklık şartlarında 90100 oranında karşılanabilmektedir. Alt Kuzey
-Ege Alt Havzası normal şartlarda 2035 ve 2041 projeksiyon yılları hariç 96100 oranında içme suyu
+ihtiyacı tüm projeksiyon yılları ve kuraklık şartlarında %100 oranında karşılanabilmektedir. Alt Kuzey
+Ege Alt Havzası normal şartlarda 2035 ve 2041 projeksiyon yılları hariç %100 oranında içme suyu
 ihtiyaçlarını karşılayabilirken bu oran çok şiddetli kuraklık şartında projeksiyon yıllarına bağlı olarak
-9671-9684 oranlarına gerilemektedir. Orta Kuzey Ege Alt Havzası'nda ise normal durumda projeksiyon
-yıllarına bağlı olarak 2686-9490 arasında değişen içme suyu karşılanma oranları, çok şiddetli kurak şartta
+%71-9684 oranlarına gerilemektedir. Orta Kuzey Ege Alt Havzası'nda ise normal durumda projeksiyon
+yıllarına bağlı olarak %86-%90 arasında değişen içme suyu karşılanma oranları, çok şiddetli kurak şartta
 60-84 seviyelerine gerilemektedir. Özellikle Orta Kuzey Ege ve Alt Kuzey Ege Alt Havzalarında
 yeraltı suyundan su ihtiyacını karşılayan yerleşimler ilgili YAS kuyularının yüksek çekim baskısı altında
 olması sebebiyle su tahsisinde sıkıntılar yaşamaktadır.
@@ -1114,13 +1114,13 @@ Havza Su Tahsis Plani
 
 [Sayfa 23]
 Tüm projeksiyon yıllarında normal durum, hafif kurak ve orta kurak şiddetli ve çok şiddetli kurak
-şartlarda çevresel su ihtiyacı 96100 oranında karşılanmaktadır.
+şartlarda çevresel su ihtiyacı %100 oranında karşılanmaktadır.
 
 Kuzey Ege Havzası'nda madencilik sektörünün tümünde, içme suyu, sanayi, hayvancılık, enerji
 sektörlerinde ise su ihtiyaçları büyük oranda YAS kaynaklarından karşılanmaktadır. Bu nedenle
 havzada YAS bütçesinde baskı olduğu tespit edilmiştir. Enerji ve madencilik sektörlerinin su ihtiyaçları
 diğer sektörlere göre daha az olmasına rağmen öncelikli içme suyu sektörlerinin talepleri
-karşılandığından bu sektörlerin ihtiyaçları 90100 karşılanamamaktadır. Alt Kuzey Ege Alt Havzası'nda
+karşılandığından bu sektörlerin ihtiyaçları %100 karşılanamamaktadır. Alt Kuzey Ege Alt Havzası'nda
 YAS bütçe baskısı yüksek olduğundan enerji ve madencilik sektörlerinin su talebi karşılama oranları
 düşük olup bu sektörler havzadaki karşılama oranlarını da düşürmektedir. Kuzey Ege Havzası'nda alt
 havzalar arası veya kütleler arasında potansiyelin farklı olması sebebi ile karşılanma oranlarında
@@ -1154,7 +1154,7 @@ Sektör Adı Toplam İhtiyaç (hm?) | Toplam Tahsis (hm?) | Karşılanma Oranı 
 
 TOPLAM 1.069,9 830,1 78
 
-* Çevresel su ihtiyaçları proje kapsamında belirlenen değerler üzerinden 94100 oranında tahsis edilmiştir.
+* Çevresel su ihtiyaçları proje kapsamında belirlenen değerler üzerinden %100 oranında tahsis edilmiştir.
 * Balıkçılık ve Su Ürünleri sektöründe bir tüketimim deği! bir kullanımın söz konusu olması sebebi ile sektörel su ihtiyacı ve
 tahsisi toplamlarına dahil edilmemiştir.
 
@@ -1182,7 +1182,7 @@ Sektör Adı Toplam İhtiyaç (hm?) | Toplam Tahsis (hm9) | Karşılanma Oranı 
 
 TOPLAM 1.359,0 506,0 37
 
-* Çevresel su ihtiyaçları proje kapsamında belirlenen değerler üzerinden 96100 oranında tahsis edilmiştir.
+* Çevresel su ihtiyaçları proje kapsamında belirlenen değerler üzerinden %100 oranında tahsis edilmiştir.
 
 » Balıkçılık ve Su Ürünleri sektöründe bir tüketimim değil bir kullanımın söz konusu olması sebebi ile sektörel su ihtiyacı ve
 
@@ -1312,11 +1312,11 @@ edilmesi,
 V Havzada ekonomik ve teknik olarak yapılabilir olması koşuluyla mevcut barajlardan içme suyu
 sektörüne su temini sağlanması önerilmektedir.
 
-Havzada normal durumda su potansiyelinin projeksiyon yıllarına bağlı olarak 9426-30'u tarım sektörüne
+Havzada normal durumda su potansiyelinin projeksiyon yıllarına bağlı olarak %26-30'u tarım sektörüne
 tahsis edilmektedir. Alt havzalarda kurak dönemlerde tarım sektörü su talebinin karşılanma oranlarının
 düştüğü tespit edilmiştir. Havzada tarım sektörü su ihtiyacı normal durumda “675 oranında
-karşılanabilirken çok şiddetli kurak dönemde karşılanabilirlik oranı 9629 seviyelerine düşmektedir. 2025
-yılı normal durumda havzada su ihtiyacının yaklaşık 9073'ünü, tahsislerin yaklaşık 9070'ini oluşturan
+karşılanabilirken çok şiddetli kurak dönemde karşılanabilirlik oranı %29 seviyelerine düşmektedir. 2025
+yılı normal durumda havzada su ihtiyacının yaklaşık %73'ünü, tahsislerin yaklaşık %70'ini oluşturan
 tarım sektörü kapsamında suyun verimli kullanımını sağlayacak önlemlerin öncelikli olarak
 uygulanması büyük önem arz etmektedir.
 

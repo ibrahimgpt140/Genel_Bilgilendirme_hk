@@ -6,9 +6,9 @@
 | Kaynak | https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4054&MevzuatTur=1&MevzuatTertip=5 |
 | Resmî Gazete | 13.12.1994 / 22140 |
 | Kabul | 07.12.1994 |
-| Alınma | 18.11.2026 (mevzuat.gov.tr güncel metni) |
+| Alınma | 22.12.2026 (mevzuat.gov.tr güncel metni) |
 | PDF | `kaynak-dosyalar/kanun-pdf/1.5.4054.pdf` |
-| SHA-256 | `f1821b32fc2d5232f375e63ea025ec43d7d6da96d76c9419cfd9685087b74de8` |
+| SHA-256 | `ed3dd7f3d35f6c163ba74e70e7c1821190f7f18f15f6877c1cc6cb29399611d3` |
 | Madde bölme | bölündü |
 
 Bölme betiği çıktısı:

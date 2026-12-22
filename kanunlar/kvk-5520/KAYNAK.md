@@ -3,11 +3,11 @@
 | | |
 |---|---|
 | Kaynak | https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5520.pdf |
-| İndirme tarihi | 18.11.2026 (kullanıcının tarayıcısında açık mevzuat.gov.tr oturumundan) |
-| PDF'in mevzuat.gov.tr'deki oluşturulma tarihi | Fri Jul 31 10:57:07 2026 +03 |
+| İndirme tarihi | 22.12.2026 |
+| PDF'in mevzuat.gov.tr'deki oluşturulma tarihi | Wed Dec  9 13:42:06 2026 UTC |
 | Sayfa sayısı | 93 |
 | PDF dosyası | `kaynak-dosyalar/KVK-5520.pdf` |
-| SHA-256 | `a6771038cb9c6bc5131f981b64317a5835fa73513cb959d343594f6fd624997a` |
+| SHA-256 | `3e6f12b4c901f442c57de5f418422340813105ee0b5e9ed434b9128bce1e766f` |
 
 ## İçerik
 

@@ -1,16 +1,16 @@
 ---
 tur: Tebliğ
 gib_id: 11920
-baslik: "598 Sıra Nolu Vergi Usul Kanunu Genel Tebliği (Sıra No: 509)’nde Değişiklik Yapılmasına Dair Tebliğ"
+baslik: "598 SIRA NOLU VERGİ USUL KANUNU GENEL TEBLİĞİ (SIRA NO: 509)’NDE DEĞİŞİKLİK YAPILMASINA DAİR TEBLİĞ"
 tarih: 2026-11-24
 sayi: "33440"
 kanun: "213 VERGİ USUL KANUNU"
 kaynak: https://gib.gov.tr/mevzuat/kanun/434/teblig/11920
-gib_guncelleme: 2026-11-24T09:16:40
-alindi: 2026-11-24
+gib_guncelleme: 2026-12-10T14:39:29
+alindi: 2026-12-22
 ---
 
-# 598 Sıra Nolu Vergi Usul Kanunu Genel Tebliği (Sıra No: 509)’nde Değişiklik Yapılmasına Dair Tebliğ
+# 598 SIRA NOLU VERGİ USUL KANUNU GENEL TEBLİĞİ (SIRA NO: 509)’NDE DEĞİŞİKLİK YAPILMASINA DAİR TEBLİĞ
 
 MADDE 1- 19/10/2019 tarihli ve 30923 sayılı Resmî Gazete’de yayımlanan Vergi Usul Kanunu Genel Tebliği (Sıra No: 509)’nin “II.Tanımlar ve kısaltmalar” başlıklı bölümünde yer alan “Bilgi Fişi” tanımı yürürlükten kaldırılmıştır.
 

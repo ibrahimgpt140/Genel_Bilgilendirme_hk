@@ -1,5 +1,13 @@
 # GİB mevzuat değişiklik günlüğü
 
+## 2026-12-22 taraması (5 yeni/güncellenen)
+
+- **Tebliğ** 2026-11-24 — [599 SIRA NOLU VERGİ USUL KANUNU GENEL TEBLİĞİ](tebligler/11921-599-sira-nolu-vergi-usul-kanunu-genel-tebligi.md)
+- **Tebliğ** 2026-11-24 — [598 SIRA NOLU VERGİ USUL KANUNU GENEL TEBLİĞİ (SIRA NO: 509)’NDE DEĞİŞİKLİK YAPILMASINA DAİR TEBLİĞ](tebligler/11920-598-sira-nolu-vergi-usul-kanunu-genel-tebligi-sira-no-509-nde-degisikl.md)
+- **Tebliğ** 2019-12-03 — [309 SERİ NO'LU GELİR VERGİSİ GENEL TEBLİĞİ (GÜNCEL HALİ)](tebligler/11927-309-seri-no-lu-gelir-vergisi-genel-tebligi-guncel-hali.md)
+- **Tebliğ** 2019-12-03 — [309 SERİ NO'LU GELİR VERGİSİ GENEL TEBLİĞİ](tebligler/6681-309-seri-no-lu-gelir-vergisi-genel-tebligi.md)
+- **Kanun maddesi** 2026-12-11 — [5520 s.K. Madde 32 Kurumlar vergisi ve geçici vergi oranı](kanunlar/5520-kurumlar-vergisi-kanunu/0034-7804-madde-32-kurumlar-vergisi-ve-gecici-vergi-orani.md)
+
 ## 2026-12-18 taraması (1 yeni/güncellenen)
 
 - **Tebliğ** 2026-12-18 — [336 SERİ NOLU GELİR VERGİSİ GENEL TEBLİĞİ (SERİ NO: 309)’NDE DEĞİŞİKLİK  YAPILMASINA DAİR TEBLİĞ](tebligler/11926-336-seri-nolu-gelir-vergisi-genel-tebligi-seri-no-309-nde-degisiklik-y.md)

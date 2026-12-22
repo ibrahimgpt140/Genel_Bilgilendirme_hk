@@ -6,9 +6,9 @@
 | Kaynak | https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5957&MevzuatTur=1&MevzuatTertip=5 |
 | Resmî Gazete | 26.03.2010 / 27533 |
 | Kabul | 11.03.2010 |
-| Alınma | 18.11.2026 (mevzuat.gov.tr güncel metni) |
+| Alınma | 22.12.2026 (mevzuat.gov.tr güncel metni) |
 | PDF | `kaynak-dosyalar/kanun-pdf/1.5.5957.pdf` |
-| SHA-256 | `fe86e412e56dec32b8e07c74dd611b8c78877e542c2ee47c095111b11da9237c` |
+| SHA-256 | `3cf6311f81d41dbbd1f35a4291db3e304e4010b6fc45ee8b2f3cab5b8e2e7130` |
 | Madde bölme | bölündü |
 
 Bölme betiği çıktısı:

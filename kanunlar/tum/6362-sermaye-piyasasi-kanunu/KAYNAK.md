@@ -6,9 +6,9 @@
 | Kaynak | https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6362&MevzuatTur=1&MevzuatTertip=5 |
 | Resmî Gazete | 30.12.2012 / 28513 |
 | Kabul | 06.12.2012 |
-| Alınma | 29.11.2026 (mevzuat.gov.tr güncel metni) |
+| Alınma | 22.12.2026 (mevzuat.gov.tr güncel metni) |
 | PDF | `kaynak-dosyalar/kanun-pdf/1.5.6362.pdf` |
-| SHA-256 | `57093478091f8232e35781338c67b400fd32b16a1ce21f0f04a53a0135fe4d3c` |
+| SHA-256 | `0b4a41027ce94e4f56c956dd5994c54382665338666e212aec1feaa447a0adce` |
 | Madde bölme | bölündü |
 
 Bölme betiği çıktısı:

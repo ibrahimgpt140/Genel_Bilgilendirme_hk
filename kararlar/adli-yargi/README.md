@@ -4,12 +4,12 @@ Kaynak: [UYAP Mevzuat ve İçtihat Programı](https://mevzuat.adalet.gov.tr/) (T
 
 | Klasör | Kapsam (sitedeki arama) |
 |---|---|
-| `yargitay/` | Ceza Genel Kurulu, Hukuk Genel Kurulu ve 19. Ceza Dairesinin "Vergi Usul Kanunu" geçen kararları; tüm dairelerin "vergi ziyaı" geçen kararları |
+| `yargitay/` | Ceza Genel Kurulu, Hukuk Genel Kurulu, 11. ve 19. Ceza Dairelerinin "Vergi Usul Kanunu" geçen kararları; tüm dairelerin "vergi ziyaı" geçen kararları |
 | `kanun-yararina-bozma/` | "Vergi Usul Kanunu" geçen kararlar |
 | `ilk-derece-hukuk/` | İlk derece hukuk mahkemelerinin "vergi ziyaı" geçen kararları |
 | `istinaf-hukuk/` | Bölge adliye mahkemesi hukuk dairelerinin "vergi ziyaı" geçen kararları |
 | `dizin/*.csv` | Kapsamdaki tüm kararların künyesi ve resmî bağlantısı |
 
 - `dizin` satırında `tam_metin` boşsa metin henüz alınmamıştır ya da metinde kişi adı veya kimlik/vergi numarası bulunduğu için depoya alınmamıştır; karar `kaynak` bağlantısından okunur.
-- 11. Ceza Dairesinin "Vergi Usul Kanunu" geçen yaklaşık 24.000 kararı (çoğu VUK 359 kaçakçılık suçu) kapsamda **değildir**; yalnızca "vergi ziyaı" geçenler alınmıştır.
+- 11. Ceza Dairesinin kararlarının çoğu VUK 359 (kaçakçılık suçu) davalarıdır; metinleri aşamalı olarak alınmaktadır.
 - Arama kelimesinin geçmesi, uyuşmazlığın esasının vergi olduğu anlamına gelmez; dayanak göstermeden önce metin okunur.

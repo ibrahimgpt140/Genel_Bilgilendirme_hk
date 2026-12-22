@@ -1,0 +1,481 @@
+#!/usr/bin/env python3
+"""mevzuat.gov.tr belgelerindeki "tıklayınız" / "Ek" bağlantılarını indirip metne çevirir.
+
+Belgenin sitedeki HTML'inde yer alan ve www.mevzuat.gov.tr ile www.resmigazete.gov.tr altındaki ek dosyalar
+(pdf, doc, docx, rtf, xls, xlsx, htm, zip, rar) indirilir; metinleri belgenin yanındaki
+`ekler/<no>-ek-<sıra>-<kısa-ad>.txt` dosyasına yazılır. Asıl dosyalar depoya konmaz; başlıkta kaynak adresi ve
+SHA-256 değeri bulunur. Metin katmanı olmayan PDF'ler en sonda, süre sınırı içinde OCR ile çevrilir.
+
+Yeniden çalıştırılabilir: taranan belgeler `_ek_durum.json` dosyasında tutulur. Belge, ALINMA satırı değişmedikçe
+(yani metni güncellenmedikçe) yeniden taranmaz; dosyası bulunan ek yeniden indirilmez. Hata veren veya OCR bekleyen
+ekler sonraki çalıştırmada yeniden denenir.
+
+Kullanım
+  python3 araclar/mevzuat/ek_tara.py                      # taranmamış belgeler
+  python3 araclar/mevzuat/ek_tara.py --sinir 20           # en çok 20 belge (deneme)
+  python3 araclar/mevzuat/ek_tara.py --no 20083,22698     # yalnızca bu mevzuat numaraları
+  python3 araclar/mevzuat/ek_tara.py --sure 100           # tarama en çok 100 dakika
+  python3 araclar/mevzuat/ek_tara.py --ocr-dk 30          # OCR için en çok 30 dakika (0: OCR yapma)
+  python3 araclar/mevzuat/ek_tara.py --yeniden            # durum dosyasına bakmadan bağlantıları yeniden oku
+Son satır JSON özet. Gereken: requests, beautifulsoup4, markitdown, openpyxl, xlrd, LibreOffice, poppler,
+tesseract (tur, eng); rar arşivleri için unar.
+
+Site notları (22.12.2026): bağlantılar sayfada göreli yazılıdır ("9.5.20083-ek.pdf"); gerçek adresleri
+/mevzuatmetin/yonetmelik/ veya /mevzuatmetin/ altındadır. Bulunmayan dosya 404 yerine 200 kodlu
+/Anasayfa/ErrorPage sayfasına yönlenir. İsteklerin yaklaşık altıda biri yanıtsız kalır, yinelenir.
+"""
+import argparse, concurrent.futures as cf, datetime, hashlib, json, multiprocessing, os, pathlib, re, subprocess, sys
+import tempfile, threading, time, urllib.parse, zipfile
+
+import requests
+from bs4 import BeautifulSoup
+
+KOK = pathlib.Path(__file__).resolve().parents[2]
+sys.path[:0] = [str(KOK / "araclar" / "mevzuat"), str(KOK / "araclar" / "ocr"), str(KOK / "araclar" / "donustur")]
+from mevzuat_tara import html_metin, iframe_url, metin_zayif, norm, pdf_metin, slug  # noqa: E402
+
+DURUM = pathlib.Path(__file__).with_name("_ek_durum.json")
+KLASORLER = ["tebligler/tum", "tebligler/ilgili", "tebligler/genel-tebligler", "yonetmelikler/tum", "yonetmelikler/ilgili",
+             "kanunlar/khk", "kanunlar/mulga"]
+KAYNAK_RE = re.compile(r"^KAYNAK: https://www\.mevzuat\.gov\.tr/mevzuat\?MevzuatNo=([^&\s]+)&MevzuatTur=(\d+)&MevzuatTertip=(\d+)")
+UZANTI = {".pdf", ".doc", ".docx", ".rtf", ".xls", ".xlsx", ".htm", ".html", ".zip", ".rar"}
+UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"
+ARALIK = 1.2                      # aynı siteye iki istek arasındaki en kısa süre (sn)
+EN_BUYUK = 50 * 1024 * 1024       # tek metin dosyası sınırı (bayt)
+BUGUN = datetime.date.today().strftime("%d.%m.%Y")
+OCR_NOT = "OCR İLE ÇEVRİLDİ (Tesseract, Türkçe; {sayfa} sayfa; {tarih}). Rakam ve tarihleri kaynak PDF'ten teyit ediniz."
+
+_kilit, _sira, _yerel = threading.Lock(), {}, threading.local()
+
+
+class Yok(Exception):
+    """Dosya sitede yok (404 veya ErrorPage)."""
+
+
+def getir(url, deneme=7):
+    """İçerik baytları. İstek başlangıçları site başına en az ARALIK sn aralıklıdır."""
+    if not hasattr(_yerel, "s"):
+        _yerel.s = requests.Session()
+        _yerel.s.headers["User-Agent"] = UA
+    site, son = urllib.parse.urlsplit(url).netloc, None
+    for i in range(deneme):
+        with _kilit:
+            t = max(time.time(), _sira.get(site, 0) + ARALIK)
+            _sira[site] = t
+        time.sleep(max(0, t - time.time()))
+        try:
+            r = _yerel.s.get(url, timeout=(10, 20))
+            if "ErrorPage" in r.url or r.status_code == 404:
+                raise Yok("sitede yok")
+            if r.status_code == 200 and r.content:
+                return r.content
+            son = f"HTTP {r.status_code}"
+        except requests.RequestException as e:
+            son = type(e).__name__
+        time.sleep(i)
+    raise RuntimeError(f"indirilemedi ({son})")
+
+
+# ---------------------------------------------------------------- bağlantılar
+def adaylar(href):
+    """Bağlantının denenecek adresleri. Ek dosyası değilse veya izinli site dışındaysa boş liste."""
+    href = re.sub(r"\s*[\r\n]+\s*", " ", href.strip()).replace("\\", "/")
+    p = urllib.parse.urlsplit(href)
+    if p.scheme not in ("", "http", "https"):
+        return []
+    yol = urllib.parse.unquote(p.path)
+    if pathlib.PurePosixPath(yol).suffix.strip().lower() not in UZANTI:
+        return []
+    site = re.sub(r"^www\.", "", p.netloc.split(":")[0].lower())
+    q = lambda y: urllib.parse.quote(y, safe="/()+,;=@!$&'*~")
+    if site == "resmigazete.gov.tr":
+        # Yalnızca günün sayfası (fihrist) olan bağlantılar ek değildir
+        if not yol.lower().startswith("/eskiler/") or re.search(r"/\d{8}(M\d+)?\.html?$", yol, re.I):
+            return []
+        return ["https://www.resmigazete.gov.tr" + q(yol)]
+    if site not in ("", "mevzuat.gov.tr"):
+        return []
+    ad = yol.rsplit("/", 1)[-1].strip()
+    liste = [f"https://www.mevzuat.gov.tr/mevzuatmetin/{k}{q(ad)}" for k in ("yonetmelik/", "")]
+    if "/" in yol.strip("/") and site:
+        tam = "https://www.mevzuat.gov.tr" + q(yol)
+        liste = [tam] + [u for u in liste if u.lower() != tam.lower()]
+    return liste
+
+
+def baglantilar(html):
+    s, gorulen, out = BeautifulSoup(html, "html.parser"), set(), []
+    for a in s.find_all("a", href=True):
+        u = adaylar(a["href"])
+        if u and u[0].lower() not in gorulen:
+            gorulen.add(u[0].lower())
+            out.append({"adres": u, "ad": re.sub(r"\s+", " ", a.get_text(" ")).strip()[:120]})
+    return out
+
+
+def dosya_adi(url):
+    return urllib.parse.unquote(url.rsplit("/", 1)[-1]).strip()
+
+
+def anahtar(url):
+    """Aynı ekin farklı yazılmış adreslerini eşlemek için: site + küçük harfli dosya adı."""
+    return ("rg:" if "resmigazete" in url else "mz:") + dosya_adi(url).lower()
+
+
+def kisa_ad(no, url):
+    ad = re.sub(r"\.[A-Za-z]+$", "", dosya_adi(url))
+    ad = re.sub(rf"^\d+\.\d+\.{re.escape(no)}", "", ad)
+    s = slug(ad, 40)
+    return "ek" if s == "adsiz" else s
+
+
+def var_olanlar(belge, no):
+    """Belgenin depoda bulunan ekleri: ekler/<no>-*.txt (KAYNAK satırı), eski düzen ekler/<no>/<asıl dosya>.md ve
+    metni doğrudan belgeye işlenmiş ek (belgenin METİN KAYNAĞI satırındaki adres)"""
+    d, out = belge.parent / "ekler", {}
+    m = re.search(r"(?m)^METİN KAYNAĞI: (.*)$", belge.read_text(encoding="utf-8", errors="replace").split("\n\n", 1)[0])
+    for u in re.findall(r"https?://[^\s;)]+", m.group(1)) if m else []:
+        out[anahtar(u)] = belge
+    for f in d.glob(f"{no}-*.txt"):
+        with f.open(encoding="utf-8", errors="replace") as fh:
+            ilk = fh.readline().strip()
+        if ilk.startswith("KAYNAK: "):
+            out[anahtar(ilk[8:])] = f
+    for f in (d / no).glob("*.md"):
+        out["mz:" + urllib.parse.unquote(f.name[:-3]).lower()] = f
+    return out
+
+
+# ---------------------------------------------------------------- dönüştürme
+class OcrGerek(Exception):
+    """Metin katmanı yok; pdf: OCR'a verilecek PDF baytları."""
+
+    def __init__(self, pdf):
+        super().__init__("OCR gerekli")
+        self.pdf = pdf
+
+
+def tur_bul(veri, url):
+    b = veri[:4096].lstrip()
+    if b.startswith(b"%PDF") or b"%PDF-" in veri[:1024]:
+        return ".pdf"
+    if b.startswith(b"{\\rtf"):
+        return ".rtf"
+    if b.startswith(b"Rar!"):
+        return ".rar"
+    uz = pathlib.PurePosixPath(dosya_adi(url)).suffix.lower()
+    if b.startswith(b"PK"):
+        with tempfile.TemporaryFile() as f:
+            f.write(veri)
+            adlar = " ".join(zipfile.ZipFile(f).namelist())
+        return ".docx" if "word/document" in adlar else ".xlsx" if "xl/workbook" in adlar else ".zip"
+    if b.startswith(b"\xd0\xcf\x11\xe0"):
+        return ".xls" if "W\0o\0r\0k\0b\0o\0o\0k\0".encode() in veri or uz in (".xls", ".xlsx") else ".doc"
+    if re.search(rb"<(!doctype|html|head|body|table|meta)", b, re.I):
+        # Word/Excel'den kaydedilmiş HTML dosyaları gerçektir; sitenin hata sayfası değildir
+        if uz in (".htm", ".html") or re.search(rb"microsoft|mso-|office", veri[:20000], re.I):
+            return ".htm"
+        raise RuntimeError("dosya yerine HTML sayfası geldi")
+    raise RuntimeError("tanınmayan dosya türü")
+
+
+def html_coz(veri):
+    m = re.search(rb"charset=[\"']?([\w-]+)", veri[:3000], re.I)
+    for k in ((m.group(1).decode() if m else "utf-8"), "utf-8", "cp1254"):
+        try:
+            return veri.decode(k)
+        except (UnicodeDecodeError, LookupError):
+            pass
+    return veri.decode("cp1254", "replace")
+
+
+def soffice(yol, hedef, d):
+    """Her çağrı kendi profiliyle çalışır; böylece eş zamanlı dönüştürme yapılabilir."""
+    profil = pathlib.Path(tempfile.gettempdir()) / f"ek-lo-{os.getpid()}"
+    subprocess.run(["soffice", f"-env:UserInstallation=file://{profil}", "--headless", "--convert-to", hedef, "--outdir", str(d),
+                    str(yol)], capture_output=True, timeout=180)
+    out = pathlib.Path(d) / (yol.stem + "." + hedef)
+    if not out.exists():
+        raise RuntimeError("LibreOffice dönüştüremedi")
+    return out
+
+
+def sadelestir(t):
+    """Gömülü görsel verisini atar, tablo dolgusu boşlukları ve boş satırları azaltır."""
+    t = re.sub(r"!\[[^\]]*\]\([^)]*\)", "", t)
+    t = re.sub(r"data:image/[^\s)\"']+", "", t)
+    t = re.sub(r"(?m)^[ |:-]*$\n?", lambda m: m.group(0) if "-" in m.group(0) else "\n", t)
+    return re.sub(r"\n{3,}", "\n\n", re.sub(r"(\S) {3,}(?=\|)", r"\1 ", t)).strip()
+
+
+def cevir(veri, url, derinlik=0):
+    """(metin, yöntem). Metin katmanı yetersiz PDF'te OcrGerek."""
+    uz = tur_bul(veri, url)
+    if uz == ".pdf":
+        t = pdf_metin(veri[veri.find(b"%PDF"):])
+        if metin_zayif(t, veri):
+            raise OcrGerek(veri)
+        return t.replace("\f", "\n"), "pdftotext"
+    if uz == ".htm":
+        return html_metin(html_coz(veri)), "HTML metni"
+    with tempfile.TemporaryDirectory() as d:
+        f = pathlib.Path(d) / ("a" + uz)
+        f.write_bytes(veri)
+        if uz in (".zip", ".rar"):
+            return arsiv(f, d, url, derinlik)
+        from office_md import excel_metin, markitdown_metin
+        if uz in (".xls", ".xlsx"):
+            try:
+                return excel_metin(f), "openpyxl/xlrd (hücre biçimine göre)"
+            except Exception:
+                return excel_metin(soffice(f, "xlsx", tempfile.mkdtemp(dir=d))), "LibreOffice ve openpyxl"
+        if uz != ".docx":
+            f = soffice(f, "docx", tempfile.mkdtemp(dir=d))
+        try:
+            t = sadelestir(markitdown_metin(f))
+        except Exception:
+            t = ""
+        satir = [x for x in t.split("\n") if x.strip()]
+        dagilmis = "|" not in t and len(satir) > 30 and sum(len(x) <= 25 for x in satir) > 0.6 * len(satir)
+        # Metin kutusundaki yazılar ve sekmeyle/çerçeveyle kurulmuş tablolar sayfa düzeninden okunur
+        if len(norm(t)) < 40 or dagilmis:
+            t2 = soffice(f, "pdf", tempfile.mkdtemp(dir=d)).read_bytes()
+            t = pdf_metin(t2)
+            if metin_zayif(t, t2):
+                raise OcrGerek(t2)
+            return t.replace("\f", "\n"), "LibreOffice PDF çıktısı ve pdftotext"
+        return t, "MarkItDown" + ("" if uz == ".docx" else " (LibreOffice ile ön dönüştürme)")
+
+
+def arsiv(f, d, url, derinlik):
+    """Arşivdeki belgelerin metinleri art arda. Açılan dosyalar yalnızca geçici klasöre yazılır."""
+    if derinlik:
+        raise RuntimeError("iç içe arşiv")
+    c = pathlib.Path(tempfile.mkdtemp(dir=d))
+    r = subprocess.run(["unar", "-q", "-D", "-o", str(c), str(f)], capture_output=True, timeout=120)
+    parca, atlanan = [], []
+    for p in sorted(x for x in c.rglob("*") if x.is_file() and not x.is_symlink()):
+        ad = p.relative_to(c).as_posix()
+        try:
+            parca.append(f"[Dosya: {ad}]\n\n" + cevir(p.read_bytes(), p.name, 1)[0].strip())
+        except OcrGerek:
+            atlanan.append(ad + " (taranmış)")
+        except Exception as e:
+            atlanan.append(f"{ad} ({str(e)[:60]})")
+    if not parca:
+        raise RuntimeError("arşivden metin alınamadı: " + ("; ".join(atlanan) or r.stderr.decode("utf-8", "replace"))[:200])
+    if atlanan:
+        parca.append("METNE ÇEVRİLEMEYEN DOSYALAR: " + "; ".join(atlanan))
+    return "\n\n".join(parca), "arşiv içeriği (unar)"
+
+
+def ocr_yap(veri):
+    from ocr_cevir import ocr
+    # Türkçe model "%5" yazısını "965" okuyor; İngilizce modelle birlikte ve 300 dpi'de yüzde işareti büyük ölçüde korunur
+    metin, sayfa = ocr(veri[veri.find(b"%PDF"):], "a.pdf", 10_000, dpi=300, dil="tur+eng")
+    return metin, sayfa
+
+
+def cevir_guvenli(yol, url):
+    """Süreç havuzunda çalışır: ('ok', metin, yöntem) / ('ocr', '', '') / ('hata', açıklama, '')"""
+    try:
+        t, y = cevir(pathlib.Path(yol).read_bytes(), url)
+        t = t.replace("\0", "").strip()
+        if len(norm(t)) < 20:
+            return "hata", "metin çıkmadı", ""
+        return "ok", t, y
+    except OcrGerek as e:
+        pathlib.Path(yol).write_bytes(e.pdf)
+        return "ocr", "", ""
+    except subprocess.TimeoutExpired:
+        return "hata", "dönüştürme süresi aşıldı", ""
+    except Exception as e:
+        return "hata", f"{type(e).__name__}: {e}"[:200], ""
+
+
+# ---------------------------------------------------------------- yazma
+def yaz(e, metin, yontem, sayfa=0):
+    b = e["belge"]
+    if len(metin.encode("utf-8")) > EN_BUYUK:
+        raise RuntimeError("metin 50 MB sınırını aşıyor")
+    hedef = b["yol"].parent / "ekler" / f"{b['no']}-ek-{e['sira']}-{kisa_ad(b['no'], e['url'])}.txt"
+    hedef.parent.mkdir(exist_ok=True)
+    bas = (f"KAYNAK: {e['url']}\nADI: {b['adi']} — EK: {e['ad'] or dosya_adi(e['url'])}\nANA BELGE: {b['yol'].relative_to(KOK).as_posix()}\n"
+           f"TÜR: {b['tur_ad']} eki\nRESMÎ GAZETE: {b['rg']}\nALINMA: {BUGUN}\nDÖNÜŞTÜRME: {yontem}; şekil ve biçim için kaynak dosyaya bakınız\n"
+           f"DOSYA SHA-256: {e['sha']}\n\n")
+    if sayfa:
+        bas += OCR_NOT.format(sayfa=sayfa, tarih=BUGUN) + "\n\n"
+    hedef.write_text(bas + metin.strip() + "\n", encoding="utf-8")
+    return hedef
+
+
+def belgeler(klasorler, nolar):
+    out = []
+    for k in klasorler:
+        for p in sorted((KOK / k).rglob("*.txt")):
+            if "ekler" in p.relative_to(KOK).parts:
+                continue
+            t = p.read_text(encoding="utf-8", errors="replace")
+            m = KAYNAK_RE.match(t)
+            if not m or (nolar and m.group(1) not in nolar):
+                continue
+            bas = t.split("\n\n", 1)[0]
+            al = lambda a: (re.search(rf"(?m)^{a}: (.*)$", bas) or [None, ""])[1].strip()
+            # Bağlantısı olması en muhtemel belgeler önce
+            oncelik = 0 if re.search(r"t[ıi]klay", t, re.I) else 1 if re.search(r"\bE[Kk](\b|[Ll]|[İi]\b|-\d)", t) else 2
+            out.append({"yol": p, "no": m.group(1), "tur": m.group(2), "tertip": m.group(3), "adi": al("ADI"), "tur_ad": al("TÜR"),
+                        "rg": al("RESMÎ GAZETE"), "alinma": al("ALINMA"), "oncelik": oncelik})
+    return sorted(out, key=lambda b: b["oncelik"])
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--sinir", type=int, default=0); ap.add_argument("--no", default=""); ap.add_argument("--yol", action="append")
+    ap.add_argument("--sure", type=float, default=0, help="dakika"); ap.add_argument("--ocr-dk", type=float, default=90)
+    ap.add_argument("--mb", type=float, default=300, help="yeni metin toplamı sınırı"); ap.add_argument("--is", dest="isci", type=int, default=3)
+    ap.add_argument("--oncelik", type=int, default=2, help="0: 'tıklayınız' geçenler, 1: ayrıca 'Ek' geçenler, 2: hepsi")
+    ap.add_argument("--yeniden", action="store_true"); a = ap.parse_args()
+    t0 = time.time()
+    durum = json.loads(DURUM.read_text(encoding="utf-8")) if DURUM.exists() else {}
+    say = {"belge": 0, "baglanti": 0, "yazilan": 0, "vardi": 0, "sitede_yok": 0, "hata": 0, "ocr": 0, "ocr_bekleyen": 0, "bayt": 0}
+    k_say, dur = threading.Lock(), threading.Event()
+
+    def bitti(b):
+        """Belge taranmış ve bekleyen eki yok."""
+        d = durum.get(b["yol"].relative_to(KOK).as_posix())
+        return d and d["alinma"] == b["alinma"] and not any(x["durum"] in ("hata", "ocr-bekliyor") for x in d["ekler"])
+
+    is_ = [b for b in belgeler(a.yol or KLASORLER, set(filter(None, a.no.split(",")))) if b["oncelik"] <= a.oncelik]
+    is_ = [b for b in is_ if a.yeniden or not bitti(b)]
+    toplam = len(is_)
+    if a.sinir:
+        is_ = is_[:a.sinir]
+    gecici = tempfile.TemporaryDirectory(prefix="ek-tara-")
+    ocr_kuyruk = []
+
+    def kaydet():
+        with k_say:
+            gecici_ad = DURUM.with_suffix(".tmp")
+            gecici_ad.write_text(json.dumps(durum, ensure_ascii=False, indent=0, sort_keys=True), encoding="utf-8")
+            gecici_ad.replace(DURUM)
+
+    def artir(k, n=1):
+        with k_say:
+            say[k] += n
+
+    def yazildi(e, metin, yontem, sayfa=0):
+        h = yaz(e, metin, yontem, sayfa)
+        e["kayit"].update(durum="ocr" if sayfa else "yazildi", dosya=h.name)
+        e["kayit"].pop("neden", None)
+        artir("yazilan"); artir("bayt", h.stat().st_size)
+        if say["bayt"] > a.mb * 1024 * 1024:
+            dur.set()
+
+    def belge_isle(b):
+        if dur.is_set() or (a.sure and time.time() - t0 > a.sure * 60):
+            return
+        r = b["yol"].relative_to(KOK).as_posix()
+        kayit = {"alinma": b["alinma"], "ekler": []}
+        try:
+            html = getir(iframe_url(b["tur"], b["no"], b["tertip"])).decode("utf-8", "replace")
+            if len(norm(html_metin(html))) < 20:
+                raise RuntimeError("sayfa boş")
+        except Exception as e:
+            # Belgenin kendisi açılmadı: ALINMA boş bırakılır ki sonraki çalıştırmada yeniden denensin
+            with k_say:
+                durum[r] = {"alinma": "", "ekler": [], "neden": str(e)[:100]}
+                say["hata"] += 1
+            return
+        gorsel = len(re.findall(r"<img\b", html, re.I))
+        if gorsel:  # metne geçmeyen görsel sayısı (formül, şekil, örnek)
+            kayit["gorsel"] = gorsel
+        var = var_olanlar(b["yol"], b["no"])
+        for sira, l in enumerate(baglantilar(html), 1):
+            k = {"url": l["adres"][0], "durum": "hata"}
+            kayit["ekler"].append(k)
+            artir("baglanti")
+            eski = next((var[anahtar(u)] for u in l["adres"] if anahtar(u) in var), None)
+            if eski:
+                k.update(durum="vardi", dosya=eski.name)
+                artir("vardi")
+                continue
+            veri = None
+            try:
+                for u in l["adres"]:
+                    try:
+                        veri = getir(u)
+                        k["url"] = u
+                        break
+                    except Yok:
+                        continue
+                if veri is None:
+                    k["durum"] = "sitede-yok"
+                    artir("sitede_yok")
+                    continue
+                e = {"belge": b, "sira": sira, "ad": l["ad"], "url": k["url"], "sha": hashlib.sha256(veri).hexdigest(), "kayit": k}
+                f = pathlib.Path(gecici.name) / e["sha"]
+                f.write_bytes(veri)
+                s, metin, yontem = havuz.submit(cevir_guvenli, str(f), e["url"]).result()
+                if s == "ok":
+                    yazildi(e, metin, yontem)
+                    f.unlink(missing_ok=True)
+                elif s == "ocr":
+                    k["durum"] = "ocr-bekliyor"
+                    ocr_kuyruk.append((e, f))
+                else:
+                    k["neden"] = metin
+                    artir("hata")
+                    f.unlink(missing_ok=True)
+            except Exception as e:
+                k["neden"] = str(e)[:200]
+                artir("hata")
+        with k_say:
+            durum[r] = kayit
+            say["belge"] += 1
+            n = say["belge"]
+        if n % 50 == 0:
+            kaydet()
+            print(f"  {n}/{len(is_)} belge, {int(time.time() - t0)} sn, {json.dumps(say)}, OCR kuyruğu {len(ocr_kuyruk)}", flush=True)
+
+    with cf.ProcessPoolExecutor(a.isci, mp_context=multiprocessing.get_context("spawn")) as havuz, cf.ThreadPoolExecutor(8) as ag:
+        list(ag.map(belge_isle, is_))
+    kaydet()
+
+    # OCR: kısa belgeler önce, süre sınırı içinde
+    def sayfa_say(f):
+        m = re.search(r"Pages:\s+(\d+)", subprocess.run(["pdfinfo", str(f)], capture_output=True).stdout.decode("utf-8", "replace"))
+        return int(m.group(1)) if m else 1
+
+    t1 = time.time()
+    # Aynı ek birden çok belgede olabilir: OCR bir kez yapılır
+    grup = {}
+    for e, f in ocr_kuyruk:
+        grup.setdefault(f, []).append(e)
+    sirali = sorted(((sayfa_say(f), f) for f in grup), key=lambda x: x[0])
+
+    def ocr_isle(x):
+        n, f = x
+        kalan = a.ocr_dk * 60 - (time.time() - t1)
+        if kalan <= n * 5 or dur.is_set():  # sayfa başına yaklaşık 5 sn; süreyi aşacak belgeye başlanmaz
+            return
+        try:
+            metin, sayfa = ocr_yap(f.read_bytes())
+            if len(norm(re.sub(r"\[Sayfa \d+\]", "", metin))) < 20:
+                raise RuntimeError("OCR metin bulamadı")
+            for e in grup[f]:
+                yazildi(e, metin, "OCR", sayfa)
+                artir("ocr")
+        except Exception as h:
+            for e in grup[f]:
+                e["kayit"].update(neden=str(h)[:200])
+
+    with cf.ThreadPoolExecutor(max(1, os.cpu_count() or 1)) as havuz2:
+        list(havuz2.map(ocr_isle, sirali))
+    say["ocr_bekleyen"] = sum(e["kayit"]["durum"] == "ocr-bekliyor" for e, _ in ocr_kuyruk)
+    kaydet()
+    print(json.dumps(dict(say, kalan_belge=toplam - say["belge"], ocr_dk=round((time.time() - t1) / 60, 1),
+                          sure_dk=round((time.time() - t0) / 60, 1), sinir_asildi=dur.is_set()), ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    main()

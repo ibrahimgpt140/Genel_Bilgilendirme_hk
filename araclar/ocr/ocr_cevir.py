@@ -46,7 +46,7 @@ def getir(url):
     raise RuntimeError(str(son)[:150])
 
 
-def ocr(veri, url, en_cok):
+def ocr(veri, url, en_cok, dpi=200, dil="tur"):
     env = dict(os.environ, OMP_THREAD_LIMIT="1")
     with tempfile.TemporaryDirectory() as d:
         if veri[:5] == b"%PDF-":
@@ -55,7 +55,7 @@ def ocr(veri, url, en_cok):
             info = subprocess.run(["pdfinfo", f], capture_output=True, text=True).stdout
             m = re.search(r"Pages:\s+(\d+)", info); sayfa = int(m.group(1)) if m else 1
             son = min(sayfa, en_cok)
-            subprocess.run(["pdftoppm", "-r", "200", "-gray", "-png", "-f", "1", "-l", str(son), f, os.path.join(d, "s")],
+            subprocess.run(["pdftoppm", "-r", str(dpi), "-gray", "-png", "-f", "1", "-l", str(son), f, os.path.join(d, "s")],
                            check=True, capture_output=True, timeout=900)
             resimler = sorted(pathlib.Path(d).glob("s-*.png"), key=lambda p: int(re.search(r"-(\d+)\.png", p.name).group(1)))
         elif re.search(r"\.(jpe?g|png|tiff?|gif|bmp)$", url, re.I) or veri[:3] in (b"\xff\xd8\xff", b"\x89PN"):
@@ -64,7 +64,7 @@ def ocr(veri, url, en_cok):
             raise RuntimeError("PDF veya görsel değil")
         parcalar = []
         for i, r in enumerate(resimler, 1):
-            out = subprocess.run(["tesseract", str(r), "-", "-l", "tur"], capture_output=True, timeout=600, env=env)
+            out = subprocess.run(["tesseract", str(r), "-", "-l", dil], capture_output=True, timeout=600, env=env)
             parcalar.append(f"[Sayfa {i}]\n" + out.stdout.decode("utf-8", "replace").strip())
         metin = "\n\n".join(parcalar)
         if sayfa > son:

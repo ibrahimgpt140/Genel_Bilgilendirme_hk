@@ -76,8 +76,10 @@ def yuzde_esle(tur, eng):
             if ort_x < 0.6 * min(w, ew) or ort_y < 0.5 * min(h, eh):
                 continue
             a = re.match(r"\d+(?:[.,]\d+)?", t[m.start():]).group(0); b = em.group(1)
-            if re.match(r"[046]\d\d(?!\d)", b) and a[1:] == b:
+            if re.match(r"[046][1-9]\d(?!\d)", b) and a[1:] == b:
                 b = b[1:]  # İngilizce model de "%97"yi "%697" okuyabilir; "9697" → "%97"
+            if re.fullmatch(r"[46]0", b) and a[1:] == b:
+                break  # "%60" ile "%0" ("960" / "%60") ayırt edilemez; elle bakılmalı
             if a.replace(",", ".").endswith(b.replace(",", ".")) and 1 <= len(a) - len(b) <= 2:
                 yeni[i] = t[:m.start()] + "%" + b + t[m.start() + len(a):]
                 break

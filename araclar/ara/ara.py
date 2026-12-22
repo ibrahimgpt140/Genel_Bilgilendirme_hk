@@ -21,6 +21,7 @@ Kelime sonuna * konursa önek araması yapılır: iade* -> iade, iadesi, iadesin
 """
 import argparse
 import hashlib
+import multiprocessing
 import os
 import re
 import sqlite3
@@ -34,7 +35,7 @@ KOK = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 DB = os.path.join(KOK, ".dizin", "mevzuat.db")
 UZANTI = (".md", ".txt")
 ATLA_KLASOR = {".git", ".dizin", "node_modules", "__pycache__"}
-AZAMI_BOYUT = 8 * 1024 * 1024
+AZAMI_BOYUT = 32 * 1024 * 1024  # bütçe eklerini taşıyan RG günleri 10-25 MB
 
 # Kısaltma -> kanun numarası (yalnız depoda yer alan ve meslekte yerleşik kısaltmalar)
 KISALTMA = {
@@ -202,6 +203,39 @@ def baglan():
     return c
 
 
+_ESKI = {}  # yol -> (belge no, özet); işçi süreçler fork ile devralır
+
+
+def _isle(yol):
+    """İşçi süreç: dosyayı okur, normalize eder, atıfları çıkarır. Değişmemişse yalnızca yolu döndürür."""
+    rel = os.path.relpath(yol, KOK)
+    try:
+        if os.path.getsize(yol) > AZAMI_BOYUT:
+            return rel, None
+        with open(yol, "rb") as f:
+            ham = f.read()
+    except OSError:
+        return rel, None
+    oz = hashlib.sha1(ham).hexdigest()
+    if rel in _ESKI and _ESKI[rel][1] == oz:
+        return rel, None
+    metin = ham.decode("utf-8", "replace")
+    bi = on_bilgi(metin)
+    n = norm(metin)
+    return rel, (oz, len(ham), bi, norm(bi["baslik"]), n, atiflari_cikar(n, kendi_kanun_no(rel)))
+
+
+def _sonuclar():
+    """Dosyaları sırayı bozmadan işler; Linux/macOS'ta çekirdekler arasında bölüşür."""
+    yollar = list(dosyalari_gez())
+    n = min(os.cpu_count() or 1, 8)
+    if n > 1 and "fork" in multiprocessing.get_all_start_methods():
+        with multiprocessing.get_context("fork").Pool(n) as havuz:
+            yield from havuz.imap(_isle, yollar, chunksize=16)
+    else:
+        yield from map(_isle, yollar)
+
+
 def kur(guncelle=False):
     if not guncelle and os.path.exists(DB):
         for ek in ("", "-wal", "-shm"):
@@ -214,20 +248,14 @@ def kur(guncelle=False):
     t0 = time.time()
     gorulen = set()
     eklenen = degisen = 0
-    for i, yol in enumerate(dosyalari_gez(), 1):
-        rel = os.path.relpath(yol, KOK)
+    _ESKI.clear()
+    _ESKI.update(eski)
+    for i, (rel, x) in enumerate(_sonuclar(), 1):
         gorulen.add(rel)
-        try:
-            if os.path.getsize(yol) > AZAMI_BOYUT:
-                continue
-            with open(yol, "rb") as f:
-                ham = f.read()
-        except OSError:
+        if x is None:
             continue
-        oz = hashlib.sha1(ham).hexdigest()
+        oz, boyut, bi, baslik, n, at = x
         if rel in eski:
-            if eski[rel][1] == oz:
-                continue
             bid = eski[rel][0]
             c.execute("DELETE FROM fts WHERE rowid=?", (bid,))
             c.execute("DELETE FROM atif WHERE belge=?", (bid,))
@@ -235,17 +263,13 @@ def kur(guncelle=False):
             degisen += 1
         else:
             eklenen += 1
-        metin = ham.decode("utf-8", "replace")
-        bi = on_bilgi(metin)
-        n = norm(metin)
         klasor = "/".join(rel.split("/")[:2])
         cur = c.execute(
             "INSERT INTO belge(yol,klasor,tur,baslik,tarih,yil,kaynak,boyut,ozet) VALUES(?,?,?,?,?,?,?,?,?)",
-            (rel, klasor, bi["tur"], bi["baslik"], bi["tarih"], bi["yil"], bi["kaynak"], len(ham), oz),
+            (rel, klasor, bi["tur"], bi["baslik"], bi["tarih"], bi["yil"], bi["kaynak"], boyut, oz),
         )
         bid = cur.lastrowid
-        c.execute("INSERT INTO fts(rowid, baslik, metin) VALUES(?,?,?)", (bid, norm(bi["baslik"]), n))
-        at = atiflari_cikar(n, kendi_kanun_no(rel))
+        c.execute("INSERT INTO fts(rowid, baslik, metin) VALUES(?,?,?)", (bid, baslik, n))
         if at:
             c.executemany("INSERT INTO atif VALUES(?,?,?)", [(bid, t, h) for t, h in at])
         if i % 5000 == 0:

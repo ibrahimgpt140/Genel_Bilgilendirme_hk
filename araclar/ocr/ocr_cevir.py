@@ -14,6 +14,7 @@ sonra Anayasa Mahkemesi ve Cumhurbaşkanı kararları; en son milletlerarası an
 
 Kullanım:
   python3 araclar/ocr/ocr_cevir.py --sure 100 [--is 2] [--en-cok-sayfa 80] [--yol resmi-gazete/2026]
+  python3 araclar/ocr/ocr_cevir.py --oncelikli --yol resmi-gazete/2020   # RG'de yalnızca vergi, SGK, gümrük, ticaret, mali konulu maddeler
   python3 araclar/ocr/ocr_cevir.py --yuzde [--say] [--yol cumhurbaskanligi]   # eski OCR'da "%" düzeltmesi
   python3 araclar/ocr/ocr_cevir.py --say          # yalnızca bekleyen iş sayısı
 Son satır JSON özet: cevrilen, bekleyen, hata, sure_sn.
@@ -33,9 +34,9 @@ BOLUM_RE = re.compile(r"(?ms)^### (?P<ad>[^\n]*)\n\n_(?P<meta>[^\n]*?)Kaynak: (?
 
 def getir(url):
     son = None
-    for t in range(4):
+    for t in range(6):  # resmigazete.gov.tr isteklerin bir kısmını yanıtsız bırakıyor: ilk denemeler kısa zaman aşımlı
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=90) as r:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=8 if t < 3 else 90) as r:
                 return r.read()
         except urllib.error.HTTPError as e:
             if e.code == 404:
@@ -43,7 +44,7 @@ def getir(url):
             son = e
         except Exception as e:
             son = e
-        time.sleep(3 * (t + 1))
+        time.sleep(1 + 2 * t)
     raise RuntimeError(str(son)[:150])
 
 
@@ -143,6 +144,17 @@ def oncelik(ad, yol):
     return 2
 
 
+ONCELIKLI = False  # --oncelikli: RG bölümlerinde ölçüt rg_gorsel_ocr.oncelikli_mi
+
+
+def bolumler(s):
+    if ONCELIKLI:
+        import rg_gorsel_ocr
+    for m in BOLUM_RE.finditer(s):
+        if not ONCELIKLI or rg_gorsel_ocr.oncelikli_mi(f"### {m.group('ad')}\n\n_{m.group('meta')}Kaynak: _"):
+            yield m
+
+
 def isleri_topla(yollar):
     isler = []  # (oncelik, dosya, tur, ad)
     kokler = [KOK / y for y in yollar] if yollar else [KOK]
@@ -158,7 +170,7 @@ def isleri_topla(yollar):
             except Exception:
                 continue
             if r.startswith("resmi-gazete/"):
-                for m in BOLUM_RE.finditer(s):
+                for m in bolumler(s):
                     isler.append((oncelik(m.group("ad"), r), r, "bolum", m.group("ad")))
                 continue
             ad = (re.search(r"^ADI: (.*)$", s, re.M) or re.search(r"^# (.*)$", s, re.M))
@@ -194,7 +206,7 @@ def dosya_isle(r, tur, en_cok, bitis):
     cevrilen = hata = 0
     if tur == "bolum":
         parcalar, son = [], 0
-        for m in BOLUM_RE.finditer(s):
+        for m in bolumler(s):
             if time.time() > bitis:
                 break
             url = m.group("url")
@@ -298,9 +310,12 @@ def main():
     ap.add_argument("--en-cok-sayfa", type=int, default=80)
     ap.add_argument("--yol", action="append")
     ap.add_argument("--say", action="store_true")
+    ap.add_argument("--oncelikli", action="store_true")
     ap.add_argument("--yuzde", action="store_true", help="eski OCR metinlerinde bozuk yüzde işaretlerini düzelt")
     ap.add_argument("--kayit", default="/tmp/yuzde.json", help="--yuzde ilerleme kaydı")
     a = ap.parse_args()
+    global ONCELIKLI
+    ONCELIKLI = a.oncelikli
     if a.yuzde:
         return yuzde_tara(a)
     t0 = time.time(); bitis = t0 + a.sure * 60

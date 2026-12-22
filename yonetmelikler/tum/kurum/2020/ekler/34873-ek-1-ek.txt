@@ -1,0 +1,986 @@
+KAYNAK: https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.34873-EK.doc
+ADI: KARAYOLU DIŞINDA KULLANILAN HAREKETLİ MAKİNALARA TAKILAN İÇTEN YANMALI MOTORLAR İÇİN GAZ VE PARTİKÜL HALİNDEKİ KİRLETİCİ EMİSYON SINIRLARI VE TİP ONAYI İLE İLGİLİ GEREKLİLİKLER HAKKINDA YÖNETMELİK (2016/1628/AB) — EK: Ekleri için tıklayınız.
+ANA BELGE: yonetmelikler/tum/kurum/2020/34873-karayolu-disinda-kullanilan-hareketli-makinalara-takilan-icten-yanmali.txt
+TÜR: Kurum yönetmeliği (diğer) eki
+RESMÎ GAZETE: 11.09.2020 / 31241
+ALINMA: 22.12.2026
+DÖNÜŞTÜRME: LibreOffice PDF çıktısı ve pdftotext; şekil ve biçim için kaynak dosyaya bakınız
+DOSYA SHA-256: 6122deb92b1ca5cc27fddefe422d494fb40cd12183ae099b42ea71e577df7334
+
+EK I
+
+                       Motor Alt Kategorilerinin Tanımı (5 inci maddede atıf yapılan)
+
+                                 Tablo I-1: NRE motor kategorisinin alt kategorileri
+
+ Kategori        Ateşleme tipi         Devir durumu               Güç aralığı (kW)     Alt kategori      Referans güç
+
+                       CI                                            0 < P <8           NRE-v-1
+
+                       CI                                            8 ≤ P <19          NRE-v-2
+
+                       CI                                           19 ≤ P <37          NRE-v-3
+
+                                                                                                        Maksimum net
+                       CI                değişken                   37 ≤ P <56          NRE-v-4
+                                                                                                            güç
+                                                                    56 ≤ P <130         NRE-v-5
+
+                      tümü                                         130 ≤ P ≤ 560        NRE-v-6
+
+                                                                      P > 560           NRE-v-7
+   NRE
+                       CI                                            0<P<8              NRE-c-1
+
+                       CI                                            8 ≤ P < 19         NRE-c-2
+
+                       CI                                           19 ≤ P < 37         NRE-c-3
+
+                       CI                    sabit                  37 ≤ P < 56         NRE-c-4         Nominal net güç
+
+                                                                   56 ≤ P < 130         NRE-c-5
+
+                      tümü                                         130 ≤ P ≤ 560        NRE-c-6
+
+                                                                      P > 560           NRE-c-7
+
+
+                                 Tablo I-2: NRG motor kategorisinin alt kategorileri
+
+ Kategori        Ateşleme tipi         Devir durumu               Güç aralığı (kW)     Alt kategori      Referans güç
+                                                                                                        Maksimum net
+                                         değişken                     P > 560           NRG-v-1
+                                                                                                            güç
+   NRG                tümü
+                                             sabit                    P > 560           NRG-c-1         Nominal net güç
+
+
+                                 Tablo I-3: NRSh motor kategorisinin alt kategorileri
+
+                                                                       Süpürme hacmi
+Kategori    Ateşleme tipi    Devir durumu      Güç aralığı (kW)                          Alt kategori      Referans güç
+                                                                           (cm3)
+                                                                           SV < 50        NRSh-v-1a
+                             değişken veya                                                                Maksimum net
+ NRSh            SI                                  0 < P < 19
+                                 sabit                                                                        güç
+                                                                           SV ≥ 50       NRSh-v-1b
+
+                                 Tablo I-4: NRS motor kategorisinin alt kategorileri
+
+                                                                          Süpürme hacmi
+Kategori    Ateşleme tipi     Devir durumu       Güç aralığı (kW)                             Alt kategori      Referans güç
+                                                                              (cm3)
+
+                                                                           80 ≤ SV < 225      NRS-vr-1a
+                             değişken > 3600
+                             rpm; veya sabit
+                                                                             SV ≥ 225         NRS-vr-1b
+                                                                                                               Maksimum net
+                                                       0 < P < 19
+                                                                                                                   güç
+                                                                           80 ≤ SV < 225       NRS-vi-1a
+                             değişken < 3600
+                                   rpm
+ NRS             SI                                                          SV ≥ 225          NRS-vi-1b
+
+                                                                            SV ≤ 1 000         NRS-v-2a
+                                                                                                               Maksimum net
+                                                       19 ≤ P < 30
+                              değişken veya                                                                        güç
+                                                                            SV > 1 000         NRS-v-2b
+                                  sabit
+                                                                                                               Maksimum net
+                                                       30 ≤ P < 56          herhangi biri       NRS-v-3
+                                                                                                                   güç
+       Elde taşınan makineler dışındaki makinelerde bulunan, SV < 80 cm3 olan, 19 kW
+       altındaki motorlar için NRSh kategorisindeki motorlar kullanılır.
+
+                                 Tablo I-5: IWP motor kategorisinin alt kategorileri
+
+ Kategori        Ateşleme tipi         Devir durumu                  Güç aralığı (kW)       Alt kategori      Referans güç
+
+                                                                       19 ≤ P < 75           IWP-v-1
+
+                                                                       75 ≤ P < 130          IWP-v-2
+                                                                                                             Maksimum net
+                                          değişken
+                                                                                                                 güç
+                                                                      130 ≤ P < 300          IWP-v-3
+
+                                                                         P ≥ 300             IWP-v-4
+   IWP                tümü
+                                                                       19 ≤ P < 75           IWP-c-1
+
+                                                                       75 ≤ P < 130          IWP-c-2
+                                               sabit                                                         Nominal net güç
+                                                                      130 ≤ P < 300          IWP-c-3
+
+                                                                         P ≥ 300             IWP-c-4
+
+                           Tablo I-6: IWA motor kategorisinin alt kategorileri
+
+Kategori   Ateşleme tipi         Devir durumu       Güç aralığı (kW)      Alt kategori    Referans güç
+
+                                                       19 ≤ P < 75         IWA-v-1
+
+                                                      75 ≤ P < 130         IWA-v-2
+                                                                                         Maksimum net
+                                    değişken
+                                                                                             güç
+                                                      130 ≤ P < 300        IWA-v-3
+
+                                                         P ≥ 300           IWA-v-4
+ IWA           tümü
+                                                       19 ≤ P < 75         IWA-c-1
+
+                                                      75 ≤ P < 130         IWA-c-2
+                                     sabit                                               Nominal net güç
+                                                      130 ≤ P < 300        IWA-c-3
+
+                                                         P ≥ 300           IWA-c-4
+
+
+                           Tablo I-7: RLL motor kategorisinin alt kategorileri
+
+Kategori   Ateşleme tipi         Devir durumu       Güç aralığı (kW)      Alt kategori    Referans güç
+                                                                                         Maksimum net
+                                   değişken               P>0              RLL-v-1
+                                                                                             güç
+ RLL           tümü
+                                     sabit                P>0              RLL-c-1       Nominal net güç
+
+
+                           Tablo I-8: RLR motor kategorisinin alt kategorileri
+
+Kategori   Ateşleme tipi         Devir durumu       Güç aralığı (kW)      Alt kategori    Referans güç
+                                                                                         Maksimum net
+                                   değişken               P>0              RLR-v-1
+                                                                                             güç
+ RLR           tümü
+                                     sabit                P>0              RLR-c-1       Nominal net güç
+
+
+                           Tablo I-9: SMB motor kategorisinin alt kategorileri
+
+Kategori   Ateşleme tipi         Devir durumu       Güç aralığı (kW)      Alt kategori    Referans güç
+                                                                                         Maksimum net
+ SMB            SI            değişken veya sabit         P>0              SMB-v-1
+                                                                                             güç
+
+                           Tablo I-10: ATS motor kategorisinin alt kategorileri
+
+Kategori   Ateşleme tipi         Devir durumu       Güç aralığı (kW)      Alt kategori    Referans güç
+                                                                                         Maksimum net
+ ATS            SI            değişken veya sabit         P>0              ATS-v-1
+                                                                                             güç
+
+                                                        EK II
+
+           Egzoz Emisyon Sınırları (19 uncu maddenin ikinci fıkrasında atıf yapılan)
+
+                    Tablo II-1: NRE motor kategorisi için Faz V emisyon sınırları
+
+               Motor alt                     Ateşleme                                       PM
+Emisyon fazı                  Güç aralığı                  CO          HC         NOx                  PN             A
+               kategorisi                      tipi                                        kütlesi
+                                  kW                      g/kWh      g/kWh        g/kWh    g/kWh     #/kWh
+
+                NRE-v-1
+   Faz V                       0<P<8            CI         8,00     (HC + NO x ≤ 7,50) 0,40 (')        —           1,10
+                NRE-c-1
+
+                NRE-v-2
+   Faz V                       8 ≤ P < 19       CI         6,60     (HC + NO x ≤ 7,50)      0,40       —           1,10
+                NRE-c-2
+
+                NRE-v-3
+   Faz V                      19 ≤ P < 37       CI         5,00     (HC + NO x ≤ 4,70)     0,015     1 x 1012      1,10
+                NRE-c-3
+
+                NRE-v-4
+   Faz V                      37 ≤ P < 56       CI         5,00     (HC + NO x ≤ 4,70)     0,015     1 x 1012      1,10
+                NRE-c-4
+
+                NRE-v-5
+   Faz V                     56 ≤ P < 130      tümü        5,00       0,19        0,40     0,015     1 x 1012      1,10
+                NRE-c-5
+
+                NRE-v-6
+   Faz V                     130 ≤ P ≤ 560     tümü        3,50       0,19        0,40     0,015     1 x 1012      1,10
+                NRE-c-6
+
+
+                NRE-v-7
+   Faz V                        P > 560        tümü        3,50       0,19        3,50     0,045       —           6,00
+                NRE-c-7
+
+(1) Elle çalıştırılabilen, hava soğutmalı direkt enjeksiyonlu motorlar için 0,60
+
+
+                    Tablo II-2: NRG motor kategorisi için Faz V emisyon sınırları
+
+               Motor alt                     Ateşleme                                       PM
+Emisyon fazı                  Güç aralığı                  CO          HC         NOx                  PN             A
+               kategorisi                      tipi                                        kütlesi
+                                  kW                      g/kWh      g/kWh        g/kWh    g/kWh     #/kWh
+
+                NRG-v-1
+  Faz V                        P > 560        tümü         3,50       0,19        0,67     0,035       —          6,00
+               NRG-c-1
+
+
+                   Tablo II-3: NRSh motor kategorisi için Faz V emisyon sınırları
+
+                        Motor alt
+   Emisyon fazı                              Güç aralığı          Ateşleme tipi            CO              HC + NOx
+                        kategorisi
+                                                kW                                        g/kWh                 g/kWh
+       Faz V            NRSh-v-1a            0 < P < 19                SI                  805                   50
+
+     Faz V           NRSh-v-1b                                                        603                   72
+
+
+                  Tablo II-4: NRS motor kategorisi için Faz V emisyon sınırları
+
+                      Motor alt
+  Emisyon fazı                             Güç aralığı      Ateşleme tipi             CO             HC + NOx
+                      kategorisi
+                                              kW                                    g/kWh               g/kWh
+                     NRS-vr-1a
+     Faz V                                                                            610                   10
+                     NRS-vi-1a
+                                           0 < P < 19
+                     NRS-vr-1b
+     Faz V                                                                            610                   8
+                     NRS-vi-1b
+                                                                  SI
+     Faz V            NRS-v-2a             19 ≤ P ≤ 30                                610                   8
+
+                      NRS-v-2b
+     Faz V                                 19 ≤ P < 56                             4,40 (*)            2,70 (*)
+                      NRS-v-3
+(*) İsteğe bağlı olarak, alternatif olarak, (HC + NO x) x CO0,784 ≤ 8,57 denkleminin yanı sıra şu
+koşulları da sağlayan değerlerin her kombinasyonu: CO ≤ 20,6 g/kWh ve (HC + NO x) < 2,7
+g/kWh
+
+                  Tablo II-5: IWP motor kategorisi için Faz V emisyon sınırları
+
+               Motor alt                    Ateşleme                                    PM
+Emisyon fazı                Güç aralığı       tipi        CO       HC       NOx                    PN             A
+               kategorisi                                                              kütlesi
+                                   kW                    g/kWh    g/kWh     g/kWh      g/kWh     #/kWh
+
+                 IWP-v-1
+   Faz V                     19 ≤ P < 75      tümü       5,00    (HC + NO x ≤ 4,70)     0,30       —             6,00
+                 IWP-c-1
+
+
+                 IWP-v-2
+   Faz V                    75 ≤ P < 130      tümü       5,00    (HC + NO x ≤ 5,40)     0,14       —             6,00
+                 IWP-c-2
+
+
+                 IWP-v-3
+   Faz V                    130 ≤ P < 300     tümü       3,50      1,00     2,10        0,10       —             6,00
+                 IWP-c-3
+
+
+                 IWP-v-4
+   Faz V                      P ≥ 300         tümü       3,50      0,19     1,80       0,015     1 x 1012        6,00
+                 IWP-c-4
+
+
+                  Tablo II-6: IWA motor kategorisi için Faz V emisyon sınırları
+
+               Motor alt                    Ateşleme                                    PM
+Emisyon fazı                Güç aralığı       tipi        CO       HC       NOx                    PN             A
+               kategorisi                                                              kütlesi
+                                   kW                    g/kWh    g/kWh     g/kWh      g/kWh     #/kWh
+
+                 IWA-v-1
+   Faz V                     19 ≤ P < 75      tümü       5,00    (HC + NO x ≤ 4,70)     0,30       —             6,00
+                 IWA-c-1
+
+
+                 IWA-v-2
+   Faz V                    75 ≤ P < 130      tümü       5,00    (HC + NO x ≤ 5,40)     0,14       —             6,00
+                 IWA-c-2
+
+                IWA-v-3
+   Faz V                     130 ≤ P < 300    tümü      3,50        1,00         2,10          0,10      —             6,00
+                IWA-c-3
+
+
+                IWP-v-4
+   Faz V                        P ≥ 300       tümü      3,50        0,19         1,80      0,015       1 x 1012        6,00
+                IWP-c-4
+
+
+                  Tablo II-7: RLL motor kategorisi için Faz V emisyon sınırları
+
+                Motor alt                    Ateşleme                                       PM
+Emisyon fazı                   Güç aralığı     tipi      CO         HC           NOx                     PN                A
+                kategorisi                                                                 kütlesi
+                                  kW                    g/kWh      g/kWh     g/kWh         g/kWh       #/kWh
+
+                RLL-c-1
+   Faz V                          P>0         tümü      3,50     (HC + NO x ≤ 4,00)        0,025         —             6,00
+                RLL-v-1
+
+
+                  Tablo II-8: RLR motor kategorisi için Faz V emisyon sınırları
+
+                Motor alt                    Ateşleme                                       PM
+Emisyon fazı                   Güç aralığı     tipi      CO         HC           NOx                     PN                A
+                kategorisi                                                                 kütlesi
+                                  kW                    g/kWh      g/kWh     g/kWh         g/kWh       #/kWh
+
+                RLR-c-1
+   Faz V                          P>0         tümü      3,50        0,19         2,00      0,015       1 x 1012        6,00
+                RLR-v-1
+
+
+                  Tablo II-9: SMB motor kategorisi için Faz V emisyon sınırları
+
+                  Motor alt
+ Emisyon fazı                      Güç aralığı     Ateşleme tipi           CO                  NOx                    HC
+                  kategorisi
+                                        kW                              g/kWh                  g/kWh              g/kWh
+
+    Faz V          SMB-v-1             P>0              SI                 275                  —                     75
+
+
+                  Tablo II-10: ATS motor kategorisi için Faz V emisyon sınırları
+
+                     Motor alt
+ Emisyon fazı                             Güç aralığı        Ateşleme tipi               CO               HC + NOx
+                     kategorisi
+                                              kW                                        g/kWh                g/kWh
+
+    Faz V             ATS-v-1                P>0                   SI                    400                      8
+
+
+Tamamen veya kısmen gazla çalışan motorlar için toplam hidrokarbon (HC) sınırlarına
+ilişkin belirli hükümler
+
+   1. Bir A-faktörü tanımlanan alt kategoriler için, Tablo II-1 ila Tablo II-10 içinde
+      belirtilen tamamen ve kısmen gaz yakıtla çalışan motorlar için HC sınırının yerine,
+      aşağıdaki formül kullanılarak hesaplanan bir sınır getirilmiştir:
+
+   HC = 0,19 + (1,5 × A × GER)
+
+   Burada GER, uygun test çevrimi boyunca ortalama gaz enerji oranıdır. Hem kararlı
+   durum hem de süreksiz test çevriminin uygulandığı durumlarda, GER, ön ısıtmalı
+   süreksiz test çevriminden belirlenir. Birden fazla kararlı durum test çevriminin
+   uygulandığı durumlarda, ortalama GER her çevrim için ayrı ayrı belirlenir.
+
+   Şayet HC için hesaplanan sınır 0,19 + A değerini aşarsa, HC için sınır 0,19 + A olarak
+   ayarlanır.
+
+        Şekil 1. HC emisyon sınırlarını ortalama GER'in bir fonksiyonu olarak
+                                 gösteren diyagram
+
+
+
+
+                         Ortalama gaz enerji oranı (GER), %
+
+2. Birleşik bir HC ve NOx sınırı olan motor alt kategorileri için, HC ve NO x için birleşik
+   sınır değeri 0,19 g/kWh kadar düşürülür ve sadece NOx için uygulanır.
+
+3. Gaz yakıtlı olmayan motorlar için bu formül uygulanmaz.
+
+                                                  EK III
+
+           AB Tip Onayları ve Piyasaya Arzın Uygulamasına İlişkin Zaman Çizelgesi
+
+                      Tablo III-1: NRE Motor Kategorisi İçin Uygulama Tarihleri
+
+                                                                        Zorunlu uygulama tarihleri
+Kategori    Ateşleme tipi      Güç aralığı (kW)       Alt kategori
+                                                                     Motorların AB       Motorların
+                                                                       tip onayı        piyasaya arzı
+
+                                                       NRE-v-1         1.10.2021         1.10.2022
+                 CI                 0<P<8
+                                                       NRE-c-1         1.10.2021         1.10.2022
+                                                       NRE-v-2         1.10.2021         1.10.2022
+                 CI               8 ≤ P<19
+                                                       NRE-c-2         1.10.2021         1.10.2022
+                                                       NRE-v-3         1.10.2021         1.10.2022
+                                  19 ≤P<37
+                                                       NRE-c-3         1.10.2021         1.10.2022
+                 CI
+                                                       NRE-v-4         1.10.2021         1.10.2022
+ NRE                              37≤P<56
+                                                       NRE-c-4         1.10.2021         1.10.2022
+                                                       NRE-v-5         1.10.2021         1.10.2022
+                                  56≤P<130
+                                                       NRE-c-5         1.10.2021         1.10.2022
+                                                       NRE-v-6         1.10.2021         1.10.2022
+                tümü             130≤P≤560
+                                                       NRE-c-6         1.10.2021         1.10.2022
+                                                       NRE-v-7         1.10.2021         1.10.2022
+                                    P>560
+                                                       NRE-c-7         1.10.2021         1.10.2022
+
+
+                      Tablo III-2: NRG Motor Kategorisi İçin Uygulama Tarihleri
+
+                                                                        Zorunlu uygulama tarihleri
+Kategori    Ateşleme tipi      Güç aralığı (kW)       Alt kategori
+                                                                     Motorların AB       Motorların
+                                                                       tip onayı        piyasaya arzı
+
+                                                       NRG-v-1         1.10.2021         1.10.2022
+ NRG            tümü                P>560
+                                                       NRG-c-1         1.10.2021         1.10.2022
+
+
+                      Tablo III-3: NRSh Motor Kategorisi İçin Uygulama Tarihleri
+
+                                                                        Zorunlu uygulama tarihleri
+Kategori    Ateşleme tipi      Güç aralığı (kW)       Alt kategori
+                                                                     Motorların AB       Motorların
+                                                                       tip onayı        piyasaya arzı
+
+                                                      NRSh-v-1a        1.10.2021         1.10.2022
+ NRSh            SI                0<P<19
+                                                      NRSh-v-1b        1.10.2021         1.10.2022
+
+                     Tablo III-4: NRS Motor Kategorisi İçin Uygulama Tarihleri
+
+                                                                     Zorunlu uygulama tarihleri
+Kategori   Ateşleme tipi     Güç aralığı (kW)     Alt kategori
+                                                                  Motorların AB       Motorların
+                                                                    tip onayı        piyasaya arzı
+
+                                                   NRS-vr-1a        1.10.2021         1.10.2022
+                                                   NRS-vi-1a        1.10.2021         1.10.2022
+                                                   NRS-vr-1b        1.10.2021         1.10.2022
+ NRS            SI               0<P<56            NRS-vi-1b        1.10.2021         1.10.2022
+                                                   NRS-v-2a         1.10.2021         1.10.2022
+                                                   NRS-v-2b         1.10.2021         1.10.2022
+                                                    NRS-v-3         1.10.2021         1.10.2022
+
+
+                     Tablo III-5: IWP Motor Kategorisi İçin Uygulama Tarihleri
+
+                                                                     Zorunlu uygulama tarihleri
+Kategori   Ateşleme tipi     Güç aralığı (kW)     Alt kategori
+                                                                  Motorların AB       Motorların
+                                                                    tip onayı        piyasaya arzı
+
+                                                    IWP-v-1         1.10.2021         1.10.2022
+                                                    IWP-c-1         1.10.2021         1.10.2022
+                                                    IWP-v-2         1.10.2021         1.10.2022
+                                19≤P<300
+                                                    IWP-c-2         1.10.2021         1.10.2022
+  IWP          tümü
+                                                    IWP-v-3         1.10.2021         1.10.2022
+                                                    IWP-c-3         1.10.2021         1.10.2022
+                                                    IWP-v-4         1.10.2021         1.10.2022
+                                  P≥300
+                                                    IWP-c-4         1.10.2021         1.10.2022
+
+
+                     Tablo III-6: IWA Motor Kategorisi İçin Uygulama Tarihleri
+
+                                                                     Zorunlu uygulama tarihleri
+Kategori   Ateşleme tipi     Güç aralığı (kW)     Alt kategori
+                                                                  Motorların AB       Motorların
+                                                                    tip onayı        piyasaya arzı
+ IWA           tümü                                 IWA-v-1         1.10.2021         1.10.2022
+                                                    IWA-c-1         1.10.2021         1.10.2022
+                                                    IWA-v-2         1.10.2021         1.10.2022
+                                19≤P<300
+                                                    IWA-c-2         1.10.2021         1.10.2022
+                                                    IWA-v-3         1.10.2021         1.10.2022
+                                                    IWA-c-3         1.10.2021         1.10.2022
+                                  P≥300             IWA-v-4         1.10.2021         1.10.2022
+
+IWA-c-4   1.10.2021   1.10.2022
+
+                     Tablo III-7: RLL Motor Kategorisi İçin Uygulama Tarihleri
+
+                                                                     Zorunlu uygulama tarihleri
+Kategori   Ateşleme tipi      Güç aralığı (kW)     Alt kategori
+                                                                  Motorların AB       Motorların
+                                                                    tip onayı        piyasaya arzı
+
+                                                    RLL-v-1          1.10.2021        1.10.2022
+  RLL          tümü                 P>0
+                                                    RLL-c-1          1.10.2021        1.10.2022
+
+
+                     Tablo III-8: RLR Motor Kategorisi İçin Uygulama Tarihleri
+
+                                                                     Zorunlu uygulama tarihleri
+Kategori   Ateşleme tipi      Güç aralığı (kW)     Alt kategori
+                                                                  Motorların AB       Motorların
+                                                                    tip onayı        piyasaya arzı
+
+                                                    RLR-v-1          1.10.2021        1.10.2022
+ RLR           tümü                 P>0
+                                                    RLR-c-1          1.10.2021        1.10.2022
+
+
+                     Tablo III-9: SMB Motor Kategorisi İçin Uygulama Tarihleri
+
+                                                                     Zorunlu uygulama tarihleri
+Kategori   Ateşleme tipi      Güç aralığı (kW)     Alt kategori
+                                                                  Motorların AB       Motorların
+                                                                    tip onayı        piyasaya arzı
+
+                                                                     1.10.2021        1.10.2022
+ SMB            SI                 P>0              SMB-v-1
+                                                                     1.10.2021        1.10.2022
+
+
+                     Tablo III-10: ATS Motor Kategorisi İçin Uygulama Tarihleri
+
+                                                                     Zorunlu uygulama tarihleri
+Kategori   Ateşleme tipi      Güç aralığı (kW)     Alt kategori
+                                                                  Motorların AB       Motorların
+                                                                    tip onayı        piyasaya arzı
+
+                                                                     1.10.2021        1.10.2022
+  ATS           SI                 P>0              ATS-v-1
+                                                                     1.10.2021        1.10.2022
+
+                                               EK IV
+
+                 Karayolu dışı kararlı durum test çevrimleri (NRSC)
+
+
+          Tablo IV-1: NRE kategorisindeki motorlar için NRSC test çevrimleri
+
+                                                                                            Alt
+Kategori Devir durumu                               Amaç                                             NRSC
+                                                                                          kategori
+
+                                                                                         NRE-v-1     G2 veya
+                          19 kW altında bir referans güce sahip değişken devirli motor
+                                                                                         NRE-v-2       C1
+
+
+                                                                                         NRE-v-3
+           değişken      Referans gücü 19 kW veya daha büyük olan ama 560 kW'dan         NRE-v-4
+                                                                                                       C1
+                                    büyük olmayan değişken devirli motor                 NRE-v-5
+                                                                                         NRE-v-6
+
+
+ NRE                     560 kW üzerinde bir referans güce sahip değişken devirli motor NRE-v-7        C1
+
+
+                                                                                         NRE-c-1
+                                                                                         NRE-c-2
+                                                                                         NRE-c-3
+             sabit                            Sabit devirli motor                        NRE-c-4       D2
+                                                                                         NRE-c-5
+                                                                                         NRE-c-6
+                                                                                         NRE-c-7
+
+
+
+          Tablo IV-2: NRG kategorisindeki motorlar için NRSC test çevrimleri
+
+                                                                                            Alt
+Kategori Devir durumu                               Amaç                                             NRSC
+                                                                                          kategori
+           değişken            Jeneratör grubuna yönelik değişken devirli motor          NRG-v-1       C1
+ NRG
+             sabit               Jeneratör grubuna yönelik sabit devirli motor           NRG-c-1       D2
+
+
+         Tablo IV-3: NRSh kategorisindeki motorlar için NRSC test çevrimleri
+
+                                                                                            Alt
+Kategori Devir durumu                               Amaç                                             NRSC
+                                                                                          kategori
+
+         değişken veya     Elde taşınan makinelerde kullanıma yönelik, en çok 19 kW      NRSh-v-1a
+ NRSh                                                                                                  G3
+             sabit                         referans güce sahip motor                     NRSh-v-1b
+
+          Tablo IV-4: NRS kategorisindeki motorlar için NRSC test çevrimleri
+
+                                                                                             Alt
+Kategori Devir durumu                                Amaç                                              NRSC
+                                                                                           kategori
+
+          değişken <      < 3600 rpm kullanıma yönelik, en çok 19 kW referans güce         NRS-vi-1a
+                                                                                                        G1
+           3600 rpm                     sahip değişken devirli motor                       NRS-vi-1b
+
+          değişken ≥     ≥ 3600 rpm kullanıma yönelik, en çok 19 kW referans güce
+                                                                                      NRS-vr-1a
+        3600 rpm; veya sahip değişken devirli motor; en çok 19 kW referans güce sahip                   G2
+                                                                                      NRS-vr-1b
+ NRS         sabit                            sabit devirli motor
+                          Hem 19 kW ile 30 kW arasında bir referans güce, hem de 1
+                                                                                           NRS-v-2a     G2
+                           litreden düşük bir toplam süpürme hacmine sahip motor
+         değişken veya
+             sabit        Hem 19 kW ile 30 kW arasında bir referans güce, hem de 1
+                                                                                           NRS-v-2b
+                           litreden düşük bir toplam süpürme hacmine sahip motor                        C2
+                                                                                           NRS-v-3
+                           dışında, 19 kW'dan büyük bir referans güce sahip motor
+
+
+          Tablo IV-5: IWP kategorisindeki motorlar için NRSC test çevrimleri
+
+                                                                                             Alt
+Kategori Devir durumu                                Amaç                                              NRSC
+                                                                                           kategori
+
+                                                                                           IWP-v-1
+                          Sabit hatveli pervane sevki için tasarlanan değişken devirli     IWP-v-2
+           değişken                                                                                     E3
+                                                    motor                                  IWP-v-3
+                                                                                           IWP-v-4
+ IWP
+                                                                                           IWP-c-1
+                         Değiştirilebilir hatveli veya elektrik kavramalı pervane sevki    IWP-c-2
+             sabit                                                                                      E2
+                                        için tasarlanan sabit devirli motor                IWP-c-3
+                                                                                           IWP-c-4
+
+
+          Tablo IV-6: IWA kategorisindeki motorlar için NRSC test çevrimleri
+
+                                                                                             Alt
+Kategori Devir durumu                                Amaç                                              NRSC
+                                                                                           kategori
+
+                                                                                           IWA-v-1
+                            İç suyolu teknelerinde yardımcı kullanım için tasarlanan       IWA-v-2
+           değişken                                                                                     C1
+                                             değişken devirli motor                        IWA-v-3
+                                                                                           IWA-v-4
+ IWA
+                                                                                           IWA-c-1
+                         İç su yolu teknelerinde yardımcı kullanım için tasarlanan sabit   IWA-c-2
+             sabit                                                                                      D2
+                                                  devirli motor                            IWA-c-3
+                                                                                           IWA-c-4
+
+          Tablo IV-7: RLL kategorisindeki motorlar için NRSC test çevrimleri
+
+                                                                                       Alt
+Kategori Devir durumu                              Amaç                                         NRSC
+                                                                                     kategori
+           değişken        Lokomotiflerin tahrikine yönelik değişken devirli motor   RLL-v-1     F
+ RLL
+             sabit           Lokomotiflerin tahrikine yönelik sabit devirli motor    RLL-c-1     D2
+
+
+          Tablo IV-8: RLR kategorisindeki motorlar için NRSC test çevrimleri
+
+                                                                                       Alt
+Kategori Devir durumu                              Amaç                                         NRSC
+                                                                                     kategori
+           değişken         Raybüslerin tahrikine yönelik değişken devirli motor     RLR-v-1     C1
+ RLR
+             sabit            Raybüslerin tahrikine yönelik sabit devirli motor      RLR-c-1     D2
+
+
+          Tablo IV-9: SMB kategorisindeki motorlar için NRSC test çevrimleri
+
+                                                                                       Alt
+Kategori Devir durumu                              Amaç                                         NRSC
+                                                                                     kategori
+         değişken veya
+ SMB                              Kar araçlarının tahrikine yönelik motorlar         SMB-v-1     H
+             sabit
+
+
+           Tablo IV-10: ATS kategorisindeki motorlar için NRSC test çevrimi
+
+                                                                                       Alt
+Kategori Devir durumu                              Amaç                                         NRSC
+                                                                                     kategori
+         değişken veya
+ ATS                         ATV'lerin veya SbS'nin tahrikine yönelik motorlar       ATS-v-1     G1
+             sabit
+
+
+                           Karayolu dışı süreksiz test çevrimleri
+
+   Tablo IV-11: NRE kategorisindeki motorlar için karayolu dışı süreksiz test çevrimi
+
+                                                                                       Alt
+Kategori Devir durumu                              Amaç
+                                                                                     kategori
+
+                                                                                     NRE-v-3
+                         Referans gücü 19 kW veya daha büyük olan ama 560 kW'dan     NRE-v-4
+ NRE       değişken                                                                             NRTC
+                                    büyük olmayan değişken devirli motor             NRE-v-5
+                                                                                     NRE-v-6
+
+
+
+  Tablo IV-12: NRS kategorisindeki motorlar için karayolu dışı süreksiz test çevrimi (1)
+                                                                                       Alt
+Kategori Devir durumu                              Amaç                              kategori
+
+                              Hem 19 kW ile 30 kW arasında bir referans güce, hem de 1
+             değişken veya                                                               NRS-v-2b    LSI-
+    NRS                        litreden düşük bir toplam süpürme hacmine sahip motor
+                 sabit                                                                   NRS-v-3    NRTC
+                               dışında, 19 kW'dan büyük bir referans güce sahip motor
+(1) Sadece maksimum test devri ≤ 3400 rpm olan motorlar için geçerlidir.
+
+                                          EK V
+
+Emisyon Dayanıklılık Dönemleri (EDP) (26 ıncı maddenin birinci fıkrasında atıf yapılan)
+
+
+                        Tablo V-1: NRE motor kategorisi için EDP
+
+           Ateşleme
+Kategori     tipi     Devir durumu Güç aralığı (kW)   Alt kategori         EDP (saat)
+
+             CI                        0<P<8            NRE-v-1
+                                                                              3.000
+             CI                        8 ≤ P < 19       NRE-v-2
+
+             CI                       19 ≤ P < 37       NRE-v-3               5.000
+
+             CI         değişken      37 ≤ P < 56       NRE-v-4
+
+                                      56 ≤ P < 130      NRE-v-5
+                                                                              8 000
+            tümü                     130 ≤ P ≤ 560      NRE-v-6
+
+                                        P > 560         NRE-v-7
+ NRE
+             CI                        0<P<8            NRE-c-1
+
+             CI                        8 ≤ P < 19       NRE-c-2               3.000
+
+             CI                       19 ≤ P < 37       NRE-c-3
+
+             CI           sabit       37 ≤ P < 56       NRE-c-4
+
+                                      56 ≤ P < 130      NRE-c-5
+                                                                              8.000
+            tümü                     130 ≤ P ≤ 560      NRE-c-6
+
+                                        P > 560         NRE-c-7
+
+
+
+                        Tablo V-2: NRG motor kategorisi için EDP
+
+           Ateşleme
+Kategori              Devir durumu Güç aralığı (kW)   Alt kategori         EDP (saat)
+             tipi
+
+                          sabit                         NRG-v-1
+ NRG        tümü                        P > 560                               8.000
+                        değişken                        NRG-c-1
+
+                            Tablo V-3: NRSh motor kategorisi için EDP
+
+               Ateşleme                                         Süpürme
+    Kategori              Devir durumu Güç aralığı (kW)                        Alt kategori      EDP (saat)
+                 tipi                                          hacmi (cm3)
+
+                                                                 SV < 50          NRSh-v-1a
+                           değişken veya
+     NRSh         SI                          0 < P < 19                                        50/125/300 (1)
+                               sabit
+                                                                 SV ≥ 50          NRSh-v-1b
+(1) Bu Yönetmelik uyarınca yayımlanan uygulama mevzuatında tanımlı Cat 1/Cat 2/Cat 3 EDP Kategorilerine
+karşılık gelen EDP saatleri.
+
+                             Tablo V-4: NRS motor kategorisi için EDP
+
+               Ateşleme                      Güç aralığı      Süpürme
+    Kategori     tipi     Devir durumu                                       Alt kategori       EDP (saat)
+                                               (kW)          hacmi (cm3)
+
+                          değişken ≥ 3.600
+                                                                               NRS-vr-1a
+                           rpm; veya sabit
+                                                             80 ≤ SV < 225                    125/250/500 (1)
+                          değişken < 3.600
+                                                                               NRS-vi-1a
+                                rpm
+                                             0 < P < 19
+                          değişken ≥ 3.600
+                                                                               NRS-vr-1b
+                           rpm; veya sabit
+     NRS          SI                                           SV ≥ 225                       250/500/1.000 (1)
+                          değişken < 3.600
+                                                                               NRS-vi-1b
+                                rpm
+
+                                                              SV ≤ 1.000       NRS-v-2a            1.000
+                                             19 ≤ P < 30
+                           değişken veya
+                                                              SV > 1.000       NRS-v-2b            5.000
+                               sabit
+                                             30 ≤ P < 56     herhangi biri     NRS-v-3             5.000
+1
+( ) Bu Yönetmelik uyarınca yayımlanan uygulama mevzuatında tanımlı Cat 1/Cat 2/Cat 3 EDP Kategorilerine
+karşılık gelen EDP saatleri.
+                             Tablo V-5: IWP motor kategorisi için EDP
+
+               Ateşleme
+    Kategori     tipi     Devir durumu Güç aralığı (kW)            Alt kategori               EDP (saat)
+      IWP       tümü
+                                              19 ≤ P < 75            IWP-v-1
+
+                                             75 ≤ P < 130           IWP -v-2
+                             değişken                                                           10.000
+                                             130 ≤ P < 300          IWP -v-3
+
+                                               P ≥ 300              IWP -v-4
+                               sabit                                                            10.000
+                                              19 ≤ P < 75           IWP -c-1
+
+                                             75 ≤ P < 130           IWP -c-2
+                                             130 ≤ P < 300          IWP -c-3
+
+                                                   P ≥ 300               IWP -c-4
+
+
+                               Tablo V-6: IWA motor kategorisi için EDP
+
+              Ateşleme
+ Kategori       tipi        Devir durumu Güç aralığı (kW)              Alt kategori   EDP (saat)
+
+                                                 19 ≤ P < 75             IWA-v-1
+
+                                                75 ≤ P < 130             IWA -v-2
+                               değişken                                                 10.000
+                                                130 ≤ P < 300            IWA -v-3
+
+                                                   P ≥ 300               IWA -v-4
+    IWA          tümü
+                                                 19 ≤ P < 75             IWA -c-1
+
+                                                75 ≤ P < 130             IWA -c-2
+                                 sabit                                                  10.000
+                                                130 ≤ P < 300            IWA -c-3
+                                                   P ≥ 300               IWA -c-4
+
+
+                               Tablo V-7: RLL motor kategorisi için EDP
+
+              Ateşleme
+ Kategori       tipi        Devir durumu Güç aralığı (kW)              Alt kategori   EDP (saat)
+
+                               değişken             P>0                  RLL-v-1
+    RLL          tümü                                                                   10.000
+                                 sabit              P>0                  RLL-c-1
+
+
+                               Tablo V-8: RLR motor kategorisi için EDP
+
+              Ateşleme
+ Kategori       tipi        Devir durumu Güç aralığı (kW)              Alt kategori   EDP (saat)
+
+                               değişken             P>0                  RLR-v-1
+    RLR          tümü                                                                   10.000
+                                 sabit              P>0                  RLR-c-1
+
+
+                              Tablo V-9: SMB motor kategorisi için EDP
+
+              Ateşleme
+ Kategori                   Devir durumu Güç aralığı (kW)              Alt kategori   EDP (saat)
+                tipi
+                              değişken veya
+   SMB            SI                                 P>0                 SMB-v-1        400 (1)
+                                   sabit
+(1) Alternatif olarak, 8.000 km'lik bir emisyon dayanıklılık dönemine izin verilir.
+
+                            Tablo V-10: ATS motor kategorisi için EDP
+
+              Ateşleme
+ Kategori       tipi      Devir durumu Güç aralığı (kW)            Alt kategori         EDP (saat)
+
+                           değişken veya
+    ATS          SI                              P>0                 ATS-v-1            500/1 000 (1)
+                               sabit
+(1) Toplam motor süpürme hacimlerine karşılık gelen EDP saatleri: < 100 cm3/≥ 100 cm3
+
+                                                     EK VI
+
+ Özel Amaçlı Motor (SPE) Emisyon Sınır Değerleri (35 inci maddenin beşinci fıkrasında atıf yapılan)
+
+                Tablo VI-1: NRE motor kategorisi için SPE emisyon sınır değerleri
+
+                 Motor alt                                                                           PM
+ Emisyon fazı                    Güç aralığı       Ateşleme tipi     CO       HC           NOx                 A
+                 kategorisi                                                                         kütlesi
+                                     kW                            g/kWh     g/kWh         g/kWh    g/kWh
+
+                 NRE-v-1
+     SPE                           0<P<8                CI            8              7,5              0,4      6,0
+                 NRE-c-1
+
+                 NRE-v-2
+     SPE                          8 ≤ P < 19            CI           6,6             7,5              0,4      6,0
+                 NRE-c-2
+
+                 NRE-v-3
+     SPE                         19 ≤ P < 37            CI           5,5             7,5              0,6      6,0
+                 NRE-c-3
+
+                 NRE-v-4
+     SPE                         37 ≤ P < 56            CI           5,0             4,7              0,4      6,0
+                 NRE-c-4
+
+                 NRE-v-5
+     SPE                         56 ≤ P < 130          tümü          5,0             4,0              0,3      6,0
+                 NRE-c-5
+
+                 NRE-v-6
+     SPE                        130 ≤ P ≤ 560          tümü          3,5             4,0              0,2      6,0
+                 NRE-c-6
+
+                 NRE-v-7
+     SPE                           P > 560             tümü          3,5             6,4              0,2      6,0
+                 NRE-c-7
+
+
+                Tablo VI-2: NRG motor kategorisi için SPE emisyon sınır değerleri
+
+                 Motor alt                                                                           PM
+ Emisyon fazı                    Güç aralığı       Ateşleme tipi     CO       HC           NOx                 A
+                 kategorisi                                                                         kütlesi
+                                     kW                            g/kWh     g/kWh         g/kWh    g/kWh
+
+                 NRG-c-1
+     SPE                           P > 560             tümü          3,5             6,4              0,2      6,0
+                 NRG-v-1
+
+
+                Tablo VI-3: RLL motor kategorisi için SPE emisyon sınır değerleri
+
+                Motor alt                                                                           PM
+Emisyon fazı                    Güç aralığı       Ateşleme tipi     CO       HC        NOx                    A
+                kategorisi                                                                         kütlesi
+                                    kW                             g/kWh   g/kWh      g/kWh        g/kWh
+
+                RLL-v-1
+    SPE                           P ≤ 560             tümü          3,5    (HC + NO x ≤ 4,0)        0,2       6,0
+                RLL-c-1
+
+                RLL-v-1
+    SPE                         P > 560 kW            tümü          3,5      0,5           6,0      0,2       6,0
+                RLL-c-1
+
+                RLL-v-1       P > 2000 kW ve
+    SPE                                               tümü          3,5      0,4           7,4      0,2       6,0
+                RLL-c-1       SVc (1) > 5 litre
+
+(1) Silindir başına süpürme hacmi.

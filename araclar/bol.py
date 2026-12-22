@@ -89,6 +89,16 @@ for n in range(1, len(arts)):
     while j > arts[n - 1][1]:
         t = lines[j].strip()
         if t == "": j -= 1; continue
+        if len(t) >= 75 and t[0].islower():
+            # uzun ve küçük harfle başlayan satır, madde satırından boş satırla ayrılmışsa başlık değil önceki
+            # maddenin noktayla bitmeyen gövdesidir; başlık bundan sonraki ilk boş satırın ardından başlar
+            q = j
+            while q < arts[n][1] and lines[q].strip(): q += 1
+            h = j
+            while h > arts[n - 1][1] and lines[h - 1].strip(): h -= 1
+            sirali = re.match(r"\s*(\d{1,2}|[A-ZÇĞİÖŞÜa-zçğıöşü]|[IVX]+)\.\s", lines[h])  # "6. İpoteğin kapsamı" başlıktır
+            if q < arts[n][1] and not sirali:
+                j = q; break
         u = re.sub(r"\d+$", "", t).rstrip()
         if len(t) < 95 and u and u[-1] not in ".;,)”\"" and cnt < 12: cnt += 1; j -= 1
         else: break

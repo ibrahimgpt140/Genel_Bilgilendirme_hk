@@ -1,0 +1,1014 @@
+KAYNAK: https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.22629-Ek.docx
+ADI: OTOMATİK OLMAYAN TARTI ALETLERİ YÖNETMELİĞİ (2014/31/AB) — EK: Ekleri için tıklayınız.
+ANA BELGE: yonetmelikler/tum/kurum/2016/22629-otomatik-olmayan-tarti-aletleri-yonetmeligi-2014-31-ab.txt
+TÜR: Kurum yönetmeliği (diğer) eki
+RESMÎ GAZETE: 02.07.2016 / 29760
+ALINMA: 22.12.2026
+DÖNÜŞTÜRME: LibreOffice PDF çıktısı ve pdftotext; şekil ve biçim için kaynak dosyaya bakınız
+DOSYA SHA-256: 44497facc010ca1feac9388ea7695bd46c5fa13f00833131caa86972b019409b
+
+EK-I
+                                TEMEL GEREKLİLİKLER
+
+       Bu ekte kullanılan tanımlar Uluslararası Yasal Metroloji Teşkilatından alınmıştır.
+        ÖN NOT
+        Tartı aleti, bu Yönetmeliğin 2 nci maddesinin birinci fıkrasının (a) bendinde belirtilen
+uygulamaları yerine getirmek için birden fazla gösterge veya yazıcı tertibat içeriyorsa veya
+onlara bağlanıyorsa ve bu tertibatlar, tartım sonuçlarını tekrar ediyor ve tartı aletinin doğru
+şekilde çalışmasını etkilemiyorsa ve eğer tartım sonuçları, Yönetmelik hükümlerini yerine
+getiren tartı aletinin bir parçası tarafından doğru ve silinmez bir şekilde yazılıyor veya
+kaydediliyor ve ölçümle ilgili taraflar ölçüm sonuçlarına ulaşabiliyorsa, bu tertibatların
+gerekli özellikleri sağlaması aranmaz. Bununla beraber, tartı aletinin halka doğrudan satış
+yerlerinde kullanılmaları halinde, satıcı ve alıcı için gösterge ve yazıcı tertibatlar gerekli
+özellikleri karşılamak durumundadır.
+       METROLOJİK ŞARTLAR
+       1 - Kütle birimleri
+       Kullanılan kütle birimleri 21/6/2002 tarihli ve 24792 sayılı Resmî Gazete’de
+yayımlanan Uluslararası Birimler Sistemine Dair Yönetmelik hükümlerine uygun olur.
+       Bu koşula uygun olmak üzere aşağıdaki birimlere müsaade edilir.
+       – SI Birimleri: kilogram, mikrogram, miligram, gram ve ton,
+       – İmperyal ölçü birimi: Değerli metallerin tartılması halinde troy ons,
+       – SI olmayan diğer birim: Kıymetli taşların tartılması halinde metrik karat.
+       Yukarıda atıfta bulunulan imperyal kütle birimlerini kullanan tartı aletleri için,
+aşağıdaki ilgili temel gereklilikler, basit eleme kullanılarak sözü edilen birime dönüştürülür.
+
+       2 - Doğruluk sınıfları
+       2.1 - Aşağıda doğruluk sınıfları tanımlanmaktadır.
+              I     Özel,
+              II Yüksek,
+              III Orta,
+              IIII Basit
+       Bu sınıfların özellikleri Tablo 1'de verilmiştir.
+
+
+
+
+                                                                                              1
+
+                                           TABLO 1
+                                        Doğruluk Sınıfları
+
+          Sınıf    Muayene Sabiti          En küçük           Muayene sabiti sayısı (n)
+                       (e)                 Kapasite                  n = Max
+                                            (Min)                        e
+                                            En az               En az          En çok
+          I        0,001 g ≤ e              100 e              50 000             -
+          II       0,001 g ≤ e ≤
+                                             20 e                 100           100 000
+                  0,05 g
+                   0,1 g ≤ e                 50 e                5 000          100 000
+          III       0,1 g ≤ e ≤ 2 g          20 e                 100            10 000
+                   5     g≤e                 20 e                 500            10 000
+          IIII     5     g≤e                 10 e                 100             1 000
+
+       Nakil tarifesinin belirlenmesinde II. ve III. Sınıf tartı aletlerinde minimum kapasite 5 e
+olarak alınacaktır.
+        2.2 - Taksimat aralıkları
+        2.2.1 - Bölüntü değeri (d) ve muayene sabiti (e) kütle birimi cinsinden 1 × 10 k, 2 × 10k,
+      k
+5 × 10 şeklinde olmalıdır. Burada "k" bir tam sayı veya sıfırdır.
+        2.2.2-Yardımcı gösterge tertibatı olmayan bütün tartı aletlerinde d = e dir.
+        2.2.3-Yardımcı gösterge tertibatlı tartı aletleri için aşağıdaki şartlar geçerlidir :
+                e = 1 × 10k g
+                d < e ≤ 10 d
+                e= 10-3 g ve d < 10-4 g olan I. sınıf tartı aletleri için bu kural aranmaz.
+
+
+       3 - Sınıflandırma
+        3.1 - Tek tartım sahalı tartı aletleri
+        Yardımcı gösterge tertibatı ile donatılmış tartı aletleri I veya II. Sınıf olmalıdırlar. Bu
+tartı aletlerinde, minimum kapasitenin alt sınırları, Tablo 1’in 3’üncü sütununda yer alan
+muayene sabiti (e)’ nin yerine bölüntü değeri (d)’ nin konulması ile elde edilir.
+        Eğer d < 10-4 g ise, I. sınıf tartı aletlerinde maksimum kapasite 50 000 e’ den az
+olabilir.
+        3.2 - Çok tartım sahalı tartı aletleri
+        Çok tartım sahasına, tartı aleti üzerinde açıkça gösterilmeleri halinde müsaade edilir.
+Her bir tartım kademesi madde 3.1’e göre sınıflandırılır. Eğer tartım kademeleri farklı
+doğruluk sınıflarında yer alıyorsa, tartı aleti tartım kademelerinin ait olduğu doğruluk
+sınıflarının en zor şartlarına uygun olmalıdır.
+        3.3 - Çok bölüntülü tartı aletleri
+        3.3.1 - Tek tartım sahalı tartı aletleri, birden çok kısmi tartım sahasına sahip olabilirler.
+(çok bölüntülü tartı aleti)
+        Çok bölüntülü tartı aletleri yardımcı gösterge tertibatına sahip olamazlar.
+        3.3.2 - Çok bölüntülü tartı aletlerinin her bir kısmi tartım aralığı şu şekilde tanımlanır;
+
+
+
+
+                                                                                                   2
+
+                      Muayene sabiti, ei                        e(i+1) > e
+                   Maksimum kapasitesi, Maxi                  Maxr = Max
+                                                              Mini = Max(i-1)
+                     Minimum kapasite, Mini
+                                                               Min1 = Min
+
+         – Burada;
+                i = 1, 2, ......r,
+                i = Kısmi tartım sahası numarası,
+                r = Kısmi tartım sahalarının toplam sayısıdır.
+         Tüm kapasiteler, kullanılan dara değerine bakılmaksızın, net yük kapasitesidir.
+
+       3.3.3 – Kısmi tartım sahaları Tablo 2’ye göre sınıflandırılırlar. Bütün kısmi tartım
+sahaları aynı doğruluk sınıfındadırlar ve bu sınıf aynı zamanda tartı aletinin doğruluk sınıfıdır.
+
+                                            TABLO 2
+                                    Çok bölüntülü tartı aletleri
+         i = 1, 2, ......r,
+         i = Kısmi tartım sahası numarası,
+         r = Kısmi tartım sahalarının toplam sayısı
+
+                                        Minimum
+                                                                   Muayene sabiti sayısı
+                                     kapasitesi (Min)
+    Sınıf Muayene sabiti (e)                                  En az (1)
+                                                                                   En çok
+                                           En az                  n
+                                                                              n =((Maxi)/(e(i+1)))
+                                                           =((Maxi)/(e(i+1)))
+    I       0,001 g ≤ ei                   100 e1              50 000                  -
+    II      0,001 g ≤ ei ≤ 0,05 g           20 e1               5 000              100 000
+            0,1 g ≤ ei                      50 e1               5 000              100 000
+    III      0,1 g ≤ ei                     20 e1                500                10 000
+    IIII      5   g ≤ ei                    10 e1                 50                 1 000
+
+         (1) i = r için, e ile er yer değiştirerek Tablo 1’in ilgili sütunu uygulanır.
+
+
+         4 - Doğruluk
+       4.1 - Bu Yönetmeliğin 15inci maddesinde yer alan prosedürlerin uygulanması
+konusunda, gösterge hatası, Tablo 3’te gösterildiği gibi müsaade edilen maksimum gösterge
+hatasını aşamaz. Dijital gösterge durumunda, gösterge hatası yuvarlama hatası için düzeltilir.
+       Ön ayarlı dara değeri hariç olmak üzere müsaade edilen maksimum hatalar, mümkün
+olan bütün yüklerdeki net değerler ve dara değerleri için geçerlidir.
+
+
+
+
+                                                                                                     3
+
+                                         TABLO 3
+                                Maksimum izin verilebilir hatalar
+
+                                           Yükleme                                  Maksimum
+                                                                                       izin
+         Sınıf I               Sınıf II                Sınıf III      Sınıf IIII    verilebilir
+                                                                                       hata
+   0 ≤ m ≤ 50 000 e       0 ≤ m ≤ 5 000 e            0 ≤ m ≤ 500 e   0 ≤ m ≤ 50 e    ± 0,5 e
+    50 000 e< m ≤        5 000 e < m ≤ 20            500 e < m ≤ 2    50 e < m ≤
+                                                                                      ± 1e
+       200 000 e               000 e                     000 e          200 e
+                           20 000 e < m            2 000 e < m ≤ 10 200 e < m ≤ 1
+     200 000 e < m                                                                   ± 1,5 e
+                            ≤100 000 e                   000 e           000 e
+
+        4.2 - Kullanımda müsaade edilen maksimum hatalar, madde 4.1’de belirlenen
+hataların iki katıdır.
+      5 - Tartı aletinin tartım sonuçları, tekrarlanabilir ve diğer gösterge tertibatları ve
+dengeleme yöntemleri kullanılarak yeniden üretilebilir olmalıdır.
+       Tartım sonuçları, yük taşıyıcısı üzerinde yükün pozisyon değişikliklerine karşı
+yeterince duyarsız olmalıdır.
+       6 - Tartı aleti çok küçük miktarlardaki yük değişmelerine reaksiyon
+verebilmelidir.
+       7 - Tesir miktarları ve zaman ilişkileri
+        7.1 - Eğik bir pozisyonda kullanımı muhtemel II, III veIIII. sınıf tartı aletleri normal
+yerleştirme koşullarında söz konusu olabilecek eğikliğe karşı yeterince duyarsız olmalıdır.
+       7.2 - Tartı aletleri imalatçı tarafından verilen sıcaklık aralığı içinde gerekli metrolojik
+koşulları sağlamalıdırlar. Bu sıcaklık aralığı aşağıdaki değerlerde olmalıdır :
+       I. sınıf tartı aletleri için en az 5 °C ,
+       II. sınıf tartı aletleri için en az 15 °C ,
+       III. veIIII. sınıf tartı aletleri için en az 30 °C.
+        İmalatçının belirlediği sıcaklık sınırları mevcut değilse - 10 °C ila + 40 °C sıcaklık
+aralığı esas alınır.
+       7.3 - Elektrik şebekesine irtibatlı tartı aletleri, normal şebeke dalgalanmaları dahilinde
+metrolojik özelliklerini korumalıdır.
+        Pille çalışan tartı aletleri, voltaj gerekli minimum değerin altına düştüğünde bunu ikaz
+etmeli ve bu şartlarda ya doğru olarak çalışmaya devam etmeli ya da otomatik olarak devre
+dışı kalmalıdır.
+       7.4 - "e" değeri 1 gramdan az olan I. ve II. sınıf tartı aletleri hariç olmak üzere diğer
+elektronik tartı aletleri, kendi sıcaklık aralıklarının üst sınırında yüksek bağıl nem
+ortamlarında metrolojik şartları sağlamalıdır.
+
+
+
+                                                                                                  4
+
+        7.5 - II, III veIIII. sınıf tartı aletlerinin uzun bir süre yüke maruz kalışı, bu yükteki
+tartım sonucu üzerinde veya yükün kaldırılmasını müteakip sıfır göstergesi üzerindeki etkisi
+önemsiz olmalıdır.
+       7.6 - Diğer şartlar altında ya tartı aleti doğru olarak çalışmaya devam etmeli veya
+otomatik olarak devre dışı kalmalıdır.
+       TASARIM VE YAPI
+       8 - Genel şartlar
+       8.1 - Tartı aletlerinin tasarım ve yapısı, uygun şekilde kullanıldıkları ve kuruldukları
+takdirde ve tasarlandıkları kullanım ortamlarında çalıştıklarında metrolojik özelliklerini
+koruyacak şekilde ve ayrıca kütle değeri de gösterilmiş olmalıdır.
+        8.2 - Elektronik tartı aletleri, arıza etkilerine maruz kaldıklarında, anlamlı olmayan
+arızaları gösterebilirler. Ancak bu tartı aletleri anlamlı olan arızaları otomatik olarak tespit
+etmeli ve bildirmelidir.
+        Otomatik olarak tespit edilen anlamlı arıza elektronik tartı aleti tarafından görsel veya
+sesli olarak ikaz edilmeli ve bu sinyal kullanıcının müdahalesine kadar ya da arıza ortadan
+kalkıncaya kadar devam etmelidir.
+       8.3 - 8.1 ve 8.2 nci maddelerde belirtilen şartlar, bu tür tartı aletlerinin öngörülen
+kullanımı göz önüne alındığında, normal sayılan bir zaman sürecinde sürekli olarak sağlanmış
+olmalıdır.
+       Dijital elektronik tertibatlar, ölçüm işleminin doğru olarak seyrini, gösterim
+kolaylığını ve tüm veri depolama ve transfer işlemlerinin yeterli kontrolünü sürekli yerine
+getirmelidirler.
+         Anlamlı dayanıklılık hatasının otomatik olarak tespit edilmesi üzerine, elektronik tartı
+aletleri; kullanıcı müdahale edene kadar veya hata ortadan kalkana kadar sinyal verecek
+şekilde görsel ve işitsel olarak ikaz vermelidir.
+      8.4 - Harici tertibatların uygun ara bağlantılar vasıtasıyla elektronik tartı aletine
+bağlanması halinde, elektronik tartı aletinin metrolojik özellikleri üzerinde istenmeyen etkiler
+olmamalıdır.
+        8.5 - Tartı aletleri hileli kullanımı kolaylaştırması muhtemel özelliklere sahip
+olmamalı ve kasti olmayan hatalı kullanım ihtimalleri en az olmalıdır. Kullanıcı tarafından
+sökülmesine ve ayar yapılmasına müsaade edilmeyen parçalar, bu tür olaylara karşı emniyet
+altına alınmalıdır.
+       8.6 - Tartı aletleri bu Yönetmelikte öngörülen muayenelerin yapılmasına zorluk teşkil
+edecek şekilde imal edilmemelidir.
+       9 - Tartım sonuçlarının ve diğer ağırlık değerlerinin gösterimi
+      Tartım sonuçları ve diğer ağırlık değerleri, doğru ve açık olarak gösterilmeli ve yanlış
+anlamaya sebebiyet vermemelidir. Gösterge değerleri, normal kullanım şartları altında kolay
+okunabilir olmalıdır.
+
+
+
+                                                                                               5
+
+        EK-1 madde 1’de bahsedilen birimlerin adları ve sembolleri, Uluslararası Birimler
+Sistemine Dair Yönetmeliğe uygun olmalı ve buna ek olarak metrik karat için "ct" sembolü
+kullanılmalıdır.
+       Tartı aleti, Maksimum kapasite artı 9e’den daha fazlasını göstermemelidir.
+       Yardımcı gösterge tertibatına yalnızca ondalık işaretinin sağ tarafı için müsaade edilir.
+Genişletilmiş gösterge tertibatı yalnızca geçici olarak kullanılabilir ve bu tertibat çalışırken
+sonuçların yazılması mümkün olmamalıdır.
+       Ana göstergelerle karıştırılmadıkça, yan göstergeler gösterme yapabilir.
+       10 - Tartım sonuçlarının ve diğer ağırlık değerlerinin yazılması (basılması)
+        Yazılmış veya basılmış sonuçlar doğru, yeterince tanımlanmış ve açık olmalıdır.
+Yazılı çıktılar, açık, okunaklı, silinmez ve dayanıklı olmalıdır.
+       11 - Hizalama
+       Tartı aletleri gerekli hallerde bir seviyelendirme tertibatı ve eğim gösterge tertibatı ile
+donatılmalıdır. Bu tertibatlar, tartı aletinin uygun kurulumunu sağlayacak yeterli duyarlıkta
+olmalıdır.
+       12 - Sıfır ayarı
+      Tartı aletleri sıfırlama tertibatları ile donatılabilirler. Bunlar doğru bir sıfırlama
+yapmalı ve yanlış ölçüm sonuçlarına sebebiyet vermemelidir.
+       13 - Dara ve ön ayarlamalı dara tertibatları
+        Tartı aletleri bir veya daha fazla dara tertibatına ve aynı şekilde ön ayarlı dara
+tertibatlarına sahip olabilirler. Dara tertibatları, göstergede doğru bir sıfır ayarını ve net
+ağırlıkların doğru ölçümünü oluşturmalıdırlar. Ön ayarlı dara tertibatları ise, hesaplanmış net
+değerlerin hatasız olarak belirlenmesini temin etmelidir.
+        14 - Maksimum kapasitesi 100 kg (100 kg dahil)’a kadar olan, halka açık satış
+yerlerinde kullanılan tartı aletleri için ilave şartlar;
+       Halka açık satış yerlerinde kullanılan tartı aletleri, tartım işlemiyle ilgili bütün bilgileri
+göstermelidir. Fiyat göstermeli tartı aletleri ise, satın alınacak ürünün fiyat hesaplamasını
+müşteriye açıkça göstermelidir.
+       Ödenecek fiyat gösteriliyorsa, bu, doğru olmalıdır.
+      Fiyat hesaplamalı tartı aletlerinin başlıca göstergeleri, müşterinin fiyatı doğru olarak
+okuyabileceği kadar yeterli bir süre göstermelidir.
+        Fiyat hesaplamalı tartı aletleri, tüm işlemlerle ilgili bütün bilgileri açık, kesin ve uygun
+şekilde bir fiş veya etiket üzerine yazmak ve ürün başına tartma ve fiyat hesaplama benzeri
+işlevlerden başka işlevleri de yerine getirebilir.
+       Tartı aletleri, doğrudan veya dolaylı göstergelerin, kolay ve basit anlaşılmasını
+engelleyici özellikler taşımamalıdır.
+
+
+
+                                                                                                   6
+
+      Müşteriler, tartı aletlerinin arızalı çalışmasından dolayı doğru olmayan satışlara karşı
+korunmalıdır.
+       Yardımcı gösterge tertibatları ve genişletilmiş gösterge tertibatlarına müsaade edilmez.
+       Hileli kullanıma yol açmaması şartıyla ek donanımlara müsaade edilir.
+        Bu bölümün gereklerine uymayan, ancak normal olarak halka açık satış yerlerinde
+kullanılan tartı aletlerine benzeyen tartı aletlerinin göstergesinin yakınına "Halka açık satış
+yerlerinde kullanılamaz" ibaresini taşıyan bir etiket silinmeyecek şekilde takılır.
+       15 - Fiyat etiketlemeli tartı aletleri
+         Fiyat etiketlemeli tartı aletleri, halka açık satış yerlerinde kullanılan fiyat göstermeli
+tartı aletlerine uygulanan şartların bu tartı aletlerine tekabül edenlerini sağlamalıdır. Minimum
+kapasitenin altındaki değerleri fiyat etiketine yazmak mümkün olmamalıdır.
+
+
+
+
+                                                                                                 7
+
+                                                                                              EK-II
+                   UYGUNLUK DEĞERLENDİRME PROSEDÜRLERİ
+1. Modül B: AB tip incelemesi
+       1.1. AB tip incelemesi, bir onaylanmış kuruluşun bir tartı aletinin teknik tasarımını
+incelediği ve teknik tasarımın bu Yönetmeliğin gerekliliklerini karşıladığını doğruladığı ve
+beyan ettiği uygunluk değerlendirme prosedürünün bir parçasıdır.
+       1.2. AB tip incelemesi, aşağıdaki yöntemlerden herhangi biriyle yapılabilir:
+       - Öngörülen üretimi temsilen, bir bütün tartı aletine ilişkin bir numunenin incelenmesi
+(üretim tipi);
+        - EK II’nin 1.3 üncü maddesinde atıfta bulunulan teknik dosya ve destekleyici
+kanıtların incelenmesi yoluyla bir tartı aletinin teknik tasarımının yeterliliğinin
+değerlendirilmesi ve öngörülen üretimi temsilen, ilgili tartı aletinin bir veya birkaç önemli
+parçasından alınan numunelerin incelenmesi (üretim tipi ile tasarım tipinin kombinasyonu),
+       - Herhangi bir numune incelenmeden, EK II’nin 1.3 üncü maddesinde atıfta bulunulan
+teknik dosya ve destekleyici kanıtların incelenmesi yoluyla ilgili tartı aletinin teknik
+tasarımının yeterliliğinin değerlendirilmesi (tasarım tipi).
+       1.3. İmalatçı, kendi seçeceği bir onaylanmış kuruluşa AB tip incelemesi için
+başvuruda bulunur.
+       Başvuruda, aşağıdaki bilgi ve belgeler bulunur:
+       a) İmalatçının adı ve adresi; başvuru, yetkili temsilcisi tarafından yapılmışsa bu
+temsilcinin adı ve adresi de eklenir,
+       b) Aynı başvurunun başka bir onaylanmış kuruluşa yapılmadığına dair yazılı beyan,
+       c) Teknik dosya. Teknik dosya, ait olduğu tartı aletinin bu Yönetmeliğin ilgili
+gerekliklerine uygunluğunun değerlendirilmesine olanak sağlar ve risklere ilişkin yeterli
+ölçüde analiz ve değerlendirmeyi de kapsar. Teknik dosya, ilgili gereklilikleri ortaya koyar ve
+değerlendirme ile ilgili olduğu ölçüde tartı aletinin tasarım, imalat ve işleyişine ilişkin bilgileri
+de kapsar. Teknik dosya, uygun olduğu hallerde, asgari olarak aşağıdaki unsurları içerir:
+       i) Tartı aletinin genel tanımı,
+       ii) Kavramsal tasarım ve imalat çizimleri; bileşenler, alt montaj tertibatları ve elektrik
+devreleri gibi kısımların şemaları,
+       iii) Tartı aletinin çalışma şeklinin ve bu çizim ve şemaların anlaşılması için gerekli
+tanımlamalar ve açıklamalar.
+       iv) Kısmen veya tamamen uygulanan uyumlaştırılmış Avrupa standartlarının,
+referansları Avrupa Birliği Resmi Gazetesi'nde yayımlanmış olanlarının bir listesi; bu
+uyumlaştırılmış Avrupa standartlarının uygulanmadığı hallerde, uygulanan ilgili diğer teknik
+şartnamelerin ve bilgilerin bir listesini de içeren, bu Yönetmeliğin temel gerekliliklerini
+karşılamak üzere kabul edilen çözümlerin tanımları. Kısmen uygulanan uyumlaştırılmış
+Avrupa standartları söz konusu olduğunda teknik dosya, uygulanan kısımları belirtir,
+       v) Yapılan tasarım hesaplamalarının, gerçekleştirilen incelemelerin vb. sonuçları,
+                                                                                                   8
+
+       vi) Test raporları.
+       d) Öngörülen üretimi temsil eden numuneler. Onaylamış kuruluş, gerekmesi halinde,
+test programının gerçekleştirilebilmesi için daha fazla numune alınması talebinde
+bulunulabilir.
+       e) Teknik tasarıma yönelik çözümün yeterli olduğuna ilişkin destekleyici kanıtlar. Bu
+destekleyici kanıtlar, özellikle de ilgili uyumlaştırılmış Avrupa standartlarının tam olarak
+uygulanmadığı hallerde, kullanılan her türlü belgeyi ortaya koyar. Gerekli durumlarda, söz
+konusu destekleyici kanıtlar, ilgili diğer teknik şartnameler doğrultusunda, imalatçıya ait
+uygun bir laboratuvarda veya başka bir test laboratuvarında imalatçı adına ve onun
+sorumluluğu altında yapılan testlerin sonuçlarını da kapsar.
+       1.4. Onaylanmış kuruluş,
+       Tartı aletleri ile ilgili olarak:
+      1.4.1. Tartı aletinin teknik tasarımının uygunluğunun değerlendirilmesi için teknik
+dosyayı ve destekleyici kanıtları inceler;
+       Numune(ler) ile ilgili olarak:
+       1.4.2. Numune veya numunelerin teknik dosyaya uygun olarak imal edildiğini
+doğrular, tartı aleti bileşenlerinin ilgili uyumlaştırılmış Avrupa standartlarının geçerli
+hükümlerine ve diğer teknik belgelere uygun olarak tasarlanan unsurları tanımlar;
+      1.4.3. İmalatçının ilgili uyumlaştırılmış Avrupa standartlarında belirtilen çözümleri
+uygulamayı tercih ettiği hallerde, bu çözümlerin imalatçı tarafından doğru şekilde uygulanıp
+uygulanmadığını kontrol etmek için uygun incelemeleri ve testleri yapar veya yaptırır;
+        1.4.4. İlgili uyumlaştırılmış Avrupa standartlarında belirtilen çözümlerin imalatçı
+tarafından uygulanmaması halinde, ilgili diğer teknik şartnameleri uygulayan imalatçı
+tarafından kabul edilen çözümlerin bu Yönetmeliğin ilgili temel gerekliliklerini karşılayıp
+karşılamadığını kontrol etmek için uygun incelemeleri ve testleri yapar veya yaptırır;
+       1.4.5. İnceleme ve testlerin yapılacağı yer konusunda imalatçı ile mutabakat sağlar.
+        1.5. Onaylanmış kuruluş, bu EK II’nin 1.4 üncü maddesine uygun olarak yürütülen
+faaliyetleri ve sonuçlarını kayıt altına alan bir değerlendirme raporu düzenler. Onaylanmış
+kuruluş, Bakanlığa karşı yükümlülüklerine halel getirmeksizin, imalatçının rızasını almak
+koşuluyla bu raporun tamamını veya bir kısmını yayımlar.
+        1.6. Söz konusu tartı aleti için geçerli tipin bu Yönetmeliğin gerekliliklerini
+karşılaması halinde onaylanmış kuruluş, imalatçıya verilmek üzere bir AB tip inceleme
+sertifikası düzenler. Bu sertifika, imalatçının adını ve adresini, incelemenin sonuçlarını,
+(varsa) geçerliliği ile ilgili şartları ve onaylanan tipin tanımlanabilmesi için gerekli verileri
+içerir. AB tip inceleme sertifikasının ilişiğinde bir veya daha fazla ek bulunabilir.
+       AB tip inceleme sertifikası ve ekleri, imal edilmiş tartı aletlerinin incelenen tip ile
+uyumluluğunun değerlendirilmesine ve kullanım sırasındaki kontrollerinin yapılmasına
+olanak sağlayan ilgili tüm bilgileri içerir.
+       AB tip inceleme sertifikası, verildiği tarihten itibaren on yıllık bir geçerliliğe sahip
+olup her on yılda bir yenilenebilir. Tartı aletinin tasarımında köklü değişiklikler meydana
+
+                                                                                               9
+
+gelmesi halinde, örneğin yeni tekniklerin uygulanması sonucunda, AB tip inceleme
+sertifikasının geçerlilik süresi iki yıl ile sınırlı olup üç yıl uzatılabilir.
+       Tartı aleti tipinin bu Yönetmelikte yer alan ilgili gereklilikleri karşılamaması halinde,
+onaylanmış kuruluş ilgili tartı aleti için AB tip inceleme sertifikası düzenlemez ve
+gerekçelerini detaylı olarak açıklamak suretiyle başvuru sahibini bu hususta bilgilendirir.
+         1.7. Onaylanmış kuruluş, onaylanmış tipin bu Yönetmeliğin ilgili gereklilikleri ile
+artık uygunluk göstermiyor olabileceğini belirten, genel kabul görmüş teknolojik gelişmelerde
+meydana gelen herhangi bir değişiklikten haberdar olmalı ve bu değişikliklerin daha ayrıntılı
+inceleme gerektirip gerektirmediğine karar vermelidir. Daha ayrıntılı bir inceleme gerekiyorsa
+onaylanmış kuruluş imalatçıyı bu doğrultuda bilgilendirir. İmalatçı; tartı aletinin, bu
+Yönetmelikte belirtilen temel gerekliliklere veya tip inceleme sertifikasının geçerliliği ile
+ilgili koşullara uygunluğunu etkileyebilecek, onaylanmış tip ile ilgili her türlü değişikliği, AB
+tip inceleme sertifikası ile ilgili teknik dosyayı elinde bulunduran onaylanmış kuruluşa
+bildirir. Bu gibi değişiklikler, AB tip inceleme sertifikasının aslına ek şeklinde bir ek onay
+gerektirir.
+         1.8. Onaylanmış kuruluşlar, düzenledikleri veya geri çektikleri AB tip inceleme
+sertifikaları ve/veya ekleri ile ilgili olarak Bakanlığı bilgilendirir ve periyodik olarak veya
+talep üzerine, reddedilen, askıya alınan veya sınırlandırılan bu tür belgelerin ve/veya eklerinin
+bir listesini Bakanlığa sunarlar.
+        Onaylanmış kuruluşlar; reddettikleri, askıya aldıkları veya başka bir şekilde
+kısıtladıkları ve talep üzerine, çıkardıkları AB tip inceleme sertifikaları ve/veya ekleri ile ilgili
+olarak diğer onaylanmış kuruluşları bilgilendirirler.
+        Komisyon, Üye Devletler, Bakanlık ve diğer onaylanmış kuruluşlar, talep üzerine AB
+tip inceleme sertifikalarının ve/veya eklerinin birer kopyasını edinebilirler. Talep üzerine
+Komisyon, Üye Devletler ve Bakanlık, teknik dosya ve onaylanmış kuruluş tarafından
+yürütülen inceleme sonuçlarının birer kopyasını edinebilirler. Onaylanmış kuruluş,
+sertifikanın geçerlilik süresi sona erinceye kadar, imalatçı tarafından sunulan belgeleri içeren
+teknik dosyanın ve AB tip inceleme sertifikasının ve eklerinin birer kopyasını muhafaza eder.
+       1.9. İmalatçı, teknik dosya ile birlikte AB tip inceleme sertifikasını, eklerini ve
+sonradan yapılan eklemeleri, tartı aletinin piyasaya arzından sonraki on yıl boyunca,
+Bakanlığın hizmetine hazır bulundurur.
+         1.10. İmalatçının yetkili temsilcisi, yetki kapsamında belirtildiği sürece, EK II’nin 1.3
+üncü maddesinde ifade edildiği şekilde başvuruda bulunabilir ve 1.7 ve 1.9uncu maddelerde
+belirtilen yükümlülükleri yerine getirir.
+2. Modül D: Üretim sürecinin kalite güvencesini esas alan tipe uygunluk beyanı
+        2.1. Üretim sürecinin kalite güvencesini esas alan tipe uygunluk beyanı, imalatçının,
+EK II’nin 2.2 ve 2.5 inci maddelerinde belirtilen yükümlülükleri yerine getirdiğini, ilgili tartı
+aletinin AB tip inceleme sertifikasında tanımlanan tipe uygun olmasının ve söz konusu tartı
+aleti için geçerli olan bu Yönetmeliğin gerekliliklerini karşılamasının kendi sorumluluğu
+altında olduğunu beyan ettiği uygunluk değerlendirme prosedürünün bir parçasıdır.
+
+
+
+
+                                                                                                  10
+
+       2.2. İmalat
+       İmalatçı, EK II’nin 2.3 üncü maddesinde belirtildiği şekilde; ilgili tartı aletinin
+üretimi, nihai ürün denetimi ve test edilmesine yönelik onaylı bir kalite sistemi kullanır ve 2.4
+üncü maddede belirtildiği şekilde bir gözetime tabidir.
+       2.3. Kalite sistemi
+       2.3.1. İmalatçı, başvuru konusu tartı aleti ile ilgili olarak kalite sisteminin
+değerlendirilmesi konusunda, kendi seçeceği bir onaylanmış kuruluşa başvuruda bulunur.
+       Söz konusu başvuru, şu bilgi ve belgeleri içerir:
+       a) İmalatçının adı ve adresi; başvuru, yetkili temsilcisi tarafından yapılmışsa bu
+temsilcinin adı ve adresi de eklenir,
+       b) Aynı başvurunun başka bir onaylanmış kuruluşa yapılmadığına dair yazılı beyan,
+       c) Öngörülen tartı aleti kategorisine ilişkin tüm bilgiler,
+       d) Kalite sistemine ilişkin belgeler,
+       e) Onaylanmış tipe ait teknik dosya ve AB tip inceleme sertifikasının bir kopyası.
+        2.3.2. Kalite sistemi, tartı aletlerinin AB tip inceleme sertifikasında tanımlanan tipe ve
+bu tartı aletleri ile ilgili olarak bu Yönetmelikte belirtilen gerekliliklere uygun olduğunu temin
+eder.
+       İmalatçı tarafından kabul edilen tüm unsurlar, gereklilik ve hükümler; politikalar,
+prosedürler ve talimatlar şeklinde yazılı olarak sistematik ve düzenli bir biçimde
+belgelendirilir. Söz konusu kalite sistemine ilişkin belgeler; kalite programları, planlar, el
+kitapçıkları ve kayıtların doğru olarak yorumlanmasına elverişli olur.
+       Bu belgeler, özellikle de aşağıdaki hususları yeterli ölçüde tanımlar:
+        a) Kalite hedefleri ve teşkilat yapısı, yönetimin ürün kalitesi ile ilgili sorumlulukları ve
+yetkileri,
+       b) Kullanılacak imalat, kalite kontrol ve kalite güvencesi teknikleri ve süreçleri ile
+sistematik faaliyetler,
+        c) İmalattan önce, imalat sırasında ve sonrasında gerçekleştirilecek inceleme ve testler
+ile bunların gerçekleştirilme sıklıkları,
+         d) Denetim raporları, test ve kalibrasyon verileri ve ilgili personelin niteliklerine
+ilişkin raporlar gibi kalite kayıtları,
+       e) Gerekli ürün kalitesine ulaşılmasının ve kalite sisteminin etkin olarak işleyişinin
+izlenmesini sağlayan araçlar.
+        2.3.3. Onaylanmış kuruluş, EK II’nin 2.3.2 nci maddesinde belirtilen gereklilikleri
+karşılayıp karşılamadığını belirlemek için kalite sistemini değerlendirir.
+      Onaylanmış kuruluş, ilgili uyumlaştırılmış Avrupa standardının eşdeğer dokümanına
+uygun olan kalite sistemi hükümlerini, bu gerekliliklere uygun kabul eder.
+
+                                                                                                 11
+
+        Kalite yönetimi sistemleri alanındaki deneyimlerine ek olarak, denetim ekibi
+içerisinde, ilgili tartı aletinin kullanım alanlarının ve kullanılan tartı aleti teknolojisinin
+değerlendirilmesi alanında deneyimi bulunan ve bu Yönetmeliğin ilgili tartı aleti için geçerli
+gerekliliklerine ilişkin bilgi sahibi olan en az bir kişi bulunmalıdır. Denetim kapsamında,
+imalatçının tesislerine bir değerlendirme ziyareti yapılır. Denetim ekibi, imalatçının bu
+Yönetmelik kapsamında yer alan ilgili gereklilikleri karşılama ve tartı aletinin bu
+gerekliliklere uygunluğunu sağlamak için gerekli incelemeleri yapma yeterliliğini doğrulamak
+amacıyla EK II’nin 2.3.1(e) maddesinde atıfta bulunulan teknik dosyayı gözden geçirir.
+       Alınan kararlar, imalatçıya bildirilir. Bu bildirimde, denetimin sonuçlarına ve
+gerekçeli değerlendirme kararına yer verilir.
+       2.3.4. İmalatçı, onaylandığı şekilde kalite sisteminden doğan yükümlülükleri yerine
+getirmeyi ve bu sistemin yeterli ve etkin bir şekilde çalışmayı sürdürmesini sağlamayı taahhüt
+eder.
+       2.3.5. İmalatçı, kalite sisteminde yapılması planlanan her türlü değişikliği, kalite
+sistemini onaylayan onaylanmış kuruluşa bildirir.
+       Onaylanmış kuruluş, önerilen değişiklikleri değerlendirerek, değişen kalite sisteminin
+EK II’nin 2.3.2 nci maddesindeki gereklilikleri karşılayıp karşılamadığına veya yeniden
+değerlendirmenin gerekli olup olmadığına karar verir.
+       Onaylanmış kuruluş, bu hususta aldığı kararları imalatçıya bildirir. Bu bildirimde,
+inceleme sonuçlarına ve gerekçeli değerlendirme kararına yer verilir.
+       2.4. Onaylanmış kuruluşun sorumluluğunda yapılan gözetim
+      2.4.1. Gözetimin amacı, imalatçının onaylanmış kalite               sisteminden   doğan
+yükümlülüklerini gereğince yerine getirdiğinden emin olmaktır.
+        2.4.2. İmalatçı, onaylanmış kuruluşun imalat, muayene, test ve depolama alanlarına
+denetim amacıyla girmesine izin verir ve onaylanmış kuruluşa, özellikle aşağıdaki belgeleri
+de içeren gerekli tüm bilgileri sunar:
+       a) Kalite sistemine ilişkin belgeler,
+         b) Denetim raporları, test ve kalibrasyon verileri ve ilgili personelin niteliklerine
+ilişkin raporlar gibi kalite kayıtları.
+       2.4.3. Onaylanmış kuruluş, imalatçının kalite sistemini sürdürdüğünden ve
+uyguladığından emin olmak için, periyodik denetimler yapar ve imalatçıya bir denetim raporu
+sunar.
+       2.4.4. Bunun yanı sıra; onaylanmış kuruluş, imalatçıya beklenmedik ziyaretlerde de
+bulunabilir. Bu ziyaretler sırasında onaylanmış kuruluş, kalite sisteminin düzgün işlediğini
+doğrulamak amacıyla, gerekirse ürün testleri uygular veya uygulatır. Onaylanmış kuruluş, test
+yapılmış ise beraberinde bir test raporu olmak üzere, imalatçıya bir ziyaret raporu sunar.
+       2.5. Uygunluk işareti ve AB uygunluk beyanı
+         2.5.1. İmalatçı, bu Yönetmelik kapsamında belirtilen gereklilikleri karşılayan ve AB
+tip inceleme sertifikasında tanımlanan tipe uygun olan her bir tartı aletine, bu Yönetmelikte
+belirtilen CE uygunluk işaretini, ek metroloji işaretini ve EK II’nin 2.3.1inci maddesinde
+
+                                                                                            12
+
+atıfta bulunulan onaylanmış kuruluşun sorumluluğu altında, onaylanmış kuruluşun kimlik
+kayıt numarasını iliştirir.
+       2.5.2. İmalatçı, her bir tartı aleti modeli için yazılı bir AB uygunluk beyanı düzenler ve
+bu beyanı, tartı aletini piyasaya arz ettikten sonraki on yıl boyunca Bakanlığın hizmetine
+hazır bulundurur. AB uygunluk beyanı, ilgili olduğu tartı aletinin modelini belirtir.
+       Söz konusu AB uygunluk beyanının bir kopyası, talep edilmesi halinde ilgili mercilere
+sunulur.
+       2.6. İmalatçı, tartı aleti piyasaya arz edildikten sonraki on yıl boyunca, aşağıdaki
+unsurları Bakanlığın hizmetine hazır bulundurur:
+       a) 2.3.1 inci maddede belirtilen belgeler,
+        b) Onaylandığı şekilde, 2.3.5 inci maddede atıfta bulunulan değişikliklere ilişkin
+bilgiler,
+        c) 2.3.5, 2.4.3 ve 2.4.4 üncü maddelerde atıfta bulunulan onaylanmış kuruluş
+tarafından verilen kararlar ve hazırlanan raporlar.
+         2.7. Onaylanmış kuruluşlar, düzenledikleri veya geri çektikleri kalite sistemi onayları
+ile ilgili olarak kendi onay mercilerini bilgilendirirler ve periyodik olarak veya talep edilmesi
+halinde; reddedilen, askıya alınan veya sınırlandırılan kalite sistemi onaylarını içeren listeyi
+kendi onay mercilerine sunarlar.
+       2.8. Yetkili temsilci
+        İmalatçıların EK II’nin 2.3.1, 2.3.5, 2.5 ve 2.6 ncı maddelerinde belirtilen
+yükümlülükleri, yetki kapsamında belirtildiği sürece, imalatçı adına ve onun sorumluluğu
+altında, yetkili temsilcisi tarafından yerine getirilebilir.
+3. Modül D1: Üretim sürecine ilişkin kalite güvencesi
+       3.1. Üretim sürecine ilişkin kalite güvencesi, imalatçının, EK II’nin 3.2, 3.4 ve 3.7 nci
+maddelerinde belirtilen yükümlülükleri yerine getirdiğini ve ilgili tartı aletinin bu
+Yönetmelikte belirtilen ilgili gereklilikleri karşılamasının kendi sorumluluğunda olduğunu
+beyan ettiği uygunluk değerlendirme prosedürüdür.
+       3.2. Teknik dosya
+         İmalatçı, teknik dosyayı hazırlar. Dosya, tartı aletinin ilgili gerekliliklere
+uygunluğunun değerlendirilmesini mümkün kılar ve risk(ler)e ilişkin yeterli ölçüde bir analiz
+ve değerlendirmeyi içerir. Teknik dosya, ilgili gereklilikleri ortaya koyar ve değerlendirme ile
+ilgili olduğu ölçüde; tartı aletlerinin tasarım, imalat ve işleyişini kapsar. Teknik dosya, uygun
+olduğu hallerde, asgari olarak aşağıdaki unsurları içerir:
+       a) Tartı aletinin genel tanımı,
+       b) Konsept tasarım ve imalat çizimleri; bileşenler, alt montaj tertibatları ve elektrik
+devreleri gibi unsurların planları,
+       c) Tartı aletinin çalışma şekli ve bu çizim ve planların anlaşılması için gerekli
+tanımlamalar ve açıklamalar,
+
+
+                                                                                              13
+
+       d) Kısmen veya tamamen uygulanan uyumlaştırılmış Avrupa standartlarının,
+referansları Avrupa Birliği Resmi Gazetesi'nde yayımlanmış olanlarının bir listesi; bu
+uyumlaştırılmış Avrupa standartlarının uygulanmadığı hallerde, uygulanan ilgili diğer teknik
+şartnamelerin bir listesini de içeren, Bu Yönetmeliğin temel gerekliliklerini karşılamak üzere
+kabul edilen çözümlerin tanımları. Kısmen uygulanan uyumlaştırılmış Avrupa standartları söz
+konusu olduğunda teknik dosya, uygulanan kısımları ortaya koyar,
+       e) Yapılan tasarım hesaplamalarının ve gerçekleştirilen incelemelerin vb. sonuçları,
+       f) Test raporları.
+      3.3. İmalatçı, tartı aleti piyasaya arz edildikten sonraki on yıl boyunca, teknik dosyayı
+Bakanlığın hizmetine hazır bulundurur.
+       3.4. İmalat
+       İmalatçı, EK II’nin 3.5 inci maddesinde belirtildiği şekilde; ilgili tartı aletinin üretimi,
+nihai ürün denetimi ve test edilmesine yönelik onaylı bir kalite sistemi kullanır ve 3.6 ncı
+maddede belirtildiği şekilde bu kalite sistemi bir gözetime tabidir.
+       3.5. Kalite sistemi
+       3.5.1. İmalatçı, başvuru konusu tartı aleti ile ilgili olarak kalite sisteminin
+değerlendirilmesi konusunda, kendi seçeceği bir onaylanmış kuruluşa başvuruda bulunur.
+       Söz konusu başvuru, şu unsurları içerir:
+       a) İmalatçının adı ve adresi; başvuru, yetkili temsilcisi tarafından yapılmışsa bu
+temsilcinin adı ve adresi de eklenir,
+       b) Aynı başvurunun başka bir onaylanmış kuruluşa yapılmadığına dair yazılı beyan,
+       c) Öngörülen tartı aleti kategorisine ilişkin tüm bilgiler,
+       d) Kalite sistemine ilişkin belgeler,
+       e) EK II’nin 3.2 nci maddesinde belirtilen teknik dosya.
+         3.5.2. Kalite sistemi, tartı aletlerinin bu Yönetmelikte söz konusu tartı aletleri ile ilgili
+belirtilen gerekliliklere uygun olmasını sağlar.
+       İmalatçı tarafından kabul edilen tüm unsurlar, gereklilik ve hükümler; politikalar,
+prosedürler ve talimatlar şeklinde yazılı olarak sistematik ve düzenli bir biçimde
+belgelendirilir. Söz konusu kalite sistemine ilişkin belgeler; kalite programları, planlar, el
+kitapçıkları ve kayıtların doğru olarak yorumlanmasına elverişli olur.
+       Bu belgeler, özellikle de aşağıdaki hususları yeterli ölçüde tanımlar:
+        a) Kalite hedefleri ve teşkilat yapısı, yönetimin ürün kalitesi ile ilgili sorumlulukları ve
+yetkileri,
+       b) Kullanılacak imalat, kalite kontrol ve kalite güvencesi teknikleri ve süreçleri ile
+sistematik faaliyetler,
+
+
+
+                                                                                                   14
+
+        c) İmalattan önce, imalat sırasında ve sonrasında gerçekleştirilecek inceleme ve testler
+ile bunların gerçekleştirilme sıklıkları,
+         d) Denetim raporları, test ve kalibrasyon verileri ve ilgili personelin niteliklerine
+ilişkin raporlar gibi kalite kayıtları,
+       e) Gerekli ürün kalitesine ulaşılmasının ve kalite sisteminin etkin olarak işleyişinin
+izlenmesini sağlayan araçlar.
+        3.5.3. Onaylanmış kuruluş, EK II’nin 3.5.2 nci maddesinde belirtilen gerekliliklerin
+karşılanıp karşılanmadığını belirlemek için kalite sistemini değerlendirir.
+       Onaylanmış kuruluş, ilgili uyumlaştırılmış Avrupa standardının eşdeğer
+şartnamelerine uygun olan kalite sistemi unsurlarını, bu gerekliliklere uygun kabul eder.
+        Kalite yönetimi sistemleri alanındaki deneyimlerine ek olarak, denetim ekibi
+içerisinde, ilgili tartı aletinin kullanım alanlarının ve kullanılan tartı aleti teknolojisinin
+değerlendirilmesi alanında deneyimi bulunan ve bu Yönetmeliğin ilgili tartı aleti için geçerli
+gerekliliklerine ilişkin bilgi sahibi olan en az bir kişi bulunmalıdır. Denetim kapsamında,
+imalatçının tesislerine bir değerlendirme ziyareti yapılır. Denetim ekibi, imalatçının bu
+Yönetmelik kapsamında yer alan ilgili gereklilikleri tanımlama yetisini doğrulamak ve ilgili
+tartı aletinin bu gerekliliklere uygunluğunu garanti etmek amacıyla gerekli incelemeleri
+yapmak için EK II’nin 3.2 nci maddesinde atıfta bulunulan teknik dosyayı gözden geçirir.
+       Alınan kararlar, imalatçıya bildirilir. Bu bildirimde, denetimin sonuçlarına ve
+gerekçeli değerlendirme kararına yer verilir.
+       3.5.4. İmalatçı, onaylandığı şekilde kalite sisteminden doğan yükümlülükleri yerine
+getirmeyi ve bu sistemin yeterli ve etkin bir şekilde çalışmayı sürdürmesini sağlamayı taahhüt
+eder.
+       3.5.5. İmalatçı, kalite sisteminde yapılması planlanan her türlü değişikliği, kalite
+sistemini onaylayan onaylanmış kuruluşa bildirir.
+       Onaylanmış kuruluş, önerilen değişiklikleri değerlendirerek, değişen kalite sisteminin
+EK II’nin 3.5.2 nci maddesindeki gereklilikleri karşılayıp karşılamadığına veya yeniden
+değerlendirmenin gerekli olup olmadığına karar verir.
+       Onaylanmış kuruluş, bu hususta aldığı kararları imalatçıya bildirir. Bu bildirimde,
+inceleme sonuçlarına ve gerekçeli değerlendirme kararına yer verilir.
+       3.6. Onaylanmış kuruluşun sorumluluğunda yapılan gözetim
+      3.6.1. Gözetimin amacı, imalatçının onaylanmış kalite                sisteminden   doğan
+yükümlülüklerini gereğince yerine getirdiğinden emin olmaktır.
+        3.6.2. İmalatçı, onaylanmış kuruluşun imalat, muayene, test ve depolama alanlarına
+denetim amacıyla girmesine izin verir ve onaylanmış kuruluşa, özellikle aşağıdaki bilgileri de
+içeren gerekli tüm bilgileri sunar:
+       a) Kalite sistemine ilişkin belgeler,
+       b) EK II’nin 3.2 nci maddesinde belirtilen teknik dosya,
+
+
+                                                                                             15
+
+         c) Denetim raporları, test ve kalibrasyon verileri ve ilgili personelin niteliklerine
+ilişkin raporlar gibi kalite kayıtları.
+       3.6.3. Onaylanmış kuruluş, imalatçının kalite sistemini sürdürdüğünden ve
+uyguladığından emin olmak için periyodik denetimler yapar ve imalatçıya bir denetim raporu
+sunar.
+       3.6.4. Bunun yanı sıra; onaylanmış kuruluş, imalatçıya beklenmedik ziyaretlerde de
+bulunabilir. Bu ziyaretler sırasında onaylanmış kuruluş, kalite sisteminin düzgün işlediğini
+doğrulamak amacıyla, gerekirse ürün testleri uygular veya uygulatır. Onaylanmış kuruluş
+imalatçıya, bir ziyaret raporu; test yapılmış ise bir test raporu sunar.
+       3.7. Uygunluk işareti ve AB uygunluk beyanı
+        3.7.1. İmalatçı, bu Yönetmelik kapsamında belirtilen ilgili gereklilikleri karşılayan her
+bir tartı aletine; bu Yönetmelikte belirtilen CE uygunluk işaretini, ek metroloji işaretini ve
+EK II’nin 3.5.1inci maddesinde atıfta bulunulan onaylanmış kuruluşun sorumluluğu altında,
+onaylanmış kuruluşun kimlik kayıt numarasını iliştirir.
+       3.7.2. İmalatçı, her bir tartı aleti modeli için yazılı bir AB uygunluk beyanı düzenler ve
+bu beyanı, tartı aleti piyasaya arz edildikten sonraki on yıl boyunca Bakanlığın hizmetine
+hazır bulundurur. AB uygunluk beyanı, ilgili olduğu tartı aletinin modelini ortaya koyar.
+       Söz konusu AB uygunluk beyanının bir kopyası, talep edilmesi halinde ilgili mercilere
+sunulur.
+       3.8. İmalatçı, tartı aleti piyasaya arz edildikten sonraki on yıl boyunca, aşağıdaki
+unsurları Bakanlığın hizmetine hazır bulundurur:
+       a) 3.5.1 inci maddede belirtilen belgeler,
+        b) Onaylandığı şekilde, 3.3.5 inci maddede atıfta bulunulan değişikliklere ilişkin
+bilgiler,
+        c) 3.5.5, 3.6.3 ve 3.6.4 üncü maddelerde atıfta bulunulan onaylanmış kuruluş
+tarafından verilen kararlar ve hazırlanan raporlar.
+         3.9. Onaylanmış kuruluşlar, düzenledikleri veya geri çektikleri kalite sistemi onayları
+ile ilgili olarak kendi onay mercilerini bilgilendirirler ve periyodik olarak veya talep edilmesi
+halinde; reddedilen, askıya alınan veya sınırlandırılan kalite sistemi onaylarını içeren listeyi
+kendi onay mercilerine sunarlar.
+       3.10. Yetkili temsilci
+        İmalatçıların EK II’nin 3.3, 3.5.1, 3.5.5, 3.7 ve 3.8 inci maddelerinde belirtilen
+yükümlülükleri, yetki kapsamında belirtildiği sürece, imalatçı adına ve onun sorumluluğu
+altında, yetkili temsilcisi tarafından yerine getirilebilir.
+4. Modül F: Ürün doğrulamasını esas alan tipe uygunluk beyanı
+       4.1. Ürün doğrulamasını esas alan tipe uygunluk beyanı, imalatçının, EK II’nin 4.2 ve
+4.5inci maddelerinde belirtilen yükümlülükleri yerine getirdiğini, 4.3üncü maddenin
+hükümlerine tabi olan ilgili tartı aletlerinin AB tip inceleme belgesinde tanımlanan tipe uygun
+olmasının ve söz konusu tartı aletleri için geçerli olan bu Yönetmeliğin gerekliliklerini
+
+                                                                                              16
+
+karşılamasının kendi sorumluluğu altında olduğunu beyan ettiği uygunluk değerlendirme
+prosedürünün bir parçasıdır.
+       4.2. İmalat
+         İmalatçı, imalat süreci ve bu sürecin izlenmesi esnasında, imal edilen tartı aletlerinin
+AB tip inceleme belgesinde tanımlanan onaylı tipe ve bu Yönetmeliğin söz konusu tartı
+aletleri ile ilgili gerekliliklerine uygunluğunun sağlanması için gerekli tüm önlemleri alır.
+       4.3. Doğrulama
+       İmalatçı tarafından seçilen bir onaylanmış kuruluş, tartı aletlerinin AB tip inceleme
+belgesinde tanımlanan onaylı tipe ve bu Yönetmeliğin ilgili gerekliliklerine uygun olup
+olmadığını kontrol etmek amacıyla uygun incelemeleri ve testleri yapar.
+         Tartı aletlerinin ilgili gerekliliklere uygunluğunu kontrol etmeye yönelik inceleme ve
+testler, 4.4 üncü maddede belirtildiği şekilde, her bir tartı aletinin incelenmesi ve test edilmesi
+şeklinde yapılır.
+      4.4. Her tartı aletinin incelenmesi ve test edilmesi yoluyla uygunluğunun
+doğrulanması
+         4.4.1. Tüm tartı aletleri, ayrı ayrı incelenir ve bu tartı aletlerinin AB tip inceleme
+belgesinde tanımlanan onaylı tipe ve bu Yönetmeliğin ilgili gerekliliklerine uygun olduğunu
+doğrulamak amacıyla ilgili uyumlaştırılmış Avrupa standartlarında belirtilen testlere ve/veya
+ilgili diğer teknik şartnamelerde belirtilen eşdeğer testlere tabi tutulur.
+       Bu gibi bir uyumlaştırılmış Avrupa standardının olmadığı durumlarda, yapılacak
+uygun testler hakkında kararı ilgili onaylanmış kuruluş verir.
+        4.4.2. Onaylanmış kuruluş, yapılan inceleme ve testlerle ilgili olarak bir uygunluk
+sertifikası düzenler ve onaylanan her bir tartı aletine kimlik kayıt numarasını iliştirir veya
+kendi sorumluluğu altında iliştirilmesini sağlar.
+      İmalatçı, uygunluk sertifikalarını, tartı aletleri piyasaya arz edildikten sonraki on yıl
+boyunca, yapılacak incelenmelerde Bakanlığın hizmetine hazır bulundurur.
+       4.5. Uygunluk işareti ve AB uygunluk beyanı
+       4.5.1. İmalatçı, bu Yönetmelik kapsamında belirtilen gereklilikleri karşılayan ve AB
+tip inceleme belgesinde tanımlanan onaylı tipe uygun olan her bir tartı aletine; bu
+Yönetmelikte belirtilen CE uygunluk işaretini, ek metroloji işaretini ve EK II’nin 4.3 üncü
+maddesinde atıfta bulunulan onaylanmış kuruluşun sorumluluğu altında, onaylanmış
+kuruluşun kimlik kayıt numarasını iliştirir.
+       4.5.2. İmalatçı, her bir tartı aleti modeli için yazılı bir AB uygunluk beyanı düzenler ve
+bu beyanı, tartı aleti piyasaya arz edildikten sonraki on yıl boyunca Bakanlığın hizmetine
+hazır bulundurur. AB uygunluk beyanı, ilgili olduğu tartı aletinin modelini ortaya koyar.
+       Söz konusu AB uygunluk beyanının bir kopyası, talep edilmesi halinde ilgili mercilere
+sunulur.
+
+
+
+
+                                                                                                17
+
+        EK II’nin 4.3 üncü maddesinde belirtilen onaylanmış kuruluşla mutabakat sağlanması
+halinde imalatçı da, onaylanmış kuruluşun sorumluluğu altında, bu kuruluşun kimlik kayıt
+numarasını tartı aletlerine iliştirebilir.
+         4.6. İmalatçı, onaylanmış kuruluşla mutabakat sağlaması halinde, onun sorumluluğu
+altında, onaylanmış kuruluşun kimlik kayıt numarasını imalat sürecinde de ölçü tartı aletlerine
+iliştirebilir.
+       4.7. Yetkili temsilci
+       İmalatçının yükümlülükleri, yetki kapsamında belirtildiği sürece, imalatçı adına ve
+onun sorumluluğu altında, yetkili temsilcisi tarafından yerine getirilebilir. Yetkili temsilci,
+imalatçının EK II’nin 4.2. nci maddesinde belirtilen yükümlülüklerini yerine getiremez.
+5. Modül F1: Ürün doğrulamasını esas alan uygunluk beyanı
+         5.1. Ürün doğrulamasını esas alan uygunluk beyanı, imalatçının, EK II’nin 5.2, 5.3,
+ve 5.6 ncı maddelerinde belirtilen yükümlülükleri yerine getirdiğini, 5.4üncü maddede
+belirtilen hükümlere tabi olan tartı aletlerinin bu Yönetmeliğin kendileriyle ilgili olan
+gerekliliklerini karşılamasının sadece kendi sorumluluğu altında olduğunu beyan ettiği
+uygunluk değerlendirme prosedürüdür.
+       5.2. Teknik dosya
+         5.2.1. İmalatçı, teknik dosyayı hazırlar. Dosya, tartı aletinin ilgili gerekliliklere
+uygunluğunun değerlendirilmesini mümkün kılar ve risk(ler)e ilişkin yeterli ölçüde bir analiz
+ve değerlendirmeyi içerir. Teknik dosya, ilgili gereklilikleri ortaya koyar ve değerlendirme ile
+ilgili olduğu ölçüde, tartı aletlerinin tasarım, imalat ve işleyişini kapsar. Teknik dosya, uygun
+olduğu hallerde, asgari olarak aşağıdaki unsurları içerir:
+       a) Tartı aletinin genel tanımı,
+       b) Konsept tasarım ve imalat çizimleri; bileşenler, alt montaj tertibatları ve elektrik
+devreleri gibi unsurların planları,
+       c) Tartı aletinin çalışma şeklinin ve bu çizim ve planların anlaşılması için gerekli
+tanımlamalar ve açıklamalar,
+       d) Kısmen veya tamamen uygulanan uyumlaştırılmış Avrupa standartlarının,
+referansları Avrupa Birliği Resmi Gazetesi'nde yayımlanmış olanlarının bir listesi; bu
+uyumlaştırılmış Avrupa standartlarının uygulanmadığı hallerde, uygulanan ilgili diğer teknik
+şartnamelerin bir listesini de içeren, bu Yönetmeliğin temel gerekliliklerini karşılamak üzere
+kabul edilen çözümlerin tanımları. Kısmen uygulanan uyumlaştırılmış Avrupa standartları söz
+konusu olduğunda teknik dosya, uygulanan kısımları ortaya koyar,
+       e) Yapılan tasarım hesaplamalarının ve gerçekleştirilen incelemelerin vb. sonuçları,
+       f) Test raporları.
+      5.2.2. İmalatçı, tartı aleti piyasaya arz edildikten sonraki on yıl boyunca, teknik
+dosyayı Bakanlığın hizmetine hazır bulundurur.
+
+
+
+
+                                                                                              18
+
+       5.3. İmalat
+        İmalatçı; imalat süreci ve bu sürecin izlenmesi suretiyle, imal edilen tartı aletlerinin bu
+Yönetmelikte yer alan ilgili gerekliliklere uygunluğunun sağlandığını garanti etmek amacıyla
+gerekli tüm tedbirleri alır.
+       5.4. Doğrulama
+         İmalatçı tarafından seçilen bir onaylanmış kuruluş, tartı aletlerinin bu Yönetmeliğin
+ilgili gerekliliklerine uygun olup olmadığını kontrol etmek amacıyla uygun incelemeleri ve
+testleri yapar.
+         Tartı aletlerinin ilgili gerekliliklere uygunluğunu kontrol etmeye yönelik inceleme ve
+testler, 5.5 inci maddede belirtildiği gibi, her bir tartı aletinin incelenmesi ve test edilmesi
+şeklinde yapılır.
+      5.5. Her tartı aletinin incelenmesi ve test edilmesi yoluyla uygunluğunun
+doğrulanması
+        5.5.1. Tüm tartı aletleri, ayrı ayrı incelenir ve bu tartı aletlerinin ilgili gerekliliklere
+uygun olduğunu doğrulamak amacıyla ilgili uyumlaştırılmış Avrupa standartlarında belirtilen
+testlere ve/veya ilgili diğer teknik şartnamelerde belirtilen eşdeğer testlere tabi tutulur. Bu gibi
+bir uyumlaştırılmış Avrupa standardının olmadığı durumlarda, yapılacak uygun testler
+hakkında kararı ilgili onaylanmış kuruluş verir.
+        5.5.2. Onaylanmış kuruluş, yapılan inceleme ve testlerle ilgili olarak bir uygunluk
+sertifikası düzenler ve onaylanan her bir tartı aletine kimlik kayıt numarasını iliştirir veya
+kendi sorumluluğu altında iliştirilmesini sağlar.
+      İmalatçı, uygunluk sertifikalarını, tartı aletleri piyasaya arz edildikten sonraki on yıl
+boyunca, Bakanlığın hizmetine hazır bulundurur.
+       5.6. Uygunluk işareti ve AB uygunluk beyanı
+        5.6.1. İmalatçı, bu Yönetmelik kapsamında belirtilen ilgili gereklilikleri karşılayan her
+bir tartı aletine; bu Yönetmelikte belirtilen CE uygunluk işaretini, ek metroloji işaretini ve
+EK II’nin 5.4üncü maddesinde atıfta bulunulan onaylanmış kuruluşun sorumluluğu altında,
+onaylanmış kuruluşun kimlik kayıt numarasını iliştirir.
+       5.6.2. İmalatçı, her bir tartı aleti modeli için yazılı bir AB uygunluk beyanı düzenler ve
+bu beyanı, tartı aleti piyasaya arz edildikten sonraki on yıl boyunca Bakanlığın hizmetine
+hazır bulundurur. AB uygunluk beyanı, ilgili olduğu tartı aletinin modelini tanımlar.
+       Söz konusu AB uygunluk beyanının bir kopyası, talep edilmesi halinde ilgili mercilere
+sunulur.
+        EK II’nin 5.5 inci maddesinde belirtilen onaylanmış kuruluşla mutabakat sağlanması
+halinde imalatçı, onaylanmış kuruluşun sorumluluğu altında, söz konusu onaylanmış
+kuruluşun kimlik kayıt numarasını tartı aletlerine iliştirebilir.
+         5.7. İmalatçı, onaylanmış kuruluşla mutabakat sağlanması halinde, onun sorumluluğu
+altında, onaylanmış kuruluşun kimlik kayıt numarasını imalat sürecinde de tartı aletlerine
+iliştirebilir.
+
+
+                                                                                                 19
+
+       5.8. Yetkili temsilci
+       İmalatçının yükümlülükleri, yetki kapsamında belirtildiği sürece, imalatçı adına ve
+onun sorumluluğu altında, yetkili temsilcisi tarafından yerine getirilebilir. Yetkili temsilci,
+imalatçının EK II’nin 5.2.1 ve 5.3 üncü maddesinde belirtilen yükümlülüklerini yerine
+getiremez.
+6. Modül G: Birim doğrulamasını esas alan uygunluk beyanı
+         6.1. Birim doğrulamasını esas alan uygunluk beyanı, imalatçının, EK II’nin 6.2, 6.3,
+ve 6.5 inci maddelerinde belirtilen yükümlülükleri yerine getirdiğini, 6.4'üncü maddede
+belirtilen hükümlere tabi olan tartı aletlerinin bu Yönetmeliğin kendileriyle ilgili olan
+gerekliliklerini karşılamasının sadece kendi sorumluluğu altında olduğunu beyan ettiği
+uygunluk değerlendirme prosedürüdür.
+       6.2. Teknik dosya
+         6.2.1. İmalatçı, teknik dosyayı hazırlar ve EK II’nin 6.4 üncü maddesinde belirtildiği
+üzere onaylanmış kuruluşa sunar. Dosya, tartı aletinin ilgili gerekliliklere uygunluğunun
+değerlendirilmesini mümkün kılar ve risk(ler)e ilişkin yeterli ölçüde bir analiz ve
+değerlendirmeyi içerir. Teknik dosya, ilgili gereklilikleri ortaya koyar ve değerlendirme ile
+ilgili olduğu ölçüde, tartı aletlerinin tasarım, imalat ve işleyişini kapsar. Teknik dosya, uygun
+olduğu hallerde, asgari olarak aşağıdaki unsurları içerir:
+       a) Tartı aletinin genel tanımı,
+       b) Kavramsal tasarım ve imalat çizimleri; bileşenlerin şemaları, alt montaj tertibatları
+ve elektrik devreleri gibi unsurların planları,
+       c) Tartı aletinin çalışma şekli ve bu çizim ve planların anlaşılması için gerekli
+tanımlamalar ve açıklamalar,
+       d) Kısmen veya tamamen uygulanan uyumlaştırılmış Avrupa standartlarının,
+referansları Avrupa Birliği Resmi Gazetesi'nde yayımlanmış olanlarının bir listesi; bu
+uyumlaştırılmış Avrupa standartlarının uygulanmadığı hallerde, uygulanan ilgili diğer teknik
+şartnamelerin bir listesini de içeren, Bu Yönetmeliğin temel gerekliliklerini karşılamak üzere
+kabul edilen çözümlerin tanımları. Kısmen uygulanan uyumlaştırılmış Avrupa standartları söz
+konusu olduğunda teknik dosya, uygulanan kısımları ortaya koyar,
+       e) Yapılan tasarım hesaplamalarının ve yürütülen incelemelerin vb. sonuçları,
+       f) Test raporları.
+      6.2.2. İmalatçı, tartı aleti piyasaya arz edildikten sonraki on yıl boyunca, teknik
+dosyayı Bakanlığın hizmetine hazır bulundurur.
+       6.3. İmalat
+        İmalatçı; imalat süreci ve bu sürecin izlenmesi suretiyle, imal edilen tartı aletlerinin bu
+Yönetmelikte yer alan ilgili gerekliliklere uygunluğunun sağlandığını garanti etmek amacıyla
+gerekli tüm tedbirleri alır.
+
+
+
+
+                                                                                                20
+
+       6.4. Doğrulama
+        İmalatçı tarafından seçilen bir onaylanmış kuruluş, tartı aletlerinin bu Yönetmeliğin
+ilgili gerekliliklerine uygun olup olmadığını kontrol etmek amacıyla, ilgili uyumlaştırılmış
+Avrupa standartlarında belirtilen uygun incelemeleri ve testleri ve/veya ilgili diğer teknik
+şartnamelerde yer alan eşdeğer testleri yapar veya yaptırır. Bu gibi bir uyumlaştırılmış Avrupa
+standardının olmadığı durumlarda, yapılması gerekli testler hakkında kararı ilgili onaylanmış
+kuruluş verir.
+        Onaylanmış kuruluş, yapılan inceleme ve testlerle ilgili olarak bir uygunluk sertifikası
+düzenler ve onaylanan tartı aletine kimlik kayıt numarasını iliştirir veya kendi sorumluluğu
+altında iliştirilmesini sağlar.
+      İmalatçı, uygunluk sertifikalarını, tartı aleti piyasaya arz edildikten sonraki on yıl
+boyunca, Bakanlığın hizmetine hazır bulundurur.
+       6.5. Uygunluk işareti ve AB uygunluk beyanı
+        6.5.1. İmalatçı, bu Yönetmelik kapsamında belirtilen ilgili gereklilikleri karşılayan her
+bir tartı aletine; bu Yönetmelikte belirtilen CE uygunluk işaretini, ek metroloji işaretini ve
+EK II’nin 6.4 üncü maddesinde atıfta bulunulan onaylanmış kuruluşun sorumluluğu altında,
+onaylanmış kuruluşun kimlik kayıt numarasını iliştirir.
+       6.5.2. İmalatçı, her bir tartı aleti modeli için yazılı bir AB uygunluk beyanı düzenler ve
+bu beyanı, tartı aleti piyasaya arz edildikten sonraki on yıl boyunca Bakanlığın hizmetine
+hazır bulundurur. AB uygunluk beyanı, ilgili olduğu tartı aletini tanımlar.
+       Söz konusu AB uygunluk beyanının bir kopyası, talep edilmesi halinde ilgili mercilere
+sunulur.
+       6.6. Yetkili temsilci
+        İmalatçıların EK II’nin 6.2.2 ve 6.5 inci maddelerinde belirtilen yükümlülükleri, yetki
+kapsamında belirtildiği sürece, imalatçı adına ve onun sorumluluğu altında, yetkili temsilcisi
+tarafından yerine getirilebilir.
+7. Ortak hükümler
+         7.1. Kullanım yerine nakliye işlemi tartı aletinin parçaları sökülüp takılmasını
+gerektirmiyorsa; tartı aletinin kullanım yerinde hizmete sokulması için tartı aletinin
+kurulmasına veya tartı aletinin performansını etkileyebilecek diğer teknik kurulum işlemlerine
+ihtiyaç duyulmuyorsa ve tartı aletinin kullanım yerindeki yerçekimi değeri dikkate alınıyorsa
+veya tartı aletinin yerçekimi değişimlerden performansı etkilenmiyorsa, Modül D, D1, F, F1
+veya G'ye göre uygunluk değerlendirmesi, imalatçının iş yerinde veya başka bir mekanda
+yapılabilir. Diğer tüm durumlarda, uygunluk değerlendirmesi, tartı aletinin kullanım yerinde
+yapılır.
+         7.2. Tartı aletinin yerçekimi değişimlerden performansı etkileniyorsa, 7. inci maddede
+belirtilen prosedürler iki aşamada gerçekleştirilir: İkinci aşamada, sonucu yerçekimine bağlı
+inceleme ve testler; birinci aşamada ise diğer tüm inceleme ve testler yapılır. İkinci aşama,
+tartı aletinin kullanım yerinde gerçekleştirilir. Bir Üye Devlet, kendi toprakları üzerinde
+yerçekimi bölgeleri oluşturmuşsa, 'tartı aletinin kullanım yerinde' ifadesi, 'tartı aletinin
+yerçekimi bölgesindeki kullanımı' şeklinde okunabilir.
+
+
+                                                                                              21
+
+       7.2.1. Bir imalatçının 7.1 inci maddede belirtilen prosedürlerden birini, iki aşamada
+gerçekleştirmeyi tercih ettiği durumlarda ve bu iki aşamanın farklı taraflarca
+gerçekleştirileceği hallerde, ilgili prosedürün birinci aşamasına tabi tutulan bir tartı aleti, bu
+aşamaya dahil olan onaylanmış kuruluşun kimlik kayıt numarasını taşır.
+         7.2.2. İlgili prosedürün birinci aşamasını gerçekleştiren taraf, her bir tartı aleti için,
+tartı aletini tanımlamak amacıyla gerekli verileri ve yapılan inceleme ve testleri ortaya koyan
+bir belge düzenler.
+       İlgili prosedürün ikinci aşamasını yürüten taraf, henüz gerçekleştirilmemiş
+incelemeleri yapar.
+        İmalatçı veya yetkili temsilcisi, talep üzerine, onaylanmış kuruluşun uygunluk
+sertifikalarını tedarik edebildiğini garanti eder.
+       7.2.3. Birinci aşamada Modül D veya D1'i tercih eden bir imalatçı, ikinci aşamada da
+aynı prosedürü kullanabilir veya uygun olacak şekilde, ikinci aşamaya Modül F veya F1 ile
+devam etme yönünde karar alabilir.
+       7.2.4. İkinci aşamanın tamamlanmasıyla, ilgili tartı aletinin üzerine CE işareti ve ek
+metroloji işaretinin yanı sıra ikinci aşamaya dahil olan onaylanmış kuruluşun kimlik kayıt
+numarası iliştirilir.
+
+
+
+
+                                                                                                22
+
+                                                                                              EK-III
+                                               İŞARETLER
+
+
+1. Bu Yönetmeliğin 2 nci maddesinin birinci fıkrasının (a) bendinde                           sayılan
+uygulamalarda kullanılması amaçlanan tartı aletleri
+         1.1. Bu tartı aletleri açık, görülebilir, okunabilir ve silinmeyecek şekilde şu işaretleri
+taşır:
+         i) Uygun olan hallerde, AB tip inceleme belgesinin numarası,
+         ii) İmalatçının adı, kayıtlı ticari adı veya tescilli markası,
+         iii) Bir oval veya iki yarım daire ile birleştirilmiş iki yatay çizgi içinde doğruluk sınıfı,
+         iv) Max... şeklinde belirtilen azami kapasite,
+         v) Min... şeklinde belirtilen asgari kapasite,
+         vi) e = ... şeklinde belirtilen muayene sabiti,
+         vii) tip, parti veya seri numarası,
+ve uygun olan hallerde;
+       viii) Ayrı ancak bağlantılı birimlerden oluşan tartı aletlerinde: her bir birim üzerinde
+tanımlama işareti,
+         ix) e' den farklı olması halinde d = ... şeklinde belirtilen taksimat aralığı,
+         x) T = + ... şeklinde belirtilen, azami ek dara etkisi,
+        xi) Max değerinden farklı olması halinde T = - ... şeklinde belirtilen, azami eksiltmeli
+dara etkisi,
+         xii) d'den farklı olması halinde dT = ... şeklinde belirtilen, dara aralığı,
+      xiii) Max değerinden farklı olması halinde Lim ... şeklinde belirtilen, azami güvenli
+yük miktarı,
+         xiv) … o C/… o C şeklinde belirtilen özel sıcaklık limitleri,
+         xv) Yük taşıyıcısı ile yük arasındaki oran.
+        1.2. Bu tartı aletleri, uygunluk belirten işaret ve ibarelerin iliştirilmesi için uygun ve
+yeterli alana ve boşluğa sahip olmalıdır. Söz konusu işaret ve ibareler, tartı aleti üzerinden
+çıkartıldığında tahrip olan ve uygunluk işaret ve ibareleri, tartı aleti normal çalışır
+pozisyondayken görülecek biçimde iliştirilmiş olmalıdır.
+        1.3. Veri levhası kullanılan hallerde, zarar vermeksizin yerinden çıkarılamayacağı
+sürece, bu levha mühürlenebilmelidir.
+      Veri levhası          mühürlenebilir      yapıdaysa,    bu    levhaya     kontrol   işareti   de
+uygulanabilmelidir.
+
+                                                                                                    23
+
+       1.4. Max, Min, e ve d ibareleri, halihazırda yer almamaları durumunda, sonuç gösterge
+ekranının yanında da mevcut olmalıdır.
+        1.5. Bir veya daha fazla yük taşıyıcıya bağlı olan veya bağlanabilen her yük ölçüm
+aygıtı, belirtilen yük taşıyıcılarla ilgili işaret ve ibareleri taşır.
+2. Bu Yönetmeliğin 2 nci maddesinin birinci fıkrasının (a) bendinde sayılan
+uygulamalarda kullanılması amaçlanmayan tartı aletleri açık, görülebilir, okunabilir ve
+silinmeyecek şekilde şu işaret ve ibareleri taşır:
+       - İmalatçının adı, kayıtlı ticari adı veya tescilli markası,
+       - Max... şeklinde belirtilen azami kapasite.
+Bu tartı aletleri, bu Yönetmelikte belirtildiği şekilde uygunluk işareti taşımaz.
+3. Bu Yönetmeliğin 20 nci maddesinde belirtilen kısıtlayıcı kullanım işareti
+       Kısıtlayıcı kullanımı sembolü, en az 25 mm × 25 mm ölçülerinde kırmızı kare zemin
+üzerine siyah renkte 'M' harfi ve üzerinde çarpı işareti oluşturacak şekilde birbirini kesen iki
+köşegenden oluşur.
+
+
+
+
+                                                                                             24
+
+                                                                                      EK-IV
+                            AB UYGUNLUK BEYANI (No XXXX)(1)
+
+
+1. Tartı aleti modeli/tartı aleti (ürün, tip, parti veya seri numarası):
+
+
+2. İmalatçının adı ve adresi, yetkili temsilcisi varsa bu kişinin adı ve adresi:
+
+
+3. Bu uygunluk beyanı, imalatçının sorumluluğu altında düzenlenmiştir.
+
+
+4. Beyan konusu (izlenebilirliğin sağlanması için tartı aletinin tanımlanması; tartı aletinin
+tanımlanması için gerekirse resim eklenebilir):
+
+
+5. Yukarıda belirtilen beyan konusu, ilgili şu AB uyum mevzuatına uygundur:
+
+
+6. Kullanılan ilgili uyumlaştırılmış Avrupa standartlarına veya uygunluk beyanının ilgili
+olduğu diğer teknik şartnamelere yapılan atıflar:
+
+
+7. Onaylanmış kuruluş ………… (adı, numarası), ………….. çalışmalarını yürüterek (yapılan
+incelemenin tanımı) şu sertifikayı düzenlemiştir:
+
+
+8. Ek bilgiler:
+         Adına imzalanmıştır:
+         (Veriliş yeri ve tarihi):
+         (adı, görevi) (imza):
+
+
+________________________________
+1
+    Uygunluk beyanına numara tahsis edilmesi, imalatçının isteğine bağlıdır.
+
+
+
+
+                                                                                          25

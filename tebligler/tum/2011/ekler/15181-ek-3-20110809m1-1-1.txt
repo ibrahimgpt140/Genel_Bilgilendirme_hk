@@ -1,0 +1,1095 @@
+KAYNAK: https://www.resmigazete.gov.tr/eskiler/2011/08/20110809M1-1-1.doc
+ADI: ULUSAL MESLEK STANDARTLARINA DAİR TEBLİĞ — EK: 1. NC/CNC Tezgah İşç isi (Seviye 3) Ulusal Meslek Standard ı
+ANA BELGE: tebligler/tum/2011/15181-ulusal-meslek-standartlarina-dair-teblig.txt
+TÜR: Tebliğ (diğer) eki
+RESMÎ GAZETE: 09.08.2011 / 28020 mükerrer
+ALINMA: 22.12.2026
+DÖNÜŞTÜRME: LibreOffice PDF çıktısı ve pdftotext; şekil ve biçim için kaynak dosyaya bakınız
+DOSYA SHA-256: 14a44efc40b6af7548b4db718a089949c09c7c7806e511b919349316cafd6d47
+
+ULUSAL MESLEK STANDARDI
+
+
+
+
+                           NC/CNC TEZGAH İŞÇİSİ
+
+                                    SEVİYE 3
+
+
+
+
+                      REFERANS KODU / 11UMS0147-3
+
+
+
+       RESMÎ GAZETE TARİH-SAYI: 9/8/2011 - 28020 (Mükerrer)
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2011                             Sayfa 1
+
+NC/CNC Tezgah İşçisi (Seviye 3)                                             11UMS0147-3 / 05.07.2011 /    00
+Ulusal Meslek Standardı
+                                                                           Referans Kodu / Onay Tarihi / Rev. No
+
+
+
+Meslek:                                                  NC/CNC TEZGAH İŞÇİSİ
+
+
+
+
+Seviye:                                                  3I
+
+
+
+
+Referans Kodu:
+                                                         11UMS0147-3
+
+
+
+
+Standardı Hazırlayan Kuruluş(lar):                       TÜRKİYE METAL SANAYİCİLERİ
+                                                         SENDİKASI (MESS)
+
+
+
+Standardı Doğrulayan Sektör
+Komitesi:                                                MYK Metal Sektör Komitesi
+
+
+
+
+MYK Yönetim Kurulu Onay Tarih/
+Sayı:                                                    05.07.2011 Tarih ve 2011/45 Sayılı Karar
+
+
+
+
+Resmî Gazete Tarih/Sayı:
+                                                         9/8/2011 - 28020 (Mükerrer)
+
+
+
+
+Revizyon No:                                                                           00
+
+
+
+
+I
+    Mesleğin yeterlilik seviyesi, sekizli (8) seviye matrisinde seviye üç (3) olarak belirlenmiştir.
+
+© Mesleki Yeterlilik Kurumu, 2011                                                                        Sayfa 2
+
+NC/CNC Tezgah İşçisi (Seviye 3)                           11UMS0147-3 / 05.07.2011 /    00
+Ulusal Meslek Standardı
+                                                         Referans Kodu / Onay Tarihi / Rev. No
+
+                     TERİMLER, SİMGELER VE KISALTMALAR
+BECERİ: Belli bir işe ilişkin görev ve sorumlulukları yerine getirebilme yeteneğini,
+
+ÇEVRE KORUMA: Çalışmalarda, çevreye zarar vermeyen malzemeleri veya süreçleri
+kullanmayı veya zararlı atıkların uygun şekilde bertaraf edilmesini,
+
+ELEKTROEROZYON: Takım görevi yapan bir elektrot ile iş parçasına elektrik akımı
+verilmesiyle metal aşındırma işlemi uygulanarak iş parçasını şekillendirme yöntemini,
+
+ELLEÇLEME: Hammadde, malzeme, yarı mamul ve mamullerin belli kısıtlara göre
+ayrılarak istiflenmesi işlemini,
+
+GERİ KAZANIM: Malzemeleri doğrudan veya işlemden geçirdikten sonra tekrar kullanıma
+sunmayı ve ilgili süreçleri yönetmeyi,
+
+HİDROLİK: Basınçlı sıvılar ile gücün üretimi, kontrolü, kullanımı ve iletimi ile ilgili
+teknolojiyi,
+
+İSG: İş Sağlığı ve Güvenliğini,
+
+İŞLEME PROGRAMI: CNC tezgahlarındaki bilgisayarlara yüklenen, talaş kaldırma işlem-
+lerinin kumanda panelinden kontrol edilmesi, sıralanması, kaydedilmesi, tekrar geri
+çağrılması gibi seçeneklerle gerçekleştirilmesini sağlayan yazılımı,
+
+KALİBRASYON: Doğruluğundan emin olunan (izlenebilirliği sağlanmış) referans ölçüm
+cihazı ile doğruluğundan emin olunamayan bir ölçüm cihazını mukayese ederek ölçüm
+sonuçlarını raporlama işlemini,
+
+KATER: Kesici uçların tezgaha bağlanmasında kullanılan gereci,
+
+KESİCİ TAKIM: Talaşlı imalat işlemleri sırasında, şekillendirilecek malzemede kesme
+işlemlerini gerçekleştiren gereci,
+
+KESME SIVISI: Talaşlı imalat işlemlerinde iş parçası ve kesici takımlar arasında sürtünme-
+den dolayı oluşan yüksek sıcaklığın makul değerlerde tutulması için kullanılan sıvıyı,
+
+KİŞİSEL KORUYUCU DONANIM: Bir veya birden fazla sağlık ve güvenlik tehlikesine
+karşı korunmak için kişilerce giyinmek veya taşınmak amacıyla tasarlanmış herhangi bir
+cihaz, alet ya da malzemeyi,
+
+KOMPARATÖR: İş parçalarının ölçülerinin toleranslara uygunluğunu, belirli bir temel ölçü
+değerine göre belirlemeye yarayan, analog ve dijital türleri olan karşılaştırmalı ölçüm
+düzeneğini,
+
+MANDREN: NC/CNC tezgahına kesici takımlarının takıldığı, kuvvetli sıkma için
+tasarlanmış makine parçasını,
+
+
+
+© Mesleki Yeterlilik Kurumu, 2011                                                      Sayfa 3
+
+NC/CNC Tezgah İşçisi (Seviye 3)                           11UMS0147-3 / 05.07.2011 /    00
+Ulusal Meslek Standardı
+                                                         Referans Kodu / Onay Tarihi / Rev. No
+
+MARKALAMA: Teknik çizimlerde belirlenmiş olan kesme, delme, birleştirme yerlerinin
+iş parçası üzerine işaretlenmesi işlemini,
+
+MASTAR: İşlenen parçanın ölçülerinin uygun olup olmadığını karşılaştırma yoluyla
+belirlemeye yarayan ölçü gerecini,
+
+NC/CNC TEZGAHI: Parça işleme programlarının kartlar veya bilgisayar ile kumanda
+edildiği takım tezgahını,
+
+NOZUL: NC/CNC tezgahlarda kesme sıvısının püskürtüldüğü çeşitli çaplardaki makine
+parçasını,
+PAFTA ÇEKME: Silindirik parçaların dış kısmına vida dişi oluşturma işlemini,
+
+PASİMETRE: Silindirik parçalarda iç çapın hassas ölçümünü sağlayan aleti,
+
+PASO: Talaşlı üretimde her bir işlem geçişinde iş parçasından alınan talaşın kalınlığını veya
+miktarını,
+
+RAYBALAMA: İş parçası üzerindeki önceden açılmış deliklerin, iyileştirilmesi ve hassas
+yüzey elde edilmesi işlemini,
+
+REFRAKTOMETRE: Katı veya sıvı içerisindeki yabancı madde miktarı ve kırılma indisini
+ölçmeye yarayan aleti,
+
+RİSK: Tehlikeli bir olayın meydana gelme olasılığı ile sonuçlarının bileşimini,
+
+SAPMA: Ölçüm sonucu ile gerçek değer arasındaki farkı,
+
+TALAŞ KALDIRMA: Kesici, delici, aşındırıcı takımlar ile iş parçası üzerinden istenilen
+ölçülerde malzeme kaldırma işlemini,
+
+TARET: NC/CNC tezgahlarında takımların tutucular ve bağlama aparatları vasıtasıyla
+takıldığı kısmı,
+
+TAŞLAMA: Belirli bir geometriye sahip takım şekline dönüştürülmüş taşlama taşı veya
+serbest halde bulunan sert, köşeli aşındırıcı parça ve tane yığınları ile aşındırarak düzeltme
+işlemini,
+
+TEHLİKE: İşyerinde var olan ya da dışarıdan gelebilecek, çalışanı veya işyerini
+etkileyebilecek zarar veya hasar verme potansiyelini,
+
+YARI ÜRÜN: Belirli imalat aşamalarından geçmiş ancak üzerinde yapılması gereken
+işlemler henüz tamamlanmamış ürünü
+
+ifade eder.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2011                                                      Sayfa 4
+
+NC/CNC Tezgah İşçisi (Seviye 3)                                                          11UMS0147-3 / 05.07.2011 /                   00
+Ulusal Meslek Standardı
+                                                                                       Referans Kodu / Onay Tarihi / Rev. No
+
+                                                              İÇİNDEKİLER
+
+1.     GİRİŞ..................................................................................................................................6
+
+2.     MESLEK TANITIMI........................................................................................................7
+
+     2.1.      Meslek Tanımı...........................................................................................................7
+
+     2.2.      Mesleğin Uluslararası Sınıflandırma Sistemlerindeki Yeri..................................7
+
+     2.3.      Sağlık, Güvenlik ve Çevre ile İlgili Düzenlemeler..................................................7
+
+     2.4.      Meslek ile İlgili Diğer Mevzuat................................................................................ 8
+
+     2.5.      Çalışma Ortamı ve Koşulları...................................................................................8
+
+     2.6.      Mesleğe İlişkin Diğer Gereklilikler.........................................................................8
+
+3.     MESLEK PROFİLİ.......................................................................................................... 9
+
+     3.1.      Görevler, İşlemler ve Başarım Ölçütleri.................................................................9
+
+     3.2.      Kullanılan Araç, Gereç ve Ekipman.....................................................................21
+
+     3.3.      Bilgi ve Beceriler.....................................................................................................22
+
+     3.4.      Tutum ve Davranışlar.............................................................................................23
+
+4.     ÖLÇME, DEĞERLENDİRME VE BELGELENDİRME...........................................25
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2011                                                                                                  Sayfa 5
+
+NC/CNC Tezgah İşçisi (Seviye 3)                       11UMS0147-3 / 05.07.2011 /    00
+Ulusal Meslek Standardı
+                                                     Referans Kodu / Onay Tarihi / Rev. No
+
+1. GİRİŞ
+
+NC/CNC Tezgah İşçisi (Seviye 3) ulusal meslek standardı 5544 sayılı Mesleki Yeterlilik
+Kurumu (MYK) Kanunu ile anılan Kanun uyarınca çıkartılan “Ulusal Meslek Standartlarının
+Hazırlanması Hakkında Yönetmelik” ve “Mesleki Yeterlilik Kurumu Sektör Komitelerinin
+Kuruluş, Görev, Çalışma Usul ve Esasları Hakkında Yönetmelik” hükümlerine göre
+MYK’nın görevlendirdiği Türkiye Metal Sanayicileri Sendikası (MESS) tarafından
+hazırlanmıştır.
+
+NC/CNC Tezgah İşçisi (Seviye 3) ulusal meslek standardı, sektördeki ilgili kurum ve
+kuruluşların görüşleri alınarak değerlendirilmiş, MYK Metal Sektör Komitesi tarafından
+incelendikten sonra MYK Yönetim Kurulunca onaylanmıştır.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2011                                                  Sayfa 6
+
+NC/CNC Tezgah İşçisi (Seviye 3)                            11UMS0147-3 / 05.07.2011 /    00
+Ulusal Meslek Standardı
+                                                          Referans Kodu / Onay Tarihi / Rev. No
+
+2. MESLEK TANITIMI
+
+2.1. Meslek Tanımı
+
+NC/CNC Tezgah İşçisi (Seviye 3), verilen çeşitli şekil ve özellikteki metal, alaşım ve diğer
+malzemelerden iş parçasını, istenilen biçim ve ölçülere getirmek için, hazır programlar
+kullanarak ve teknik resme uygun şekilde bu programlara veriler girerek NC/CNC
+tezgahlarında genellikle seri/parti üretim tipi tornalama, frezeleme, taşlama, matkap ile delik
+delme, kesme gibi işlemlerle işleyen kişidir. Bu işlemler sırasında, danışarak verilen iş
+parçasına uygun programın kullanılması, uygun takımların seçilmesi, işlenen parçanın
+talimatlarda belirtilen ölçülere, kaliteye ve özelliklere uygun olması, malzemelerin,
+makinelerin ve tezgahların zarar görmemesi, çevreye zarar verilmemesi ve işlemlerin güvenli
+bir şekilde belirlenen süre içinde gerçekleştirilmesi esastır.
+
+Verilen iş parçalarının istenen özelliklere veya teknik resme uygunluğunun kontrol edilmesi,
+takım sıfırlaması yapılması, tezgahın işe hazırlanması, deneme ve asıl üretim sırasında gerekli
+gözlem ve kontrollerin yapılması, işlenen parçanın ölçülerinin uygun alet ve aparatlarla doğru
+şekilde ölçülmesi ve işlem görmüş olan parçaların uygun biçimde istiflenmesi NC/CNC
+Tezgah İşçisinin mesleki yetkinliğini gerektirir. NC/CNC Tezgah İşçisinin kontrol panelleri,
+teknik resim, tezgah, malzeme, meslek matematiği, hassas ölçme ve kontrol aletleri,
+toleranslar, takımlar, tertibat ve aparatlar hakkında bilgi sahibi olması gerekir.
+
+NC/CNC Tezgah İşçisi (Seviye 3), kısmi nezaret altında gerçekleştirdiği çeşitli türdeki
+işlemlerin doğruluğundan, zamanlamasından, kalitesinden ve güvenli bir şekilde tamamlan-
+masından sorumludur. İşlemlerin yapılmasında iş talimatlarına uygun çalışır ve sorumluluk
+alanı dışında kalan arızaları ve hataları ilgili kişilere bildirir. İşlemleri tamamlanan
+malzemelerin istenilen boyut ve şekillerde olması, çalışılan yerin ve kullanılan donanımın
+bakım ve temizliğinin yapılması ve birlikte çalışılan diğer kişilerin emniyetinin sağlanması
+NC/CNC Tezgah İşçisinin sorumlulukları arasında yer alır.
+
+2.2. Mesleğin Uluslararası Sınıflandırma Sistemlerindeki Yeri
+
+ISCO 08 :     7223 (Metal işleri takım tezgahı kurucuları ve kullanıcıları)
+
+2.3. Sağlık, Güvenlik ve Çevre ile İlgili Düzenlemeler
+
+Ağır ve Tehlikeli İşler Yönetmeliği
+Atık Yağların Kontrolü Yönetmeliği
+Atık Yönetimi Genel Esaslarına İlişkin Yönetmelik
+Çalışanların İş Sağlığı ve Güvenliği Eğitimlerinin Usul ve Esasları Hakkında Yönetmelik
+Ekranlı Araçlarla Çalışmalarda Sağlık ve Güvenlik Önlemleri Hakkında Yönetmelik
+Elle Taşıma İşleri Yönetmeliği
+Endüstriyel Kaynaklı Hava Kirliliğinin Kontrolü Yönetmeliği
+Gürültü Yönetmeliği
+Güvenlik ve Sağlık İşaretleri Yönetmeliği
+Hazırlama, Tamamlama ve Temizleme İşleri Yönetmeliği
+
+© Mesleki Yeterlilik Kurumu, 2011                                                       Sayfa 7
+
+NC/CNC Tezgah İşçisi (Seviye 3)                              11UMS0147-3 / 05.07.2011 /      00
+Ulusal Meslek Standardı
+                                                            Referans Kodu / Onay Tarihi / Rev. No
+
+İş Ekipmanlarının Kullanımında Sağlık ve Güvenlik Şartları Yönetmeliği
+İşyeri Bina ve Eklentilerinde Alınacak Sağlık ve Güvenlik Önlemlerine İlişkin Yönetmelik
+Katı Atıkların Kontrolü Yönetmeliği
+Kimyasal Maddelerle Çalışmalarda Sağlık ve Güvenlik Önlemleri Hakkında Yönetmelik
+Kişisel Koruyucu Donanımların İşyerlerinde Kullanılması Hakkında Yönetmelik
+Patlayıcı Ortamların Tehlikelerinden Çalışanların Korunması Hakkında Yönetmelik
+Tehlikeli Atıkların Kontrolü Yönetmeliği
+Titreşim Yönetmeliği
+
+Ayrıca, iş sağlığı ve güvenliği ve çevre ile ilgili yürürlükte olan kanun, tüzük ve
+yönetmeliklere uyulması ve konu ile ilgili risk analizi yapılması esastır.
+
+2.4.   Meslek ile İlgili Diğer Mevzuat
+
+Mesleğe ilişkin diğer mevzuat bulunmamaktadır.
+
+2.5.   Çalışma Ortamı ve Koşulları
+
+NC/CNC tezgahı işlemleri, atölye, fabrika veya benzeri kapalı alanlarda genelde ayakta
+çalışarak yapılır. Çalışma ortamının olumsuz koşulları arasında, soğuk-sıcak, gaz, toz, yağlı
+ortam, rahatsız edici seviyede ses gibi iş sağlığı ve güvenliği tedbirlerini gerektiren fiziksel ve
+kimyasal nedenlerden kaynaklanan kaza ve yaralanma riskleri bulunmaktadır. NC/CNC
+Tezgah İşçisi, işlemler sırasında uygun kişisel koruyucu donanım kullanarak çalışır.
+
+2.6.   Mesleğe İlişkin Diğer Gereklilikler
+
+NC/CNC Tezgah İşçisinin, ağır ve tehlikeli işlerde çalışabilecek sağlık raporuna sahip olması
+gerekmektedir.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2011                                                          Sayfa 8
+
+NC/CNC Tezgah İşçisi (Seviye 3)                                                                                            11UMS0147-3 / 05.07.2011 / 00
+Ulusal Meslek Standardı                                                                                                    Referans Kodu / Onay Tarihi / Rev.
+No
+
+3.      MESLEK PROFİLİ
+
+3.1.    Görevler, İşlemler ve Başarım Ölçütleri
+
+            Görevler                          İşlemler                                                     Başarım Ölçütleri
+
+Ko
+                   Adı            Kod                Adı                Kod                                           Açıklama
+d
+                                                                                İş sağlığı ve güvenliği konusundaki işyerinin düzenlediği eğitimlere veya işyeri
+                                                                        A.1.1
+                                                                                dışındaki kurumların eğitimlerine katılarak ilgili normları öğrenir.
+                                                                        A.1.2   Yapılan işe uygun iş elbiseleri ve kişisel koruyucu donanımı kullanır.
+                                        İş sağlığı ve güvenliği
+                                                                        A.1.3   İSG koruma ve müdahale araçlarını uygun ve çalışır şekilde bulundurur.
+                                  A.1   konusundaki yasal ve işyerine
+                                        ait kuralları uygulamak                 Yapılan çalışmaya ait uyarı işaret ve levhalarını talimatlar doğrultusunda
+                                                                        A.1.4   yerleştirerek ve çalışma sırasında koruyarak iş alanının ve personelinin güvenliğini
+                                                                                sağlar.
+                                                                        A.1.5   Yanıcı ve parlayıcı malzemelerin güvenli bir şekilde tutulmasını sağlar.
+       İş sağlığı ve güvenliği,                                                 Tehlikelerin belirlenmesi, risklerin değerlendirilmesi çalışmalarına katkıda
+                                                                        A.2.1
+ A     yangın ve acil durum                                                     bulunur.
+                                  A.2   Risk etmenlerini azaltmak
+       kurallarını uygulamak                                                    Risk faktörlerinin değerlendirilmesine yönelik çalışmalara katılarak, bunların
+                                                                        A.2.2
+                                                                                azaltılmasına ait bilgi ve beceriyi edinir.
+                                                                                Tehlike durumlarını saptayıp hızlı bir şekilde yok etmek üzere önlem alma
+                                                                        A.3.1
+                                                                                çalışmalarına katkıda bulunur.
+                                        Tehlike durumunda acil
+                                                                                Anında giderilemeyecek türden tehlike durumlarını amirlerine ve yetkililere veya
+                                  A.3   durum prosedürlerini            A.3.2
+                                                                                gereken durumlarda işletme dışında ilgili kurumlara bildirir.
+                                        uygulamak
+                                                                        A.3.3   Makineye ve yapılan işleme özel acil durum prosedürlerini uygular.
+
+                                                                        A.4.1   Acil durumlarda çıkış veya kaçış prosedürlerini uygular.
+                                        Acil çıkış prosedürlerini
+                                  A.4
+                                        uygulamak                               Acil çıkış veya kaçış ile ilgili deneyimleri ilgililerle ve iş arkadaşlarıyla paylaşmak
+                                                                        A.4.2
+                                                                                üzere yapılan periyodik çalışmalarda ve tatbikatlarda görev alır.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2011                                                                                                                          Sayfa 9
+
+NC/CNC Tezgah İşçisi (Seviye 3)                                                 11UMS0147-3 / 05.07.2011 /           00
+Ulusal Meslek Standardı                                  Referans Kodu / Onay Tarihi / Rev. No
+
+
+          Görevler                            İşlemler                                                      Başarım Ölçütleri
+
+Ko
+                Adı               Kod                Adı                 Kod                                           Açıklama
+d
+
+                                                                                 Gerçekleştirilen işlemler ile ilgili çevresel etkilerin doğru bir şekilde saptanması
+                                                                         B.1.1
+                                                                                 çalışmaları hakkında bilgi edinir.
+
+                                        Çevre koruma standart ve                 Çevre koruma gereklerine ve uygulamalarına yönelik periyodik eğitimlere
+                                  B.1                                    B.1.2
+                                        yöntemlerini uygulamak                   katılarak, çevre korumaya dönük tutum ve davranışları edinir.
+
+                                                                                 İş süreçlerinin uygulanması sırasında çevre etkilerini gözler ve zararlı sonuçların
+                                                                         B.1.3
+                                                                                 önlenmesi çalışmalarında görev alır.
+
+                                                                                 Dönüştürülebilen malzemelerin geri kazanımı için gerekli ayırmayı ve sınıflamayı
+                                                                         B.2.1
+                                                                                 yapar.
+
+      Çevre koruma mevzuatına                                                    Tehlikeli ve zararlı atıkları verilen talimatlar doğrultusunda diğer malzemelerden
+ B                                                                       B.2.2
+      uygun çalışmak                    Çevresel risklerin                       ayrıştırır ve gerekli önlemleri alarak geçici depolamasını yapar.
+                                  B.2   azaltılmasına katkıda
+                                        bulunmak                                 İşlem sırasında ve hazırlık aşamalarında kişisel koruyucu donanımı ve
+                                                                         B.2.3
+                                                                                 malzemeleri kullanır veya diğerlerine kullandırır.
+
+                                                                                 Dökülme ve sızıntılara karşı kullanılacak uygun donanım, malzeme ve ekipmanı
+                                                                         B.2.4
+                                                                                 hazır bulundurur.
+
+
+                                                                         B.3.1   İşletme kaynaklarını tasarruflu ve verimli bir şekilde kullanır.
+                                        İşletme kaynaklarının
+                                  B.3   tüketiminde tasarruflu hareket
+                                        etmek                                    İşletme kaynaklarının daha az ve verimli kullanımı için gerekli tespit ve
+                                                                         B.3.2
+                                                                                 planlama çalışmalarında görev alır.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2011                                                                                                                           Sayfa 10
+
+NC/CNC Tezgah İşçisi (Seviye 3)                                                  11UMS0147-3 / 05.07.2011 /            00
+Ulusal Meslek Standardı                                   Referans Kodu / Onay Tarihi / Rev. No
+
+
+           Görevler                            İşlemler                                                      Başarım Ölçütleri
+
+Ko
+                 Adı              Kod                  Adı                Kod                                           Açıklama
+d
+                                                                                  İşlem formlarında yer alan talimatlara ve planlara göre kalite gerekliliklerini
+                                                                          C.1.1
+                                                                                  uygular.
+                                        İşe ait kalite gerekliliklerini
+                                  C.1                                     C.1.2   Uygulamada izin verilen tolerans ve sapmalara göre kalite gerekliliklerini uygular.
+                                        uygulamak
+
+                                                                          C.1.3   Makine, tezgah, alet, donanım ya da sistemin kalite gerekliliklerine uygun çalışır.
+
+                                                                          C.2.1   Yapılacak işlemin türüne göre kalite sağlama tekniklerini uygular.
+
+                                        Kalite sağlamadaki teknik                 İşlemler sırasında kalite sağlama ile ilgili teknik prosedürleri uygulayarak, özel
+                                  C.2                                     C.2.2
+                                        prosedürleri uygulamak                    kalite şartlarının karşılanmasını sağlar.
+
+                                                                          C.2.3   Çalışmayla ilgili kalite ve fire/hata formlarını doldurur.
+      Kalite yönetim sistemi
+ C    dokümanlarına uygun                                                 C.3.1   Operasyon bazında çalışmaların kalitesini denetleme çalışmalarına katılır.
+      çalışmak
+                                        Yapılan çalışmaların kalitesini
+                                  C.3                                     C.3.2   Yapılan işlemlerin uygunluğunu denetleme çalışmalarında görev alır.
+                                        denetim altında tutmak
+
+                                                                          C.3.3   İşlemi tamamlanan malzemelerin teknik özelliklere uygunluğunu denetler.
+
+                                                                          C.4.1   Çalışma sırasında saptanan hata ve arızaları yetkili kişilere bildirir.
+
+                                                                                  Hata ve arızaları oluşturan nedenlerin belirlenmesine ve ortadan kaldırılmasına
+                                        Süreçlerde saptanan hata ve       C.4.2
+                                                                                  talimatlara uyarak katkıda bulunur.
+                                  C.4   arızaları engelleme
+                                        çalışmalarına katılmak            C.4.3   Hata ve arıza gidermeyle ilgili prosedür ve yöntemleri uygular.
+
+                                                                          C.4.4   Yetkisinde olmayan veya gideremediği hata ve arızaları amirlerine bildirir.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2011                                                                                                                           Sayfa 11
+
+NC/CNC Tezgah İşçisi (Seviye 3)                                                 11UMS0147-3 / 05.07.2011 /           00
+Ulusal Meslek Standardı                                  Referans Kodu / Onay Tarihi / Rev. No
+
+
+           Görevler                           İşlemler                                                      Başarım Ölçütleri
+
+Ko
+                 Adı              Kod                Adı                 Kod                                          Açıklama
+d
+                                                                                 Çalışmaların kesintisiz ve uygun şekilde sürdürülmesi için, belirlenmiş çalışma
+                                                                         D.1.1
+                                                                                 noktalarına uygun çalışır.
+
+                                                                         D.1.2   İş alanının olumsuz özelliklerinin iyileştirilmesine katkıda bulunur.
+                                        Çalışma alanının özelliklerini
+                                  D.1
+                                        belirlemek
+                                                                         D.1.3   Çalışmanın türü ve kullanılan iş yöntemine göre düzeni sağlar.
+
+                                                                                 Uygun olmayan parça veya malzeme alanını kontrol altında tutar ve düzenini
+                                                                         D.1.4
+                                                                                 sağlar.
+                                                                                 Kullanılacak malzemeleri yapılacak çalışma ile ilgili işlem formu ve yöntemlerine
+                                                                         D.2.1
+                                                                                 uygun olarak hazırlar.
+
+                                        Gerekli makine, donanım ve       D.2.2   Belirlenen işleme göre, kontrol ve muayene araçlarını ve cihazlarını kullanır.
+                                  D.2   malzemeyi çalışmaya
+                                        hazırlamak                               Çalışma için gerekli aparat, makine, tezgah ve donanımı çalışmaya hazır hale
+ D    Çalışılan yeri düzenlemek                                          D.2.3
+                                                                                 getirir.
+                                                                                 Çalışma süresince kullanılacak malzeme, araç ve gereçlerin İSG kapsamında
+                                                                         D.2.4
+                                                                                 uygunluğunu kontrol ederek gerekli önlemleri alır.
+
+                                                                         D.3.1   Çalışma alanını düzgün ve temiz tutar.
+
+                                                                         D.3.2   Temizlik yaparken iş güvenliği şartlarını gözetir.
+
+                                        İş bitiminde donanım ve iş
+                                  D.3                                    D.3.3   Kullanılan makine ve ekipmanı iş bitiminde kaldırır ve temizler.
+                                        alanı temizliğini yapmak
+                                                                                 İş güvenliğine zarar verebilecek maddelerin kullanımı sırasında gereken özeni
+                                                                         D.3.4
+                                                                                 gösterir ve belirlenmiş yerlerde uygun bir şekilde depolar.
+
+                                                                         D.3.5   Yapılan çalışma hakkında amirlerini ve ilgili operatörleri bilgilendirir.
+
+
+
+© Mesleki Yeterlilik Kurumu, 2011                                                                                                                            Sayfa 12
+
+NC/CNC Tezgah İşçisi (Seviye 3)                                                 11UMS0147-3 / 05.07.2011 /          00
+Ulusal Meslek Standardı                                  Referans Kodu / Onay Tarihi / Rev. No
+
+
+          Görevler                            İşlemler                                                     Başarım Ölçütleri
+
+Ko
+                Adı               Kod                 Adı                Kod                                         Açıklama
+d
+                                                                                Çalışma donanımının durumunu ve güvenlik düzeneklerinin işlerliğini talimatlara
+                                                                        E.1.1
+                                                                                uygun şekilde periyodik olarak denetleme çalışmalarına katılır.
+                                                                                Çalışma sırasında iş güvenliği, çevresel etkiler ve kaliteye ilişkin uygun olmayan
+                                        Çalışma donanımının             E.1.2
+                                                                                bir durum olduğunda veya olacağı sezildiğinde çalışmayı durdurur.
+                                  E.1   çalışabilirlik durumlarını
+                                        denetlemek                              Arızalı donanımın ve araçların değişimi veya onarımı için ilgili kişilere haber
+                                                                        E.1.3
+                                                                                verir.
+
+                                                                        E.1.4   Araç, gereç ve donanımın yetkisindeki sorun ve arızalarını giderir.
+
+                                                                                Donanımın düzgün ve sürekli çalışmalarını sağlamak üzere gerekli bakım aşama-
+                                                                        E.2.1
+                                                                                larının uygulanmasına talimatlara uyarak katkıda bulunur.
+
+                                                                        E.2.2   Koruyucu bakım ve temizlik işlemlerini uygular.
+      Çalışma alet ve                   Çalışma donanımının bakım
+      donanımının koruyucu ve     E.2
+ E                                      aşamalarını uygulamak                   Bakım ve temizlik faaliyetlerinde kullanılacak malzemeleri temin eder ve uygun
+      talimatlı bakımlarını                                             E.2.3
+                                                                                şekilde depolar.
+      sağlamak
+                                                                                Ölçü ve muayene aletlerinin kalibrasyonlarının sistematik olarak yapılmasını takip
+                                                                        E.2.4
+                                                                                eder.
+                                                                                Kullanılan alet ve donanımdaki yıpranmaları ve bozulmaları zamanında tespit
+                                                                        E.3.1
+                                                                                eder.
+
+                                                                                Çalışma işlemlerinin sürekliliğinin sağlanması için araç ve donanımdaki bozulma,
+                                        Çalışma donanımının bozulma     E.3.2
+                                                                                yıpranma türünden olumsuzluklar ile ilgili kayıtları oluşturur ve ilgililere aktarır.
+                                  E.3   ve yıpranmaları ile ilgili
+                                        bilgileri aktarmak
+                                                                        E.3.3   Donanımın genel durumu ile ilgili bilgilendirmeyi, prosedürlere uygun yapar.
+
+                                                                                Parçaların çalışma ömürlerini takip eder, zamanı geldiğinde, değiştirilmesi için
+                                                                        E.3.4
+                                                                                amirlerine bildirir.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2011                                                                                                                         Sayfa 13
+
+NC/CNC Tezgah İşçisi (Seviye 3)                                                  11UMS0147-3 / 05.07.2011 /             00
+Ulusal Meslek Standardı                                   Referans Kodu / Onay Tarihi / Rev. No
+
+
+           Görevler                            İşlemler                                                      Başarım Ölçütleri
+
+Ko                                Ko
+                  Adı                                 Adı                 Kod                                           Açıklama
+d                                 d
+                                                                          F.1.1   İşlemlerin özelliklerine göre tahmini imalat süresini tespit eder.
+                                        İş programıyla ilgili işlemleri           Yapılacak işlemler, vardiya değişimi ve diğer prosedürlere ilişkin formları
+                                  F.1                                     F.1.2
+                                        yapmak                                    doldurur.
+                                                                          F.1.3   İşlemlere başlamadan önce gerekli form ve dokümanları amirlerine onaylatır.
+                                                                                  Kullanılacak alet, araç, gereç ve takımları talimatlara uygun şekilde danışarak
+                                                                          F.2.1
+                                                                                  belirleyerek çalışma sahasına getirilmelerini sağlar.
+                                                                          F.2.2   Teslim alınan tüm malzemelerle ilgili dokümanları ve kayıt formlarını doldurur.
+                                        Kullanılacak takım ve
+                                  F.2                                     F.2.3   Malzemeleri belirlenmiş alanlarda malzeme türüne ve talimatlara uyarak istifler.
+                                        malzemeleri hazırlamak
+                                                                                  Çalışma ömrü limitli parçalardaki (kesici takım ucu vb.) aşınma ve yıpranmaları
+                                                                          F.2.4
+                                                                                  takip eder, gerektiğinde değiştirir.
+      Hazırlık işlemlerini                                                F.2.5   Talimatlara göre gerekli takım ayarlaması ve sıfırlamasını yapar.
+ F
+      gerçekleştirmek
+                                                                          F.3.1   İşlenecek parçaların özelliklerini inceler.
+                                                                          F.3.2   Parçaların üretim miktarı ve zamanlamasıyla ilgili bilgileri inceler.
+
+                                  F.3   İşlenecek parçaları hazırlamak    F.3.3   Parçaların teknik talimatlarda belirtilenlerle aynı olup olmadığını kontrol eder.
+                                                                                  Parçalar üzerindeki çatlak, pürüz gibi uygunsuzlukları kontrol ederek üretime
+                                                                          F.3.4
+                                                                                  hazır olduklarından emin olur.
+                                                                          F.3.5   Kusurlu parçalar ile ilgili kayıtları tutarak bunları amirlerine bildirir.
+                                                                          F.4.1   İşlemlere ve parçaların türüne uygun olan ölçme aletlerini danışarak seçer.
+
+                                  F.4   Ölçme aletlerini kontrol etmek    F.4.2   Ölçme aletlerinin doğru ölçüp ölçmediğini kontrol eder.
+                                                                                  Doğru ölçüm yapmayan aletleri amirlerine bildirerek bunların kalibrasyonlarını
+                                                                          F.4.3
+                                                                                  yaptırır.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2011                                                                                                                             Sayfa 14
+
+NC/CNC Tezgah İşçisi (Seviye 3)                                                 11UMS0147-3 / 05.07.2011 /           00
+Ulusal Meslek Standardı                                  Referans Kodu / Onay Tarihi / Rev. No
+
+
+           Görevler                           İşlemler                                                    Başarım Ölçütleri
+
+Ko                                Ko
+                 Adı                                Adı                Kod                                           Açıklama
+d                                 d
+
+                                                                       G.1.1   Yağ ve kesme sıvısı seviyelerini kontrol eder, ekleme yapar veya değiştirir.
+
+                                                                       G.1.2   Tezgahın referans (sıfır) noktasını belirler.
+
+                                                                       G.1.3   Tareti ve kesiciyi tezgah referans noktasına (sıfırına) gönderir.
+
+                                                                       G.1.4   Gerektiğinde sıfıra gönderme işlemini el ile yapar.
+
+                                                                       G.1.5   Taretin referans noktasına gönderilmesinde eksen sıralamasını gözetir.
+
+                                                                               Kontrol tuşlarını kullanarak eksen seçimi, taret döndürme, tezgah aynasını
+      Tezgah, takım ve iş                                              G.1.6   açma/kapama, tezgah milini çalıştırma/durdurma, soğutma sistemini açma
+      parçasını üretime hazır           NC/CNC tezgahını işe                   kapama, acil durdurma, devir sayısı gibi ayarları yapar.
+ G                                G.1
+      hale getirmek                     hazırlamak
+      (devamı var)                                                     G.1.7   Takım bilgilerini ve parçanın sıfır noktasını tezgaha girer.
+
+                                                                       G.1.8   Takım ve iş parçası için gerekli olan bağlama aparatını tespit eder.
+
+                                                                       G.1.9   Tablayı ve üzerindeki bağlama noktalarını kontrol eder.
+
+                                                                      G.1.10   Bağlama elemanları için uygun olan baskı ayarlarını danışarak yapar.
+
+                                                                      G.1.11   Tareti, dönerken tezgah gövdesine çarpmayacak şekilde ayarlar.
+
+                                                                               Tezgahta meydana gelen hata ve uygunsuzlukları tespit eder ve giderilmelerini
+                                                                      G.1.12
+                                                                               sağlar.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2011                                                                                                                        Sayfa 15
+
+NC/CNC Tezgah İşçisi (Seviye 3)                                                 11UMS0147-3 / 05.07.2011 /          00
+Ulusal Meslek Standardı                                  Referans Kodu / Onay Tarihi / Rev. No
+
+
+           Görevler                           İşlemler                                                    Başarım Ölçütleri
+
+Ko                                Ko
+                 Adı                                Adı                Kod                                          Açıklama
+d                                 d
+
+                                                                       G.2.1   İşlem ve malzemenin türüne uygun kesici takımı danışarak seçer.
+
+
+                                                                       G.2.2   Takımın boyutlarını ölçer ve gerekli ayarları yapar.
+
+                                                                               Yapılacak işleme göre takımların taret üzerinde takılacağı bölgeyi danışarak
+                                                                       G.2.3
+                                                                               belirler.
+                                                                               Ana mil eksenindeki ve dış çaptaki takımların bağlanma yöntemini danışarak
+                                                                       G.2.4
+                                                                               belirler.
+                                                                               Mors veya silindirik taşıyıcı, pens, mandren, açılı kama, malafa, kater ya da diğer
+                                                                       G.2.5
+                                                                               özel aparatları kullanarak takımları tezgaha bağlar.
+      Tezgah, takım ve iş
+      parçasını üretime hazır
+ G                                G.2   Takımları tezgaha bağlamak     G.2.6   Kesici takım tutucularının seçimini ilgili kataloglara göre yapar.
+      hale getirmek
+      (devamı var)
+                                                                       G.2.7   Kılavuzları kılavuz tutturucusu veya pense sistemi ile bağlar.
+
+
+                                                                       G.2.8   Raybayı tezgaha talimatlara uygun şekilde bağlar.
+
+                                                                               Takımların işlemler sırasında yerlerinden çıkmayacak şekilde bağlandıklarından
+                                                                       G.2.9
+                                                                               emin olur.
+
+                                                                      G.2.10   Takımların taretin dönmesini engellemeyecek mesafelerde bağlanmasını sağlar.
+
+
+                                                                      G.2.11   Takım ayarlarını yaparak işlemlere uygun olduklarından emin olur.
+
+
+
+           Görevler                           İşlemler                                                    Başarım Ölçütleri
+
+© Mesleki Yeterlilik Kurumu, 2011                                                                                                                         Sayfa 16
+
+NC/CNC Tezgah İşçisi (Seviye 3)                                                  11UMS0147-3 / 05.07.2011 /           00
+Ulusal Meslek Standardı                                   Referans Kodu / Onay Tarihi / Rev. No
+
+
+Ko                                Ko
+                 Adı                                 Adı                Kod                                           Açıklama
+d                                 d
+
+                                                                        G.3.1   Parçanın tezgaha bağlanma yöntemini belirler.
+
+
+                                                                        G.3.2   Talimatlara göre parçanın sıfır noktasını belirler.
+
+
+                                                                        G.3.3   İş parçasının referans noktasını ayarlar.
+
+
+                                                                        G.3.4   Gerektiğinde parçanın gönyelenmesi ve açı ayarını yapar.
+
+      Tezgah, takım ve iş
+ G    parçasını üretime hazır     G.3   İş parçasını tezgaha bağlamak   G.3.5   Belirlenen yönteme göre uygun bağlama aparatını hazırlar.
+      hale getirmek
+                                                                                Mengene, ayna, bağlama pabucu, mıknatıslı tabla ya da diğer uygun bağlama
+                                                                        G.3.6
+                                                                                aparatı ile iş parçasını tezgaha bağlar.
+
+
+                                                                        G.3.7   Bağlama aparatının sıkma kuvvetini iş parçasına göre belirler.
+
+
+                                                                        G.3.8   Parçanın boyunu bağlama aparatı merkezine göre ayarlar.
+
+
+                                                                                Parçanın dönüp dönmediğini ve sağlam olarak bağlanıp bağlanmadığını kontrol
+                                                                        G.3.9
+                                                                                eder.
+
+
+
+
+           Görevler                            İşlemler                                                     Başarım Ölçütleri
+
+
+© Mesleki Yeterlilik Kurumu, 2011                                                                                                                    Sayfa 17
+
+NC/CNC Tezgah İşçisi (Seviye 3)                                                  11UMS0147-3 / 05.07.2011 /                00
+Ulusal Meslek Standardı                                   Referans Kodu / Onay Tarihi / Rev. No
+
+
+Kod              Adı                Kod                Adı                   Kod                                           Açıklama
+
+                                                                                     Talimatlarda belirtilen kontrol prosedürlerini dikkate alarak tezgah ana şalterini
+                                                                            H.1.1
+                                                                                     açar.
+                                                                            H.1.2    Acil durdurma tuşunu kontrol ederek, basılıysa tekrar basarak devre dışı bırakır.
+                                    H.1   Tezgahı çalıştırmak
+                                                                            H.1.3    Kumanda panelinde açma tuşuna basarak tezgaha enerji verir.
+
+                                                                            H.1.4    Teknik dokümantasyonda belirtilen sıralamaya göre işleme programını çalıştırır.
+                                                                                     Programda yer alan işlemlerin düzgün bir şekilde tamamlanıp
+                                                                            H.2.1
+                                                                                     tamamlanmadıklarını sürekli kontrol eder.
+                                                                            H.2.2    Kumanda panelindeki uyarı mesajlarını kontrol eder.
+                                                                                     Tezgahta basınç seviyesi, çapak miktarı gibi kritik durumları gözlemler ve
+                                                                            H.2.3
+      Parça talaşlı üretim                                                           kontrol altında tutar.
+ H
+      işlemlerini gerçekleştirmek
+                                                                            H.2.4    Kesilecek parçanın arka dayamaya dayandığından emin olur.
+                                                                                     Kesici takım uçlarını işlemler boyunca gözlemleyerek, aşınma, kırılma gibi
+                                                                            H.2.5
+                                                                                     durumları tespit eder.
+                                    H.2   Üretimin sürekliliğini sağlamak
+                                                                            H.2.6    Parçaları gözlemleyerek bozulan veya kırılan parçaları tespit eder, ayırır.
+                                                                                     Tespit ettiği uygunsuzlukları değerlendirir ve tezgahı durdurup durdurmayacağına
+                                                                            H.2.7
+                                                                                     karar verir.
+                                                                            H.2.8    Aşınan veya kırılan takım uçlarını değiştirir veya bilenmesini sağlar.
+                                                                                     İşlemi tamamlanan parçaları kontrol ederek talimatlara uygun olduklarından emin
+                                                                            H.2.9
+                                                                                     olur.
+                                                                            H.2.10   Yetkisi dahilinde olmayan arızaları ilgili kişilere bildirir.
+
+
+
+           Görevler                               İşlemler                                                       Başarım Ölçütleri
+
+
+
+© Mesleki Yeterlilik Kurumu, 2011                                                                                                                              Sayfa 18
+
+NC/CNC Tezgah İşçisi (Seviye 3)                                                   11UMS0147-3 / 05.07.2011 /             00
+Ulusal Meslek Standardı                                    Referans Kodu / Onay Tarihi / Rev. No
+
+
+Kod              Adı                Kod                  Adı               Kod                                            Açıklama
+ I    Kontrol ve raporlama
+                                                                           I.1.1   Parçanın üzerindeki talaş, çapak gibi kalıntıları temizler.
+      işlemlerini gerçekleştirmek
+                                    I.1   İş parçalarını temizlemek        I.1.2   İşlenen parçaları uygun taşıma yöntemiyle tezgahtan alır.
+
+                                                                           I.1.3   Parçaların üzerindeki kesme sıvısını temizler.
+                                                                                   Parçanın elle ve gözle ilk muayenesini yaparak çatlak, pürüz gibi
+                                                                           I.2.1
+                                                                                   uygunsuzlukları tespit eder.
+                                                                           I.2.2   Parçanın uzunluğu, iç/dış çapı, kanal genişliği/derinliği/açısını kontrol eder.
+                                                                                   Her parçanın özelliğine uygun olarak, talimatlarda belirtilen araç, gereç ve
+                                                                           I.2.3
+                                                                                   aletlerle gerekli ölçme işlemlerini uygular.
+                                    I.2   İş parçalarını kontrol etmek     I.2.4   Üretilen parçaların talimatlarda belirtilen standartlara uygunluğunu kontrol eder.
+
+                                                                           I.2.5   Tespit ettiği kusurlu parçaların kusur derecesini belirler.
+                                                                                   Kusur derecesine göre parçaları hurda veya yeniden işlem görecek parça olarak
+                                                                           I.2.6
+                                                                                   ayırır.
+                                                                                   Kusurlu olmayan parçaların üzerine koruyucu yağ sürer ve talimatlara göre
+                                                                           I.2.7
+                                                                                   ambalajlar veya istifler.
+                                                                                   Kusurlu parçalar üzerinde yapılması gereken düzeltme işlemlerini danışarak
+                                                                           I.3.1
+                                                                                   tespit eder.
+                                                                           I.3.2   Düzeltme için gerekli ayarları ve ölçüleri danışarak tezgaha girer.
+                                    I.3   Kusurlu parçaları düzeltmek
+                                                                                   Düzeltme işlemlerini uygulayarak parçaları talimatlarda belirtilen ölçülere
+                                                                           I.3.3
+                                                                                   getirir.
+                                                                           I.3.4   Talimatlara uygun olarak işlemleri tamamlanan parçaları istifler.
+                                    I.4   Sevk ve raporlama işlemlerini
+                                                                           I.4.1   İşlemi biten parçalar ile ilgili kayıtları tutar.
+                                          yapmak
+                                                                           I.4.2   Hata, aksaklık, gecikme türünden uygunsuzluklarla ilgili kayıtları tutar.
+                                                                           I.4.3   Parça veya ambalaj üzerinde gerekli etiketleme işlemlerini yapar.
+
+
+
+© Mesleki Yeterlilik Kurumu, 2011                                                                                                                              Sayfa 19
+
+NC/CNC Tezgah İşçisi (Seviye 3)                                               11UMS0147-3 / 05.07.2011 /           00
+Ulusal Meslek Standardı                                Referans Kodu / Onay Tarihi / Rev. No
+
+
+                                                                       I.4.4   Parçaların ilgili bölüme iletilmesi için gerekli iletişimi kurar.
+
+           Görevler                            İşlemler                                                    Başarım Ölçütleri
+
+Kod              Adı            Kod                  Adı               Kod                                            Açıklama
+
+                                                                               Makine, tezgah ve cihazların temel özellikleri ile ilgili eğitimlere katılır ve aldığı
+                                                                       J.1.1
+                                                                               belgeleri muhafaza eder.
+
+      Mesleki gelişim                   Bireysel mesleki gelişimi
+ J                                J.1                                  J.1.2   NC/CNC tezgahlarıyla ilgili yeni teknolojileri ve gelişmeleri takip eder.
+      faaliyetlerine katılmak           konusunda çalışmalar yapmak
+
+
+                                                                       J.1.3   Bilgi ve deneyimlerini birlikte çalıştığı kişilere aktarır.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2011                                                                                                                        Sayfa 20
+
+NC/CNC Tezgah İşçisi (Seviye 3)                           11UMS0147-3 / 05.07.2011 /    00
+Ulusal Meslek Standardı             Referans Kodu / Onay Tarihi / Rev. No
+
+
+3.2.   Kullanılan Araç, Gereç ve Ekipman
+
+1. Açılı kamalar
+2. Aynalar
+3. Bağlama aparatları
+4. Bağlama elemanları (cıvata, somun, vida, perçin vb.)
+5. Bilgisayar
+6. Çelik profiller
+7. Çeşitli anahtar takımları
+8. Çeşitli borular
+9. Çeşitli mastarlar
+10. Çeşitli ölçme ve kontrol aletleri (gönye, mihengir, şeritmetre, çelik cetvel, pergel)
+11. Çeşitli temizlik malzemeleri
+12. El breyzi
+13. Hava tabancası
+14. Katerler
+15. Kesici uçlar
+16. Kesme sıvıları ve kimyasalları
+17. Kılavuz takımları
+18. Kişisel Koruyucu Donanım (baret, koruyucu burunlu ayakkabı, eldiven, gaz maskesi,
+    kulak tıkacı, siperlik, toz gözlüğü, toz maskesi, koruyucu elbise)
+19. Komparatör
+20. Kontrol, hata/fire formları
+21. Kumpas
+22. Malzeme katalogları
+23. Mandren
+24. Markalama araçları
+25. Mengene çeşitleri
+26. Mıknatıslı tabla
+27. Mikrometre
+28. Modelleme araçları
+29. NC/CNC takımları
+30. NC/CNC tezgahları
+31. Nozul
+32. Pafta takımları
+33. Pasimetre
+34. Rayba takımları
+35. Refraktometre
+36. Tabla çeşitleri
+37. Takım, boy ve çap ölçme cihazları
+38. Takoz çeşitleri
+39. Taşıma-kaldırma ekipmanı
+40. Tavan vinci
+
+© Mesleki Yeterlilik Kurumu, 2011                                                    Sayfa 21
+
+NC/CNC Tezgah İşçisi (Seviye 3)                           11UMS0147-3 / 05.07.2011 /   00
+Ulusal Meslek Standardı             Referans Kodu / Onay Tarihi / Rev. No
+
+
+41. Teknik resimler
+42. Temel el aletleri
+43. Uyarı levhaları
+44. Vida tarağı
+45. Yağdanlık
+46. Zımpara çeşitleri
+
+3.3.   Bilgi ve Beceriler
+
+1. Acil durum bilgisi
+2. Alarm ve tehlike işaretleri bilgisi
+3. Analitik düşünme yeteneği
+4. Bağlama aparatları bilgisi
+5. Basit kalibrasyon bilgisi
+6. Çalışma ve kontrol prosedürleri bilgisi
+7. Çevre koruma yöntemleri bilgisi
+8. Ekip içinde çalışma yeteneği
+9. Ekipman ve araçların kullanımı bilgisi
+10. El aletlerini kullanma bilgi ve becerisi
+11. El-göz koordinasyonunu sağlayabilme becerisi
+12. Elleçleme, taşıma ve sabitleme donanımı kullanım becerisi
+13. Geri dönüşümlü atık bilgisi
+14. Hassas ölçüm yapabilme becerisi
+15. İlkyardım bilgisi
+16. İş parçasını tezgaha bağlama yöntemleri bilgisi ve becerisi
+17. İş sağlığı ve güvenliği bilgisi
+18. İşyeri çalışma prosedürleri bilgisi
+19. Kalite güvence sistemleri bilgisi
+20. Kalite kontrol metotları bilgisi
+21. Kayıt tutma ve raporlama becerisi
+22. Kesme sıvı ve kimyasallarını hazırlama ve kullanma bilgisi
+23. Kontrol ve uygulama teknikleri bilgi ve becerisi
+24. Kusur belirleme ve giderme yöntemleri bilgisi
+25. Meslek matematiği bilgisi
+26. Mesleki terim bilgisi
+27. Muayene ve test teknikleri bilgisi
+28. NC/CNC işleme programları hata/uyarı/ikaz mesajları bilgisi
+29. NC/CNC tezgahları kullanımı bilgisi
+30. Ölçme bilgisi
+31. Raybalama teknikleri bilgisi
+32. Risk analizi bilgi ve becerisi
+33. Sözlü ve yazılı iletişim yeteneği
+34. Standart ölçüler bilgisi
+35. Tabla ve mengene bağlama bilgisi
+© Mesleki Yeterlilik Kurumu, 2011                                                  Sayfa 22
+
+NC/CNC Tezgah İşçisi (Seviye 3)                           11UMS0147-3 / 05.07.2011 /   00
+Ulusal Meslek Standardı             Referans Kodu / Onay Tarihi / Rev. No
+
+
+36. Takım ayarı yapabilme becerisi
+37. Takım bağlama yöntemleri bilgisi ve becerisi
+38. Takım bileme ve değiştirme bilgi ve becerisi
+39. Takım çeşitleri bilgisi
+40. Talaşlı üretim tezgahları temel bilgisi
+41. Tehlikeli atık bilgisi
+42. Teknik resim okuma bilgisi
+43. Teknik spesifikasyonlar bilgisi
+44. Temel çalışma mevzuatı bilgisi
+45. Temel malzeme bilgisi
+46. Temel mekanik bilgisi
+47. Temel metal bilgisi
+48. Tezgah kontrol ünitesi/kumanda paneli kullanımı bilgi ve becerisi
+49. Üretim süreçleri bilgisi
+50. Yangın önleme ve yangınla mücadele bilgisi
+51. Zamanı iyi kullanma becerisi
+
+3.4. Tutum ve Davranışlar
+
+1. Acil ve stresli durumlarda soğukkanlı olmak
+2. Amirlerine doğru ve zamanında bilgi aktarmak
+3. Çalışma zamanını iş emrine uygun şekilde etkili ve verimli kullanmak
+4. Çevre, kalite ve İSG mevzuatında yer alan düzenlemeleri benimsemek
+5. Detaylara özen göstermek
+6. Dikkatli ve titiz olmak
+7. Doğal kaynak kullanımı ve geri kazanım konusunda duyarlı olmak
+8. Ekip içinde uyumlu çalışmak
+9. Gerekli ve acil durumlarda donanımın çalışmasını durdurmak
+10. Görevi ile ilgili yenilikleri takip etmek ve izlemek
+11. İşyeri hiyerarşi ilişkisine saygı göstermek
+12. İşyerine ait araç, gereç ve ekipmanın kullanımına özen göstermek
+13. Kendi ve diğer kişilerin güvenliğini gözetmek
+14. Kendini geliştirme konusunda istekli olmak
+15. Korunması gereken malzeme ve gereçlerin korunmasını özenle yapmak
+16. Mesleki gelişim için araştırmaya açık olmak
+17. Olumsuz çevresel etkileri belirlemek
+18. Sorumluluklarını bilmek ve yerine getirmek
+19. Süreç kalitesine özen göstermek
+20. Talimat ve kılavuzlara harfiyen uymak
+21. Taşıma ve kaldırma donanımını doğru şekilde kullanmak
+22. Tehlike durumlarında ilgilileri bilgilendirmek
+23. Tehlike durumlarını dikkatle algılayıp değerlendirmek
+24. Temizlik, düzen ve işyeri tertibine özen göstermek
+25. Vardiya değişimlerinde etkili, açık ve doğru şekilde bilgi paylaşmak
+© Mesleki Yeterlilik Kurumu, 2011                                                  Sayfa 23
+
+NC/CNC Tezgah İşçisi (Seviye 3)                           11UMS0147-3 / 05.07.2011 /   00
+Ulusal Meslek Standardı             Referans Kodu / Onay Tarihi / Rev. No
+
+
+26. Verilen eğitimlere katılmaya istekli olmak
+27. Yetkisinde olmayan kusurlar hakkında ilgilileri bilgilendirmek
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2011                                                  Sayfa 24
+
+NC/CNC Tezgah İşçisi (Seviye 3)                           11UMS0147-3 / 05.07.2011 /   00
+Ulusal Meslek Standardı             Referans Kodu / Onay Tarihi / Rev. No
+
+
+4.   ÖLÇME, DEĞERLENDİRME VE BELGELENDİRME
+
+NC/CNC Tezgah İşçisi (Seviye 3) meslek standardını esas alan ulusal yeterliliklere göre
+belgelendirme amacıyla yapılacak ölçme ve değerlendirme, gerekli şartların sağlandığı ölçme
+ve değerlendirme merkezlerinde yazılı ve/veya sözlü teorik ve uygulamalı olarak
+gerçekleştirilecektir.
+
+Ölçme ve değerlendirme yöntemi ile uygulama esasları bu meslek standardına göre
+hazırlanacak ulusal yeterliliklerde detaylandırılır. Ölçme ve değerlendirme ile
+belgelendirmeye ilişkin işlemler Mesleki Yeterlilik, Sınav ve Belgelendirme Yönetmeliği
+çerçevesinde yürütülür.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2011                                                  Sayfa 25

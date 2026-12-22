@@ -1,0 +1,1579 @@
+KAYNAK: https://www.resmigazete.gov.tr/eskiler/2013/11/20131129M1-1-23.doc
+ADI: ULUSAL MESLEK STANDARTLARINA DAİR TEBLİĞ — EK: EK-23 İş Makinesi Bak ı m ve Onar ı mc ı s ı (Seviye 4) Ulusal Meslek Standard ı
+ANA BELGE: tebligler/tum/2013/19069-ulusal-meslek-standartlarina-dair-teblig.txt
+TÜR: Tebliğ (diğer) eki
+RESMÎ GAZETE: 29.11.2013 / 28836 (mükerrer)
+ALINMA: 22.12.2026
+DÖNÜŞTÜRME: LibreOffice PDF çıktısı ve pdftotext; şekil ve biçim için kaynak dosyaya bakınız
+DOSYA SHA-256: 27158a5b7f4dc73f8d6c7dc09471e916b9427a0699513f04042c2b9e89189358
+
+EK-23 İŞ MAKİNESİ BAKIM VE ONARIMCISI (SEVİYE 4) ULUSAL MESLEK
+STANDARDI
+
+
+
+
+Meslek:                              İŞ MAKİNESİ BAKIM VE ONARIMCISI
+
+
+
+
+Seviye:                              4
+
+
+
+
+Referans Kodu:
+                                     13UMS0368-4
+
+
+
+
+Standardı Hazırlayan Kuruluş(lar):   Türkiye İnşaat Sanayicileri İşveren Sendikası
+                                     (İNTES)
+
+
+
+Standardı Doğrulayan Sektör
+Komitesi:                            MYK Metal Sektör Komitesi
+
+
+
+
+MYK Yönetim Kurulu Onay Tarih/
+Sayı:                                09.10.2013 Tarih ve 2013/81 Sayılı Karar
+
+
+
+
+Resmî Gazete Tarih/Sayı:
+                                     29/11/2013 - 28836 Mükerrer
+
+
+
+
+Revizyon No:                         00
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2013                                           Sayfa 1
+
+İş Makinesi Bakım ve Onarımcısı (Seviye 4)               13UMS0368-4 / 09.10.2013 / 00
+Ulusal Meslek Standardı                                 Referans Kodu / Onay Tarihi / Rev. No
+
+                     TERİMLER, SİMGELER VE KISALTMALAR
+
+ANTİ BLOKAJ SİSTEMİ (ABS): Ani frenlemede tekerleklerin kilitlenerek, araç
+kontrolünün kaybolmasını önlemek amacıyla, güvenli yavaşlama ve durmayı sağlayan
+elektromekanik sistemi,
+
+ANTİFRİZ: Radyatörde bulunan soğutma sıvısının donma derecesini düşüren, kaynama
+derecesini yükselten ve korozyonlara karşı koruma sağlayan sıvı karışımı,
+
+BASINÇ REGÜLÂTÖRÜ: Yakıt tankında yüksek basınç altında ve sıvı halde bulunan
+LPG/CNG’ nin basıncını gerekli seviyeye düşüren ve motor suyu ile ısıtarak sıvı halden gaz
+haline dönüştüren yakıt sistemi bileşenini,
+
+CARASKAL: Yük kaldırmada yararlanılan eş merkezli ve birlikte dönen iki sabit ve bir de
+hareketli serbest makaradan meydana gelen palanga düzeneğini,
+
+CNG: Sıkıştırılmış doğal gazı,
+
+EGZOZ MANİFOLDU: Motorun yanma odasında patlayan yakıt ve hava karışımı, dışarıya
+egzoz gazı olarak çıkaran parçayı,
+
+EMME MANİFOLDU: Havayı veya hava-yakıt karışımını silindirlere ulaştıran ve silindir
+kapağına bağlı olan motor parçasını,
+
+ISCO: Uluslararası Standart Meslek Sınıflaması’nı,
+
+İSG: İş Sağlığı ve Güvenliğini,
+
+İŞ MAKİNESİ: İnşaat sektöründe karayolu yapım, bakım ve onarımı, su kanalları yapımı,
+toprak kazımı, yükleme ve yayılımı vb. işlerde kullanılan çok amaçlı makineleri,
+
+KİŞİSEL KORUYUCU DONANIM (KKD): Çalışanı, yürütülen işten kaynaklanan, sağlık
+ve güvenliği etkileyen bir veya birden fazla riske karşı koruyan, çalışan tarafından giyilen,
+takılan veya tutulan, bu amaca uygun olarak tasarımı yapılmış tüm alet, araç, gereç ve
+cihazları,
+
+KULE YATAK RULMANI: Kulesi 360 derece dönebilen iş makinelerinde, alt şase ile üst
+şaseyi birbirine bağlayan yataklarda kullanılan rulmanı,
+
+LPG: Sıvılaştırılmış petrol gazını,
+
+MANOMETRE: Gaz veya sıvı akışkanların basıncını ölçmek için kullanılan aleti,
+
+REVİZYON: Yenileyerek standart ölçülerine getirme,
+
+SENKROMEÇ DÜZENİ: Vites kutularında dişlilerin kaydırılarak vites geçişlerinin sessiz
+ve kolay gerçekleştirilmesini sağlayan düzeneği,
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2013                                                    Sayfa 2
+
+İş Makinesi Bakım ve Onarımcısı (Seviye 4)               13UMS0368-4 / 09.10.2013 / 00
+Ulusal Meslek Standardı                                 Referans Kodu / Onay Tarihi / Rev. No
+
+SENTE KONUMU: Bir motor pistonunda sıkıştırma zamanı sonu, iş zamanı başlangıcında
+pistonun üst ölü noktada bulunduğu ve hem egzoz hem de emme supaplarının tam kapalı
+olduğu anlık konumu,
+
+SENTİL: Hassas olan iki birleştirilmiş parçanın aralığını ölçmek için kullanılan çakıya
+benzer ölçü aletini,
+
+SUPAP BOŞLUĞU: Çalışma sırasında supap düzenindeki aşınma veya sıcaklıkla genleşme
+dolayısıyla supapların tam kapatılamaması sonucu oturma yerinin ve tabanının her iş zamanı
+sırasında şişmesi ve yanmış supaplar meydana gelmesini engellemek için, tüm supap düzeni
+türlerinde supap kapalı durumdayken belli bir boşluğa sahip olmasını,
+
+TANILAMA (DİAGNOSTİK) TESTİ: Elektronik test ve ölçüm cihazları ile yapılan, hata
+ve arızaları ekranında sayısal kodlar şeklinde gösteren test ve ölçüm sistemini,
+
+TORK ANAHTARI (TORKMETRE): Cıvata ve somun gibi bağlantı elemanlarını belli bir
+tork değerinde sıkmak için kullanılan aleti,
+
+VAKUMMETRE: Emme manifoldundan geçen havanın veya hava-yakıt karışımının
+yarattığı göreli basıncı ölçmeye yarayan aleti,
+
+VİRAJ (DENGE) ÇUBUĞU: Makine ile viraj dönerken aracın yana yatması sebebiyle
+ortaya çıkan merkez kaç kuvveti ile aracın savrulmasını önlemek için kullanılan araç ön düzen
+parçasını,
+
+YOL TESTİ: Makinedeki arızaları tespit etmek veya uygulanmış olan bakım onarım
+işlemlerinin sonuçlarını test etmek amacıyla, özel test parkuru veya güzergâhı belirlenmiş
+yol üzerinde, gerekli hız limiti ve devir aralıklarında, araca sürüş özellikleri uygulamayı
+
+ifade eder.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2013                                                    Sayfa 3
+
+İş Makinesi Bakım ve Onarımcısı (Seviye 4)              13UMS0368-4 / 09.10.2013 / 00
+Ulusal Meslek Standardı                                Referans Kodu / Onay Tarihi / Rev. No
+
+1. GİRİŞ
+
+İş Makinesi Bakım ve Onarımcısı (Seviye 4) ulusal meslek standardı 5544 sayılı Mesleki
+Yeterlilik Kurumu (MYK) Kanunu ile anılan Kanun uyarınca çıkartılan 5/10/2007 tarihli ve
+26664 sayılı Resmi Gazete’de yayımlanan Ulusal Meslek Standartlarının Hazırlanması
+Hakkında Yönetmelik ve 27/11/2007 tarihli ve 26713 sayılı Resmi Gazete’de yayımlanan
+Mesleki Yeterlilik Kurumu Sektör Komitelerinin Kuruluş, Görev, Çalışma Usul ve Esasları
+Hakkında Yönetmelik hükümlerine göre MYK’nın görevlendirdiği Türkiye İnşaat
+Sanayicileri İşveren Sendikası (İNTES) tarafından hazırlanmıştır.
+
+İş Makinesi Bakım ve Onarımcısı (Seviye 4) ulusal meslek standardı, sektördeki ilgili kurum
+ve kuruluşların görüşleri alınarak değerlendirilmiş, MYK İnşaat Sektör Komitesi tarafından
+incelendikten sonra MYK Yönetim Kurulunca onaylanmıştır.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2013                                                   Sayfa 4
+
+İş Makinesi Bakım ve Onarımcısı (Seviye 4)                 13UMS0368-4 / 09.10.2013 / 00
+Ulusal Meslek Standardı                                   Referans Kodu / Onay Tarihi / Rev. No
+
+2. MESLEK TANITIMI
+
+2.1. Meslek Tanımı
+
+İş Makinesi Bakım ve Onarımcısı (Seviye 4); iş sağlığı ve güvenliği ile çevresel önlemleri
+alarak, kalite sistemleri çerçevesinde, mesleği ile ilgili iş organizasyonu yapan, ekskavatör,
+greyder, kazıcı-yükleyici, dozer, vinç, delme makinesi, kırma makinesi, asfalt serme-kazıma
+makinesi vb. inşaat işlerinde kullanılan iş makinelerinin yakıt, elektrik, motor, soğutma,
+hidrolik, mekanik vb. sistemleri üzerindeki tüm periyodik bakımını, arıza tespiti ve onarımını
+yapan veya yapılmasını sağlayan ve mesleki gelişime ilişkin faaliyetleri yürüten nitelikli
+kişidir.
+
+2.2. Mesleğin Uluslararası Sınıflandırma Sistemlerindeki Yeri
+
+ISCO 08: 7231 (Motorlu taşıt bakım ve onarım işlerinde çalışanlar)
+
+2.3. Sağlık, Güvenlik ve Çevre ile İlgili Düzenlemeler
+
+4857 sayılı İş Kanunu
+5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu
+6331 sayılı İş Sağlığı ve Güvenliği Kanunu
+Atık Yağların Kontrolü Yönetmeliği
+Atık Yönetimi Genel Esaslarına İlişkin Yönetmelik
+Çalışanların Gürültü ile ilgili Risklerden Korunmalarına Dair Yönetmelik
+Çalışanların Patlayıcı Ortamların Tehlikelerinden Korunması Hakkında Yönetmelik
+Çalışanların Titreşimle İlgili Risklerden Korunmalarına Dair Yönetmelik
+Ekranlı Araçlarla Çalışmalarda Sağlık ve Güvenlik Önlemleri Hakkında Yönetmelik
+Elle Taşıma İşleri Yönetmeliği
+Hazırlama, Tamamlama ve Temizleme İşleri Yönetmeliği
+İş Ekipmanlarının Kullanımında Sağlık ve Güvenlik Şartları Yönetmeliği
+İş Sağlığı ve Güvenliği Risk Değerlendirmesi Yönetmeliği
+İşyeri Bina ve Eklentilerinde Alınacak Sağlık ve Güvenlik Önlemlerine İlişkin Yönetmelik
+Karayolları Trafik Yönetmeliği
+Katı Atıkların Kontrolü Yönetmeliği
+Kimyasal Maddelerle Çalışmalarda Sağlık ve Güvenlik Önlemleri Hakkında Yönetmelik
+Kişisel Koruyucu Donanımların İşyerlerinde Kullanılması Hakkında Yönetmelik
+Sağlık ve Güvenlik İşaretleri Yönetmeliği
+Sanayi Kaynaklı Hava Kirliliğinin Kontrolü Yönetmeliği
+Tehlikeli Atıkların Kontrolü Yönetmeliği
+Yapı İşlerinde İş Sağlığı ve Güvenliği Yönetmeliği
+
+Ayrıca, iş sağlığı ve güvenliği ve çevre ile ilgili yürürlükte olan diğer mevzuat, kanun, tüzük
+ve yönetmeliklere uyulması ve konu ile ilgili risk analizi yapılması esastır.
+
+2.4. Meslek ile İlgili Diğer Mevzuat
+
+Mesleğe ilişkin diğer mevzuat bulunmamaktadır.
+
+© Mesleki Yeterlilik Kurumu, 2013                                                      Sayfa 5
+
+İş Makinesi Bakım ve Onarımcısı (Seviye 4)               13UMS0368-4 / 09.10.2013 / 00
+Ulusal Meslek Standardı                                 Referans Kodu / Onay Tarihi / Rev. No
+
+2.5. Çalışma Ortamı ve Koşulları
+
+İş Makinesi Bakım ve Onarımcısı (Seviye 4) çalışmalarını her türlü kapalı ve açık alanlarda
+gerçekleştirir. Çalışma ortamının olumsuz koşulları arasında kirli, tozlu, gürültülü ve yağlı
+ortam, egzoz dumanına, hidrolik basınca ve hava basıncına maruz kalma sayılabilir. Mesleğin
+icrası esnasında iş sağlığı ve güvenliği önlemlerini gerektiren kaza ve yaralanma riskleri
+bulunmaktadır. Risklerin tamamen ortadan kaldırılamadığı durumlarda ise işveren tarafından
+sağlanan uygun kişisel koruyucu donanımı kullanarak çalışır.
+
+2.6. Mesleğe İlişkin Diğer Gereklilikler
+
+İş Makinesi Bakım ve Onarımcısı (Seviye 4)’nın, İSG Kanunu’nun 15. Maddesi gereğince
+sağlık gözetimine tabi tutulması gerekmektedir.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2013                                                    Sayfa 6
+
+İş Makinesi Bakım ve Onarımcısı (Seviye 4)                                                                                    13UMS0368-4 / 09.10.2013 / 00
+Ulusal Meslek Standardı
+                                                                                                                              Referans Kodu / Onay Tarihi / Rev. No
+3. MESLEK PROFİLİ
+
+3.1. Görevler, İşlemler ve Başarım Ölçütleri
+
+Görevler                         İşlemler                                   Başarım Ölçütleri
+
+Ko
+      Adı                        Kod        Adı                             Kod      Açıklama
+d
+                                                                                     İş sağlığı ve güvenliği konusunda işyerinin düzenlediği eğitimlere veya işyeri
+                                                                            A.1.1
+                                                                                     dışındaki kurumların eğitimlerine katılarak ilgili normları öğrenir.
+
+                                                                            A.1.2    Yapılan iş için öngörülmüş iş elbiseleri ve kişisel koruyucu donanımı kullanır.
+                                            İş sağlığı ve güvenliği
+                                 A.1        konusundaki yasal ve işyerine   A.1.3    İSG koruma ve müdahale araçlarını uygun ve çalışır şekilde bulundurur.
+                                            ait kuralları uygulamak                  Yapılan çalışmaya ait uyarı işaret ve levhalarını talimatlar doğrultusunda
+                                                                            A.1.4    yerleştirerek ve çalışma sırasında koruyarak iş alanının ve diğer personelin
+                                                                                     güvenliğini sağlar.
+                                                                            A.1.5    Yanıcı ve parlayıcı malzemelerin güvenli bir şekilde tutulmasını sağlar.
+
+      İş sağlığı ve güvenliği,                                                       Tehlikelerin belirlenmesi, risklerin değerlendirilmesi çalışmalarına katkıda
+                                                                            A.2.1
+A     yangın ve acil durum                                                           bulunur.
+                                 A.2        Risk etmenlerini azaltmak
+      kurallarını uygulamak
+                                                                            A.2.2    Risk faktörlerinin azaltılmasına yönelik çalışmalar yapar.
+
+                                                                            A.3.1    Tehlike durumlarını saptayıp hızlı bir şekilde yok etmek üzere önlem alır.
+                                            Tehlike durumunda acil
+                                                                                     Anında giderilemeyecek türden tehlike durumlarını amirlerine ve yetkililere
+                                 A.3        durum prosedürlerini            A.3.2
+                                                                                     veya gereken durumlarda işletme dışında ilgili kurumlara bildirir.
+                                            uygulamak
+                                                                            A.3.3    Uygulanan işleme özel acil durum prosedürlerini uygular.
+
+                                                                            A.4.1    Acil durumlarda çıkış veya kaçış prosedürlerini uygular.
+                                            Acil çıkış prosedürlerini
+                                 A.4
+                                            uygulamak                                Acil çıkış veya kaçış ile ilgili deneyimleri ilgililerle ve iş arkadaşlarıyla paylaşmak
+                                                                            A.4.2
+                                                                                     üzere yapılan periyodik çalışmalarda ve tatbikatlarda gerekli uygulamaları yapar.
+
+
+
+© Mesleki Yeterlilik Kurumu, 2013                                                                                                                      Sayfa 7
+
+İş Makinesi Bakım ve Onarımcısı (Seviye 4)                                                                                     13UMS0368-4 / 09.10.2013 / 00
+Ulusal Meslek Standardı
+                                                                                                                               Referans Kodu / Onay Tarihi / Rev. No
+Görevler                        İşlemler                                    Başarım Ölçütleri
+
+Ko
+      Adı                       Kod        Adı                              Kod      Açıklama
+d
+
+                                                                            B.1.1    Gerçekleştirilen işlemler ile ilgili çevresel etkileri doğru bir şekilde saptar.
+
+
+                                           Çevre koruma standart ve                  Çevre koruma gereklerine ve uygulamalarına yönelik periyodik eğitimlere
+                                B.1                                         B.1.2
+                                           yöntemlerini uygulamak                    katılarak, çevre korumaya dönük tutum ve davranışları edinir.
+
+                                                                                     İş süreçlerinin uygulanması sırasında çevre etkilerini gözler ve zararlı sonuçların
+                                                                            B.1.3
+                                                                                     önlenmesini sağlar.
+
+                                                                                     Dönüştürülebilen malzemelerin geri kazanımı için gerekli ayırma ve sınıflamayı
+                                                                            B.2.1
+                                                                                     yapar.
+
+      Çevre koruma mevzuatına                                                        Tehlikeli ve zararlı atıkları verilen talimatlar doğrultusunda diğer malzemelerden
+B                                                                           B.2.2
+      uygun çalışmak                       Çevresel risklerin                        ayrıştırır ve gerekli önlemleri alarak geçici depolamasını yapar.
+                                B.2        azaltılmasına katkıda
+                                           bulunmak                                  İşlem sırasında ve hazırlık aşamalarında kişisel koruyucu donanım ve
+                                                                            B.2.3
+                                                                                     malzemeleri kullanır veya diğer çalışanlara kullandırır.
+
+                                                                                     Dökülme ve sızıntılara karşı kullanılacak uygun donanım, malzeme ve ekipmanı
+                                                                            B.2.4
+                                                                                     hazır bulundurur.
+
+
+                                                                            B.3.1    İşletme kaynaklarını tasarruflu ve verimli bir şekilde kullanır.
+                                           İşletme kaynaklarının
+                                B.3        tüketiminde tasarruflu hareket
+                                           etmek                                     İşletme kaynaklarının daha az ve verimli kullanımı için gerekli tespit ve
+                                                                            B.3.2
+                                                                                     planlama çalışmaları yapar.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2013                                                                                                                       Sayfa 8
+
+İş Makinesi Bakım ve Onarımcısı (Seviye 4)                                                                                    13UMS0368-4 / 09.10.2013 / 00
+Ulusal Meslek Standardı
+                                                                                                                               Referans Kodu / Onay Tarihi / Rev. No
+Görevler                        İşlemler                                     Başarım Ölçütleri
+
+Ko
+      Adı                       Kod        Adı                               Kod      Açıklama
+d
+                                                                                      İşlem formlarında yer alan talimatlara ve planlara göre kalite gerekliliklerini
+                                                                             C.1.1
+                                                                                      uygular.
+                                           İşe ait kalite gerekliliklerini            Uygulamada izin verilen tolerans ve sapmalara göre kalite gerekliliklerini
+                                C.1                                          C.1.2
+                                           uygulamak                                  uygular.
+
+                                                                             C.1.3    Kullanılan aletlerin kalite gerekliliklerine uygun çalışır.
+
+                                                                             C.2.1    Yapılacak işlemin türüne göre kalite sağlama tekniklerini uygular.
+
+                                           Kalite sağlamadaki teknik                  İşlemler sırasında kalite sağlama ile ilgili teknik prosedürleri uygulayarak, özel
+                                C.2                                          C.2.2
+                                           prosedürleri uygulamak                     kalite şartlarının karşılanmasını sağlar.
+
+                                                                             C.2.3    Çalışmayla ilgili kalite ve fire/hata formlarını doldurur.
+      Kalite yönetim sistemi
+C     dokümanlarına uygun                                                    C.3.1    Operasyon bazında çalışmaların kalitesini denetler.
+      çalışmak
+                                           Yapılan çalışmaların kalitesini            İşlemlerin uygunluğunu denetleme çalışmalarında kendisine verilen görevleri
+                                C.3                                          C.3.2
+                                           denetim altında tutmak                     yapar.
+                                                                                      İşlemleri tamamlanan parça veya aracın öngörülen özelliklere uygunluğunu
+                                                                             C.3.3
+                                                                                      denetler.
+
+                                                                             C.4.1    Çalışma sırasında saptanan hata ve arızaları yetkili kişilere bildirir.
+
+                                                                                      Hata ve arızaları oluşturan nedenlerin belirlenmesine ve ortadan kaldırılmasına
+                                           Süreçlerde saptanan hata ve       C.4.2
+                                                                                      katkıda bulunur.
+                                C.4        arızaları engelleme
+                                           çalışmalarına katılmak            C.4.3    Hata ve arıza gidermeyle ilgili prosedür ve yöntemleri uygular.
+
+                                                                             C.4.4    Yetkisinde olmayan veya gideremediği hata ve arızaları amirlerine bildirir.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2013                                                                                                                      Sayfa 9
+
+İş Makinesi Bakım ve Onarımcısı (Seviye 4)                                                                                     13UMS0368-4 / 09.10.2013 / 00
+Ulusal Meslek Standardı
+                                                                                                                                Referans Kodu / Onay Tarihi / Rev. No
+
+Görevler                          İşlemler                                    Başarım Ölçütleri
+
+Ko
+      Adı                         Kod        Adı                              Kod      Açıklama
+d
+                                                                                       Çalışmaların kesintisiz ve uygun şekilde sürdürülmesi için, iş alanını inceleyerek
+                                                                              D.1.1
+                                                                                       çalışma noktalarının kapsamını belirler.
+
+                                                                              D.1.2    İş alanının olumsuz özelliklerinin iyileştirilmesine katkıda bulunur.
+                                             Çalışma alanının özelliklerini
+                                  D.1
+                                             belirlemek
+                                                                              D.1.3    Çalışmanın türü ve kullanılan iş yöntemine göre düzeni sağlar.
+
+                                                                                       Uygun olmayan parça veya malzeme alanını kontrol altında tutar ve düzenini
+                                                                              D.1.4
+                                                                                       sağlar.
+
+                                                                              D.2.1    Kullanılacak malzemeleri verilen talimatlara göre seçer ve hazırlar.
+
+
+                                             Gerekli araç, donanım ve         D.2.2    Belirlenen işleme göre, kontrol ve muayene araçlarını ve cihazlarını kullanır.
+                                  D.2        malzemeyi çalışmaya
+D     Çalışılan yeri düzenlemek              hazırlamak                       D.2.3    Çalışma için gerekli aparat, donanım ve araçları çalışmaya hazır hale getirir.
+
+                                                                                       Çalışma süresince kullanılacak malzeme, araç ve gereçlerin İSG kapsamında
+                                                                              D.2.4
+                                                                                       uygunluğunu denetler.
+
+                                                                              D.3.1    Çalışma alanını düzgün ve temiz tutar.
+
+                                                                              D.3.2    Temizlik yaparken iş güvenliği şartlarını gözetir.
+
+                                             İş bitiminde donanım ve iş       D.3.3    Kullanılan makine ve ekipmanı iş bitiminde temizler ve kaldırır.
+                                  D.3
+                                             alanı temizliğini yapmak
+                                                                                       İş güvenliğine zarar verebilecek maddelerin kullanımı sırasında gereken özeni
+                                                                              D.3.4
+                                                                                       gösterir ve belirlenmiş yerlerde uygun bir şekilde depolar.
+
+                                                                              D.3.5    Yapılan çalışma hakkında amirlerini ve ilgili operatörleri bilgilendirir.
+
+
+
+© Mesleki Yeterlilik Kurumu, 2013                                                                                                                      Sayfa 10
+
+İş Makinesi Bakım ve Onarımcısı (Seviye 4)                                                                                 13UMS0368-4 / 09.10.2013 / 00
+Ulusal Meslek Standardı
+                                                                                                                           Referans Kodu / Onay Tarihi / Rev. No
+Görevler                         İşlemler                                  Başarım Ölçütleri
+
+Ko
+      Adı                        Kod        Adı                            Kod      Açıklama
+d
+                                                                                    Çalışma donanımının durumunu ve güvenlik düzeneklerinin işlerliğini talimatlara
+                                                                           E.1.1
+                                                                                    uygun şekilde periyodik olarak denetler.
+
+                                                                                    Çalışma sırasında uygun olmayan bir durum olduğunda veya olacağı sezildiğin-
+                                            Çalışma donanımlarının         E.1.2
+                                                                                    de çalışmayı durdurur.
+                                 E.1        çalışabilirlik durumlarını
+                                            denetlemek                              Arızalı donanımın ve araçların değişimi veya onarımı için ilgili kişilere haber
+                                                                           E.1.3
+                                                                                    verir.
+
+                                                                           E.1.4    Araç, gereç ve donanımın yetkisindeki sorun ve arızalarını giderir.
+
+                                                                                    Donanımın düzgün ve sürekli çalışmasını sağlamak üzere gerekli bakım
+                                                                           E.2.1
+                                                                                    aşamalarını uygular.
+      Çalışma alet ve                       Çalışma donanımlarının bakım
+      donanımlarının koruyucu    E.2                                       E.2.2    Otonom bakım ve temizlik işlemlerini uygular.
+E                                           aşamalarını uygulamak
+      ve talimatlı bakımlarını
+      sağlamak                                                                      Bakım ve temizlik faaliyetlerinde kullanılacak malzemeleri temin eder ve uygun
+                                                                           E.2.3
+                                                                                    şekilde muhafaza eder.
+
+                                                                                    Kullanılan alet ve donanımlardaki yıpranmaları ve bozulmaları zamanında tespit
+                                                                           E.3.1
+                                                                                    eder.
+
+                                                                                    Çalışma işlemlerinin sürekliliğinin sağlanması için araç ve donanımdaki
+                                                                           E.3.2    bozulma, yıpranma türünden olumsuzluklar ile ilgili kayıtları oluşturur ve
+                                            Çalışma donanımlarının
+                                                                                    ilgililere aktarır.
+                                 E.3        bozulma ve yıpranmaları ile
+                                            ilgili bilgileri aktarmak               Donanımın genel durumu ile ilgili bilgilendirmeyi, prosedürlere uygun olarak
+                                                                           E.3.3
+                                                                                    yapar.
+
+                                                                                    Parçaların çalışma ömürlerini takip eder, zamanı geldiğinde değiştirilmesi için
+                                                                           E.3.4
+                                                                                    amirlerine bildirir.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2013                                                                                                                 Sayfa 11
+
+İş Makinesi Bakım ve Onarımcısı (Seviye 4)                                                                           13UMS0368-4 / 09.10.2013 / 00
+Ulusal Meslek Standardı
+                                                                                                                      Referans Kodu / Onay Tarihi / Rev. No
+Görevler                        İşlemler                             Başarım Ölçütleri
+Ko
+      Adı                       Kod        Adı                       Kod      Açıklama
+d
+                                                                              Makine operatörlerinin sorun ve şikayetlerini dinleyerek ilgili formları doldurur
+                                                                     F.1.1
+                                                                              veya ilgili personelce doldurulmuş formları inceleyerek aracı kontrol eder.
+
+                                                                              Yapılan kontrol sonrasında, mevcut sorun ve şikayetleri değerlendirir, gerekti-
+                                                                     F.1.2
+                                                                              ğinde müşteriye ve amirlerine önerilerde bulunur.
+
+                                                                     F.1.3    Yapılan kontrol sonrasında, formların üzerinde gerekli revizyonları yapar.
+
+                                           Hazırlık işlemlerini      F.1.4    Ortalama işlem süresini göz önüne alarak makinenin teslim tarihini belirler.
+                                F.1
+                                           gerçekleştirmek
+                                                                              Yapılacak işlemlere göre yaklaşık maliyet çıkarır ve müşteriyi maliyet
+                                                                     F.1.5
+                                                                              konusunda bilgilendirir.
+
+                                                                     F.1.6    Onarım için gerekli olan yedek parçaları tespit ve talep eder.
+      İş organizasyonu yapmak
+F
+      (devamı var)
+                                                                     F.1.7    Onarım için dış servislere verilen parçaların takibini yapar.
+
+                                                                     F.1.8    Gerekli gördüğü durumlarda amirlerine ve müşterisine yeni önerilerde bulunur.
+
+                                                                     F.2.1    Bakım, onarım yapılacak olan makinenin çalışma saati veya km’sini tespit eder.
+
+                                                                              Araç üzerinde fiziki bir hasar olup olmadığını gözle kontrol eder ve gördüğü
+                                                                     F.2.2
+                                           Bakım, onarım yapılacak            hasarları ilgili bir forma kaydeder.
+                                F.2        makinenin özelliklerini
+                                           belirlemek                         Bakım, onarım yapılacak olan aracın donanım yapısı ve motoruna ilişkin teknik
+                                                                     F.2.3
+                                                                              şemaları inceler.
+
+                                                                              Hasarlı makinenin uygulanacak olan onarım sırasını belirler, periyodik bakımda
+                                                                     F.2.4
+                                                                              talimatları izler.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2013                                                                                                              Sayfa 12
+
+İş Makinesi Bakım ve Onarımcısı (Seviye 4)                                                                                 13UMS0368-4 / 09.10.2013 / 00
+Ulusal Meslek Standardı
+                                                                                                                            Referans Kodu / Onay Tarihi / Rev. No
+Görevler                        İşlemler                                Başarım Ölçütleri
+Ko
+      Adı                       Kod        Adı                          Kod      Açıklama
+d
+                                                                                 Yapılacak olan bakım onarım işleminin özelliğine göre gerekli olan aletleri
+                                                                        F.3.1
+                                                                                 hazırlar.
+                                           Kullanılacak alet, araç ve
+                                F.3                                     F.3.2    Kullanılacak olan aletlerin çalışma durumunu kontrol eder.
+                                           gereçleri hazırlamak
+
+                                                                        F.3.3    Aletlerde çalışma öncesi yapılması gereken hazırlık ve ayarları gerçekleştirir.
+
+                                                                                 Yetkili olmayan kişileri, yabancı/tehlikeli unsurları uzak tutmak gibi çalışma
+F     İş organizasyonu yapmak                                           F.4.1
+                                                                                 ortamının güvenliğini sağlayacak önlemleri alır.
+
+                                                                        F.4.2    Çalışma alanına iş güvenliği ile ilgili levhaları yerleştirir.
+                                           Bakım, onarım öncesi
+                                F.4
+                                           güvenlik önlemlerini almak
+                                                                        F.4.3    Kullanılacak aletleri ve kimyasalları kendi denetimi altında tutar.
+
+                                                                                 Bakım, onarım yapılacak olan makinenin ilgili kısımlarına gerekli olan koruyucu
+                                                                        F.4.4
+                                                                                 örtüleri serer.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2013                                                                                                                 Sayfa 13
+
+İş Makinesi Bakım ve Onarımcısı (Seviye 4)                                                                                   13UMS0368-4 / 09.10.2013 / 00
+Ulusal Meslek Standardı
+                                                                                                                              Referans Kodu / Onay Tarihi / Rev. No
+Görevler                        İşlemler                                    Başarım Ölçütleri
+
+Ko
+      Adı                       Kod        Adı                              Kod      Açıklama
+d
+                                                                                     Bakım yapılacak makinenin kilometresine / çalışma saatine, yaşına ve mevsime
+                                                                            G.1.1
+                                                                                     uygun bakım programını belirler.
+                                                                                     Operatör şikayet ve talepleri doğrultusunda değiştirilecek, bakım onarım yapılacak
+                                                                            G.1.2
+                                                                                     parçaları belirler.
+                                           Periyodik bakım ön hazırlığını   G.1.3    Bakım işleminde rutin olarak değiştirilen parçaları temin eder.
+                                G.1
+                                           yapmak
+                                                                                     Tanılama (diagnostik) test cihazlarını kullanarak tüm sistemleri kontrol eder ve
+                                                                            G.1.4
+                                                                                     test cihazlarının bildirdiği arızalar varsa periyodik işlem sırasında giderir.
+                                                                                     Araç lastiklerinin diş derinliklerinin ve hava basınçlarının veya palet gerginlik
+                                                                            G.1.5    ayarına ve palet tırnak yüksekliğinin üretici tarafından öngörülen standart
+                                                                                     değerlere göre uygunluğunu kontrol eder.
+                                                                                     Üretici tarafından öngörülen kullanım ömrünü tamamlamış yağ, hava, yakıt ve su
+      Periyodik bakım yapmak                                                G.2.1
+G                                                                                    (korozyon) filtresini araçtan söker ve değiştirir.
+      (devamı var)
+                                                                                     Normal çalışma sıcaklığında, yağ seviye çubuğu ile yağ seviyesinin ve kıvam de-
+                                                                            G.2.2
+                                                                                     recesinin kontrolünü yaparak öngörülen standart değerlere uygunluğunu denetler.
+                                                                                     Gerekiyorsa yağ karter tapasını sökerek veya vakum cihazı ile yağ çubuğu boru-
+                                                                            G.2.3    sundan motor yağını ilgili yönetmeliğe uygun şekilde boşaltır ve motora uygun
+                                           Motor üzerinde periyodik                  özellik ve miktarda yağı doldurur.
+                                G.2
+                                           bakım yapmak
+                                                                            G.2.4    Isıtma bujilerinin kontrolünü yapar.
+
+                                                                                     Üreticiler tarafından belirlenmiş periyodik bakım kontrol listelerindeki referans
+                                                                            G.2.5
+                                                                                     değerlere göre zamanlama (triger) kayışını ve diğer kayışları kontrol eder.
+
+                                                                            G.2.6    Egzoz boru ve susturucularının fiziki durumunu kontrol eder.
+
+                                                                            G.2.7    Motor karter havalandırmasını kontrol eder ve gerekirse temizler.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2013                                                                                                                      Sayfa 14
+
+İş Makinesi Bakım ve Onarımcısı (Seviye 4)                                                                                 13UMS0368-4 / 09.10.2013 / 00
+Ulusal Meslek Standardı
+                                                                                                                            Referans Kodu / Onay Tarihi / Rev. No
+Görevler                        İşlemler                                Başarım Ölçütleri
+
+Ko
+      Adı                       Kod        Adı                          Kod      Açıklama
+d
+                                                                                 Yakıt filtre bağlantılarını söker ve öngörülen kullanım ömrünü tamamlamış
+                                                                        G.3.1
+                                                                                 filtreyi değiştirir.
+                                                                        G.3.2    Yakıt su ayırıcı filtresini kontrol eder, gerekirse değiştirir.
+                                                                                 Yakıt deposunda sızıntı ve korozyon kontrolü yapar, tespit ettiği arızaları ilgilisine
+                                                                        G.3.3
+                                                                                 bildirir.
+                                                                                 Yakıt sevk borularında aşınma ve sızdırma olup olmadığını kontrol eder, tespit
+                                                                        G.3.4
+                                                                                 ettiği arızaları ilgilisine bildirir.
+                                           Yakıt sistemi üzerinde                LPG/CNG’li makinelerde basınç regülatörünü üreticiler tarafından belirlenmiş
+                                G.3
+                                           periyodik bakım yapmak       G.3.5    periyodik bakım kontrol listelerindeki referans değerlere göre kontrol eder ve
+                                                                                 kaçak testi yapar.
+                                                                                 LPG/CNG’li makinelerde sıvı ve gaz fazı filtrelerini temizler, öngörülen kullanım
+                                                                        G.3.6
+                                                                                 ömrünü tamamlamış filtreyi değiştirir.
+      Periyodik bakım yapmak
+G                                                                                LPG/CNG’li makinelerin depo bağlantı cıvataları ile LPG/CNG borularını kontrol
+      (devamı var)                                                      G.3.7
+                                                                                 eder, tespit ettiği arızaları ilgilisine bildirir.
+                                                                                 Egzoz gazının renk ve kokusunu kontrol ederek şüpheli durumda test cihazı ile
+                                                                        G.3.8
+                                                                                 kontrol edilmesini sağlar.
+                                                                                 Üreticiler tarafından belirlenmiş periyodik bakım kontrol listelerindeki referans
+                                                                        G.4.1    değerlere göre vites kutusunun yağ seviyesini ve kaçaklarını kontrol eder, tespit
+                                                                                 ettiği arızaları ilgilisine bildirir.
+
+                                           Aktarma organları üzerinde   G.4.2    Vites kumanda kollarının fiziki kontrolünü yapar.
+                                G.4        periyodik bakım yapmak                Üreticiler tarafından belirlenmiş periyodik bakım kontrol listelerindeki referans
+                                           (devamı var)                 G.4.3    değerlere göre diferansiyel yağ seviyesini ve kaçakları kontrol eder, tespit ettiği
+                                                                                 arızaları ilgilisine bildirir.
+                                                                                 Otomatik vites sisteminde yer alan mekanik aksamın fiziki durumunu kontrol
+                                                                        G.4.4
+                                                                                 eder, tespit ettiği arızaları ilgilisine bildirir.
+
+
+
+© Mesleki Yeterlilik Kurumu, 2013                                                                                                                  Sayfa 15
+
+İş Makinesi Bakım ve Onarımcısı (Seviye 4)                                                                                 13UMS0368-4 / 09.10.2013 / 00
+Ulusal Meslek Standardı
+                                                                                                                           Referans Kodu / Onay Tarihi / Rev. No
+Görevler                        İşlemler                                Başarım Ölçütleri
+
+Ko
+      Adı                       Kod        Adı                          Kod      Açıklama
+d
+                                                                                 Diferansiyel ve dönüş kompartıman, şanzıman yağlarını kontrol eder, tespit ettiği
+                                                                        G.4.5
+                                                                                 arızaları ilgilisine bildirir.
+
+                                                                        G.4.6    Tandem ve cer yağlarını kontrol eder, tespit ettiği arızaları ilgilisine bildirir.
+
+                                           Aktarma organları üzerinde            Üreticiler tarafından belirlenmiş periyodik bakım kontrol listelerindeki yönerge-
+                                G.4                                     G.4.7
+                                           periyodik bakım yapmak                lere göre aks üzerindeki hareketli parçaları uygun yağ ile yağlar.
+                                                                                 Şaftı oluşturan boru ve dişlilerin fiziki durumunu kontrol eder ve şaft bileşenlerini
+                                                                        G.4.8
+                                                                                 uygun yağ ile yağlar
+                                                                                 Aks boşluklarını, aksların ve şaftın fiziki hasarlı olup olmadığını kontrol eder,
+                                                                        G.4.9
+                                                                                 tespit ettiği arızaları ilgilisine bildirir.
+                                                                                 Üreticiler tarafından belirlenmiş periyodik bakım kontrol listelerindeki referans
+                                                                        G.5.1    değerlere göre fren hidrolik yağ seviyesini kontrol eder ve eksilme varsa uygun
+      Periyodik bakım yapmak                                                     hidrolik yağ ile tamamlar.
+G
+      (devamı var)                                                      G.5.2    Fren pedal boşluğu artmışsa onarım için ilgilisine bildirir.
+                                           Fren sistemi üzerinde
+                                G.5
+                                           periyodik bakım yapmak       G.5.3    Fren sisteminde azot tüpü var ise basınç testini yapar.
+                                                                                 Hidrolik ve hava hortum /boru ve bağlantılarının fiziki durumlarını, sızdırma ve
+                                                                        G.5.4
+                                                                                 kaçakları kontrol eder.
+                                                                        G.5.5    Hava tüplerinin suyunu alır.
+                                                                                 Motor soğutma sıvısı (su + antifriz) ve donma derecesinin üreticiler tarafından
+                                                                        G.6.1    belirlenmiş referans değerlere göre uygunluğunu (yoğunluğunu) kontrol eder ve
+                                           Motor soğutma sistemi                 eksilme varsa tamamlar; sistemin havasını boşaltır, korozyon filtresini değiştirir.
+                                           üzerinde periyodik bakım
+                                G.6                                     G.6.2    Radyatör peteklerini temizler ve gerekiyorsa soğutma sıvısını değiştirir.
+                                           yapmak
+                                           (devamı var)
+                                                                                 Su pompasını ve bağlantılı tüm boruları, hortumları, bağlantı parçalarını ve
+                                                                        G.6.3
+                                                                                 kelepçeleri kontrol eder, tespit ettiği arızaları yetkilisine bildirir.
+
+
+
+© Mesleki Yeterlilik Kurumu, 2013                                                                                                                   Sayfa 16
+
+İş Makinesi Bakım ve Onarımcısı (Seviye 4)                                                                                13UMS0368-4 / 09.10.2013 / 00
+Ulusal Meslek Standardı
+                                                                                                                           Referans Kodu / Onay Tarihi / Rev. No
+Görevler                        İşlemler                                 Başarım Ölçütleri
+
+Ko
+      Adı                       Kod        Adı                           Kod      Açıklama
+d
+                                           Motor soğutma sistemi                  Üreticiler tarafından belirlenmiş periyodik bakım kontrol listelerindeki referans
+                                G.6        üzerinde periyodik bakım      G.6.4    değerlere göre radyatör fanı ve bağlantı kayışını kontrol eder, tespit ettiği
+                                           yapmak                                 arızaları yetkilisine bildirir.
+
+                                                                                  Lastikli iş makinelerinde direksiyon hidrolik yağı seviyesini kontrol eder, eksikse
+                                                                         G.7.1
+                                                                                  tamamlar.
+                                                                                  Lastikli iş makinelerinde direksiyon sistemindeki rot ve rotillerdeki boşlukları
+                                                                         G.7.2
+                                                                                  kontrol eder, tespit ettiği arızaları yetkilisine bildirir.
+                                                                                  Paletli iş makinelerinde dönüş levyelerinin eklem bağlantı boşluklarını kontrol
+                                                                         G.7.3
+                                                                                  eder, tespit ettiği arızaları yetkilisine bildirir.
+                                                                                  Dönüş kavrama silindirlerinin yağ sızıntılarının kontrolünü yapar, tespit ettiği
+                                                                         G.7.4
+                                                                                  arızaları yetkilisine bildirir.
+      Periyodik bakım yapmak
+G
+      (devamı var)                                                                Paletli iş makinelerinde dönüş kavrama, balata ve kampanaları kontrol eder, tespit
+                                                                         G.7.5
+                                           Dönüş /kule dönüş sistemine            ettiği arızaları yetkilisine bildirir.
+                                G.7
+                                           periyodik bakım yapmak
+                                                                                  Kumanda (joistik) kollarının hidrolik yağ sızıntılarının kontrolünü yapar, tespit
+                                                                         G.7.6
+                                                                                  ettiği arızaları yetkilisine bildirir.
+                                                                                  Kule dönüş mekanik kilit piminin kontrolünü yapar, tespit ettiği arızaları
+                                                                         G.7.7
+                                                                                  yetkilisine bildirir.
+                                                                                  Ekskavatörde kule dişli gres yağını kontrol eder, eksikse tamamlar, gerekli ise
+                                                                         G.7.8
+                                                                                  kule dönüş şanzıman yağını değiştirir.
+
+                                                                         G.7.9    Sistemi tekrar çalıştırır ve sistem yağ seviyesini son kez kontrol eder.
+
+                                                                                  Yağlama şemasına göre tüm gresörlükleri kontrol eder, tespit ettiği arızaları
+                                                                         G.7.10
+                                                                                  yetkilisine bildirir.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2013                                                                                                                  Sayfa 17
+
+İş Makinesi Bakım ve Onarımcısı (Seviye 4)                                                                                   13UMS0368-4 / 09.10.2013 / 00
+Ulusal Meslek Standardı
+                                                                                                                              Referans Kodu / Onay Tarihi / Rev. No
+Görevler                        İşlemler                                  Başarım Ölçütleri
+
+Ko
+      Adı                       Kod        Adı                            Kod      Açıklama
+d
+                                                                                   Sistemde mevcut ise, süspansiyon sisteminin şasi bağlantılarındaki fiziki hasar ve
+                                                                          G.8.1
+                                                                                   aşınmaları kontrol eder, tespit ettiği arızaları yetkilisine bildirir.
+                                                                                   Amortisörlerin fiziki durumunu ve yağ sızıntısını kontrol eder, tespit ettiği
+                                                                          G.8.2
+                                                                                   arızaları yetkilisine bildirir.
+                                                                                   Pnömatik (hava) süspansiyon sistemlerinin hava yastık ve kompresörünün fiziki
+                                           Süspansiyon /denge             G.8.3
+                                                                                   kontrolünü yapar, tespit ettiği arızaları yetkilisine bildirir.
+                                G.8        sistemlerine periyodik bakım
+                                           yapmak                                  Viraj (denge) çubuğunun fiziki durumunu kontrol eder, tespit ettiği arızaları
+                                                                          G.8.4
+                                                                                   yetkilisine bildirir.
+                                                                                   Makinenin denge (su terazisi) destek ayaklarının kilit çek valflerinin kontrolünü
+                                                                          G.8.5
+                                                                                   yapar, tespit ettiği arızaları yetkilisine bildirir.
+                                                                                   Paletli dozer ve yükleyicilerde denge kolu mil burçları ve takozlarının kontrolünü
+      Periyodik bakım yapmak                                              G.8.6
+G                                                                                  yapar ve tespit ettiği arızaları yetkilisine bildirir.
+      (devamı var)
+                                                                                   Gerekli emniyet tedbirlerini alarak makineyi düz bir zemine alır. Hidrolik tank
+                                                                          G.9.1    içerisindeki hava basıncını bakım el kitabında belirtildiği gibi sıfırlar. Yüzey
+                                                                                   temizlik işlemlerini uygular.
+                                                                                   Boşalma tapasını açar ve yağı uygun bir kaba boşaltır. Atık yağların kontrolü
+                                                                          G.9.2
+                                                                                   yönetmeliğine uygun şekilde stoklanması sağlar.
+                                           Hidrolik sistemin periyodik
+                                G.9        bakımını yapmak                G.9.3    Hidrolik sistem dönüş filtresini referans değerlere göre değiştirir.
+                                           (devamı var)
+                                                                          G.9.4    Pilot devre filtresini bakım el kitabında belirtildiği şekilde değiştirir.
+
+                                                                                   Yağ değişimi esnasında emiş filtresini kontrol eder, gerekiyorsa temizler ya da
+                                                                          G.9.5
+                                                                                   bakım el kitabında belirtildiği gibi değiştirir.
+
+                                                                          G.9.6    PTO dişli yağ seviyesini kontrol eder ve değiştirir.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2013                                                                                                                      Sayfa 18
+
+İş Makinesi Bakım ve Onarımcısı (Seviye 4)                                                                                      13UMS0368-4 / 09.10.2013 / 00
+Ulusal Meslek Standardı
+                                                                                                                                Referans Kodu / Onay Tarihi / Rev. No
+Görevler                        İşlemler                                     Başarım Ölçütleri
+
+Ko
+      Adı                       Kod        Adı                               Kod      Açıklama
+d
+                                                                                      Bakım el kitabında belirtilen miktar ve özellikte yağ ile değiştirir veya ilave eder
+                                                                             G.9.7
+                                                                                      ve sistemin havasını alır.
+
+                                                                             G.9.8    Motoru çalıştırıp hidrolik sistemdeki sızıntı ve kaçakları kontrol eder.
+                                           Hidrolik sistemin periyodik
+                                G.9
+                                           bakımını yapmak                            Makineyi çalıştırarak basıncın yeterli olup olmadığını göstergelerden kontrol eder.
+                                                                             G.9.9
+                                                                                      Tespit ettiği arızaları yetkilisine bildirir.
+                                                                                      Üzerinde hidrolik akümülatör bulunan makinelerde azot gazı kaçağı olup
+                                                                             G.9.10
+                                                                                      olmadığını kontrol eder. Gaz kaçağı var ise yetkiliyi bilgilendirir.
+
+                                                                             G.10.1   Arızalı gresörlükleri tespit eder ve değiştirir.
+
+                                                                             G.10.2   Gresörlükleri yağlamadan önce ve sonra temizler.
+                                           Donanım ve iş ekipmanlarının      G.10.3   Gres pompası ile uygun gresi gerekli miktarda gresörlüklere basar.
+      Periyodik bakım yapmak    G.10       periyodik bakımını yapmak
+G
+      (devamı var)                         (kepçe, bıçak, kova, halat vb.)            Halatları, halat makaralarının mil ve burçlarını, tambur yağlarını bakım el
+                                                                             G.10.4
+                                                                                      kitabında verilen talimatlara göre kontrol eder.
+                                                                                      Kepçe zincir, kepçe tırnak ve kova çatlaklarının kontrolünü yapar, tespit ettiği
+                                                                             G.10.5
+                                                                                      arızaları yetkilisine bildirir.
+                                                                                      Motor çalıştırılmadan önce (kontak ‘’on’’ konumuna getirilerek) gösterge panelini
+                                                                             G.11.1
+                                                                                      kontrol eder.
+
+                                           Elektrik – elektronik                      Marş motorunun çalışıp çalışmadığını kontrol eder, tespit ettiği arızaları
+                                                                             G.11.2
+                                           sistemlerin periyodik bakımını             yetkilisine bildirir.
+                                G.11
+                                           yapmak                                     Akü şarj durumunu, alternatörü kontrol eder, tespit ettiği arızaları yetkilisine
+                                           (devamı var)                      G.11.3
+                                                                                      bildirir.
+                                                                                      Elektrik sisteminin kablolarını, aydınlatma devresini, sesli ve ışıklı ikaz devresini
+                                                                             G.11.4
+                                                                                      ve sigortalarını kontrol eder, tespit ettiği arızaları yetkilisine bildirir.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2013                                                                                                                      Sayfa 19
+
+İş Makinesi Bakım ve Onarımcısı (Seviye 4)                                                                                     13UMS0368-4 / 09.10.2013 / 00
+Ulusal Meslek Standardı
+                                                                                                                               Referans Kodu / Onay Tarihi / Rev. No
+Görevler                        İşlemler                                    Başarım Ölçütleri
+
+Ko
+      Adı                       Kod        Adı                              Kod      Açıklama
+d
+                                                                                     Motor çalıştırıldıktan sonra gösterge panelinin doğru çalışıp çalışmadığını kontrol
+                                           Elektrik – elektronik            G.11.5
+                                                                                     eder, tespit ettiği arızaları yetkilisine bildirir.
+                                G.11       sistemlerin periyodik bakımını
+                                           yapmak                           G.11.6   Elektrik-elektronik sistemindeki tespit ettiği aksaklıkları yetkiliye bildirir.
+
+                                                                            G.12.1   Gerekli emniyet tedbirlerini uygulayarak makineyi düz bir zemine alır.
+
+                                                                                     Kullanma bakım el kitabında verilen ölçüye göre paletlilerde palet gerginlik
+                                                                            G.12.2
+                                                                                     ayarını yapar ve makineyi hareket ettirerek gerginliğini tekrar kontrol eder.
+
+                                                                                     Yürüyüş, taşıyıcı makaraları ve istikamet tekerinin yağ sızıntı ve seviye
+                                                                            G.12.3
+                                                                                     kontrolünü yapar, gerekiyorsa ilave eder veya değiştirir.
+                                           Yürüyüş ve palet gergi                    Yüzey temizlik işlemlerini uygular, boşaltma tapasını açar ve yağı uygun bir kaba
+                                G.12       sisteminin periyodik bakımını    G.12.4
+                                                                                     boşaltır. Atık yağların kontrolü yönetmeliğine uygun şekilde stoklanmasını sağlar.
+                                           yapmak
+G     Periyodik bakım yapmak
+                                                                                     Paletli iş makinelerinde yürüyüş şanzıman yağının kontrolünü yapar ve bakım el
+                                                                            G.12.5
+                                                                                     kitabında belirtilen miktar ve özelikte yağ ile değiştirir.
+
+                                                                            G.12.6   Cer dişlilerinin aşınmalarını kontrol eder.
+
+                                                                            G.12.7   Paletlerin pabuç, zincir ve bağlantı cıvatalarının sıkılık kontrolünü yapar.
+
+                                                                            G.12.8   Lastikli iş makinelerinde bijon sıkılık kontrolü yapar.
+
+                                                                            G.13.1   Bakım el kitabında belirtilen aralıklara uygun olarak polen filtresini kontrol eder.
+
+                                                                            G.13.2   Polen filtresini kuru havayla temizler veya gerekiyorsa değiştirir.
+                                           Klima sisteminin periyodik
+                                G.13
+                                           bakımını yapmak
+                                                                            G.13.3   Klima motor kayışının gergi kontrolünü yapar.
+
+                                                                            G.13.4   Klima radyatörünün bakımını yapar, gerekiyorsa değiştirilmesini sağlar.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2013                                                                                                                       Sayfa 20
+
+İş Makinesi Bakım ve Onarımcısı (Seviye 4)                                                                                    13UMS0368-4 / 09.10.2013 / 00
+Ulusal Meslek Standardı
+                                                                                                                               Referans Kodu / Onay Tarihi / Rev. No
+Görevler                        İşlemler                                  Başarım Ölçütleri
+
+Kod   Adı                       Kod        Adı                            Kod      Açıklama
+
+                                                                          H.1.1    Emniyetli bir alanda makinenin çalışma sıcaklığına gelene kadar ısıtılmasını sağlar.
+
+                                                                                   Makineyi yürütme yetkisi olan kişi ile yürütür, tüm aksamları hareket ettirerek
+                                                                          H.1.2
+                                                                                   sesleri dinler ve basit arızaları giderir, büyük arızaları yetkiliye bildirir.
+                                                                                   Makineyi kullanan operatörün şikayetlerini göz önünde bulundurarak, makineyi
+                                                                                   özel test parkuru veya güzergahı belirlenmiş yola aldırır, uygun zemin üzerinde
+                                                                          H.1.3
+                                                                                   gerekli gördüğü hız limiti ve süre içerisinde, belirli devir aralıklarında yol testi
+                                                                                   uygulatır.
+                                                                                   Yol testi sırasında makinenin tüm mekanik aksamı ve motorundan gelen ses ve
+                                                                          H.1.4    titreşimleri gözlemler ve karşılaştığı arıza ve aksaklıkları gidermeye yönelik bakım
+                                                                                   onarım sürecini belirler.
+                                           Arıza tespiti amaçlı           H.1.5    Makinenin belirli hızda gerekli mesafe limitinde frenlenme performansını test eder.
+                                H.1
+                                           fonksiyon testi yapmak
+      Arıza tespiti ve onarım                                                      Makinenin hidrolik sistem basınç, kule dönüş ve bom, kepçe hareket hızının bakım
+                                                                          H.1.6
+H     yapmak                                                                       el kitabında belirtilen standartta olup olmadığını kontrol eder.
+      (devamı var)
+                                                                          H.1.7    Otomatik şanzıman kavrama paketlerinde kaydırma, ısınma kontrolünü yapar.
+
+                                                                          H.1.8    Tork konvertörünün ısınma ve kaydırma kontrollerini yapar.
+
+                                                                          H.1.9    Lastikli iş makinelerinde park fren testlerini yapar.
+
+                                                                          H.1.10   Hidrolik akümülatörün (azot tüpü) doluluk kontrolünü yapar.
+
+                                                                          H.1.11   Makine yüklü durumdayken performans testi yapar.
+
+                                           Motor makine üzerinde                   Manometre ile silindirlerin kompresyon basınç değerlerini ölçerek, üreticiler
+                                                                          H.2.1
+                                           iken arıza tespiti ve onarım            tarafından belirlenmiş referans değerlere göre uygunluğunu denetler.
+                                H.2
+                                           yapmak                                  Vakum metre ile emme manifolduna vakum testi yaparak üreticiler tarafından belirl-
+                                           (devamı var)                   H.2.2
+                                                                                   enmiş referans değerlere göre uygunluğunu denetler, uygun değilse arızayı giderir.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2013                                                                                                                     Sayfa 21
+
+İş Makinesi Bakım ve Onarımcısı (Seviye 4)                                                                                     13UMS0368-4 / 09.10.2013 / 00
+Ulusal Meslek Standardı
+                                                                                                                                Referans Kodu / Onay Tarihi / Rev. No
+Görevler                        İşlemler                                  Başarım Ölçütleri
+
+Kod   Adı                       Kod        Adı                            Kod      Açıklama
+
+                                                                          H.2.3    Silindirleri sente konumuna getirir, avans kontrolünü ve gerekli ayarları yapar.
+
+                                                                                   Motor üzerindeki kayışları üreticiler tarafından belirlenmiş referans değerlere uygun
+                                                                          H.2.4
+                                                                                   gerginlikte ayarlar ve fiziki hasar bulunan kayışları değiştirir.
+                                                                                   Tanılama (diagnostik) test cihazları ile motor ve ilgili birimlerdeki arızaları tespit
+                                                                          H.2.5
+                                                                                   eder.
+
+                                           Motor makine üzerinde                   Yağ pompasını ve yağ basıncını, yağ sızıntılarını bakım el kitabında belirlenmiş
+                                                                          H.2.6
+                                H.2        iken arıza tespiti ve onarım            referans değerlere göre kontrol eder, tespit ettiği basit arızaları giderir.
+                                           yapmak
+                                                                          H.2.7    Devir-daim su pompasının su kaçağı kontrollerini yapar, gerekirse değiştirir.
+
+                                                                          H.2.8    Termostat kontrolü yapar, arızalı ise değiştirir.
+
+                                                                                   Supap kontrolünü yapar ve bakım-onarım el kitabında belirtilen referans değerlerine
+      Arıza tespiti ve onarım                                             H.2.9
+                                                                                   göre ayarlar, arıza tespiti halinde yetkilisine bildirir.
+H     yapmak
+      (devamı var)                                                        H.2.10   Turbo şarjlı motorlarda turbo kontrolü yapar.
+
+                                                                          H.3.1    Motor ile ilgili elektrik ve mekanik bağlantılarını söker/ sökülmesini sağlar.
+
+                                           Arızalı motoru                          Motoru aktarma organlarından (şanzıman) ayırır ve yakıt ve soğutucu radyatör
+                                                                          H.3.2
+                                H.3        sökmek/sökülmesini                      bağlantılarını söker.
+                                           sağlamak
+                                                                                   Motoru gerekli ekipman aracılığıyla şaseden alır ve uygun sehpaya yerleştirilmesini
+                                                                          H.3.3
+                                                                                   sağlar ve motoru revizyon için dağıtır.
+
+                                                                                   Motor çalıştırılmadan önce (kontak ‘’on’’ konumuna getirilerek) yakıt göstergesini
+                                                                          H.4.1
+                                                                                   kontrol eder.
+                                           Yakıt sistemi üzerinde arıza
+                                H.4        tespiti ve onarım yapmak       H.4.2    Yakıt deposunda sızıntı ve korozyon kontrolü yapar.
+                                           (devamı var)
+                                                                          H.4.3    Yakıt enjektörlerinin fiziki kontrol ve temizliğini ve geri dönüş kaçak testlerini yapar.
+
+
+
+© Mesleki Yeterlilik Kurumu, 2013                                                                                                                       Sayfa 22
+
+İş Makinesi Bakım ve Onarımcısı (Seviye 4)                                                                                      13UMS0368-4 / 09.10.2013 / 00
+Ulusal Meslek Standardı
+                                                                                                                                 Referans Kodu / Onay Tarihi / Rev. No
+Görevler                        İşlemler                                  Başarım Ölçütleri
+
+Kod   Adı                       Kod        Adı                            Kod      Açıklama
+
+                                                                          H.4.4    Yakıt tankı ile enjektörler arasındaki sızıntıları tespit ederek arızayı giderir.
+
+                                                                          H.4.5    Transfer pompa filtresini değiştirir.
+
+                                                                                   Uygun donanımlar ve malzemeler kullanarak yakıt enjektörlerinin temizliğini yapar
+                                                                          H.4.6
+                                                                                   veya yapılmasını sağlar.
+                                                                                   Dizel motor araçlarda ısıtma bujilerinin veya manifold ısıtıcılarının kontrolünü
+                                           Yakıt sistemi üzerinde arıza   H.4.7
+                                H.4                                                yapar.
+                                           tespiti ve onarım yapmak
+                                                                                   Dizel motor araçlarda yüksek basınç pompasının basınç değerlerinin bakım el
+                                                                          H.4.8    kitabında belirlenmiş referans değerlere uygunluğunu denetler veya denetlenmesini
+                                                                                   sağlar.
+                                                                                   LPG/CNG’ li araçlarda basınç regülatörünün kontrol ve temizliğinin yapılmasını
+                                                                          H.4.9
+      Arıza tespiti ve onarım                                                      sağlar.
+H     yapmak
+      (devamı var)                                                        H.4.10   Yakıt pompası arızalı ise yakıt pompayı söker, onarım için ilgiliye teslim eder.
+
+                                                                          H.5.1    Vites kutusunu araçtan söker ve talimatlara uygun şekilde parçalarına ayırır.
+
+                                                                          H.5.2    Vites dişlisi, milleri ve senkromeç düzeninin fiziki durumlarını kontrol eder.
+
+                                                                          H.5.3    Otomatik şanzımanı makineden söker ve parçalarına ayırır, fiziki kontrolleri yapar.
+                                           Aktarma organları üzerinde
+                                           arıza tespiti ve onarım                 Debriyaj hidrolik seviyesini üreticiler tarafından belirlenmiş referans değerlere göre
+                                H.5                                       H.5.4
+                                           yapmak                                  kontrol eder ve eksikse uygun hidrolik ile tamamlar.
+                                           (devamı var)
+                                                                                   Debriyaj pedalı kavrama ayarlarını ve pedal hidroliğini bakım el kitabında
+                                                                          H.5.5
+                                                                                   belirlenmiş referans değerlere göre kontrol eder.
+                                                                                   Baskı, balata kontrol ve ayarlarını bakım el kitabında belirlenmiş referans değerlere
+                                                                          H.5.6
+                                                                                   göre yapar.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2013                                                                                                                        Sayfa 23
+
+İş Makinesi Bakım ve Onarımcısı (Seviye 4)                                                                                    13UMS0368-4 / 09.10.2013 / 00
+Ulusal Meslek Standardı
+                                                                                                                              Referans Kodu / Onay Tarihi / Rev. No
+Görevler                        İşlemler                                 Başarım Ölçütleri
+
+Kod   Adı                       Kod        Adı                           Kod      Açıklama
+
+                                                                                  Tork konvertörünün kontrol ve ayarlarını bakım el kitabında belirlenmiş referans
+                                           Aktarma organları üzerinde    H.5.7
+                                                                                  değerlere göre yapar.
+                                H.5        arıza tespiti ve onarım
+                                           yapmak                                 Diferansiyeli, aks ve şaftı makineden söker, parçalarına ayırır, kontrol ve ayarlarını
+                                                                         H.5.8
+                                                                                  yapar, makineye takar.
+                                                                                  Bakım el kitabında belirlenmiş referans değerlere göre fren disklerini ve
+                                                                         H.6.1    kampanalarını kontrol eder ve öngörülen kullanım ömrünü tamamlamış olanları
+                                                                                  değiştirir.
+                                                                         H.6.2    Fren hortum, boru ve limitörlerini kontrol eder, gerekiyorsa değiştirir.
+
+                                           Fren sistemi üzerinde arıza            ABS fren sistemindeki mekanik ve hidrolik aksamı bakım el kitabında belirlenmiş
+                                H.6                                      H.6.3
+                                           tespiti ve onarım yapmak               referans değerlere göre kontrol eder, arızaları giderir.
+                                                                                  Bakım el kitabında belirlenmiş referans değerlere göre fren hidroliğini kontrol eder,
+                                                                         H.6.4
+      Arıza tespiti ve onarım                                                     gerekli ise fren hidroliğini boşaltır ve uygun hidrolik ile doldurur.
+H     yapmak
+      (devamı var)                                                                Bakım el kitabında belirlenmiş referans değerlere göre fren pompasının kontrollerini
+                                                                         H.6.5
+                                                                                  yapar, arıza varsa pompayı yenisi ile değiştirir.
+                                                                                  Motor soğutma sıvısı (su+antifriz) ve donma derecesinin iklim şartlarına göre
+                                                                         H.7.1
+                                                                                  belirlenmiş referans değerlerini kontrol eder, uygun değerlere getirir.
+                                                                                  Radyatör ve su iletim hortumlarının fiziki kontrollerini yapar, tespit ettiği basit
+                                                                         H.7.2
+                                                                                  arızaları giderir.
+                                           Motor soğutma sistemi
+                                           üzerinde arıza tespiti ve     H.7.3    Su pompası ve kayışını söker ve fiziki kontrollerini yapar, gerekliyse değiştirir.
+                                H.7
+                                           onarım yapmak
+                                           (devamı var)                  H.7.4    Termostatı kontrol eder, arızalı ise değiştirir.
+
+                                                                         H.7.5    Yağ ve turbo soğutucusunu kontrol eder, gerekiyorsa temizlenmesini sağlar.
+
+                                                                                  Radyatör fanı ve bağlantı kayışının fiziki kontrolünü yapar ve hasarlı parça varsa
+                                                                         H.7.6
+                                                                                  yenisi ile değiştirir.
+
+
+
+© Mesleki Yeterlilik Kurumu, 2013                                                                                                                    Sayfa 24
+
+İş Makinesi Bakım ve Onarımcısı (Seviye 4)                                                                                  13UMS0368-4 / 09.10.2013 / 00
+Ulusal Meslek Standardı
+                                                                                                                             Referans Kodu / Onay Tarihi / Rev. No
+Görevler                        İşlemler                               Başarım Ölçütleri
+
+Kod   Adı                       Kod        Adı                         Kod      Açıklama
+
+                                           Motor soğutma sistemi                Hava soğutmalı sistemlerin bakım ve kontrollerini bakım el kitabında belirlenmiş
+                                H.7        üzerinde arıza tespiti ve   H.7.7    referans değerlere uygun olarak yapar, kontrol işlemleri sonucunda tespit ettiği
+                                           onarım yapmak                        arızaları giderir.
+
+                                                                       H.8.1    Direksiyon hidrolik yağ pompasını ve yağ seviyesini kontrol eder, eksikse tamamlar.
+
+                                                                                Direksiyon mili ve mafsalları ile rot bağlantılarını kontrol eder, hasarlı parçaları
+                                                                       H.8.2
+                                                                                değiştirir. Gerekiyorsa rot ayarı yapar.
+
+                                                                       H.8.3    Direksiyon sistemindeki boşlukları kontrol eder, gerekli ayarları yapar.
+
+                                                                                Direksiyon açı sensörünün bakım el kitabında belirlenmiş referans değerlere uygun
+                                                                       H.8.4
+                                                                                çalışmasını kontrol eder ve gerekiyorsa yenisi ile değiştirir.
+
+                                                                       H.8.5    Arızalı veya kullanım ömrünü tamamlamış direksiyon simidini yenisi ile değiştirir.
+      Arıza tespiti ve onarım
+H     yapmak                                                                    Paletli iş makinelerinde dönüş kavrama balata, kampana, dönüş hidrolik motorlarının
+      (devamı var)                         Dönüş/ kule dönüş sistemi   H.8.6
+                                                                                basınç ve sızdırmazlık kontrollerini yapar ve varsa basit arızaları giderir.
+                                H.8        üzerinde arıza tespiti ve
+                                           onarım yapmak                        Paletli iş makinelerinde kumanda (joistik) kollarının hidrolik yağ sızıntılarının
+                                                                       H.8.7
+                                                                                kontrolünü yapar, gerekiyorsa onarır.
+                                                                                Direksiyon hidrolik silindirlerinin yağ sızıntılarını kontrol eder, gerekiyorsa tamir
+                                                                       H.8.8
+                                                                                kitini değiştirir.
+
+                                                                       H.8.9    Ekskavatörde kule dönüş şanzıman yağını kontrol eder, gerekiyorsa değiştirir.
+
+                                                                                Kule dönüş rulman yatak boşluğunu kontrol eder, boşluk fazla ise bir üst ölçü rulman
+                                                                       H.8.10
+                                                                                grubu ile yeniler.
+
+                                                                       H.8.11   Halatlı iş makinelerinde tambur yağlarını kontrol eder, gerekiyorsa değiştirir.
+
+                                                                       H.8.12   Yapılan onarımdan sonra sistemi tekrar çalıştırır ve yağ seviyesini kontrol eder.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2013                                                                                                                    Sayfa 25
+
+İş Makinesi Bakım ve Onarımcısı (Seviye 4)                                                                                  13UMS0368-4 / 09.10.2013 / 00
+Ulusal Meslek Standardı
+                                                                                                                            Referans Kodu / Onay Tarihi / Rev. No
+Görevler                        İşlemler                               Başarım Ölçütleri
+
+Kod   Adı                       Kod        Adı                         Kod      Açıklama
+
+                                                                                Makineyi emniyetli şekilde sehpaya alır, tekerlek ve süspansiyon sisteminin yay,
+                                                                       H.9.1
+                                                                                amortisör, viraj (denge) çubuğu ve salıncaklarını söker.
+                                                                                Yayların fiziki durumunu kontrol eder, boylarını ve baskı dirençlerini katalog
+                                                                       H.9.2
+                                                                                değerlerine göre ölçer.
+                                                                                Amortisörlerin fiziki durumunu ve sistemde yağ kaçağı olup olmadığını kontrol eder,
+                                                                       H.9.3
+                                                                                tespit ettiği arızanın onarımını yapar.
+                                                                                Pnömatik (hava) süspansiyon sistemlerinin, hava yastıklarının fiziki durumunu,
+                                                                       H.9.4    kompresörü, kompresör basıncını ve ilgili ayarları kontrol eder, tespit ettiği arızanın
+                                           Denge/süspansiyon sistemi            onarımını yapar.
+                                H.9        üzerinde arıza tespiti ve   H.9.5    Rot ve rotillerin fiziki durumunu ve boşluklarını kontrol eder ve gerekli ise değiştirir.
+                                           onarım yapmak
+                                                                                Viraj (denge) çubuğunun fiziki durumunu kontrol eder, hasar varsa referans değerlere
+      Arıza tespiti ve onarım                                          H.9.6
+                                                                                göre düzeltir veya yenisi ile değiştirir.
+H     yapmak
+      (devamı var)                                                              Süspansiyon yükseklik sensörünün bakım el kitabında belirlenmiş referans değerlere
+                                                                       H.9.7
+                                                                                uygun çalışmasını kontrol eder ve gerekiyorsa yenisi ile değiştirir.
+                                                                                Makinenin denge (su terazisi) destek ayaklarının kilit çek valflerinin kontrolünü
+                                                                       H.9.8
+                                                                                yapar, gerekiyorsa onarır.
+                                                                                Paletli dozer ve yükleyicilerde denge kolu mil burçları ve takozlarının kontrolünü
+                                                                       H.9.9
+                                                                                yapar, gerekiyorsa değiştirir.
+                                                                                Gerekli emniyet tedbirlerini alarak, yüzey temizlik işlemlerini yapar, hidrolik yağ
+                                                                       H.10.1
+                                                                                sıcaklığını gerekli değere getirir.
+                                           Hidrolik sistemde arıza
+                                H.10       tespiti ve onarımı yapmak   H.10.2   Belirtilen arızalarla ilgili tecrübe sahasında makinenin basınç testlerini yapar.
+                                           (devamı var)
+                                                                                Belirtilen arızalarla ilgili tecrübe sahasında makine ekipmanlarının performans
+                                                                       H.10.3
+                                                                                testlerini yapar ve arızaları tespit eder.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2013                                                                                                                    Sayfa 26
+
+İş Makinesi Bakım ve Onarımcısı (Seviye 4)                                                                                      13UMS0368-4 / 09.10.2013 / 00
+Ulusal Meslek Standardı
+                                                                                                                                 Referans Kodu / Onay Tarihi / Rev. No
+Görevler                        İşlemler                                 Başarım Ölçütleri
+
+Kod   Adı                       Kod        Adı                           Kod       Açıklama
+
+                                                                                   Hidrolik tank içerisindeki hava basıncını bakım el kitabında belirtildiği gibi sıfırlar ve
+                                                                         H.10.4
+                                                                                   hidrolik yağını uygun bir tank içerisine boşaltır.
+                                                                                   Makineyi düz bir zemine alır ve gerekli emniyet tedbirlerini uygulayarak söker,
+                                                                         H.10.5
+                                                                                   gerekli onarımları yapar.
+
+                                                                         H.10.6    Hidrolik sistem yağını doldurduktan sonra hidrolik sistemin havasını alır.
+
+                                                                                   Onarım sonrasında motoru çalıştırıp hidrolik sistemdeki sızıntı, kaçak ve yapılan
+                                                                         H.10.7
+                                           Hidrolik sistemde arıza                 onarımları kontrol eder.
+                                H.10
+                                           tespiti ve onarımı yapmak               Atık yağların kontrolü yönetmeliğine uygun şekilde stoklanmasını sağlar ve yetkiliye
+                                                                         H.10.8
+                                                                                   teslim eder.
+
+                                                                         H.10.9    Onarım sonrasında makineyi çalıştırarak hidrolik sistem basıncının kontrolünü yapar.
+      Arıza tespiti ve onarım
+H     yapmak                                                                       Basınç uygun değil ise sistem elemanlarını kontrol ederek sorun kaynağını bulur ve
+                                                                         H.10.10
+      (devamı var)                                                                 basıncı uygun duruma getirir.
+                                                                                   Hidrolik akümülatördeki azot gazı kaçağı olup olmadığını kontrol eder. Azot gazı
+                                                                         H.10.11
+                                                                                   kaçağı var ise tamir kitini değiştirerek arızayı giderir.
+
+                                                                         H.11.1    Gresörlükleri kontrol eder, arızalı olanları değiştirir.
+
+                                                                         H.11.2    Gres pompası ile uygun gresi gerekli zamanda gerekli miktarda gresörlüklere basar.
+                                           Donanım ve iş ekipmanının
+                                           (kepçe, halat, makara, vb.)   H.11.3    Gresörlükleri yağlamadan önce ve sonra temizler.
+                                H.11
+                                           arıza tespiti ve onarımını
+                                           yapmak                                  Halatlarda, halat makaralarının mil ve burçlardaki boşluklarda tespit edilen arızaları
+                                                                         H.11.4
+                                                                                   giderir.
+                                                                                   Kepçe zincirlerinde, millerde (perno), kepçe tutucu ve tırnaklarında tespit edilen
+                                                                         H.11.5
+                                                                                   arızaları onarır.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2013                                                                                                                       Sayfa 27
+
+İş Makinesi Bakım ve Onarımcısı (Seviye 4)                                                                                  13UMS0368-4 / 09.10.2013 / 00
+Ulusal Meslek Standardı
+                                                                                                                             Referans Kodu / Onay Tarihi / Rev. No
+Görevler                        İşlemler                               Başarım Ölçütleri
+
+Kod   Adı                       Kod        Adı                         Kod      Açıklama
+
+                                                                       H.12.1   Marş motorunda tespit edilen arızaların onarımının yapılmasını sağlar.
+
+                                                                                Akü şarj durumuna göre sistemi kontrol eder, gerekli görmesi durumunda akünün
+                                                                       H.12.2
+                                                                                değiştirilmesini sağlar.
+                                                                                Akü elektrolit seviyesinin kontrolünü yapar, gerekiyorsa saf su ilave edilmesini
+                                                                       H.12.3
+                                                                                sağlar.
+                                                                       H.12.4   Alternatörü kontrol eder, şarj yapmıyorsa yetkiliye bildirir.
+                                           Elektrik ve elektronik               Elektrik sisteminin kablolarını ve sigortalarını kontrol eder, arıza tespit etmesi
+      Arıza tespiti ve onarım              sistemin arıza tespiti ve   H.12.5
+H                               H.12                                            durumunda yenisi ile değiştirilmesini sağlar.
+      yapmak                               onarımının yapılmasını
+                                           sağlamak                             Kabin içerisindeki elektrikle çalışan tüm göstergelerin kontrolünü yapar, tespit ettiği
+                                                                       H.12.6
+                                                                                arızaların onarılmasını sağlar.
+                                                                                Aydınlatma devresinde, sesli ışıklı ikaz devresinde tespit edilen arızaların
+                                                                       H.12.7
+                                                                                giderilmesini sağlar.
+                                                                                Motoru çalıştırıp gösterge panelinin doğru çalışıp çalışmadığını kontrol eder, gösterge
+                                                                       H.12.8
+                                                                                panelinde yanmayan ikaz lambalarının yenisi ile değiştirilmesini sağlar.
+                                                                                Elektronik kartlarla ilgili meydana gelen arızalarda, arızalı kartların yenileriyle
+                                                                       H.12.9
+                                                                                değiştirilmesini sağlar.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2013                                                                                                                    Sayfa 28
+
+İş Makinesi Bakım ve Onarımcısı (Seviye 4)                                                                                   13UMS0368-4 / 09.10.2013 / 00
+Ulusal Meslek Standardı
+                                                                                                                             Referans Kodu / Onay Tarihi / Rev. No
+Görevler                        İşlemler                                   Başarım Ölçütleri
+
+Ko
+      Adı                       Kod        Adı                             Kod      Açıklama
+d
+                                                                                    Gerçekleştirilmiş olan bakım onarım işlemlerini göz önünde bulundurarak,
+                                                                           I.1.1
+                                                                                    makinenin özel test parkuru veya güzergâhı belirlenmiş yola alınmasını sağlar.
+
+                                                                                    Makinenin uygun zemin üzerinde, gerekli güç ve yol testlerine tabi tutulmasını
+                                                                           I.1.2
+                                                                                    sağlayarak, tüm hareket kabiliyetlerini izler.
+
+                                           Son kontrol amaçlı fonksiyon,            Bakım onarımı yapılan makinede, onarım yapılan aksama yönelik basınç ve
+                                I.1                                        I.1.3
+                                           çalışma testi yapmak                     performans testi uygular.
+
+                                                                                    Testler sırasında karşılaştığı arıza ve aksaklıkları belirleyerek, tekrar gerekli
+                                                                           I.1.4
+                                                                                    bakım onarım işlemlerini uygular.
+I     Fonksiyon testi yapmak
+                                                                                    Bakım onarım işleri esnasında kullanımdan kaynaklanan arızalar ve yapılan
+                                                                           I.1.5
+                                                                                    işlemleri ilgililere bildirir.
+                                                                                    Ekskavatörlerde yük altında koparma, kaldırma, dönüş ve yürüyüş testlerini
+                                                                           I.2.1    yaparak hidrolik sisteme bağlanan manometrelerden basınç değerlerini referans
+                                                                                    değerleri ile karşılaştırır.
+                                           Yük altında performans testi             Greyder, dozer ve yükleyicilerde kaldırma, tırmanma, sökme, kazma, itme
+                                I.2                                        I.2.2    testlerini hafriyat ortamında yaparak, hidrolik sisteme bağlanan
+                                           yapmak
+                                                                                    manometrelerden basınç değerlerini referans değerleri ile karşılaştırır.
+                                                                                    Özel amaçlı iş makinelerinin kendi çalışma ortamlarında ilgili testleri yük
+                                                                           I.2.3
+                                                                                    altında uygular.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2013                                                                                                                    Sayfa 29
+
+İş Makinesi Bakım ve Onarımcısı (Seviye 4)                                                                                    13UMS0368-4 / 09.10.2013 / 00
+Ulusal Meslek Standardı
+                                                                                                                              Referans Kodu / Onay Tarihi / Rev. No
+Görevler                        İşlemler                                    Başarım Ölçütleri
+
+Ko
+      Adı                       Kod        Adı                              Kod      Açıklama
+d
+
+                                                                            J.1.1    Mesleki ve kişisel gelişim için gerekli araştırma faaliyetlerini gerçekleştirir.
+                                           Bireysel mesleki gelişimi
+                                J.1
+                                           konusunda çalışmalar yapmak
+                                                                            J.1.2    Mesleği ile ilgili yeni teknolojileri ve gelişmeleri takip eder.
+      Mesleki gelişim
+J
+      faaliyetlerine katılmak
+                                                                            J.2.1    Bilgi ve deneyimlerini birlikte çalıştığı kişilere aktarır.
+                                           Astlarına ve diğer çalışanlara
+                                J.2
+                                           mesleki eğitimler vermek
+                                                                            J.2.2    Mesleği ile ilgili sınırlı seviyede bilgilendirme ve eğitimleri yapar.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2013                                                                                                                       Sayfa 30
+
+İş Makinesi Bakım ve Onarımcısı (Seviye 4)              13UMS0368-4 / 09.10.2013 / 00
+Ulusal Meslek Standardı                                Referans Kodu / Onay Tarihi / Rev. No
+
+3.2. Kullanılan Araç, Gereç ve Ekipman
+
+   1. Bağlama elemanları (cıvata, somun, vida, perçin vb.)
+   2. Bakım onarım katalogları
+   3. Balyoz
+   4. Bomemetre (antifriz, asit derecesi)
+   5. Boru
+   6. Caraskal
+   7. Çekiç
+   8. Çektirme
+   9. Çeşitli anahtar takımları
+   10. Dinamometre
+   11. Eğe çeşitleri
+   12. El breyzi
+   13. Enjektör temizleme cihazı
+   14. Enjektör test cihazı
+   15. Filtreler
+   16. Hava tabancaları
+   17. Hidrometre
+   18. Hortumlar
+   19. Kablolar
+   20. Kayışlar
+   21. Kazma
+   22. Keski takımları
+   23. Kişisel koruyucu donanım ( baret, koruyucu burunlu ayakkabı, eldiven, gaz maskesi,
+       kulak tıkacı, siperlik, toz gözlüğü, toz maskesi, koruyucu elbise vb.)
+   24. Kompresör
+   25. Kriko
+   26. Kumpas
+   27. Levye
+   28. Lokma takımları
+   29. Makine içi-dışı koruyucu örtüler
+   30. Malzeme taşıma arabası
+   31. Manivela
+   32. Mengene
+   33. Mikrometre
+   34. Motor kompresyon test cihazı
+   35. Multimetre (Avometre)
+   36. Pafta takımları
+   37. Perçin tabancası
+   38. Rekor anahtarları
+   39. Raspa
+   40. Segman penseleri
+   41. Sehpa
+
+© Mesleki Yeterlilik Kurumu, 2013                                                  Sayfa 31
+
+İş Makinesi Bakım ve Onarımcısı (Seviye 4)              13UMS0368-4 / 09.10.2013 / 00
+Ulusal Meslek Standardı                                Referans Kodu / Onay Tarihi / Rev. No
+
+   42. Sentil
+   43. Seyyar fener
+   44. Takoz
+   45. Tanılama (Diagnostik) motor test cihazı
+   46. Teknik resimler
+   47. Tel fırça
+   48. Temel el aletleri
+   49. Tezgâhlar
+   50. Tork ayarlı hava tabancası
+   51. Torkmetre
+   52. Vakumlu yağ boşaltma cihazı
+   53. Yağdanlık
+   54. Yedek parça katalogları
+   55. Zımpara çeşitleri
+   56. Zincirler
+
+3.3. Bilgi ve Beceriler
+
+   1. Acil durum bilgisi
+   2. Analitik düşünme yeteneği
+   3. Çalışma ve kontrol prosedürleri bilgisi
+   4. Çevre koruma yöntemleri bilgisi
+   5. Donanım ve araçların kullanımı bilgi ve becerisi
+   6. Ekip içinde çalışma yeteneği
+   7. El becerisi
+   8. El ve göz ile muayene esasları bilgisi
+   9. Elleçleme, taşıma ve sabitleme donanımını güvenli şekilde kullanım becerisi
+   10. Hareketli parçaları alıştırma bilgi ve becerisi
+   11. Hidrolik bilgisi
+   12. İş sağlığı ve güvenliği bilgisi
+   13. İşyeri çalışma prosedürleri bilgisi
+   14. Kayıt tutma ve raporlama becerisi
+   15. Kontrol ve uygulama teknikleri bilgi ve becerisi
+   16. Kullanılan malzeme ve ürünlerin genel özellikleri bilgisi
+   17. Makine ve motor bilgisi
+   18. Malzeme ve ekipman bilgisi
+   19. Mekanik sistem bilgisi
+   20. Mesleki bilgisayar programları kullanma becerisi
+   21. Mesleki terim bilgisi
+   22. Onarım işlemlerinin uygulama sırası bilgisi
+   23. Onarımda kullanılan malzeme ve ürünlerin genel özellikleri bilgisi
+   24. Öğrenme ve öğrendiğini aktarabilme becerisi
+   25. Ölçme ve kontrol bilgisi
+   26. Ölçme ve muayene araçları kullanımı bilgisi
+
+© Mesleki Yeterlilik Kurumu, 2013                                                   Sayfa 32
+
+İş Makinesi Bakım ve Onarımcısı (Seviye 4)                   13UMS0368-4 / 09.10.2013 / 00
+Ulusal Meslek Standardı                                     Referans Kodu / Onay Tarihi / Rev. No
+
+   27. Parça sökme yöntemleri bilgi ve becerisi
+   28. Pnömatik sistem (hava) bilgisi
+   29. Sözlü ve yazılı iletişim yeteneği
+   30. Tehlikeli atık bilgisi ve tehlikeli atık ayırma becerisi
+   31. Teknik resim okuma bilgisi
+   32. Temel çalışma mevzuatı bilgisi
+   33. Temel elektrik-elektronik bilgisi
+   34. Temel geometri bilgisi
+   35. Temel matematik bilgisi
+   36. Yangın önleme ve yangınla mücadele bilgisi
+   37. Zamanı iyi kullanma becerisi
+   38. Zımparalama bilgi ve becerisi
+
+3.4. Tutum ve Davranışlar
+
+   1. Acil ve stresli durumlarda soğukkanlı ve sakin olmak
+   2. Amirlerine doğru ve zamanında bilgi aktarmak
+   3. Araç, donanım ve aparatların limitlerini zorlamamak, limitleri dahilinde çalışmak
+   4. Çalışma zamanını iş emrine uygun şekilde etkili ve verimli kullanmak
+   5. Çevre, kalite ve İSG mevzuatında yer alan düzenlemeleri benimsemek
+   6. Gerekli ve acil durumlarda donanımın çalışmasını durdurmak
+   7. Görevi ile ilgili yenilikleri izlemek ve uygulamak
+   8. İşletme kaynaklarının kullanımı ve geri kazanım konusunda duyarlı olmak
+   9. İşyeri hiyerarşi ilişkisine saygı göstermek
+   10. Kendi ve diğer kişilerin güvenliğini gözetmek
+   11. Malzemeleri tasarruflu bir şekilde kullanmak
+   12. Olumsuz çevresel etkileri belirlemek
+   13. Programlı ve düzenli çalışmak
+   14. Risk faktörleri konusunda duyarlı davranmak
+   15. Sorumluluklarını bilmek ve zamanında yerine getirmek
+   16. Süreç kalitesine özen göstermek
+   17. Talimat ve kılavuzlara harfiyen uymak
+   18. Taşıma işlemlerini gerçekleştirirken dikkatli olmak
+   19. Taşıma ve kaldırma donanımını doğru şekilde kullanmak
+   20. Tehlike durumlarında ilgilileri bilgilendirmek
+   21. Tehlike durumlarını dikkatle algılayıp değerlendirmek
+   22. Temizlik, düzen ve işyeri tertibine özen göstermek
+   23. Yetkisinde olmayan kusurlar hakkında ilgilileri bilgilendirmek
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2013                                                       Sayfa 33
+
+İş Makinesi Bakım ve Onarımcısı (Seviye 4)               13UMS0368-4 / 09.10.2013 / 00
+Ulusal Meslek Standardı                                 Referans Kodu / Onay Tarihi / Rev. No
+
+4. ÖLÇME, DEĞERLENDİRME VE BELGELENDİRME
+
+İş Makinesi Bakım ve Onarımcısı (Seviye 4) meslek standardını esas alan ulusal yeterliliklere
+göre belgelendirme amacıyla yapılacak ölçme ve değerlendirme, gerekli şartların sağlandığı
+ölçme ve değerlendirme merkezlerinde yazılı ve/veya sözlü teorik ve uygulamalı olarak
+gerçekleştirilecektir.
+
+Ölçme ve değerlendirme yöntemi ile uygulama esasları bu meslek standardına göre
+hazırlanacak ulusal yeterliliklerde detaylandırılır. Ölçme ve değerlendirme ile
+belgelendirmeye ilişkin işlemler 30/12/2008 tarihli ve 27096 sayılı Resmi Gazete’de
+yayımlanan Mesleki Yeterlilik, Sınav ve Belgelendirme Yönetmeliği çerçevesinde yürütülür.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2013                                                   Sayfa 34

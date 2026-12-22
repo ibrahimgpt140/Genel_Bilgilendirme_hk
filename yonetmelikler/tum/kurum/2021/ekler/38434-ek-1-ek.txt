@@ -1,0 +1,76 @@
+KAYNAK: https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.38434-Ek.docx
+ADI: MİLLÎ SAVUNMA ÜNİVERSİTESİ ASTSUBAY MESLEK YÜKSEKOKULLARI YÖNETMELİĞİ — EK: Ekler için tıklayınız.
+ANA BELGE: yonetmelikler/tum/kurum/2021/38434-milli-savunma-universitesi-astsubay-meslek-yuksekokullari-yonetmeligi.txt
+TÜR: Kurum yönetmeliği (diğer) eki
+RESMÎ GAZETE: 23.03.2021 / 31432
+ALINMA: 22.12.2026
+DÖNÜŞTÜRME: MarkItDown; şekil ve biçim için kaynak dosyaya bakınız
+DOSYA SHA-256: fe2e06f0007538cd9dc2aa550223b0e1bcacfe919b2c6e48e972b7e687fe53bf
+
+**Ek-1 (Ek:RG-22/8/2026-33348)**
+
+**Sınıf Sıralama Notu (SSN) Hesaplaması**
+
+**1. Tanımlar ve Kısaltmalar**
+
+a. SSP: Öğrencinin sınıf sıralama puanı.
+
+b. n: Öğrencinin dâhil olduğu ön lisans diploması programına sahip bölümün öğrenci sayısı.
+
+c. SSPO: Öğrencinin dâhil olduğu ön lisans diploması programına sahip bölüm öğrencilerinin SSP değerlerinin aritmetik ortalaması.
+
+ç. SSPSS: Öğrencinin dâhil olduğu ön lisans diploması programına sahip bölüm öğrencilerinin SSP değerlerinin standart sapması;
+
+$SSPSS=\sqrt{\frac{\sum\_{}^{}\left(SSP-SSPO\right)^{2}}{n-1}}$
+
+d. z skoru: Öğrencinin SSP değerinin standartlaştırılmış değeri;
+
+$z=\frac{SSP-SSPO}{SSPSS}$
+
+e. zmin: Sınıf öğrencileri arasında en düşük z skoru.
+
+f. zmaks: Sınıf öğrencileri arasında en yüksek z skoru.
+
+g. SSN: Öğrencinin sınıf sıralama notu.
+
+ğ. SSPmin: Sınıf öğrencileri arasında en düşük SSP değeri.
+
+h. SSPmaks: Sınıf öğrencileri arasında en yüksek SSP değeri.
+
+**2. Hesaplama**
+
+$SSN=SSP\_{min}+\left(\frac{SSP\_{maks} - SSP\_{min}}{z\_{maks} - z\_{min}}\right)×\left(z - z\_{min}\right)$
+
+**Ek-2 (Ek:RG-22/8/2026-33348)**
+
+**Mezuniyet Sıralama Notu (MSN) Hesaplaması**
+
+**1. Tanımlar ve Kısaltmalar**
+
+a. MSP: Öğrencinin mezuniyet sıralama puanı.
+
+b. n: Öğrencinin dâhil olduğu ön lisans diploması programına sahip bölümün öğrenci sayısı.
+
+c. MSPO: Öğrencinin dâhil olduğu ön lisans diploması programına sahip bölüm öğrencilerinin MSP değerlerinin aritmetik ortalaması.
+
+ç. MSPSS: Öğrencinin dâhil olduğu ön lisans diploması programına sahip bölüm öğrencilerinin MSP değerlerinin standart sapması;
+
+$MSPSS=\sqrt{\frac{\sum\_{}^{}\left(MSP-MSPO\right)^{2}}{n-1}}$
+
+d. z skoru: Öğrencinin MSP değerinin standartlaştırılmış değeri;
+
+$z=\frac{MSP-MSPO}{MSPSS}$
+
+e. zmin: Sınıf öğrencileri arasında en düşük z skoru.
+
+f. zmaks: Sınıf öğrencileri arasında en yüksek z skoru.
+
+g. MSN: Öğrencinin mezuniyet sıralama notu.
+
+ğ. MSPmin: Sınıf öğrencileri arasında en düşük MSP değeri.
+
+h. MSPmaks: Sınıf öğrencileri arasında en yüksek MSP değeri.
+
+**2. Hesaplama**
+
+$MSN=MSP\_{min}+\left(\frac{MSP\_{maks} - MSP\_{min}}{z\_{maks} - z\_{min}}\right)×\left(z - z\_{min}\right)$

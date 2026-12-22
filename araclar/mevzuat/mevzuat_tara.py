@@ -324,6 +324,9 @@ def html_kontrol(k, kuru):
         if rg:  # sitede hâlâ açılmıyor; Resmî Gazete metni kalır
             return None
         raise
+    # Sitede yalnızca künye veya "tıklayınız" satırı bulunan, metni başka resmî dosyadan işlenmiş belge: metin korunur
+    if any(l.startswith("METİN KAYNAĞI:") for l in bas) and norm(yeni) in norm(govde):
+        return None
     if rg:
         if len(norm(yeni)) < 100:
             return None

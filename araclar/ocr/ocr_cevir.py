@@ -47,7 +47,7 @@ def getir(url):
     raise RuntimeError(str(son)[:150])
 
 
-SUPHE = re.compile(r"(?<![\d.,/%])[29]\d{1,4}(?![\d/])")
+SUPHE = re.compile(r"(?<![\w.,/%])[29]\d{1,4}(?![\d/])")
 ENG_YUZDE = re.compile(r"%(\d{1,3}(?:[.,]\d+)?)")
 
 
@@ -76,6 +76,8 @@ def yuzde_esle(tur, eng):
             if ort_x < 0.6 * min(w, ew) or ort_y < 0.5 * min(h, eh):
                 continue
             a = re.match(r"\d+(?:[.,]\d+)?", t[m.start():]).group(0); b = em.group(1)
+            if re.match(r"[046]\d\d(?!\d)", b) and a[1:] == b:
+                b = b[1:]  # İngilizce model de "%97"yi "%697" okuyabilir; "9697" → "%97"
             if a.replace(",", ".").endswith(b.replace(",", ".")) and 1 <= len(a) - len(b) <= 2:
                 yeni[i] = t[:m.start()] + "%" + b + t[m.start() + len(a):]
                 break

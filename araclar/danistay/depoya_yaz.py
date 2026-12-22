@@ -14,7 +14,8 @@ GRUP={'sahte_belge':'Sahte belge','sahte_fatura':'Sahte belge','kdv_iadesi':'KDV
 # Konu kelimeleri (Karar Arama'daki konu aramalarının metin içi karşılığı)
 KONU_RE=[('Sahte belge',r'sahte\s+(belge|fatura)'),
          ('KDV iadesi',r'kdv\s+iades|katma\s+değer\s+vergisi\s+iades|mahsuben\s+iade|özel\s+esaslar'),
-         ('Vergi ziyaı',r'vergi\s+ziyaı\s+cezas'),('Tebligat',r'tebligat')]
+         ('Vergi ziyaı',r'vergi\s+ziyaı\s+cezas'),('Tebligat',r'tebligat'),
+         ('Vergi Usul Kanunu',r'vergi\s+usul\s+kanun')]
 def kucuk(t): return t.replace('İ','i').replace('I','ı').lower()
 def konu_tespit(t):
     k=kucuk(t); r={g for g,p in KONU_RE if re.search(p,k)}

@@ -7,13 +7,13 @@ karar_tarihi: "14.02.2012"
 belge_no: "76273300"
 kaynak: https://mevzuat.adalet.gov.tr/ictihat/76273300
 alinma_tarihi: "22.12.2026"
-konular: [Vergi Usul Kanunu]
+konular: []
 dogrulama: "Esas ve karar numarası karar metninde bulundu"
 ---
 
 # Ceza Genel Kurulu – E: 2011/421, K: 2012/34 (14.02.2012)
 
-**Kaynak:** [UYAP Mevzuat ve İçtihat Programı, belge no 76273300](https://mevzuat.adalet.gov.tr/ictihat/76273300) · İndirilme: 22.12.2026 · **Konular:** Vergi Usul Kanunu
+**Kaynak:** [UYAP Mevzuat ve İçtihat Programı, belge no 76273300](https://mevzuat.adalet.gov.tr/ictihat/76273300) · İndirilme: 22.12.2026
 
 ## Karar metni
 

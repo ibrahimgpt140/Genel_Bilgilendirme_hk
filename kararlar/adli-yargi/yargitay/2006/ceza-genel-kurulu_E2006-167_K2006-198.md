@@ -7,13 +7,13 @@ karar_tarihi: "26.09.2006"
 belge_no: "16262300"
 kaynak: https://mevzuat.adalet.gov.tr/ictihat/16262300
 alinma_tarihi: "22.12.2026"
-konular: [Vergi Usul Kanunu, Vergi ziyaı]
+konular: [Vergi ziyaı]
 dogrulama: "Esas ve karar numarası karar metninde bulundu"
 ---
 
 # Ceza Genel Kurulu – E: 2006/167, K: 2006/198 (26.09.2006)
 
-**Kaynak:** [UYAP Mevzuat ve İçtihat Programı, belge no 16262300](https://mevzuat.adalet.gov.tr/ictihat/16262300) · İndirilme: 22.12.2026 · **Konular:** Vergi Usul Kanunu, Vergi ziyaı
+**Kaynak:** [UYAP Mevzuat ve İçtihat Programı, belge no 16262300](https://mevzuat.adalet.gov.tr/ictihat/16262300) · İndirilme: 22.12.2026 · **Konular:** Vergi ziyaı
 
 ## Karar metni
 

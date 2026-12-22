@@ -7,13 +7,13 @@ karar_tarihi: "09.12.2014"
 belge_no: "464206200"
 kaynak: https://mevzuat.adalet.gov.tr/ictihat/464206200
 alinma_tarihi: "22.12.2026"
-konular: [Vergi Usul Kanunu]
+konular: []
 dogrulama: "Esas ve karar numarası karar metninde bulundu"
 ---
 
 # Ceza Genel Kurulu – E: 2014/455, K: 2014/541 (09.12.2014)
 
-**Kaynak:** [UYAP Mevzuat ve İçtihat Programı, belge no 464206200](https://mevzuat.adalet.gov.tr/ictihat/464206200) · İndirilme: 22.12.2026 · **Konular:** Vergi Usul Kanunu
+**Kaynak:** [UYAP Mevzuat ve İçtihat Programı, belge no 464206200](https://mevzuat.adalet.gov.tr/ictihat/464206200) · İndirilme: 22.12.2026
 
 ## Karar metni
 

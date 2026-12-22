@@ -7,13 +7,13 @@ karar_tarihi: "06.12.2011"
 belge_no: "77215500"
 kaynak: https://mevzuat.adalet.gov.tr/ictihat/77215500
 alinma_tarihi: "22.12.2026"
-konular: [Vergi Usul Kanunu]
+konular: []
 dogrulama: "Esas ve karar numarası karar metninde bulundu"
 ---
 
 # Ceza Genel Kurulu – E: 2011/229, K: 2011/250 (06.12.2011)
 
-**Kaynak:** [UYAP Mevzuat ve İçtihat Programı, belge no 77215500](https://mevzuat.adalet.gov.tr/ictihat/77215500) · İndirilme: 22.12.2026 · **Konular:** Vergi Usul Kanunu
+**Kaynak:** [UYAP Mevzuat ve İçtihat Programı, belge no 77215500](https://mevzuat.adalet.gov.tr/ictihat/77215500) · İndirilme: 22.12.2026
 
 ## Karar metni
 

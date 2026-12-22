@@ -8,13 +8,13 @@ tarih_notu: "Kaynak künyesinde 25.12.2007; karar metnindeki tarihe göre düzel
 belge_no: "16649700"
 kaynak: https://mevzuat.adalet.gov.tr/ictihat/16649700
 alinma_tarihi: "22.12.2026"
-konular: [Vergi Usul Kanunu, Vergi ziyaı]
+konular: [Vergi ziyaı]
 dogrulama: "Esas ve karar numarası karar metninde bulundu"
 ---
 
 # Ceza Genel Kurulu – E: 2007/243, K: 2007/258 (04.12.2007)
 
-**Kaynak:** [UYAP Mevzuat ve İçtihat Programı, belge no 16649700](https://mevzuat.adalet.gov.tr/ictihat/16649700) · İndirilme: 22.12.2026 · **Konular:** Vergi Usul Kanunu, Vergi ziyaı
+**Kaynak:** [UYAP Mevzuat ve İçtihat Programı, belge no 16649700](https://mevzuat.adalet.gov.tr/ictihat/16649700) · İndirilme: 22.12.2026 · **Konular:** Vergi ziyaı
 
 ## Karar metni
 

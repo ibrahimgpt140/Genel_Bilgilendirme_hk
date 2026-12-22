@@ -7,13 +7,13 @@ karar_tarihi: "22.11.2016"
 belge_no: "326532800"
 kaynak: https://mevzuat.adalet.gov.tr/ictihat/326532800
 alinma_tarihi: "22.12.2026"
-konular: [Vergi Usul Kanunu]
+konular: []
 dogrulama: "Esas ve karar numarası karar metninde bulundu"
 ---
 
 # Ceza Genel Kurulu – E: 2013/421, K: 2016/440 (22.11.2016)
 
-**Kaynak:** [UYAP Mevzuat ve İçtihat Programı, belge no 326532800](https://mevzuat.adalet.gov.tr/ictihat/326532800) · İndirilme: 22.12.2026 · **Konular:** Vergi Usul Kanunu
+**Kaynak:** [UYAP Mevzuat ve İçtihat Programı, belge no 326532800](https://mevzuat.adalet.gov.tr/ictihat/326532800) · İndirilme: 22.12.2026
 
 ## Karar metni
 

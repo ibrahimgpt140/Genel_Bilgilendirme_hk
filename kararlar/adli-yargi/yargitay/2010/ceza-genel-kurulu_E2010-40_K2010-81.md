@@ -7,13 +7,13 @@ karar_tarihi: "13.04.2010"
 belge_no: "76790900"
 kaynak: https://mevzuat.adalet.gov.tr/ictihat/76790900
 alinma_tarihi: "22.12.2026"
-konular: [Sahte belge, Vergi Usul Kanunu]
+konular: [Sahte belge]
 dogrulama: "Esas ve karar numarası karar metninde bulundu"
 ---
 
 # Ceza Genel Kurulu – E: 2010/40, K: 2010/81 (13.04.2010)
 
-**Kaynak:** [UYAP Mevzuat ve İçtihat Programı, belge no 76790900](https://mevzuat.adalet.gov.tr/ictihat/76790900) · İndirilme: 22.12.2026 · **Konular:** Sahte belge, Vergi Usul Kanunu
+**Kaynak:** [UYAP Mevzuat ve İçtihat Programı, belge no 76790900](https://mevzuat.adalet.gov.tr/ictihat/76790900) · İndirilme: 22.12.2026 · **Konular:** Sahte belge
 
 ## Karar metni
 

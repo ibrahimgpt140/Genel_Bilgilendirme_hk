@@ -7,13 +7,13 @@ karar_tarihi: "13.05.2026"
 belge_no: "1229963100"
 kaynak: https://mevzuat.adalet.gov.tr/ictihat/1229963100
 alinma_tarihi: "22.12.2026"
-konular: [Vergi Usul Kanunu]
+konular: []
 dogrulama: "Esas ve karar numarası karar metninde bulundu"
 ---
 
 # Hukuk Genel Kurulu – E: 2025/347, K: 2026/326 (13.05.2026)
 
-**Kaynak:** [UYAP Mevzuat ve İçtihat Programı, belge no 1229963100](https://mevzuat.adalet.gov.tr/ictihat/1229963100) · İndirilme: 22.12.2026 · **Konular:** Vergi Usul Kanunu
+**Kaynak:** [UYAP Mevzuat ve İçtihat Programı, belge no 1229963100](https://mevzuat.adalet.gov.tr/ictihat/1229963100) · İndirilme: 22.12.2026
 
 ## Karar metni
 

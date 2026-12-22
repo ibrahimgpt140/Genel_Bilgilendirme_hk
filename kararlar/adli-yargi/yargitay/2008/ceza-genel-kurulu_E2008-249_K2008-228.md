@@ -7,13 +7,13 @@ karar_tarihi: "02.12.2008"
 belge_no: "477631800"
 kaynak: https://mevzuat.adalet.gov.tr/ictihat/477631800
 alinma_tarihi: "22.12.2026"
-konular: [Vergi Usul Kanunu]
+konular: []
 dogrulama: "Esas ve karar numarası karar metninde bulundu"
 ---
 
 # Ceza Genel Kurulu – E: 2008/249, K: 2008/228 (02.12.2008)
 
-**Kaynak:** [UYAP Mevzuat ve İçtihat Programı, belge no 477631800](https://mevzuat.adalet.gov.tr/ictihat/477631800) · İndirilme: 22.12.2026 · **Konular:** Vergi Usul Kanunu
+**Kaynak:** [UYAP Mevzuat ve İçtihat Programı, belge no 477631800](https://mevzuat.adalet.gov.tr/ictihat/477631800) · İndirilme: 22.12.2026
 
 ## Karar metni
 

@@ -74,11 +74,11 @@ for id_, x in kayit.items():
         s = re.sub(r'[^a-z0-9]+', '-', s.translate(str.maketrans('çğıöşüâî', 'cgiosuai'))).strip('-')
         bagil = os.path.join(g, y, f"{s}_{ad(x)}.md"); adli.setdefault(g, []).append(x)
     x['yol'] = bagil; yol = os.path.join(kok, bagil); kaynak = os.path.join(METIN, id_ + '.html'); x['konular'] = {VUK} if x['vuk'] and not x['ad'].startswith('ziya') else set()
-    if os.path.exists(yol): say['zaten_var'] += 1; x['konular'] |= konu(open(yol, encoding='utf-8').read()); continue
+    if os.path.exists(yol): say['zaten_var'] += 1; x['konular'] = konu(open(yol, encoding='utf-8').read().split('## Karar metni', 1)[-1]); continue
     if not os.path.exists(kaynak): say['metinsiz'] += x['vuk']; continue
     t = metne(open(kaynak, encoding='utf-8').read())
     if len(t) < 150: say['bos'] += 1; continue
-    x['konular'] |= konu(t)
+    x['konular'] = konu(t)   # etiket metinden: sitenin araması kelimenin geçmediği az sayıda kararı da getiriyor
     if x['tur'] != 'DANISTAYKARAR' and (adlar(t) or numaralar(t)): say['yalniz_kunye'] += 1; continue   # adli yargı kararlarında kişi adı sık geçer: metin alınmaz, künye ve bağlantı dizinde kalır
     t, n = maskele(t); say['maskelenen_karar'] += n > 0
     tn = re.sub(r'\s+', '', t); ok = re.search(re.escape(x['esas']).replace('/', r'/(?:\d+-)?') + r'\D', tn) is not None and x['karar'] in tn; say['dogrulanmayan'] += not ok

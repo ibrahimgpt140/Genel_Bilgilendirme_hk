@@ -7,13 +7,13 @@ karar_tarihi: "21.11.2006"
 belge_no: "16257000"
 kaynak: https://mevzuat.adalet.gov.tr/ictihat/16257000
 alinma_tarihi: "22.12.2026"
-konular: [Vergi Usul Kanunu]
+konular: []
 dogrulama: "Esas ve karar numarası karar metninde bulundu"
 ---
 
 # Ceza Genel Kurulu – E: 2006/245, K: 2006/246 (21.11.2006)
 
-**Kaynak:** [UYAP Mevzuat ve İçtihat Programı, belge no 16257000](https://mevzuat.adalet.gov.tr/ictihat/16257000) · İndirilme: 22.12.2026 · **Konular:** Vergi Usul Kanunu
+**Kaynak:** [UYAP Mevzuat ve İçtihat Programı, belge no 16257000](https://mevzuat.adalet.gov.tr/ictihat/16257000) · İndirilme: 22.12.2026
 
 ## Karar metni
 

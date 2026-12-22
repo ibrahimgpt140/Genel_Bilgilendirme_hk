@@ -7,13 +7,13 @@ karar_tarihi: "15.04.2008"
 belge_no: "76559800"
 kaynak: https://mevzuat.adalet.gov.tr/ictihat/76559800
 alinma_tarihi: "22.12.2026"
-konular: [KDV iadesi, Sahte belge, Vergi Usul Kanunu]
+konular: [KDV iadesi, Sahte belge]
 dogrulama: "Esas ve karar numarası karar metninde bulundu"
 ---
 
 # Ceza Genel Kurulu – E: 2008/32, K: 2008/82 (15.04.2008)
 
-**Kaynak:** [UYAP Mevzuat ve İçtihat Programı, belge no 76559800](https://mevzuat.adalet.gov.tr/ictihat/76559800) · İndirilme: 22.12.2026 · **Konular:** KDV iadesi, Sahte belge, Vergi Usul Kanunu
+**Kaynak:** [UYAP Mevzuat ve İçtihat Programı, belge no 76559800](https://mevzuat.adalet.gov.tr/ictihat/76559800) · İndirilme: 22.12.2026 · **Konular:** KDV iadesi, Sahte belge
 
 ## Karar metni
 

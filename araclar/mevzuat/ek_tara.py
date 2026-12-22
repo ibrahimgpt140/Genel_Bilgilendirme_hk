@@ -22,7 +22,7 @@ tesseract (tur, eng); rar ve zip arşivleri için unar; yedek olarak antiword.
 
 Site notları (22.12.2026): bağlantılar sayfada göreli yazılıdır ("9.5.20083-ek.pdf"); gerçek adresleri
 /mevzuatmetin/yonetmelik/ veya /mevzuatmetin/ altındadır. Bulunmayan dosya 404 yerine 200 kodlu
-/Anasayfa/ErrorPage sayfasına yönlenir. İsteklerin yaklaşık altıda biri yanıtsız kalır, yinelenir.
+/Anasayfa/ErrorPage sayfasına yönlenir; bu durumda ekler belgenin Resmî Gazete sayfasından tamamlanır. İsteklerin yaklaşık altıda biri yanıtsız kalır, yinelenir.
 """
 import argparse, concurrent.futures as cf, datetime, hashlib, heapq, json, multiprocessing, os, pathlib, re, shutil, signal
 import subprocess, sys, tempfile, threading, time, urllib.parse, zipfile
@@ -113,6 +113,37 @@ def baglantilar(html):
     return out
 
 
+def baslik_anahtari(s):
+    """Başlık eşleme: "(Tebliğ No: 2017/9)" ile "(No: 2017/9)" ve uzun/kısa çizgi farkları yok sayılır"""
+    s = slug(re.sub(r"&#?\w+;", " ", s), 2000).replace("standard", "standart")
+    return "-".join(x for x in s.split("-") if x not in ("teblig", "no", "sayili"))
+
+
+def rg_ekleri(b):
+    """Ek mevzuat.gov.tr'de açılmıyorsa belgenin Resmî Gazete'deki sayfasında yer alan ekler. Belge günün
+    fihristinde başlığıyla tek olarak bulunamazsa boş liste (yanlış belgenin eki alınmasın)."""
+    m = re.match(r"(\d\d)\.(\d\d)\.(\d{4}) / \d+(.*)", b["rg"])
+    if not m or int(m.group(3)) < 2000:
+        return []
+    g, a, y, kalan = m.groups()
+    muk = re.search(r"(\d*)\.? ?m[üu]k", kalan, re.I)
+    for son in ([f"M{muk.group(1) or 1}"] if muk else []) + [""]:
+        dizin = f"https://www.resmigazete.gov.tr/eskiler/{y}/{a}/"
+        try:
+            s = BeautifulSoup(getir(f"{dizin}{y}{a}{g}{son}.htm").decode("cp1254", "replace"), "html.parser")
+        except (Yok, RuntimeError):
+            continue
+        hedef = {x["href"] for x in s.find_all("a", href=re.compile(rf"^{y}{a}{g}{son}-\d+\.html?$", re.I))
+                 if baslik_anahtari(x.get_text(" ")) == baslik_anahtari(b["adi"])}
+        if len(hedef) != 1:
+            continue
+        h = BeautifulSoup(getir(dizin + hedef.pop()).decode("cp1254", "replace"), "html.parser")
+        for x in h.find_all("a", href=True):
+            x["href"] = urllib.parse.urljoin(dizin, x["href"].strip())
+        return [l for l in baglantilar(str(h)) if "resmigazete" in l["adres"][0]]
+    return []
+
+
 def dosya_adi(url):
     return urllib.parse.unquote(url.rsplit("/", 1)[-1]).strip()
 
@@ -170,7 +201,11 @@ def tur_bul(veri, url):
             adlar = " ".join(zipfile.ZipFile(f).namelist())
         return ".docx" if "word/document" in adlar else ".xlsx" if "xl/workbook" in adlar else ".zip"
     if b.startswith(b"\xd0\xcf\x11\xe0"):
-        return ".xls" if "W\0o\0r\0k\0b\0o\0o\0k\0".encode() in veri or uz in (".xls", ".xlsx") else ".doc"
+        # Word belgesine gömülü Excel tablosu, Excel belgesine gömülü Word nesnesi olabilir: ikisi de varsa uzantıya bakılır
+        kelime, kitap = ("WordDocument".encode("utf-16-le") in veri, "Workbook".encode("utf-16-le") in veri)
+        if kelime != kitap:
+            return ".doc" if kelime else ".xls"
+        return ".xls" if uz in (".xls", ".xlsx") else ".doc"
     if re.search(rb"<(!doctype|html|head|body|table|meta)", b, re.I):
         # Word/Excel'den kaydedilmiş HTML dosyaları gerçektir; sitenin hata sayfası değildir
         if uz in (".htm", ".html") or re.search(rb"microsoft|mso-|office", veri[:20000], re.I):
@@ -399,7 +434,8 @@ def main():
     ap.add_argument("--sure", type=float, default=0, help="dakika"); ap.add_argument("--ocr-dk", type=float, default=90, help="OCR toplamı / çekirdek sayısı")
     ap.add_argument("--mb", type=float, default=300, help="yeni metin toplamı sınırı"); ap.add_argument("--is", dest="isci", type=int, default=3)
     ap.add_argument("--oncelik", type=int, default=2, help="0: 'tıklayınız' geçenler, 1: ayrıca 'Ek' geçenler, 2: hepsi")
-    ap.add_argument("--yeniden", action="store_true"); ap.add_argument("--durum", default="", help="başka bir durum dosyası")
+    ap.add_argument("--yeniden", action="store_true"); ap.add_argument("--yok-dene", action="store_true", help="sitede açılmayan eki olan belgeleri de yeniden dene")
+    ap.add_argument("--durum", default="", help="başka bir durum dosyası")
     a = ap.parse_args()
     t0 = time.time()
     global DURUM
@@ -411,7 +447,7 @@ def main():
     def bitti(b):
         """Belge taranmış ve bekleyen eki yok."""
         d = durum.get(b["yol"].relative_to(KOK).as_posix())
-        return d and d["alinma"] == b["alinma"] and not any(x["durum"] in ("hata", "ocr-bekliyor") for x in d["ekler"])
+        return d and d["alinma"] == b["alinma"] and not any(x["durum"] in ("hata", "ocr-bekliyor") + (("sitede-yok",) if a.yok_dene else ()) for x in d["ekler"])
 
     is_ = [b for b in belgeler(a.yol or KLASORLER, set(filter(None, a.no.split(",")))) if b["oncelik"] <= a.oncelik]
     is_ = [b for b in is_ if a.yeniden or not bitti(b)]
@@ -459,7 +495,8 @@ def main():
         if gorsel:  # metne geçmeyen görsel sayısı (formül, şekil, örnek)
             kayit["gorsel"] = gorsel
         var = var_olanlar(b["yol"], b["no"])
-        for sira, l in enumerate(baglantilar(html), 1):
+        liste, rg_bakildi = baglantilar(html), False
+        for sira, l in enumerate(liste, 1):  # sitede açılmayan ek varsa listeye Resmî Gazete'deki ekler katılır
             k = {"url": l["adres"][0], "durum": "hata"}
             kayit["ekler"].append(k)
             artir("baglanti")
@@ -480,6 +517,10 @@ def main():
                 if veri is None:
                     k["durum"] = "sitede-yok"
                     artir("sitede_yok")
+                    if not rg_bakildi:
+                        rg_bakildi = True
+                        eldeki = {anahtar(u) for x in liste for u in x["adres"]}
+                        liste += [x for x in rg_ekleri(b) if anahtar(x["adres"][0]) not in eldeki]
                     continue
                 e = {"belge": b, "sira": sira, "ad": l["ad"], "url": k["url"], "sha": hashlib.sha256(veri).hexdigest(), "kayit": k}
                 f = pathlib.Path(gecici.name) / e["sha"]

@@ -1,0 +1,1157 @@
+KAYNAK: https://www.resmigazete.gov.tr/eskiler/2011/09/20110914-11-2.doc
+ADI: ULUSAL MESLEK STANDARTLARINA DAİR TEBLİĞ — EK: 2. Mekatronik Sistem Operatörü (Seviye 5) Ulusal Meslek Standardı
+ANA BELGE: tebligler/tum/2011/15297-ulusal-meslek-standartlarina-dair-teblig.txt
+TÜR: Tebliğ (diğer) eki
+RESMÎ GAZETE: 14.09.2011 / 28054
+ALINMA: 22.12.2026
+DÖNÜŞTÜRME: LibreOffice PDF çıktısı ve pdftotext; şekil ve biçim için kaynak dosyaya bakınız
+DOSYA SHA-256: 17758b4948766d5f1fd1e145886e72bb0909876ad1e606c8a7b49a66adac0cd0
+
+ULUSAL MESLEK STANDARDI
+
+
+
+
+                   MEKATRONİK SİSTEM OPERATÖRÜ
+                                    SEVİYE 5
+
+
+
+
+                      REFERANS KODU / 11UMS0152-5
+
+
+
+                  RESMİ GAZETE TARİH-SAYI/ 14/9/2011
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2011                      Sayfa 1
+
+Mekatronik Sistem Operatörü (Seviye 5)                                          11UMS0152-5 / 09.08.2011/ 00
+Ulusal Meslek Standardı                                                                                          Refera
+
+
+
+Meslek:                                                   MEKATRONİK SİSTEM OPERATÖRÜ
+
+
+
+
+Seviye:                                                   5I
+
+
+
+
+Referans Kodu:
+                                                          11UMS0152-4
+
+
+
+
+Standardı Hazırlayan Kuruluş(lar):                        TEKNOLOJİK EĞİTİMİ GELİŞTİRME
+                                                          VAKFI (TEGEV)
+
+
+
+Standardı Doğrulayan Sektör
+Komitesi:                                                 MYK Elektrik ve Elektronik Sektör Komitesi
+
+
+
+
+MYK Yönetim Kurulu Onay Tarih /
+Sayı:                                                     09.08.2011 Tarih ve 2011/55 Sayılı Karar
+
+
+
+
+Resmi Gazete Tarih/Sayı:                                  14/9/2011-28054
+
+
+
+
+Revizyon No:                                                                           00
+
+
+
+
+I
+    Mesleğin yeterlilik seviyesi, sekizli (8) seviye matrisinde seviye (5) olarak belirlenmiştir.
+
+© Mesleki Yeterlilik Kurumu, 2011                                                                      Sayfa 2
+
+Mekatronik Sistem Operatörü (Seviye 5)                       11UMS0152-5 / 09.08.2011/ 00
+Ulusal Meslek Standardı                                                                         Refera
+
+                     TERİMLER, SİMGELER VE KISALTMALAR
+
+AKIM: Hava, su gibi akışkan maddelerin veya elektrik yüklerinin belli bir yönde akışını, yer
+değiştirmesini,
+
+ALGORİTMA: Bir işi yapmak için tanımlanmış işlemler kümesini,
+
+ARA YÜZ: Kullanıcının bir makine, cihaz, bilgisayar programı ya da karmaşık aletlerle
+etkileşimini sağlayan yöntemlerin bileşkesini,
+
+BAKIM: İlgili makine, donanım, alet ya da sistemlerin aşınmış, periyodik olarak değişmesi
+gereken veya kullanım ömrü dolan sarf malzemelerinin ve parçalarının değiştirilmesini,
+yağlama, temizlik türü işlemlerin gerçekleştirilmesini ve ayarlarının teknik talimatlara ve
+kullanım kılavuzlarına göre yapılmasını kapsayan çalışmaları,
+
+DEBİ: Birim zamanda birim kesitten geçen akışkanın miktarını,
+
+DEVRE ŞEMASI: Bir sistemi oluşturan hidrolik, pnömatik ve elektrik ekipmanın birbirleri
+ile olan bağlantılarını gösteren çizimi,
+
+DEVREYE ALMAK: Kurulumu yapılmış olan mekatronik ürün ve mekatronik üretim
+sistemlerinin tanımlanmış tüm fonksiyonlarını yerine getirecek şekilde çalışmasını sağlamayı,
+
+ELEKTROHİDROLİK: Elektrikli unsurlar ile çalışması sağlanan ve kumanda edilen
+hidrolik sistemleri,
+
+ELEKTROMEKANİK: Elektrikli unsurlar ile çalışması sağlanan ve kumanda edilen
+mekanik sistemleri,
+
+ELEKTROPNÖMATİK: Elektrikli unsurlar ile çalışması sağlanan ve kumanda edilen
+pnömatik sistemleri,
+
+ESD (ELEKTRO STATİK DEŞARJ): Farklı gerilim potansiyeline sahip iki cisim arasında,
+sürtünme veya ayrılma sonucu meydana gelen elektrik yük alış verişi,
+
+FONKSİYON TESTİ: Mekatronik ürün ve mekatronik üretim sistemlerinin tanımlanmış
+işlevlerinin kontrolü için yapılan testleri,
+
+GERİLİM: Bir iletkenin uçları arasındaki potansiyel farkı, voltajı,
+
+HİDROLİK: Basınçlı sıvılar vasıtasıyla gücün iletimi, kontrolü ve kullanımı ile ilgili
+teknolojiyi,
+
+HÜCRE: Mekatronik ürün ve mekatronik üretim sistemini oluşturan birimlerin her birini,
+
+HÜCRESEL TASARIM: Mekatronik ürün ve mekatronik üretim sistemini oluşturan
+birimlerin tasarımını,
+
+ISCO: Uluslararası Standart Meslek Sınıflaması’nı,
+
+
+© Mesleki Yeterlilik Kurumu, 2011                                                    Sayfa 3
+
+Mekatronik Sistem Operatörü (Seviye 5)                         11UMS0152-5 / 09.08.2011/ 00
+Ulusal Meslek Standardı                                                                             Refera
+
+İSG: İş Sağlığı ve Güvenliğini,
+
+KALİBRASYON: Belirlenmiş koşullar altında, doğruluğu ulusal veya uluslararası
+standartlar ile belgelenmiş bir ölçüm standardını veya sistemini kullanarak diğer ölçüm ve test
+aletinin doğruluğunun ölçülmesi, sapmaların belirlenmesi ve doküman haline getirilmesi için
+kullanılan ölçümler dizisini,
+
+KİŞİSEL KORUYUCU DONANIM (KKD): Çalışanı, yürütülen işten kaynaklanan, bir
+veya birden fazla sağlık ve güvenlik tehlikesine karşı koruyan, çalışan tarafından giyilen,
+takılan veya tutulan herhangi bir alet, malzeme veya cihazı,
+
+KRİTİK YEDEK PARÇA: Tedarik edilme süresi uzun ve arızası durumunda sistemin
+durmasına neden olan parçaları,
+
+MEKATRONİK ÜRETİM SİSTEMİ:                     Mekanik,     elektrik,   elektronik   ve   bilişim
+teknolojilerini içeren üretim sistemlerini,
+
+MEKATRONİK ÜRÜN: Mekanik, elektrik, elektronik ve bilişim teknolojilerini içeren
+ürünü,
+
+MEKATRONİK: Mekanik, elektrik, elektronik ve bilişim teknolojilerini içeren disiplinler
+arası bilim dalını, meslek alanını,
+
+ONARIM: İlgili makine, donanım, alet ya da sitemlerde meydana gelen arızaların tespit
+edilmesini ve giderilmesini ifade eden işlemler bütününü,
+
+OTOMASYON: İşlerin tanımlanmış bir akışa göre gerektiğinde insan denetiminde makineler
+ve/veya sistemler tarafından otomatik olarak yapılmasını,
+
+PARAMETRE LİSTESİ: Elektronik bir ürünün kumanda ettiği sistemin çalışma şeklini
+belirleyen değişkenleri,
+
+PERFORMANS TESTİ: Mekatronik ürün ve mekatronik üretim sistemlerinin çıktılarının
+tanımlanan kalite ve zamana uygunluğunu kontrol eden testleri,
+
+PNÖMATİK: Basınçlı gazlar vasıtasıyla gücün iletimi, kontrolü ve kullanımı ile ilgili
+teknolojiyi,
+
+PROJE: Bir ekibin, özgün bir mekatronik ürün veya özgün bir mekatronik üretim sistemini
+gerçekleştirmek üzere, başlangıcı ve bitişi belirli bir süre ve sınırlı bir finansman dahilinde,
+birtakım kaynaklar kullanarak, müşteri memnuniyetini, kaliteyi ve olası riskleri yönetmek
+koşuluyla, tanımlanmış teknik ve ticari hedefler doğrultusunda özgün bir planı başlatma,
+yürütme, kontrol etme ve sonuca bağlama sürecini,
+
+REVİZYON: Yeniden gözden geçirip düzeltmeyi,
+
+RİSK: Tehlikeli bir olayın meydana gelme olasılığı ile sonuçlarının bileşimini,
+
+
+
+© Mesleki Yeterlilik Kurumu, 2011                                                         Sayfa 4
+
+Mekatronik Sistem Operatörü (Seviye 5)                       11UMS0152-5 / 09.08.2011/ 00
+Ulusal Meslek Standardı                                                                       Refera
+
+SİMÜLASYON: Sistem fonksiyonlarının gerçeğe uygun olarak bilgisayar ortamında
+çalıştırılmasını,
+
+TALAŞLI İMALAT YÖNTEMLERİ: Mekanik parçaların uygun talaşlı imalat
+tezgahlarında (torna, freze vb.), belirlenmiş kesici takımlar yardımıyla kesme operasyonuna
+tabi tutularak şekillendirilmesini kapsayan imalat yöntemlerini,
+
+TALAŞSIZ İMALAT YÖNTEMLERİ: Üretim aşamalarında                          talaş   çıkarmayan
+dökümcülük, bükme, kaynak, kalıpçılık gibi imalat yöntemlerini,
+
+TEHLİKE: İşyerinde var olan ya da dışarıdan gelebilecek, çalışanı veya işyerini
+etkileyebilecek zarar veya hasar verme potansiyelini,
+
+TOLERANS: Bir ölçüyle ilgili kabul edilebilir sınır değerlerini,
+
+YEDEK ALMAK: Bir dosyayı ya da sistemin o anki halini kullanılan etkin disk alanı
+dışında bir yere kopyalamayı
+
+ifade eder.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2011                                                   Sayfa 5
+
+Mekatronik Sistem Operatörü (Seviye 5)                                                        11UMS0152-5 / 09.08.2011/ 00
+Ulusal Meslek Standardı                                                                                                                            Refera
+
+                                                               İÇİNDEKİLER
+
+1.     GİRİŞ.................................................................................................................................. 7
+2.     MESLEK TANITIMI........................................................................................................8
+     2.1.     Meslek Tanımı............................................................................................................8
+     2.2.     Mesleğin Uluslararası Sınıflandırma Sistemlerindeki Yeri...................................8
+     2.3.     Sağlık, Güvenlik ve Çevre ile ilgili Düzenlemeler...................................................8
+     2.4.     Meslek ile İlgili Diğer Mevzuat................................................................................. 9
+     2.5.     Çalışma Ortamı ve Koşulları....................................................................................9
+     2.6.     Mesleğe İlişkin Diğer Gereklilikler...........................................................................9
+3.     MESLEK PROFİLİ.........................................................................................................10
+     3.1.     Görevler, İşlemler ve Başarım Ölçütleri................................................................10
+     3.2.     Kullanılan Araç, Gereç ve Ekipman......................................................................25
+     3.3.     Bilgi ve Beceriler.......................................................................................................25
+     3.4.     Tutum ve Davranışlar..............................................................................................27
+4.     ÖLÇME, DEĞERLENDİRME VE BELGELENDİRME...........................................28
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2011                                                                                                   Sayfa 6
+
+Mekatronik Sistem Operatörü (Seviye 5)                      11UMS0152-5 / 09.08.2011/ 00
+Ulusal Meslek Standardı                                                                        Refera
+
+1. GİRİŞ
+
+Mekatronik Sistem Operatörü (Seviye 5) ulusal meslek standardı 5544 sayılı Mesleki
+Yeterlilik Kurumu (MYK) Kanunu ile anılan Kanun uyarınca çıkartılan “Ulusal Meslek
+Standartlarının Hazırlanması Hakkında Yönetmelik” ve “Mesleki Yeterlilik Kurumu Sektör
+Komitelerinin Kuruluş, Görev, Çalışma Usul ve Esasları Hakkında Yönetmelik” hükümlerine
+göre MYK’nın görevlendirdiği Teknolojik Eğitimi Geliştirme Vakfı (TEGEV) tarafından
+hazırlanmıştır.
+
+Mekatronik Sistem Operatörü (Seviye 5) ulusal meslek standardı, sektördeki ilgili kurum ve
+kuruluşların görüşleri alınarak değerlendirilmiş, MYK Elektrik ve Elektronik Sektör Komitesi
+tarafından incelendikten sonra MYK Yönetim Kurulunca onaylanmıştır.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2011                                                   Sayfa 7
+
+Mekatronik Sistem Operatörü (Seviye 5)                         11UMS0152-5 / 09.08.2011/ 00
+Ulusal Meslek Standardı                                                                            Refera
+
+2. MESLEK TANITIMI
+
+2.1. Meslek Tanımı
+
+  Mekatronik Sistem Operatörü (Seviye 5), mekatronik ürün ve mekatronik üretim
+sistemlerinin üretildiği ve/veya kullanıldığı sektörlerde, iş sağlığı ve güvenliği önlemlerini
+alarak, çevre koruma mevzuatına ve kalite yönetim sistemi dokümanlarına uygun şekilde,
+yetkisi dâhilinde ve talimatlara göre mekatronik ürün ve mekatronik üretim sistemleri ile ilgili
+tanımlı proje yönetimi, tanımlı hücresel tasarım, montaj, test ve kabul işlemleri, yer
+değiştirme, bakım, onarım ve revizyon yapma bilgi, beceri ve yetkinliğine sahip kişidir. Bu
+görevleri yerine getirebilmesi için gerekli olan mekanik, elektrik, elektronik, pnömatik,
+hidrolik, yazılım bilgi ve becerisine sahiptir.
+
+2.2. Mesleğin Uluslararası Sınıflandırma Sistemlerindeki Yeri
+
+ISCO 08:     3119     (Başka yerde sınıflandırılmamış fizik ve mühendislik bilimleri
+                      teknisyenleri)
+
+2.3. Sağlık, Güvenlik ve Çevre ile İlgili Düzenlemeler
+
+4857 Sayılı İş Kanunu
+5510 Sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu
+Ağır ve Tehlikeli İşler Yönetmeliği
+Ambalaj Atıklarının Kontrolü Yönetmeliği
+Atık Yönetimi Genel Esaslarına İlişkin Yönetmelik
+Binaların Yangından Korunması Hakkında Yönetmelik
+Büyük Endüstriyel Kazaların Kontrolü Hakkında Yönetmelik
+Çalışanların İş Sağlığı ve Güvenliği Eğitimlerinin Usul ve Esasları Hakkında Yönetmelik
+Çevresel Gürültünün Değerlendirilmesi ve Yönetimi Yönetmeliği
+Elle Taşıma İşleri Yönetmeliği
+Gürültü Yönetmeliği
+Güvenlik ve Sağlık İşaretleri Yönetmeliği
+Hazırlama, Tamamlama ve Temizleme İşleri Yönetmeliği
+İş Ekipmanının Kullanımında Sağlık ve Güvenlik Şartları Yönetmeliği
+İşçi Sağlığı ve İş Güvenliği Tüzüğü
+İşyeri Bina ve Eklentilerinde Alınacak Sağlık ve Güvenlik Önlemlerine İlişkin Yönetmelik
+Kanserojen ve Mutajen Maddelerle Çalışmalarda Sağlık ve Güvenlik Önlemleri Hakkında
+Yönetmelik
+Katı Atıkların Kontrolü Yönetmeliği
+Kimyasal Maddelerle Çalışmalarda Sağlık ve Güvenlik Önlemleri Hakkında Yönetmelik
+Kişisel Koruyucu Donanım Yönetmeliği
+Kişisel Koruyucu Donanımların İşyerlerinde Kullanılması Hakkında Yönetmelik
+Makine Emniyeti Yönetmeliği
+Muhtemel Patlayıcı Ortamda Kullanılan Teçhizat Ve Koruyucu Sistemler İle İlgili
+Yönetmelik
+
+
+© Mesleki Yeterlilik Kurumu, 2011                                                       Sayfa 8
+
+Mekatronik Sistem Operatörü (Seviye 5)                       11UMS0152-5 / 09.08.2011/ 00
+Ulusal Meslek Standardı                                                                          Refera
+
+Parlayıcı Patlayıcı Tehlikeli ve Zararlı Maddelerle Çalışılan İşyerlerinde ve İşlerde Alınacak
+Tedbirler Hakkında Tüzük
+Patlayıcı Ortamların Tehlikelerinden Çalışanların Korunması Hakkında Yönetmelik
+Tehlikeli Atıkların Kontrolü Yönetmeliği
+Tehlikeli Maddelere ve Müstahzarlara İlişkin Güvenlik Bilgi Formlarının Hazırlanması ve
+Dağıtılması Hakkında Yönetmelik
+Tehlikeli Maddelerin ve Müstahzarların Sınıflandırılması, Etiketlendirilmesi ve
+Ambalajlanması Hakkında Yönetmelik
+Titreşim Yönetmeliği
+TS 18001 İş Sağlığı ve Güvenliği Yönetim Sistemi
+TS EN ISO 14001 Çevre Yönetim Sistemi
+TS EN ISO 9001 Kalite Yönetim Sistemi
+TS ISO/IEC 27001 Bilgi Güvenliği Yönetim Sistemi
+
+Ayrıca; iş sağlığı ve güvenliği ve çevre ile ilgili yürürlükte olan, kanun, tüzük ve
+yönetmeliklere uyulması ve konu ile ilgili risk değerlendirmesi yapılması esastır.
+
+2.4. Meslek ile İlgili Diğer Mevzuat
+
+Mesleğe ilişkin diğer mevzuat bulunmamaktadır.
+
+2.5. Çalışma Ortamı ve Koşulları
+
+Mekatronik Sistem Operatörü (Seviye 5) açık ve kapalı alanlarda, gerektiğinde yüksekte
+çalışır. Çalışma ortamı ve koşulları sektörlere göre farklılıklar gösterir. Mekatronik Sistem
+Operatörü çalışma alanında faaliyetlerini yürütürken uygun kişisel koruyucu donanım
+kullanır. Mesleğin icrası esnasında iş sağlığı ve güvenliği önlemlerini gerektiren kaza ve
+yaralanma riskleri bulunmaktadır.
+
+2.6. Mesleğe İlişkin Diğer Gereklilikler
+
+Çalıştığı sektöre bağlı olarak “Ağır ve Tehlikeli İşlerde Çalışacaklara Ait İşe Giriş veya
+Periyodik Muayene Formu” raporuna sahip olması gerekir.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2011                                                     Sayfa 9
+
+Mekatronik Sistem Operatörü (Seviye 5)                                           11UMS0152-5 / 09.08.2011/ 00
+Ulusal Meslek Standardı                                    Referans Kodu / Onay Tarihi / Rev. No
+
+3.      MESLEK PROFİLİ
+3.1.    Görevler, İşlemler ve Başarım Ölçütleri
+
+Görevler                          İşlemler                                   Başarım Ölçütleri
+
+Ko
+       Adı                        Kod        Adı                             Kod      Açıklama
+d
+                                                                                      İş sağlığı ve güvenliği konusundaki normların anlaşılması için, işyerinin
+                                                                             A.1.1
+                                                                                      düzenlediği eğitimlere veya işyeri dışındaki kurumların eğitimlerine katılır.
+                                                                                      Yapılan işe uygun iş elbiseleri ve kişisel koruyucu donanımları (KKD)
+                                                                             A.1.2
+                                                                                      kullanılmasını sağlar.
+                                                                                      Kişisel koruyucu donanımların, eksikliğini, kullanıma uygunluğunu ve son
+                                                                             A.1.3
+                                                                                      kullanım tarihlerini kontrol eder, uygun olmayanları yenileri ile değiştirir.
+                                             İş sağlığı ve güvenliği
+                                                                                      İş sağlığı ve güvenliği koruma ve müdahale araçlarını uygun ve çalışır şekilde
+                                  A.1        konusundaki yasal ve işyerine   A.1.4
+                                                                                      bulundurulmasını sağlar.
+       İş sağlığı ve güvenliği,              ait kuralları uygulamak
+                                                                                      İş sağlığı ve güvenliği ile ilgili ulusal ve uluslar arası talimatlara ve yönetmeliklere
+       yangın ve acil durum                                                  A.1.5
+A                                                                                     uyulmasını sağlar.
+       kurallarını uygulamak
+       (Devamı var)                                                                   Yapılan çalışmaya ait uyarı işaret ve levhalarını talimatlar doğrultusunda
+                                                                             A.1.6    yerleştirilmesini ve çalışma sırasında koruyarak iş alanının ve personelinin
+                                                                                      güvenliğini sağlar.
+                                                                             A.1.7    İş sağlığı ve güvenliğini tehlikeye atacak durumları ortadan kaldırır.
+                                                                                      Riskli maddelerin kullanımı sırasında gereken özeni gösterir ve belirlenmiş
+                                                                             A.2.1
+                                                                                      yerlerde uygun bir şekilde depolar.
+                                  A.2        Risk etmenlerini azaltmak                Yaptığı işle ilgili tehlike ve riskleri ulusal mevzuat ve standartlar kapsamında
+                                                                             A.2.2
+                                                                                      değerlendirerek, tehlikelerin belirlenmesi çalışmalarına katkıda bulunur.
+                                                                             A.2.3    Risk faktörlerinin azaltılmasına yönelik yapılan çalışmalara katılır.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2011                                                                                                                                  Sayfa 10
+
+Mekatronik Sistem Operatörü (Seviye 5)                                          11UMS0152-5 / 09.08.2011/ 00
+Ulusal Meslek Standardı                                   Referans Kodu / Onay Tarihi / Rev. No
+
+Görevler                         İşlemler                               Başarım Ölçütleri
+
+Ko
+      Adı                        Kod        Adı                         Kod      Açıklama
+d
+                                                                                 Statik elektrik biriktirme ve kıvılcım atlama ihtimali olan uygulamalarda talimatlar
+                                                                        A.3.1
+                                                                                 doğrultusunda topraklama yapılmasını sağlar, teknik emniyet önlemlerini alır.
+                                                                                 Tehlike durumlarını saptayıp hızlı bir şekilde yok etmek üzere önlem alma
+                                                                        A.3.2
+                                                                                 çalışmalarını yürütür.
+
+      İş sağlığı ve güvenliği,              Tehlike durumunda acil      A.3.3    Anında giderilemeyecek türden tehlike durumlarını yetkililere bildirir.
+A     yangın ve acil durum       A.3        durum prosedürlerini        A.3.4    Kullanılan ekipmana özel acil durum prosedürlerini uygular.
+      kurallarını uygulamak                 uygulamak
+                                                                        A.3.5    Acil durumlarda kendisine tanımlanan görevleri yerine getirir.
+
+                                                                        A.3.6    Acil durumlarda çıkış veya kaçış prosedürlerini uygular.
+                                                                                 Acil çıkış veya kaçış ile ilgili deneyimleri ilgililerle ve iş arkadaşlarıyla paylaşmak
+                                                                        A.3.7
+                                                                                 üzere yapılan periyodik çalışmalara ve tatbikatlara katılır.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2011                                                                                                                  Sayfa 11
+
+Mekatronik Sistem Operatörü (Seviye 5)                                          11UMS0152-5 / 09.08.2011/ 00
+Ulusal Meslek Standardı                                   Referans Kodu / Onay Tarihi / Rev. No
+
+Görevler                        İşlemler                                Başarım Ölçütleri
+
+Ko
+      Adı                       Kod        Adı                          Kod      Açıklama
+d
+                                                                                 Yaptığı işle ilgili olarak Çevre Boyut-Etki değerlendirmesi yapılmasına yardımcı
+                                                                        B.1.1    olur, gerçekleştirilen işlemler ile ilgili çevresel etkilerin doğru bir şekilde
+                                                                                 saptanması çalışmalarını yürütür.
+                                           Çevre koruma standart ve
+                                B.1                                              Çevre koruma gereklerine ve uygulamalarına yönelik periyodik eğitimlere katılır,
+                                           yöntemlerini uygulamak       B.1.2
+                                                                                 ilgili personelin katılmasını sağlar.
+                                                                                 İş süreçlerinin uygulanması sırasında çevre etkilerini gözler ve zararlı sonuçların
+                                                                        B.1.3
+                                                                                 önlenmesi çalışmalarını yürütür.
+                                                                                 Dönüştürülebilen malzemelerin geri kazanımı için gerekli sınıflamayı ve
+      Çevre koruma mevzuatına                                           B.2.1    sınıflarına ayrılan atıkları cinslerine göre ayrılması işlemlerini yürütür.
+B
+      uygun çalışmak
+                                                                                 Tehlikeli ve zararlı atıkları verilen talimatlar doğrultusunda diğer malzemelerden
+                                                                        B.2.2    ayrıştırılması ve talimatlarda belirtilen önlemleri alarak geçici depolamasının
+                                           Çevresel risklerin                    yapılmasını sağlar.
+                                B.2        azaltılmasına katkıda
+                                                                                 Atıkları tartar veya tartılmasını sağlayarak atığın cinsi, kaynağı, tehlike derecesi ve
+                                           bulunmak                     B.2.3
+                                                                                 miktarı bilgilerini kaydeder ve görevliye teslim eder.
+                                                                        B.2.4    Yanıcı ve parlayıcı malzemelerin güvenli bir şekilde saklanmasını sağlar.
+
+                                                                                 Dökülme ve sızıntılara karşı kullanılacak uygun donanım, malzeme ve ekipmanı
+                                                                        B.2.5
+                                                                                 hazır bulundurur.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2011                                                                                                                 Sayfa 12
+
+Mekatronik Sistem Operatörü (Seviye 5)                                           11UMS0152-5 / 09.08.2011/ 00
+Ulusal Meslek Standardı                                    Referans Kodu / Onay Tarihi / Rev. No
+
+Görevler                       İşlemler                                     Başarım Ölçütleri
+
+Ko
+      Adı                      Kod        Adı                               Kod      Açıklama
+d
+                                                                                     İşlem formlarında yer alan talimatlara ve planlara göre kalite gerekliliklerini izin
+                                          İşe ait kalite gerekliliklerini   C.1.1
+                               C.1                                                   verilen tolerans ve sapmalara göre uygular.
+                                          uygulamak
+                                                                            C.1.2    Makine, alet, donanım ya da sistemin kalite gerekliliklerine uygun çalışır.
+
+                                                                            C.2.1    Yapılacak işlemin türüne göre kalite sağlama tekniklerini uygular.
+                                          Kalite sağlamadaki teknik                  İşlemler sırasında kalite sağlama ile ilgili teknik prosedürleri uygulayarak, özel
+                               C.2                                          C.2.2
+                                          prosedürleri uygulamak                     kalite şartlarını uygular.
+                                                                            C.2.3    Çalışmayla ilgili kalite ve diğer formları doldurur.
+                                                                            C.3.1    Operasyon bazında çalışmaların kalitesini denetleme çalışmalarını yürütür.
+      Kalite yönetim sistemi
+                                          Yapılan çalışmaların kalitesini            Makine, alet, donanım ya da sistem üzerinde yapılan ayarların talimatlara
+C     dokümanlarına uygun                                                   C.3.2
+                               C.3                                                   uygunluğunu denetler.
+      çalışmak                            kontrol etmek
+                                                                                     Bakımı veya onarımı gerçekleştirilen cihazın ya da sistemin ilgili dokümanlarda
+                                                                            C.3.3
+                                                                                     belirtilen teknik özelliklere uygunluğunu denetler.
+                                                                                     Çalışma sırasında saptanan uygunsuzlukları yetkili kişilere bildirir, ilgili
+                                                                            C.4.1
+                                                                                     kayıtları tutar.
+                                                                                     Uygunsuzluğu oluşturan nedenlerin belirlenmesine ve ortadan kaldırılmasına
+                                          Süreçlerde saptanan               C.4.2
+                                                                                     katkıda bulunur.
+                               C.4        uygunsuzlukların giderilmesi
+                                          çalışmalarına katılmak            C.4.3    Uygunsuzluğun giderilmesiyle ilgili uygulama ve yöntemleri uygular.
+
+                                                                                     Yetkisi dahilinde olmayan veya gideremediği uygunsuzlukları ilgili birime
+                                                                            C.4.4
+                                                                                     bildirir.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2011                                                                                                                     Sayfa 13
+
+Mekatronik Sistem Operatörü (Seviye 5)                                         11UMS0152-5 / 09.08.2011/ 00
+Ulusal Meslek Standardı                                  Referans Kodu / Onay Tarihi / Rev. No
+
+Görevler                        İşlemler                                Başarım Ölçütleri
+
+Ko
+      Adı                       Kod        Adı                          Kod      Açıklama
+d
+                                                                                 Çalışmaların verimli şekilde sürdürülmesi için, iş alanının uygunluğunu kontrol
+                                                                        D.1.1
+                                                                                 eder, uygun olmasını sağlar.
+                                                                                 Çalışma alanı içerisinde işiyle ilgili olmayan malzemeleri ortamdan uzaklaştırır
+                                                                        D.1.2
+                                                                                 veya uzaklaştırılmasını sağlar.
+                                                                                 Çalışma alanı ile ilgili ekipmanın yerlerini tanımlar ve yerlerinde bulunmasını
+                                                                        D.1.3
+                                D.1        Çalışma alanını düzenlemek            sağlar.
+                                                                                 Kullanılan makine ve ekipmanın sürekli temiz ve çalışabilir durumda olmasını
+                                                                        D.1.4
+                                                                                 sağlar.
+                                                                                 İş alanının olumsuz özelliklerinin iyileştirilmesine ve standartlaştırılmasına
+                                                                        D.1.5
+                                                                                 katkıda bulunur.
+                                                                        D.1.6    Çalışma alanını gerçekleştirilecek diğer işlemlere uygun şekilde bırakır.
+D     İş organizasyonu yapmak
+                                                                        D.2.1    İş emirlerini ve belirtilen dokümanları ilgili birimden alır.
+                                                                        D.2.2    İşyeri prosedürleri ve talimatlarına göre çalışma programını yapar.
+
+                                D.2        İş programı yapmak           D.2.3    Devreden işlerin kontrolünü yapar.
+                                                                        D.2.4    Günlük, haftalık, aylık ve yıllık çalışma programlarını takip eder.
+
+                                                                        D.2.5    İş emri doğrultusunda çalışma ekibini oluşturur, iş dağılımını yapar.
+
+                                                                                 Yapacağı iş ile ilgili araç, gereç ve ekipmanı hazırlar, çalışır durumda olup
+                                                                        D.3.1
+                                           Araç, gereç ve ekipman                olmadıklarını kontrol eder.
+                                D.3
+                                           hazırlamak                            Kalibrasyon etiketlerini kontrol eder, uygunsuzluk durumunda ilgili birimlere bilgi
+                                                                        D.3.2
+                                                                                 verir.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2011                                                                                                                Sayfa 14
+
+Mekatronik Sistem Operatörü (Seviye 5)                                        11UMS0152-5 / 09.08.2011/ 00
+Ulusal Meslek Standardı                                 Referans Kodu / Onay Tarihi / Rev. No
+
+Görevler                       İşlemler                                  Başarım Ölçütleri
+
+Ko
+      Adı                      Kod        Adı                            Kod      Açıklama
+d
+                                                                         E.1.1    Proje iş akış şemasını hazırlar.
+                                                                         E.1.2    Proje zaman çizelgesini hazırlar.
+                               E.1        Projeye teknik destek vermek
+                                                                                  Tasarımı tamamlanmış ve onaylanmış projenin malzeme ve hizmet sağlayıcı
+                                                                         E.1.3
+                                                                                  listesine göre malzemelerin ve hizmetin tedarik edilmesini sağlar.
+
+                                                                         E.2.1    Proje dokümanlarının güncel olup olmadığını kontrol eder, güncel değilse
+                                                                                  günceller veya güncellenmesini sağlar.
+                                                                         E.2.2    Proje maliyetini belirli aralıklarla kontrol eder.
+
+                                                                                  Projenin planlanan zamana ve teknik şartlara uygun ilerlemesini sağlar, gerekli
+      Tanımlanmış proje        E.2        Proje denetimi yapmak          E.2.3
+                                                                                  kontrolleri yapar.
+E     faaliyetlerini yapmak
+                                                                                  Projeyle ilgili alınan önlemleri (zaman, maliyet, kalite vb.) uygular veya
+                                                                         E.2.4
+                                                                                  uygulanmasını sağlar, gerekli kontrolleri yapar.
+                                                                         E.2.5    Projede kullanılan malzemelerin uygunluğunu kontrol eder.
+                                                                         E.2.6    Denetim süreçleri hakkında ilgili birime sürekli bilgi verir, gerekli kayıtları tutar.
+                                                                                  Proje ile ilgili kullanıcı dokümanlarını (kullanım kılavuzunu, bakım talimatını,
+                                                                         E.3.1
+                                                                                  yedek parça listesini, şemaları vb.) hazırlar.
+                               E.3        Projeyi teslim etmek                    Test ve kontrol işlemleri tamamlanmış projeyi son kullanıcıya teslim eder, ilgili
+                                                                         E.3.2
+                                                                                  kayıtları tutar.
+                                                                         E.3.3    Son kullanıcı eğitimini planlar ve eğitim programını hazırlar.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2011                                                                                                                   Sayfa 15
+
+Mekatronik Sistem Operatörü (Seviye 5)                                         11UMS0152-5 / 09.08.2011/ 00
+Ulusal Meslek Standardı                                  Referans Kodu / Onay Tarihi / Rev. No
+
+Görevler                       İşlemler                                    Başarım Ölçütleri
+
+Ko
+      Adı                      Kod        Adı                              Kod      Açıklama
+d
+                                                                           F.1.1    Mevcut yazılım ve donanımın yapılacak tasarıma uygunluğunu kontrol eder.
+                               F.1        Teknik dokümanları
+                                          hazırlamak                       F.1.2    Uygun değilse gerekli revizyonu yapar veya yapılmasını sağlar.
+                                                                           F.2.1    Tasarım ile ilgili teknik hesaplamaları yapar.
+                                                                           F.2.2    Tasarımın çalışma prensibine uygun akış şemasını (fonksiyon şemasını) hazırlar.
+                                                                           F.2.3    Teknik hesaplara uygun malzeme ve parça seçimini yapar.
+                                                                           F.2.4    Mekanik parçalarla ilgili teknik resimleri çizer.
+                                          Tanımlanmış mekanik,             F.2.5    Hidrolik ve pnömatik devre şeması çizer.
+                               F.2        pnömatik, hidrolik ve elektrik   F.2.6    Elektrik devre şeması çizer.
+                                          tasarım yapmak
+                                                                                    Tasarımın teknik şartnameye uygunluğunu kontrol eder, simülasyon yazılımı
+                                                                           F.2.7
+                                                                                    kullanır.
+      Tanımlanmış hücresel
+F     tasarım faaliyetlerini                                               F.2.8    Tasarım ile ilgili kayıtları tutar.
+      yürütmek
+                                                                           F.2.9    İlgili birimden tasarımın onayını alır.
+
+                                                                           F.3.1    Akış şemasını (fonksiyon şemasını) alır.
+                                                                                    Tasarıma ve müşteri beklentilerine göre mekatronik ürün ve mekatronik üretim
+                                                                           F.3.2
+                                                                                    sistemlerinin çalışma mantığını tanımlayan algoritmayı alır.
+
+                                          Tanımlanmış yazılım                       Seçilen elektrik ve elektronik malzemelere, parçalara, tanımlanan mantığa ve ara
+                               F.3                                         F.3.3
+                                          geliştirmek                               yüzlere göre yazılımı geliştirir.
+                                                                           F.3.4    Oluşturduğu yazılımı sisteme yükler.
+                                                                                    Yüklediği yazılımın beklentilere uygunluğunu test eder ve varsa uygunsuzlukları
+                                                                           F.3.5
+                                                                                    giderir.
+                                                                           F.3.6    Program ile ilgili onayı alır.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2011                                                                                                                 Sayfa 16
+
+Mekatronik Sistem Operatörü (Seviye 5)                                           11UMS0152-5 / 09.08.2011/ 00
+Ulusal Meslek Standardı                                    Referans Kodu / Onay Tarihi / Rev. No
+
+Görevler                         İşlemler                                 Başarım Ölçütleri
+
+Ko
+      Adı                        Kod        Adı                           Kod      Açıklama
+d
+                                                                          G.1.1    Montajı yapılacak mekatronik ürün veya mekatronik üretim sistemleri ile ilgili
+                                                                                   teknik dokümanları alır.
+                                                                                   Parça listesine göre yapacağı montaj parçalarının doğruluğunu ve eksik olup
+                                                                          G.1.2    olmadığını kontrol eder, eksiklik durumunda ilgili birime bilgi verir ve
+                                 G.1        Montaj öncesi hazırlık                 eksikliklerin giderilmesini sağlar.
+                                            yapmak
+                                                                                   Talimatların uygunluğunu kontrol eder, uygunsuzluk durumunda ilgili birime bilgi
+                                                                          G.1.3
+                                                                                   verir ve düzeltilmesini sağlar.
+                                                                                   Montaj çalışmalarında kullanacağı ekipmanı hazırlar, çalışıp çalışmadıklarını
+                                                                          G.1.4
+                                                                                   kontrol eder, varsa uygunsuzluğu giderir veya giderilmesini sağlar.
+                                                                                   Sabit ve hareketli parçaların boyut ve tolerans kontrollerini yapar, gerekli
+                                                                          G.2.1    durumlarda uygun imalat yöntemlerini (talaşlı ve talaşsız imalat) kullanarak
+      Mekatronik ürün ve                                                           uygunsuzlukları giderir veya giderilmesini sağlar.
+      mekatronik üretim                                                            Hareketli parçaların işlevsel kontrolünü yapar, uygunsuzluk durumunda giderir
+                                                                          G.2.2
+G     sistemlerinin üretiminde                                                     veya giderilmesini sağlar.
+      montaj yapmak              G.2        Mekanik montaj yapmak                  Talimatlarda ve teknik dokümanlarda belirtilen şekilde mekatronik ürün ve
+      (Devamı var)                                                        G.2.3
+                                                                                   mekatronik üretim sistemlerinin mekanik montajını yapar veya yapılmasını sağlar.
+                                                                                   Elektrik motorlarının, sensörlerin ve diğer otomasyon ekipmanının mekanik
+                                                                          G.2.4
+                                                                                   montajını talimatlara göre yapar veya yapılmasını sağlar.
+                                                                          G.2.5    Mekanik montaj ile ilgili tüm kontrolleri yapar ve kayıtları tutar.
+                                                                          G.3.1    Mekatronik ürün ve mekatronik üretim sistemlerini oluşturacak hidrolik ve
+                                                                                   pnömatik parçaların ön montajını yapar veya yapılmasını sağlar.
+                                                                                   Talimatlarda ve teknik dokümanlarda belirtilen şekilde hidrolik ve pnömatik
+                                            Hidrolik ve pnömatik montaj   G.3.2
+                                 G.3                                               parçaların montajını yapar veya yapılmasını sağlar.
+                                            yapmak
+                                                                                   Devre şemalarına göre hidrolik ve pnömatik tesisat montajını yapar veya
+                                                                          G.3.3
+                                                                                   yapılmasını sağlar.
+                                                                          G.3.4    Akışı güvence altına alacak şekilde bağlantı noktalarını kontrol eder.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2011                                                                                                                   Sayfa 17
+
+Mekatronik Sistem Operatörü (Seviye 5)                                           11UMS0152-5 / 09.08.2011/ 00
+Ulusal Meslek Standardı                                    Referans Kodu / Onay Tarihi / Rev. No
+
+Görevler                         İşlemler                                    Başarım Ölçütleri
+
+Ko
+      Adı                        Kod        Adı                              Kod      Açıklama
+d
+
+                                                                             G.4.1    Pano üzerinde kesme, delme vb. projeye göre mekanik işlemler yapar veya
+                                                                                      yapılmasını sağlar.
+
+                                                                             G.4.2    Elektromekanik, elektrik ve elektronik parçaları yerleşim planına göre panoya
+                                                                                      monte eder veya monte edilmesini sağlar.
+                                                                                      Elektrik devre şemasına göre kabloları hazırlar ve pano içi kablo bağlantılarını
+                                                                             G.4.3
+                                                                                      yapar veya yapılmasını sağlar.
+                                 G.4        Elektrik pano montajı yapmak     G.4.4    Projeye uygun şekilde pano içi etiketleme işlemini yapar veya yapılmasını sağlar
+                                                                             G.4.5    Kablo bağlantılarını devre şemasına göre kontrol eder.
+
+                                                                             G.4.6    Panoya enerji verir ve bağlantıların doğruluğunu test eder.
+      Mekatronik ürün ve
+      mekatronik üretim                                                      G.4.7    Yetkisi dahilinde sisteme yazılım ve/veya parametre listesi yükler ve test eder.
+G
+      sistemlerinin üretiminde
+      montaj yapmak                                                          G.4.8    Elektrik pano montajı ile ilgili kayıtları tutar.
+                                                                             G.5.1    Kablo kanallarının mekanik montajını yapar veya yapılmasını sağlar.
+                                                                             G.5.2    Tesisat montajı için gerekli kabloların hazırlanmasını sağlar.
+                                 G.5        Elektrik tesisatının montajını
+                                                                             G.5.3    Devre şemasına göre kablo bağlantılarını yapar veya yapılmasını sağlar.
+                                            yapmak
+                                                                                      Projeye uygun etiketleme işlemini yapar veya yapılmasını sağlar, kablo
+                                                                             G.5.4
+                                                                                      bağlantılarını kontrol eder.
+
+                                                                             G.6.1    Montajı tamamlanmış mekatronik ürün ve mekatronik üretim sistemlerinin
+                                            Montaj test ve kontrollerini              fonksiyon testlerini ve kontrollerini yapar.
+                                 G.6
+                                            yapmak
+                                                                             G.6.2    Test ve kontrollerle ilgili kayıtları tutar.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2011                                                                                                                      Sayfa 18
+
+Mekatronik Sistem Operatörü (Seviye 5)                                               11UMS0152-5 / 09.08.2011/ 00
+Ulusal Meslek Standardı                                        Referans Kodu / Onay Tarihi / Rev. No
+
+Görevler                            İşlemler                                   Başarım Ölçütleri
+
+Ko
+      Adı                           Kod        Adı                             Kod      Açıklama
+d
+                                                                               H.1.1    Test ve kontrol iş emrini ve ilgili dokümanlarını alır.
+                                    H.1        Test ve kontrol için hazırlık
+                                               yapmak                                   Test ve kontrolde kullanılacak cihaz ve ekipmanın uygunluğunu kontrol eder,
+                                                                               H.1.2
+                                                                                        uygunsuzluk durumunda giderir veya giderilmesini sağlar.
+
+                                                                               H.2.1    Ön kabul için üretimi tamamlanmış mekatronik ürün ve mekatronik üretim
+                                                                                        sistemlerinde örnek ürün üretimi yapar veya yapılmasını sağlar.
+      Test ve kontrol işlemlerini                                              H.2.2    Nihai kabul için üretimi tamamlanmış mekatronik ürün ve mekatronik üretim
+H                                                                                       sistemlerinde seri üretim yapar veya yapılmasını sağlar.
+      yapmak
+                                               Ön kabul, nihai kabul test ve            Mekatronik ürün ve mekatronik üretim sistemlerinin teknik şartnamede belirtilen
+                                    H.2                                        H.2.3    kriterleri karşılayıp karşılamadığını talimat ve kontrol dokümanlarına göre test ve
+                                               kontrollerini yapmak
+                                                                                        kontrol eder.
+                                                                               H.2.4    Kriterlerin karşılanmaması durumunda ilgili birime bilgi verir ve uygunsuzluğun
+                                                                                        giderilmesini sağlar.
+                                                                               H.2.5    Test ve kontrollerle ilgili dokümanları tutar.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2011                                                                                                                      Sayfa 19
+
+Mekatronik Sistem Operatörü (Seviye 5)                                           11UMS0152-5 / 09.08.2011/ 00
+Ulusal Meslek Standardı                                    Referans Kodu / Onay Tarihi / Rev. No
+
+Görevler                         İşlemler                                    Başarım Ölçütleri
+
+Ko
+      Adı                        Kod        Adı                              Kod      Açıklama
+d
+
+                                                                             I.1.1    Sökülecek mekatronik ürün veya mekatronik üretim sistemi ile ilgili sökme
+                                                                                      talimatını, montaj resmini, devre şemasını alır ve uygunluğunu kontrol eder.
+                                                                                      Sökme işleminde kullanılacak ekipmanı hazırlar, çalışıp çalışmadıklarını kontrol
+                                                                             I.1.2    eder veya edilmesini sağlar, uygunsuzluk durumunda giderir veya giderilmesini
+                                                                                      sağlar.
+                                                                                      Çalışma sahası ile ilgili gerekli güvenlik önlemlerini alır veya alınmasını sağlar,
+                                                                             I.1.3
+                                                                                      gerekli kontrolleri yapar.
+                                            Mekatronik ürün ve                        Hareketli kısımları talimatlarda belirtilen şekilde güvenli konuma alır veya
+                                                                             I.1.4
+                                 I.1        mekatronik üretim sistemlerini            alınmasını sağlar.
+                                            sökmek                           I.1.5    Sistem yazılımının yedeğini alır.
+      Mekatronik ürün ve                                                     I.1.6    Sökme talimatında belirtilen diğer önlemleri alır veya alınmasını sağlar.
+      mekatronik üretim                                                      I.1.7    Parçaları işaretleyerek tanımlar veya tanımlanmasını sağlar.
+I     sistemlerinin yerini
+                                                                                      Talimatlarda belirtilen şekilde mekatronik ürün ve mekatronik üretim sistemlerini
+      değiştirmek (Devamı var)                                               I.1.8
+                                                                                      söker veya sökülmesini sağlar.
+
+                                                                             I.1.9    Korunması gereken parçalarla ilgili önlemleri alır veya alınmasını sağlar, ilgili
+                                                                                      kayıtları tutar.
+                                                                             I.2.1    Taşınacak parçaların paketleme işlemlerini yapar veya yapılmasını sağlar.
+                                                                             I.2.2    Taşıma aracının uygunluğunu talimata göre kontrol eder.
+                                            Mekatronik ürün ve                        Parçaların taşıma talimatına uygun olarak taşıyıcı araca yüklenmesini veya
+                                                                             I.2.3
+                                 I.2        mekatronik üretim sistemlerini            indirilmesini sağlar ve kontrol eder.
+                                            taşımak
+                                                                             I.2.4    Taşıma ile ilgili belirtilen güvenlik önlemlerinin alınmasını sağlar ve kontrol eder.
+
+                                                                             I.2.5    Taşıma ile ilgili kayıtları tutar.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2011                                                                                                                      Sayfa 20
+
+Mekatronik Sistem Operatörü (Seviye 5)                                         11UMS0152-5 / 09.08.2011/ 00
+Ulusal Meslek Standardı                                  Referans Kodu / Onay Tarihi / Rev. No
+
+Görevler                       İşlemler                                    Başarım Ölçütleri
+
+Ko
+      Adı                      Kod        Adı                              Kod      Açıklama
+d
+
+                                          Mekatronik ürün ve               I.3.1    Kurma işleminde kullanılacak ekipmanı hazırlar veya hazırlanmasını sağlar.
+                               I.3        mekatronik üretim sistemlerini            Çalışma sahası ile ilgili gerekli güvenlik önlemlerini alır veya alınmasını sağlar ve
+                                          kurmak                           I.3.2    talimatlara göre mekatronik ürün veya üretim sistemini kurar veya kurulmasını
+                                                                                    sağlar; ilgili kayıtları tutar.
+                                                                           I.4.1    Devreye alma talimatında belirtilen ekipmanı hazırlar/hazırlanmasını sağlar.
+                                                                                    Elektrik, hidrolik ve pnömatik enerji kaynaklarını ve bu enerjileri sağlayan
+                                                                           I.4.2    kaynakların bileşenlerinin talimatlara uygunluğunu kontrol eder, uygunsuzlukları
+                                                                                    giderir veya giderilmesini sağlar.
+
+      Mekatronik ürün ve                                                   I.4.3    Talimatlara göre sisteme enerji verilebilir durumda olup olmadığını kontrol eder,
+      mekatronik üretim                                                             uygunsuzluk varsa giderir veya giderilmesini sağlar.
+I
+      sistemlerinin yerini                                                 I.4.4    Yetkisi dahilinde sisteme elektrik ve pnömatik enerjisini verir.
+      değiştirmek                         Mekatronik ürün ve
+                                                                           I.4.5    Sistemdeki enerji değerlerini (akım, gerilim, basınç, debi vb.) kontrol eder.
+                               I.4        mekatronik üretim sistemlerini
+                                          devreye almak                             Sisteme uygun en düşük pnömatik ve hidrolik enerji seviyelerinde sistemi çalıştırır
+                                                                           I.4.6
+                                                                                    veya çalıştırılmasını sağlar.
+
+                                                                           I.4.7    Talimatlarda belirtilen fonksiyon testlerini yapar veya yapılmasını sağlar,
+                                                                                    uygunsuzlukları giderir veya giderilmesini sağlar.
+                                                                           I.4.8    Mekatronik üretim sistemlerinde örnek ürün üretilmesini sağlar.
+                                                                                    Örnek ürünün özelliklerini teknik dokümanlara göre kontrol eder, uygunsuzluk
+                                                                           I.4.9
+                                                                                    durumunda mekatronik üretim sistemlerinde gerekli ayarlamaları yapar.
+                                                                           I.4.10   Devreye alma ile ilgili kayıtları tutar.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2011                                                                                                                   Sayfa 21
+
+Mekatronik Sistem Operatörü (Seviye 5)                                           11UMS0152-5 / 09.08.2011/ 00
+Ulusal Meslek Standardı                                    Referans Kodu / Onay Tarihi / Rev. No
+
+Görevler                         İşlemler                                   Başarım Ölçütleri
+
+Ko
+      Adı                        Kod        Adı                             Kod      Açıklama
+d
+
+                                                                            J.1.1    Bakım yapılacak mekatronik ürün veya mekatronik üretim sisteminin talimatlarını
+                                 J.1        Bakım planı yapmak                       inceler.
+                                                                            J.1.2    Bakım planlarını hazırlar.
+                                                                                     Bakım veya onarım talimatında belirtilen yedek parçaları hazırlar veya
+                                            Bakım ve onarım hazırlığı       J.2.1
+                                 J.2                                                 hazırlanmasını sağlar ve gerekli kontrolleri yapar.
+                                            yapmak
+                                                                            J.2.2    Bakım veya onarım ile ilgili güvenlik önlemlerini alır.
+
+                                                                            J.3.1    Bakım programını alır ve iş talimatına göre parçaların bakımını yapar veya
+                                                                                     yapılmasını sağlar.
+                                            Mekatronik ürün ve              J.3.2    Bakım esnasında tespit edilen uygunsuzlukları giderir veya giderilmesini sağlar.
+                                 J.3        mekatronik üretim
+                                            sistemlerinin bakımını yapmak            Mekatronik ürün ve mekatronik üretim sistemlerinin talimatlarda belirtilen şekilde
+                                                                            J.3.3
+      Mekatronik ürün ve                                                             çalışıp çalışmadığını kontrol eder.
+      mekatronik üretim                                                     J.3.4    Bakım ile ilgili kayıtları tutar.
+      sistemlerinin bakımını,                                               J.4.1    Arıza ile ilgili bilgileri alır ve arızayı tanımlar.
+J     onarımını ve revizyonunu
+                                                                            J.4.2    Sistemin teknik dokümanlarını ilgili birimden alır ve inceler.
+      yapmak
+      (Devamı var)                                                          J.4.3    Arızaya sebep oluşturabilecek olası nedenleri belirler ve olasılıkları kontrol ederek
+                                                                                     arızayı tespit eder.
+                                                                            J.4.4    Onarım hazırlığını yapar veya yapılmasını sağlar.
+                                            Mekatronik ürün ve                       Ayarları bozulmuş ekipmanın ayarlarını talimatlara göre yapar veya yapılmasını
+                                            mekatronik üretim               J.4.5
+                                 J.4                                                 sağlar.
+                                            sistemlerinin onarımını
+                                            yapmak                                   Arızalı parçayı talimata göre onarır veya onarılmasını sağlar veya yenisi ile
+                                                                            J.4.6
+                                                                                     değiştirir veya değiştirilmesini sağlar.
+
+                                                                            J.4.7    Yetkisi dahilinde sisteme yazılım ve/veya parametre listesi yükler veya
+                                                                                     yüklenmesini sağlar.
+                                                                            J.4.8    Sistemin çalışır durumda olup olmadığını kontrol eder.
+                                                                            J.4.9    Arıza ve onarım ile ilgili kayıtları tutar.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2011                                                                                                                    Sayfa 22
+
+Mekatronik Sistem Operatörü (Seviye 5)                                          11UMS0152-5 / 09.08.2011/ 00
+Ulusal Meslek Standardı                                   Referans Kodu / Onay Tarihi / Rev. No
+
+Görevler                         İşlemler                                 Başarım Ölçütleri
+
+Ko
+      Adı                        Kod        Adı                           Kod      Açıklama
+d
+                                                                                   Revizyonu yapılacak mekatronik ürün veya mekatronik üretim sistemi ile ilgili
+                                                                          J.5.1    teknik dokümanları (revizyon talimatı, revizyon resmi, parça listesi ve devre
+                                                                                   şemaları) alır.
+                                                                                   Parça listesine göre yapacağı revizyon çalışmasında kullanacağı parçalarının
+                                                                          J.5.2    doğruluğunu ve eksik olup olmadığını kontrol eder, eksiklik durumunda ilgili
+                                                                                   birime bilgi verir ve eksikliklerin giderilmesini sağlar.
+                                                                          J.5.3    Sistem yazılımının yedeğini alır.
+                                            Mekatronik ürün ve                     Talimatlara göre mekanik, hidrolik, pnömatik, elektrik ve elektronik revizyonu
+                                                                          J.5.4
+                                            mekatronik üretim                      yapar.
+      Mekatronik ürün ve         J.5
+                                            sistemlerinin revizyonunu     J.5.5    Yazılımda gerekli revizyonu yapar, yazılımı sisteme yükler ve kontrol eder.
+      mekatronik üretim                     yapmak
+      sistemlerinin bakımını,                                             J.5.6    Revizyonu tamamlanmış hücresel bileşenin, fonksiyon testlerini yapar.
+J
+      onarımını ve revizyonunu                                            J.5.7    Mekatronik ürün ve mekatronik üretim sistemlerinin fonksiyon testini yapar.
+      yapmak                                                                       Mekatronik ürünlerin ve mekatronik üretim sistemlerinin teknik şartnamede
+                                                                          J.5.8
+                                                                                   belirtilen kriterleri karşılayıp karşılamadığını test ve kontrol eder.
+
+                                                                          J.5.9    Örnek ürün üretir veya üretilmesini sağlar, ürünün teknik şartnamede belirtilen
+                                                                                   kriterleri karşılayıp karşılamadığını kontrol eder.
+                                                                          J.5.10   Revizyon ile ilgili kayıtları tutar.
+                                                                          J.6.1    İlgili birimden kritik yedek parça stok listesini alır.
+                                            Yedek parça stok kontrolünü   J.6.2    Yedek parça stok deposunu liste ile karşılaştırır ve eksikleri tespit eder.
+                                 J.6
+                                            yapmak                                 Eksik olan yedek parçaların malzeme sağlayıcı listesine göre tedarik edilmesini
+                                                                          J.6.3
+                                                                                   sağlar.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2011                                                                                                                    Sayfa 23
+
+Mekatronik Sistem Operatörü (Seviye 5)                                          11UMS0152-5 / 09.08.2011/ 00
+Ulusal Meslek Standardı                                   Referans Kodu / Onay Tarihi / Rev. No
+
+Görevler                        İşlemler                                    Başarım Ölçütleri
+
+Ko
+      Adı                       Kod        Adı                              Kod      Açıklama
+d
+                                                                            K.1.1    Eğitim ihtiyaçlarını ilgili birime iletir.
+
+                                K.1        Eğitim çalışmalarına katılmak    K.1.2    Planlanan eğitim çalışmalarına katılır.
+
+                                                                            K.1.3    Mesleği ile ilgili yenilikleri takip eder ve öğrenir.
+      Mesleki gelişim
+K                                          Astlarına, yardımcı elemanlara   K.2.1    Bilgi ve deneyimlerini birlikte çalıştığı kişilere aktarır, eğitimleri uygular.
+      faaliyetlerini yürütmek
+                                K.2        ve diğer çalışanlara mesleki
+                                           eğitimler vermek                 K.2.2    Birlikte çalıştığı kişilerin gelişimine katkıda bulunur.
+
+                                                                            K.3.1    Son kullanıcı eğitim programını yapar.
+                                K.3        Son kullanıcı eğitimi vermek
+                                                                            K.3.2    Makine başında talimatlara uygun eğitimi son kullanıcıya verir.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2011                                                                                                                       Sayfa 24
+
+Mekatronik Sistem Operatörü (Seviye 5)                    11UMS0152-5 / 09.08.2011/ 00
+Ulusal Meslek Standardı              Referans Kodu / Onay Tarihi / Rev. No
+
+3.2. Kullanılan Araç, Gereç ve Ekipman
+
+1.    Antistatik (ESD) ekipman (topraklama kablosu, bilezik, önlük, masa örtüsü vb.)
+2.    Bağlama elemanları (cıvata, somun, vida, perçin vb.)
+3.    Bakım onarım katalogları
+4.    Bezler ve emici malzemeler
+5.    Bilgisayar ve bilgisayar yazılımları
+6.    Çeşitli anahtar takımları
+7.    Elektrikli el aletleri
+8.    Fener
+9.    Form çeşitleri
+10.   Hidrolik el aletleri
+11.   İkaz levhaları
+12.   İletişim cihazları
+13.   Kaldırma ve taşıma ekipmanı
+14.   Kaynak makinesi
+15.   Kırtasiye malzemeleri
+16.   Kişisel koruyucu donanım ( baret, koruyucu burunlu ayakkabı, eldiven, gaz maskesi,
+      kulak tıkacı, siperlik, koruyucu gözlük, toz maskesi, koruyucu elbise)
+17.   Mekanik el aletleri
+18.   Merdiven
+19.   Pnömatik el aletleri
+20.   Su terazisi
+21.   Şablon çeşitleri
+22.   Teknik çizim ve dokümanlar
+23.   Temel el aletleri
+24.   Temizlik malzemeleri
+25.   Test ve ölçü aletleri
+
+3.3. Bilgi ve Beceriler
+
+1.    Acil durum bilgisi
+2.    Analitik düşünme yeteneği
+3.    Araç, gereç ve ekipman kullanım bilgi ve becerisi
+4.    Atıkların kaynakta doğru ayrılması, geri dönüşüm faaliyetleri bilgisi
+5.    Basit kaynak yapma bilgi ve becerisi
+6.    Bilgisayar ve yazılım kullanım bilgi ve becerisi
+7.    Çalışma ve kontrol prosedürleri bilgisi
+8.    Çevre koruma yöntemleri bilgisi
+9.    Devre şemaları okuma bilgisi
+10.   Doğal kaynakların (su, elektrik, doğalgaz, hammaddeler vb.) etkin kullanımı bilgisi
+11.   Ekip içinde çalışma becerisi
+12.   Ekipman, malzeme koruma ve temizlik bilgisi
+13.   El aletleri ile güvenli çalışma bilgi ve becerisi
+14.   El becerisi
+
+© Mesleki Yeterlilik Kurumu, 2011                                                    Sayfa 25
+
+Mekatronik Sistem Operatörü (Seviye 5)                       11UMS0152-5 / 09.08.2011/ 00
+Ulusal Meslek Standardı                                                                         Refera
+
+15.   El ve göz ile muayene esasları bilgisi
+16.   Elektrik bilgisi
+17.   Elektrohidrolik bilgisi
+18.   Elektromekanik bilgisi
+19.   Elektronik bilgisi
+20.   Elektropnömatik bilgisi
+21.   Elleçleme, taşıma ve sabitleme donanımını güvenli şekilde kullanım bilgi ve becerisi
+22.   ESD Bilgisi
+23.   Hidrolik bilgisi
+24.   Hijyen bilgisi
+25.   İlkyardım bilgisi
+26.   İş organizasyonu bilgi ve becerisi
+27.   İş sağlığı ve güvenliği bilgisi
+28.   İşyeri çalışma talimatları bilgisi
+29.   Kalite dokümantasyonu, teknik spesifikasyonlar bilgisi
+30.   Kalite kontrol prensipleri bilgisi
+31.   Kalite yönetim sistemi bilgisi
+32.   Karar verme yeteneği
+33.   Kayıt tutma bilgi ve becerisi
+34.   Kimyasal maddelerle güvenli çalışma bilgisi
+35.   Lehimcilik bilgi ve becerisi
+36.   Malzeme bilgisi
+37.   Mekanik bilgisi
+38.   Mesleki matematik bilgisi
+39.   Mesleki terim bilgisi
+40.   Müşteri ile iletişim kurma becerisi
+41.   Organizasyon bilgi ve becerisi
+42.   Öğrenme, öğretme ve kendini geliştirme becerisi
+43.   Ölçme ve kontrol bilgisi
+44.   Ölçme ve kontrol cihazlarının kullanımı ve korunması ile ilgili bilgi ve beceri
+45.   Ölçü aletlerinin kullanımı ve korunması bilgisi
+46.   Planlama bilgi ve becerisi
+47.   Pnömatik bilgisi
+48.   Sektöre ve işyerine özel ulusal ve uluslararası talimatlar ve standartlar bilgisi
+49.   Sınırlı tasarım yapma bilgi ve becerisi
+50.   Sınırlı yazılım geliştirme, revizyon yapma, yedekleme ve yükleme bilgi ve becerisi
+51.   Sistematik arıza arama bilgi ve becerisi
+52.   Standart ölçüler bilgisi
+53.   Takım tezgahlarını kullanma bilgi ve becerisi
+54.   Talimat hazırlama becerisi
+55.   Teknik dokümanları hazırlama bilgi ve becerisi
+56.   Teknik dokümanları okuma ve anlama bilgi ve becerisi
+57.   Temel çalışma mevzuatı bilgisi
+58.   Temel kalibrasyon ve doğrulama bilgisi
+
+© Mesleki Yeterlilik Kurumu, 2011                                                    Sayfa 26
+
+Mekatronik Sistem Operatörü (Seviye 5)                      11UMS0152-5 / 09.08.2011/ 00
+Ulusal Meslek Standardı                                                                        Refera
+
+59.   Yangın önleme, yangınla mücadele, acil durum ve tahliye bilgisi
+60.   Yazılı ve sözlü iletişim yeteneği
+61.   Yönetim bilgi ve becerisi
+62.   Zamanı iyi kullanma becerisi
+
+3.4. Tutum ve Davranışlar
+
+1.    Acil ve stresli durumlarda soğukkanlı ve sakin olmak
+2.    Amirlerine doğru ve zamanında bilgi aktarmak
+3.    Bilgi ve tecrübesi dahilinde karar vermek
+4.    Çevre, kalite ve İSG mevzuatında yer alan düzenlemeleri benimsemek
+5.    Detaylara özen göstermek
+6.    Eğitmeye ve öğretmeye istekli olmak
+7.    Ekip içinde uyumlu çalışmak ve ekipleri yönlendirmek
+8.    Gerekli ve acil durumlarda donanımın çalışmasını durdurmak
+9.    İş disiplinine sahip olmak
+10.   İşletme kaynaklarının kullanımı ve geri kazanım konusunda duyarlı olmak
+11.   İşyeri çalışma prensiplerine uymak
+12.   İşyerine ait araç, gereç ve ekipmanın kullanımına ve korunmasına özen göstermek
+13.   Kendi ve diğer kişilerin güvenliğini gözetmek
+14.   Makine, cihaz ve aparatların limitlerini zorlamamak, limitleri dahilinde çalışmak
+15.   Mesleği ile ilgili etik kurallara uymak
+16.   Mesleki gelişim için araştırmaya istekli olmak
+17.   Olumsuz çevresel etkileri belirlemek
+18.   Programlı ve düzenli çalışmak
+19.   Risk faktörleri konusunda duyarlı davranmak
+20.   Sorumluluklarını bilmek ve zamanında yerine getirmek
+21.   Süreç kalitesine özen göstermek
+22.   Talimat ve kılavuzlara uymak
+23.   Taşıma ve kaldırma donanımını doğru şekilde kullanmak
+24.   Tehlike durumlarını algılayıp değerlendirmek ve ilgilileri bilgilendirmek
+25.   Temizlik, düzen ve işyeri tertibine özen göstermek
+26.   Vardiya değişimlerinde etkili, açık ve doğru şekilde bilgi paylaşmak
+27.   Yetkisinde olmayan uygunsuzluklar hakkında ilgilileri bilgilendirmek
+28.   Zamanı verimli bir şekilde kullanmak
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2011                                                   Sayfa 27
+
+Mekatronik Sistem Operatörü (Seviye 5)                   11UMS0152-5 / 09.08.2011/ 00
+Ulusal Meslek Standardı                                                                     Refera
+
+4. ÖLÇME, DEĞERLENDİRME VE BELGELENDİRME
+
+Mekatronik Sistem Operatörü (Seviye 5) meslek standardını esas alan ulusal yeterliliklere
+göre belgelendirme amacıyla yapılacak ölçme ve değerlendirme, gerekli çalışma şartların
+sağlandığı ölçme ve değerlendirme merkezlerinde yazılı ve/veya sözlü teorik ve uygulamalı
+olarak gerçekleştirilecektir.
+
+Ölçme ve değerlendirme yöntemi ile uygulama esasları bu meslek standardına göre
+hazırlanacak ulusal yeterliliklerde detaylandırılır. Ölçme ve değerlendirme ile
+belgelendirmeye ilişkin işlemler Mesleki Yeterlilik, Sınav ve Belgelendirme Yönetmeliği
+çerçevesinde yürütülür.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2011                                               Sayfa 28

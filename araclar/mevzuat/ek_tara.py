@@ -31,14 +31,14 @@ import requests
 from bs4 import BeautifulSoup
 
 KOK = pathlib.Path(__file__).resolve().parents[2]
-sys.path[:0] = [str(KOK / "araclar" / "mevzuat"), str(KOK / "araclar" / "ocr"), str(KOK / "araclar" / "donustur")]
+sys.path[:0] = [str(KOK / "araclar" / "mevzuat"), str(KOK / "araclar" / "donustur")]
 from mevzuat_tara import harf_say, html_metin, iframe_url, metin_zayif, norm, pdf_metin, slug  # noqa: E402
 
 DURUM = pathlib.Path(__file__).with_name("_ek_durum.json")
 KLASORLER = ["tebligler/tum", "tebligler/ilgili", "tebligler/genel-tebligler", "yonetmelikler/tum", "yonetmelikler/ilgili",
              "kanunlar/khk", "kanunlar/mulga"]
 KAYNAK_RE = re.compile(r"^KAYNAK: https://www\.mevzuat\.gov\.tr/mevzuat\?MevzuatNo=([^&\s]+)&MevzuatTur=(\d+)&MevzuatTertip=(\d+)")
-UZANTI = {".pdf", ".doc", ".docx", ".rtf", ".xls", ".xlsx", ".htm", ".html", ".zip", ".rar"}
+UZANTI = {".pdf", ".doc", ".docx", ".rtf", ".xls", ".xlsx", ".htm", ".html", ".zip", ".rar", ".ppt", ".pptx"}
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"
 ARALIK = 1.2                      # aynı siteye iki istek arasındaki en kısa süre (sn)
 EN_BUYUK = 50 * 1024 * 1024       # tek metin dosyası sınırı (bayt)
@@ -199,13 +199,17 @@ def tur_bul(veri, url):
         with tempfile.TemporaryFile() as f:
             f.write(veri)
             adlar = " ".join(zipfile.ZipFile(f).namelist())
-        return ".docx" if "word/document" in adlar else ".xlsx" if "xl/workbook" in adlar else ".zip"
+        return ".docx" if "word/document" in adlar else ".xlsx" if "xl/workbook" in adlar else ".pptx" if "ppt/presentation" in adlar else ".zip"
     if b.startswith(b"\xd0\xcf\x11\xe0"):
         # Word belgesine gömülü Excel tablosu, Excel belgesine gömülü Word nesnesi olabilir: ikisi de varsa uzantıya bakılır
+        if "PowerPoint Document".encode("utf-16-le") in veri:
+            return ".ppt"
         kelime, kitap = ("WordDocument".encode("utf-16-le") in veri, "Workbook".encode("utf-16-le") in veri)
         if kelime != kitap:
             return ".doc" if kelime else ".xls"
         return ".xls" if uz in (".xls", ".xlsx") else ".doc"
+    if b.startswith((b"\xff\xfe", b"\xfe\xff")):
+        b = veri[:4096].decode("utf-16", "ignore").encode()
     if re.search(rb"<(!doctype|html|head|body|table|meta)", b, re.I):
         # Word/Excel'den kaydedilmiş HTML dosyaları gerçektir; sitenin hata sayfası değildir
         if uz in (".htm", ".html") or re.search(rb"microsoft|mso-|office", veri[:20000], re.I):
@@ -215,6 +219,8 @@ def tur_bul(veri, url):
 
 
 def html_coz(veri):
+    if veri[:2] in (b"\xff\xfe", b"\xfe\xff"):
+        return veri.decode("utf-16", "replace")
     m = re.search(rb"charset=[\"']?([\w-]+)", veri[:3000], re.I)
     for k in ((m.group(1).decode() if m else "utf-8"), "utf-8", "cp1254"):
         try:
@@ -269,7 +275,7 @@ def taranmis(metin, pdf, ofis=False):
     return metin_zayif(metin, pdf)
 
 
-def cevir(veri, url, derinlik=0):
+def cevir(veri, url, derinlik=0, gorulen=()):
     """(metin, yöntem). Metin katmanı yetersiz PDF'te OcrGerek."""
     uz = tur_bul(veri, url)
     if uz == ".pdf":
@@ -283,7 +289,13 @@ def cevir(veri, url, derinlik=0):
         f = pathlib.Path(d) / ("a" + uz)
         f.write_bytes(veri)
         if uz in (".zip", ".rar"):
-            return arsiv(f, d, url, derinlik)
+            return arsiv(f, d, derinlik, gorulen)
+        if uz in (".ppt", ".pptx"):
+            veri = soffice(f, "pdf", tempfile.mkdtemp(dir=d)).read_bytes()
+            t = pdf_metin(veri)
+            if taranmis(t, veri, ofis=True):
+                raise OcrGerek(veri)
+            return t.replace("\f", "\n"), "LibreOffice PDF çıktısı ve pdftotext"
         from office_md import excel_metin, markitdown_metin
         if uz in (".xls", ".xlsx"):
             try:
@@ -330,27 +342,36 @@ def yalin_metin(f, uz):
     return r.stdout.decode("utf-8", "replace"), "antiword"
 
 
-def arsiv(f, d, url, derinlik, ocrla=False):
+def arsiv(f, d, derinlik, gorulen=(), ocrla=False):
     """Arşivdeki belgelerin metinleri art arda. Açılan dosyalar yalnızca geçici klasöre yazılır.
-    Taranmış belge varsa arşivin tamamı OCR kuyruğuna bırakılır; ocrla=True iken bunlar OCR ile çevrilir."""
-    if derinlik:
+    Taranmış belge varsa arşivin tamamı OCR kuyruğuna bırakılır; ocrla=True iken bunlar OCR ile çevrilir.
+    İç içe arşivde üst arşivdekinin aynısı olan dosyalar (gorulen: SHA-256) yinelenmez."""
+    if derinlik > 1:
         raise RuntimeError("iç içe arşiv")
     c = pathlib.Path(tempfile.mkdtemp(dir=d))
     # Eski Windows arşivlerinde Türkçe dosya adları cp857 ile yazılıdır (UTF-8 işaretli adlar etkilenmez)
     r = subprocess.run(["unar", "-q", "-D", "-e", "cp857", "-o", str(c), str(f)], capture_output=True, timeout=120)
-    parca, atlanan, sayfa = [], [], 0
+    parca, atlanan, sayfa, ayni, ozet = [], [], 0, 0, set(gorulen)
     for p in sorted(x for x in c.rglob("*") if x.is_file() and not x.is_symlink()):
         ad = p.relative_to(c).as_posix()
         try:
-            parca.append(f"[Dosya: {ad}]\n\n" + cevir(p.read_bytes(), p.name, 1)[0].strip())
+            veri = p.read_bytes()
+            h = hashlib.sha256(veri).hexdigest()
+            if h in ozet:
+                ayni += 1
+                continue
+            ozet.add(h)
+            parca.append(f"[Dosya: {ad}]\n\n" + cevir(veri, p.name, derinlik + 1, ozet)[0].strip())
         except OcrGerek as e:
             if not ocrla:
                 raise OcrGerek(f.read_bytes())
-            m, s = ocr_pdf(e.pdf)
+            m, s = ocr_yap(e.pdf, derinlik + 1, ozet)
             sayfa += s
             parca.append(f"[Dosya: {ad}; OCR]\n\n{m}")
         except Exception as e:
             atlanan.append(f"{ad} ({str(e)[:60]})")
+    if ayni:
+        parca.append(f"[Arşivde aynısı bulunan {ayni} dosya yinelenmedi]")
     if not parca:
         raise RuntimeError("arşivden metin alınamadı: " + ("; ".join(atlanan) or r.stderr.decode("utf-8", "replace"))[:200])
     if atlanan:
@@ -358,22 +379,29 @@ def arsiv(f, d, url, derinlik, ocrla=False):
     return "\n\n".join(parca), f"arşiv içeriği (unar){'; taranmış ' + str(sayfa) + ' sayfa OCR' if ocrla else ''}"
 
 
-def ocr_yap(veri):
+def ocr_yap(veri, derinlik=0, gorulen=()):
     """(metin, sayfa) — PDF veya içinde taranmış PDF bulunan arşiv"""
     if veri[:4] == b"Rar!" or veri[:2] == b"PK":
         with tempfile.TemporaryDirectory() as d:
             f = pathlib.Path(d) / ("a.rar" if veri[:4] == b"Rar!" else "a.zip")
             f.write_bytes(veri)
-            metin, yontem = arsiv(f, d, "", 0, ocrla=True)
+            metin, yontem = arsiv(f, d, derinlik, gorulen, ocrla=True)
             return metin, int(re.search(r"taranmış (\d+)", yontem).group(1))
     return ocr_pdf(veri)
 
 
 def ocr_pdf(veri):
-    from ocr_cevir import ocr
-    # Türkçe model "%5" yazısını "965" okuyor; İngilizce modelle birlikte ve 300 dpi'de yüzde işareti büyük ölçüde korunur
-    metin, sayfa = ocr(veri[veri.find(b"%PDF"):], "a.pdf", 10_000, dpi=300, dil="tur+eng")
-    return metin, sayfa
+    """(metin, sayfa). Türkçe model "%5" yazısını "965" okuyor; İngilizce modelle birlikte ve 300 dpi'de yüzde işareti büyük ölçüde korunur."""
+    ortam, parca = dict(os.environ, OMP_THREAD_LIMIT="1"), []
+    with tempfile.TemporaryDirectory() as d:
+        f = pathlib.Path(d) / "a.pdf"
+        f.write_bytes(veri[veri.find(b"%PDF"):])
+        subprocess.run(["pdftoppm", "-r", "300", "-gray", "-png", str(f), str(f.with_name("s"))], check=True, capture_output=True, timeout=1800)
+        for i, resim in enumerate(sorted(f.parent.glob("s-*.png"), key=lambda x: int(x.stem[2:])), 1):
+            o = subprocess.run(["tesseract", str(resim), "-", "-l", "tur+eng"], check=True, capture_output=True, timeout=600, env=ortam)
+            parca.append(f"[Sayfa {i}]\n" + o.stdout.decode("utf-8", "replace").strip("\f\n "))
+            resim.unlink()
+    return "\n\n".join(parca), len(parca)
 
 
 def cevir_guvenli(yol, url):

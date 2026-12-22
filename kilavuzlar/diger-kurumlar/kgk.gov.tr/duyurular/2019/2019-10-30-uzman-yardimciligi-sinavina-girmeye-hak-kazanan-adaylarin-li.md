@@ -1,0 +1,15 @@
+---
+tur: Duyuru
+kurum: Kamu Gözetimi, Muhasebe ve Denetim Standartları Kurumu (KGK)
+kgk_no: 3616
+baslik: "Uzman Yardımcılığı Sınavına Girmeye Hak Kazanan Adayların Listesi"
+tarih: 2019-10-30
+kaynak: https://www.kgk.gov.tr/ContentAssignmentDetail/3616/
+alindi: 2026-12-22
+---
+
+# Uzman Yardımcılığı Sınavına Girmeye Hak Kazanan Adayların Listesi
+
+Genel Alandan sınava girmeye hak kazanan aday listesine ulaşmak için tıklayınız. <href:Portalv2Uploads/files/PDF%20linkleri/S%C4%B1nav/2019UzmYrd/Ekim/S%C4%B1nava%20Kat%C4%B1lmaya%20Hak%20Kazananlar%C4%B1n%20Listesi%20(Genel).pdf>
+
+İstatistik Alanından sınava girmeye hak kazanan aday listesine ulaşmak için tıklayınız. <href:Portalv2Uploads/files/PDF%20linkleri/S%C4%B1nav/2019UzmYrd/Ekim/S%C4%B1nava%20Kat%C4%B1lmaya%20Hak%20Kazananlar%C4%B1n%20Listesi%20(%C4%B0statistik).pdf>

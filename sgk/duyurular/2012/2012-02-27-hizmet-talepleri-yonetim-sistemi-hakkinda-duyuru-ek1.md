@@ -1,0 +1,34 @@
+---
+tur: Duyuru eki
+baslik: "duyuru_20120227_85.pdf"
+duyuru: "Hizmet Talepleri Yönetim Sistemi Hakkında Duyuru"
+tarih: 2012-02-27
+kaynak: https://www.sgk.gov.tr/Download/DownloadFile?f=94fa849b-bd97-4b0f-9295-d4fb1623c884.pdf&d=06676c16-2375-43d7-adec-5f326d45f5b3
+sha256: d28b58a93309949484896fdc7a909c68d2be6d2e6e0f3b56872dbeeb22f4f941
+yontem: pdftotext
+alindi: 2026-12-22
+---
+
+# duyuru_20120227_85.pdf
+
+T.C.
+   SOSYAL GÜVENLİK KURUMU BAŞKANLIĞI
+   DESTEK HİZMETLERİ DAİRE BAŞKANLIĞI
+
+   27.02.2011
+
+   DUYURU
+
+   HİZMET TALEPLERİ YÖNETİM SİSTEMİ
+
+BAŞKANLIĞIMIZCA VERİLEN HİZMETLERİN KALİTESİNİ YÜKSELTMEK AMACIYLA,
+TEMİZLİK VE TAŞIMA HİZMETİNE İLİŞKİN TALEPLERİN; KURUMUMUZ İNTRANET
+SİTESİNDE KAYITLI (http://htys.sgk.intra/sgkhtys) MAİL ADRESİNE GİRİŞ
+YAPILARAK “HİZMET TALEBİNDE BULUNMAK İSTİYORUM” İLE “TEMİZLİK VE
+TAŞIMA TALEPLERİ” BÖLÜMÜNDEN YAPILMASI GEREKMEKTEDİR.
+
+DESTEK HİZMETLERİ DAİRE BAŞKANLIĞI   İÇ HİZMETLER ŞUBE MÜDÜRLÜĞÜ
+
+TEL: 207 83 56
+
+   207 81 81

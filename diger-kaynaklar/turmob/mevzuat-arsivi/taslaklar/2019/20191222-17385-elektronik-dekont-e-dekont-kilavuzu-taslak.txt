@@ -1,0 +1,1106 @@
+KAYNAK: https://www.turmob.org.tr/mevzuat/Pdf/17385
+ADI: Elektronik Dekont (e-Dekont) Kılavuzu (Taslak)
+TÜR: Taslak (TÜRMOB mevzuat arşivi)
+TÜRMOB KAYIT TARİHİ: 22.12.2019
+ALINMA: 22.12.2026
+DÖNÜŞTÜRME: sitedeki PDF’in metin katmanından; satır düzeni ve bazı sözcük aralıkları kaynaktan farklı olabilir
+DURUM: gov.tr kaynağıyla karşılaştırılmadı; depodaki resmî metinlerde bulunmadığı için TÜRMOB kopyasından alındı.
+
+Aralık 2019
+e-Dekont Kılavuz 1 / 29
+
+Aralık 2019
+
+ANKARA
+
+Uygulama Ve Veri Yönetimi Daire Başkanlığı (III)
+
+ELEKTRONİK DEKONT
+(e-DEKONT)
+KILAVUZU
+
+Aralık 2019
+e-Dekont Kılavuz 2 / 29
+
+İçindekiler
+İçindekiler _________________________________________________________________ 2
+1.Giriş ____________________________________________________________________ 5
+2. e-Dekont Raporu Veri Formatı _______________________________________________ 5
+3. Elektronik Dekont _________________________________________________________ 6
+3.1.Dekont Elemanları-Detay __________________________________________________ 6
+3.1.1 SignatorContent ____________________________________________________________ 6
+3.1.2 DocumentVersionID ________________________________________________________ 6
+3.1.3 ReceiptProfileID ____________________________________________________________ 6
+3.1.4 ReceiptTypeCode ___________________________________________________________ 6
+3.1.5 ReceiptScenario ____________________________________________________________ 7
+3.1.6 UUID _____________________________________________________________________ 7
+3.1.7 ID _______________________________________________________________________ 7
+3.1.8 IssueDate _________________________________________________________________ 7
+3.1.9 IssueTime _________________________________________________________________ 7
+3.1.10 ValueDate _______________________________________________________________ 7
+3.1.11 PaymentDate _____________________________________________________________ 8
+3.1.12 TotalPaymentAmount currencyID="TRY"_______________________________________ 8
+3.1.13 Note ____________________________________________________________________ 8
+3.1.14 TaxCollectionDetail ________________________________________________________ 8
+3.1.14.1 TaxTypeCode ___________________________________________________________________ 9
+3.1.14.2 LiabiltyCode ____________________________________________________________________ 9
+3.1.14.3 TransactionTypeCode _____________________________________________________________ 9
+3.1.14.4 PlateNo ________________________________________________________________________ 9
+3.1.14.5 TaxPeriod ______________________________________________________________________ 9
+3.1.15 CustomsTaxCollectionDetail ________________________________________________ 10
+3.1.15.1 CustomsAccountingDirectorateName _______________________________________________ 10
+3.1.15.2 CustomsAccountingDirectorateCode _______________________________________________ 10
+3.1.15.3 CustomsAccountingDirectorateBankBranchCode ______________________________________ 10
+3.1.15.4 CustomsAccountingDirectorateBankBranchName _____________________________________ 11
+3.1.15.5 CustomsOfficeName _____________________________________________________________ 11
+3.1.15.6 CustomsOfficeCode _____________________________________________________________ 11
+3.1.16 ReceiptReference _________________________________________________________ 11
+3.1.16.1 ID ____________________________________________________________________________ 11
+3.1.16.2 IssueDate _____________________________________________________________________ 12
+3.1.16.3 TypeCode _____________________________________________________________________ 12
+3.1.16.4 Description ____________________________________________________________________ 12
+3.1.17 AdditionalDocumentReference______________________________________________ 12
+3.1.17.1 ID ____________________________________________________________________________ 13
+3.1.17.2 IssueDate _____________________________________________________________________ 13
+3.1.17.3 DocumentType _________________________________________________________________ 13
+3.1.17.4 Description ____________________________________________________________________ 13
+
+Aralık 2019
+e-Dekont Kılavuz 3 / 29
+
+3.1.17.5 Attachment ____________________________________________________________________ 13
+3.1.17.5.1 ExternalReference ___________________________________________________________ 14
+3.1.17.5.2 EmbeddedDocumentBinaryObject _____________________________________________ 14
+3.1.18 SignatorParty ____________________________________________________________ 14
+3.1.18.1 PartyName ____________________________________________________________________ 14
+3.1.18.2 PartyIdentification ______________________________________________________________ 15
+3.1.18.2.1 schemeID __________________________________________________________________ 15
+3.1.18.3 TaxOffice ______________________________________________________________________ 15
+3.1.18.4 PostalAddress __________________________________________________________________ 15
+3.1.18.4.1 Street _____________________________________________________________________ 16
+3.1.18.4.2 PostalCode ________________________________________________________________ 16
+3.1.18.4.3 CitySubdivision _____________________________________________________________ 16
+3.1.18.4.4 City _______________________________________________________________________ 16
+3.1.18.4.5 CountryCode _______________________________________________________________ 17
+3.1.18.4.6 Country ___________________________________________________________________ 17
+3.1.19 BankParty _______________________________________________________________ 17
+3.1.19.1 PartyName ____________________________________________________________________ 17
+3.1.19.2 BranchName ___________________________________________________________________ 18
+3.1.19.3 BranchCode ___________________________________________________________________ 18
+3.19.4 PartyIdentification ________________________________________________________________ 18
+3.1.19.4.1 schemeID __________________________________________________________________ 18
+3.1.19.5 TaxOffice ______________________________________________________________________ 18
+3.1.19.6 WebSite1 _____________________________________________________________________ 18
+3.1.19.7 PostalAddress __________________________________________________________________ 19
+3.1.19.7.1 Street _____________________________________________________________________ 19
+3.1.19.7.2 PostalCode ________________________________________________________________ 19
+3.1.19.7.3 CitySubdivision _____________________________________________________________ 20
+3.1.19.7.4 City _______________________________________________________________________ 20
+3.1.19.7.5 CountryCode _______________________________________________________________ 20
+3.1.19.7.6 Country ___________________________________________________________________ 20
+3.1.19.8 TellerPerson ___________________________________________________________________ 20
+3.1.19.8.1 ID ________________________________________________________________________ 21
+3.1.19.8.2 FirstName _________________________________________________________________ 21
+3.1.19.8.3 FamilyName _______________________________________________________________ 21
+3.1.19.9 Contact _______________________________________________________________________ 21
+3.1.19.9.1 Telephone _________________________________________________________________ 22
+3.1.19.9.2 Fax _______________________________________________________________________ 22
+3.1.19.9.3 Email _____________________________________________________________________ 22
+3.1.20 CustomerParty ___________________________________________________________ 22
+3.1.20.1 PartyName ____________________________________________________________________ 23
+3.1.20.2 PartyIdentification ______________________________________________________________ 23
+3.1.20.2.1 schemeID __________________________________________________________________ 23
+3.1.20.3 TaxOffice ______________________________________________________________________ 24
+3.1.20.4 TaxOfficeCode__________________________________________________________________ 24
+3.1.20.5 PostalAddress __________________________________________________________________ 24
+3.1.20.5.1 Street _____________________________________________________________________ 25
+3.1.20.5.2 PostalCode ________________________________________________________________ 25
+3.1.20.5.3 CitySubdivision _____________________________________________________________ 25
+3.1.20.5.4 City _______________________________________________________________________ 25
+3.1.20.5.5 CountryCode _______________________________________________________________ 25
+3.1.20.5.6 Country ___________________________________________________________________ 25
+3.1.21 Contact Person ___________________________________________________________ 26
+3.3.21.1 ID ____________________________________________________________________________ 26
+3.1.21.2 FirstName _____________________________________________________________________ 26
+
+Aralık 2019
+e-Dekont Kılavuz 4 / 29
+
+3.1.21.3 FamilyName ___________________________________________________________________ 26
+3.1.21.4 Telephone _____________________________________________________________________ 27
+3.1.21.5 Fax ___________________________________________________________________________ 27
+3.1.21.6 Email _________________________________________________________________________ 27
+3.1.22 ReceiptLine______________________________________________________________ 27
+3.1.22.1 LineNumber ___________________________________________________________________ 27
+3.1.22.2 DetailLine _____________________________________________________________________ 28
+3.1.22.2.1 DetailLineNumber ___________________________________________________________ 28
+3.1.22.2.2 LineTypeCode ______________________________________________________________ 28
+3.1.22.2.3 Description ________________________________________________________________ 28
+3.1.22.2.4 Value _____________________________________________________________________ 29
+
+Aralık 2019
+e-Dekont Kılavuz 5 / 29
+
+1.Giriş
+
+2. e-Dekont Raporu Veri Formatı
+
+[Eleman: UBL adı] [Eleman: Türkçe karşılığı]
+Diyagram Bu satırda anlatılan elemanın diyagramı sunulmaktadır.
+Kardinalite Bu bölümde elemanın kardinalitesi sunulmaktadır.
+Kardinaliteler aşağıdaki şekilde olabilir:
+Zorunlu(1): Eleman zorunlu ve mutlaka bir tane bulunmak
+zorundadır.
+Zorunlu(1..n): Eleman zorunlu ve en az bir tane bulunmak
+zorundadır. Eleman birden fazla tekrarlayabilir.
+Seçimli(0..1): Eleman seçimlidir ve en çok bir tane bulunabilir.
+Seçimli(0..n): Eleman seçimlidir ve birden fazla tekrarlayabilir.
+Bağımlı(1): Eleman bağımlıdır ve mutlaka 1 tane bulunabilir.
+Bağımlı(0..1): Eleman bağımlıdır ve en çok bir tane
+bulunabilir.
+Bağımlı(0..n):Eleman bağımlıdır ve birden fazla tekrarlayabilir.
+Açıklama Elemanın ne amaçla kullanıldığı bu bölümde açıklanmaktadır.
+Kullanım Elemanın nasıl kullanılacağı, diğer elemanlar arasındaki ilişkiler,
+elemanın veri tipi, elemandaki kısıtlar detaylı olarak bu bölümde
+açıklanır. Karmaşık elemanların gösterdiği ortak
+sınıflar ayrıca “Bknz.” ile referans verilmektedir.
+Örnek Eleman için bir veya daha çok XML örneği bu bölümde
+sunulmaktadır.
+
+Aralık 2019
+e-Dekont Kılavuz 6 / 29
+
+3. Elektronik Dekont
+
+3.1.Dekont Elemanları-Detay
+
+3.1.1 SignatorContent
+
+<SignatorContent> Dijital İmza
+Kardinalite Zorunlu (1)
+Açıklama UBL'de yapıldığı gibi imzalama kısmının ekleneceği bölüm
+
+3.1.2 DocumentVersionID
+
+<DocumentVersionID> XSD Doküman Versiyonu
+Kardinalite Zorunlu (1)
+Açıklama XSD dokümanına ait versiyon Idsi
+Kullanım Numeric
+
+3.1.3 ReceiptProfileID
+
+<ReceiptProfileID> Dekont Profili
+Kardinalite Zorunlu (1)
+Açıklama 3 Temel dekont tipi buraya yazılarak dekont tipleri
+ayrıştırılacaktır.
+DEKONT, VERGITAHSILALINDISI, GUMRUKVERGITAHSILALINDISI
+Kullanım Alpha
+
+3.1.4 ReceiptTypeCode
+
+<ReceiptTypeCode> Dekont Tipi
+Kardinalite Zorunlu (1)
+Açıklama 2 Temel dekont tipi kodu ile üretilen dekontun iptal dekontu olup
+olmadığı ayrıştırılacaktır.
+NORMAL, IPTAL
+Kullanım Alpha
+
+Aralık 2019
+e-Dekont Kılavuz 7 / 29
+
+3.1.5 ReceiptScenario
+
+< ReceiptScenario> Dekont Senaryosu
+Kardinalite Seçimli (0...1)
+Açıklama Düzenlenen dekontun banka özelinde kullanılan adıyla senaryo
+açıklamasının yazılacağı bölüm
+Örn. Para Yatırma, Para Çekme, Muhasebe İşlemi, Kredi Kartı Borç
+Ödeme, vb.
+Kullanım Alpha
+
+3.1.6 UUID
+
+<UUID> UUID
+Kardinalite Zorunlu (1)
+Açıklama Dekontun evrensel tekilliğini sağlayan numara
+Kullanım AlphaNumeric
+
+3.1.7 ID
+
+<ID> ID
+Kardinalite Zorunlu (1)
+Açıklama Dekont numarası
+Kullanım AlphaNumeric
+
+3.1.8 IssueDate
+
+< IssueDate> Düzenlenme Tarihi
+Kardinalite Zorunlu (1)
+Açıklama Belge düzenlenme tarihi
+
+3.1.9 IssueTime
+
+<IssueTime> Düzenlenme Saati
+Kardinalite Zorunlu (1)
+Açıklama Belge düzenlenme saati
+Kullanım Time
+
+3.1.10 ValueDate
+
+<ValueDate> Valör Tarihi
+Kardinalite Zorunlu (1)
+Açıklama Valör tarihi
+Kullanım Date
+
+Aralık 2019
+e-Dekont Kılavuz 8 / 29
+
+3.1.11 PaymentDate
+
+<PaymentDate> Ödeme Tarihi
+Kardinalite Bağımlı (1)
+Açıklama Ödeme tarihi
+VTA, GVTA tipindeki dekontlarda zorunlu olmalı
+Kullanım Date
+
+3.1.12 TotalPaymentAmount currencyID="TRY"
+
+<TotalPaymentAmount currencyID="TRY"> Toplam Ödeme Tutarı
+Kardinalite Bağımlı (1)
+Açıklama Toplam ödeme tutarı VTA, GVTA tipindeki dekontlarda zorunlu olmalı
+Kullanım Numeric
+
+3.1.13 Note
+
+<Note> Açıklama
+Kardinalite Seçimli (0...n)
+Açıklama Dekont ile ilgili açıklamalar
+Kullanım AlphaNumeric
+
+3.1.14 TaxCollectionDetail
+
+<TaxCollectionDetail> Vergi Tahsil Alındı Detayları
+Diyagram
+
+Kardinalite Bağımlı (1)
+Açıklama VTA tipindeki dekontlarda bulunması gereken bölüm
+
+TaxCollectionDetail
+TaxTypeCode
+LiabiltyCode
+TransactionTypeCode
+PlateNo
+TaxPeriod
+
+Aralık 2019
+e-Dekont Kılavuz 9 / 29
+
+3.1.14.1 TaxTypeCode
+
+<TaxTypeCode> Vergi Türü Kodu
+Kardinalite Bağımlı (1)
+Açıklama Vergi türü kodu
+Kullanım Numeric
+
+3.1.14.2 LiabiltyCode
+
+<TaxTypeCode> Mükellefiyet Kodu
+Kardinalite Seçimli (0...1)
+Açıklama Mükellefiyet kodu
+Kullanım Numeric
+
+3.1.14.3 TransactionTypeCode
+
+<TransactionTypeCode> İşlem Türü Kodu
+Kardinalite Seçimli (0...1)
+Açıklama İşlem Türü Kodu
+Kullanım Numeric
+
+3.1.14.4 PlateNo
+
+<PlateNo> Plaka No
+Kardinalite Seçimli (0...1)
+Açıklama Plaka No
+Kullanım AlphaNumeric
+
+3.1.14.5 TaxPeriod
+
+<TaxPeriod> Vergilendirme Dönemi
+Kardinalite Zorunlu (1)
+Açıklama Vergilendirme Dönemi
+Örn. 10/2019-10/2010
+Kullanım AlphaNumeric
+
+Aralık 2019
+e-Dekont Kılavuz 10 / 29
+
+3.1.15 CustomsTaxCollectionDetail
+
+<CustomsTaxCollectionDetail> Gümrük Vergi Tahsil Alındı Detayları
+Diyagram
+Kardinalite Bağımlı (1)
+Açıklama GVTA tipindeki dekontlarda bulunması gereken bölüm
+
+3.1.15.1 CustomsAccountingDirectorateName
+
+<CustomsAccountingDirectorateName> Gümrük Saymanlığı
+Kardinalite Zorunlu (1)
+Açıklama Gümrük saymanlık müdürlüğü adı
+Kullanım Alpha
+
+3.1.15.2 CustomsAccountingDirectorateCode
+
+<CustomsAccountingDirectorateCode> Gümrük Saymanlık Kodu
+Kardinalite Zorunlu (1)
+Açıklama Gümrük saymanlık müdürlüğü kodu
+Kullanım Numeric
+
+3.1.15.3 CustomsAccountingDirectorateBankBranchCode
+
+<CustomsAccountingDirectorateBankBranchCode> Gümrük Saymanlık Banka Şube
+Kodu
+Kardinalite Zorunlu (1)
+Açıklama Gümrük saymanlığının bağlı bulunduğu banka şube kodu
+
+CustomsTaxCollectionDetail
+CustomsAccountingDirectorateName
+CustomsAccountingDirectorateCode
+CustomsAccountingDirectorateBankBranchCode
+CustomsAccountingDirectorateBankBranchName
+CustomsOfficeName
+CustomsOfficeCode
+
+Aralık 2019
+e-Dekont Kılavuz 11 / 29
+
+3.1.15.4 CustomsAccountingDirectorateBankBranchName
+
+<CustomsAccountingDirectorateBankBranchCode> Gümrük Saymanlık Banka Şube
+Adı
+Kardinalite Zorunlu (1)
+Açıklama Gümrük saymanlığının bağlı bulunduğu banka şube adı
+gümrük saymanlığının bağlı bulunduğu banka şube kodu
+
+3.1.15.5 CustomsOfficeName
+
+<CustomsOfficeName> Gümrük Müdürlüğü
+Kardinalite Zorunlu (1)
+Açıklama Gümrük müdürlüğü adı
+Kullanım Alpha
+
+3.1.15.6 CustomsOfficeCode
+
+<CustomsOfficeCode> Gümrük Müdürlüğü Kodu
+Kardinalite Zorunlu (1)
+Açıklama Gümrük müdürlüğü kodu
+Kullanım Numeric
+
+3.1.16 ReceiptReference
+
+<ReceiptReference> Referans Bilgileri
+Diyagram
+Kardinalite Bağımlı (0..n)
+Açıklama GVTA tipindeki dekontlarda bulunması gereken bölüm
+
+3.1.16.1 ID
+
+<ID> ID
+Kardinalite Zorunlu (1)
+
+ReceiptReference
+ID
+IssueDate
+TypeCode
+Description
+
+Aralık 2019
+e-Dekont Kılavuz 12 / 29
+
+Açıklama Referans numarası
+Kullanım AlphaNumeric
+
+3.1.16.2 IssueDate
+
+< IssueDate> Düzenlenme Tarihi
+Kardinalite Seçimli (0...1)
+Açıklama Belge düzenlenme tarihi
+Kullanım Date
+
+3.1.16.3 TypeCode
+
+< TypeCode> Tip Kodu
+Kardinalite Seçimli (0...1)
+Açıklama Referans olarak girilen belge/sipariş tipi kodudur. Kod listesinde
+bulunan değerlerden biri ile doldurulmalıdır.
+Kullanım AlphaNumeric
+
+3.1.16.4 Description
+
+< Description> Açıklama
+Kardinalite Zorunlu (1)
+Açıklama İşlem Referansı, Gümrük Beyanname No, Gümrük Müd. Kod, vb.
+Kullanım AlphaNumeric
+
+3.1.17 AdditionalDocumentReference
+
+< AdditionalDocumentReference> Doküman Eki
+Diyagram
+
+AdditionalDocumentReference
+ID
+IssueDate
+DocumentType
+Description
+Attachment
+
+Aralık 2019
+e-Dekont Kılavuz 13 / 29
+
+3.1.17.1 ID
+
+< ID> ID
+Kardinalite Zorunlu (1)
+Açıklama Referans numarası
+Kullanım AlphaNumeric
+
+3.1.17.2 IssueDate
+
+< IssueDate> Düzenlenme Tarihi
+Kardinalite Seçimli (0...1)
+Açıklama Belge düzenlenme tarihi
+Kullanım Date
+
+3.1.17.3 DocumentType
+
+< DocumentType > Doküman Tipi
+Kardinalite Seçimli (0...1)
+Açıklama Referans verilen belgenin tipi girilir.
+Kullanım AlphaNumeric
+
+3.1.17.4 Description
+
+< Description> Açıklama
+Kardinalite Seçimli (0...1)
+Açıklama İşlem Referansı, Gümrük Beyanname No, Gümrük Müd. Kod, vb.
+Kullanım AlphaNumeric
+
+3.1.17.5 Attachment
+
+< Attachment> Doküman
+
+Aralık 2019
+e-Dekont Kılavuz 14 / 29
+
+Diyagram
+
+3.1.17.5.1 ExternalReference
+
+< ExternalReference> Doküman Referansı
+Kardinalite Seçimli (0...1)
+Açıklama İlişkilendirilmek istenen dokümanın URI formatında referansını tutar
+Kullanım AlphaNumeric
+
+3.1.17.5.2 EmbeddedDocumentBinaryObject
+
+< EmbeddedDocumentBinaryObject> Doküman Eki
+Kardinalite Seçimli (0...1)
+Açıklama Referans verilen dokümanın base64Enoded formatındaki değeri
+girilir.
+Kullanım AlphaNumeric
+
+3.1.18 SignatorParty
+
+< SignatorParty> İmzalamayı Yapan Taraf
+Diyagram
+Kardinalite Seçimli (0...1)
+Açıklama İmzalamayı yapan firmanın bilgileri
+
+3.1.18.1 PartyName
+
+< PartyName> Müşteri Ad Soyad/Unvan
+
+Attachment
+ExternalReference
+EmbeddedDocumentBinaryObject
+
+SignatorParty
+PartyName
+PartyIdentification
+TaxOffice
+PostalAddress
+
+Aralık 2019
+e-Dekont Kılavuz 15 / 29
+
+Kardinalite Zorunlu (1)
+Açıklama Firma unvan
+Kullanım AlphaNumeric
+
+3.1.18.2 PartyIdentification
+
+< PartyIdentification> Firmaya Özel Ticari Numaralar
+
+Kardinalite Zorunlu (1...n)
+Açıklama Bu segmentte müşteriye ait ticari numaralar girilecektir.
+
+3.1.18.2.1 schemeID
+
+< cbc:ID schemeID="VKN">**********</cbc:ID>
+Kardinalite Zorunlu (1)
+Açıklama Firmaya ait ticari numaralar şema Idsi ile ayrıştırılarak buraya
+yazılacaktır.
+VKN,TCKN,YKN alanlarından en az birisi zorunlu olup diğer bilgiler
+opsiyoneldir.
+Kullanım AlphaNumeric
+
+3.1.18.3 TaxOffice
+
+<TaxOffice> Müşteri Vergi Dairesi
+Kardinalite Bağımlı (0...1)
+Açıklama Firmanın bağlı bulunduğu vergi dairesi. Bu alan PartyIdentification
+alanında VKN girilmesi durumunda zorunlu tutulacaktır.
+Kullanım AlphaNumeric
+
+3.1.18.4 PostalAddress
+
+< PostalAddress> Müşteri Adresi
+
+Aralık 2019
+e-Dekont Kılavuz 16 / 29
+
+Diyagram
+Kardinalite Seçimli (0...1)
+Açıklama Firma resmi adresi
+Kullanım AlphaNumeric
+
+3.1.18.4.1 Street
+
+< Street> Adres
+Kardinalite Zorunlu (1)
+Açıklama Açık adres bilgileri
+Kullanım AlphaNumeric
+
+3.1.18.4.2 PostalCode
+
+< PostalCode> Posta Kodu
+
+Kardinalite Seçimli (0...1)
+Açıklama Posta Kodu
+Kullanım AlphaNumeric
+
+3.1.18.4.3 CitySubdivision
+
+< CitySubdivision> İlçe
+Kardinalite Zorunlu (1)
+Açıklama İlçe
+Kullanım AlphaNumeric
+
+3.1.18.4.4 City
+
+< City> Şehir
+Kardinalite Zorunlu (1)
+
+PostalAddress
+Street
+PostalCode
+CitySubdivision
+City
+CountryCode
+Country
+
+Aralık 2019
+e-Dekont Kılavuz 17 / 29
+
+Açıklama Şehir
+Kullanım AlphaNumeric
+
+3.1.18.4.5 CountryCode
+
+< CountryCode> Ülke Kodu
+Kardinalite Seçimli (0...1)
+Açıklama ISO Alpha-2 ülke kodu
+Kullanım Alpha
+
+3.1.18.4.6 Country
+
+< Country> Ülke Adı
+Kardinalite Seçimli (0...1)
+Açıklama Ülke
+
+Kullanım Alpha
+3.1.19 BankParty
+
+< BankParty> İşlemi Yapan Banka
+Diyagram
+Kardinalite Zorunlu (1)
+Açıklama İşlemi Yapan Banka
+
+3.1.19.1 PartyName
+
+< PartyName> Banka Adı
+Kardinalite Zorunlu (1)
+Açıklama Dekont belgesini oluşturan bankanın unvanı
+Kullanım AlphaNumeric
+
+BankParty
+PartyName
+BranchName
+BranchCode
+PartyIdentification
+TaxOffice
+WebSite
+PostalAddress
+TellerPerson
+Contact
+
+Aralık 2019
+e-Dekont Kılavuz 18 / 29
+
+3.1.19.2 BranchName
+
+< BranchName> Banka Şube Adı
+Kardinalite Zorunlu (1)
+Açıklama Dekont belgesini oluşturan banka şubesinin unvanı
+Kullanım AlphaNumeric
+
+3.1.19.3 BranchCode
+
+< BranchCode> Banka Şube Kodu
+Kardinalite Seçimli (0...1)
+Açıklama Banka şubesi için banka bazlı tutulan şube kodu
+
+Kullanım AlphaNumeric
+
+3.19.4 PartyIdentification
+
+< PartyIdentification> Firmaya Özel Ticari Numaralar
+
+Kardinalite Zorunlu (1...n)
+Açıklama Bu segmentte bankaya ait ticari numaralar girilecektir.
+
+3.1.19.4.1 schemeID
+
+< cbc:ID schemeID="VKN">**********</cbc:ID >
+Kardinalite Zorunlu (1)
+Açıklama Bankaya ait ticari numaralar şema Idsi ile ayrıştırılarak buraya
+yazılacaktır. VKN bilgisi zorunlu olup diğer bilgiler opsiyoneldir.
+
+3.1.19.5 TaxOffice
+
+< TaxOffice> Banka Vergi Dairesi
+
+Kardinalite Zorunlu (1)
+Açıklama Bankanın bağlı bulunduğu vergi dairesi
+Kullanım AlphaNumeric
+
+3.1.19.6 WebSite1
+
+Aralık 2019
+e-Dekont Kılavuz 19 / 29
+
+< WebSite> Banka Web Sitesi
+
+Kardinalite Seçimli (0...1)
+Açıklama Banka web sitesi
+Kullanım AlphaNumeric
+
+3.1.19.7 PostalAddress
+
+<PostalAddress> Banka Adresi
+
+Diyagram
+Kardinalite Seçimli (0...1)
+Açıklama Banka resmi adresi
+
+3.1.19.7.1 Street
+
+< Street> Adres
+Kardinalite Zorunlu (1)
+Açıklama Açık adres bilgileri
+Kullanım AlphaNumeric
+
+3.1.19.7.2 PostalCode
+
+PostalAddress
+Street
+PostalCode
+CitySubdivision
+City
+CountryCode
+Country
+
+Aralık 2019
+e-Dekont Kılavuz 20 / 29
+
+< PostalCode> Posta Kodu
+
+Kardinalite Seçimli (0...1)
+Açıklama Posta Kodu
+Kullanım AlphaNumeric
+
+3.1.19.7.3 CitySubdivision
+
+< CitySubdivision> İlçe
+Kardinalite Zorunlu (1)
+Açıklama İlçe
+Kullanım AlphaNumeric
+
+3.1.19.7.4 City
+
+< City> Şehir
+Kardinalite Zorunlu (1)
+Açıklama Şehir
+Kullanım AlphaNumeric
+
+3.1.19.7.5 CountryCode
+
+< CountryCode> Ülke Kodu
+Kardinalite Seçimli (0...1)
+Açıklama ISO Alpha-2 ülke kodu
+Kullanım Alpha
+
+3.1.19.7.6 Country
+
+< Country> Ülke Adı
+Kardinalite Seçimli (0...1)
+Açıklama Ülke
+Kullanım Alpha
+
+3.1.19.8 TellerPerson
+
+Aralık 2019
+e-Dekont Kılavuz 21 / 29
+
+< TellerPerson> Belgeyi Oluşturan Banka
+Personeli
+
+Diyagram
+Kardinalite Seçimli (0...1)
+Açıklama Belgeyi oluşturan banka personeline ait bilgiler
+
+3.1.19.8.1 ID
+
+< ID> Kullanıcı Tekil Numarası
+Kardinalite Seçimli (0...1)
+Açıklama Banka sisteminde tutulan kullanıcı tekil numarası (sicil no)
+Kullanım AlphaNumeric
+
+3.1.19.8.2 FirstName
+
+< FirstName> Kullanıcı Ad
+Kardinalite Zorunlu (1)
+Açıklama Kullanıcı Adı
+Kullanım Alpha
+
+3.1.19.8.3 FamilyName
+
+< FamilyName> Kullanıcı Soyad
+Kardinalite Zorunlu (1)
+Açıklama Kullanıcı Soyadı
+Kullanım Alpha
+
+3.1.19.9 Contact
+
+TellerPerson
+ID
+FirstName
+FamilyName
+
+Aralık 2019
+e-Dekont Kılavuz 22 / 29
+
+< Contact> Firma İrtibat Bilgileri
+
+Diyagram
+Kardinalite Seçimli (0...1)
+Açıklama Firmaya ait irtibat bilgileri
+
+3.1.19.9.1 Telephone
+
+< Telephone> Telefon
+
+Kardinalite Seçimli (0...1)
+Açıklama Telefon
+Kullanım Numeric
+
+3.1.19.9.2 Fax
+
+< Fax> Fax
+Kardinalite Seçimli (0...1)
+Açıklama Fax
+Kullanım Numeric
+
+3.1.19.9.3 Email
+
+< Email> Email
+Kardinalite Seçimli (0...1)
+Açıklama Email
+Kullanım AlphaNumeric
+
+3.1.20 CustomerParty
+
+< CustomerParty> Müşteri Bilgileri
+
+Contact
+Telephone
+Fax
+Emai
+
+Aralık 2019
+e-Dekont Kılavuz 23 / 29
+
+Diyagram
+Kardinalite Zorunlu (1)
+Açıklama Çıkış Yapılan Hesap Bilgileri
+
+3.1.20.1 PartyName
+
+< PartyName> Müşteri Ad Soyad/Unvan
+Kardinalite Zorunlu (1)
+Açıklama Müşteri ad-soyad/unvan
+
+Kullanım AlphaNumeric
+
+3.1.20.2 PartyIdentification
+
+< PartyIdentification> Firmaya Özel Ticari Numaralar
+
+Kardinalite Zorunlu (1...n)
+Açıklama Bu segmentte müşteriye ait ticari numaralar girilecektir.
+
+3.1.20.2.1 schemeID
+
+< cbc:ID schemeID="VKN">**********</cbc:ID>
+Kardinalite Zorunlu
+Açıklama Firmaya ait ticari numarlar şema Idsi ile ayrıştırılarak buraya
+yazılacaktır.
+VKN,TCKN,YKN alanlarından en az birisi zorunlu olup diğer bilgiler
+opsiyoneldir.
+
+CustomerPart
+y
+PartyName
+PartyIdentification
+TaxOffice
+TaxOfficeCode
+PostalAddress
+ContactPerson
+
+Aralık 2019
+e-Dekont Kılavuz 24 / 29
+
+3.1.20.3 TaxOffice
+
+<TaxOffice> Müşteri Vergi Dairesi
+Kardinalite Bağımlı (0...1)
+Açıklama Firmanın bağlı bulunduğu vergi dairesi. Bu alan VKN girilmesi
+durumunda zorunlu tutulacaktır.
+VTA tipindeki dekontlarda bu alan zorunlu olacaktır.
+Kullanım AlphaNumeric
+
+3.1.20.4 TaxOfficeCode
+
+< TaxOfficeCode> Müşteri Vergi Dairesi Kodu
+Kardinalite Bağımlı (0...1)
+Açıklama VTA tipindeki dekontlarda bulunması gerekiyor.
+Kullanım Numeric
+
+3.1.20.5 PostalAddress
+
+< PostalAddress> Müşteri Adresi
+Diyagram
+Kardinalite Seçimli (0...1)
+Açıklama Müşteri resmi adresi
+
+PostalAddress
+Street
+PostalCode
+CitySubdivision
+City
+CountryCode
+Country
+
+Aralık 2019
+e-Dekont Kılavuz 25 / 29
+
+3.1.20.5.1 Street
+
+< Street> Adres
+Kardinalite Zorunlu (1)
+Açıklama Açık adres bilgileri
+Kullanım AlphaNumeric
+
+3.1.20.5.2 PostalCode
+
+< PostalCode> Posta Kodu
+
+Kardinalite Seçimli (0...1)
+Açıklama Posta Kodu
+
+Kullanım AlphaNumeric
+
+3.1.20.5.3 CitySubdivision
+
+< CitySubdivision> İlçe
+Kardinalite Zorunlu (1)
+Açıklama İlçe
+Kullanım AlphaNumeric
+
+3.1.20.5.4 City
+
+< City> Şehir
+Kardinalite Zorunlu (1)
+Açıklama Şehir
+Kullanım AlphaNumeric
+
+3.1.20.5.5 CountryCode
+
+< CountryCode> Ülke Kodu
+Kardinalite Seçimli (0...1)
+Açıklama ISO Alpha-2 ülke kodu
+Kullanım Alpha
+
+3.1.20.5.6 Country
+
+Aralık 2019
+e-Dekont Kılavuz 26 / 29
+
+< Country> Ülke Adı
+Kardinalite Seçimli (0...1)
+Açıklama Ülke
+
+Kullanım Alpha
+
+3.1.21 Contact Person
+
+< ContactPerson> İşlemi Yapan Muhatap
+
+Diyagram
+Kardinalite Seçimli (0...1)
+Açıklama İşlemi Yapan Kişi hesap sahibinden farklı ise bu alan doldurulmalıdır.
+
+3.1.21.1 ID
+
+<ID> Tekil Numarası
+
+Kardinalite Seçimli (0...1)
+Açıklama Bu alanda kişye ait TCKN veya VKN numarası girilecektir.
+Kullanım AlphaNumeric
+
+3.1.21.2 FirstName
+
+< FirstName> Ad
+Kardinalite Seçimli (0...1)
+Açıklama Kullanıcı Adı
+Kullanım Alpha
+
+3.1.21.3 FamilyName
+
+ContactPerson
+ID
+FirstName
+FamilyName
+Telephone
+Fax
+Email
+
+Aralık 2019
+e-Dekont Kılavuz 27 / 29
+
+< FamilyName> Soyad
+Kardinalite Seçimli (0...1)
+Açıklama Kullanıcı Soyadı
+Kullanım Alpha
+
+3.1.21.4 Telephone
+
+< Telephone> Telefon
+
+Kardinalite Seçimli (0...1)
+Açıklama Telefon
+Kullanım Numeric
+
+3.1.21.5 Fax
+
+< Fax> Fax
+Kardinalite Seçimli (0...1)
+Açıklama Fax
+Kullanım Numeric
+
+3.1.21.6 Email
+
+< Email> Email
+Kardinalite Seçimli (0...1)
+Açıklama Email
+Kullanım AlphaNumeric
+
+3.1.22 ReceiptLine
+
+< ReceiptLine> Dekont Kalemleri
+
+Diyagram
+Kardinalite Zorunlu (1...n)
+
+3.1.22.1 LineNumber
+
+< LineNumber> Sıra Numarası
+
+ReceiptLine
+LineNumber
+DetailLine
+
+Aralık 2019
+e-Dekont Kılavuz 28 / 29
+
+Kardinalite Zorunlu(1)
+Açıklama Tekil satır sıra numarası
+Kullanım Numeric
+
+3.1.22.2 DetailLine
+
+<DetailLine> Detay kalemi
+
+Diyagram
+Kardinalite Zorunlu(1...n)
+
+3.1.22.2.1 DetailLineNumber
+
+< DetailLineNumber> Sıra Numarası
+
+Kardinalite Zorunlu(1)
+Açıklama Detay kalem numarası
+
+Kullanım Numeric
+
+3.1.22.2.2 LineTypeCode
+
+< LineTypeCode> Kod
+
+Kardinalite Zorunlu(1)
+Açıklama Dekont detayına ait tip kodu girilir
+
+Kullanım AlphaNumeric
+
+3.1.22.2.3 Description
+
+< Description> Açıklama
+Kardinalite Zorunlu (1)
+
+DetailLine
+DetailLineNumber
+LineTypeCode
+Description
+Value
+
+Aralık 2019
+e-Dekont Kılavuz 29 / 29
+
+Açıklama Kalem açıklaması
+Kullanım AlphaNumeric
+
+3.1.22.2.4 Value
+
+<Value> Değer
+Kardinalite Zorunlu (1)
+Açıklama Kalem değeri
+Kullanım AlphaNumeric

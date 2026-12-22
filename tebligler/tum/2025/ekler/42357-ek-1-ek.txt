@@ -1,0 +1,633 @@
+KAYNAK: https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/9.5.42357-Ek.docx
+ADI: ULUSAL MESLEK STANDARTLARINA DAİR TEBLİĞ (TEBLİĞ NO: 2025/3) — EK: Ek-1 BT Mimarisi Uzmanı (Seviye 6) Ulusal Meslek Standardı
+ANA BELGE: tebligler/tum/2025/42357-ulusal-meslek-standartlarina-dair-teblig-teblig-no-2025-3.txt
+TÜR: Tebliğ (diğer) eki
+RESMÎ GAZETE: 07.04.2025 / 32863
+ALINMA: 22.12.2026
+DÖNÜŞTÜRME: LibreOffice PDF çıktısı ve pdftotext; şekil ve biçim için kaynak dosyaya bakınız
+DOSYA SHA-256: 89625a9d9e21ecaeb80f0cd5fd34634c49f9c7f42c8e2a75f05db7ad2a4e94ce
+
+Ek-1
+
+      BT MİMARİSİ UZMANI (SEVİYE 6) ULUSAL MESLEK SANDARDI
+
+
+    Meslek:                                BT MİMARİSİ UZMANI
+
+
+
+
+    Seviye:                                61
+
+
+
+
+    Referans Kodu:                         25UMS0835-6
+
+
+
+                                           T.C. Sanayi ve Teknoloji Bakanlığı Milli
+                                           Teknoloji Genel Müdürlüğü
+    Standardı Hazırlayan Kuruluş(lar):
+                                           Türkiye Odalar ve Borsalar Birliği
+
+
+
+    Standardı Doğrulayan Sektör
+                                           MYK Bilişim Teknolojileri Sektör Komitesi
+    Komitesi:
+
+
+
+
+    MYK Yönetim Kurulu Onay Tarih/
+                                           10.2.2025 Tarihli ve 2025/06 Sayılı Karar
+    Sayı:
+
+
+
+
+    Resmî Gazete Tarih/Sayı:               7/4/2025 - 32863
+
+
+
+
+    Revizyon No:                           00
+
+
+
+
+1
+ Mesleğin yeterlilik seviyesi, 8 seviyeli Türkiye Yeterlilikler Çerçevesine göre seviye 6 olarak
+belirlenmiştir.
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                    Sayfa 1
+
+BT Mimarisi Uzmanı (Seviye 6)                                     25UMS0835-6 /10/2/2025 / 00
+Ulusal Meslek Standardı                                        Referans Kodu / Onay Tarihi / Rev. No
+
+                             TERİMLER, SİMGELER VE KISALTMALAR
+
+ACİL DURUM: İşyerinin tamamında veya bir kısmında meydana gelebilecek veya işyerini
+dışarıdan etkileyebilecek yangın, patlama, tehlikeli kimyasal maddelerden kaynaklanan yayılım,
+zehirlenme, salgın hastalık, radyoaktif sızıntı, sabotaj ve doğal afet gibi ivedilikle müdahale
+gerektiren olayları,
+
+ACİL DURUM PLANI: İşyerlerinde meydana gelebilecek acil durumlarda yapılacak iş ve
+işlemler ile uygulamaya yönelik eylemlerin yer aldığı planı,
+
+ARA YÜZ: Bir sistemi tasarlarken tasarımın, sistemin dışarıdan belli bakış açılarından nasıl
+görünüp nasıl işlediğini belirleyen kısımlarını, yazılım ile kullanıcının etkileşimini sağlamak üzere
+düzenlenmiş ekran görüntüsünü,
+
+BT: Bilgi Teknolojilerini,
+
+DONANIM: Ağ, bilgisayar veya çevre birimlerinin elektronik, elektromekanik ve mekanik
+aksamını,
+
+AĞ MİMARİSİ: Bilgisayar ağlarına bağlı cihazların birbirleriyle olan iletişim yöntemlerini
+belirleyen tasarımları, bilgisayarları ve kaynaklarını birbirine bağlayan tam bir protokol yığınını,
+
+ISCO: Uluslararası Standart Meslek Sınıflandırmasını,
+
+İSG: İş Sağlığı ve Güvenliğini
+
+İŞ ANALİZİ: Belirli bir işin en küçük parçalarıyla ayrıntılı olarak tanımlanıp incelenme sürecini,
+
+KİŞİSEL KORUYUCU DONANIM (KKD): Çalışanı, yürütülen işten kaynaklanan, sağlık ve
+güvenliği etkileyen bir veya birden fazla riske karşı koruyan, çalışan tarafından giyilen, takılan
+veya tutulan tüm alet, araç, gereç ve cihazları,
+
+KVKK: Kişisel Verilerin Korunması Kanununu,
+
+RAMAK KALA OLAY: İşyerinde meydana gelen; çalışan, işyeri ya da iş ekipmanını zarara
+uğratma potansiyeli olduğu halde zarara uğratmayan olayı,
+
+RİSK: Tehlikeden kaynaklanacak kayıp, yaralanma ya da başka zararlı sonuç meydana gelme
+ihtimalini,
+
+RİSK DEĞERLENDİRMESİ: İşyerinde var olan ya da dışarıdan gelebilecek tehlikelerin
+belirlenmesi, bu tehlikelerin riske dönüşmesine yol açan faktörler ile tehlikelerden kaynaklanan
+risklerin analiz edilerek derecelendirilmesi ve kontrol tedbirlerinin kararlaştırılması amacıyla
+yapılması gereken çalışmaları,
+
+TEHLİKE: İşyerinde var olan ya da dışarıdan gelebilecek, çalışanı veya işyerini etkileyebilecek
+zarar veya hasar verme potansiyelini,
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                         Sayfa 2
+
+BT Mimarisi Uzmanı (Seviye 6)                                   25UMS0835-6 /10/2/2025 / 00
+Ulusal Meslek Standardı                                      Referans Kodu / Onay Tarihi / Rev. No
+
+VERİ MİMARİSİ: Toplanan verileri yöneten ve türünü belirleyen ve veri tabanı sistemleri
+içerisinde bu verilerin nasıl kullanıldığını, saklandığını, yönetildiğini ve entegre edildiğini
+gösteren bir dizi kural, politika, standart ve modeli,
+
+YAZILIM: Ağ donanımlarının ve bilgisayar sistemini oluşturan donanım birimlerinin yönetimini
+ve kullanıcıların işlerini yapmak için gerekli olan programları,
+
+YÜK TESTİ: Tüm bilişim sisteminin sürdürülebilirliğini sağlayabilmek açısından kullanıcı istek
+sayısının ve veri boyutunun en üst düzeyde olduğu zaman dilimlerinde, donanımsal ve ağ ile ilgili
+kapasiteler, kaynakların kullanım oranı ve yanıt sürelerinin belirlenmesini sağlayan çeşitli
+aşamalardan oluşan testi,
+
+ifade eder.
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                      Sayfa 3
+
+BT Mimarisi Uzmanı (Seviye 6)                                    25UMS0835-6 /10/2/2025 / 00
+Ulusal Meslek Standardı                                       Referans Kodu / Onay Tarihi / Rev. No
+
+1. GİRİŞ
+
+BT Mimarisi Uzmanı (Seviye 6) Ulusal Meslek Standardı 19/10/2015 tarihli ve 29507 sayılı Resmî
+Gazete’de yayımlanan Ulusal Meslek Standartlarının ve Ulusal Yeterliliklerin Hazırlanması
+Hakkında Yönetmelik ve 27/11/2007 tarihli ve 26713 sayılı Resmî Gazete’de yayımlanan Mesleki
+Yeterlilik Kurumu Sektör Komitelerinin Kuruluş, Görev, Çalışma Usul ve Esasları Hakkında
+Yönetmelik hükümlerine göre MYK’nın görevlendirdiği T.C. Sanayi ve Teknoloji Bakanlığı Milli
+Teknoloji Genel Müdürlüğü tarafından Türkiye Odalar ve Borsalar Birliği iş birliği ile hazırlanmış,
+sektördeki ilgili kurum ve kuruluşların görüşleri alınarak değerlendirilmiş ve MYK Bilişim
+Teknolojileri Sektör Komitesi tarafından incelendikten sonra MYK Yönetim Kurulunca
+onaylanmıştır.
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                       Sayfa 4
+
+BT Mimarisi Uzmanı (Seviye 6)                                       25UMS0835-6 /10/2/2025 / 00
+Ulusal Meslek Standardı                                          Referans Kodu / Onay Tarihi / Rev. No
+
+2. MESLEK TANITIMI
+
+2.1. Meslek Tanımı
+
+BT Mimarisi Uzmanı (Seviye 6); iş sağlığı ve güvenliği ve çevre ile ilgili önlemleri uygulayarak,
+kalite gereklilikleri çerçevesinde; işletmenin BT analizini yapıp proje gereklerini belirleyerek BT
+mimarisi kapsamında; ağ bilgi sistemleri mimarisi projesi ile veri mimarisi projesini hazırlayan ve
+mesleki gelişim faaliyetlerine katılan nitelikli kişidir.
+
+2.2. Mesleğin Meslek Sınıflandırma Sistemlerindeki Yeri
+
+ISCO 08: 2522 (Sistem Yöneticileri)
+
+2.3. Mesleğe Yönelik Özel Düzenlemeler
+
+2872 sayılı Çevre Kanunu ve yürürlükteki alt mevzuatı.
+4857 sayılı İş Kanunu ve yürürlükteki alt mevzuatı.
+5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu ve yürürlükteki alt mevzuatı.
+6331 sayılı İş Sağlığı ve Güvenliği Kanunu ve yürürlükteki alt mevzuatı.
+6698 sayılı Kişisel Verilerin Korunması Kanunu ve yürürlükteki alt mevzuatı.
+
+*Mesleğin icrasına yönelik İSG, çevre ve diğer konulardaki mevzuata uyulması esastır.
+
+2.4. Çalışma Ortamı ve Koşulları
+
+BT Mimarisi Uzmanı (Seviye 6), genellikle ofis ortamında veya uygun olması halinde uzaktan
+çalışma mevzuatı uyarınca çalışır. Çalışma ortamının havalandırma-ısıtma-soğutma sistemlerini
+içeren, yeterli aydınlatma sistemine sahip, ergonomik ofis araç ve gereçleri ile donatılmış, gerekli
+iletişim imkânlarını sunan alt yapıya sahip ve ilgili kurumlarca duyurulan sağlık ve hijyen
+koşullarına uygun özellikte olması gerekir. Ofis dışında uzaktan erişim ile yapılan çalışmalarda,
+gerekli internet altyapısının bulunması, kullanılan bilgisayarda virüs ya da saldırılara karşı gerekli
+programların aktif olarak çalışması ve bilgisayarın içerisinde bulunan proje ile ilgili dosyaların
+şifre ile korunması gerekir.
+
+Görevlerini yaparken bilgi teknolojileri bölümündeki diğer çalışanların yanı sıra iş analizi
+kapsamında, proje yönetim ofisi, üretim, satış, hukuk, muhasebe, bütçe, finans, kalite, iş sağlığı ve
+güvenliği, işyeri hekimi gibi diğer birim çalışanları ile koordineli olarak çalışır. Görevi ve projeleri
+dolayısıyla veya çalışanlarla etkin iletişim kurmak amacıyla zaman zaman kuruluşun diğer
+bölümlerinde (fabrika, atölye, mağaza ve benzeri) bulunması ve farklı yerleşim yerlerinde bulunan
+birimlerde alacağı görevler amacıyla seyahat etmesi gerekebilir. Çalışmalarını daha çok takım
+halinde yürütür.
+
+Genellikle ofis ortamında görev yaptığı için mesleki hastalık, kaza ve yaralanma riski az olmakla
+beraber kuruluşun farklı bölüm ve birimlerinde çalışması gerektiğinde veya seyahat
+gerçekleştirdiğinde, çalıştığı mekânın riskleriyle karşı karşıya kalabilir. Bu risklerin tamamen
+bertaraf edilmesi ve önlenebilmesi için işveren tarafından gerekli önlemler alınır. Risklerin
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                           Sayfa 5
+
+BT Mimarisi Uzmanı (Seviye 6)                                25UMS0835-6 /10/2/2025 / 00
+Ulusal Meslek Standardı                                   Referans Kodu / Onay Tarihi / Rev. No
+
+tamamen ortadan kaldırılamadığı durumlarda işveren tarafından sağlanan uygun kişisel koruyucu
+donanımı kullanarak çalışır.
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                   Sayfa 6
+
+BT Mimarisi Uzmanı (Seviye 6)                                                                                                              25UMS0835-6 /10/2/2025 / 00
+Ulusal Meslek Standardı                                                                                                                  Referans Kodu / Onay Tarihi / Rev. No
+
+3. MESLEK PROFİLİ
+
+3.1. Görevler, İşlemler, Başarım Ölçütleri, Mesleki Bilgiler ve Uygulama Becerileri
+
+ Görev      A. İSG, çevre koruma ve kalite önlemlerini uygulamak
+
+ İşlemler                              Başarım Ölçütleri
+                                                                                                                               Mesleki Bilgiler ve Uygulama Becerileri
+ Kod        Açıklama                   Kod      Açıklama
+                                                Çalışma ortamında, İSG talimatlarına göre, kendisini ve çevresindekileri       1.  İSG talimatları
+                                       A.1.1
+                                                riske atmayacak şekilde çalışır.                                               2.  İSG talimatlarının iş süreçlerinde uygulanması
+                                                                                                                               3.  Kişisel koruyucu donanımlar (KKD) ve
+                                                Çalışma ortamındaki makine, araç, gereç ve diğer çalışma araçları ile
+                                                                                                                                   kullanım talimatları
+                                       A.1.2    bunların güvenlik donanımlarını sağlık ve güvenlik işaretlerine ve
+                                                                                                                               4. Risk ve tehlike kavramları
+                                                talimatlara uygun şekilde kullanır.
+                                                                                                                               5. Risk ve tehlikelere karşı yapılacak işlemler ve
+                                                Çalışma ortamında, iş süreçlerine göre KKD’ leri talimatlarına uygun olarak        işlemlerin uygulanması
+                                       A.1.3
+            İş ortamında İSG                    kullanır.                                                                      6. Acil durum talimatları
+ A.1
+            önlemlerini uygulamak                                                                                              7. Acil durum talimatlarının iş süreçlerinde
+                                                Kendisini ve çevresini etkileyeceğini gözlemlediği tehlike, risk ve ramak          uygulanması
+                                       A.1.4
+                                                kala olayları yazılı ve/veya sözlü olarak ilgililer ile paylaşır.              8. İş süreçlerinde uygulanması gereken kalite
+                                                                                                                                   şartları/gereklilikleri
+                                                Risk değerlendirmesi çalışmalarında        gözlem    ve   görüşlerini   risk   9. İşlemlerin yasal düzenlemelere ve prosedürlere
+                                       A.1.5
+                                                değerlendirmesi ekibine iletir.                                                    uygun yürütülmesi
+                                                                                                                               10. Çevre koruma talimatları
+                                       A.1.6    Risk arz eden çalışmalarda, talimata uygun çalışma yapar.                      11. Çevre koruma talimatlarının iş süreçlerinde
+                                                                                                                                   uygulanması
+                                                Acil durum planında belirtilen hususlar dâhilinde alınan önleyici ve           12. Çevresel tehlike ve riskler ile alınacak önlemler
+                                       A.2.1
+                                                sınırlandırıcı tedbirlere uyar/uyulmasını sağlar.                              13. İş süreçlerinde ortaya çıkan uygunsuzluklar ve
+            Acil durum önlemlerini                                                                                                 bu uygunsuzlukların giderilme yöntemleri
+ A.2                                                                                                                           14. İş süreçlerinde uygulanması gereken kalite
+            uygulamak
+                                                İşyerinde sağlık ve güvenlik hususlarında karşılaştığı acil durumları ilgili       şartları/gereklilikleri
+                                       A.2.2
+                                                kişilere iletir.                                                               15. İş süreçlerinin kalite şartları/gerekliliklerine
+                                                                                                                                   göre gerçekleştirilmesi
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                                                                                                   Sayfa 7
+
+BT Mimarisi Uzmanı (Seviye 6)                                                                                                                     25UMS0835-6 /10/2/2025 / 00
+Ulusal Meslek Standardı                                                                                                                         Referans Kodu / Onay Tarihi / Rev. No
+
+
+ Görev      A. İSG, çevre koruma ve kalite önlemlerini uygulamak
+
+ İşlemler                                 Başarım Ölçütleri
+                                                                                                                                       Mesleki Bilgiler ve Uygulama Becerileri
+ Kod        Açıklama                      Kod     Açıklama
+                                                                                                                                       16. İşlemlerin yasal düzenlemelere ve prosedürlere
+                                                  Çalışma ortamında, olası çevre, tehlike ve risklerinin tespit ve takibi ile ilgili
+                                          A.3.1                                                                                            uygun yürütülmesi
+                                                  çalışmalara destek verir.
+            Çevre koruma önlemlerini                                                                                                   17. KVKK mevzuatı ve uygulamaları
+ A.3
+            uygulamak                                                                                                                  18. Mesleğe ilişkin yasal düzenlemeler ve iş
+                                                  İş süreçlerinde ortaya çıkan atık malzeme (kablolar ve benzeri) ile                      süreçlerinde kullanılan prosedürler
+                                          A.3.2
+                                                  elektronik atıkların tasnif ve bertarafına yönelik önlemleri uygular.                19. Verimlilik
+
+                                          A.4.1   İş süreçlerindeki hataların kök nedenlerinin belirlenmesine katkıda bulunur.
+            Kalite ve verimlilik
+ A.4
+            çalışmalarına katılmak
+                                          A.4.2   İş süreçlerindeki kalite çalışmalarına kendi görev alanı dâhilinde katılır.
+
+                                                  İş süreçlerinde kişisel verilerin          korunmasına      ilişkin   önlemlerin
+                                          A.5.1
+            Kişisel verilerin korunması           belirlenmesine katkıda bulunur.
+            mevzuatı ve gizlilik
+ A.5                                      A.5.2   İş süreçlerinde edindiği bilgileri KVKK uyarınca muhafaza eder.
+            sözleşmelerine ilişkin
+            önlemleri uygulamak
+                                                  İş süreçlerinde edindiği tüm bilgileri ilgili gizlilik sözleşmesi uyarınca
+                                          A.5.3
+                                                  muhafaza eder.
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                                                                                                         Sayfa 8
+
+BT Mimarisi Uzmanı (Seviye 6)                                                                                                                  25UMS0835-6 /10/2/2025 / 00
+Ulusal Meslek Standardı                                                                                                                      Referans Kodu / Onay Tarihi / Rev. No
+
+
+ Görev      B. İş organizasyonu yapmak
+
+ İşlemler                                Başarım Ölçütleri
+                                                                                                                                  Mesleki Bilgiler ve Uygulama Becerileri
+ Kod        Açıklama                     Kod     Açıklama
+
+                                                 İş emrine konu olan bilgisayar donanımlarının, yazılımlarının ve bilişim          1.   İş planlaması yapma
+                                         B.1.1   sistemlerinin özelliklerine ve ortam koşullarına göre, uygun çalışma alanının     2.   Görev dağılımı yapma
+                                                 (donanımların bulunduğu alan veya özel atölye) neresi olduğuna karar verir.       3.   İşlemlerde kullanılacak araç, gereç ve
+                                                                                                                                        ekipmanların belirlenmesi
+                                                 Yaptığı sıralama ve belirlediği tahmini işlem sürelerini esas alarak eldeki iş    4.   İşlemlerde kullanılacak araç, gereç ve
+                                         B.1.2   gücü ve zaman kapasitesine göre işletme formatına uygun şekilde iş planını             ekipmanların kullanım özellikleri ve
+ B.1        İş planlaması yapmak
+                                                 yaparak amirine onaylatır.                                                             kullanıma uygun hale getirilmesi
+                                                                                                                                   5.   İşlemlerde kullanılacak malzemelerin
+                                         B.1.3   Proje ekibinin bulunduğu hallerde, ekibin görev dağılımını yapar.                      kullanım özellikleri ve kullanıma hazır hale
+                                                                                                                                        getirilmesi
+                                         B.1.4   İş programına ve iş emirlerine göre yöneticinin bilgisi dâhilinde ilgili          6.   İşlemlerin gerçekleştirileceği çalışma
+                                                 personele bilgi vererek işlemlerin gerçekleştirilmesini sağlar.                        ortamının karşılaması gereken özellikler
+                                                 İş süreçlerinde kullanacağı ekipman ve yazılımların ön kontrollerinin             7.   Yapılan işlerin kaydını tutma
+            Faaliyetler için yazılım,    B.2.1                                                                                     8.   Dijital arşivleme
+                                                 yapılmasını sağlar.
+ B.2        donanım ve ekipman temin
+            etmek                                Çalışma için gerekli yazılım, donanım ve ekipmanları çalışmaya hazır hale
+                                         B.2.2
+                                                 getirir.
+
+                                                 İş emri, süreç, fire/hata, ölçüm gibi formları işletme formatlarına uygun
+                                         B.3.1
+                                                 olarak doldurur.
+
+                                         B.3.2   Kendisiyle ilişkili ekiplerin doldurduğu formları kontrol eder.
+            Yapılan işlerin kaydını
+ B.3
+            tutmak                               Doldurulan iş emri ve diğer formları varsa ilgili dijital sisteme girerek
+                                         B.3.3
+                                                 amirlerin kontrol ve onayına sunar.
+
+                                         B.3.4   Amirin kontrol ve onayı sonrasında, formları varsa ilgili birimlere iletir.
+
+                                                 İş süreçlerinde kullanılacak yazılımların güvenli ve güncel olarak
+ B.4        Dijital arşivleme yapmak     B.4.1
+                                                 bulundurulmasını sağlar.
+
+© Meslekî Yeterlilik Kurumu, 2025                                                                                                                                      Sayfa 9
+
+BT Mimarisi Uzmanı (Seviye 6)                                                                                                          25UMS0835-6 /10/2/2025 / 00
+Ulusal Meslek Standardı                                                                                                              Referans Kodu / Onay Tarihi / Rev. No
+
+
+ Görev      B. İş organizasyonu yapmak
+
+ İşlemler                                Başarım Ölçütleri
+                                                                                                                            Mesleki Bilgiler ve Uygulama Becerileri
+ Kod        Açıklama                     Kod     Açıklama
+                                                 İş süreçleri sonunda oluşan rapor, form ve benzeri kaynak materyallerin
+                                         B.4.2   sonraki düzeylerde teknik aktarım amacıyla işletme kural ve yöntemlerine
+                                                 uygun olarak arşivlenmesini sağlar.
+                                                 Dijital arşivin güvenlik ve koruma önlemlerini işletme kural ve
+                                         B.4.3
+                                                 yöntemlerine göre uygular.
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                                                                                             Sayfa 10
+
+BT Mimarisi Uzmanı (Seviye 6)                                                                                                               25UMS0835-6 /10/2/2025 / 00
+Ulusal Meslek Standardı                                                                                                                   Referans Kodu / Onay Tarihi / Rev. No
+
+
+ Görev      C. Ağ bilgi sistemleri mimarisi tasarlamak
+
+ İşlemler                                 Başarım Ölçütleri
+                                                                                                                               Mesleki Bilgiler ve Uygulama Becerileri
+ Kod        Açıklama                      Kod      Açıklama
+
+                                                   İşletme yöntem, kural ve formatlarına uygun olarak iş emirlerini            1.  İşletmenin ağ bilgi sistemlerinin analizi
+                                          C.1.1    sistemden/ilgili birimden/amirden alarak gelen iş emrine yönelik ilgili     2.  Ağ bilgi sistemleri projesi gerekleri
+            İşletmenin ağ bilgi                    kaynaklardan bilgi toplar.
+ C.1                                                                                                                           3.  Ağ bilgi sistemleri mimarisi projesini uygulama
+            sistemleri analizini yapmak
+                                          C.1.2    İşletme hakkında gerçekleştirdiği araştırma sonucunda ihtiyaç duyduğu       4.  Antivirüs sistemlerinin siber güvenlik bileşenleri
+                                                   bilgileri (ihtiyaçlar, hedefler, durum tespiti vb.) analiz eder.                ve içerikleri
+                                          C.2.1    İşletmede yapılan analiz doğrultusunda, yönetimin görüşlerini de            5. Ağ sistemlerinin siber güvenlik bileşenleri ve
+                                                   değerlendirerek işletmenin olası yapısını genel hatlarıyla belirler.            içerikleri
+            Ağ bilgi sistemleri projesi            İşletmenin ihtiyaçlarına göre projede bulunması gereken asgari gerekleri    6. Basılı ve dijital kaynakları sorgulama araçları
+ C.2                                      C.2.2
+            gereklerini belirlemek                 tespit eder.                                                                7. Bilgi ve doküman yönetimi ve sistemleri
+                                                                                                                               8. Bilgi güvenliği standartları ve uygulamaları
+                                          C.2.3    Proje uygulama planını işletme gereklerine göre hazırlayarak onaylatır.     9. BT altyapıları
+                                                                                                                               10. BT mimari modelleri ve yöntemleri
+                                          C.3.1    Bir ara yüz aracılığıyla işletim sisteminin temellerini yönetmek için
+                                                   yazılım oluşturur.                                                          11. Çevresel sistemlerinin siber güvenlik bileşenleri
+                                                                                                                                   ve içerikleri
+                                          C.3.2    Ağ mimari projesini proje gereklerine göre tasarlar.                        12. İşletim sistemlerinin siber güvenlik bileşenleri
+                                                                                                                                   ve içerikleri
+                                          C.3.3    Ağ mimarisini proje gereklerine göre tasarlar.                              13. İşletmenin BT analizini yapma
+                                                                                                                               14. Proje gereklerini belirleme
+            Ağ bilgi sistemleri           C.3.4    Projede belirtilen gereklere uygun işletim sistemini yapılandırır.          15. Raporlama araçları
+ C.3        mimarisini oluşturmak                                                                                              16. Son kullanıcı siber güvenlik bileşenleri ve
+            (devamı var)                  C.3.5                                                                                    içerikleri
+                                                   BT güvenliğini projede belirtilen gereklere uygun olarak sağlar.
+                                                                                                                               17. Sunucu sistemlerinin siber güvenlik bileşenleri
+                                                                                                                                   ve içerikleri
+                                          C.3.6    Yük testlerini talimatlara göre yapar.
+                                                                                                                               18. Temel bilgisayar ağları bilgisi
+                                                                                                                               19. Temel donanım bilgisi
+                                          C.3.7    Yükseltme işlemlerini projede belirtilen gereklere uygun olarak tasarlar.   20. Temel veritabanı bilgisi
+                                                   Ağ elemanlarının detaylı envanterini hazırlayarak periyodik olarak          21. Yazılım geliştirme
+                                          C.3.8                                                                                22. Yük testleri
+                                                   takibini sağlar.
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                                                                                                   Sayfa 11
+
+BT Mimarisi Uzmanı (Seviye 6)                                                                                                  25UMS0835-6 /10/2/2025 / 00
+Ulusal Meslek Standardı                                                                                                      Referans Kodu / Onay Tarihi / Rev. No
+
+
+ Görev      C. Ağ bilgi sistemleri mimarisi tasarlamak
+
+ İşlemler                               Başarım Ölçütleri
+                                                                                                                   Mesleki Bilgiler ve Uygulama Becerileri
+ Kod        Açıklama                    Kod      Açıklama
+
+                                                                                                                   23. Yükseltme işlemleri
+                                                                                                                   24. Ağ elemanlarının detaylı envanterini hazırlama
+                                        C.3.9    Ağ elemanlarının ayar ve izin dosyalarının yedeklemesini yapar.
+                                                                                                                   25. Ağ elemanlarının ayar ve izin dosyalarının
+                                                                                                                       yedeklemesi
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                                                                                      Sayfa 12
+
+BT Mimarisi Uzmanı (Seviye 6)                                                                                                               25UMS0835-6 /10/2/2025 / 00
+Ulusal Meslek Standardı                                                                                                                   Referans Kodu / Onay Tarihi / Rev. No
+
+
+ Görev      D. Veri tabanı mimarisi tasarlamak
+
+ İşlemler                                 Başarım Ölçütleri
+                                                                                                                               Mesleki Bilgiler ve Uygulama Becerileri
+ Kod        Açıklama                      Kod      Açıklama
+
+                                                   İşletme yöntem, kural ve formatlarına uygun olarak iş emirlerini            1.  İşletmenin veri tabanı sistemlerinin analizi
+                                          D.1.1    sistemden/ilgili birimden/amirden alarak gelen iş emrine yönelik ilgili     2.  Veri tabanı sistemleri projesi gerekleri
+ D.1        İşletmenin veri tabanı                 kaynaklardan bilgi toplar.                                                  3.  Antivirüs sistemlerinin siber güvenlik bileşenleri
+            sistemleri analizini yapmak
+                                                   İşletme hakkında gerçekleştirdiği araştırma sonucunda ihtiyaç duyduğu           ve içerikleri
+                                          D.1.2
+                                                   bilgileri (ihtiyaçlar, hedefler, durum tespiti, vb.) analiz eder.           4. Basılı ve dijital kaynakları sorgulama araçları
+                                                   İşletmede yapılan analiz doğrultusunda, yönetimin görüşlerini de            5. Bilgi ve doküman yönetimi ve sistemleri
+                                          D.2.1                                                                                6. Bilgi güvenliği standartları ve uygulamaları
+                                                   değerlendirerek işletmenin olası yapısını genel hatlarıyla belirler.
+            Veri tabanı sistemleri                                                                                             7. BT altyapıları
+                                                   İşletmenin ihtiyaçlarına göre projede bulunması gereken asgari gerekleri
+ D.2        projesi gereklerini           D.2.2                                                                                8. BT mimari modelleri ve yöntemleri
+                                                   tespit eder.
+            belirlemek                                                                                                         9. Çevresel sistemlerinin siber güvenlik bileşenleri
+                                          D.2.3    Proje uygulama planını işletme gereklerine göre hazırlayarak onaylatır.         ve içerikleri
+                                                                                                                               10. İşletim sistemlerinin siber güvenlik bileşenleri
+                                          D.3.1    Veri yönetim politikalarını ve sistemleri tanımlar.                             ve içerikleri
+                                                                                                                               11. Raporlama araçları
+                                          D.3.2    Verileri proje gereklerine uygun olarak yapılandırır.                       12. Son kullanıcı siber güvenlik bileşenleri ve
+                                                                                                                                   içerikleri
+                                                                                                                               13. Sunucu sistemlerinin siber güvenlik bileşenleri
+                                          D.3.3    Verileri proje gereklerine uygun olarak işler.
+                                                                                                                                   ve içerikleri
+                                                                                                                               14. Veri tabanları
+                                          D.3.4    Veri işleme sonuçlarını amirine veya projedeki ilgililere sunar.
+            Veri mimarisini oluşturmak                                                                                         15. Veri yönetim sistemleri
+ D.3                                                                                                                           16. Veri yönetim politikalarının belirlenmesi
+            (devamı var)
+                                          D.3.5    Verileri proje gereklerine uygun olarak yorumlar.                           17. Verilerin işlenmesi ve yapılandırılması
+                                                                                                                               18. Veri işleme sonuçlarının raporlanması
+                                          D.3.6    Yük testlerini talimatlara göre yapar.                                      19. Veri yorumlama ve veri yorumlamada dikkat
+                                                                                                                                   edilmesi gereken hususlar
+                                          D.3.7    Yükseltme işlemlerini projede belirtilen gereklere uygun olarak tasarlar.   20. Yük testleri
+                                                                                                                               21. Yükseltme işlemleri
+                                          D.3.8    Yedekleme ve geri dönüş stratejisini belirler.                              22. Yedekleme ve geri dönüş stratejisini belirleme
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                                                                                                   Sayfa 13
+
+BT Mimarisi Uzmanı (Seviye 6)                                                                                              25UMS0835-6 /10/2/2025 / 00
+Ulusal Meslek Standardı                                                                                                  Referans Kodu / Onay Tarihi / Rev. No
+
+
+ Görev      D. Veri tabanı mimarisi tasarlamak
+
+ İşlemler                              Başarım Ölçütleri
+                                                                                                                Mesleki Bilgiler ve Uygulama Becerileri
+ Kod        Açıklama                   Kod       Açıklama
+
+                                                                                                                23. Veri mimarisini KVKK kurallarına uygun
+                                       D.3.9     Veri mimarisini KVKK kurallarına uygun tasarlayarak yürütür.
+                                                                                                                    tasarlama
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                                                                                 Sayfa 14
+
+BT Mimarisi Uzmanı (Seviye 6)                                                                                                                     25UMS0835-6 /10/2/2025 / 00
+Ulusal Meslek Standardı                                                                                                                         Referans Kodu / Onay Tarihi / Rev. No
+
+
+ Görev      E. Mesleki gelişim faaliyetlerine katılmak
+
+ İşlemler                                Başarım Ölçütleri
+                                                                                                                                     Mesleki Bilgi ve Uygulama Becerileri
+ Kod        Açıklama                     Kod     Açıklama
+                                                                                                                                     1.   Kariyer gelişim süreçleri
+                                         E.1.1   İşveren tarafından düzenlenen eğitimlere katılır.                                   2.   Mesleğe ilişkin yasal düzenlemeler ve iş
+            Bireysel mesleki gelişimi
+ E.1        konusunda çalışmalar                 Meslek ve sektördeki yeni alet, araç, gereç, yeni yöntem, yeni sistem gibi               süreçlerinde kullanılan prosedürler
+            yapmak                       E.1.2   teknolojik gelişmeleri süreli yayınlar, internet, dergi ve benzeri yollarla takip   3.   Mesleki kaynaklar
+                                                 eder.                                                                               4.   Mesleki portföy oluşturma, değerlendirme ve
+                                                                                                                                          güncelleme
+                                         E.2.1   Bilgi ve deneyimlerini birlikte çalıştığı kişilere aktarır.                         5.   Temel hizmet içi eğitim programı hazırlama ve
+            Diğer çalışanların mesleki                                                                                                    sunma
+ E.2                                             Yeni kurulan sistemlerin kurulum ve test çalışmalarını, görevleri
+            gelişimlerini desteklemek                                                                                                6.   Yetişkin eğitimi yöntemlerini uygulama
+                                         E.2.2   kapsamındaki işlemler açısından gözlemleyerek birlikte çalıştığı kişilere
+                                                 aktarır.
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                                                                                                        Sayfa 15
+
+BT Mimarisi Uzmanı (Seviye 6)                                 25UMS0835-6 /10/2/2025 / 00
+Ulusal Meslek Standardı                                    Referans Kodu / Onay Tarihi / Rev. No
+
+3.2. Kullanılan Araç, Gereç ve Ekipmanlar
+
+   1. Bilgisayar
+   2. Bilgisayar çevre birimleri (yazıcı, barkod okuyucu, tarayıcı ve benzeri)
+   3. Depolama medyaları
+   4. Dijital görüntüleme donanımları (webcam, fotoğraf makinesi, kamera ve benzeri)
+   5. Diyagram oluşturma programları
+   6. Harici depolama birimleri (flash bellek, HDD)
+   7. İletişim araçları (telefon, tele-konferans sistemleri, faks ve benzeri)
+   8. İnternet bağlantı araçları
+   9. İşletim sistemleri ve ofis yazılımları
+   10. Kablolu ve kablosuz iletişim araçları (telefon, cep telefonu, telsiz ve benzeri)
+   11. Kaynak ve uygulama dokümanları (genel formlar, prosedürler, iş talimatları, toplu/
+       bireysel iş sözleşmeleri ve benzeri)
+   12. Kırtasiye malzemeleri
+   13. Kişisel Koruyucu Donanım (KKD – Genellikle ofis dışında ve sadece gerekli olduğu
+       hallerde)
+   14. Ofis araçları (fotokopi makinesi, projeksiyon cihazı, evrak imha cihazı, hesap makinesi,
+       kilit sistemi içeren evrak dolabı ve benzeri)
+   15. Optik/dijital kaydetme ve görüntüleme cihazları (fotoğraf makinesi, video kamera ve
+       benzeri)
+   16. Projeksiyon cihazı
+   17. Ses donanımları (ses kartı, hoparlör, mikrofon)
+
+3.3. Tutum ve Davranışlar
+    1. Acil ve stresli durumlarda soğukkanlı ve sakin olmak
+    2. Amirlerine doğru ve zamanında bilgi aktarmak
+    3. Araç, gereç ve ekipmanların kullanımına özen göstermek
+    4. Beraber çalıştığı kişilerle işe göre koordinasyon sağlamak ve uyumlu hareket etmek
+    5. Bilgi akışında bilinmesi gerekenler prensibine göre hareket etmek
+    6. Bilgi, tecrübe ve yetkisi dâhilinde karar vermek
+    7. Çalışma zamanını iş emrine uygun şekilde etkili ve verimli kullanmak
+    8. Çevre, kalite ve İSG mevzuatında yer alan düzenlemeleri benimsemek
+    9. Çevreyi korumaya karşı duyarlı olmak
+    10. Deneyimlerini iş arkadaşlarına aktarmak
+    11. Görev gereği edinilen kişisel veya hassas verilerin gizliliğine riayet etmek
+    12. İletişim kurduğu kişilere karşı güler yüzlü, nazik ve hoşgörülü davranmak
+    13. İşletme kaynaklarının kullanımı ve geri kazanım konusunda duyarlı olmak
+    14. İşyeri çalışma prensiplerine uymak
+    15. İşyeri hiyerarşi ilişkisine uygun hareket etmek
+    16. İşyeri prosedür ve talimatlarına uygun davranmak
+    17. Kendisinin ve diğer kişilerin güvenliğini gözetmek
+    18. Kişisel bakım ve hijyenine dikkat etmek
+    19. KVKK kapsamında kişisel verilerin korunması kurallarına özen göstermek
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                  Sayfa 16
+
+BT Mimarisi Uzmanı (Seviye 6)                                  25UMS0835-6 /10/2/2025 / 00
+Ulusal Meslek Standardı                                     Referans Kodu / Onay Tarihi / Rev. No
+
+   20. Meslek etiği ve yasal düzenlemelere uygun davranmak
+   21. Mesleki gelişim için araştırmaya istekli olmak
+   22. Programlı ve düzenli çalışmak
+   23. Risk değerlendirmesinde belirtilen hususlar ile İSG kurallarına riayet etmek
+   24. Risk faktörleri konusunda duyarlı olmak
+   25. Sorumluluklarını zamanında yerine getirmek
+   26. Süreç kalitesine özen göstermek
+   27. Talimat ve kılavuzlara uymak
+   28. Tehlike ve risk durumları konusunda duyarlı olmak ve ilgilileri bilgilendirmek
+   29. Temizlik, düzen ve işyeri tertibine özen göstermek
+   30. Yeniliklere açık olmak ve değişen koşullara uyum sağlamak
+   31. Yetkisinde olmayan işlemler hakkında ilgilileri bilgilendirmek
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                   Sayfa 17

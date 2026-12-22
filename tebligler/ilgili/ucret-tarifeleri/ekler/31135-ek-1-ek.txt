@@ -1,0 +1,35 @@
+KAYNAK: https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/9.5.31135-EK.xls
+ADI: LİSANSLI YEDİEMİN DEPOLARI YÖNETMELİĞİ ÜCRET TARİFESİ — EK: Eki için tıklayınız.
+ANA BELGE: tebligler/ilgili/ucret-tarifeleri/31135-lisansli-yediemin-depolari-yonetmeligi-ucret-tarifesi.txt
+TÜR: Tebliğ eki
+RESMÎ GAZETE: 31.12.2018 / 30642 (4.Mükerrer)
+ALINMA: 22.12.2026
+DÖNÜŞTÜRME: openpyxl/xlrd (hücre biçimine göre); şekil ve biçim için kaynak dosyaya bakınız
+DOSYA SHA-256: 4dcc00f1b157dc8d85d68b23fb4933cbb662b5668f4a20b404fd2dd4c7d0f0f0
+
+## Sayfa: Sheet1
+
+| S1 | S2 | S3 | S4 | S5 | S6 |
+|---|---|---|---|---|---|
+| EK-1 |  |  |  |  |  |
+| Muhafaza Ücret Tablosu |  |  |  |  |  |
+|  |  | Ücret |  |  |  |
+|  |  | 1.Bölge Yerler (İstanbul, Ankara, İzmir, Bursa, Adana, Antalya, Kocaeli ve Gaziantep'in Merkez İlçeleri ) | 2.Bölge Yerler(1.Bölge dışında kalan diğer büyükşehirlerin merkez ilçeleri) | 3.Bölge Yerler (1. ve 2. bölge dışında kalan iller ve ilçeler) |  |
+| MOTORLU ARAÇLAR | Motorsiklet, Motorlu Bisiklet, (Mopet,Mobilet) | 6,33 | 5,06 | 3,80 |  |
+|  | Otomobil ve Diğer Yük Vasıtaları | 12,65 | 11,39 | 7,59 |  |
+|  | Kamyonet,Minibüs,Midibüs,Arazi Taşıtı | 13,92 | 12,65 | 8,86 |  |
+|  | Kamyon,Otobüs,Çekici(Tır) | 18,98 | 15,18 | 11,39 |  |
+|  | İş Makineleri, Römork, Çekici+Römork | 22,77 | 18,98 | 16,46 |  |
+| DİĞER MAHCUZ TAŞINIR MALLAR | Malın hacmi 2m³ kadar ise: | Malın Muhammen Bedelinin ‰ 1'i |  |  |  |
+|  | Malın hacmi 2m³ ve üstünde ise: | Malın Muhammen Bedelinin ‰ 2'si |  |  |  |
+| Diğer Hizmetler İçin Alınacak Ücret Tablosu |  |  |  |  |  |
+| İŞİN ADI | Araç Tipi/İşin Niteliği | Km/Birim | Ücret |  |  |
+|  |  |  | 1.Bölge Yerler (İstanbul, Ankara, İzmir, Bursa, Adana, Antalya, Kocaeli ve Gaziantep'in Merkez İlçeleri ) | 2.Bölge Yerler(1.Bölge dışında kalan diğer büyükşehirlerin merkez ilçeleri) | 3.Bölge Yerler (1. ve 2. bölge dışında kalan iller ve ilçeler) |
+| ÇEKİCİ | Otomobil, Taksi, Motosiklet,Pikap,Kamyonet,Minibüs,Midibüs,Panelvan | Kalkış(0-1km arası) +km başına | 126,50 TL + km başına 7,59 TL | 101,20 TL + km başına 6,33 TL | 94,88 TL + km başına 5,06 TL |
+|  | Kamyon,Tır,İş Makinesi | Kalkış(0-1km arası) +km başına | 189,75 TL + km başına 12,65 TL | 164,45 TL + km başına 10,12 TL | 151,80 TL + km başına 7,59 TL |
+| NAKLİYE | Pikap,Kamyonet,Panelvan | Kalkış(0-1km arası) +km başına | 189,75 TL + km başına 10,12 TL | 164,45 TL + km başına 7,59 TL | 151,80 TL + km başına 6,33 TL |
+|  | Kamyon,Tır | Kalkış(0-1km arası) +km başına | 253,00 TL + km başına 12,65 TL | 227,70  TL + km başına 10,10 TL | 189,75 TL + km başına 7,59 TL |
+| HAMALİYE | Her bir hizmet karşılığı | Günlük | 151,80 TL | 126,50 TL | 126,50 TL |
+| ÇİLİNGİR | Her bir hizmet karşılığı | Ev ve iş yeri kapısı ile sair eşya kilidi açma | 63,25 TL-126,50 TL | 63,25 TL-126,50 TL | 63,25 TL-126,50 TL |
+|  |  | Otomobil kapısı açma | 101,20 TL-379,50 TL | 101,20 TL-379,50 TL | 101,20 TL-379,50 TL |
+|  |  | Çelik kasa açma | 113,85 TL-379,50 TL | 113,85 TL-379,50 TL | 113,85 TL-379,50 TL |

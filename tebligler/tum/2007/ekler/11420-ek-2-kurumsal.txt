@@ -1,0 +1,652 @@
+KAYNAK: https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/9.5.11420-kurumsal.xls
+ADI: 2008-2010 DÖNEMİ BÜTÇE ÇAĞRISI — EK: Kurumsal Sınıflandırma
+ANA BELGE: tebligler/tum/2007/11420-2008-2010-donemi-butce-cagrisi.txt
+TÜR: Tebliğ (diğer) eki
+RESMÎ GAZETE: 03.07.2007 / 26571
+ALINMA: 22.12.2026
+DÖNÜŞTÜRME: openpyxl/xlrd (hücre biçimine göre); şekil ve biçim için kaynak dosyaya bakınız
+DOSYA SHA-256: a50b2f495f8610a6a911809f9c5c5770e078ba1132fc9426456ea991f406a436
+
+## Sayfa: EK KS-1
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 |
+|---|---|---|---|---|---|---|---|---|
+| ANALİTİK |  |  |  |  |  |  |  |  |
+| BÜTÇE SINIFLANDIRMASI |  |  |  |  |  |  |  |  |
+| CETVELLERİ |  |  |  |  |  |  |  |  |
+| KURUMSAL SINIFLANDIRMA                                                                                                                                                                                                                       (EK : KS 1,2,3,4,5) |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  | EK: KS1 |
+| KURUMSAL SINIFLANDIRMA ANAHTARI |  |  |  |  |  |  |  |  |
+| İDARİ YAPI VE HİYARARŞİK KADEME |  |  |  |  | I | II | III | IV |
+|  |  |  |  |  | Bakan veya Bütçe Türü | Bakana karşı sorumlu en üst düzey yetkili | Politikanın uygulanmasından sorumlu olanlar | Politikadan yararlanan kitle ile  temas halinde olan, destek ve lojistik yrd. birimleri |
+| MERKEZ               A=01-60 |  |  |  |  |  |  |  |  |
+|  | a. Müsteşar |  | a=01 |  |  | 01 |  |  |
+|  | b. Yardımcı birimler |  | b=02-19 |  |  |  |  |  |
+|  |  | -Özel Kalem |  | 02 |  |  |  | 02 |
+|  |  | -Savunma Sekreteri |  | 03 |  |  |  | 03 |
+|  |  | -İ.M.İ.D. |  | 04 |  |  |  | 04 |
+|  |  | -Personel Gn. Md./Dai./İnsan Kaynakları Dai. |  | 05 |  |  | 05 | 05 |
+|  |  | -Eğitim Dairesi |  | 06 |  |  |  | 06 |
+|  |  | -Yayın |  | 07 |  |  |  | 07 |
+|  |  | -Arşiv |  | 08 |  |  |  | 08 |
+|  |  | -Sağlık |  | 09 |  |  |  | 09 |
+|  |  | -Bilgi İşlem Dairesi/Muh. ve Elekt. Dai. |  | 10 |  |  |  | 10 |
+|  |  | -Makina İkmal Dairesi/ Yapı İşl. - İnş. Bakım |  | 11 |  |  |  | 11 |
+|  |  | -AB İlişkiler/Dış İlişkiler Dairesi |  | 12 |  |  |  | 12 |
+|  |  | - |  |  |  |  |  |  |
+|  | c. Danışma ve Denetim |  | c=20-29 |  |  |  |  |  |
+|  |  | -Denetim Birimleri | 20-22 |  |  |  |  | 20-22 |
+|  |  | -Strateji Geliştirme Birimleri / APK Başkanlığı |  | 23 |  |  |  | 23 |
+|  |  | -Hukuk Müşavirliği |  | 24 |  |  |  | 24 |
+|  |  | -Basın ve Halkla İliş.Müş. |  | 25 |  |  |  | 25 |
+|  |  | -Diğer Müşavirlikler |  | 26 |  |  |  | 26 |
+|  |  | - |  |  |  |  |  |  |
+|  | d.Ana Hizmet Birim. |  | d=30-60 |  |  |  | 30-60 | 30-60 |
+|  |  | - |  |  |  |  |  |  |
+| TAŞRA                 B=61-62 |  |  |  |  |  |  |  | 61-62 |
+|  | a.Bölge |  | a=61 |  |  |  |  | 61 |
+|  | b.İl |  | b=62 |  |  |  |  | 62 |
+| YURTDIŞI            C=63 |  |  |  |  |  |  |  | 63 |
+|  | Yurtdışı Teşkilatı |  | a=63 |  |  |  |  | 63 |
+| BAĞLI GENEL BÜTÇE  D=64-96 |  |  |  |  |  | 64-99 |  |  |
+|  | a.Genel |  | a.64-99 |  |  | 64-99 |  |  |
+|  |  | 1- Aynı Bütçe İçinde | 1- 64-74 |  |  |  |  |  |
+|  |  | 2- Ayrı Bütçesi Olan | 2- 75-99 |  |  |  |  |  |
+| - Bakanlıklar ile Eşdeğer Kur. |  |  | 01-37 |  | 01-37 |  |  |  |
+| - Yükseköğretim Kurumları |  |  | 38-39 |  | 38-39 |  |  |  |
+| - Diğer Özel Bütçeli Kurumlar |  |  | 40-41 |  | 40-41 |  |  |  |
+| - Düzenleyici ve Denetleyici Kurumlar |  |  | 42 |  | 42 |  |  |  |
+| - Sosyal Güvenlik Kurumları |  |  | 43 |  | 43 |  |  |  |
+| - İl Özel İdareleri |  |  | 44-45 |  | 44-45 |  |  |  |
+| - Belediyeler |  |  | 46-47 |  | 46-47 |  |  |  |
+| - Mahalli İdare Birlikleri |  |  | 48 |  | 48 |  |  |  |
+
+## Sayfa: EK KS-2
+
+| S1 | S2 | S3 |
+|---|---|---|
+| KURUMSAL SINIFLANDIRMA |  |  |
+|  |  | EK: KS2 |
+| BÜTÇE | BİRİNCİ DÜZEY |  |
+| KODU |  |  |
+| 01 | CUMHURBAŞKANLIĞI |  |
+| 02 | TÜRKiYE BÜYÜK MiLLET MECLiSi |  |
+| 03 | ANAYASA MAHKEMESi |  |
+| 04 | YARGITAY |  |
+| 05 | DANIŞTAY |  |
+| 06 | SAYIŞTAY |  |
+| 07 | BAŞBAKANLIK |  |
+| 08 | ADALET BAKANLIĞI |  |
+| 09 | MiLLi SAVUNMA BAKANLIĞI |  |
+| 10 | iÇiŞLERi BAKANLIĞI |  |
+| 11 | DIŞiŞLERi BAKANLIĞI |  |
+| 12 | MALiYE BAKANLIĞI |  |
+| 13 | MiLLi EĞiTiM BAKANLIĞI |  |
+| 14 | BAYINDIRLIK VE iSKAN BAKANLIĞI |  |
+| 15 | SAĞLIK BAKANLIĞI |  |
+| 16 | ULAŞTIRMA BAKANLIĞI |  |
+| 17 | TARIM VE KÖYiŞLERi BAKANLIĞI |  |
+| 18 | ÇALIŞMA VE SOSYAL GÜVENLiK BAKANLIĞI |  |
+| 19 | SANAYi VE TiCARET BAKANLIĞI |  |
+| 20 | ENERJi VE TABii KAYNAKLAR BAKANLIĞI |  |
+| 21 | KÜLTÜR VE TURİZM BAKANLIĞI |  |
+| 22 | ÇEVRE VE ORMAN BAKANLIĞI |  |
+| 38-39 | YÜKSEKÖĞRETİM KURUMLARI |  |
+| 40-41 | ÖZEL BÜTÇELİ KURUMLAR |  |
+| 42 | DÜZENLEYİCİ VE DENETLEYİCİ KURUMLAR |  |
+| 43 | SOSYAL GÜVENLİK KURUMLARI |  |
+| 44-45 | İL ÖZEL İDARELERİ |  |
+| 46-47 | BELEDİYELER |  |
+| 48 | MAHALLİ İDARE BİRLİKLERİ |  |
+
+## Sayfa: EK KS-3A
+
+| S1 | S2 | S3 | S4 |
+|---|---|---|---|
+|  |  | EK: KS3-A |  |
+| KURUMSAL SINIFLANDIRMA |  |  |  |
+| İKİNCİ DÜZEY |  |  |  |
+| GENEL BÜTÇELİ KURULUŞLAR |  |  |  |
+|  |  | (01-37) |  |
+| KURUMUN ADI |  | I. Düzey | II. Düzey |
+| BAŞBAKANLIK |  | 07 |  |
+|  | Milli İstihbarat Teşkilatı Müsteşarlığı |  | 75 |
+|  | Milli Güvenlik Kurulu Genel Sekreterliği |  | 76 |
+|  | Basın-Yayın ve Enformasyon Genel Müdürlüğü |  | 77 |
+|  | Devlet Personel Başkanlığı |  | 78 |
+|  | Başbakanlık Yüksek Denetleme Kurulu |  | 79 |
+|  | Devlet Planlama Teşkilatı Müsteşarlığı |  | 81 |
+|  | Hazine Müsteşarlığı |  | 82 |
+|  | Dış Ticaret Müsteşarlığı |  | 83 |
+|  | Gümrük Müsteşarlığı |  | 84 |
+|  | Türkiye İstatistik Kurumu |  | 85 |
+|  | Diyanet İşleri Başkanlığı |  | 86 |
+|  | Özürlüler İdaresi Başkanlığı |  | 87 |
+|  | Aile ve Sosyal Araştırmalar Genel Müdürlüğü |  | 88 |
+|  | Kadının Statüsü ve Sorunları Genel Müdürlüğü |  | 89 |
+|  | Sosyal Yardımlaşma ve Dayanışma Genel Müdürlüğü |  | 90 |
+|  | Sosyal Hizmetler ve Çocuk Esirgeme Kurumu Genel Müdürlüğü |  | 93 |
+|  | Avrupa Birliği Genel Sekreterliği |  | 95 |
+| ADALET BAKANLIĞI |  | 08 |  |
+|  | Adli Tıp Kurumu Başkanlığı |  | 67 |
+|  | Uyuşmazlık Mahkemesi |  | 68 |
+|  | Yüksek Seçim Kurulu |  | 69 |
+| İÇİŞLERİ BAKANLIĞI |  | 10 |  |
+|  | Jandarma Genel Komutanlığı |  | 81 |
+|  | Emniyet Genel Müdürlüğü |  | 82 |
+|  | Sahil Güvenlik Komutanlığı |  | 83 |
+| MALİYE BAKANLIĞI |  | 12 |  |
+|  | Gelir İdaresi Başkanlığı |  | 76 |
+| BAYINDIRLIK VE İSKAN BAKANLIĞI |  | 14 |  |
+|  | Tapu ve Kadastro Genel Müdürlüğü |  | 81 |
+|  | Karayolları Genel Müdürlüğü |  | 91 |
+| SAĞLIK BAKANLIĞI |  | 15 |  |
+|  | Refik Saydam Hıfzıssıhha Merkezi Başkanlığı |  | 67 |
+| ULAŞTIRMA BAKANLIĞI |  | 16 |  |
+|  | Denizcilik Müsteşarlığı |  | 81 |
+| TARIM VE KÖY İŞLERİ BAKANLIĞI |  | 17 |  |
+|  | Tarım Reformu Genel Müdürlüğü |  | 91 |
+| ÇALIŞMA VE SOSYAL GÜVENLİK BAKANLIĞI |  | 18 |  |
+|  | Çalışma ve Sosyal Güvenlik Eğitim ve Araştırma Merkezi |  | 68 |
+| ENERJİ VE TABİİ KAYNAKLAR BAKANLIĞI |  | 20 |  |
+|  | Devlet Su İşleri Genel Müdürlüğü |  | 91 |
+|  | Petrol İşleri Genel Müdürlüğü |  | 92 |
+| ÇEVRE VE ORMAN BAKANLIĞI |  | 22 |  |
+|  | Devlet Meteroloji İşleri Genel Müdürlüğü |  | 81 |
+|  | Orman Genel Müdürlüğü |  | 91 |
+
+## Sayfa: EK KS-3B
+
+| S1 | S2 | S3 | S4 |
+|---|---|---|---|
+|  |  | EK: KS3-B |  |
+| KURUMSAL SINIFLANDIRMA |  |  |  |
+| İKİNCİ DÜZEY |  |  |  |
+| YÜKSEK ÖĞRETİM KURUMLARI |  |  |  |
+|  |  | (38-39) |  |
+| KURUMUN ADI |  | I. Düzey | II. Düzey |
+|  | YÜKSEK ÖĞRETİM KURUMLARI | 38 |  |
+|  | Yüksek Öğretim Kurulu |  | 01 |
+|  | Ankara Üniversitesi |  | 02 |
+|  | Orta Doğu Teknik Üniversitesi |  | 03 |
+|  | Hacettepe Üniversitesi |  | 04 |
+|  | Gazi Üniversitesi |  | 05 |
+|  | İstanbul Üniversitesi |  | 06 |
+|  | İstanbul Teknik Üniversitesi |  | 07 |
+|  | Boğaziçi Üniversitesi |  | 08 |
+|  | Marmara Üniversitesi |  | 09 |
+|  | Yıldız Teknik Üniversitesi |  | 10 |
+|  | Mimar Sinan Üniversitesi |  | 11 |
+|  | Ege Üniversitesi |  | 12 |
+|  | Dokuz Eylül Üniversitesi |  | 13 |
+|  | Trakya Üniversitesi |  | 14 |
+|  | Uludağ Üniversitesi |  | 15 |
+|  | Anadolu Üniversitesi |  | 16 |
+|  | Selçuk Üniversitesi |  | 17 |
+|  | Akdeniz Üniversitesi |  | 18 |
+|  | Erciyes Üniversitesi |  | 19 |
+|  | Cumhuriyet Üniversitesi |  | 20 |
+|  | Çukurova Üniversitesi |  | 21 |
+|  | Ondokuz Mayıs Üniversitesi |  | 22 |
+|  | Karadeniz Teknik Üniversitesi |  | 23 |
+|  | Atatürk Üniversitesi |  | 24 |
+|  | İnönü Üniversitesi |  | 25 |
+|  | Fırat Üniversitesi |  | 26 |
+|  | Dicle Üniversitesi |  | 27 |
+|  | Yüzüncüyıl Üniversitesi |  | 28 |
+|  | Gaziantep Üniversitesi |  | 29 |
+|  | İzmir Yüksek Teknoloji Enstitüsü |  | 30 |
+|  | Gebze Yüksek Teknoloji Enstitüsü |  | 31 |
+|  | Harran Üniversitesi |  | 32 |
+|  | Süleyman Demirel Üniversitesi |  | 33 |
+|  | Adnan Menderes Üniversitesi |  | 34 |
+|  | Zonguldak Karaelmas Üniversitesi |  | 35 |
+|  | Mersin Üniversitesi |  | 36 |
+|  | Pamukkale Üniversitesi |  | 37 |
+|  | Balıkesir Üniversitesi |  | 38 |
+|  | Kocaeli Üniversitesi |  | 39 |
+|  | Sakarya Üniversitesi |  | 40 |
+|  | Celal Bayar Üniversitesi |  | 41 |
+|  | Abant İzzet Baysal Üniversitesi |  | 42 |
+|  | Mustafa Kemal Üniversitesi |  | 43 |
+|  | Afyon Kocatepe Üniversitesi |  | 44 |
+|  | Kafkas Üniversitesi |  | 45 |
+|  | Çanakkale 18 Mart Üniversitesi |  | 46 |
+|  | Niğde Üniversitesi |  | 47 |
+|  | Dumlupınar Üniversitesi |  | 48 |
+|  | Gaziosmanpaşa Üniversitesi |  | 49 |
+|  | Muğla Üniversitesi |  | 50 |
+|  | Kahramanmaraş Sütçü İmam Üniversitesi |  | 51 |
+|  | Kırıkkale Üniversitesi |  | 52 |
+|  | Eskişehir Osmangazi Üniversitesi |  | 53 |
+|  | Galatasaray Üniversitesi |  | 54 |
+|  | Ahi Evran Üniversitesi |  | 55 |
+|  | Kastamonu Üniversitesi |  | 56 |
+|  | Düzce Üniversitesi |  | 57 |
+|  | Mehmet Akif Ersoy Üniversitesi |  | 58 |
+|  | Uşak Üniversitesi |  | 59 |
+|  | Rize Üniversitesi |  | 60 |
+|  | Namık Kemal Üniversitesi |  | 61 |
+|  | Erzincan Üniversitesi |  | 62 |
+|  | Aksaray Üniversitesi |  | 63 |
+|  | Giresun Üniversitesi |  | 64 |
+|  | Hitit Üniversitesi |  | 65 |
+|  | Bozok Üniversitesi |  | 66 |
+|  | Adıyaman Üniversitesi |  | 67 |
+|  | Ordu Üniversitesi |  | 68 |
+|  | Amasya Üniversitesi |  | 69 |
+|  | Karamanoğlu Mehmetbey Üniversitesi |  | 70 |
+|  | Ağrı Dağı Üniversitesi |  | 71 |
+|  | Sinop Üniversitesi |  | 72 |
+|  | Siirt Üniversitesi |  | 73 |
+|  | Nevşehir Üniversitesi |  | 74 |
+|  | Karabük Üniversitesi |  | 75 |
+|  | Kilis Yedi Aralık Üniversitesi |  | 76 |
+|  | Çankırı Karatekin Üniversitesi |  | 77 |
+|  | Artvin Çoruh Üniversitesi |  | 78 |
+|  | Bilecik Üniversitesi |  | 79 |
+|  | Bitlis Eren Üniversitesi |  | 80 |
+|  | Kırklareli Üniversitesi |  | 81 |
+|  | Osmaniye Korkut Ata Üniversitesi |  | 82 |
+|  | Bingöl Üniversitesi |  | 83 |
+|  | Muş Alparslan Üniversitesi |  | 84 |
+|  | Mardin Artuklu Üniversitesi |  | 85 |
+|  | Batman Üniversitesi |  | 86 |
+
+## Sayfa: EK KS-3C
+
+| S1 | S2 | S3 | S4 |
+|---|---|---|---|
+|  |  | EK: KS3-C |  |
+| KURUMSAL SINIFLANDIRMA |  |  |  |
+| İKİNCİ DÜZEY |  |  |  |
+| ÖZEL BÜTÇELİ DİĞER KURULUŞLAR |  |  |  |
+|  |  | (40-41) |  |
+|  | ÖZEL BÜTÇELİ DİĞER KURULUŞLAR | 40 |  |
+|  | Öğrenci Seçme ve Yerleştirme Merkezi |  | 01 |
+|  | Atatürk Kültür, Dil ve Tarih Yüksek Kurumu |  | 02 |
+|  | Türkiye ve Orta Doğu Amme İdaresi Enstitüsü |  | 07 |
+|  | Türkiye Bilimsel ve Teknik Araştırma Kurumu |  | 08 |
+|  | Türkiye Bilimler Akademisi |  | 09 |
+|  | Türkiye Adalet Akademisi |  | 10 |
+|  | Kredi ve Yurtlar Kurumu Genel Müdürlüğü |  | 13 |
+|  | Gençlik ve Spor Genel Müdürlüğü |  | 14 |
+|  | Devlet Tiyatroları Genel Müdürlüğü |  | 15 |
+|  | Devlet Opera ve Balesi Genel Müdürlüğü |  | 16 |
+|  | Orman Genel Müdürlüğü |  | 17 |
+|  | Vakıflar Genel Müdürlüğü |  | 18 |
+|  | Hudut ve Sahiller Sağlık Genel Müdürlüğü |  | 19 |
+|  | Türk Akreditasyon Kurumu |  | 21 |
+|  | Türk Standartları Enstitüsü |  | 22 |
+|  | Milli Prodüktivite Merkezi |  | 23 |
+|  | Türk Patent Enstitüsü |  | 24 |
+|  | Ulusal Bor Araştırma Enstitüsü |  | 26 |
+|  | Türkiye Atom Enerjisi Kurumu |  | 27 |
+|  | Savunma Sanayi Müsteşarlığı |  | 28 |
+|  | Küçük ve Orta Ölçekli Sanayi Geliştirme ve Des.İd. Başkanlığı |  | 30 |
+|  | İhracatı Geliştirme Etüd Merkezi |  | 31 |
+|  | Türk İşbirliği ve Kalkınma İdaresi Başkanlığı |  | 32 |
+|  | Özel Çevre Koruma Kurumu Başkanlığı |  | 33 |
+|  | GAP Bölge Kalkınma İdaresi |  | 34 |
+|  | Özelleştirme İdaresi Başkanlığı |  | 35 |
+|  | Elektrik İşleri Etüt İdaresi Genel Müdürlüğü |  | 39 |
+|  | Maden Tetkik ve Arama Genel Müdürlüğü |  | 40 |
+|  | Ceza ve İnfaz Kurumları ile Tutukevleri İş Yurtları Kurumu |  | 41 |
+|  | Sivil Havacılık Genel Müdürlüğü |  | 49 |
+|  | Mesleki Yeterlilik Kurumu |  | 50 |
+
+## Sayfa: EK KS-3D
+
+| S1 | S2 | S3 | S4 |
+|---|---|---|---|
+|  |  | EK: KS3-D |  |
+| KURUMSAL SINIFLANDIRMA |  |  |  |
+| İKİNCİ DÜZEY |  |  |  |
+| DÜZENLEYİCİ VE DENETLEYİCİ KURUMLAR |  | 42 |  |
+|  | Radyo ve Televizyon Üst Kurulu |  | 01 |
+|  | Telekomünikasyon Kurumu |  | 02 |
+|  | Sermaye Piyasası Kurulu |  | 03 |
+|  | Bankacılık Düzenleme ve Denetleme Kurumu |  | 04 |
+|  | Enerji Piyasası Düzenleme Kurumu |  | 05 |
+|  | Kamu İhale Kurumu |  | 06 |
+|  | Rekabet Kurumu |  | 07 |
+|  | Tütün, Tütün Mamulleri ve Alkollü İçkiler Piy. D. Kurumu |  | 09 |
+| SOSYAL GÜVENLİK KURUMLARI |  | 43 |  |
+|  | Türkiye İş Kurumu Genel Müdürlüğü |  | 04 |
+|  | Sosyal Güvenlik Kurumu |  | 05 |
+
+## Sayfa: EK KS-4
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 | S11 | S12 | S13 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  |  |  |  |  |  |  |  |  |  |  | EK: KS-4 |  |
+| YÜKSEKÖĞRETİM KURUMLARI KURUMSAL SINIFLANDIRMA ANAHTARI |  |  |  |  |  |  |  |  |  |  |  |  |
+| 30 - 39   SAĞLIK BİLİMLERİ EĞİTİMİ |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | IV | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 |  |
+| III |  |  |  |  |  |  |  |  |  |  |  |  |
+| ENSTİTÜLER | 30 | Sağlık Bilim. | Halk Sağlığı | Çocuk Sağlığı | Onkoloji | Kardiyoloji | Gastroentroloji | Akciğer Has. | Hepatoloji | Nöroloji Bil | Hemodiyaliz |  |
+|  |  | Enstitüsü | Enst. | Enstitüsü | Enstitüsü | Enstitüsü | Enstitüsü | ve Tüber.Enst. | Enstitüsü | Psikiyatri Ens. | ve Transplasyon |  |
+|  | 31 | Deneysel Tıp | Engelliler Araşt. | Tıp Tarihi |  |  |  |  |  |  |  |  |
+|  |  | Araş.Enst. | Enst. | Enstisüsü |  |  |  |  |  |  |  |  |
+|  | 32 |  |  |  |  |  |  |  |  |  |  |  |
+| FAKÜLTELER | 33 | Tıp Fakültesi | Tıp Fakültesi | Tıp Fakültesi | Tıp Fakültesi | Diş Hek. | Diş Hek. | Eczacılık | Eczacılık | Veteriner | Veteriner |  |
+|  |  | 1 | 2 | 3 | 4 | 1 | 2 | 1 | 2 | 1 | 2 |  |
+|  | 34 |  |  |  |  |  |  |  |  |  |  |  |
+| YÜKSEK | 35 | Hemşirelik | Hemşirelik | Fizik Tedavi | Sağlık Tek. | Engelliler Entegre | Sağlık İdaresi |  |  |  |  |  |
+| OKULLAR |  | YO -1 | YO - 2 | Reh.Y.O | Y.O. | Y.O | Y.O. |  |  |  |  |  |
+|  | 36 | Sağlık Hizm. | Sağlık Hizm. | Sağlık Hizm. | Sağlık Hizm. | Sağlık Hizm. | Sağlık Hizm. | Sağlık Hizm. | Sağlık Hizm. | Sağlık Hizm. | Sağlık Hizm. |  |
+| MESLEK |  | Mes.YO | Mes.Y.O. | Mes.Y.O. | Mes.Y.O. | Mes.Y.O. | Mes.Y.O. | Mes.Y.O. | Mes.Y.O. | Mes.Y.O. | Mes.Y.O. |  |
+| YÜKSEK |  | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |  |
+| OKULLARI | 37 |  |  |  |  |  |  |  |  |  |  |  |
+| MERKEZLER |  | Uygulama ve | Uygulama ve | Uygulama ve | Uygulama ve | Uygulama ve | Diş Hekimliği | Diş Hekimliği | Veteriner | Veteriner | Diğer |  |
+|  | 38 | Araş.Hast. | Araş.Hast. | Araş.Hast. | Araş.Hast. | Araş.Hast. | Uygulama Hast. | Uygulama Hast. | Uygulama | Uygulama | Merkezler |  |
+|  |  | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |  |
+| BÖLÜMLER |  |  |  |  |  |  |  |  |  |  | Diğer |  |
+|  | 39 |  |  |  |  |  |  |  |  |  | Bölümler |  |
+|  |  | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |  |
+| YÜKSEKÖĞRETİM KURUMLARI KURUMSAL SINIFLANDIRMA ANAHTARI |  |  |  |  |  |  |  |  |  |  |  |  |
+| 40 - 49 FEN BİLİMLERİ EĞİTİMİ |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | IV | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 |  |
+| III |  |  |  |  |  |  |  |  |  |  |  |  |
+| ENSTİTÜLER | 40 | Fen Bilimleri | Deniz Bilimleri | D.Bilimleri | D.Bilimleri | Nükleer | Nükleer Bilim. | Kandilli Rasat. | Metalürji | Uluslararası | Ulaştırma Ek. |  |
+|  |  | Enstitüsü | Enstitüsü | Coğrafya En. | Teknoloji E. | Enerji Ens. | Enstitüsü | Deprem Ar.E. | Enstitüsü | Bilgisayar Ens. | Araş.Ens. |  |
+|  | 41 | Uydu ve Uzay | Bio Medikal | Güneş Ener. |  |  |  |  |  |  |  |  |
+|  |  | Bilim.Enst. | Muh.Enst. | Enstitüsü |  |  |  |  |  |  |  |  |
+| FAKÜLTELER | 42 | Fen Fakültesi | Fen Fakültesi | Fen-Edebiyat | Fen-Edebiyat | Fen-Edebiyat | Fen-Edebiyat | Kimya-Metalurji | Gemi İnşaatı | İnşaat | Elektrik- |  |
+|  |  |  |  | Fak. | Fak. | Fak. | Fak. | Fak. | ve Deniz Bil. F. | Fakültesi | Elektronik F. |  |
+|  | 43 | Maden | Makine | Mimarlık | Mühendislik | Mühendislik | Mühendislik | Orman | Ziraat | Uçak ve Uzay | Su Ürünleri |  |
+|  |  | Fakültesi | Fakültesi | Fakültesi | Fakültesi | Fakültesi | Mimarlık Fakültesi | Fakültesi | Fakültesi | Bil. Fakültesi | Fakültesi |  |
+|  | 44 | Denizcilik | Deniz Bilimleri | Teknik Eğitim | Endüstriyel San. | Endüstriyel San. | Güzel Sanatlar | Mühendislik |  |  |  |  |
+|  |  | Fakültesi | Fakültesi | Fakültesi | Eğitim Fakültesi | Eğitim Fakültesi | Tas.ve Mim.F. | Mimarlık Fakültesi |  |  |  |  |
+| YÜKSEK | 45 | Deniz Bilimleri | Mesleki Teknoloji | Sivil Havacılık | Tapu Kadastro | Teknik Bilimler | Endüstriyel |  |  |  |  |  |
+| OKULLAR |  | ve Tek.Y.O. | Yüksekokulu | Yüksekokulu | Yüksekokulu | Yüksekokulu | Sanat Y.Ok. |  |  |  |  |  |
+| MESLEK | 46 | Teknik Bilimler |  |  |  |  |  |  |  |  |  |  |
+|  |  | M.Y.O. |  |  |  |  |  |  |  |  |  |  |
+| YÜKSEK | 47 |  |  |  |  |  |  |  |  |  |  |  |
+| OKULLARI |  |  |  |  |  |  |  |  |  |  |  |  |
+| MERKEZLER | 48 | Bilgi İşlem | Mühendislik | Teknolojik Arş. | Üniversite-Sanayi |  |  |  | Ziraat Uygulama |  | Diğer |  |
+|  |  | Merkezi | Uygulama M. | Merkezi | İşbirliği Merkezi |  |  |  | Merkezleri |  | Merkezler |  |
+| BÖLÜMLER | 49 |  |  |  |  |  |  |  |  |  |  |  |
+| YÜKSEKÖĞRETİM KURUMLARI KURUMSAL SINIFLANDIRMA ANAHTARI |  |  |  |  |  |  |  |  |  |  |  |  |
+| 50 - 60 SOSYAL BİLİMLER EĞİTİMİ |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | IV | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 |
+| III |  |  |  |  |  |  |  |  |  |  |  |  |
+| ENSTİTÜLER | 50 | Atatürk İlkeleri ve | Türk İnkılap Tarihi | Türkiyat Araşt. | Türk Dünyası | Sosyal Bilimler | Eğitim Bilimleri | Din Bilimleri | Orta Doğu | Güzel Sanatlar | Çevre Bilimleri | Kazaları Arş. |
+|  |  | İnkılap Tarihi En. | Enstitüsü | Enstitüsü | Araştırmaları En. | Enstitüsü | Enstitüsü | Enstitüsü | İslam Arş. En. | Enstitüsü | Enstitüsü | ve Önleme En. |
+|  | 51 | Adli Tıp | Nüfus Etüdleri | Bankacılık ve | Avrupa Topl. | İletişim Bilimleri |  |  |  |  |  |  |
+|  |  | Enstitüsü | Enstitüsü | Sigortacılık En. | Enstitüsü | Enstitüsü |  |  |  |  |  |  |
+| FAKÜLTELER | 52 | Eğitim Bilimleri | Eğitim Fakültesi | Eğitim Fakültesi | Eğitim Fakültesi | Eğitim Fakültesi | Mesleki Eğ.Fak. | Mesleki Eğ.Fak. | Mesleki Yaygın | Ticaret ve | Hukuk Fak. | Siyasal |
+|  |  | Fakültesi | 1 | 2 | 3 | 4 | 1 | 2 | Eğit.Fak. | Turizm Eğit. F. |  | Bigiler Fak. |
+|  | 53 | İşletme Fakültesi | İktisat Fakültesi | İktisadi ve İd. | İktisadi ve İd. | İktisadi İdari ve | Müzik ve Sahne | Güzel Sanatlar | Edebiyat | Dil Tarih ve | İnsani Bil. ve | Açık Öğretim |
+|  |  |  |  | İdari Bilimler F. | İdari Bilimler F. | Sosyal Bilimler | Sanatları Fak. | Fakültesi | Fakültesi | Coğrafya Fak. | Edebiyat Fak. | Fakültesi |
+|  | 54 | İletişim | İletişim Bilimleri | İlahiyat |  |  |  |  |  |  |  |  |
+|  |  | Fakültesi | Fakültesi | Fakültesi |  |  |  |  |  |  |  |  |
+| YÜKSEK | 55 | Sanat Eğitim | Kız Sanat Eğitim | Beden Eğitimi | Spor Bil. Ve | Güzel Sanatlar | Uygulamalı | Devlet Türk | Devlet | Ev Ekonomisi | Su Ürünleri | Sosyal Hizmet |
+|  |  | Y.O. | Y.O | ve Spor Y.O. | Teknolojisi Y.O. | Y.O. | Güzel San. Y.O | Musiki Konserv. | Konservatuvarı | Y.O. | Y.O. | Y.O. |
+| OKULLAR | 56 | Turizm ve Otel | Basın Yayın | Yabancı Diller | İşletmecilik | Adalet | İlahiyat | Tütün Eksperliği |  |  |  |  |
+|  |  | Y.O. | Y.O. | Y.O. | Y.O. | Y.O. | Y.O. | Y.O |  |  |  |  |
+| MESLEK YÜKSEK OKULLARI | 57 | Meslek | M.Y.O. | M.Y.O. | M.Y.O. | M.Y.O. | M.Y.O. | M.Y.O. | M.Y.O. | M.Y.O. | M.Y.O. | M.Y.O. |
+|  |  | Yüksekokulu |  |  |  |  |  |  |  |  |  |  |
+|  | 58 | M.Y.O. | M.Y.O. | M.Y.O. | M.Y.O. | M.Y.O. | M.Y.O. | M.Y.O. | M.Y.O. | Sosyal Bilimler | S. B. M.Y.O. | S.B. M.Y.O. |
+|  |  |  |  |  |  |  |  |  |  | M.Y.O. |  |  |
+|  | 59 | Diğer Meslek | D.M.Y.O. | D.M.Y.O. | D.M.Y.O. | D.M.Y.O. | D.M.Y.O. | D.M.Y.O. | D.M.Y.O. | D.M.Y.O. | D.M.Y.O. | D.M.Y.O. |
+|  |  | Yüksekokulu |  |  |  |  |  |  |  |  |  |  |
+| MERKEZLER VE BÖLÜMLER | 60 | Merkezler | Merkezler | Merkezler | Merkezler | Merkezler | Diğer        Merkezler | Bölümler | Bölümler | Bölümler | Bölümler | Diğer     Bölümler |
+
+## Sayfa: EK KS-5
+
+| S1 | S2 | S3 | S4 | S5 |
+|---|---|---|---|---|
+| YÜKSEKÖĞRETİM KURUMLARI KURUMSAL SINIFLANDIRMASI |  |  |  |  |
+| I.DÜZEY | II.DÜZEY | III.DÜZEY | IV.DÜZEY |  |
+| 38 |  |  |  | YÜKSEKÖĞRETİM KURUMLARI |
+|  | …… |  |  | ………………… ÜNİVERSİTESİ REKTÖRLÜĞÜ |
+|  |  |  | 02 | Özel Kalem |
+|  |  | 02 |  | GENEL SEKRETERLİK |
+|  |  |  | 02 | Özel Kalem |
+|  |  |  | 03 | Savunma Uzmanlığı |
+|  |  |  | 04 | İdari ve Mali İşler Dairesi Başkanlığı |
+|  |  |  | 05 | Personel Dairesi |
+|  |  |  | 07 | Kütüphane ve Dökümantasyon Dairesi |
+|  |  |  | 09 | Sağlık Kültür ve Spor Dairesi |
+|  |  |  | 10 | Bilgi İşlem Dairesi |
+|  |  |  | 11 | Yapı İşleri ve Teknik Daire Başkanlığı |
+|  |  |  |  | (İnşaat Bakım Onarım Daire Başkanlığı) |
+|  |  |  | 13 | Öğrenci İşleri Dairesi Başkanlığı |
+|  |  |  | 24 | Hukuk Müşavirliği |
+|  |  | 30 |  | SAĞLIK ENSTİTÜLERİ |
+|  |  |  | 30 | Sağlık Bilimleri Enstitüsü |
+|  |  |  | 31 | Halk Sağlığı Enstitüsü |
+|  |  |  | 32 | Çocuk Sağlığı Enstitüsü |
+|  |  |  | 33 | Onkoloji Enstitüsü |
+|  |  |  | 34 | Kardiyoloji Enstitüsü |
+|  |  |  | 35 | Gastroentroloji Enstitüsü |
+|  |  |  | 36 | Akciğer Hastalıkları ve Tüberküloz Enstitüsü |
+|  |  |  | 37 | Hepatoloji Enstitüsü |
+|  |  |  | 38 | Nöroloji Bilimleri Psikiyatri Enstitüsü |
+|  |  |  | 39 | Hemodiyaliz ve Transplantasyon Enstitüsü |
+|  |  | 31 |  | SAĞLIK ENSTİTÜLERİ |
+|  |  |  | 30 | Deneysel Tıp Araştırma Enstitüsü |
+|  |  |  | 31 | Engelliler Araştırma Enstitüsü |
+|  |  |  | 32 | Tıp Tarihi Enstitüsü |
+|  |  | 32 |  | SAĞLIK ENSTİTÜLERİ |
+|  |  | 33 |  | SAĞLIK FAKÜLTELERİ |
+|  |  |  | 30 | Tıp Fakültesi (1) |
+|  |  |  | 31 | Tıp Fakültesi (2) |
+|  |  |  | 32 | Tıp Fakültesi (3) |
+|  |  |  | 33 | Tıp Fakültesi (4) |
+|  |  |  | 34 | Diş Hekimliği Fakültesi (1) |
+|  |  |  | 35 | Diş Hekimliği Fakültesi (2) |
+|  |  |  | 36 | Eczacılık Fakültesi (1) |
+|  |  |  | 37 | Eczacılık Fakültesi (2) |
+|  |  |  | 38 | Veterinerlik Fakültesi (1) |
+|  |  |  | 39 | Veterinerlik Fakültesi (2) |
+|  |  | 34 |  | SAĞLIK FAKÜLTELERİ |
+|  |  | 35 |  | SAĞLIK YÜKSEK OKULLARI |
+|  |  |  | 30 | Hemşirelik Yüksek Okulu (1) |
+|  |  |  | 31 | Hemşirelik Yüksek Okulu (2) |
+|  |  |  | 32 | Fizik Tedavi Rehabilitasyon Yüksek Okulu |
+|  |  |  | 33 | Sağlık Teknik Yüksek Okulu |
+|  |  |  | 34 | Engelliler Entegre Yüksek Okulu |
+|  |  |  | 35 | Sağlık İdaresi Yüksek Okulu |
+|  |  | 36 |  | SAĞLIK MESLEK YÜKSEK OKULLARI |
+|  |  |  | 30 | Sağlık Hizmetleri Meslek Yüksek Okulu (1) |
+|  |  |  | 31 | Sağlık Hizmetleri Meslek Yüksek Okulu (2) |
+|  |  |  | 32 | Sağlık Hizmetleri Meslek Yüksek Okulu (3) |
+|  |  |  | 33 | Sağlık Hizmetleri Meslek Yüksek Okulu (4) |
+|  |  |  | 34 | Sağlık Hizmetleri Meslek Yüksek Okulu (5) |
+|  |  |  | 35 | Sağlık Hizmetleri Meslek Yüksek Okulu (6) |
+|  |  |  | 36 | Sağlık Hizmetleri Meslek Yüksek Okulu (7) |
+|  |  |  | 37 | Sağlık Hizmetleri Meslek Yüksek Okulu (8) |
+|  |  |  | 38 | Sağlık Hizmetleri Meslek Yüksek Okulu (9) |
+|  |  |  | 39 | Sağlık Hizmetleri Meslek Yüksek Okulu (10) |
+|  |  | 37 |  | SAĞLIK MESLEK YÜKSEK OKULLARI |
+|  |  | 38 |  | SAĞLIK MERKEZLERİ |
+|  |  |  | 30 | Uygulama ve Araştırma Hastanesi (1) |
+|  |  |  | 31 | Uygulama ve Araştırma Hastanesi (2) |
+|  |  |  | 32 | Uygulama ve Araştırma Hastanesi (3) |
+|  |  |  | 33 | Uygulama ve Araştırma Hastanesi (4) |
+|  |  |  | 34 | Uygulama ve Araştırma Hastanesi (5) |
+|  |  |  | 35 | Diş Hekimliği Uygulama Hastanesi (1) |
+|  |  |  | 36 | Diş Hekimliği Uygulama Hastanesi (2) |
+|  |  |  | 37 | Veteriner Uygulama Merkezi (1) |
+|  |  |  | 38 | Veteriner Uygulama Merkezi (2) |
+|  |  |  | 39 | Diğer Merkezler |
+|  |  | 39 |  | SAĞLIK BÖLÜMLERİ |
+|  |  | 40 |  | FEN BİLİMLERİ ENSTİTÜLERİ |
+|  |  |  | 40 | Fen Bilimleri Enstitüsü |
+|  |  |  | 41 | Deniz Bilimleri Enstitüsü |
+|  |  |  | 42 | Deniz Bilimleri  Coğrafya Enstitüsü |
+|  |  |  | 43 | Deniz Bilimleri Teknoloji Enstitüsü |
+|  |  |  | 44 | Nükleer Enerji Enstitüsü |
+|  |  |  | 45 | Nükleer Bilimler Enstitüsü |
+|  |  |  | 46 | Kandilli Rasathanesi Deprem Araştırma Enstitüsü |
+|  |  |  | 47 | Metalürji Enstitüsü |
+|  |  |  | 48 | Uluslararası Bilgisayar Enstitüsü |
+|  |  |  | 49 | Ulaştırma Ekipmanları Araştırma Enstitüsü |
+|  |  | 41 |  | FEN BİLİMLERİ ENSTİTÜLERİ |
+|  |  |  | 40 | Uydu ve Uzay Bilimleri Enstitüsü |
+|  |  |  | 41 | Bio Medikal Mühendisliği Enstitüsü |
+|  |  |  | 42 | Güneş Enerjisi Enstitüsü |
+|  |  | 42 |  | FEN BİLİMLERİ FAKÜLTELERİ |
+|  |  |  | 40 | Fen Fakültesi  (1) |
+|  |  |  | 41 | Fen Fakültesi  (2) |
+|  |  |  | 42 | Fen Edebiyat Fakültesi  (1) |
+|  |  |  | 43 | Fen Edebiyat Fakültesi  (2) |
+|  |  |  | 44 | Fen Edebiyat Fakültesi  (3) |
+|  |  |  | 45 | Fen Edebiyat Fakültesi  (4) |
+|  |  |  | 46 | Kimya Metalurji Fakültesi |
+|  |  |  | 47 | Gemi İnşaatı ve Deniz Bilimleri Fakültesi |
+|  |  |  | 48 | İnşaat Fakültesi |
+|  |  |  | 49 | Elektrik Elektronik Fakültesi |
+|  |  | 43 |  | FEN BİLİMLERİ FAKÜLTELERİ |
+|  |  |  | 40 | Maden Fakültesi |
+|  |  |  | 41 | Makine Fakültesi |
+|  |  |  | 42 | Mimarlık Fakültesi |
+|  |  |  | 43 | Mühendislik Fakültesi  (1) |
+|  |  |  | 44 | Mühendislik Fakültesi  (2) |
+|  |  |  | 45 | Mühendislik Mimarlık Fakültesi  (1) |
+|  |  |  | 46 | Orman Fakültesi |
+|  |  |  | 47 | Ziraat Fakültesi |
+|  |  |  | 48 | Uçak ve Uzay Bilimleri Fakültesi |
+|  |  |  | 49 | Su Ürünleri Fakültesi |
+|  |  | 44 |  | FEN BİLİMLERİ FAKÜLTELERİ |
+|  |  |  | 40 | Denizcilik Fakültesi |
+|  |  |  | 41 | Deniz Bilimleri Fakültesi |
+|  |  |  | 42 | Teknik Eğitim Fakültesi |
+|  |  |  | 43 | Endüstriyel Sanayi Eğitim Fakültesi  (1) |
+|  |  |  | 44 | Endüstriyel Sanayi Eğitim Fakültesi  (2) |
+|  |  |  | 45 | Güzel Sanatlar  Tas. Mim. Fakültesi |
+|  |  |  | 46 | Mühendislik Mimarlık Fakültesi  (2) |
+|  |  | 45 |  | FEN BİLİMLERİ YÜKSEK OKULLARI |
+|  |  |  | 40 | Deniz Bilimleri ve Teknikleri Yüksek Okulu |
+|  |  |  | 41 | Mesleki Teknoloji Yüksek Okulu |
+|  |  |  | 42 | Sivil Havacılık Yüksek Okulu |
+|  |  |  | 43 | Tapu Kadastro Yüksek Okulu |
+|  |  |  | 44 | Teknik Bilimler Yüksek Okulu |
+|  |  |  | 45 | Endüstriyel Sanat Yüksek Okulu |
+|  |  | 46 |  | FEN BİLİMLERİ MESLEK YÜKSEK OKULLARI |
+|  |  |  | 40 | Teknik Bilimler Meslek Yüksek Okulu |
+|  |  | 47 |  | FEN BİLİMLERİ MESLEK YÜKSEK OKULLARI |
+|  |  | 48 |  | FEN BİLİMLERİ MERKEZLERİ |
+|  |  |  | 40 | Bilgi İşlem Merkezi |
+|  |  |  | 41 | Mühendislik Uygulama Merkezi |
+|  |  |  | 42 | Teknolojik Araştırma Merkezi |
+|  |  |  | 43 | Üniversite Sanayi İşbirliği Merkezi |
+|  |  |  | 47 | Ziraat Uygulama Merkezi |
+|  |  |  | 49 | Diğer Merkezler |
+|  |  | 49 |  | FEN BİLİMLERİ BÖLÜMLERİ |
+|  |  | 50 |  | SOSYAL BİLİMLER ENSTİTÜLERİ |
+|  |  |  | 50 | Atatürk İlke ve İnkılap Tarihi Enstitüsü |
+|  |  |  | 51 | Türk İnkılap Tarihi Enstitüsü |
+|  |  |  | 52 | Türkiyat Araştırma Enstitüsü |
+|  |  |  | 53 | Türk Dünyası Araştırmaları Enstitüsü |
+|  |  |  | 54 | Sosyal Bilimler Enstitüsü |
+|  |  |  | 55 | Eğitim Bilimleri Enstitüsü |
+|  |  |  | 56 | Din Bilimleri Enstitüsü |
+|  |  |  | 57 | Orta Doğu İslam Araştırmaları Enstitüsü |
+|  |  |  | 58 | Güzel Sanatlar Enstitüsü |
+|  |  |  | 59 | Çevre Bilimleri Enstitüsü |
+|  |  |  | 60 | Kazaları Araştırma ve Önleme Enstitüsü |
+|  |  | 51 |  | SOSYAL BİLİMLER ENSTİTÜLERİ |
+|  |  |  | 50 | Adli Tıp Enstitüsü |
+|  |  |  | 51 | Nüfus Etüdleri Enstitüsü |
+|  |  |  | 52 | Bankacılık ve Sigortacılık Enstitüsü |
+|  |  |  | 53 | Avrupa Topluluğu Enstitüsü |
+|  |  |  | 54 | İletişim Bilimleri Enstitüsü |
+|  |  | 52 |  | SOSYAL BİLİMLER FAKÜLTELERİ |
+|  |  |  | 50 | Eğitim Bilimleri Fakültesi |
+|  |  |  | 51 | Eğitim Fakültesi (1) |
+|  |  |  | 52 | Eğitim Fakültesi (2) |
+|  |  |  | 53 | Eğitim Fakültesi (3) |
+|  |  |  | 54 | Eğitim Fakültesi (4) |
+|  |  |  | 55 | Mesleki Eğitim Fakültesi (1) |
+|  |  |  | 56 | Mesleki Eğitim Fakültesi (2) |
+|  |  |  | 57 | Mesleki Yaygın Eğitim Fakültesi |
+|  |  |  | 58 | Ticaret ve Turizm Eğitim Fakültesi |
+|  |  |  | 59 | Hukuk Fakültesi |
+|  |  |  | 60 | Siyasal Bilgiler Fakültesi |
+|  |  | 53 |  | SOSYAL BİLİMLER FAKÜLTELERİ |
+|  |  |  | 50 | İşletme Fakültesi |
+|  |  |  | 51 | İktisat Fakültesi |
+|  |  |  | 52 | İktisadi ve İdari Bilimler Fakültesi  (1) |
+|  |  |  | 53 | İktisadi ve İdari Bilimler Fakültesi  (2) |
+|  |  |  | 54 | İktisadi İdari ve Sosyal Bilimler Fakültesi |
+|  |  |  | 55 | Müzik ve Sahne Sanatları Fakültesi |
+|  |  |  | 56 | Güzel Sanatlar Fakültesi |
+|  |  |  | 57 | Edebiyat Fakültesi |
+|  |  |  | 58 | Dil Tarih ve Coğrafya Fakültesi |
+|  |  |  | 59 | İnsani Bilimler ve Edebiyat Fakültesi |
+|  |  |  | 60 | Açık Öğretim Fakültesi |
+|  |  | 54 |  | SOSYAL BİLİMLER FAKÜLTELERİ |
+|  |  |  | 50 | İletişim Fakültesi |
+|  |  |  | 51 | İletişim Bilimleri  Fakültesi |
+|  |  |  | 52 | İlahiyat Fakültesi |
+|  |  | 55 |  | SOSYAL BİLİMLER YÜKSEK OKULLARI |
+|  |  |  | 50 | Sanat Eğitim Yüksek Okulu |
+|  |  |  | 51 | Kız Sanat Eğitim Yüksek Okulu |
+|  |  |  | 52 | Beden Eğitimi ve Spor Yüksek Okulu |
+|  |  |  | 53 | Spor Bilimleri ve Teknolojisi Yüksek Okulu |
+|  |  |  | 54 | Güzel Sanatlar Yüksek Okulu |
+|  |  |  | 55 | Uygulamalı Güzel Sanatlar Yüksek Okulu |
+|  |  |  | 56 | Devlet Türk Musiki Konservatuarı Yüksek Okulu |
+|  |  |  | 57 | Devlet Konservatuarı Yüksek Okulu |
+|  |  |  | 58 | Ev Ekonomisi Yüksek Okulu |
+|  |  |  | 59 | Su Ürünleri Yüksek Okulu |
+|  |  |  | 60 | Sosyal Hizmetler Yüksek Okulu |
+|  |  | 56 |  | SOSYAL BİLİMLER YÜKSEK OKULLARI |
+|  |  |  | 50 | Turizm ve Otel İşletmeciliği Yüksek Okulu |
+|  |  |  | 51 | Basın Yayın Yüksek Okulu |
+|  |  |  | 52 | Yabancı Diller Yüksek Okulu |
+|  |  |  | 53 | İşletmecilik Yüksek Okulu |
+|  |  |  | 54 | Adalet Yüksek Okulu |
+|  |  |  | 55 | İlahiyat Yüksek Okulu |
+|  |  |  | 56 | Tütün Eksperliği Yüksek Okulu |
+|  |  | 57 |  | SOSYAL BİLİMLER MESLEK YÜKSEK  OKULLARI |
+|  |  |  | 50 | Meslek Yüksek Okulu |
+|  |  |  | 51 | Meslek Yüksek Okulu |
+|  |  |  | 52 | Meslek Yüksek Okulu |
+|  |  |  | 53 | Meslek Yüksek Okulu |
+|  |  |  | 54 | Meslek Yüksek Okulu |
+|  |  |  | 55 | Meslek Yüksek Okulu |
+|  |  |  | 56 | Meslek Yüksek Okulu |
+|  |  |  | 57 | Meslek Yüksek Okulu |
+|  |  |  | 58 | Meslek Yüksek Okulu |
+|  |  |  | 59 | Meslek Yüksek Okulu |
+|  |  |  | 60 | Meslek Yüksek Okulu |
+|  |  | 58 |  | SOSYAL BİLİMLER MESLEK YÜKSEK  OKULLARI |
+|  |  |  | 50 | Meslek Yüksek Okulu |
+|  |  |  | 51 | Meslek Yüksek Okulu |
+|  |  |  | 52 | Meslek Yüksek Okulu |
+|  |  |  | 53 | Meslek Yüksek Okulu |
+|  |  |  | 54 | Meslek Yüksek Okulu |
+|  |  |  | 55 | Meslek Yüksek Okulu |
+|  |  |  | 56 | Meslek Yüksek Okulu |
+|  |  |  | 57 | Meslek Yüksek Okulu |
+|  |  |  | 58 | Sosyal Bilimler Meslek Yüksek Okulu  (1) |
+|  |  |  | 59 | Sosyal Bilimler Meslek Yüksek Okulu  (2) |
+|  |  |  | 60 | Sosyal Bilimler Meslek Yüksek Okulu  (3) |
+|  |  | 59 |  | SOSYAL BİLİMLER MESLEK YÜKSEK  OKULLARI |
+|  |  |  | 50 | Diğer Meslek Yüksek Okulu |
+|  |  |  | 51 | Diğer Meslek Yüksek Okulu |
+|  |  |  | 52 | Diğer Meslek Yüksek Okulu |
+|  |  |  | 53 | Diğer Meslek Yüksek Okulu |
+|  |  |  | 54 | Diğer Meslek Yüksek Okulu |
+|  |  |  | 55 | Diğer Meslek Yüksek Okulu |
+|  |  |  | 56 | Diğer Meslek Yüksek Okulu |
+|  |  |  | 57 | Diğer Meslek Yüksek Okulu |
+|  |  |  | 58 | Diğer Meslek Yüksek Okulu |
+|  |  |  | 59 | Diğer Meslek Yüksek Okulu |
+|  |  |  | 60 | Diğer Meslek Yüksek Okulu |
+|  |  | 60 |  | SOSYAL BİLİMLER MERKEZLERİ VE BÖLÜMLERİ |
+|  |  |  | 50 | Merkezler |
+|  |  |  | 51 | Merkezler |
+|  |  |  | 52 | Merkezler |
+|  |  |  | 53 | Merkezler |
+|  |  |  | 54 | Merkezler |
+|  |  |  | 55 | Diğer Merkezler |
+|  |  |  | 56 | Bölümler |
+|  |  |  | 57 | Bölümler |
+|  |  |  | 58 | Bölümler |
+|  |  |  | 59 | Bölümler |
+|  |  |  | 60 | Diğer Bölümler |

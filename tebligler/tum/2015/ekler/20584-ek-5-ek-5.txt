@@ -1,0 +1,777 @@
+KAYNAK: https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/9.5.20584-Ek-5.pdf
+ADI: ULUSAL MESLEK STANDARTLARINA DAİR TEBLİĞ (TEBLİĞ NO: 2015/2) — EK: Ek-5 Ses Asistanı (Seviye 3) Ulusal Meslek Standardı
+ANA BELGE: tebligler/tum/2015/20584-ulusal-meslek-standartlarina-dair-teblig-teblig-no-2015-2.txt
+TÜR: Tebliğ (diğer) eki
+RESMÎ GAZETE: 06.03.2015 / 29287 mükerrer
+ALINMA: 22.12.2026
+DÖNÜŞTÜRME: OCR; şekil ve biçim için kaynak dosyaya bakınız
+DOSYA SHA-256: 29ede035067025876973511039efc7e7c42bbdd9f54f4fff4df80a34b0b95419
+
+OCR İLE ÇEVRİLDİ (Tesseract, Türkçe; 14 sayfa; 22.12.2026). Rakam ve tarihleri kaynak PDF'ten teyit ediniz.
+
+[Sayfa 1]
+Ek-5
+
+SES ASİSTANI (SEVİYE 3) ULUSAL MESLEK STANDARDI
+
+Meslek: SES ASİSTANI
+Seviye: 3
+Referans Kodu: 15UMS0467-3
+
+Standardı Hazırlayan Kurulus(lar):
+
+Radyo Televizyon Yayıncıları Meslek Birliği
+
+(RATEM)
+
+Standardı Doğrulayan Sektör
+Komitesi:
+
+MYK Medya, İletişim ve Yayıncılık Sektör
+
+Komitesi
+
+MYK Yönetim Kurulu Onay Tarih/
+Sayı:
+
+11.02.2015 Tarih ve 2015/06 Sayılı Karar
+
+Resmi Gazete Tarih/Sayı:
+
+6/3/2015 - 29287 (Mükerrer)
+
+Revizyon No:
+
+00
+
+' Mesleğin yeterlilik seviyesi, sekizli (8) seviye matrisinde seviye üç (3) olarak belirlenmiştir.
+
+© Mesleki Yeterlilik Kurumu, 2015
+
+Yönetmelik Adı — 54
+
+[Sayfa 2]
+Ses Asistanı (Seviye 3) ISUMS0467-3 / 11.02.2015 /00
+Ulusal Meslek Standardı Referans Kodu / Onay Tarihi / Rev. No
+
+TERİMLER, SİMGELER VE KISALTMALAR
+
+IKHZ: Belirlenen teknik standartlarda ses kayıt referans seviyesini belirten ve ölçümleme
+işlemlerinde kullanılan ses test sinyalini,
+
+AES/EBU: Ses Mühendisleri Topluluğu/A vrupa Yayın Birliğini,
+
+BANT YAYIN: Televizyon yayın akış çizelgesi içinde yer alan bir programın herhangi bir
+ortama kayıt edilip daha sonra yayınlanmasını,
+
+BİT: “1” ya da “0” sayılarıyla ikili basamak anlamına gelen ve en küçük dijital veriyi
+tanımlayan birimi,
+
+BİT DERİNLİĞİ: Analog ses sinyalinin dijitale çevrim işleminde (ADC) ses sinyal
+genliğinin ölçümünde uygulanan işlemi,
+
+CANLI YAYIN ARACI: Elde edilen görüntü ve sesin stüdyo dışında kaydı ve canlı iletimini
+sağlayan program yapım ve/veya yayın iletim ekipmanına sahip taşıt aracını,
+
+CANLI YAYIN: Televizyon yayın akış çizelgesi içinde yer alan bir programın, çekimi ile eş
+zamanlı olarak yayınlanmasını,
+
+ÇEKİM PLANI: Program içeriğinde işlenecek konuları ve stüdyo ile çekim mekânlarında,
+dekor malzemeleri, sunucu, katılacak konuk ve konuşmacıların yerlerini gösteren, telefon
+bağlantılarını ve varsa stüdyo izleyicilerinin hareket ve trafiğini içeren planı,
+
+ÇEKİM SENARYOSU: Yönetmen ve yapım ekibinin, istenen çekim fikirlerini ve planlarını
+tartışarak oluşturdukları, senaryonun dikkatle yeniden düzenlenmiş halini,
+
+ÇİFT YÖNLÜ MİKROFON: Ses toplama özelliği sekiz rakamı şeklinde olan ve birbirine
+zıt iki yönden gelen seslere karşı daha duyarlı olan mikrofonu,
+
+ÇOK YÖNLÜ MİKROFON: Ses toplama özelliği çember şeklinde olan ve tüm yönlerden
+gelen seslere karşı duyarlı olan mikrofonu,
+
+DAW (Digital Audio Workstation): Dijital ses iş istasyonu. Doğrusal olmayan ses kayıt ve
+kurgu çalışmalarının yapılabildiği, ses yazılım ve donanım bileşenlerinden oluşan bilgisayar
+sistemini,
+
+DENGELİ SES SİNYALİ: Pozitif (4), negatif (—) ve şase uçlarından oluşan üç iletkenli ses
+sinyal bağlantısını,
+
+DENGESİZ SES SİNYALİ: Pozitif (4) ve şase uçlarından oluşan iki iletkenli ses sinyal
+bağlantısını,
+
+DİNAMİK ALAN: Bir ses sisteminin kapasitesine bağlı olarak ses sinyalinin en düşük ve en
+yüksek ses seviyesi arasında kalan alanı,
+
+dBES (Decibel Full Scale): Dijital cihazlarda ses sinyal seviyesinin ölçülmesinde kullanılan
+ses seviye göstergesini, :
+
+© Mesleki Yeterlilik Kurumu, 2015
+
+Yönetmelik Adı — 55
+
+[Sayfa 3]
+Ses Asistanı (Seviye 3) ISUMS0467-3 /11.02.2015 /00
+Ulusal Meslek Standardı Referans Kodu / Onay Tarihi / Rev. No
+
+DESİBEL (dB): Akustik ses şiddetinin ya da sinyalinin gücündeki değişimlerin ölçülmesinde
+kullanılan logaritmik ölçü birimini,
+
+DİNAMİK MİKROFON: Çalışma prensibi manyetik bir alan içinde hareket eden bobinin
+ürettiği elektrik enerjisi biçimli mikrofon türünü,
+
+DUBLAJ (ADR): Bir filmin ses kuşağına ait konuşma (diyalog) seslerinin stüdyoda
+görüntüye eş zamanlı olarak yeniden üretilmesi, kaydedilmesini,
+
+EKO: Sesin mekan içindeki yüzeylerden yansıyarak tekrarlar kazanması ve zaman içinde
+sürekliliğinin azalarak kaybolmasını,
+
+EKOLAYZER (EQ): Ses frekanslarını dengeleme, belirginleştirme ya da etkisini azaltma
+işlemlerinin yapılabildiği analog veya dijital yapıdaki cihazı,
+
+ENTERFERANS (Crosstalk): İki ya da daha fazla ses sinyalinin birbiriyle olan etkileşimini,
+
+FANTOM BESLEME: Kondansatör yapıdaki mikrofonların çalışabilmesini sağlayan DC
+akımı,
+
+FAZ: Ses dalgaları ya da ses sinyalleri arasındaki etkileşimi,
+FREKANS: Sesin saniyedeki devrini tamamlamış titreşim sayısını,
+
+GERİBESLEME (Feedback): Bir mikrofonun kendine bağlı bir hoparlörden çıkan sesi
+algılamasıyla meydana gelen ses döngüsü sonucunda oluşan çınlamayı,
+
+GÜRÜLTÜ KAPISI (Noise Gate):Bir ses kanalındaki istenmeyen dip gürültünün ses
+sinyaline etkisini indirgemek için kullanılan analog ya da dijital yapıdaki ses sinyal
+işlemcileri,
+
+HAT SİNYAL SEVİYESİ: Sinyal seviyesi -10dBu ile 430dBu arasında değişebilen ses
+sinyalini,
+
+HERTZ (Hz):Bir saniyelik zaman dilimi içinde her tamanılanmış devri tanımlayan ses
+frekans birimini,
+
+İSG: İş Sağlığı ve Güvenliği'ni,
+
+KARDİOİT MİKROFON: Ses toplama özelliği yürek eğrisi şeklinde olan mikrofon, tek
+
+yönlü mikrofonu,
+
+KIRPILMA: Ses devresine aşırı şiddette ses sinyali yüklenmesi sonucunda sinyal genliğinin
+tepelerinde oluşan bozulmayı,
+
+KİŞİSEL KORUYUCU DONANIM(KKD): Çalışanı, yürütülen işten kaynaklanan, sağlık
+ve güvenliği etkileyen bir veya birden fazla riske karşı koruyan, çalışan tarafından giyilen,
+takılan veya tutulan, bu amaca uygun olarak tasarımı yapılmış tüm alet, araç, gereç ve
+cihazları,
+
+© Mesleki Yeterlilik Kurumu, 2015
+
+Yönetmelik Adı — 56
+
+[Sayfa 4]
+Ses Asistanı (Seviye 3) ISUMS0467-3 /11.02.2015 /00
+
+Ulusal Meslek Standardı Referans Kodu / Onay Tarihi / Rev. No
+
+KONDANSATÖR MİKROFON: Çalışma prensibi kondansatör biçimli olan mikrofon
+türünü,
+
+KURGU: Eldeki görüntülerin ve/veya seslerin arasında seçim yapılmasını, bunların çeşitli
+kurallar dahilinde, sanatsal düşünce, görüntü ve ses sürekliliğini dikkate almak suretiyle,
+senaryoya ve belli bir anlatıma göre arka arkaya sıralanmasını, gerekirse senaryodaki
+sıralarının değiştirilmesini, uzunluklarının ve ekranda kalma sürelerinin saptanmasını,
+
+MİKROFON: Akustik ses enerjisini elektrik enerjisine çevirerek ses sinyali üreten cihazı,
+
+MİKROFON ÖN AMPLİFİKATÖRÜ: Mikrofonların ürettiği ses sinyal seviyesini hat
+sinyal seviyesine yükselten elektronik devre, ön yükselteciyi,
+
+MİKROFON SEVİYESİ: Mikrofonlar tarafından üretilen ses sinyali seviyesini,
+MONO: Bir ya da daha fazla ses sinyalinin tek bir ses kanalında birleştirilmesini,
+OSİLATÖR: Elektriksel salınımlar üreten elektronik devre, ses sinyal üreteci,
+
+ÖLÇÜMLEME: Belirlenen ses seviye standartlarında iki ya da daha fazla ses cihazı arasında
+yapılan ses seviyesi ayarı işlemi, kalibrasyonu,
+
+ÖRNEKLEME FREKANSI: Analog ses sinyalinin dijitale çevrim işleminde (ADC) ses
+sinyaline uygulanan örnekleme oranını,
+
+PPM (Peak Program Meter):Ses sinyal şiddetinin kısa süreli tepe noktalarının ölçülmesinde
+kullanılan ses seviye göstergesini,
+
+RİSK: Tehlikeden kaynaklanacak kayıp, yaralama ya da başka zararlı sonuçların meydana
+gelme ihtimalini,
+
+RF SİNYAL TOPLAMA: Radyo frekans cihazlarına ait alıcı ya da verici ünitelerin bir ses
+cihazına olan yakınlığı sonucunda ses cihazında oluşan ses ya da gürültüleri,
+
+S/N (Signal-to-Noise Ratio): Bir ses cihazının sahip olduğu gürültünün ses sinyaline oranını,
+SENKRONİZASYON: Genellikle görüntü ile ses arasındaki eş zamanlılık uyumunu,
+
+SES (Sound): Bir ses kaynağında oluşan titreşimlerin ses dalgaları halinde havada yayılarak
+kulakta oluşturduğu duyumu; sinema/TV/radyo için diyalog (konuşma), ses efekti (ortam sesi)
+ve müzik öğelerinden birini ya da hepsini,
+
+SES BAĞLANTI PANOSU: Ses cihazlarına ait tüm giriş ve çıkışların bir arada toplandığı
+ses sinyali bağlantı panosunu,
+
+SES EKİBİ: Bir radyo/televizyon yapımının tür ve içeriğine uygun olarak ses yönetmeni (ses
+tasarımcı), tonmayster, sesçi, ses Asistanı ve boom operatörü üyelerinden oluşan ekibi,
+
+© Mesleki Yeterlilik Kurumu, 2015
+
+Yönetmelik Adı — 57
+
+[Sayfa 5]
+Ses Asistanı (Seviye 3) ISUMS0467-3 /11.02.2015 /00
+Ulusal Meslek Standardı Referans Kodu / Onay Tarihi / Rev. No
+
+SES MİKSERİ: Kendisine çeşitli kaynaklardan gelen ses sinyal bağlantıları yapılarak ses
+sinyallerinin; seviyelerinin ayarlanmasını, birbiriyle karıştırılmasını, işlenmesini, dinlenmesini
+ve ses sinyalini ana çıkış ya da yardımcı çıkışlara gönderilmesini sağlayan elektronik cihazı,
+
+SES SEVİYESİ AYAR DÜĞMESİ (Fader): Ses sinyal şiddetinin seviyesini ayarlamaya
+yarayan sürgülü ya da döner tip potansiyemetreyi,
+
+SES SİNYALİ (Audio Signal): Akustik ses enerjisinin elektrik enerjisine dönüşmüş halini,
+
+SES SİNYAL İŞLEMCİLERİ: Ses sinyal seviyesinin belirlenen bir seviyede sınırlanmasını
+ya da sıkıştırılmasını sağlayan analog veya dijital yapıdaki ses sinyal işlemcilerini,
+
+SES TOPLAMA MODELİ: Bir mikrofonun ses duyarlık yönünü belirten model özelliğini,
+
+SES SIZINTISI: Birden fazla ses kaynağı ve mikrofonun kullanıldığı mekânlarda, bir
+mikrofonun başka bir ses kaynağından yayılan sesten etkilenmesini,
+
+SES YAPIM PLANI: Bir iş ya da projenin teknik ve sanatsal yönden başarılı olabilmesi için
+gerekli ses donanım ve ekibinin belirlendiği çalışma planını,
+
+SEVİYE: Ses sinyalinin voltajını, gücünü ya da yüksekliğini,
+SNR: bk. S/N,
+
+STEREO: Bir ya da daha fazla ses sinyalinin toplamda birbirinden ayrı iki ses kanalına
+dağıtılmasını,
+
+STÜDYO: Canlı yayın, bant yayın kaydı veya yapım sonrası sürecinde kullanılacak
+kurgulanmamış ham görüntülerin ve seslerin elde edilmesi için film, televizyon ve video
+yapımlarının gerçekleştirildiği yapıyı,
+
+TEHLİKE: İşyerinde var olan ya da dışarıdan gelebilecek, çalışanı veya işyerini
+etkileyebilecek, zarar veya hasar verme potansiyelini,
+
+TELEVİZYON YAYINI: Programların bir yayın akış çizelgesine dayalı olarak eş zamanlı
+izlenebilmesi amacıyla bir medya hizmet sağlayıcı tarafından sunulan şifreli veya şifresiz
+görsel-işitsel yayın hizmetini,
+
+TELİF HAKKI: Yasalarla belirli kişilere verilmiş, herhangi bir bilgi veya düşünce ürününün
+kullanılması ve yayılması ile ilgili hakları,
+
+TEPE BOŞLUĞU (Headroom): Bir ses sisteminde ses sinyal genliğinin kırpılma seviyesi
+ile nominal çalışma seviyesi (referans seviyesi) arasında kalan alanı,
+
+TEST SİNYALİ: Ses ölçümleme (kalibrasyon) işlemlerinde kullanılan ses sinyalini,
+
+TRS FİŞ (Tip-Ring-Sleeve): Stereo ya da dengeli ses sinyal bağlantılarında kullanılan, erkek
+ve dişi tipte, üç bölmeli bağlantı elemanını,
+
+© Mesleki Yeterlilik Kurumu, 2015
+
+Yönetmelik Adı — 58
+
+[Sayfa 6]
+Ses Asistanı (Seviye 3) ISUMS0467-3 /11.02.2015 /00
+Ulusal Meslek Standardı Referans Kodu / Onay Tarihi / Rev. No
+
+TS FİŞ (Tip-Sleeve): Mono ya da dengesiz ses sinyal bağlantılarında kullanılan, erkek ve dişi
+tipte, iki bölmeli bağlantı elemanını,
+
+VU METRE (Volume Unit Meter): Ses sinyal şiddetinin ortalama seviyesinin ölçülmesinde
+kullanılan ses seviye göstergesini,
+
+XLR KONEKTÖR: Kilit mekanizmasına sahip, erkek ve dişi tipte, üç uçlu dengeli ses
+sinyali bağlantı elemanı, konektörü,
+
+YANSIMA (Reverberation): Bir ses kaynağından çıkan sesin durduktan sonra mekân içinde
+artakalanı, sesin dağılması, seste tekrar olmaksızın zaman içinde sürekliliğinin azalarak
+kaybolmasını,
+
+YAPIM RAPORU: Genellikle yönetmen ve yapımcı tarafından düzenlenen ve yapımla ilgili
+bilgilerin yer aldığı yazılı raporunu,
+
+YAYIN BANDI: Programın, yayınlanmaya hazır haliyle kaydedildiği ortamı
+
+ifade eder.
+
+1. GİRİŞ
+
+Ses Asistanı (Seviye 3) ulusal meslek standardı 5544 sayılı Mesleki Yeterlilik Kurumu
+(MYK) Kanunu ile anılan Kanun uyarınca çıkartılan 5/10/2007 tarihli ve 26664 sayılı Resmi
+Gazete'de yayımlanan Ulusal Meslek Standartlarının Hazırlanması Hakkında Yönetmelik ve
+27/11/2007 tarihli ve 26713 sayılı Resmi Gazete'de yayımlanan Mesleki Yeterlilik Kurumu
+Sektör Komitelerinin Kuruluş, Görev, Çalışma Usul ve Esasları Hakkında Yönetmelik
+
+hükümlerine göre MYK'nın görevlendirdiği Radyo Televizyon Yayıncıları Meslek Birliği
+(RATEM) tarafından hazırlanmıştır.
+
+Ses Asistanı (Seviye 3) ulusal meslek standardı, sektördeki ilgili kurum ve kuruluşların
+görüşleri alınarak değerlendirilmiş, MYK Medya, İletişim ve Yayıncılık Sektör Komitesi
+tarafından incelendikten sonra MYK Yönetim Kurulunca onaylanmıştır.
+
+2. MESLEK TANITIMI
+2.1. Meslek Tanımı
+
+Ses Asistanı (Seviye 3); İSG ile çevre koruma önlemlerini uygulayarak, kalite sistemleri
+çerçevesinde, sesçiden aldığı talimatlara göre radyo/televizyon yayın/çekimi öncesi
+hazırlıkları yapan, sürecin devamlılığına katkı sağlayan, süreç sonrasındaki işleri yürüten, ses
+stüdyosunda kayıt çalışmalarına katkıda bulunan ve mesleki gelişim faaliyetlerine katılan
+kişidir.
+
+2.2. Mesleğin Uluslararası Sınıflandırma Sistemlerindeki Yeri
+
+ISCO 08: 3521 (Yayın ve ses-görüntü teknisyenleri)
+
+2.3. Sağlık, Güvenlik ve Çevre ile ilgili Düzenlemeler
+
+2872 sayılı Çevre Kanunu
+4857 sayılı İş Kanunu
+5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu
+
+© Mesleki Yeterlilik Kurumu, 2015
+
+Yönetmelik Adı — 59
+
+[Sayfa 7]
+Ses Asistanı (Seviye 3) 15UMS0467-3 /11.02.2015 /00
+Ulusal Meslek Standardı Referans Kodu / Onay Tarihi / Rev. No
+
+6331 sayılı İş Sağlığı ve Güvenliği Kanunu
+
+Binaların Yangından Korunması Hakkında Yönetmelik
+
+Çalışanların İş Sağlığı ve Güvenliği Eğitimlerinin Usul ve Esasları Hakkında Yönetmelik
+Ekranlı Araçlarla Çalışmalarda Sağlık ve Güvenlik Önlemleri Hakkında Yönetmelik
+Elle Taşıma İşleri Yönetmeliği
+
+İlkyardım Yönetmeliği
+
+İş Ekipmanlarının Kullanımında Sağlık ve Güvenlik Şartları Yönetmeliği
+
+İş Sağlığı ve Güvenliği Risk Değerlendirmesi Yönetmeliği
+
+İşyerlerinde Acil Durumlar Hakkında Yönetmelik
+
+Sağlık ve Güvenlik İşaretleri Yönetmeliği
+
+Sosyal Sigorta İşlemleri Yönetmeliği
+
+Ayrıca; iş sağlığı ve güvenliği ve çevre ile ilgili yürürlükte olan kanun, tüzük ve
+yönetmeliklere uyulması ve konu ile ilgili risk değerlendirmesi yapılması esastır.
+
+2.4. Meslek ile İlgili Diğer Mevzuat
+
+5187 sayılı Basın Kanunu
+
+5651 sayılı İnternet Ortamında Yapılan Yayınların Düzenlenmesi ve Bu Yayınlar Yoluyla
+İşlenen Suçlarla Mücadele Edilmesi Hakkında Kanun
+
+5846 sayılı Fikir ve Sanat Eserleri Kanunu
+
+Ayrıca; meslek ile ilgili yürürlükte olan kanun, tüzük, yönetmelik ve diğer mevzuata uyulması
+esastır.
+
+2.5. Çalışma Ortamı ve Koşulları
+
+Ses Asistanı (Seviye 3); özel veya kamuya ait radyo/televizyon yayın kuruluşlarında
+çalışabilir. Radyo/televizyon (o programlarının yapim mekanlarına göre görevini
+radyo/televizyon/ses stüdyolarında, kontrol/ses reji odalarında, yayın araçlarında, dış
+ortamlarda ise her türlü hava koşulunda yürütebilir. Çalışma ortamında Sesçi (Seviye 4) ile
+sürekli iletişimde bulunur. Çalışma ortamı dışında ise yaptığı işle ilgili olarak ilgili kurum,
+kuruluş ve kişilerle iletişimini sürdürür.
+
+Çalışma gün ve saatleri radyo/televizyon programlarının yapım zamanlarına göre değişkendir.
+Hafta tatili, resmi tatil gibi günlerde ve gece saatlerinde veya vardiya usulü çalışması,
+çalışmadığı zamanlarda da göreve hazır olması söz konusudur. Genel çalışma şekli ekip
+çalışması biçimindedir.
+
+Mesleğin o icrası esnasinda_ elektrik ¢arpmasi, el aletlerinden ve cihazların
+yerleşiminden/taşınmasından kaynaklanan yaralanmalar gibi iş sağlığı ve güvenliği
+önlemlerini gerektiren kaza ve yaralanma riskleri bulunmaktadır. Risklerin tamamen ortadan
+kaldırılamadığı durumlarda işveren tarafından sağlanan uygun kişisel koruyucu donanımı
+kullanarak çalışır.
+
+2.6. Mesleğe İlişkin Diğer Gereklilikler
+
+Mesleğe ilişkin diğer gereklilik bulunmamaktadır.
+
+© Mesleki Yeterlilik Kurumu, 2015
+
+Yönetmelik Adı — 60
+
+[Sayfa 8]
+19 — Ip YnouNOUYA
+
+Ses Asistanı (Seviye 3)
+Ulusal Meslek Standardı
+
+3. MESLEK PROFİLİ
+
+3.1. Görevler, İşlemler ve Başarım Ölçütleri
+
+ISUMS0467-3 /11.02.2015 /00
+Referans Kodu / Onay Tarihi / Rev. No
+
+Görevler
+
+İşlemler
+
+Başarım Ölçütleri
+
+Kod
+
+Adı
+
+Kod
+
+Adı
+
+Kod
+
+Açıklama
+
+İSG, çevre koruma ve
+kalite önlemlerini
+uygulamak
+
+(devamı var)
+
+Araç, gereç ve ekipmanları talimatlara, işyeri ve güvenlik uygulama prosedürlerine
+
+ALI uygun olarak kullanır.
+İşyerinde meydana gelen kaza, yaralanma vb. olumsuz durumlarda belirlenen
+A.1.2 ae : ,
+. prosediirleri takip eder.
+Çalışma ortamında iş sağlığı
+AA ve güvenliği konusundaki A.1.3 | Çalışma ortamını ve diğer çalışanları tehlikeye düşürmeyecek şekilde çalışır.
+. mevzuata ve işyerine ait
+kurallara uymak İşyeri faaliyetlerinden kaynaklanan ve iş sağlığını tehlikeye düşürebilecek
+A.1.4 | durumlara kaışı ilgili mevzuata ve standartlara göre gerekli önlemlerin alınması
+konusuna katkı sağlar.
+A.1.5 | İş sağlığı ve güvenliğine dair işverence düzenlenen eğitimlere katılır.
+AZ Kişisel koruyucu donanım AZI Risklerin tamamen ortadan kaldırılamadığı durumlarda işveren tarafından sağlanan
+” kullanmak pi uygun KKD'yi kullanarak çalışır.
+Risklerin belirlenmesi A.3.1 | Riskleri kontrol etmek için işyeri prosedürlerinin uygulanmasını sağlar.
+A3 çalışmalarına katkıda — — — — —
+bulunmak A32 Karşılaştığı risk etmenlerini veya karşılaşabileceği olası riskleri belirleyerek ilgili
+“ kisiye/birime raporlar.
+AAA Herhangi bir acil durumda, belirlenen acil durum müdahale ve tahliye yöntemlerine
+Ad Acil durum talimatlarına ~~ uygun hareket eder.
+” uymak A42 Acil durum planında belirtilen hususlar doğrultusunda yapılan düzenli eğitimlere
+
+ve tatbikatlara katılır.
+
+© Mesleki Yeterlilik Kurumu, 2015
+
+[Sayfa 9]
+79 — IPV ANOUYOUÇA
+
+Ses Asistanı (Seviye 3)
+Ulusal Meslek Standardı
+
+ISUMS0467-3 /11.02.2015 /00
+Referans Kodu / Onay Tarihi / Rev. No
+
+Görevler İşlemler Başarım Ölçütleri
+Kod | Adı Kod Adı Kod Açıklama
+ASA Enerji, sarf malzemeleri vb. kaynakların tasarruflu ve verimli bir şekilde
+™ kullanılmasını sağlar.
+AS Cevre koruma standart ve A52 Çalıştığı alanda ortaya çıkan çevresel atıkların ve dönüştürülebilir malzemelerin
+. yöntemlerini uygulamak —_ doğru yere iletilmesini sağlar.
+evre kalitesinin korunması ve iyileştirilmesine yönelik yapılan eğitimlere veya
+A.53 y
+. çalışmalara katkı sağlar.
+İSG, çevre koruma ve LL Ni ALGI İşletmenin kalite ve iş süreçlerinin iyileştirilmesine ilişkin talimatlarının, kendi
+kalite önlemlerini Yürüttüğü iş süreçlerinin ni yürüttüğü iş süreçlerinde uygulanmasını sağlar.
+A A.6 iyileştirilmesine katkı - - - — —
+uygulamak vermek A6.2 İş süreçleri dâhilinde Kalitenin geliştirilmesine yönelik görüş ve önerilerini ekibine
+_ iletir.
+ATA Sorumluluğundaki süreçlerin yasal mevzuata, kalite sistemine ve kuruluş
+“ prosedürlerine uygunluğunu kontrol eder.
+Süreçlerle ilgili mevzuatı Sorumluluğundaki süreçlerle ilgili resmi kurum ve kuruluşların yayınladığı kanun,
+AT A.7.2 M N : , Mi oe
+uygulamak yönetmelik ve talimatları takip eder ve gerekli güncellemelerini yapar.
+A.73 Çalışanları mevzuat/prosedür değişimleri hakkında bilgilendirir.
+
+© Mesleki Yeterlilik Kurumu, 2015
+
+[Sayfa 10]
+€9 — IPV MIPIUyoUYA
+
+Ses Asistanı (Seviye 3)
+Ulusal Meslek Standardı
+
+ISUMS0467-3 /11.02.2015 /00
+Referans Kodu / Onay Tarihi / Rev. No
+
+Görevler İşlemler Başarım Ölçütleri
+Kod | Adı Kod Adı Kod Açıklama
+B.1.1 | Sesçiden yayın/çekim ile ilgili bilgi alır.
+m , = 7 m N apn Mese 7
+B.A Sesçi ile görüşmek B.12 Önceki tecrübelerine bağlı olarak, yayin/cekim ile ilgili karşılaşılabilecek olası
+sorunları sesçi ile paylaşır.
+B.1.3 | Sesçiye yayımçekim için gerekli duyduğu donanım isteğini sunar.
+Yayin/cekim için ihtiyaç duyulan sesleri (diyalog, ses efekti ve müzik) araştırır ve
+B.2.1 ; : rag
+. . önceden bir medya üzerine kaydeder.
+B.2 Arsiv (stok) sesleri hazirlamak
+B22 Kaydettiği sesleri kurgulayarak, teknik formata uygun ve kullanıma hazır hale
+7“ getirir.
+. B.3.1 | Yayında/çekimde kullanılacak ses donanım ve aksesuarlarını hazırlar.
+B Radyo/TV yayını/çekimi B3 Yayin/cekim mekanindaki ses
+öncesi hazırlık yapmak N donanımını hazırlamak .
+B.3.2 | Stüdyo ortamlarındaki yerleşik ses donanımlarının yeterliliğini kontrol eder.
+B41 Ses sistemine ilave edilebilecek ses cihazlarının kurulum ve bağlantılarının
+a yapılmasına yardım eder.
+Yayın/çekim mekanına ses Stüdyo dışı mekanlara ses donanımının sağlıklı ve güvenli bir şekilde taşınmasına
+BA donanımının kurulmasına B.4.2
+yardim eder.
+yardim etmek
+B.4.3 | Yayımçekim için gerekli olan mikrofon yerleşimini yapar.
+B.S. Kurulumu yapılan bütün ses sistemini çalıştırır ve sorun olup olmadığını kontrol
+Kurulun sonrası ses sistemini ~ eder.
+B.S
+test etmek
+B.5.2 | Yapima ait sesli video kaynakları olduğunda ses bağlantı testini yapar.
+
+© Mesleki Yeterlilik Kurumu, 2015
+
+[Sayfa 11]
+9 — IPV AIUNYOUÇA
+
+Ses Asistanı (Seviye 3)
+Ulusal Meslek Standardı
+
+IŞUMS0467-3 /11.02.2015 /00
+Referans Kodu / Onay Tarihi / Rev. No
+
+Görevler İşlemler Başarım Ölçütleri
+Kod Adı Kod | Adı Kod Açıklama
+CLI Yayin/gekim süreci boyunca sesçi ile iletişimde bulunur ve aldığı komutlar
+C1 İlgili kişilerle koordineli a doğrultusunda sürecin devamlılığına katkıda bulunur.
+. çalışmak C12 Yayımçekim süreci boyunca stüdyo şefi, sahne amiri, sahne asistanı ya da sesçi ile
+ii interkom veya benzeri sesli iletişim cihazlarıyla iletişim halinde olur.
+Radyo/T 'V yayın/çekim Stüdyo ya da mekan içindeki kişilerin davranışlarını ve mikrofon kullanımlarını takip
+C sürecinin devamlılığına C2.1 eder.
+katkıda bulunmak x - — —
+Olası sorunlara karşı önlem | ç.2,2 Özellikle çoklu mikrofon uygulamalarında ses akustiğine ve sesler arasındaki işitsel
+C2 “ kalite uyumuna dikkat eder ve gerekli müdahalelerde bulunarak sesçiye bilgi verir.
+almak y yı &
+Program yapım ya da yayınında oluşabilecek sorunlara kalıcı veya anlık çözümler
+C.2.3 uygulayarak, sesçi ya da teknik yönetmenin bilgisi dahilinde gerektiğinde diğer
+birimlerden yardım talep eder.
+Yerleşik ses sistemi dışında, yayın/çekim için stüdyo ya da mekana sonradan kurulan
+D.LI yay
+. tüm ses cihaz ve aksesuarları eksiksiz ve güvenli bir biçimde kaldırır.
+Yayımçekim için kurulan
+DA ses cihaz ve aksesuarlarını D.1.2 Tüm ses cihaz ve aksesuarlarını kutu ya da çantalarına yerleştirir ve taşınmasını sağlar.
+kaldırmak
+D Radyo/TV yayin/gekim p13 Arızalanan ya da teknik bakım görmesi gereken ses cihaz, donanım ya da yazılımla ilgili
+sonrası işleri yürütmek pe sorunları birim amirine bildirir ve onarım sürecini takip eder.
+D2.1 Ses cihaz ve aksesuarlarının kullanma şartnamelerine uygun olarak yüzeysel
+Dp.) | Sihaz ve aksesuarların ii temizliğini yapar.
+N temizliğini yapmak
+D.2.2 Tozlanmaya karşı cihazların örtü ya da kılıflarını takar.
+
+© Mesleki Yeterlilik Kurumu, 2015
+
+[Sayfa 12]
+C9 — IPV YINU9UYA
+
+Ses Asistanı (Seviye 3)
+Ulusal Meslek Standardı
+
+15UMS0467-3 /11.02.2015 /00
+Referans Kodu / Onay Tarihi / Rev. No
+
+Görevler İşlemler Başarım Ölçütleri
+Kod Adı Kod | Adı Kod Açıklama
+E.Lİ Ses kaydına uygun mikrofon yerleşimini ve kablolamayı yapar.
+E.1.2 Ses kayıt cihazına gerekli ses sinyal bağlantılarını yapar.
+El Kayıt öncesi hazırlık E.1.3 Ses kaydı için sinyal seviye kalibrasyonu yapar.
+yapmak
+Ses stüdyosunda kayıt E.1.4 Gerekli hallerde ses dublaj kayıtları için video görüntüyü sisteme yükler.
+E çalışmalarına katkıda
+bulunmak E.LS5 Sesli yapım için gerekli olabilecek konuşma, müzik ve ses efekti gibi arşiv (stok)
+_ kayıtlarını aldığı talimatlar doğrultusunda temin eder.
+E.2.1 Kaydedilmiş sesleri güvenli bir medya ortamında saklama sartlarina uygun olarak saklar.
+E.2 | Kayıt sonrası çalışmaları | 4.55 | Ses kayıtları hakkında yazılı bilgileri girer.
+yapmak
+E.2.3 Kurgulanmış sesleri gerekli durumlarda teknik formata uygun olarak aktarır ve arşivler.
+F.11 Mesleği ile ilgili eğitimlere katılır ve aldığı belgeleri muhafaza eder.
+eli a Bireyset Mesleki Gelişimi N N 7 De > oe pan
+Mesleki Gelişim Meslek ve sektördeki yeni alet, araç-gereç, yeni yöntem, yeni sistem gibi
+F . N F.1 Konusunda Çalışmalar F.12 PA : er . N N
+Faaliyetlerine Katılmak Yapmak teknolojik gelişmeleri süreli yayınları, internet, dergi vb yollarla takip eder.
+F.1.3 Edinilen bilgileri ve dokümanları iş arkadaşlarıyla paylaşır.
+
+© Mesleki Yeterlilik Kurumu, 2015
+
+[Sayfa 13]
+Ses Asistanı (Seviye 3)
+Ulusal Meslek Standardı
+
+3.2. Kullanılan Araç, Gereç ve Ekipman
+
+ee NAM PEKER
+
+ee
+— ©
+
+m m pi
+BW bh
+
+Bilgisayar iş istasyonu yazılım ve donanımları
+ENG kameralar
+
+15UMS0467-3 / 11.02.2015 /00
+Referans Kodu / Onay Tarihi / Rev. No
+
+Kayıt medyası ve yazıcı/okuyucu cihazlar (analog/dijital)
+
+Mikrofon aksesuarları (rüzgarlık, klips, sehpa vb.)
+Mikrofonlar (kablolu ve kablosuz)
+
+Pil şarj cihazları
+
+Playout sistemleri
+
+Sarf malzemeleri
+
+Ses iletim kablosu ve bağlantı elemanları
+
+, Ses işleme cihazları
+
+. Ses kayıt ve kurgu yazılımları
+
+. Ses mikserleri (yayın, yapım ve taşınabilir)
+. Ses monitörleri (hoparlör ve kulaklık)
+
+. Telefon hibrid cihazları
+
+3.3. Bilgi ve Beceriler
+
+CP RPNANNAMWPF YN
+
+Soe
+— ©
+
+e) veb ER RR RR — şe. n—
+RBBBRBSSERARAAESH
+
+Acil durum bilgisi
+
+Arşivleme bilgisi
+
+Atıkların kaynakta doğru ayrılması bilgisi
+Bilgisayar ve bilgisayar sistemleri kullanım bilgisi
+Çevre koruma yöntemleri bilgisi
+
+Ekiple çalışma becerisi
+
+Gözlem becerisi
+
+İş sağlığı ve güvenliği bilgisi
+
+İşitsel ve görsel estetik becerisi
+
+. Mesleğe ilişkin yasal düzenlemeler bilgisi
+
+. Mesleki teknolojik gelişmelere ilişkin bilgi
+
+. Mesleki terminoloji bilgisi
+
+. Öğrenme ve öğrendiğini aktarabilme yeteneği
+. Problem çözme becerisi
+
+. Ses işleme bilgisi
+
+. Ses kayıt donanım bilgisi
+
+. Sesin temel fiziksel ve algısal özellikleri bilgisi
+. Temel akustik bilgisi
+
+. Temel çalışma mevzuatı bilgisi
+
+. Temel müzik bilgisi
+
+. Temel ses sinyali bilgisi
+
+. Temel Telif Hakları bilgisi
+
+. Yazılı ve sözlü iletişim becerisi
+
+. Zamanı iyi kullanma becerisi
+
+© Mesleki Yeterlilik Kurumu, 2015
+
+Yönetmelik Adı —
+
+66
+
+[Sayfa 14]
+Ses Asistanı (Seviye 3) ISUMS0467-3 /11.02.2015 /00
+Ulusal Meslek Standardı Referans Kodu / Onay Tarihi / Rev. No
+
+3.4. Tutum ve Davranışlar
+
+1. Araç, gereç ve ekipman kullanımına özen göstermek
+
+Birim çalışanlarına ve diğer kişilere karşı saygılı, anlayışlı ve yardımcı olmaya özen
+göstermek
+
+3. Çalışma ekibi ile etkili iletişim kurmak
+
+4. Çalışma ortamında çevre koruma kurallarını benimsemek ve uygulamak
+
+5. Çalışma ortamında düzenli olmak
+
+6. Çalışma ortamında İSG kurallarını benimsemek ve uygulamak
+
+7
+
+8
+
+9
+
+v
+
+Çalışma ortamında iş disiplinine sahip olmak
+Çalışma ortamını ve diğer çalışanları tehlikeye düşürecek davranışlardan kaçınmak
+. Değişime açık olmak ve değişen koşullara uyum sağlamak
+10. Detaylara özen göstermek
+11. Herhangi bir kriz anında çözemeyeceği sorunları yetkiliye bildirmek
+12. Hızlı ve pratik davranmak
+13. İşyeri çalışma prensiplerine uymak
+14. Kalite odaklı çalışmak
+15. Karşılaşılan teknik problemleri hızlı çözümlemek
+16. Kişisel bakımına dikkat ederek, çalışma ortam ve şartlarına uygun giyinmek
+17. Lisanslı yazılım kullanımına dikkat etmek
+18. Malzeme kullanımında verimli olmak
+19. Mesleğine ilişkin konularda paylaşımcı olmak
+20. Risklere karşı öngörülü ve duyarlı olmak
+21. Ses teknolojisindeki gelişmelere göre yeterliliklerini geliştirmek
+22. Uyarı ve eleştirilere açık olmak
+
+4. ÖLÇME, DEĞERLENDİRME VE BELGELENDİRME
+
+Ses Asistanı (Seviye 3) meslek standardını esas alan ulusal yeterliliklere göre belgelendirme
+amacıyla yapılacak ölçme ve değerlendirme, gerekli şartların sağlandığı ölçme ve
+değerlendirme o merkezlerinde yazılı ve/veya sözlü teorik ve uygulamalı olarak
+gerçekleştirilecektir.
+
+Ölçme ve değerlendirme yöntemi ile uygulama esasları bu meslek standardına göre
+hazırlanacak ulusal o yeterliliklerde ( detaylandırılır. O Ölçme ve değerlendirme ile
+belgelendirmeye ilişkin işlemler 30/12/2008 tarihli ve 27096 sayılı Resmi Gazete'de
+yayımlanan Mesleki Yeterlilik, Sınav ve Belgelendirme Yönetmeliği çerçevesinde yürütülür.
+
+© Mesleki Yeterlilik Kurumu, 2015
+
+Yönetmelik Adı — 67

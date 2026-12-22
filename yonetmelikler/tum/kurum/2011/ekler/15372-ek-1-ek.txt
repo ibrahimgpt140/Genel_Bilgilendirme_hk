@@ -1,0 +1,90 @@
+KAYNAK: https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.15372-Ek.xls
+ADI: SOSYAL YARDIMLAŞMA VE DAYANIŞMA VAKIFLARINA YAPILAN ŞARTLI BAĞIŞLARDAN YÜKSEK ÖĞRENİM ÖĞRENCİLERİNE BURS VERİLMESİ HAKKINDA YÖNETMELİK — EK: Yönetmeliğin eklerini görmek için tıklayınız
+ANA BELGE: yonetmelikler/tum/kurum/2011/15372-sosyal-yardimlasma-ve-dayanisma-vakiflarina-yapilan-sartli-bagislardan.txt
+TÜR: Kurum yönetmeliği (diğer) eki
+RESMÎ GAZETE: 08.10.2011 / 28078
+ALINMA: 22.12.2026
+DÖNÜŞTÜRME: openpyxl/xlrd (hücre biçimine göre); şekil ve biçim için kaynak dosyaya bakınız
+DOSYA SHA-256: 4b5998a22b81caea232645a25c6d331e5df76ba61c84574559bf6cbf57980cca
+
+## Sayfa: BURS FORMU
+
+| S1 | S2 | S3 |
+|---|---|---|
+| (Değişik:RG-17/11/2016-29891)     EK-1 |  |  |
+| SOSYAL YARDIMLAŞMA VE DAYANIŞMA VAKFI BURS BAŞVURU FORMU |  |  |
+| SOSYAL YARDIMLAŞMA VE DAYANIŞMA VAKFINA                                                                                              ................                         ... / ... / 20                 Kurumunuzun Yüksek Öğrenim Öğrencilerine vermiş olduğu burstan faydalanmak istiyorum.                  Gereğini saygılarımla arz ederim.                                                                                                                                  ADI SOYADI                                                                                                                                            İMZA |  |  |
+| ÖĞRENCİYE AİT BİLGİLER |  |  |
+| TC KİMLİK NO | ANNE VE BABA İLE BİRLİKTE  YAŞIYOR |  |
+| ADI SOYADI |  | . |
+| BABA ADI | BABA ÖLÜ |  |
+| ANNE ADI | ANNE ÖLÜ |  |
+| DOĞUM YERİ | KANUNEN AYRI |  |
+| DOĞUM TARİHİ | BABA ŞEHİT |  |
+| OKULU | BABA GAZİ |  |
+| SINIFI |  |  |
+| PUANLAMAYA ESAS BİLGİLER |  |  |
+| ÖĞRENCİNİN İKAMET DURUMU | BABA MESLEĞİ |  |
+| AİLE YANINDA | ESNAF |  |
+| KİRADA | İŞÇİ |  |
+| ÖZEL YURTTA | MEMUR |  |
+| DEVLET YURDUNDA | ÇİFTÇİ |  |
+| ÖĞRENCİ DIŞINDA OKUYAN KARDEŞ SAYISI | EMEKLİ |  |
+| A- 1 | İŞSİZ |  |
+| B- 2 | ANNE MESLEĞİ |  |
+| C- 3 | ESNAF |  |
+| D- 4 VE FAZLASI | İŞÇİ |  |
+| ÖĞRENCİ DIŞINDAKİ AİLE FERT SAYISI | MEMUR |  |
+| A- 1 | ÇİFTÇİ |  |
+| B- 2 | EMEKLİ |  |
+| C- 3 | İŞSİZ |  |
+| D- 4 VE FAZLASI |  |  |
+| ÖĞRENCİNİN ORTAÖĞRENİM BAŞARI DURUMU |  |  |
+| OKUL BİRİNCİSİ |  |  |
+| SINIF BİRİNCİSİ |  |  |
+| TAKDİR BELGESİ |  |  |
+| TEŞEKKÜR BELGESİ |  |  |
+| 3294 SAYILI KANUN KAPSAMINDA AİLESİNİN YARDIM ALIP ALMADIĞI |  |  |
+| EVET ALIYOR | HAYIR ALMIYOR |  |
+| ENGELLİLİK DURUMU |  |  |
+| A- % 40' IN ALTINDA                                                  B-% 40-% 69                                           C- % 70-%100 |  |  |
+| NOT : Yukarıdaki bilgilerin doğruluğunu kabul ve tasdik ederim. Yapılacak araştırma neticesinde aykırı bir durum tespit  edildiği takdirde tarafımıza yapılan ödemeleri yasal faizi ile birlikte kurumunuza defaten ödeyeceğimi kabul ve taahhüt  ederim.   .. / .. / 20                                                                                                                                      ÖĞRENCİ VEYA VELİSİ                                                                                                                                           ADI VE SOYADI                                                                                                                                                  İMZA |  |  |
+| 17/11/2016 tarihli ve 29891 sayılı Resmi Gazete'de yayımlanan değişiklik 1/1/2016 tarihinden geçerli olmak üzere yayımı tarihinde yürürlüğe girer. |  |  |
+
+## Sayfa: BURS KRİTERİ
+
+| S1 | S2 | S3 | S4 |
+|---|---|---|---|
+|  |  | (Değişik:RG-17/11/2016-29891)    EK-2 |  |
+| SOSYAL YARDIMLAŞMA VE DAYANIŞMA VAKIFLARI BURS YARDIMI DEĞERLENDİRME KRİTERLERİ |  |  |  |
+| ÖĞRENCİNİN İKAMET DURUMU | PUANI | BABA MESLEĞİ | PUANI |
+| A- AİLE YANINDA | 0 | A- ESNAF | 0 |
+| B- KİRADA | 10 | B- İŞÇİ | 0 |
+| C- ÖZEL YURTTA | 0 | C- MEMUR | 0 |
+| D- DEVLET YURDUNDA | 5 | D- ÇİFTÇİ | 0 |
+| ÖĞRENCİNİN DIŞINDA OKUYAN KARDEŞ SAYISI |  | E- EMEKLİ | 0 |
+| A- 1 | 3 | F- İŞSİZ | 15 |
+| B- 2 | 6 | ANNE MESLEĞİ |  |
+| C- 3 | 9 | A- ESNAF | 0 |
+| D- 4 VE FAZLASI | 12 | B- İŞÇİ | 0 |
+| ÖĞRENCİNİN DIŞINDA AİLE FERT SAYISI |  | C- MEMUR | 0 |
+| A- 1 | 1 | D- ÇİFTÇİ | 0 |
+| B- 2 | 3 | E- EMEKLİ | 0 |
+| C- 3 | 5 | F- EV HANIMI | 10 |
+| D- 4 VE FAZLASI | 7 | ÖĞRENCİNİN ORTAÖĞRENİM |  |
+|  |  | BAŞARI DURUMU |  |
+| A- ANNE VE BABA İLE      BİRLİKTE YAŞIYOR | 0 | OKUL BİRİNCİSİ | 20 |
+| B- BABA ÖLÜ | 15 | SINIF BİRİNCİSİ | 15 |
+| C- ANNE ÖLÜ | 15 | TAKDİR BELGESİ | 10 |
+| D- KANUNEN AYRI | 10 | TEŞEKKÜR BELGESİ | 7 |
+| E- BABA ŞEHİT | 25 |  |  |
+| F- BABA GAZİ | 20 |  |  |
+| 3294 SAYILI KANUN KAPSAMINDA AİLESİNİN YARDIM ALIP ALMADIĞI |  |  |  |
+| A- ALIYOR |  |  | 15 |
+| B- ALMIYOR |  |  | 0 |
+| ENGELLİLİK DURUMU (%) |  |  |  |
+| A- % 40' IN ALTINDA |  |  | 15 |
+| B- % 40-% 69 |  |  | 20 |
+| C- % 70-%100 |  |  | 25 |
+| TOPLAM | GENEL TOPLAM |  |  |
+| 17/11/2016 tarihli ve 29891 sayılı Resmi Gazete'de yayımlanan değişiklik 1/1/2016 tarihinden geçerli olmak üzere yayımı tarihinde yürürlüğe girer. |  |  |  |

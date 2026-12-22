@@ -1,0 +1,108 @@
+KAYNAK: https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.10928-Ek.xls
+ADI: BAĞCILIK YÖNETMELİĞİ — EK: tıklayınız
+ANA BELGE: yonetmelikler/tum/kurum/2006/10928-bagcilik-yonetmeligi.txt
+TÜR: Kurum yönetmeliği (diğer) eki
+RESMÎ GAZETE: 30.12.2006 / 26392
+ALINMA: 22.12.2026
+DÖNÜŞTÜRME: openpyxl/xlrd (hücre biçimine göre); şekil ve biçim için kaynak dosyaya bakınız
+DOSYA SHA-256: b21dc9218d02d98d0ea47da1c8a19b0a277bc289d6b9364d8eefdd2d47564ee3
+
+## Sayfa: Sayfa1
+
+| S1 | S2 | S3 |
+|---|---|---|
+| ÜRETİCİ |  | 6- TERBİYE SİSTEMİ |
+|  |  | 6-a Telli |
+| ŞAHIS |  | 6-a-1 Guyot |
+| T.C. No |  | 6-a-2 Kordon |
+| Vergi No |  | 6-a-3 Royat |
+| Baba Adı |  | 6-a-4 Duvar |
+| Adı ve Soyadı |  | 6-a-5 Diğer |
+| Cinsiyeti |  | 6-b- Telsiz |
+| Doğum Tarihi |  | 6-b-1 Goble |
+| Telefon |  | 6-b-2 Serpene |
+| e-mail |  | 6-b-3 Diğer |
+| Adres |  | 7-DİKİM MESAFESİ |
+| İli |  | 7-a 2x2m |
+| İlçesi |  | 7-b 2x3m |
+| Bucak |  | 7-c 3x3m |
+| Köy |  | 7-d Diğer |
+| 1- ARAZİ BİLGİSİ |  | 8- DEĞERLENDİRME ŞEKLİ |
+| Parsel No |  | 8-a Sofralık |
+| İli | Belge Tipi: Tapu/Keşif | 8-a-1 Üretimde değil |
+| İlçesi | Mevkii | 8-a-2 Üretimde |
+| Bucak | Ada No | 8-a-2-1 Kendi (kg) |
+| Köy | Parsel No. | 8-a-2-2 Satış (kg) |
+| Toplam parsel alanı (da) | Tapu/Keşif Vasfı | 8-a-2-2-1 Firma adı |
+| Toplam alan (da) |  | 8-b Kurutmalık |
+| Kullanılan alan (da) |  | 8-b-1 Üretimde değil |
+| 2- TASARRUF ŞEKLİ |  | 8-b-2 Üretimde |
+| 2-a Kendisi |  | 8-b-2-1 Kendi (kg) |
+| 2-b Kira |  | 8-b-2-2 Satış (kg) |
+| 2-c Ortak |  | 8-b-2-2-1 Firma adı |
+| 3- ARAZİ DURUMU |  | 8-c Şaraplık |
+| 3-a Yöney |  | 8-c-1- Üretimde değil |
+| 3-a-1 Güney |  | 8-c-2 Üretimde |
+| 3-a-2 Kuzey |  | 8-c-2-1 Üzüm ekstraktı |
+| 3-a-3 Doğu |  | 8-c-2-1-1 Kendi (lt) |
+| 3-a-4 Batı |  | 8-c-2-1-2 Satış (lt) |
+| 3-b Rakım (m) |  | 8-c-2-1-2-1Firma adı |
+| 3-c- Sulama yöntemi |  | 8-c-2-2 Şarap |
+| 3-c-1 Damla |  | 8-c-2-2-1 Kendi (lt) |
+| 3-c-2 Karık |  | 8-c-2-2-2 Satış (lt) |
+| 3-c-3 Yağmurlama |  | 8-c-2-2-2-1 Firma adı |
+| 3-c-4 Diğer |  | 8-c-2-3 Diğer |
+| 3-d- Sulama sayısı (adet) |  | 8-c-2-3-1 Kendi (kg veya lt) |
+| 3-e Mekanizasyon |  | 8-c-2-3-2 Satış (kg veya lt) |
+| 3-e-1- İnsan kuvveti |  | 8-c-2-3-2-1 Firma adı |
+| 3-e-2- Makine kuvveti (BG/Yıl) |  | 8-d-Fidanlık |
+| 4- YETİŞTİRİCİLİK ŞEKLİ |  | 8-d-1 Üretimde değil |
+| 4-a Açıkta |  | 8-d-2 Üretimde |
+| 4-b Örtü altında |  | 8-d-1-1 Kalem damızlık (da) |
+| 5- YETİŞTİRİCİLİK DURUMU |  | 8-d-1-1-1 Çeşit adı |
+| 5-a Kapama |  | 8-d-1-1-2- Üretilen fidan |
+| 5-b Ara ziraatı |  | 8-d-1-1-2-a Aşılı (adet) |
+| 5-b-1 Tek yıllık |  | 8-d-1-1-2-b Aşısız (adet) |
+| 5-b-2 Çok yıllık |  | 8-d-1-2 Anaç damızlık (da) |
+| 5-c- Anaç adı |  | 8-d-1-2-1 Anaç adı |
+| 5-d- Dikim tarihi veya tahmini yaşı |  | 8-d-1-2-2- Üretilen fidan (adet) |
+| 5-e- Üzüm çeşit adı |  | 8-d-1-3 Terkedilmiş fidanlık (da) |
+| 5-f- Hasat tarihi (gün/ay) |  | 8-d-1-4 Sökülen fidanlık (da) |
+| 5-g- Verim (kg/da) |  |  |
+
+## Sayfa: Sayfa2
+
+| S1 |
+|---|
+| İŞLETME |
+| Vergi No |
+| İşletme Adı |
+| Sınırlı Sorumlusu |
+| Telefon |
+| e-mail |
+| Adres |
+| İli |
+| İlçesi |
+| İŞLETME ÜRÜN VERİSİ |
+| 1- ÜRETİM ŞEKLİ |
+| 1-A Üzüm ekstraktı |
+| 1-A-1 Yıllık kapasite (lt) |
+| 1-A-2 Üretilen (lt) |
+| 1-B Şarap |
+| 1-B-1 Yıllık kapasite (lt) |
+| 1-B-2 Üretilen (lt) |
+| 1-C Diğer |
+| 1-C-1 Yıllık kapasite (kg veya lt) |
+| 1-C-2 Üretilen (kg veya lt) |
+| 2- İŞLETMEYE GİREN ÜZÜM MİKTARI |
+| 2-A Kendi arazisinden (kg) |
+| 2-B Satın alınan (kg) |
+| 2-B-1 Üretici veya işletme adı |
+| 2-B-2 Parsel No |
+| 2-B-3 Ortalama alış fiyatı (YTL/kg) |
+| 3- İŞLETME SAHİPLİK DURUMU |
+| 3-A Kendisi |
+| 3-B Kira |
+| 3-C Ortak |
+| 3-D Diğer |
+| Not: İşletme birimi üretimi kendi yaptığı takdirde üretici sütunu doldurulacaktır. |

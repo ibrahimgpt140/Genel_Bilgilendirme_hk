@@ -1,0 +1,60 @@
+KAYNAK: https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.15007-ek-1.xls
+ADI: SOSYAL GÜVENLİK DENETMENLİĞİ YÖNETMELİĞİ — EK: EK-1
+ANA BELGE: yonetmelikler/tum/kurum/2011/15007-sosyal-guvenlik-denetmenligi-yonetmeligi.txt
+TÜR: Kurum yönetmeliği (diğer) eki
+RESMÎ GAZETE: 26.05.2011 / 27945
+ALINMA: 22.12.2026
+DÖNÜŞTÜRME: openpyxl/xlrd (hücre biçimine göre); şekil ve biçim için kaynak dosyaya bakınız
+DOSYA SHA-256: 9deb498fc8ab9bdd88c1413a600416547db181e5ea1e9f7b682cd5b06092e6bd
+
+## Sayfa: Tespit Tutanağı
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 | S11 | S12 | S13 | S14 | S15 | S16 | S17 | S18 | S19 | S20 | S21 | S22 | S23 | S24 | S25 | S26 | S27 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| (Değişik:RG-22/2/2013-28567) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  | İŞYERİ SİCİL NUMARASI |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  | M | İŞKOLU KODU |  | ÜNİTE KODU |  |  | SIRA NUMARASI |  |  |  |  | İL KODU |  | İLÇE KODU |  | KONTROL NUMARASI |  | ARACI KODU |  |
+|  | SOSYAL GÜVENLİK KURUMU                                                                                                                                                                 İŞYERİ DURUM TESPİT TUTANAĞI |  |  |  |  |  |  |  |  |  | YENİ | ESKİ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | GÖREV EMRİNİN ÇIKTIĞI BİRİM |  |  |  |  |  |  |  |  |  | GÖREV EMRİNİN |  |  |  |  |  |  |  | TUTANAĞIN | Cilt No: |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  | TARİHİ |  |  |  |  | SAYISI |  |  |  | Seri No: |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Sıra No: |  |  |  |  |  |  |
+|  | Adı ve Soyadı/Unvanı |  |  |  |  |  | MÜKELLEFİN / İŞVERENİN / İŞVEREN VEKİLİNİN / ARACININ / SİGORTALIYI DEVİR ALANIN |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Vergi Kimlik No (*) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Doğum Yeri/Doğum Tarihi |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Baba Adı/Ana Adı |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Vergi Dairesi Adı/Vergi Dairesi Kodu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | İşyeri Adresi/Yazişma Adresi |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  | Köy:                                Bucak:                               İlçe:                              Şehir: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Adres Numarası |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Telefonu/E-Posta adresi |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Yoklama / Tespit Dönemi |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Yoklama / Tespit Konusu |  |  |  |  |  | 1-Denetim |  |  |  |  |  | 2-İşe Başlama |  |  |  |  |  |  | 3-İşi Bırakma |  |  |  |  |  |  |
+|  |  |  |  |  |  |  | 4-Nakil Nedeniyle İşe Başlama |  |  |  |  |  | 5-Nakil Nedeniyle Terk |  |  |  |  |  |  | 6-Diğer |  |  |  |  |  |  |
+|  | TESPİT EDİLEN HUSUSLAR |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | ADRESTE BULUNAMADI |  |  |  |  | YENİ ADRES: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | İşyerinde Yapılan İşin Niteliği |  |  |  |  |  |  |  |  |  | ÇALIŞMA OLUP, OLMADIĞI |  |  |  |  |  |  |  |  |  | FAAL |  |  | GAYRİFAAL |  |  |
+|  | İşin Niteliğinin Değişme Tarihi (Var ise) |  |  |  |  |  |  |  |  |  | İŞYERİ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | TUTULAN DEFTER TÜRÜ |  |  |  |  |  |  |  |  |  | AÇIK |  |  |  | KAPALI |  |  | TESCİLLİ |  |  |  |  | TESCİLSİZ |  |  |  |
+|  | BİLANÇO |  | İŞLETME |  |  |  |  | DİĞER |  |  | İŞYERİ ORTAKLIK İSE ORTAKLARIN |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | İŞE BAŞLAMA/İŞİ BIRAKMA /NAKİL/DEĞİŞİKLİK TARİHİ |  |  |  | GÜN |  | AY |  | YIL |  | VERGİ KİMLİK NO (*) |  |  |  |  |  |  |  | ADI SOYADI / UNVANI |  |  |  |  |  |  | HİSSE ORANI |
+|  | FAALİYET ADI |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | NAKİL İSE GİDİLEN VERGİ DAİRESİ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | İŞYERİ TÜRÜ(V.U.K.Mad.156) |  |  |  |  |  |  |  |  |  | İŞYERİ ADRESİNDE FAALİYET GÖSTEREN BAŞKA MÜKELLEF VAR İSE |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | İŞYERİ BÜYÜKLÜĞÜ |  |  |  | m² |  |  |  |  |  | VERGİ KİMLİK NO (*) |  |  |  |  |  |  |  | ADI SOYADI / UNVANI |  |  |  |  |  |  |  |
+|  | İŞLETME TASFİYEDE İSE TASFİYEYE GİRİŞ TARİHİ |  |  |  | GÜN |  | AY |  | YIL |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | TASFİYE MEMURUNUN VERGİ KİMLİK NO (*) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | TASFİYE MEMURUNUN ADI SOYADI |  |  |  |  |  |  |  |  |  | TASFİYE MEMURUNUN ADRESİ/TELEFONU |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | İŞYERİNİN MÜLKİYET DURUMU |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | MÜLK SAHİBİNİN ADI SOYADI (UNVANI) |  |  |  |  |  |  |  |  |  | İŞYERİ EMLAK VERGİ DEĞERİ |  |  |  |  |  |  |  | GAYRİSAFİ KİRA TUTARI (AYLIK) |  |  |  |  |  |  |  |
+|  | MÜLK SAHİBİNİN VERGİ KİMLİK NO (*) |  |  |  |  |  |  |  |  |  | İŞYERİ KİRA SÖZLEŞMESİ TARİHİ |  |  |  |  |  |  |  | GAYRİSAFİ KİRA TUTARI (YILLIK) |  |  |  |  |  |  |  |
+|  | ŞUBE ADRESLERİ/DEPO/ŞANTİYE/ARDİYE V.B. ADRESLERİ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | GAYRİSAFİ KİRA TUTARI (AYLIK) |  |  |  |  |  |  |  |
+|  | İŞYERİNDE ÇALIŞAN İŞÇİ SAYISI |  |  |  |  |  |  |  |  |  | KİRA SÖZLEŞMESİ TARİHİ |  |  |  |  |  |  |  | GAYRİSAFİ KİRA TUTARI (YILLIK) |  |  |  |  |  |  |  |
+|  | Sıra No | T.C. Kimlik No/ Sigorta Sicil No |  | Adı |  |  | Soyadı |  |  | Baba Adı | Ana Adı |  | Doğum |  |  |  | İşe Giriş Tarihi |  |  | Ücretin Şekli (Günlük, Haftalık, Aylık vb) |  | Brüt |  |  | İmza |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  | Yeri |  |  | Tarihi |  |  |  |  |  | Net |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Ücret |  |  |  |  |
+|  | TESPİT EDİLEN DİĞER HUSUSLAR: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Bu tutanak, ……/……/……… günü saat, ……… - ……'de üç nüsha olarak düzenlenmiş, yapılan tespitlerin doğru olduğu taraflarca okunup |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | anlaşıldıktan sonra, müştereken imzalanarak, bir nüshası mükellefe / işverene / işveren vekiline / aracıya / sigortalıyı devir alana verilmiştir. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Bu Tutanakta yazılı bilgilerin doğru olduğunu beyan ve kabul ederim. |  |  |  |  |  |  |  |  |  |  |  | TANIK VARSA ADI ve SOYADI  İMZASI |  |  |  |  |  |  | DURUM TESPİTİ YAPANIN  ADI ve SOYADI  İMZASI ve KAŞESİ |  |  |  |  |  |  |
+|  | MÜKELLEFİN/İŞVERENİN/İŞVEREN VEKİLİNİN/ARACININ  SİGORTALIYI DEVİR ALANIN  ADI ve SOYADI  İMZASI VE KAŞESİ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | (*) T.C. vatandaşı olan gerçek kişilerde T.C. kimlik numarası, yabancı kimlik numarası bulunan yabancı gerçek kişilerde yabancı kimlik numarası yazılacaktır. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |

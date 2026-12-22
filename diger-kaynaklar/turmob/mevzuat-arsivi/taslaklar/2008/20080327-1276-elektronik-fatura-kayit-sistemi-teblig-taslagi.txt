@@ -1,0 +1,605 @@
+KAYNAK: https://www.turmob.org.tr/mevzuat/Pdf/1276
+ADI: Elektronik Fatura Kayıt Sistemi Tebliğ Taslağı
+TÜR: Taslak (TÜRMOB mevzuat arşivi)
+TÜRMOB KAYIT TARİHİ: 27.03.2008
+ALINMA: 22.12.2026
+DÖNÜŞTÜRME: sitedeki PDF’in metin katmanından; satır düzeni ve bazı sözcük aralıkları kaynaktan farklı olabilir
+DURUM: gov.tr kaynağıyla karşılaştırılmadı; depodaki resmî metinlerde bulunmadığı için TÜRMOB kopyasından alındı.
+
+1
+
+Tebli ğ
+Maliye Bakanlı ğından:
+
+Vergi Usul Kanunu Genel Tebli ği
+(Sıra No: ......)
+
+1- GİRİŞ
+Bilindi ği üzere, 213 sayılı Vergi Usul Kanununun
+1
+Mükerrer 242 nci maddesinin 2
+numaralı bendi hükmü ile Maliye Bakanlı ğı; elektronik defter, kayıt ve belgelerin
+olu şturulması, kaydedilmesi, iletilmesi, muhafazası ve ibrazı ile defter ve belgelerin
+elektronik ortamda tutulması ve düzenlenmesi uygulamasına ili şkin usul ve esasları
+belirlemeye, elektronik ortamda tutulmasına ve düzenlenmesine izin verilen defter ve
+belgelerde yer alması gereken bilgileri internet de dahil olmak üzere her türlü elektronik bilgi
+ileti şim araç ve ortamında Maliye Bakanlı ğına veya belirleyece ği gerçek veya tüzel ki şilere
+aktarma zorunlulu ğu getirmeye, bilgi aktarımında uyulacak format ve standartlar ile
+uygulamaya ili şkin usul ve esasları tespit etmeye ve bu Kanun kapsamına giren i şlemlerde
+elektronik imza kullanım usul ve esaslarını düzenleme ve denetlemeye yetkili kılınmı ştır.
+Bunun yanında söz konusu bentte, Vergi Usul Kanunu ve di ğer vergi kanunlarında
+defter, kayıt ve belgelere ili şkin olarak yer alan hükümlerin elektronik defter, kayıt ve belgeler
+için de geçerli oldu ğu; Maliye Bakanlı ğının, elektronik defter, belge ve kayıtlar için di ğer
+defter, belge ve kayıtlara ili şkin usul ve esaslardan farklı usul ve esaslar belirlemeye yetkili
+oldu ğu hükme ba ğlanmı ştır.
+Vergi Usul Kanununun Mükerrer 257’nci maddesinin (1) numaralı bendinde;
+“Mükellef ve meslek grupları itibariyle muhasebe usul ve esaslarını tespit etmeye, bu Kanuna
+göre tutulmakta olan defter ve belgeler ile bunlara ilaveten tutulmasını veya düzenlenmesini
+uygun gördü ğü defter ve belgelerin mahiyet, şekil ve ihtiva etmesi zorunlu bilgileri
+belirlemeye, bunlarda de ğişiklik yapmaya; bedeli kar şılı ğında basıp da ğıtmaya veya üçüncü
+ki şilere bastırıp da ğıtmaya veya da ğıttırmaya, bunların kayıtlarını tutturmaya bu defter ve
+belgelere tasdik, muhafaza ve ibraz zorunlulu ğu getirmeye veya kaldırmaya, bu Kanuna göre
+tutulacak defter ve düzenlenecek belgelerin tutulması ve düzenlenmesi zorunlulu ğunu
+kaldırmaya”; (3) numaralı bendinde ise; “Tutulması ve düzenlenmesi zorunlu defter, kayıt ve
+belgelerin mikro film, mikro fi ş veya elektronik bilgi ve kayıt araçlarıyla yapılması veya bu
+kayıt ortamlarında saklanması hususunda izin vermeye veya zorunluluk getirmeye, bu şekilde
+tutulacak defter ve kayıtların kopyalarının Maliye Bakanlı ğında veya muhafaza etmekle
+görevlendirece ği kurumlarda saklanması zorunlulu ğu getirmeye, bu konuda uygulama usul ve
+esaslarını belirlemeye” Maliye Bakanlı ğı yetkili kılınmı ştır.
+
+1
+10.01.1961 tarih ve 10703 sayılı Resmi Gazete’de yayımlanmı ştır.
+
+2
+Ayrıca aynı Kanunun 227 inci maddesinin dördüncü fıkrası uyarınca Maliye
+Bakanlı ğı düzenlenmesi mecburî olan belgelerde bulunması gereken zorunlu bilgileri
+belirlemeye ve bu belgelerden uygun gördüklerine, düzenlenme saatinin yazılması
+mecburiyetini getirmeye yetkili kılınmı ştır.
+Ülkemizde elektronik fatura alt yapısının bütün unsurları ile hayata geçirilmesine
+yönelik çalı şmalarına devam eden Gelir İdaresi Ba şkanlı ğı, yukarıda belirtilen yetkilere
+istinaden ba şlangıç a şamasında bir “Elektronik Fatura Kayıt Sistemi” olu şturulması için
+gerekli olan adımları tamamlamı ş bulunmaktadır.
+Genel hatları ile Elektronik Fatura Kayıt Sistemi; mükellefler tarafından bilgi i şlem
+sistemi aracılı ğıyla elektronik belge olarak düzenlenen faturalarda bulunan bilgilerin
+belirlenen standartlarda ve elektronik ortamda Gelir İdaresi Ba şkanlı ğına aktarılması suretiyle
+faturalara ait ikinci nüshaların ka ğıt ortamında saklanması zorunlulu ğunu ortadan kaldıran;
+belli şartlar dahilinde faturalara ait birinci nüshaların elektronik ortamda olu şturulması ve
+alıcılara iletilmesine imkan sa ğlayan bir sistemdir.
+Elektronik Fatura Kayıt Sistemi ile ilgili açıklamalar ve sistemden yararlanabilmeye
+ili şkin usul ve esaslar bu Tebli ğin konusunu olu şturmaktadır.
+2- KULLANILAN TER İMLER
+Ba şkanlık : Gelir İdaresi Ba şkanlı ğını ifade eder.
+Fatura : Vergi Usul Kanununun 229 uncu maddesinde tanımlanan faturayı
+ifade eder.
+Sistem : Elektronik Fatura Kayıt Sistemini ifade eder.
+Elektronik Kayıt : Elektronik ortamda tutulan ve elektronik belgeyi olu şturan,
+elektronik yöntemlerle eri şimi ve i şlenmesi mümkün olan en küçük
+bilgi ögesidir.
+Elektronik Belge : Şekil hükümlerinden ba ğımsız olarak Vergi Usul Kanununa göre
+düzenlenmesi zorunlu olan belgelerde yer alması gereken bilgileri
+içeren elektronik kayıtlar bütünüdür.
+Elektronik İmza : 5070 sayılı Elektronik İmza Kanunu
+2
+uyarınca, ba şka bir elektronik
+veriye eklenen veya elektronik veri ile mantıksal ba ğlantısı
+bulunan ve kimlik do ğrulama amacıyla kullanılan elektronik
+veridir.
+Güvenli Elektronik
+İmza
+: 5070 sayılı Elektronik İmza Kanunu uyarınca, münhasıran imza
+sahibine ba ğlı olan, sadece imza sahibinin tasarrufunda bulunan
+güvenli elektronik imza olu şturma aracı ile olu şturulan, nitelikli
+elektronik sertifikaya dayanarak imza sahibinin kimli ğinin tespitini
+sa ğlayan ve imzalanmı ş elektronik veride sonradan herhangi bir
+de ğişiklik yapılıp yapılmadı ğının tespitini sa ğlayan elektronik
+imzadır.
+
+2
+23 Ocak 2004 tarih ve 25355 sayılı Resmi Gazete’de yayımlanmı ştır.
+
+3
+Veri Standardı : Elektronik belge olarak düzenlenen faturaların Ba şkanlı ğa
+elektronik ortamda aktarılmasında uyulması gereken veri
+tanımlarını ve veri yapısına ili şkin kuralları ifade eder.
+Veri Formatı : Elektronik belge olarak düzenlenen faturaların alıcılara elektronik
+ortamda iletilmesinde veya Ba şkanlı ğa aktarılmasında kullanılması
+gereken format veya formatlardır.
+Veri Dönemi : Sistemden yararlanan mükelleflerin düzenlemi ş oldukları fatura
+bilgilerinin Ba şkanlı ğa aktarılması gereken dönem veya tarihi ifade
+eder.
+3- SİSTEMDEN YARARLANAB İLMEYE İLİŞ KİN USUL VE ESASLAR
+3.1. Ba şvuru A şaması
+Sistemden yararlanmak üzere ba şvuruda bulunmak isteyen mükelleflerin aşağıda yer
+alan ko şulları sa ğlamaları gerekmektedir.
+•••• Bilanço esasına göre defter tutulmalıdır.
+•••• Tüm faturaların elektronik ortamda düzenlenebildi ği, ar şivlenebildi ği ve
+aktarılabildi ği yazılım ve donanımı içeren bir bilgi i şlem sistemine sahip
+olunmalıdır.
+•••• Sahip olunan bilgi i şlem sisteminin etkin bir şekilde yönetilebilmesi ve
+işletilebilmesi için gerekli sayı ve nitelikte personel bulundurulmalıdır.
+•••• Sahip olunan bilgi i şlem sistemine ait süreçlere ili şkin gerekli iç denetim
+mekanizmaları olu şturulmu ş, teknik ve fiziki güvenlik sa ğlanmı ş olmalıdır.
+•••• Bilgi i şlem sistemi dahilinde kullanılan tüm yazılım ve donanım unsurları ile
+fatura düzenleme süreçlerine, iç denetim mekanizmalarına ve güvenlik
+önlemlerine ili şkin açıklamalar ve detaylar ayrıntılı bir şekilde dokümanlara
+ba ğlanmı ş olmalıdır.
+•••• Bilgi i şlem sistemini olu şturan her türlü donanım Türkiye Cumhuriyeti sınırları
+içerisinde ve Türkiye Cumhuriyeti Kanunlarının geçerli oldu ğu alanlarda
+bulundurulmalıdır.
+Yukarıda yer alan ko şulları sa ğlayan mükelleflerden sistemden yararlanmak
+isteyenler, sahip oldukları bilgi i şlem sistemi ile fatura düzenleme süreçlerine ili şkin ayrıntılı
+açıklamaları içeren bir raporu ekledikleri ba şvuru dilekçesini Gelir İdaresi Ba şkanlı ğı Ek
+Hizmet Binası Yeni Ziraat Mahallesi Etlik Caddesi No:16 06110 Dı şkapı/ANKARA adresine
+göndermek suretiyle ba şvuruda bulunacaktır.
+Yapılan ba şvurular, donanım, yazılım, güvenlik ve fatura düzenleme süreçleri
+bakımından de ğerlendirilecek, söz konusu de ğerlendirme sürecinde gerekli görüldü ğü
+takdirde mükellefe ait bilgi i şlem sistemi ile ilgili olarak yerinde tetkikler yapılabilecektir.
+Yapılan inceleme ve de ğerlendirmeler sonucunda başvurusu uygun bulunan
+mükelleflere ba şvurularının kabul edildi ği ve test çalı şmalarına ili şkin takvim bir yazı ile
+bildirilecektir.
+
+4
+3.2. Test A şaması
+Ba şvurusu uygun bulunan mükellefler ile ba şlanacak olan test a şamasındaki
+çalı şmalar;
+• Mükellefler tarafından düzenlenen faturalara ili şkin bilgilerin Ba şkanlı ğa
+aktarılması için belirlenen yazılım altyapısına uygun bir aktarım
+mekanizmasının mükellef bünyesinde olu şturulması,
+• Ba şkanlık ile mükellefler arasında gerçekle şecek veri aktarımı sırasında
+kullanılacak olan şablon ve standartlara tam anlamı ile uyumun sa ğlanması,
+• Güvenli elektronik imza kullanımının öngörüldü ğü durumlarda, imza
+olu şturma ve imza do ğrulama süreçlerinin eksiksiz bir şekilde olu şturulması,
+• Faturalara ait birinci nüshaların da elektronik ortamda olu şturulması ve
+iletilmesinin öngörüldü ğü durumlarda, fatura olu şturma ve iletme süreçlerinin,
+Ba şkanlık tarafından belirlenen standartlara ve gereksinimlere uygun bir
+şekilde gerçekle ştirilebilmesi,
+• Yukarıda ifade edilenler dı şında Tebli ğ ile getirilen di ğer düzenlemelere
+uygun bir yapının olu şturulabilmesi
+amaçlarına yönelik olarak yapılır.
+Bu a şamada konu ile ilgili olarak yayımlanan teknik dökümanlara ilaveten
+mükellefin talebi üzerine Ba şkanlık tarafından bilgilendirme toplantısı düzenlenebilir.
+Test a şaması, ba şlangıç tarihinden itibaren en fazla altı ay sürebilir. Bu süre
+içerisinde ba şarılı olamadı ğı kendisine bildirilen mükellefler bildirimi izleyen bir yıl
+içerisinde sisteme tekrar ba şvuru yapamazlar.
+3.3. Protokol A şaması
+Test a şamasını ba şarı ile tamamlayan mükellefler, Ba şkanlık ile imzalayacakları
+Protokol sonrasında sistemden yararlanmaya ba şlayabileceklerdir.
+Mükellefler, uygulamaya ba şlamadan önce;
+• Düzenleyecekleri faturalarda kullanacakları Birim Kodlarını belirten listeyi,
+• Faturaların olu şturulması ar şivlenmesi ve yedeklenmesi sırasında kullanılan
+her türlü donanımın bulundu ğu adres veya adresleri,
+• Ba şkanlı ğa aktarılacak fatura bilgilerini güvenli elektronik imza ile adına
+imzalama hususunda yetki verilen ki şi veya ki şileri ve buna ili şkin
+yetkilendirme yazısını,
+• Bilgi i şlem sistem raporunun güncellenmi ş versiyonunu,
+• EFKS kapsamında düzenleyece ği faturanın örne ğini,
+• Faturaların elektronik veya manyetik ortamda iletilmesinin öngörüldü ğü
+durumlarda; iletime ili şkin geli ştirilen uygulamaların açıklandı ğı dokümanlar
+ile iletimde kullanılacak güvenli elektronik imzanın, Tebli ğin “4.4.2.1.3.
+Güvenli Elektronik İmzanın Olu şturulması ve Do ğrulanması” ba şlıklı
+kısmında belirtilen standartlara uygun oldu ğuna dair taahhütnameleri,
+• Ba şkanlık tarafından talep edilecek di ğer bilgi ve belgeleri
+
+5
+imzalanacak protokole eklemek zorundadır.
+4- SİSTEM İN UYGULAMA ESASLARI
+Test a şamasında ba şarılı olup Ba şkanlık ile protokol imzalayan mükellefler, bu
+Tebli ğde belirlenen esaslar dahilinde sistemden yararlanmaya ba şlayabilirler.
+Uygulamaya geçilmesi ile birlikte, bilgi i şlem sistemi aracılı ğıyla elektronik belge
+olarak düzenlenen faturalara ait bilgilerin belirlenen format ve standartlarda internet
+üzerinden Ba şkanlı ğa aktarılması ko şulu ile söz konusu faturalara ait ikinci nüshaların ka ğıda
+aktarılarak saklanması zorunlulu ğu ortadan kalkmaktadır. Ayrıca, düzenlenen faturalara ait
+birinci nüshaların alıcılara iletilmesinde ka ğıt nüsha kullanılmasının yanısıra elektronik ve
+manyetik ortamlardan yararlanma imkanı bulunmaktadır. Uygulama kapsamındaki
+mükellefler, düzenlemi ş oldukları faturaları alıcılara teslim ederken bu iki yöntemden en az
+birisini tercih edebilir.
+Konu ile ilgili ayrıntılı açıklamalar Tebli ğin ilerleyen bölümlerinde yer almaktadır.
+4.1. Faturaların Elektronik Ortamda Olu şturulması
+Sistemden yararlanacak olan mükelleflerin düzenleyecekleri tüm faturaları
+Ba şkanlı ğa bildirdikleri bilgi i şlem sistemi veya sistemlerini kullanarak olu şturmaları
+zorunludur. Bu çerçevede bildirilen sistemler dı şında veya el ile herhangi bir şekilde fatura
+düzenlenmesi mümkün bulunmamaktadır.
+Düzenlenen faturalar, a şağıda sayılan hususlar dı şında ba şta Vergi Usul Kanunu
+olmak üzere, di ğer vergi kanunları ve ilgili düzenlemelerde yer alan şekil şartlarına ve
+hükümlere uygun olmak zorundadır.
+4.1.1 Seri-Sıra Numarası Yerine Fatura ID Numarası Kullanımı
+Sistemden yararlanan mükellefler, uygulamaya ba şladıkları andan itibaren
+düzenleyecekleri faturalarda, Seri-Sıra numarası yerine Fatura ID numarasını kullanacaklardır.
+Fatura ID numarası 3 haneli birim kod ve 15 haneli sıra numarasından olu şan bir yapıya
+sahiptir.
+Fatura ID numarası içerisinde yer alan birim kodu, faturayı düzenleyen birim için
+belirlenecek alfa nümerik bir koddur. Birim kodu sayesinde mükellefler, organizasyon yapısı
+içerisinde fatura düzenlenen her bir birim için bir kod belirleyebilecek ve bu birimlerde
+üretilen faturalarda belirledikleri kodu kullanabilecektir. Birimlere kod atanırken, fonksiyonel
+ayrım yapılabilece ği gibi farklı mekanlar için ya da fatura düzenleyen makineler bakımından
+da ayrım yapılabilir. İfade edilen bu ayrımın nasıl yapılaca ğı ve nasıl koda dönü ştürülece ği,
+sistemden yararlanan mükellefin tercihine bırakılmıştır. Ancak Ba şkanlık gerek görmesi
+halinde mükellefin faturalama süreçlerine ili şkin olarak bazı birim kodlarının belirlenmesini
+isteyebilir.
+Fatura ID numarası içerisinde yer alan sıra numarası ise 4 karakter yıl, 2 karakter ay
+ve 9 karakter müteselsil numaradan olu şmaktadır.
+Her bir birim koduna ait sıra numarası kendi içinde olu şturulacak ve takip edilecektir.
+Müteselsil numara birim kodu itibari ile olu şturulacaktır. Sıra numarası içerisinde yer alan 9
+karakterlik müteselsil numara, her ayba şı itibariyle “1” rakamından ba şlatılarak
+kullanılacaktır.
+Örne ğin, 01 Ocak 2008 tarihinden itibaren Elektronik Fatura Kayıt Sisteminden
+yararlanmaya ba şlayan X A. Ş. organizasyon yapısı gere ği Ankara ve İstanbul bürolarında
+fatura düzenlemektedir. X A. Ş. Ankara Bürosuna A01 birim kodunu, İstanbul Bürosunun
+
+6
+ihracat i şlemleri ile ilgili birimine I01, toptan satı ş yapan di ğer birimine ise I02 birim
+kodlarını vermi ş ve bu kodları uygulamaya ba şlamadan önce Ba şkanlı ğa bildirmi ştir. Fatura
+ID numaralarının i şleyi şi a şağıdaki gibidir.
+
+Açıklama Tarih Ankara Bürosu
+İstanbul Bürosu
+(İhracat)
+İstanbul Bürosu
+(Toptan Satı ş)
+Ocak Ayının 1
+inci Faturası
+01.01.2008 A01200801000000001 I01200801000000001 I02200801000000001
+Ocak Ayının 2
+nci Faturası
+08.01.2008 A01200801000000002 I01200801000000002 I02200801000000002
+Şubat Ayının 1
+inci Faturası
+01.02.2008 A01200802000000001 I01200802000000001 I02200802000000001
+Şubat Ayının
+18 inci Faturası
+20.02.2008 A01200802000000018 I01200802000000018 I02200802000000018
+4.1.2 Sistem Amblemi
+Sistemden yararlanan mükellefler uygulamaya ba şladıkları andan itibaren, faturaların
+önyüzünün üst orta kısmına gelecek şekilde basılması zorunlu olan ‘Belgelere Konulacak
+Özel İş aret(Amblem)’ ile ‘İl Kod Numarası’ yerine aynı konumda bulunmak üzere, Tebli ğ
+ekinde şekli ve ölçüleri belirlenen Elektronik Fatura Kayıt Sistemi Amblemini koyacaklardır.
+Renkli olu şturulacak faturalarda kullanılacak amblem örne ği
+http://www.efatura.gov.tr / adresinden temin edilebilecektir.
+4.1.3 Sistem Şerhi
+Sistemden yararlanan mükellefler, uygulamaya ba şladıkları andan itibaren
+düzenlemi ş oldukları faturaların alt kısmında açık ve okunaklı bir şekilde yer almak ve en az
+8 punto büyüklü ğünde ve kalın harflerle yazılmı ş olmak ko şulu ile “Bu fatura Elektronik
+Fatura Kayıt Sisteminde kayıtlıdır. Faturanın kayıtlı oldu ğuna ili şkin sorgulama
+http://www.efatura.gov.tr / internet adresinden yapılabilir.” şerhine yer vereceklerdir. Söz
+konusu ifade çerçeve içerisine alınarak faturanın en alt kısmına yerle ştirilecektir.
+4.2. Fatura Bilgilerinin Ba şkanlı ğa Aktarılması
+4.2.1. Genel Esaslar
+Sistemden yararlanan mükelleflerin uygulamaya ba şladıkları andan itibaren
+düzenlemi ş oldukları faturalara ait bilgilerin belirlenen standart ve formata uygun olarak
+Ba şkanlı ğa aktarılması esastır. İfade edilen aktarım i şlemi, Ba şkanlık tarafından belirlenen
+Veri Aktarım Protokolünü belirleyen teknik kılavuzlarda belirtildi ği şekilde gerçekle şecek,
+aktarılan fatura bilgileri ise belirlenen veri standartları ve formatlarına uygun olacaktır.
+Sisteme dahil olan mükelleflerin düzenlemi ş oldukları faturalara ait bilgilerin
+Ba şkanlı ğa aktarımının, faturanın düzenlendi ği günün sonuna kadar yapılması temel kuraldır.
+Aktarılacak verinin boyutu gibi teknik bazı zorunlulukların olu şması halinde duruma veya
+mükellefe özel bir aktarım zamanı belirlenebilir.
+Fatura bilgilerinin Ba şkanlı ğa aktarılması sırasında, mükellef adına söz konusu
+bilgileri güvenli elektronik imza ile imzalamaya yetkili kılınan ve Protokol ekinde Ba şkanlı ğa
+bildirilen personele ait güvenli elektronik imzanın kullanılması zorunludur.
+
+7
+Söz konusu personele ait sertifikanın “Elektronik İmza Kanununun Uygulanmasına
+İli şkin Usul ve Esaslar Hakkında Yönetmelik”
+3
+nin 9 uncu maddesinde düzenlenen kurumsal
+ba şvuru ile edinilmesi gerekmektedir.
+4.2.2. Bilgilerin Aktarılamaması
+Veri Aktarım Protokolünden kaynaklanan nedenlerle fatura bilgilerinin
+aktarılamaması halinde fatura dosyaları, zaman damgasını da içeren güvenli elektronik imza
+ile imzalanarak saklanacak ve söz konusu bilgiler aktarıma ili şkin kesintinin bir günden fazla
+sürede giderilemeyece ğinin öngörüldü ğü durumlarda DVD-R ortamında Ba şkanlı ğa derhal
+ula ştırılacaktır.
+Mükellefler, bu yönteme ba şvurmadan önce Ba şkanlıkla irtibata geçerek onay
+alacaklardır.
+4.3. Faturaların Manyetik Ortamda Muhafaza ve İbrazı
+Sistemden yararlanan mükelleflerin, düzenlemi ş oldukları faturalara ait her türlü
+elektronik kayıt, veri, veritabanı dosyası, saklama ortamı ve elektronik belge olarak
+olu şturulan faturaların vergi kanunları ve di ğer kanuni düzenlemelerin ka ğıt nüshalar için
+öngörmü ş oldu ğu süreler dahilinde muhafaza ve ibraz yükümlülü ğü bulunmaktadır.
+Gerek fatura bilgilerinin muhafaza edildi ği, gerekse fatura olu şturulması sırasında
+kullanılan her türlü donanımın Türkiye Cumhuriyeti sınırları içerisinde ve Türkiye
+Cumhuriyeti Kanunlarının geçerli oldu ğu alanlarda bulundurulması zorunludur. Bahsi geçen
+donanımların bulundu ğu adres veya adresler, sistemden yararlanmaya ba şlamadan önce
+Ba şkanlı ğa bildirilmek zorundadır. İfade edilen zorunluluk, sonradan yapılacak her türlü
+ta şınma i şlemi için de geçerlidir.
+Elektronik belge olarak olu şturulan faturalar, alıcılara iletilen (gerek ka ğıt gerekse
+manyetik ortamda) nüsha ile birebir aynı veya istendi ğinde bu biçimde görüntülenecek
+biçimde muhafaza edilmelidir.
+Mükellefler, manyetik ortamda muhafaza ettikleri faturaların Fatura ID numarası
+kullanılmak sureti ile sorgulanabilmesi, görüntülenmesi ve ka ğıt çıktılarının alınabilmesine
+ili şkin her türlü imkanı sa ğlamak zorundadır.
+4.4. Faturaların Alıcılara İletilmesi
+Sistemden yararlanan mükellefler, elektronik ortamda olu şturdukları ve manyetik
+ortamda muhafaza ve ibraz yükümlülü ğü altında bulundukları faturaları alıcılara ula ştırmak
+için aşağıda belirtilen yöntemlerden en az birini kullanacaktır.
+4.4.1 Birinci Nüsha Faturaların Alıcılarına Ka ğıt Ortamında İletilmesi
+Sistemden yararlanan mükellefler, elektronik ortamda olu şturdukları faturaların
+birinci nüshalarını alıcılarına ka ğıda basılı olarak teslim edebilirler.
+Ka ğıt ortamında iletilecek faturalarda kullanılacak Fatura ID, sistem amblemi ve
+sistem şerhi protokol ekinde bildirilen fatura örne ğine uygun olmak zorundadır.
+Mükellefler, ka ğıt olarak alıcılara iletece ği faturaların basımını anla şmalı matbaalara
+yaptırabilece ği gibi bünyelerinde olu şturaca ğı basım mekanizmaları aracılı ğıyla da
+yapabileceklerdir.
+
+3
+06.01.2005 tarih ve 25692 sayılı Resmi Gazete’de yayımlanmı ştır.
+
+8
+Bünyesinde olu şturdu ğu basım mekanizmaları aracılı ğı ile faturalarını basan
+mükelleflerin ba ğlı bulundukları Ba şkanlık veya Defterdarlıklarla ‘anla şmalı matbaa
+sözle şmesi’ yapmalarına gerek bulunmamaktadır.
+Yukarıda belirtilen hususlar dı şında faturaların ka ğıda basılması ve teslim edilmesi
+genel hükümlere ba ğlı olarak yerine getirilecektir.
+4.4.2 Birinci Nüsha Faturaların Alıcılarına Elektronik veya Manyetik Ortamda
+İletilmesi
+Sistemden yararlanan mükellefler, elektronik ortamda olu şturdukları faturalara ait
+birinci nüshaları alıcılarına a şağıda belirtilen hususlara ba ğlı kalmak ko şulu ile ka ğıda
+basmaksızın elektronik veya manyetik ortamda da iletebilirler.
+Faturaların alıcılarına elektronik veya manyetik ortamda iletilmesi için alıcının bu
+konuda açık rızası aranmalıdır. Di ğer bir ifade ile alıcının talebi durumunda faturanın ka ğıt
+olarak iletilmesi zorunludur.
+Faturalar elektronik veya manyetik ortamda alıcılara iletilmeden önce mutlaka
+Ba şkanlı ğa aktarılmak suretiyle sisteme kaydettirilmi ş olmak zorundadır.
+Elektronik veya manyetik ortamda iletilen fatura, mükellefi temsile yetkili ki şiye ait
+güvenli elektronik imza ile imzalanacak olup ka ğıt olarak basılan faturanın görünüm
+özellikleriyle tamamen aynı olacaktır.
+Faturaların elektronik veya manyetik ortamda iletimi protokol safhasında Ba şkanlı ğa
+sunularak onay alınmı ş uygulamalar ile yapılmalıdır. Ba şkanlı ğa protokol a şamasında veya
+daha sonradan bildirilip onay alınmayan uygulamalar aracılı ğı ile elektronik veya manyetik
+ortamda fatura iletilmesi mümkün de ğildir.
+Alıcısına elektronik veya manyetik ortamda iletilecek faturaların aşağıda yer alan
+özellikleri ta şıması gerekmektedir:
+4.4.2.1 Elektronik veya Manyetik Ortamda İletilecek Faturanın Özellikleri
+4.4.2.1.1 Genel Özellikler
+• Belge formatı, tüm dünyada kabul gören ve yaygın olarak kullanılan evrensel
+bir format olmalıdır.
+• Belge formatı, i şletim sistemi ve platformdan ba ğımsız olmalıdır. Yaygın
+olarak kullanılan i şletim sistemleri ve platformlarda ücretsiz bir okuyucu ile
+izlenebilmelidir.
+• Belge formatının tüm teknik özellikleri açık ve yayınlanmı ş olmalıdır. Belge
+üretme, okuma, düzenleme, çıktı alma gibi i şlevler için özel uygulamalar
+yazabilmeyi sa ğlayan bir yazılım geli ştirme kütüphanesi mevcut olmalıdır.
+• Belge formatı, metin, resim ve vektörel grafikleri desteklemelidir.
+• Belge, ka ğıt faturaların yazı tipi, renk, resim, logo, sayfa düzeni gibi tüm
+görünüm özelliklerini elektronik ortamda yansıtabilmelidir.
+• Belge, aynı dosya içindeki farklı sayfalarda farklı ka ğıt boyutlarını
+desteklemelidir.
+• Belge içine her türden ek dosyalar eklemek mümkün olmalıdır.
+
+9
+• Belgenin içeri ği, hem belgeyi açan uygulamadan, hem de i şletim sisteminden
+ara ştırılabilir olmalıdır.
+4.4.2.1.2 Veri Özellikleri
+• Belge formatı, elektronik fatura formları hazırlamaya uygun olmalıdır.
+• Fatura formları XML deste ğine sahip olmalıdır. XML verisi ile bo ş fatura
+formunu doldurarak fatura belgeleri üretmek mümkün olmalıdır.
+• Fatura form alanları, bir XML şemasındaki nesnelerle e şlenebilmelidir. XML
+şeması belgenin içine gömülebilmelidir.
+• Fatura formunun veri ile doldurulması, hem otomatik süreçler ile hem de
+masaüstü uygulaması kullanarak elle yapılabilmelidir.
+• Fatura formu, fatura adedini verinin boyutuna göre dinamik olarak
+ayarlayabilmelidir.
+• Fatura form alanları veri do ğrulama (validation) ve biçimlendirme özelli ğine
+sahip olmalıdır.
+• Fatura formları, tek boyutlu ve iki boyutlu barkod standartlarını desteklemelidir.
+Kullanıcı tarafından doldurulan bilgiler, istendi ğinde form üzerine
+yerle ştirilecek iki boyutlu barkod alanına XML olarak kaydedilmelidir.
+4.4.2.1.3 Güvenli Elektronik İmza Olu şturma ve Do ğrulama Özellikleri
+Alıcılara elektronik ortamda iletilecek olan faturalarda bulunması gereken güvenli
+elektronik imzanın olu şturulması ve do ğrulanmasında aşağıda yer alan hususlar göz önünde
+bulundurulmalıdır.
+01.06.2006 tarihli ve 2006/DK-77/353 sayılı Telekomünikasyon Kurulu Kararı ile
+Elektronik Sertifika Hizmet Sa ğlayıcılarına (ESHS), güvenli elektronik imza ile imzalanacak
+dokümanların görüntülenmesi için sa ğlamı ş oldukları imza olu şturma uygulamaları ve
+imzalanacak verilerin içerikleri ile ilgili olarak CWA 14170 Elektronik İmza Olu şturma
+Uygulamaları için Güvenlik İhtiyaçları (“Security Requirements for Signature Creation
+Applications”) standardına uyum sa ğlama ve bunu yazılı olarak taahhüt etme yükümlülü ğü
+getirilmi ştir.
+Bunun yanında ‘Elektronik İmza ile İlgili Süreçlere ve Teknik Kriterlere İli şkin
+Tebli ğ’in
+4
+8 inci maddesi ile ESHS’ler, sa ğlamı ş oldukları ‘güvenli elektronik imza
+do ğrulama araçları’ için CWA 14171 standardına uyma ve bunu yazılı olarak taahhüt etmekle
+yükümlü kılınmı ştır.
+Ayrıca, 01.06.2006 tarihli ve 2006/DK-77/353 sayılı Telekomünikasyon Kurulu
+Kararı ile güvenli elektronik imzaların ETSI TS 101 733 veya ETSI TS 101 903 standardına
+uygun olarak olu şturulması tavsiye edilmi ştir.
+Bu çerçevede, elektronik ortamda iletilecek faturalarda kullanılacak olan;
+• ‘Elektronik İmza Olu şturma Uygulamaları’nın CWA 14170 standardına
+
+4
+06.01.2005 tarih ve 25692 sayılı Resmi Gazete’de yayımlanmı ştır.
+
+10
+• ‘Elektronik İmza Do ğrulama Araçları’nın CWA 14171 standardına
+• ‘Güvenli Elektronik İmza’ların ETSI TS 101 733 veya ETSI TS 101 903
+standardına
+uygun olarak hazırlanması gerekmektedir.
+Bunların dı şında güvenli elektronik imzanın olu şturulması ve do ğrulanması ile ilgili
+hususlarda 5070 sayılı Elektronik İmza Kanunu ve ilgili düzenlemeler geçerli olacaktır.
+4.4.2.1.4 Güvenli Elektronik İmzanın Kullanım Özellikleri
+• Belge üzerinde bir veya daha fazla e-imza alanı tanımlanabilmelidir. E-imza
+alanları görünür veya gizli olabilmelidir.
+• Birden fazla e-imza alanı olması durumunda, her e-imzanın atıldı ğı andaki
+belge versiyonu, aynı dosya içinde güvenli bir şekilde kaydedilmeli ve daha
+sonra eri şilebilmelidir.
+• Belge üzerindeki e-imza alanları, güvenli elektronik imza sertifikaları
+kullanarak imzalanabilmelidir.
+• Belge üzerindeki e-imzalar uygulama ile do ğrulanabilmelidir. İmzada
+kullanılan sertifikanın geçerlili ği, belgenin imzadan sonra de ğişip de ğişmedi ği,
+imzanın atıldı ğı tarih ve zaman damgası, okuyucu uygulama tarafından
+otomatik olarak kontrol edilmeli ve kullanıcı görsel simgeler yoluyla
+bilgilendirilmelidir.
+• Kullanıcı belge üzerindeki bir e-imzayı tıklayarak, imzaya ili şkin sertifika,
+imzalanan doküman ve imza tarihi hakkında detaylı bilgiler alabilmelidir.
+• Belge üzerindeki e-imzalar, istendi ği takdirde imza sahibinin elyazısı veya
+amblem olarak görüntülenebilmelidir.
+4.4.2.2 Faturaların Elektronik veya Manyetik Ortamda İletim Biçimi
+Yukarıda belirlenen belge formatına uygun olarak hazırlanmı ş olan faturaların
+elektronik veya manyetik ortamda alıcılara iletilmesi ile ilgili getirilmi ş herhangi bir belirleme
+bulunmamaktadır. Bu nedenle faturalar ba şta elektronik posta yoluyla olmak üzere, muhtelif
+elektronik ve manyetik ortamlar aracılı ğı ile iletilebilir. Faturaların iletim biçimi ile ilgili
+olarak alıcı ile mutabakata varılmı ş olması gerekmektedir.
+4.4.2.3 Elektronik veya Manyetik Ortamda İletilen Faturaların Alıcılar Tarafından
+Saklanması
+Alıcılara elektronik veya manyetik ortamda iletilen faturalar Vergi Usul Kanununun
+229’ncu maddesinde hükme ba ğlanan fatura hükmündedir.
+Alıcıların, manyetik ortamda kendilerine iletilen faturaları vergi kanunları ve di ğer
+kanuni düzenlemelerin ka ğıt nüshalar için öngörmü ş oldu ğu süreler dahilinde muhafaza ve
+ibraz yükümlülü ğü bulunmaktadır.
+Bu ba ğlamda, elektronik veya manyetik ortamda güvenli elektronik imza ile
+imzalanmı ş fatura alan gerçek ve tüzel ki şiler aldıkları faturaları sadece elektronik veya
+manyetik ortamda muhafaza edeceklerdir. Güvenli elektronik imzanın görüntülenmesi,
+
+11
+do ğrulanması ka ğıt fatura üzerinde sa ğlanamayaca ğından bu faturaların muhafaza ve ibraz
+ödevleri kapsamında sadece elektronik ve manyetik ortamda saklanması gerekmektedir.
+5- SİSTEME KADEMEL İ GEÇ İŞ
+Mükelleflerin faturalama süreçlerinin tamamının Sisteme adapte edilmesi esas olup,
+bunun için gereken tüm i şlemlerin protokol safhasında tamamlanmı ş olması gerekmektedir.
+Ancak Ba şkanlık mükellefin durumunu göz önünde bulundurarak faturaların
+tamamının Sistem dahilinde düzenlenmesi ve/veya alıcılara elektronik veya manyetik ortamda
+iletilmesi bakımından sisteme kademeli geçi ş için izin verebilir.
+Verilecek izne ili şkin detaylar mükellefle imzalanacak protokolde belirlenir.
+6- UYGULAMAYA İLİŞ KİN D İĞ ER HUSUSLAR
+6.1. Başkanlı ğa Bilgi Verilmesi Gereken Durumlar
+Sistem kapsamında fatura düzenlemesine izin verilen mükellefler, uygulamanın
+devamında a şağıda belirtilen durumlarda Ba şkanlı ğa bilgi vermek zorundadırlar.
+• Mükellef bilgi i şlem sistemi/sistemleri dahilinde kullanılan tüm yazılım ve
+donanım unsurları ile fatura düzenleme süreçlerine, iç denetim
+mekanizmalarına ve güvenlik önlemlerine ili şkin açıklama ve detayları
+ayrıntılı bir şekilde dokümanlara ba ğlamak ve bunları güncel tutmakla
+yükümlüdür. Söz konusu dokümanların güncel versiyonları, her yılın Ocak
+ayının son günü mesai saati bitimine kadar fatura bilgileri aktarımına yetkili
+kılınmı ş personelin zaman damgasını da içeren güvenli elektronik imzası ile
+imzalanmak suretiyle elektronik ortamda Ba şkanlı ğa gönderilecektir.
+Ba şkanlık gerekli görmesi halinde, söz konusu dokümanları yıl içerisinde de
+talep edebilir.
+• Mükellef bilgi i şlem sistemini olu şturan donanımlar ile ilgili adres
+de ğişikliklerini, de ğişikli ğin gerçekle şti ği 15 gün içerisinde bir yazı ile
+Ba şkanlı ğa bildirmelidir.
+• Mükellef, faturalara ait elektronik kayıtların zarar görmesi, i şlem görememesi
+ve de ğişiklik hallerini, Ba şkanlı ğa onbe ş gün içinde bildirerek bu kayıtları
+nasıl tamamlayaca ğına ili şkin ayrıntılı bir plan sunmak zorundadır.
+• Mükellef, protokol ekinde bildirdi ği Birim Kod listesinde yaptı ğı ilaveleri ve
+de ğişiklikleri, uygulamaya koymadan önce Ba şkanlı ğa bir yazı ile bildirir.
+• Mükellef fatura bilgilerini güvenli elektronik imza ile imzalamaya yetkili
+kıldı ğı ki şileri de ğiştirmesi halinde, ilk veri döneminden önce de ğişikli ği bir
+yazı ile Ba şkanlığa bildirir.
+• Mükellef, bilgi i şlem sistemini/sistemlerini olu şturan donanımların bir
+kısmının veya tamamının haczedilmesi halinde durumu, en geç üç i ş günü
+içerisinde Ba şkanlı ğa bildirmek zorundadır.
+• Mükellef, protokol imzalandıktan sonraki dönemlerde bilgi i şlem
+sisteminde/sistemlerinde yapmı ş oldu ğu faturalama süreçlerini etkileyen temel
+de ğişiklikleri bir yazı ile onbe ş gün içerisinde Ba şkanlı ğa bildirir. De ğişiklikler,
+saklanan faturaların Fatura ID numarası kullanılarak kolaylıkla sorgulanması,
+görüntülenmesi ve basılmasını kısıtlayıcı nitelikte olamaz.
+
+12
+• Mükellef elektronik veya manyetik ortamda fatura iletiminde kullandı ğı
+uygulamaları de ğiştirmesi veya yeni uygulamalar geli ştirmesi halinde, bunları
+uygulamaya koymadan önce Ba şkanlı ğa bildirmek ve kullanıma ili şkin onay
+almak zorundadır.
+6.2. Di ğer Sorumluluklar
+• Fatura bilgilerinin tamamen veya kısmen Ba şkanlı ğa aktarılmı ş olması,
+mükelleflerin, faturaya ili şkin muhafaza ve ibraz ödevlerini ortadan
+kaldırmamaktadır. Faturalar istendi ğinde CD/DVD ve benzeri manyetik ve
+elektronik ortamlarda veya eksiksiz ve okunabilir şekilde ka ğıda basılarak da
+ibraz edilebilmelidir.
+• Sistemden yararlanan mükellefler, bilgi i şlem sisteminde bulunan faturalara ait
+kayıtların bozulmaması, silinmemesi, okunamaz hale gelmemesi, sonradan
+de ğiştirilememesi ve bu kayıtlara yetkisiz eri şimin engellenmesi hususlarında
+gerekli tüm önlemleri almakla yükümlüdür.
+• Sistemden yararlanan mükellefler, bilgi i şlem sistemini olu şturan yazılım,
+donanım, dosya, dokümantasyon ve benzeri unsurları, hiçbir şekilde kısmen
+veya tamamen vergi inceleme elemanlarının veya Ba şkanlıkça
+görevlendirilecek personelin eri şimini ve denetlemesini engelleyecek bir
+sözle şme veya lisansa konu edemez.
+• Uygulamadan yararlanan mükellefler, Ba şkanlı ğın talebi üzerine fatura
+bilgilerinin olu şturulması veya muhafazası sırasında kullanılan donanımın
+bulundu ğu adres veya adreslerde inceleme ve tespit yapılabilmesi için gerekli
+olacak her türlü teknik ve fiziksel imkanı (uygun donanım ve yazılımlar,
+terminallere ula şım izinleri ve uzman personel gibi) sunmak zorundadır.
+• Mükellefler, bilgi i şlem sisteminde fatura düzenlenmesini engelleyici nitelikte
+meydana gelebilecek arıza ve sorunlara kar şı gerekli önlemleri almak ve
+alternatif yöntemler geli ştirmekle yükümlüdür. Alternatif yöntem olarak,
+önceden Fatura ID belirleyerek ka ğıda basılı bo ş fatura formu olu şturma
+yoluna gidilemez.
+• Mükellefler, bilgi i şlem sistemine/sistemlerine ait süreçlere ili şkin gerekli iç
+denetim mekanizmalarını olu şturmaktan, bilgi i şlem sisteminin teknik ve fiziki
+güvenli ğini sa ğlamaktan sorumludur.
+• Mükellefler, bilgi i şlem sisteminin/sistemlerinin etkin bir şekilde
+yönetilebilmesi ve i şletilebilmesi için yeterli sayıda ve nitelikte personel
+bulundurmak zorundadır.
+• Ba şkanlık önceden haber vermek ve hazırlıklar için yeterli zaman tanımak
+kaydıyla, veri dönemlerinde, fatura standardı ve formatı ile veri aktarım
+biçiminde de ğişiklik yapabilece ği gibi fatura düzenleme süreçleri ve veri
+güvenli ğine ili şkin uluslararası standartlara uyma zorunlulu ğu da getirebilir.
+• Başkanlık, önceden haber vermek ve belli bir zaman tanımak suretiyle,
+elektronik belge olarak düzenlenen tüm faturaların güvenli elektronik imza ile
+imzalanmak suretiyle saklanması zorunlulu ğunu getirebilir. Getirilen
+zorunluluk, Elektronik Fatura Kayıt Sistemine geçilmesi ile birlikte
+düzenlenmi ş olan tüm faturaları kapsayacak şekilde geçmi şe dönük olabilir.
+
+13
+7- İZN İN İPTAL İ VE CEZA İ MÜEYY İDELER
+Mükellef tarafından haklı bir mazeret sunulmaksızın, veri dönemi geçmesine ve
+Ba şkanlıkça yedi güne kadar süre verilerek yazılı olarak istenmesine ra ğmen fatura
+bilgilerinin Ba şkanlı ğa aktarılmaması durumunda protokol söz konusu yazıda bildirilecek
+tarih itibariyle feshedilmi ş sayılacaktır.
+Mükellef tarafından fatura bilgilerinin gönderilememesi hususunda öne sürülen
+mazeretin haklı bulunması halinde Ba şkanlık tarafından yazı ile uygun bir süre verilecektir.
+Verilen süre içerisinde de bilgilerin gönderilmemesi halinde protokol söz konusu yazıda
+bildirilecek tarih itibariyle feshedilmi ş sayılacaktır.
+Mazeretin haklı bulunmaması halinde, bu husus protokolün hangi tarihten itibaren
+feshedilmi ş oldu ğunu da içeren bir yazı ile mükellefe bildirilecektir.
+Tebli ğin “4.2.2. Bilgilerin Aktarılamaması” ba şlıklı maddesinde öngörülen
+düzenleme kapsamında fatura bilgilerinin DVD-R ortamında aktarımının yazılı olarak yapılan
+uyarıya ra ğmen süreklilik göstermesi halinde protokol söz konusu yazıda bildirilecek tarih
+itibariyle feshedilmi ş sayılacaktır.
+Sisteme kademeli geçi ş için öngörülen tarihin geçmesine kar şın tüm faturalama
+süreçlerinin Elektronik Fatura Kayıt Sistemine dahil edilmemesi durumunda protokol söz
+konusu tarih itibariyle ayrıca bir bildirimde bulunulmaksızın feshedilmi ş sayılacaktır.
+Faturaların düzenlenmesi ve elektronik ortamda iletilmesine ili şkin olarak bu
+Tebli ğde belirlenen usul ve esaslara uyulmadı ğının tespit edilmesi halinde i şlenen fiile göre
+Vergi Usul Kanununda yazılı cezalar uygulanacaktır. Yapılan ihtara ra ğmen söz konusu
+uyumsuzlukların düzeltilmemesi halinde Ba şkanlık verilen izni tümüyle veya belli hususlar
+bakımından kısmen iptal edebilecektir.
+Protokolün feshedilmesi durumunda mükellefler fesih tarihinden itibaren 10 gün
+içinde Vergi Usul Kanunu hükümlerine göre ka ğıt ortamında fatura düzenlemeye ve
+saklamaya ba şlayacaktır. Eski faturalama rejimine geçi şe kadar mükellefle imzalanan
+protokolde faturaların düzenlenmesi ve elektronik ortamda saklanmasına ili şkin usul ve
+esaslar geçerli olacaktır.
+Mükellef kurumun ba şka bir kuruma devredilmesi veya ba şka bir kurum unvanı
+altında birle şmeye gitmesi halinde, devralan veya birle şilen yeni kurum açısından verilen
+iznin devam edip etmeyece ği, yeni kurumun yapaca ğı ba şvuru üzerine Ba şkanlık tarafından
+yapılacak de ğerlendirme sonucuna göre belirlenecektir.
+8- VERG İ USUL KANUNU UYARINCA FATURA YER İNE GEÇEN VESİKALAR
+Elektronik Fatura Kayıt Sistemi, mükellefler tarafından düzenlenen faturalara
+yönelik olarak olu şturulmakla birlikte, Vergi Usul Kanununa göre fatura yerine geçen
+vesikalar açısından da kullanılabilecektir. Di ğer bir ifade ile Vergi Usul Kanununa göre fatura
+yerine geçen vesikalara ili şkin olarak yapılacak ba şvurular, belgenin kullanım alanı ve
+nitelikleri ile sisteme uygunlu ğu açısından de ğerlendirilerek kabul edilebilecektir. Konu ile
+ilgili olarak fatura dı şında uygulamaya dahil edilen belgeler ve bu belgelere ait veri
+standartları, veri formatları ve uygulama kılavuzları http://www.efatura.gov.tr adresinde
+duyurulacaktır.
+9- VERG İ USUL KANUNU KAPSAMINDAK İ D İĞ ER BELGELER
+Fatura ve fatura yerine geçen vesikalar dı şında, Vergi Usul Kanunu kapsamındaki
+di ğer belgelerin de manyetik ortamda olu şturulabilmesi, muhafaza edilebilmesi ve gerekli
+
+14
+durumlarda iletilebilmesi konularında çalı şmalarına devam eden Ba şkanlık, çalı şmaların
+tamamlanmasını takiben kamuoyunu bilgilendirecektir.
+10- YÜRÜRLÜKTEN KALDIRILAN DÜZENLEMELER
+Bu Tebli ğin yayımlanması ile birlikte 361 Sıra No.lu Vergi Usul Kanunu Genel
+Tebli ği
+5
+yürürlükten kaldırılmı ştır.
+Daha önce 361 Sıra No.lu Vergi Usul Kanunu Genel Tebli ği kapsamında yapılmı ş
+olan ba şvurular, bu Tebli ğ kapsamında yapılmı ş olarak kabul edilecek ve de ğerlendirilecektir.
+Tebli ğ olunur.
+
+Her türlü görü ş ve önerileriniz için : efatura@gelirler.gov.tr
+
+5
+11.07.2006 tarih ve 26225 sayılı Resmi Gazete’de yayımlanmı ştır.

@@ -1,0 +1,854 @@
+KAYNAK: https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/9.5.8658-Ek-2.xls
+ADI: 2005 MALİ YILI BÜTÇE UYGULAMA TALİMATI (Sıra No: 11) — EK: GELİR KODLARI
+ANA BELGE: tebligler/tum/2005/8658-2005-mali-yili-butce-uygulama-talimati-sira-no-11.txt
+TÜR: Tebliğ (diğer) eki
+RESMÎ GAZETE: 30.05.2005 / 25830
+ALINMA: 22.12.2026
+DÖNÜŞTÜRME: openpyxl/xlrd (hücre biçimine göre); şekil ve biçim için kaynak dosyaya bakınız
+DOSYA SHA-256: 4d6f28979044e347690fab79ba002c1e6a844599de573af9acfe1001f88ff65d
+
+## Sayfa: EKOGEL1
+
+| S1 | S2 |
+|---|---|
+| EK : 2 / a |  |
+| ANALİTİK BÜTÇE SINIFLANDIRMASI                                                                                             BİRİNCİ DÜZEY GELİR KODLARI |  |
+| I | GELİRİN EKONOMİK SINIFLANDIRMASI |
+| 01 | Vergi Gelirleri |
+| 02 | Vergi Dışı Gelirler |
+| 03 | Sermaye Gelirleri |
+| 04 | Alınan Bağış ve Yardımlar |
+| 08 | Alacaklardan Tahsilatlar |
+| 09 | Red ve İadeler (-) |
+
+## Sayfa: EKOGEL2
+
+| S1 | S2 | S3 |
+|---|---|---|
+| EK : 2 / b |  |  |
+| ANALİTİK BÜTÇE SINIFLANDIRMASI                                                                                             İKİNCİ DÜZEY GELİR KODLARI |  |  |
+| I | II | GELİRİN EKONOMİK SINIFLANDIRMASI |
+| 01 |  | Vergi Gelirleri |
+|  | 1 | Gelir, kar ve sermaye kazançları üzerinden alınan vergiler |
+|  | 2 | Sosyal Güvenlik Katkı Payları |
+|  | 3 | Mülkiyet üzerinden alınan vergiler |
+|  | 4 | Dahilde Alınan Mal ve Hizmet Vergileri |
+|  | 5 | Uluslararası Ticaret ve Muamelelerden Alınan Vergiler |
+|  | 6 | Diğer Vergiler |
+|  | 7 | Vergi Gelirlerinden Alınan Paylar |
+|  | 8 | İdari Harçlar ve Ücretler, Sanayi Dışı Arızi Satışlar |
+| 02 |  | Vergi Dışı Gelirler |
+|  | 1 | Teşebbüs ve Mülkiyet Gelirleri |
+|  | 2 | Mali Olmayan Teşekkül ve Kamu Mali Kuruluşlarından Gelirler |
+|  | 3 | Diğer Mülkiyet Gelirleri |
+|  | 5 | Para Cezaları ve Cezalar |
+|  | 6 | Çeşitli Vergi Dışı Gelirler |
+|  | 7 | Kişi ve Kurumlardan Alınan Paylar |
+|  | 9 | Diğer Vergi Dışı Gelirler |
+| 03 |  | Sermaye Gelirleri |
+|  | 1 | Sabit Sermaye Varlıklarının Satışı |
+|  | 2 | Stokların Satışı |
+|  | 3 | Arazi ve Maddi olmayan Varlıkların Satışı |
+| 04 |  | Alınan Bağış ve Yardımlar |
+|  | 1 | Yurt Dışından |
+|  | 2 | Milli İdarelerin Diğer Düzeylerinden |
+|  | 3 | Diğer Bütçelerden |
+|  | 4 | Kurumlardan ve Kişilerden Alınan Yardım ve Bağışlar |
+|  | 5 | Proje Yardımları |
+|  | 6 | Özel Gelirler |
+| 08 |  | Alacaklardan Tahsilatlar |
+|  | 1 | Yurtiçi Alacaklardan Tahsilat |
+|  | 2 | Yurtdışı Alacaklardan Tahsilat |
+| 09 |  | Red ve İadeler (-) |
+|  | 1 | Vergi Gelirleri |
+|  | 2 | Vergi Dışı Gelirler |
+|  | 3 | Diğer Red ve İadeler |
+
+## Sayfa: EKOGEL3
+
+| S1 | S2 | S3 | S4 |
+|---|---|---|---|
+| EK : 2 / c |  |  |  |
+| ANALİTİK BÜTÇE SINIFLANDIRMASI                                                                                             ÜÇÜNCÜ DÜZEY GELİR KODLARI |  |  |  |
+| I | II | III | GELİRİN EKONOMİK SINIFLANDIRMASI |
+| 01 |  |  | Vergi Gelirleri |
+|  | 1 |  | Gelir, Kar ve Sermaye Kazançları Üzerinden Alınan Vergiler |
+|  |  | 1 | Gelir Vergisi |
+|  |  | 2 | Kurumlar Vergisi |
+|  |  | 3 | Gelir, kar ve sermaye kazançlarından alınıp ayırımı yapılamayan diğer vergiler |
+|  | 2 |  | Sosyal Güvenlik Katkı Payları |
+|  |  | 1 | Merkezi İdareden |
+|  |  | 2 | Yerel İdarelerden |
+|  |  | 3 | Katma Bütçelerden |
+|  |  | 4 | Diğer devlet fonlarından |
+|  |  | 5 | Diğer işverenlerden |
+|  |  | 6 | Çalışanlardan |
+|  |  | 7 | Kendi işine sahip olanlardan veya çalışmayanlardan |
+|  |  | 8 | Ayırımı yapılamayan diğer sosyal güvenlik payları |
+|  | 3 |  | Mülkiyet Üzerinden Alınan Vergiler |
+|  |  | 1 | Gayrimenkulden düzenli olarak alınan vergiler |
+|  |  | 3 | Veraset ve intikal vergisi |
+|  |  | 4 | Mali, sermaye muameleleri üzerinden alınan vergiler |
+|  |  | 5 | Mülkiyet üzerinden bir defalık alınan vergiler |
+|  |  | 6 | Diğer düzenli olarak mülkiyet üzerinden alınan vergiler |
+|  | 4 |  | Dahilde Alınan Mal ve Hizmet Vergileri |
+|  |  | 1 | Dahilde Alınan Katma Değer Vergisi |
+|  |  | 4 | Özel Tüketim Vergisi |
+|  |  | 5 | Mali Tekellerin Karları |
+|  |  | 6 | Belirli Hizmetlerden Alınan Vergiler |
+|  |  | 7 | Mal Kullanımı ya da kullanım izni veya faaliyette bulunma izninden alınan vergiler |
+|  |  | 8 | Mal ve Hizmetlerden Alınan Diğer Vergiler |
+|  | 5 |  | Uluslararası Ticaret ve Muamelelerden Alınan Vergiler |
+|  |  | 1 | Gümrük Vergileri |
+|  |  | 2 | İthalat Vergileri |
+|  |  | 3 | İhracat Vergisi |
+|  |  | 5 | Kambiyo Gelirleri |
+|  |  | 6 | Kambiyo Vergileri |
+|  |  | 7 | Uluslararası Ticaret ve Muamelelerden Alınan Diğer Vergiler |
+|  | 6 |  | Diğer Vergiler |
+|  |  | 2 | Damga vergisi |
+|  |  | 9 | Başka yerde sınıflandırılmayan diğer vergiler |
+|  | 7 |  | Vergi Gelirlerinden Alınan Paylar |
+|  |  | 1 | Merkezi İdareden |
+|  |  | 2 | Mahalli İdarelerden |
+|  |  | 9 | Diğer İdarelerden |
+|  | 8 |  | İdari Harçlar ve Ücretler, Sanayi Dışı Arızi Satışlar |
+|  |  | 1 | Harçlar |
+| 02 |  |  | Vergi Dışı Gelirler |
+|  | 1 |  | Teşebbüs ve Mülkiyet Gelirleri |
+|  |  | 1 | Döner Sermaye ve Benzeri Kurumlar Hasılatı |
+|  |  | 2 | Döner sermaye ve benzeri kurumlar karları |
+|  |  | 3 | Katma bütçeli idarelerin gelir fazlaları |
+|  |  | 4 | Kurumlar Hasılatı |
+|  |  | 5 | Hizmet Gelirleri |
+|  |  | 6 | Diğer Hizmet Gelirleri |
+|  | 2 |  | Mali Olmayan Teşekkül ve Kamu Mali Kuruluşlarından Gelirler |
+|  |  | 1 | Devlet Payları |
+|  |  | 2 | Hazine Portföyü ve İştirak  Gelirleri |
+|  |  | 3 | KİT ve İDT'nden Sağlanacak Gelirler |
+|  |  | 4 | Merkez Bankası  Safi Hasılatı |
+|  |  | 5 | Katma Bütçeli İdare Payları |
+|  |  | 6 | Katma Bütçeli İdareler İştirak Gelirleri |
+|  | 3 |  | Diğer Mülkiyet Gelirleri |
+|  |  | 1 | Gayrimenkul Kiraları |
+|  |  | 2 | Faizler |
+|  |  | 3 | Menkul Kiraları |
+|  | 5 |  | Para Cezaları ve Cezalar |
+|  |  | 1 | Para Cezaları |
+|  | 6 |  | Çeşitli Vergi Dışı Gelirler |
+|  |  | 1 | Çeşitli Vergi Dışı Gelirler |
+|  |  | 2 | Fon Payları |
+|  |  | 6 | Kişilerden Alacaklar |
+|  |  | 7 | Menkul Kıymetler ve Varlıklar |
+|  | 7 |  | Kişi ve Kurumlardan Alınan Paylar |
+|  |  | 1 | Kamu Harcamalarına Katılma Payları |
+|  |  | 9 | Diğer Paylar |
+|  | 8 |  | İdari Harçlar ve Ücretler, Sanayi Dışı Arızi Satışlar |
+|  |  | 1 | Harçlar |
+|  | 9 |  | Diğer Vergi Dışı Gelirler |
+| 03 |  |  | Sermaye Gelirleri |
+|  | 1 |  | Sabit Sermaye Varlıklarının Satışı |
+|  |  | 1 | Bina Satışları |
+|  |  | 2 | Diğer Sabit Sermaye Satışları |
+|  | 2 |  | Stokların Satışı |
+|  |  | 1 | Stokların Satışı |
+|  | 3 |  | Arazi ve Maddi olmayan Varlıkların Satışı |
+|  |  | 1 | Arazi ve Arsa Satışı |
+|  |  | 2 | Maddi olmayan Varlıklar |
+| 04 |  |  | Alınan Bağış ve Yardımlar |
+|  | 1 |  | Yurt Dışından |
+|  |  | 1 | Cari |
+|  |  | 2 | Sermaye |
+|  | 2 |  | Milli İdarelerin Diğer Düzeylerinden |
+|  |  | 1 | Cari |
+|  |  | 2 | Sermaye |
+|  | 3 |  | Diğer Bütçelerden |
+|  |  | 1 | Cari |
+|  |  | 2 | Sermaye |
+|  | 4 |  | Kurumlardan ve Kişilerden Alınan Yardım ve Bağışlar |
+|  |  | 1 | Cari |
+|  |  | 2 | Sermaye |
+|  | 5 |  | Proje Yardımları |
+|  |  | 1 | Cari |
+|  |  | 2 | Sermaye |
+|  | 6 |  | Özel Gelirler |
+|  |  | 1 | Genel Bütçeli Dairelere Ait Özel Gelirler |
+|  |  | 2 | Katma Bütçeli İdarelere Ait Özel Gelirler |
+|  |  | 3 | Genel Bütçeli Dairelerle Katma Bütçeli İdarelere Ait Diğer Özel Gelirler |
+| 08 |  |  | Alacaklardan Tahsilatlar |
+|  | 1 |  | Yurtiçi Alacaklardan Tahsilat |
+|  |  | 1 | Mahalli İdarelerden |
+|  |  | 2 | Özerk Kurumlardan |
+|  |  | 3 | Katma Bütçeli İdarelerden |
+|  |  | 4 | Kamu Teşebbüslerinden |
+|  |  | 5 | Fonlardan |
+|  |  | 6 | Sosyal Güvenlik Kurumlarından |
+|  |  | 7 | Mali Kurumlardan |
+|  |  | 8 | Döner Sermaye İşletmelerinden |
+|  |  | 9 | Diğer Yurtiçi Alacaklardan Tahsilat |
+|  | 2 |  | Yurtdışı Alacaklardan Tahsilat |
+|  |  | 1 | Dış Ülkelere Yapılan Yardımlardan Tahsilat |
+|  |  | 2 | Uluslararası Kuruluşlara Yapılacak Ödemelerden Tahsilat |
+|  |  | 3 | Uluslarüstü Kuruluşlardan Tahsilat |
+|  |  | 4 | Dışarıya Verilen Diğer Borçlardan Tahsilat |
+| 09 |  |  | Red ve İadeler (-) |
+|  | 1 |  | Vergi Gelirleri |
+|  |  | 1 | Gelir, Kar ve Sermaye Kazançları Üzerinden Alınan Vergiler |
+|  |  | 2 | Sosyal Güvenlik Katkı Payları |
+|  |  | 3 | Mülkiyet Üzerinden Alınan Vergiler |
+|  |  | 4 | Dahilde Alınan Mal ve Hizmet Vergisi |
+|  |  | 5 | Uluslararası Ticaret ve Muamelelerden Alınan Vergiler |
+|  |  | 6 | Diğer Vergiler |
+|  |  | 8 | İdari Harçlar ve Ücretler, Sanayi Dışı ve Arızi Satışlar |
+|  | 2 |  | Vergi Dışı Gelirler |
+|  |  | 1 | Teşebbüs ve mülkiyet gelirleri |
+|  |  | 2 | Mali olmayan teşekkül ve kamu mali kuruluşlarından gelirler |
+|  |  | 3 | Diğer mülkiyet gelirleri |
+|  |  | 4 | Harçlar ve ücretler |
+|  |  | 5 | Para cezaları ve cezalar |
+|  |  | 6 | Çeşitli vergi dışı gelirler |
+|  |  | 7 | Kişi ve kurumlardan alınan paylar |
+|  | 3 |  | Diğer Red ve İadeler |
+|  |  | 1 | Sabit sermaye varlıklarının satışı |
+|  |  | 2 | Stokların satışı |
+|  |  | 4 | Değerli kağıtların satışı |
+|  |  | 5 | Diğer red ve iadeler |
+
+## Sayfa: EKOGEL4 (BYES)
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 |
+|---|---|---|---|---|---|---|
+| EK : 2 / d |  |  |  |  |  |  |
+| ANALİTİK BÜTÇE SINIFLANDIRMASI                                                                                             DÖRDÜNCÜ DÜZEY GELİR KODLARI |  |  |  |  |  | B Y E S |
+| I | II | III | IV | GELİRİN EKONOMİK SINIFLANDIRMASI |  |  |
+| 01 |  |  |  | Vergi Gelirleri | 01 | Vergi Gelirleri |
+|  | 1 |  |  | Gelir, Kar ve Sermaye Kazançları Üzerinden Alınan Vergiler | 011 | Gelir, kar ve sermaye kazançları üzerinden alınan vergiler |
+|  |  | 1 |  | Gelir Vergisi | 0111 | Gelir Vergisi |
+|  |  |  | 01 | Beyana dayanan gelir vergisi | 011101 | Beyana dayanan gelir vergisi |
+|  |  |  | 02 | Basit usulde gelir vergisi | 011102 | Basit usulde gelir vergisi |
+|  |  |  | 03 | Gelir vergisi tevkifatı | 011103 | Gelir vergisi tevkifatı |
+|  |  |  | 04 | Geçici gelir vergisi | 011104 | Geçici gelir vergisi |
+|  |  | 2 |  | Kurumlar Vergisi | 0112 | Kurumlar Vergisi |
+|  |  |  | 01 | Beyana dayanan kurumlar vergisi | 011201 | Beyana dayanan kurumlar vergisi |
+|  |  |  | 02 | Kurumlar vergisi tevkifatı | 011202 | Kurumlar vergisi tevkifatı |
+|  |  |  | 03 | Geçici kurumlar vergisi | 011203 | Geçici kurumlar vergisi |
+|  |  | 3 |  | Gelir, kar ve sermaye kazançlarından alınıp ayırımı yapılamayan diğer vergiler | 0113 | Gelir, kar ve sermaye kazançlarından alınıp ayırımı yapılamayan diğer vergiler |
+|  |  |  | 01 | Gelir, kar ve sermaye kazançlarından alınıp ayırımı yapılamayan diğer vergiler | 011301 | Gelir, kar ve sermaye kazançlarından alınıp ayırımı yapılamayan diğer vergiler |
+|  | 2 |  |  | Sosyal Güvenlik Katkı Payları | 012 | Sosyal Güvenlik Katkı Payları |
+|  |  | 1 |  | Merkezi İdareden | 0121 | Merkezi İdareden |
+|  |  |  | 01 | Emekli Keseneği Karşılığı | 012101 | Emekli Keseneği Karşılığı |
+|  |  |  | 04 | Fiili ve İtibari Hizmet Zammı | 012104 | Fiili ve İtibari Hizmet Zammı |
+|  |  |  | 06 | Ek Karşılık | 012106 | Ek Karşılık |
+|  |  | 2 |  | Yerel İdarelerden | 0122 | Yerel İdarelerden |
+|  |  |  | 01 | Emekli Keseneği Karşılığı | 012201 | Emekli Keseneği Karşılığı |
+|  |  |  | 04 | Fiili ve İtibari Hizmet Zammı | 012204 | Fiili ve İtibari Hizmet Zammı |
+|  |  |  | 06 | Ek Karşılık | 012206 | Ek Karşılık |
+|  |  | 3 |  | Katma Bütçelerden | 0123 | Katma Bütçelerden |
+|  |  |  | 01 | Emekli Keseneği Karşılığı | 012301 | Emekli Keseneği Karşılığı |
+|  |  |  | 04 | Fiili ve İtibari Hizmet Zammı | 012304 | Fiili ve İtibari Hizmet Zammı |
+|  |  |  | 06 | Ek Karşılık | 012306 | Ek Karşılık |
+|  |  | 4 |  | Diğer Devlet birimlerinden | 0124 | Diğer Devlet Birimlerinden |
+|  |  |  | 01 | Emekli Keseneği Karşılığı | 012401 | Emekli Keseneği Karşılığı |
+|  |  |  | 04 | Fiili ve İtibari Hizmet Zammı | 012404 | Fiili ve İtibari Hizmet Zammı |
+|  |  |  | 06 | Ek Karşılık | 012406 | Ek Karşılık |
+|  |  | 5 |  | Diğer işverenlerden | 0125 | Diğer işverenlerden |
+|  |  |  | 01 | Diğer işverenlerden | 012501 | Emekli Keseneği Karşılığı |
+|  |  | 6 |  | Çalışanlardan | 0126 | Çalışanlardan |
+|  |  |  | 01 | Emekli Kesenekleri | 012601 | Emekli Kesenekleri |
+|  |  |  | 02 | Hizmet Borçlanması Gelirleri | 012602 | Hizmet Borçlanması Gelirleri |
+|  |  | 7 |  | Kendi işine sahip olanlardan veya çalışmayanlardan | 0127 | Kendi işine sahip olanlardan veya çalışmayanlardan |
+|  |  |  | 01 | Kendi işine sahip olanlardan veya çalışmayanlardan | 012701 | Kendi işine sahip olanlardan veya çalışmayanlardan |
+|  |  | 8 |  | Ayırımı yapılamayan diğer sosyal güvenlik payları | 0128 | Ayırımı yapılamayan diğer sosyal güvenlik payları |
+|  |  |  | 01 | Ayırımı yapılamayan diğer sosyal güvenlik payları | 012801 | Ayırımı yapılamayan diğer sosyal güvenlik payları |
+|  |  |  | 26 | İş Kazası ve Meslek Hastalıkları Prim Gelirleri | 012826 | İş Kazası ve Meslek Hastalıkları Prim Gelirleri |
+|  |  |  | 27 | Hastalık Prim Gelirleri | 012827 | Hastalık Prim Gelirleri |
+|  |  |  | 28 | Analık Prim Gelirleri | 012828 | Analık Prim Gelirleri |
+|  |  |  | 29 | Malüllük, Yaşlılık ve Emeklilik Prim Gelirleri | 012829 | Malüllük, Yaşlılık ve Emeklilik Prim Gelirleri |
+|  |  |  | 30 | Sosyal Güvenlik Destek Prim Geliri | 012830 | Sosyal Güvenlik Destek Prim Geliri |
+|  |  |  | 31 | Topluluk Sigortası | 012831 | Topluluk Sigortası |
+|  |  |  | 32 | İsteğe Bağlı Sigorta | 012832 | İsteğe Bağlı Sigorta |
+|  |  |  | 33 | Tarım Sigortası | 012833 | Tarım Sigortası |
+|  |  |  | 34 | Gelir ve Aylık Alanların Hastalık Sigortası Primleri | 012834 | Gelir ve Aylık Alanların Hastalık Sigortası Primleri |
+|  |  |  | 35 | İsviçre Prim Gelirleri | 012835 | İsviçre Prim Gelirleri |
+|  |  |  | 36 | Borçlanma Karşılığı Prim gelirleri | 012836 | Borçlanma Karşılığı Prim gelirleri |
+|  |  |  | 37 | Toptan Alınan Prim Tahsilatı | 012837 | Toptan Alınan Prim Tahsilatı |
+|  |  |  | 38 | Döviz Karşılığı Prim Gelirleri | 012838 | Döviz Karşılığı Prim Gelirleri |
+|  |  |  | 39 | Hazinece Tamamlanan Prim Tahsilatı | 012839 | Hazinece Tamamlanan Prim Tahsilatı |
+|  | 3 |  |  | Mülkiyet Üzerinden Alınan Vergiler | 013 | Mülkiyet üzerinden alınan vergiler |
+|  |  | 1 |  | Gayrimenkulden düzenli olarak alınan vergiler | 0131 | Gayrimenkulden düzenli olarak alınan vergiler |
+|  |  |  | 01 | Gayrimenkulden düzenli olarak alınan vergiler | 013101 | Gayrimenkulden düzenli olarak alınan vergiler |
+|  |  |  | 51 | (51-90 aralığı) Mahalli İdarelere özel gelirler | 013151 | (51-90 aralığı) Mahalli İdarelere özel gelirler |
+|  |  | 3 |  | Veraset ve intikal vergisi | 0133 | Veraset ve intikal vergisi |
+|  |  |  | 01 | Veraset ve intikal vergisi | 013301 | Veraset ve intikal vergisi |
+|  |  | 4 |  | Mali, sermaye muameleleri üzerinden alınan vergiler | 0134 | Mali, sermaye muameleleri üzerinden alınan vergiler |
+|  |  |  | 01 | Banka ve sigorta muameleleri vergisi | 013401 | Banka ve sigorta muameleleri vergisi |
+|  |  | 5 |  | Mülkiyet üzerinden bir defalık alınan vergiler | 0135 | Mülkiyet üzerinden bir defalık alınan vergiler |
+|  |  |  | 01 | Mülkiyet üzerinden bir defalık alınan vergiler | 013501 | Mülkiyet üzerinden bir defalık alınan vergiler |
+|  |  | 6 |  | Mülkiyet üzerinden düzenli olarak alınan diğer vergiler | 0136 | Mülkiyet üzerinden düzenli olarak alınan diğer vergiler |
+|  |  |  | 01 | Motorlu taşıtlar vergisi | 013601 | Motorlu taşıtlar Vergisi |
+|  |  |  | 90 | Mülkiyet üzerinden düzenli olarak alınan diğer vergiler | 013690 | Mülkiyet üzerinden düzenli olarak alınan diğer vergiler |
+|  | 4 |  |  | Dahilde Alınan Mal ve Hizmet Vergileri | 014 | Dahilde Alınan Mal ve Hizmet Vergileri |
+|  |  | 1 |  | Dahilde Alınan Katma Değer Vergisi | 0141 | Dahilde Alınan Katma Değer Vergisi |
+|  |  |  | 01 | Beyana dayanan katma değer vergisi | 014101 | Beyana dayanan katma değer vergisi |
+|  |  |  | 02 | Basit usulde katma değer vergisi | 014102 | Basit usulde katma değer vergisi |
+|  |  |  | 03 | Ödemelerden tevkifat suretiyle kesilen katma değer vergisi | 014103 | Ödemelerden tevkifat suretiyle kesilen katma değer vergisi |
+|  |  | 4 |  | Özel Tüketim Vergisi | 0144 | Özel Tüketim Vergisi |
+|  |  |  | 01 | Petrol ve doğalgaz ürünlerine ilişkin özel tüketim vergisi | 014401 | Petrol ve doğalgaz ürünlerine ilişkin özel tüketim vergisi |
+|  |  |  | 02 | Motorlu taşıt araçlarına ilişkin özel tüketim vergisi | 014402 | Motorlu taşıt araçlarına ilişkin özel tüketim vergisi |
+|  |  |  | 03 | Kolalı gazozlara ilişkin özel tüketim vergisi | 014403 | Kolalı gazozlara ilişkin özel tüketim vergisi |
+|  |  |  | 04 | Dayanıklı tüketim ve diğer mallara ilişkin özel tüketim vergisi | 014404 | Dayanıklı tüketim ve diğer mallara ilişkin özel tüketim vergisi |
+|  |  |  | 05 | Alkollü içkilere ilişkin özel tüketim vergisi | 014405 | Alkollü içkilere ilişkin özel tüketim vergisi |
+|  |  |  | 06 | Tütün mamüllerine ilişkin özel tüketim vergisi | 014406 | Tütün mamüllerine ilişkin özel tüketim vergisi |
+|  |  |  | 51 | (51-90 aralığı) Mahalli İdarelere özel gelirler | 014451 | (51-90 aralığı) Mahalli İdarelere özel gelirler |
+|  |  | 5 |  | Mali Tekellerin Karları | 0145 | Mali Tekellerin Karları |
+|  |  |  | 01 | Mali tekellerin karları | 014501 | Mali tekellerin karları |
+|  |  | 6 |  | Belirli Hizmetlerden Alınan Vergiler | 0146 | Belirli Hizmetlerden Alınan Vergiler |
+|  |  |  | 51 | (51-90 aralığı) Mahalli İdarelere özel gelirler | 014651 | (51-90 aralığı) Mahalli İdarelere özel gelirler |
+|  |  | 7 |  | Mal Kullanımı ya da kullanım izni veya faaliyette bulunma izninden alınan vergiler | 0147 | Mal Kullanımı ya da kullanım izni veya faaliyette bulunma izninden alınan vergiler |
+|  |  |  | 01 | Ticaret izni ve meslek lisansları (ruhsat) | 014701 | Ticaret izni ve meslek lisansları (ruhsat) |
+|  |  |  | 90 | Malların kullanımı, kullanım izni veya faaliyette bulunma izninden alınan diğer vergiler | 014790 | Malların kullanımı, kullanım izni veya faaliyette bulunma izninden alınan diğer vergiler |
+|  |  | 8 |  | Mal ve Hizmetlerden Alınan Diğer Vergiler | 0148 | Mal ve Hizmetlerden Alınan Diğer Vergiler |
+|  |  |  | 01 | Özel iletişim vergisi | 014801 | Özel iletişim vergisi |
+|  |  |  | 02 | Özel işlem vergisi | 014802 | Özel işlem vergisi |
+|  |  |  | 03 | Şans Oyunları Vergisi | 014803 | Şans oyunları vergisi |
+|  |  |  | 04 | 5035 sayılı Kanunun 45 inci Maddesi Uyarınca Alınan Özel İletişim Vergisi | 014804 | 5035 sayılı Kanunun 45 inci maddesi uyarınca alınan özel iletişim vergisi |
+|  |  |  | 51 | İlan ve reklam vergisi | 014851 | İlan ve reklam vergisi |
+|  |  |  | 90 | Mal ve hizmetlerden alınan diğer vergiler | 014890 | Mal ve hizmetlerden alınan diğer vergiler |
+|  | 5 |  |  | Uluslararası Ticaret ve Muamelelerden Alınan Vergiler | 015 | Uluslararası Ticaret ve Muamelelerden Alınan Vergiler |
+|  |  | 1 |  | Gümrük Vergileri | 0151 | Gümrük Vergileri |
+|  |  |  | 01 | Akaryakıttan alınan gümrük vergisi | 015101 | Akaryakıttan alınan gümrük vergisi |
+|  |  |  | 02 | Akaryakıt dışındaki maddelerden alınan gümrük vergisi | 015102 | Akaryakıt dışındaki maddelerden alınan gümrük vergisi |
+|  |  |  | 10 | Tek ve maktu vergi | 015110 | Tek ve maktu vergi |
+|  |  |  | 90 | Diğer mal ve hizmetlerden alınan gümrük vergisi | 015190 | Diğer mal ve hizmetlerden alınan gümrük vergisi |
+|  |  | 2 |  | İthalat Vergileri | 0152 | İthalat Vergileri |
+|  |  |  | 01 | İthalde alınan katma değer vergisi | 015201 | İthalde alınan katma değer vergisi |
+|  |  | 3 |  | İhracat Vergileri | 0153 | İhracat Vergileri |
+|  |  |  | 01 | İhracat Vergileri | 015301 | İhracat Vergileri |
+|  |  | 5 |  | Kambiyo Gelirleri | 0155 | Kambiyo Gelirleri |
+|  |  |  | 01 | Döviz kontrolünden sonra Merkez Bankasından | 015501 | Döviz kontrolünden sonra Merkez Bankasından |
+|  |  | 6 |  | Kambiyo Vergileri | 0156 | Kambiyo Vergileri |
+|  |  |  | 01 | Kambiyo Vergileri | 015601 | Kambiyo Vergileri |
+|  |  | 7 |  | Uluslararası Ticaret ve Muamelelerden Alınan Diğer Vergiler | 0157 | Uluslararası Ticaret ve Muamelelerden Alınan Diğer Vergiler |
+|  |  |  | 01 | Diğer dış ticaret gelirleri | 015701 | Diğer dış ticaret gelirleri |
+|  |  |  | 90 | Uluslararası ticaret ve muamelelerden alınan diğer vergiler | 015790 | Uluslararası ticaret ve muamelelerden alınan diğer vergiler |
+|  | 6 |  |  | Diğer Vergiler | 016 | Diğer Vergiler |
+|  |  | 2 |  | Damga vergisi | 0162 | Damga vergisi |
+|  |  |  | 01 | Damga vergisi | 016201 | Damga vergisi |
+|  |  |  | 03 | 5035 sayılı Kanun uyarınca pay ayrılması gereken damga vergisi | 016203 | 5035 sayılı Kanun uyarınca pay ayrılması gereken damga vergisi |
+|  |  | 9 |  | Başka yerde sınıflandırılmayan diğer vergiler | 0169 | Başka yerde sınıflandırılmayan diğer vergiler |
+|  |  |  | 01 | Pay Ayrılan Kaldırılan vergiler artıkları | 016901 | Pay Ayrılan Kaldırılan vergiler artıkları |
+|  |  |  | 02 | Pay Ayrılmayan Kaldırılan vergiler artıkları | 016902 | Pay Ayrılmayan Kaldırılan vergiler artıkları |
+|  |  |  | 90 | Başka yerde sınıflandırılmayan diğer vergiler | 016990 | Başka yerde sınıflandırılmayan diğer vergiler |
+|  | 7 |  |  | Vergi Gelirlerinden Alınan Paylar | 017 | Vergi Gelirlerinden Alınan Paylar |
+|  |  | 1 |  | Merkezi İdareden | 0171 | Merkezi İdareden |
+|  |  |  | 01 | Merkezi idare vergi gelirlerinden alınan paylar | 017101 | Merkezi idare vergi gelirlerinden alınan paylar |
+|  |  | 2 |  | Mahalli İdarelerden | 0172 | Mahalli İdarelerden |
+|  |  |  | 01 | Emlak vergisinden alınan pay | 017201 | Emlak vergisinden alınan pay |
+|  |  |  | 02 | Çevre temizlik vergisinden alınan pay | 017202 | Çevre temizlik vergisinden alınan pay |
+|  |  |  | 90 | Diğer | 017290 | Diğer |
+|  |  | 9 |  | Diğer İdarelerden | 0179 | Diğer İdarelerden |
+|  |  |  | 01 | Diğer idarelerden alınan paylar | 017901 | Diğer idarelerden alınan paylar |
+|  | 8 |  |  | İdari Harçlar ve Ücretler, Sanayi Dışı Arızi Satışlar | 018 | İdari Harçlar ve Ücretler, Sanayi Dışı Arızi Satışlar |
+|  |  | 1 |  | Harçlar | 0181 | Harçlar |
+|  |  |  | 01 | Tapu Harçları | 018101 | Tapu Harçları |
+|  |  |  | 02 | Yargı Harçları | 018102 | Yargı Harçları |
+|  |  |  | 03 | Noter Harçları | 018103 | Noter Harçları |
+|  |  |  | 04 | Pasaport ve Konsolosluk Harçları | 018104 | Pasaport ve Konsolosluk Harçları |
+|  |  |  | 05 | Trafik Harçları | 018105 | Trafik Harçları |
+|  |  |  | 06 | Ticaret sicil harçları | 018106 | Ticaret sicil harçları |
+|  |  |  | 07 | Esnaf sicil harçları | 018107 | Esnaf sicil harçları |
+|  |  |  | 08 | Uluslararası gemi sicili harçları | 018108 | Uluslararsı gemi sicili harçları |
+|  |  |  | 09 | Yurtdışı çıkış harcı | 018109 | Yurtdışı çıkış harcı |
+|  |  |  | 10 | Avcılık belgesi harçları | 018110 | Avcılık belgesi harçları |
+|  |  |  | 11 | 5035 sayılı Kanun uyarınca pay ayrılması gereken harçlar | 018111 | 5035 sayılı Kanun uyarınca pay ayrılması gereken harçlar |
+|  |  |  | 12 | Özel Güvenlik Ruhsat Harçları | 018112 | Özel Güvenlik Ruhsat Harçları |
+|  |  |  | 90 | Diğer Harçlar | 018190 | Diğer Harçlar |
+|  |  |  | 91 | Gemi Sağlık Resmi | 018191 | Gemi Sağlık Resmi |
+| 02 |  |  |  | Vergi Dışı Gelirler | 02 | Vergi Dışı Gelirler |
+|  | 1 |  |  | Teşebbüs ve Mülkiyet Gelirleri | 021 | Teşebbüs ve Mülkiyet Gelirleri |
+|  |  | 1 |  | Döner Sermaye ve Benzeri Kurumlar Hasılatı | 0211 | Döner Sermaye ve Benzeri Kurumlar Hasılatı |
+|  |  |  | 01 | Döner sermayelerin nakit işletme fazlaları | 021101 | Döner sermayelerin nakit işletme fazlaları |
+|  |  |  | 51 | (51-90 aralığı) Mahalli İdarelere özel gelirler | 021151 | (51-90 aralığı) Mahalli İdarelere özel gelirler |
+|  |  | 2 |  | Döner sermaye ve benzeri kurumlar karları | 0212 | Döner sermaye ve benzeri kurumlar karları |
+|  |  |  | 01 | Aylık gayri safi hasılatından aktarmalar | 021201 | Aylık gayri safi hasılatından aktarmalar |
+|  |  |  | 02 | Yıl sonu karlarından aktarmalar | 021202 | Yıl sonu karlarından aktarmalar |
+|  |  |  | 51 | (51-89 aralığı) Mahalli İdarelere özel gelirler | 021251 | (51-89 aralığı) Mahalli İdarelere özel gelirler |
+|  |  |  | 90 | Diğer kurumlar karları | 021290 | Diğer kurumlar karları |
+|  |  | 3 |  | Katma bütçeli idarelerin gelir fazlaları | 0213 | Katma bütçeli idarelerin gelir fazlaları |
+|  |  |  | 01 | Katma bütçeli idarelerin gelir fazlaları | 021301 | Katma bütçeli idarelerin gelir fazlaları |
+|  |  | 4 |  | Kurumlar Hasılatı | 0214 | Kurumlar Hasılatı |
+|  |  |  | 01 | Sportif faaliyet gelirleri | 021401 | Sportif faaliyet gelirleri |
+|  |  |  | 02 | Müşterek bahis hasılatından elde edilen gelirler | 021402 | Müşterek bahis hasılatından elde edilen gelirler |
+|  |  |  | 03 | Resmi basımevleri, okullar ve diğer kurumlar hasılatı | 021403 | Resmi basımevleri, okullar ve diğer kurumlar hasılatı |
+|  |  |  | 04 | RTÜK lisans ücreti | 021404 | RTÜK lisans ücreti |
+|  |  |  | 05 | RTÜK yayın izni ücreti | 021405 | RTÜK yayın izni ücreti |
+|  |  |  | 06 | İletişim Araçları Ruhsatname ve Sertifika Ücretleri | 021406 | İletişim Araçları Ruhsatname ve Sertifika Ücretleri |
+|  |  |  | 07 | İletişim Araçları Kullanım Ücretleri | 021407 | İletişim Araçları Kullanım Ücretleri |
+|  |  |  | 08 | Sermaye Piyasası Araçları Kayıt Ücretleri | 021408 | Sermaye Piyasası Araçları Kayıt Ücretleri |
+|  |  |  | 09 | Bağıtlanan Sözleşmelerden Alınan Kurum Payı | 021409 | Bağıtlanan Sözleşmelerden Alınan Kurum Payı |
+|  |  |  | 10 | İhaleye İlişkin Şikayetler İçin Alınan Bedeller | 021410 | İhaleye İlişkin Şikayetler İçin Alınan Bedeller |
+|  |  |  | 11 | Elektrik Piyasası Lisans Gelirleri | 021411 | Elektrik Piyasası Lisans Gelirleri |
+|  |  |  | 12 | Doğalgaz Piyasası Lisans ve Sertifika Gelirleri | 021412 | Doğalgaz Piyasası Lisans ve Sertifika Gelirleri |
+|  |  |  | 13 | Petrol Piyasası Lisans Gelirleri | 021413 | Petrol Piyasası Lisans Gelirleri |
+|  |  |  | 14 | Şans Oyunları Gelirleri | 021414 | Şans Oyunları Gelirleri |
+|  |  |  | 90 | Diğer Kurum Hasılatı | 021490 | Diğer Kurum Hasılatları |
+|  |  | 5 |  | Hizmet Gelirleri | 0215 | Hizmet Gelirleri |
+|  |  |  | 01 | Teftiş  ve denetleme ücret ve payları | 021501 | Teftiş  ve denetleme ücret ve payları |
+|  |  |  | 02 | Muayene, denetim ve kontrol ücretleri | 021502 | Muayene, denetim ve kontrol ücretleri |
+|  |  |  | 05 | Kurs, Toplantı, Seminer, Eğitim vb. Faaliyet Gelirleri | 021505 | Kurs, Toplantı, Seminer, Eğitim vb. Faaliyet Gelirleri |
+|  |  |  | 06 | İhale İlan Yayın Geliri | 021506 | İhale İlan Yayın Geliri |
+|  |  |  | 07 | İhale Bülteni Abone Geliri | 021507 | İhale Bülteni Abone Geliri |
+|  |  | 6 |  | Diğer Hizmet Gelirleri | 0216 | Diğer Hizmet Gelirleri |
+|  |  |  | 02 | İdarece tahsil olunacak gelirler | 021602 | İdarece tahsil olunacak gelirler |
+|  |  |  | 03 | İşletme Ücretleri | 021603 | İşletme Ücretleri |
+|  |  |  | 04 | Yol Köprü ve tünel Ücret Gelirleri | 021604 | Yol Köprü ve tünel Ücret Gelirleri |
+|  |  |  | 90 | Diğer hizmet gelirleri | 021690 | Diğer hizmet gelirleri |
+|  |  | 7 |  | Sosyal Güvenlik Kurumlarına Ait Teşebbüs Ve Mülkiyet Gelirleri | 0217 | Sosyal Güvenlik Kurumlarına Ait Teşebbüs Ve Mülkiyet Gelirleri |
+|  |  |  | 26 | Sigortalı Hastaların Muayene İştirak Payı | 021726 | Sigortalı Hastaların Muayene İştirak Payı |
+|  |  |  | 27 | Sigortalı Hastaların İlaç İştirak Bedeli | 021727 | Sigortalı Hastaların İlaç İştirak Bedeli |
+|  |  |  | 28 | Sigortalı Hastalardan Elde Edilen Diğer Gelirler | 021728 | Sigortalı Hastalardan Elde Edilen Diğer Gelirler |
+|  |  |  | 29 | Ücretli Hastaların Muayene Ücretleri | 021729 | Ücretli Hastaların Muayene Ücretleri |
+|  |  |  | 30 | Ücretli Hastaların Yatak Ücretleri | 021730 | Ücretli Hastaların Yatak Ücretleri |
+|  |  |  | 31 | Ücretli Hastaların Fizyoterapi Ücretleri | 021731 | Ücretli Hastaların Fizyoterapi Ücretleri |
+|  |  |  | 32 | Ücretli Hastaların Pasuman Ücretleri | 021732 | Ücretli Hastaların Pasuman Ücretleri |
+|  |  |  | 33 | Ücretli Hastaların Tahlil Ücretleri | 021733 | Ücretli Hastaların Tahlil Ücretleri |
+|  |  |  | 34 | Ücretli Hastaların Ameliyat Ücretleri | 021734 | Ücretli Hastaların Ameliyat Ücretleri |
+|  |  |  | 35 | Ücretli Hastaların Rontgen Ücretleri | 021735 | Ücretli Hastaların Rontgen Ücretleri |
+|  |  |  | 36 | Ücretli Hastaların Protez Ücretleri | 021736 | Ücretli Hastaların Protez Ücretleri |
+|  |  |  | 37 | Ücretli Hastaların İlaç Bedelleri | 021737 | Ücretli Hastaların İlaç Bedelleri |
+|  |  |  | 38 | Ücretli Hastalardan Elde Edilen Diğer Gelirler | 021738 | Ücretli Hastalardan Elde Edilen Diğer Gelirler |
+|  |  |  | 39 | Dış Ülkelerden Tedavi Karşılığı Tahsilat | 021739 | Dış Ülkelerden Tedavi Karşılığı Tahsilat |
+|  |  |  | 40 | Sağlık Tesisleri Kira Gelirleri | 021740 | Sağlık Tesisleri Kira Gelirleri |
+|  |  |  | 41 | Müşterek Kullanılan Bina Kira Gelirleri | 021741 | Müşterek Kullanılan Bina Kira Gelirleri |
+|  | 2 |  |  | Mali Olmayan Teşekkül ve Kamu Mali Kuruluşlarından Gelirler | 022 | Mali Olmayan Teşekkül ve Kamu Mali Kuruluşlarından Gelirler |
+|  |  | 1 |  | Devlet Payları | 0221 | Devlet Payları |
+|  |  |  | 01 | Mükerrer sigorta şirketlerinden alınan | 022101 | Mükerrer sigorta şirketlerden alınan |
+|  |  |  | 02 | Petrolden devlet hakkı | 022102 | Petrolden devlet hakkı |
+|  |  |  | 03 | Madenlerden devlet hakkı | 022103 | Madenlerden devlet hakkı |
+|  |  |  | 04 | Oyun kağıtları gelirleri | 022104 | Oyun kağıtları gelirleri |
+|  |  |  | 05 | Petrolden devlet hissesi | 022105 | Petrolden devlet hissesi |
+|  |  |  | 06 | Sağlık malzeme hizmetleri ruhsat bedeli | 022106 | Sağlık malzeme hizmetleri ruhsat bedeli |
+|  |  | 2 |  | Hazine Portföyü ve İştirak  Gelirleri | 0222 | Hazine Portföyü ve İştirak  Gelirleri |
+|  |  |  | 01 | Kamu İktisadi Teşebbüslerinden elde edilen gelirler | 022201 | Kamu İktisadi Teşebbüslerinden elde edilen gelirler |
+|  |  |  | 02 | Bağlı ortaklıklardan | 022202 | Bağlı kuruluşlardan |
+|  |  |  | 03 | Telekom lisans satış geliri | 022203 | Telekom lisans satış geliri |
+|  |  |  | 04 | İştirak gelirleri | 022204 | İştirak gelirleri |
+|  |  |  | 05 | Yeniden değerlendirme farkları | 022205 | Yeniden değerlendirme farkları |
+|  |  |  | 06 | 2.Tip Telekomünikasyon ruhsatı ve genel izin gelirleri | 022206 | 2.Tip Telekomünikasyon ruhsatı ve genel izin gelirleri |
+|  |  |  | 07 | Kamu bankalarından elde edilen temettü gelirleri | 022207 | Kamu bankalarından elde edilen temettü gelirleri |
+|  |  | 3 |  | KİT ve İDT'nden Sağlanacak Gelirler | 0223 | KİT ve İDT'nden Sağlanacak Gelirler |
+|  |  |  | 01 | Türk Telekom A.Ş.'nden | 022301 | Türk Telekom A.Ş.'nden |
+|  |  |  | 02 | Türkiye Elektrik Dağıtım A.Ş. | 022302 | Türkiye Elektrik Dağıtım A.Ş. |
+|  |  |  | 03 | Devlet Hava Meydanları İşletmesi Genel Müdürlüğü'nden | 022303 | Devlet Hava Meydanları İşletmesi Genel Müdürlüğü'nden |
+|  |  |  | 04 | Tütün Tekel'inden | 022304 | Tütün Tekel'inden |
+|  |  |  | 05 | Devlet Malzeme Ofisi Genel Müdürlüğü'nden | 022305 | Devlet Malzeme Ofisi Genel Müdürlüğü'nden |
+|  |  |  | 06 | Kıyı Emniyeti ve Gemi Kurtarma İşletmeleri Genel Müdürlüğü'nden | 022306 | Kıyı Emniyeti ve Gemi Kurtarma İşletmeleri Genel Müdürlüğü'nden |
+|  |  |  | 07 | Türkiye Petrolleri Anonim Ortaklığı'ndan | 022307 | Türkiye Petrolleri Anonim Ortaklığı'ndan |
+|  |  | 4 |  | Merkez Bankası  Safi Hasılatı | 0224 | Merkez Bankası  Safi Hasılatı |
+|  |  |  | 01 | Merkez Bankası  safi hasılatı | 022401 | Merkez Bankası  safi hasılatı |
+|  |  | 5 |  | Katma Bütçeli İdare Payları | 0225 | Katma Bütçeli İdare Payları |
+|  |  |  | 01 | Safi hasılat ve işletme karı gelirleri | 022501 | Safi hasılat ve işletme karı gelirleri |
+|  |  |  | 02 | Kuruluşlardan alınan paylar | 022502 | Kuruluşlardan alınan paylar |
+|  |  | 6 |  | Katma Bütçeli İdareler İştirak Gelirleri | 0226 | Katma Bütçeli İdareler İştirak Gelirleri |
+|  |  |  | 01 | Devreden tesis ve ortaklıklardan alınacak gelirler | 022601 | Devreden tesis ve ortaklıklardan alınacak gelirler |
+|  |  |  | 90 | Diğer iştirak gelirleri | 022690 | Diğer iştirak gelirleri |
+|  | 3 |  |  | Diğer Mülkiyet Gelirleri | 023 | Diğer Mülkiyet Gelirleri |
+|  |  | 1 |  | Gayrimenkul Kiraları | 0231 | Gayrimenkul Kiraları |
+|  |  |  | 01 | Lojman kira gelirleri | 023101 | Lojman kira gelirleri |
+|  |  |  | 02 | Ecrimisil gelirleri | 023102 | Ecrimisil gelirleri |
+|  |  |  | 03 | Sosyal  tesis kira gelirleri | 023103 | Sosyal  tesis kira gelirleri |
+|  |  |  | 90 | Diğer gayrimenkul kira gelirleri | 023190 | Diğer gayrimenkul kira gelirleri |
+|  |  | 2 |  | Faizler | 0232 | Faizler, İkraz ve Tavizlerden Geri Alınanlar |
+|  |  |  | 01 | Menkul kıymet ve gecikmiş ödemeler faizleri | 023201 | Menkul kıymet ve gecikmiş ödemeler faizleri |
+|  |  |  | 02 | Dış borcun ikrazından doğan alacaklar faizleri | 023202 | Tavizlerden geri alınanlar |
+|  |  |  | 03 | Para piyasası nakit işlemleri alacakları faizleri |  |  |
+|  |  |  | 04 | Kurumca verilen borçlardan alacakların faizleri | 023204 | İadeli borç faizleri |
+|  |  |  | 05 | Borçlanma senedi geçmiş gün faizleri | 023205 | Devlet tahvilleri geçmiş gün faizleri |
+|  |  |  | 06 | Borçlanma senedi primli satış geliri | 023206 | Devlet tahvili primli satış geliri |
+|  |  |  | 08 | Vergi, resim ve harç gecikme faizleri | 023208 | Vergi, resim ve harç gecikme faizleri |
+|  |  |  | 09 | Mevduat faizleri | 023209 | Mevduat Faizi |
+|  |  |  | 10 | Takipteki kurum alacakları faizleri |  |  |
+|  |  |  | 11 | Kişilerden alacaklar faizleri |  |  |
+|  |  |  | 90 | Diğer faizler | 023290 | Diğer faizler |
+|  |  | 3 |  | Menkul Kiraları | 0233 | Menkul Kiraları |
+|  |  |  | 01 | Menkul Kira Gelirleri | 023301 | Menkul Kira Gelirleri |
+|  | 5 |  |  | Para Cezaları ve Cezalar | 025 | Para Cezaları ve Cezalar |
+|  |  | 1 |  | Para Cezaları | 0251 | Para Cezaları |
+|  |  |  | 01 | Yargı para cezaları | 025101 | Yargı para cezaları |
+|  |  |  | 03 | Vergi cezaları | 025103 | Vergi cezaları |
+|  |  |  | 04 | Trafik para cezaları | 025104 | Trafik para cezaları |
+|  |  |  | 05 | Müteahhitlerden alınacak gecikme cezaları | 025105 | Müteahhitlerden alınacak gecikme cezaları |
+|  |  |  | 06 | Zamanında ödenmeyen ücret gelirlerinden alınacak gecikme cezaları | 025106 | Zamanında ödenmeyen ücret gelirlerinden alınacak gecikme cezaları |
+|  |  |  | 07 | Vergi ve sair amme alacakları gecikme zamları | 025107 | Vergi ve sair amme alacakları gecikme zamları |
+|  |  |  | 08 | Cezai faiz (Kaynak Kullanımı Destekleme Fonu kesintileri) | 025108 | Cezai faiz (Kaynak Kullanımı Destekleme Fonu kesintileri) |
+|  |  |  | 09 | Vergi barışı TEFE tutarı | 025109 | Vergi barışı TEFE tutarı |
+|  |  |  | 10 | Vergi barışı geç ödeme zammı | 025110 | Vergi barışı geç ödeme zammı |
+|  |  |  | 11 | Vergi Barışı Kıymetli Maden ve Ziynet Eşyası Beyanına uymayanlardan alınacak para cezaları | 025111 | Vergi Barışı Kıymetli Maden ve Ziynet Eşyası Beyanına uymayanlardan alınacak para cezaları |
+|  |  |  | 12 | 4703 sayılı Kanunun 12 nci maddesi uyarınca alınan para cezaları | 025112 | 4703 sayılı Kanunun 12 nci maddesi uyarınca alınan para ceza |
+|  |  |  | 13 | 4628 sayılı Kanunun 11 nci Maddesine Göre Alınan İdari Para Cezaları | 025113 | 4628 sayılı Kanunun 11 nci Maddesine Göre Alınan İdari Para Cezaları |
+|  |  |  | 14 | 4646 sayılı Kanunun 9 uncu Maddesine Göre Alınan İdari Para Cezaları | 025114 | 4646 sayılı Kanunun 9 uncu Maddesine Göre Alınan İdari Para Cezaları |
+|  |  |  | 15 | 4733 sayılı Kanuna Göre Tahsil Edilen İdari Para Cezaları | 025115 | 4733 sayılı Kanuna Göre Tahsil Edilen İdari Para Cezaları |
+|  |  |  | 16 | 4925 sayılı Kanuna Göre Tahsil Edilen İdari Para Cezaları | 025116 | 4925 sayılı Kanuna Göre Tahsil Edilen İdari Para Cezaları |
+|  |  |  | 17 | 4634 sayılı Kanunun 11 nci Maddesine Göre Alının İdari Para Cezaları | 025117 | 4634 sayılı Kanunun 11 nci Maddesine Göre Alının İdari Para Cezaları |
+|  |  |  | 18 | 5539 Sayılı Kanunun 21 inci Maddesi Gereği Geçiş Ücretlerine İlişkin İdari Para Cezaları | 025118 | 5539 Sayılı Kanunun 21 inci Maddesi Gereği Geçiş Ücretlerine İlişkin İdari Para Cezaları |
+|  |  |  | 19 | Telekomimikasyon hizmetlerine ilişkin tahsil edilecek idari para cezaları | 025119 | Telekomimikasyon hizmetlerine ilişkin tahsil edilecek idari para cezaları |
+|  |  |  | 30 | Diğer İdari Para Cezaları | 025130 | Diğer İdari Para Cezaları |
+|  |  |  | 90 | Diğer cezalar | 025190 | Diğer cezalar |
+|  | 6 |  |  | Çeşitli Vergi Dışı Gelirler | 026 | Çeşitli Vergi Dışı Gelirler |
+|  |  | 1 |  | Çeşitli Vergi Dışı Gelirler | 0261 | Çeşitli Vergi Dışı Gelirler |
+|  |  |  | 01 | İrat Kaydedilecek nakdi teminatlar | 026101 | İrat Kaydedilecek nakdi teminatlar |
+|  |  |  | 02 | İrat Kaydedilecek hisse senedi ve tahviller | 026102 | İrat Kaydedilecek hisse senedi ve tahviller |
+|  |  |  | 04 | Para basımı gelirleri | 026104 | Para basımı gelirleri |
+|  |  |  | 05 | Şartname , Basılı Evrak, Form, Kitap, Yayın vb. Satış Gelirleri | 026105 | Şartname, Basılı Evrak, Form, Kitap, Yayın vb. Satış Gelirleri |
+|  |  |  | 06 | İşletme mükelleflerinden tahsil olunan amortisman ücretleri | 026106 | İşletme mükelleflerinden tahsil olunan amortisman ücretleri |
+|  |  |  | 08 | Yurtdışı dövizli askerlik gelirleri | 026108 | Yurtdışı dövizli askerlik gelirleri |
+|  |  |  | 09 | İrat Kaydedilecek Teminat Mektupları | 026109 | İrat Kaydedilecek Teminat Mektupları |
+|  |  |  | 89 | Para farkları | 026189 | Para Farkları |
+|  |  |  | 90 | Diğerleri | 026190 | Diğer Çeşitli Vergi Dışı Gelirler |
+|  |  | 2 |  | Fon Payları | 0262 | Fon Payları |
+|  |  |  | 01 | Fon payları | 026201 | Fon payları |
+|  |  |  | 02 | İthalatta Kaynak Kullanımı Destekleme Fonu kesintisi | 026202 | İthalatta Kaynak Kullanımı Destekleme Fonu kesintisi |
+|  |  |  | 03 | Savunma Sanayii Destekleme Fonu | 026203 | Savunma Sanayii Destekleme Fonu |
+|  |  |  | 05 | Kaynak Kullanımı Destekleme Fonu kesintisi | 026205 | Kaynak Kullanımı Destekleme Fonu kesintisi |
+|  |  | 6 |  | Kişilerden Alacaklar | 0266 | Kişilerden Alacaklar |
+|  |  |  | 01 | Tahsilinde bütçeye gelir kaydedilecek olan alacaklar | 026601 | Tahsilinde Bütçeye Gelir Kaydedilecek Olan Alacaklar |
+|  |  |  | 90 | Kişilerden diğer alacaklar | 026690 | Kişilerden diğer alacaklar |
+|  |  | 7 |  | Menkul Kıymetler ve Varlıklar | 0267 | Menkul Kıymetler ve Varlıklar |
+|  |  |  | 01 | Tahvil Senet ve Bonolar | 026701 | Tahvil Senet ve Bonolar |
+|  |  |  | 02 | Altın | 026702 | Altın |
+|  |  |  | 03 | Altın Dışındaki Kıymetli Madenler | 026703 | Altın Dışındaki Kıymetli Madenler |
+|  |  |  | 04 | Konvertibl Olmayan Yabancı Paralar | 026704 | Konvertibl Olmayan Yabancı Paralar |
+|  |  |  | 90 | Diğer Çeşitli Menkul Varlıklar | 026790 | Diğer Çeşitli Menkul Varlıklar |
+|  | 7 |  |  | Kişi ve Kurumlardan Alınan Paylar | 027 | Kişi ve Kurumlardan Alınan Paylar |
+|  |  | 1 |  | Kamu Harcamalarına Katılma Payları | 0271 | Kamu Harcamalarına Katılma Payları |
+|  |  |  | 51 | (51-90 aralığı) Mahalli İdarelere özel gelirler | 027151 | (51-90 aralığı) Mahalli İdarelere özel gelirler |
+|  |  | 9 |  | Diğer Paylar | 0279 | Diğer Paylar |
+|  |  |  | 01 | Düzenleyici ve Denetleyici Kurullardan Alınan Paylar | 027901 | Düzenleyici ve Denetleyici Kurullardan Alınan Paylar |
+|  |  |  | 02 | Fonlardan aktarmalar | 027902 | Fonlardan aktarmalar |
+|  |  |  | 03 | Tasfiye edilen fon gelirleri | 027903 | Tasviye edilen fon gelirleri |
+|  |  |  | 04 | Eğitim özel gelirleri (4306 S.K.) | 027904 | Eğitim özel gelirleri (4306 S.K.) |
+|  |  |  | 05 | Eğitim özel gelirleri (4306 Sayılı Kanunun Değişik 1/A-1'e göre tahsil edilenler) | 027905 | Konsolide Bütçeden Alınan Paylar |
+|  |  |  | 06 | Konsolide Bütçeden Alınan Paylar | 027906 | Özerk Bütçelerden Alınan Paylar |
+|  |  |  | 07 | Özerk Bütçelerden Alınan Paylar | 027907 | Mahalli İdarelerden Alınan Paylar |
+|  |  |  | 08 | Mahalli İdarelerden Alınan Paylar | 027908 | GSM İşletmelerinden Alınan Hazine Payları |
+|  |  |  | 09 | Diğerlerinden Alınan Paylar | 027909 | Diğerlerinden Alınan Paylar |
+|  |  |  | 10 | GSM İşletmelerinden Alınan Hazine Payları | 027910 | GSM İşletmelerinden Alınan Hazine Payları |
+|  |  |  | 40 | Konsolide Bütçeden Alınan Yönetim Giderlerine Katılma Payları | 027940 | Konsolide Bütçeden Alınan Yönetim Giderlerine Katılma Payları |
+|  |  |  | 41 | Özerk Bütçelerden Alınan Yönetim Giderlerine Katılma Payları | 027941 | Özerk Bütçelerden Alınan Yönetim Giderlerine Katılma Payları |
+|  |  |  | 42 | Mahalli İdarelerden Alınan Yönetim Giderlerine Katılma Payları | 027942 | Mahalli İdarelerden Alınan Yönetim Giderlerine Katılma Payları |
+|  |  |  | 43 | KİT'lerden Alınan Yönetim Giderlerine Katılma Payları | 027943 | KİT'lerden  Alınan Yönetim Giderlerine Katılma Payları |
+|  |  |  | 44 | Fonlardan Alınan Yönetim Giderlerine Katılma Payları | 027944 | Fonlardan Alınan Yönetim Giderlerine Katılma Payları |
+|  |  |  | 49 | Diğerlerinden Alınan Yönetim Giderlerine Katılma Payları | 027949 | Diğerlerinden Alınan Yönetim Giderlerine Katılma Payları |
+|  |  |  | 51 | (51-90 aralığı) Mahalli İdarelere özel gelirler | 027951 | (51-90 aralığı) Mahalli İdarelere özel gelirler |
+|  | 9 |  |  | Diğer Vergi Dışı Gelirler | 029 | Diğer Vergi Dışı Gelirler |
+|  |  | 1 |  | Diğer Vergi Dışı Gelirler | 0291 | Diğer Vergi Dışı Gelirler |
+|  |  |  | 01 | Banka çekleri değerli kağıt bedelleri | 029101 | Banka çekleri değerli kağıt bedelleri |
+|  |  |  | 03 | Değerli kağıt satış gelirleri | 029103 | Değerli kağıt satış gelirleri |
+|  |  |  | 04 | Gemi sağlık cüzdanı bedelleri | 029104 | Gemi sağlık cüzdanı bedelleri |
+|  |  |  | 90 | Diğer | 029190 | Diğer |
+| 03 |  |  |  | Sermaye Gelirleri | 03 | Sermaye Gelirleri |
+|  | 1 |  |  | Sabit Sermaye Varlıklarının Satışı | 031 | Sabit Sermaye Varlıklarının Satışı |
+|  |  | 1 |  | Bina Satışları | 0311 | Bina Satışları |
+|  |  |  | 01 | Lojman satış gelirleri | 031101 | Lojman satış gelirleri |
+|  |  |  | 02 | Sosyal tesis satış gelirleri | 031102 | Sosyal tesis satış gelirleri |
+|  |  |  | 90 | Diğer bina satış gelirleri | 031190 | Diğer bina satış gelirleri |
+|  |  | 2 |  | Diğer Sabit Sermaye Satışları | 0312 | Diğer Sabit Sermaye Satışları |
+|  |  |  | 01 | Taşınır mallar satış gelirleri | 031201 | Taşınır mallar satış gelirleri |
+|  |  |  | 02 | Taşıt satış gelirleri | 031202 | Taşıt satış gelirleri |
+|  |  |  | 90 | Diğer sabit sermaye satış gelirleri | 031290 | Diğer sabit sermaye satış gelirleri |
+|  | 2 |  |  | Stokların Satışı | 032 | Stokların Satışı |
+|  |  | 1 |  | Stokların Satışı | 0321 | Stokların Satışı |
+|  |  |  | 01 | Stok satış gelirleri | 032101 | Stok satış gelirleri |
+|  | 3 |  |  | Arazi ve Maddi Olmayan Varlıkların Satışı | 033 | Arazi ve Maddi olmayan Varlıkların Satışı |
+|  |  | 1 |  | Arazi ve Arsa Satışı | 0331 | Arazi ve Arsa Satışı |
+|  |  |  | 01 | Arazi satışı | 033101 | Arazi Satışı |
+|  |  |  | 02 | Arsa satışı | 033102 | Arsa Satışı |
+|  |  | 2 |  | Maddi olmayan Varlıklar | 0332 | Maddi olmayan Varlıklar |
+|  |  |  | 01 | Enerji Dağıtım ve santralleri devri geliri | 033201 | Enerji Dağıtım ve santralleri devri geliri |
+|  |  |  | 02 | Telekom  hisse satış geliri | 033202 | Telekom  hisse satış geliri |
+|  |  |  | 90 | Diğer maddi olmayan varlıklar satış ve devir gelirleri | 033290 | Diğer maddi olmayan varlıklar satış ve devir gelirleri |
+| 04 |  |  |  | Alınan Bağış ve Yardımlar | 04 | Alınan Bağış ve Yardımlar |
+|  | 1 |  |  | Yurt Dışından | 041 | Yurt Dışından |
+|  |  | 1 |  | Cari | 0411 | Cari |
+|  |  |  | 01 | AB' den Alınan Bağış ve Yardımlar | 041101 | AB'den Alınan Bağış ve Yardımlar |
+|  |  |  | 02 | Dünya Bankasından Alınan Bağış ve Yardımlar | 041102 | Dünya Bankasından Alınan Bağış ve Yardımlar |
+|  |  |  | 03 | Merkez Bankasındaki 34 No'lu NATO hesabından Hazineye devrolunacak miktar | 041103 | Merkez Bankasındaki 34 No'lu NATO hesabından Hazineye devrolunacak miktar |
+|  |  |  | 90 | Yurtdışından Alınan Diğer Bağış ve Yardımlar | 041190 | Yurtdışından Alınan Diğer Bağış ve Yardımlar |
+|  |  | 2 |  | Sermaye | 0412 | Sermaye |
+|  |  |  | 01 | AB' den Alınan Bağış ve Yardımlar | 041201 | AB'den Alınan Bağış ve Yardımlar |
+|  |  |  | 02 | Dünya Bankasından Alınan Bağış ve Yardımlar | 041202 | Dünya Bankasından Alınan Bağış ve Yardımlar |
+|  |  |  | 03 | Merkez Bankasındaki 34 No'lu NATO hesabından Hazineye devrolunacak miktar | 041203 | Merkez Bankasındaki 34 No'lu NATO hesabından Hazineye devrolunacak miktar |
+|  |  |  | 90 | Yurtdışından Alınan Diğer Bağış ve Yardımlar | 041290 | Yurtdışından Alınan Diğer Bağış ve Yardımlar |
+|  | 2 |  |  | Milli İdarelerin Diğer Düzeylerinden | 042 | Milli İdarelerin Diğer Düzeylerinden |
+|  |  | 1 |  | Cari | 0421 | Cari |
+|  |  |  | 01 | Devlet  katkısı | 042101 | Devlet  katkısı |
+|  |  |  | 02 | Hazine yardımı | 042102 | Hazine yardımı |
+|  |  | 2 |  | Sermaye | 0422 | Sermaye |
+|  |  |  | 01 | Devlet  katkısı | 042201 | Devlet  katkısı |
+|  |  |  | 02 | Hazine yardımı | 042202 | Hazine yardımı |
+|  | 3 |  |  | Diğer Bütçelerden | 043 | Diğer Bütçelerden |
+|  |  | 1 |  | Cari | 0431 | Cari |
+|  |  |  | 01 | ... | 043101 | ... |
+|  |  | 2 |  | Sermaye | 0432 | Sermaye |
+|  |  |  | 01 | ... | 043201 | ... |
+|  | 4 |  |  | Kurumlardan ve Kişilerden Alınan Yardım ve Bağışlar | 044 | Kurumlardan ve Kişilerden Alınan Yardım ve Bağışlar |
+|  |  | 1 |  | Cari | 0441 | Cari |
+|  |  |  | 01 | Kurumlardan alınan Bağış ve Yadımlar | 044101 | Kurumlardan alınan Bağış ve Yadımlar |
+|  |  |  | 02 | Kişilerden alınan Bağış ve Yadımlar | 044102 | Kişilerden alınan Bağış ve Yadımlar |
+|  |  | 2 |  | Sermaye | 0442 | Sermaye |
+|  |  |  | 01 | Kurumlardan alınan Bağış ve Yadımlar | 044201 | Kurumlardan alınan Bağış ve Yadımlar |
+|  |  |  | 02 | Kişilerden alınan Bağış ve Yadımlar | 044202 | Kişilerden alınan Bağış ve Yadımlar |
+|  | 5 |  |  | Proje Yardımları | 045 | Proje Yardımları |
+|  |  | 1 |  | Cari | 0451 | Cari |
+|  |  |  | 01 | Konsolide Bütçeden Alınan Proje Yardımları | 045101 | Konsolide Bütçeden Alınan Proje Yardımları |
+|  |  |  | 02 | Düzenleyici ve Denetleyici Kurullardan Alınan Proje Yardımları | 045102 | Düzenleyici ve Denetleyici Kurullardan Alınan Proje Yardımları |
+|  |  |  | 03 | Özerk Bütçelerden Alınan Proje Yardımları | 045103 | Özerk Bütçelerden Alınan Proje Yardımları |
+|  |  |  | 04 | Mahalli İdarelerden Alınan Proje Yardımları | 045104 | Mahalli İdarelerden Alınan Proje Yardımları |
+|  |  |  | 09 | Diğerlerinden Alınan Proje Yardımları | 045109 | Diğerlerinden Alınan Proje Yardımları |
+|  |  |  | 51 | (51-90 aralığı) Mahalli İdarelere özel gelirler | 045151 | (51-90 aralığı) Mahalli İdarelere özel gelirler |
+|  |  | 2 |  | Sermaye | 0452 | Sermaye |
+|  |  |  | 01 | Konsolide Bütçeden Alınan Proje Yardımları | 045201 | Konsolide Bütçeden Alınan Proje Yardımları |
+|  |  |  | 02 | Düzenleyici ve Denetleyici Kurullardan Alınan Proje Yardımları | 045202 | Düzenleyici ve Denetleyici Kurullardan Alınan Proje Yardımları |
+|  |  |  | 03 | Özerk Bütçelerden Alınan Proje Yardımları | 045203 | Özerk Bütçelerden Alınan Proje Yardımları |
+|  |  |  | 04 | Mahalli İdarelerden Alınan Proje Yardımları | 045204 | Mahalli İdarelerden Alınan Proje Yardımları |
+|  |  |  | 09 | Diğerlerinden Alınan Proje Yardımları | 045209 | Diğerlerinden Alınan Proje Yardımları |
+|  |  |  | 51 | (51-90 aralığı) Mahalli İdarelere özel gelirler | 045251 | (51-90 aralığı) Mahalli İdarelere özel gelirler |
+|  | 6 |  |  | Özel Gelirler | 046 | Özel Gelirler |
+|  |  | 1 |  | Genel Bütçeli Dairelere Ait Özel Gelirler | 0461 | Genel Bütçeli Dairelere Ait Özel Gelirler |
+|  |  |  | 01 | Eğitime katkı payı (4306 sayılı Kanun gereği) | 046101 | Eğitime katkı payı (4306 sayılı Kanun gereği) |
+|  |  |  | 02 | Bedelli askerlik geliri | 046102 | Bedelli askerlik geliri |
+|  |  |  | 03 | Cezaevi ve mahkeme bina yapım gelirleri | 046103 | Cezaevi ve mahkeme bina yapım gelirleri |
+|  |  |  | 04 | İşyurtları kurumu gelirleri | 046104 | İşyurtları kurumu gelirleri |
+|  |  |  | 05 | Afetlerde kullanılacak gelirler | 046105 | Afetlerde kullanılacak gelirler |
+|  |  |  | 06 | Madeni para basım gelirleri | 046106 | Madeni para basım gelirleri |
+|  |  |  | 07 | İç ve dış tanıtım gelirleri | 046107 | İç ve dış tanıtım gelirleri |
+|  |  |  | 08 | Gümrük personeli fazla çalışma ücreti | 046108 | Gümrük personeli fazla çalışma ücreti |
+|  |  |  | 09 | Harita ve kadastro bedeli | 046109 | Harita ve kadastro bedeli |
+|  |  |  | 10 | Saray köşk ve kasır gelirler | 046110 | Saray köşk ve kasır gelirler |
+|  |  |  | 11 | Bandrol, kayıt, tescil ücret ve payları | 046111 | Bandrol, kayıt, tescil ücret ve payları |
+|  |  |  | 12 | RTÜK gelirleri | 046112 | RTÜK gelirleri |
+|  |  |  | 13 | Orman köylülerini kalkınma gelirleri | 046113 | Orman köylülerini kalkınma gelirleri |
+|  |  |  | 14 | Ağaçlandırma ve erozyon kontrol gelirleri | 046114 | Ağaçlandırma ve erozyon kontrol gelirleri |
+|  |  |  | 15 | Milli parkları koruma ve geliştirme gelirleri | 046115 | Milli parkları koruma ve geliştirme gelirleri |
+|  |  |  | 16 | Zati demirbaş silah satış gelirleri | 046116 | Zati demirbaş silah satış gelirleri |
+|  |  |  | 17 | Hurda gemi satış bedeli | 046117 | Hurda gemi satış bedeli |
+|  |  |  | 18 | Basılı kağıt ve plaka satış gelirleri | 046118 | Basılı kağıt ve plaka satış gelirleri |
+|  |  |  | 19 | Mera gelirleri | 046119 | Mera gelirleri |
+|  |  |  | 20 | Trafik sigorta payları | 046120 | Trafik sigorta payları |
+|  |  |  | 21 | Sigorta Denetleme Kurulu aidatı | 046121 | Sigorta Denetleme Kurulu aidatı |
+|  |  |  | 22 | Nato anlaşma karşılıkları | 046122 | Nato anlaşma karşılıkları |
+|  |  |  | 23 | Meteorolojik ürün satış gelirleri | 046123 | Meteorolojik ürün satış gelirleri |
+|  |  |  | 24 | Yatırımları teşvik gelirleri | 046124 | Yatırımları teşvik gelirleri |
+|  |  |  | 25 | Gelir idaresini geliştirme gelirleri | 046125 | Gelir idaresini geliştirme gelirleri |
+|  |  |  | 26 | Ölçü ve ayar hizmet gelirleri | 046126 | Ölçü ve ayar hizmet gelirleri |
+|  |  |  | 27 | Çevre kirliliğini önleme gelirleri | 046127 | Çevre kirliliğini önleme gelirleri |
+|  |  |  | 28 | Madencilik hizmet gelirleri | 046128 | Madencilik hizmet gelirleri |
+|  |  |  | 29 | Sivil savunma gelirleri | 046129 | Sivil savunma gelirleri |
+|  |  |  | 30 | Çıraklık, mesleki ve teknik eğitim gelirleri | 046130 | Çıraklık, mesleki ve teknik eğitim gelirleri |
+|  |  |  | 31 | TSK mal ve hizmet satış geliri | 046131 | TSK mal ve hizmet satış geliri |
+|  |  |  | 32 | Kara, deniz ve hava taşıt kira gelirleri | 046132 | Kara, deniz ve hava taşıt kira gelirleri |
+|  |  |  | 33 | Emniyet Genel Müdürlüğü mal ve hizmet satış gelirleri | 046133 | Emniyet Genel Müdürlüğü mal ve hizmet satış gelirleri |
+|  |  |  | 34 | Elektrik enerjisi gelirleri | 046134 | Elektrik enerjisi gelirleri |
+|  |  |  | 35 | Organize sanayi bölge gelirleri | 046135 | Organize sanayi bölge gelirleri |
+|  |  |  | 36 | Serbest bölge gelirleri | 046136 | Serbest bölge gelirleri |
+|  |  |  | 37 | Tüket.ve rekab.korunması gelirleri | 046137 | Tüket.ve rekab.korunması gelirleri |
+|  |  |  | 38 | Gıda maddesi üretim izin gelirleri | 046138 | Gıda maddesi üretim izin gelirleri |
+|  |  |  | 39 | Sağlık malzemesi ruhsatlandırma gelirleri | 046139 | Sağlık malzemesi ruhsatlandırma gelirleri |
+|  |  |  | 40 | İletişim lisans ve ruhsat bedeli | 046140 | İletişim lisans ve ruhsat bedeli |
+|  |  |  | 41 | Tarımsal amaçlı kooperatif kredi geri dönüş gelirleri | 046141 | Tarımsal amaçlı kooperatif kredi geri dönüş gelirleri |
+|  |  |  | 42 | Döner sermaye karlarından sermayeye eklenen gelirler | 046142 | Döner sermaye karlarından sermayeye eklenen gelirler |
+|  |  |  | 43 | Yabancı uyruklu öğrenci eğitim karşılığı | 046143 | Yabancı uyruklu öğrenci eğitim karşılığı |
+|  |  |  | 44 | Kamu bankalarından nakledilen personel ücreti | 046144 | Kamu bankalarından nakledilen personel ücreti |
+|  |  |  | 45 | Konvertibl olmayan konsolosluk gelirleri | 046145 | Konvertibl olmayan konsolosluk gelirleri |
+|  |  |  | 46 | Liman ve iskele kira gelirleri | 046146 | Liman ve iskele kira gelirleri |
+|  |  |  | 47 | Denizdibi tarama ve deney ücreti | 046147 | Denizdibi tarama ve deney ücreti |
+|  |  |  | 48 | Malül, şehit, dul ve yetim gelirleri | 046148 | Malül, şehit, dul ve yetim gelirleri |
+|  |  |  | 49 | Kooperatifçiliği tanıtım ve eğitim gelirleri | 046149 | Kooperatifçiliği tanıtım ve eğitim gelirleri |
+|  |  |  | 90 | Genel bütçeli dairelere ait diğer özel gelirler | 046190 | Genel bütçeli dairelere ait diğer özel gelirler |
+|  |  | 2 |  | Katma Bütçeli İdarelere Ait Özel Gelirler | 0462 | Katma Bütçeli İdarelere Ait Özel Gelirler |
+|  |  |  | 01 | Spor faaliyeti gelirleri | 046201 | Spor faaliyeti gelirleri |
+|  |  |  | 02 | Deprem nedeniyle yapılan bağış, hibe ve yardımlar | 046202 | Deprem nedeniyle yapılan bağış, hibe ve yardımlar |
+|  |  |  | 03 | Özürlü hizmetlerinde kullanılacak gayri menkul hizmet payı | 046203 | Özürlü hizmetlerinde kullanılacak gayri menkul hizmet payı |
+|  |  |  | 04 | Yüksek öğretim hizmet maliyetine öğrenci katkısı | 046204 | Yüksek öğretim hizmet maliyetine öğrenci katkısı |
+|  |  |  | 05 | Spor Federasyonları gelirleri | 046205 | Spor Federasyonları gelirleri |
+|  |  |  | 06 | Yüksek öğretim araştırma proje gelirleri DÖSE payı | 046206 | Yüksek öğretim araştırma proje gelirleri DÖSE payı |
+|  |  |  | 07 | Bütçe gelir fazlası | 046207 | Bütçe gelir fazlası |
+|  |  |  | 08 | İskan amacıyla kullanılacak gelirler | 046208 | İskan amacıyla kullanılacak gelirler |
+|  |  |  | 09 | Akaryakıt tüketim vergi payı | 046209 | Akaryakıt tüketim vergi payı |
+|  |  |  | 10 | Kurum ve müesseseler bütçe katkısı | 046210 | Kurum ve müesseseler bütçe katkısı |
+|  |  |  | 11 | Yol ve tünel geçiş ücreti | 046211 | Yol ve tünel geçiş ücreti |
+|  |  |  | 12 | Ücretle yapılacak iş ve hizmet karşılıkları | 046212 | Ücretle yapılacak iş ve hizmet karşılıkları |
+|  |  |  | 13 | Yükseköğretim ihtiyaç, inşaat, bakım ve onarım döse payı | 046213 | Yükseköğretim ihtiyaç, inşaat, bakım ve onarım DÖSE payı |
+|  |  |  | 14 | Şehirlere içme, kullanma ve endüstri suyu temin karşılıkları | 046214 | Şehirlere içme, kullanma ve endüstri suyu temin karşılıkları |
+|  |  |  | 15 | Köprü geçiş ücretleri | 046215 | Köprü geçiş ücreti |
+|  |  |  | 16 | İkinci Öğretim Gelirleri | 046216 | İkinci Öğretim Gelirleri |
+|  |  |  | 17 | Yaz Okulu Öğretim Gelirleri | 046217 | Yaz Okulu Öğretim Gelirleri |
+|  |  |  | 18 | İkinci Öğretim Kapsamında Tezsiz Yüksek Lisans Gelirleri | 046218 | İkinci Öğretim Kapsamında Tezsiz Yüksek Lisans Gelirleri |
+|  |  |  | 19 | Sporda şiddetin önlenmesine ilişkin idari para cezaları | 046219 | Sporda şiddetin önlenmesine ilişkin idari para cezaları |
+|  |  |  | 90 | Katma bütçeli idarelere ait diğer özel gelirler | 046290 | Katma bütçeli idarelere ait diğer özel gelirler |
+|  |  | 3 |  | Genel Bütçeli Dairelerle Katma Bütçeli İdarelere Ait Diğer Özel Gelirler | 0463 | Genel Bütçeli Dairelerle Katma Bütçeli İdarelere Ait Diğer Özel Gelirler |
+|  |  |  | 01 | Gayrimenkul satış ve kira gelirleri | 046301 | Gayrimenkul satış ve kira gelirleri |
+|  |  |  | 02 | Şartlı bağış, hibe ve yardımlar | 046302 | Şartlı bağış, hibe ve yardımlar |
+|  |  |  | 03 | ÖTV eğitim, gençlik, spor ve sağlık hizmet payı | 046303 | ÖTV eğitim, gençlik, spor ve sağlık hizmet payı |
+|  |  |  | 90 | Genel bütçeli dairelere ve katma bütçeli idarelere ait diğer özel gelirler | 046390 | Genel bütçeli dairelere ve katma bütçeli idarelere ait diğer özel gelirler |
+| 08 |  |  |  | Alacaklardan Tahsilatlar | 08 | Alacaklardan Tahsilatlar |
+|  | 1 |  |  | Yurtiçi Alacaklardan Tahsilat | 081 | Yurtiçi Alacaklardan Tahsilat |
+|  |  | 1 |  | Mahalli İdarelerden | 0811 | Mahalli İdarelerden |
+|  |  |  | 01 | İl özel idarelerinden | 081101 | İl özel idarelerinden |
+|  |  |  | 02 | Belediyelerden | 081102 | Belediyelerden |
+|  |  |  | 03 | Köylerden | 081103 | Köylerden |
+|  |  | 2 |  | Özerk Kurumlardan | 0812 | Özerk Kurumlardan |
+|  |  |  | 01 | Türkiye Bilimsel ve Teknik Araştırma Kurumu Başkanlığı'ndan | 081201 | Türkiye Bilimsel ve Teknik Araştırma Kurumu Başkanlığı'ndan |
+|  |  |  | 02 | Türkiye Bilimler Akademisi Başkanlığı'ndan | 081202 | Türkiye Bilimler Akademisi Başkanlığı'ndan |
+|  |  |  | 03 | Atom Enerjisi Kurumu'ndan | 081203 | Atom Enerjisi Kurumu'ndan |
+|  |  |  | 04 | Atatürk Dil Tarih Yüksek Kurumu'ndan | 081204 | Atatürk Dil Tarih Yüksek Kurumu'ndan |
+|  |  |  | 05 | Türk İşbirliği ve Kalkınma Ajansı Başkanlığı'ndan | 081205 | Türk İşbirliği ve Kalkınma Ajansı Başkanlığı'ndan |
+|  |  |  | 06 | Türkiye ve Ortadoğu Amme İdaresi Enstitüsü'nden | 081206 | Türkiye ve Ortadoğu Amme İdaresi Enstitüsü'nden |
+|  |  |  | 07 | Türkiye Sanayi Sevk ve İdare Entitüsü'nden | 081207 | Türkiye Sanayi Sevk ve İdare Entitüsü'nden |
+|  |  |  | 08 | Gençlik ve Spor İl Müdürlükleri'nden | 081208 | Gençlik ve Spor İl Müdürlükleri'nden |
+|  |  |  | 09 | Maden Tetkik ve Arama Enstitüsü'nden | 081209 | Maden Tetkik ve Arama Enstitüsü'nden |
+|  |  |  | 10 | GAP İdaresi Başkanlığı'ndan | 081210 | GAP İdaresi Başkanlığı'ndan |
+|  |  |  | 11 | Türk Patent Enstitüsü'nden | 081211 | Türk Patent Enstitüsü'nden |
+|  |  |  | 12 | Milli Prodüktivite Merkezi'nden | 081212 | Milli Prodüktivite Merkezi'nden |
+|  |  |  | 13 | İhracatı Geliştirme ve Etüd Merkezi Başkanlığı'ndan | 081213 | İhracatı Geliştirme ve Etüd Merkezi Başkanlığı'ndan |
+|  |  |  | 14 | KOSGEB'den | 081214 | KOSGEB'den |
+|  |  |  | 15 | Elektrik İşleri Etüd İdaresi Genel Müdürlüğü'nden | 081215 | Elektrik İşleri Etüd İdaresi Genel Müdürlüğü'nden |
+|  |  |  | 16 | Devlet Tiyatroları Genel Müdürlüğü'nden | 081216 | Devlet Tiyatroları Genel Müdürlüğü'nden |
+|  |  |  | 17 | Devlet Opera ve Balesi Genel Müdürlüğü'nden | 081217 | Devlet Opera ve Balesi Genel Müdürlüğü'nden |
+|  |  |  | 18 | Türkiye Radyo ve Televizyon Kurumu Genel Müdürlüğü'nden | 081218 | Türkiye Radyo ve Televizyon Kurumu Genel Müdürlüğü'nden |
+|  |  |  | 19 | Yüksek İhtisas Hastanesi'nden | 081219 | Yüksek İhtisas Hastanesi'nden |
+|  |  |  | 20 | Toplu Konut İdaresi Başkanlığı'ndan | 081220 | Toplu Konut İdaresi Başkanlığı'ndan |
+|  |  |  | 21 | Türk Akreditasyon Kurumu'ndan | 081221 | Türk Akreditasyon Kurumu'ndan |
+|  |  |  | 22 | Özel Çevre Koruma Kurumu Başkanlığı'ndan | 081222 | Özel Çevre Koruma Kurumu Başkanlığı'ndan |
+|  |  |  | 23 | Yüksek Öğrenim Kreti ve Yurtlar Kurumu'ndan | 081223 | Yüksek Öğrenim Kreti ve Yurtlar Kurumu'ndan |
+|  |  |  | 24 | Türkiye İş Kurumu'ndan | 081224 | Türkiye İş Kurumu'ndan |
+|  |  |  | 90 | Diğer kamu kurumlarından | 081290 | Diğer kamu kurumlarından |
+|  |  | 3 |  | Katma Bütçeli İdarelerden | 0813 | Katma Bütçeli İdarelerden |
+|  |  |  | 01 | Tarım Reformu Genel Müdürlüğü'ne | 081301 | Tarım Reformu Genel Müdürlüğü'ne |
+|  |  |  | 02 | Vakıflar Genel Müdürlüğü'ne | 081302 | Vakıflar Genel Müdürlüğü'ne |
+|  |  |  | 03 | Gençlik ve Spor Genel Müdürlüğü'ne | 081303 | Gençlik ve Spor Genel Müdürlüğü'ne |
+|  |  |  | 90 | Diğer katma bütçeli idarelere | 081390 | Diğer katma bütçeli idarelere |
+|  |  | 4 |  | Kamu Teşebbüslerinden | 0814 | Kamu Teşebbüslerinden |
+|  |  |  | 01 | Gemi Sanayii'nden | 081401 | Gemi Sanayii'nden |
+|  |  |  | 02 | T.C. Devlet Demiryolları'ndan | 081402 | T.C. Devlet Demiryolları'ndan |
+|  |  |  | 03 | Tarım işletmeleri'nden | 081403 | Tarım işletmeleri'nden |
+|  |  |  | 04 | Toprak Mahsulleri Ofisi'nden | 081404 | Toprak Mahsulleri Ofisi'nden |
+|  |  |  | 05 | Tekel'den | 081405 | Tekel'den |
+|  |  |  | 06 | Çay-Kur'dan | 081406 | Çay-Kur'dan |
+|  |  |  | 07 | TEDAŞ'dan | 081407 | TEDAŞ'dan |
+|  |  |  | 08 | ÜAŞ'dan | 081408 | ÜAŞ'dan |
+|  |  |  | 09 | TEAŞ'dan | 081409 | TEAŞ'dan |
+|  |  |  | 10 | EİAŞ'dan | 081410 | EİAŞ'dan |
+|  |  |  | 11 | TETAŞ'dan | 081411 | TETAŞ'dan |
+|  |  |  | 12 | TTK'den | 081412 | TTK'den |
+|  |  |  | 13 | Üretici Birliklerinden | 081413 | Üretici Birliklerinden |
+|  |  |  | 14 | Tarım Kredi Kooperatiflerinden | 081414 | Tarım Kredi Kooperatiflerinden |
+|  |  |  | 15 | TŞFAŞ'den | 081415 | TŞFAŞ'den |
+|  |  |  | 16 | Sümer Halı AŞ'den | 081416 | Sümer Halı AŞ'den |
+|  |  |  | 17 | MKE'den | 081417 | MKE'den |
+|  |  |  | 18 | SEKA'dan | 081418 | SEKA'dan |
+|  |  |  | 90 | Diğer Teşebbüslerden | 081490 | Diğer Teşebbüslerden |
+|  |  | 5 |  | Fonlardan | 0815 | Fonlardan |
+|  |  |  | 01 | Toplu Konut Fonundan | 081501 | Toplu Konut Fonundan |
+|  |  |  | 90 | Diğer fonlardan | 081590 | Diğer fonlardan |
+|  |  | 6 |  | Sosyal Güvenlik Kurumlarından | 0816 | Sosyal Güvenlik Kurumlarından |
+|  |  |  | 01 | Emekli Sandığı'ndan | 081601 | Emekli Sandığı'ndan |
+|  |  |  | 02 | Sosyal Sigortalar Kurumundan | 081602 | Sosyal Sigortalar Kurumundan |
+|  |  |  | 03 | Bağ-Kurdan | 081603 | Bağ-Kurdan |
+|  |  |  | 90 | Diğer sosyal güvenlik kurumlarından | 081690 | Diğer sosyal güvenlik kurumlarından |
+|  |  | 7 |  | Mali Kurumlardan | 0817 | Mali Kurumlardan |
+|  |  |  | 01 | Ziraat Bankasıdan | 081701 | Ziraat Bankasıdan |
+|  |  |  | 02 | Kalkınma Bankasından | 081702 | Kalkınma Bankasından |
+|  |  |  | 03 | Eximbankdan | 081703 | Eximbankdan |
+|  |  |  | 90 | Diğer mali kurumlardan | 081790 | Diğer mali kurumlardan |
+|  |  | 8 |  | Döner Sermaye İşletmelerinden | 0818 | Döner Sermaye İşletmelerinden |
+|  |  |  | 01 | Darphane ve Damga Matbaası Genel Müdürlüğünden | 081801 | Darphane ve Damga Matbaası Genel Müdürlüğünden |
+|  |  |  | 90 | Diğer döner sermaye işletmelerinden | 081890 | Diğer döner sermaye işletmelerinden |
+|  |  | 9 |  | Diğer Yurtiçi Alacaklardan Tahsilat | 0819 | Diğer Yurtiçi Alacaklardan Tahsilat |
+|  |  |  | 01 | Dernek, birlik, kurum, kuruluş, sandık vb. kuruluşlardan | 081901 | Dernek, birlik, kurum, kuruluş, sandık vb. kuruluşlardan |
+|  |  |  | 02 | Vakıf üniversitelerinden | 081902 | Vakıf üniversitelerinden |
+|  |  |  | 03 | Diğer kamu kurum ve kuruluşlarından | 081903 | Diğer kamu kurum ve kuruluşlarından |
+|  |  |  | 04 | Kamu Ortaklıklarından | 081904 | Kamu Ortaklıklarından |
+|  |  |  | 05 | Özel Teşebbüslerden | 081905 | Özel Teşebbüslerden |
+|  |  |  | 06 | Hane Halklarından | 081906 | Hane Halklarından |
+|  |  |  | 90 | Diğerlerinden | 081990 | Diğerlerinden |
+|  | 2 |  |  | Yurtdışı Alacaklardan Tahsilat | 082 | Yurtdışı Alacaklardan Tahsilat |
+|  |  | 1 |  | Dış Ülkelere Yapılan Yardımlardan Tahsilat | 0821 | Dış Ülkelere Yapılan Yardımlardan Tahsilat |
+|  |  |  | 01 | Kuzey Kıbrıs Türk Cumhuriyetinden | 082101 | Kuzey Kıbrıs Türk Cumhuriyetinden |
+|  |  |  | 90 | Diğer ülkelerden | 082190 | Diğer ülkelerden |
+|  |  | 2 |  | Uluslararası Kuruluşlara Yapılacak Ödemelerden Tahsilat | 0822 | Uluslararası Kuruluşlara Yapılacak Ödemelerden Tahsilat |
+|  |  |  | 01 | Uluslararası kuruluşlara yapılan ödemelerden tahsilat | 082201 | Uluslararası kuruluşlara yapılan ödemelerden tahsilat |
+|  |  | 3 |  | Uluslarüstü Kuruluşlardan Tahsilat | 0823 | Uluslarüstü Kuruluşlardan Tahsilat |
+|  |  |  | 01 | Uluslarüstü kuruluşlardan tahsilat | 082301 | Uluslarüstü kuruluşlardan tahsilat |
+|  |  | 4 |  | Dışarıya Verilen Diğer Borçlardan Tahsilat | 0824 | Dışarıya Verilen Diğer Borçlardan Tahsilat |
+|  |  |  | 90 | Dışarıya verilen diğer borçlardan tahsilat | 082490 | Dışarıya verilen diğer borçlardan tahsilat |
+| 09 |  |  |  | Red ve İadeler (-) | 09 | Red ve İadeler (-) |
+|  | 1 |  |  | Vergi Gelirleri | 091 | Vergi Gelirleri |
+|  |  | 1 |  | Gelir, Kar ve Sermaye Kazançları Üzerinden Alınan Vergiler | 0911 | Gelir, Kar ve Sermaye Kazançları Üzerinden Alınan Vergiler |
+|  |  |  | 01 | Gelir vergisi | 091101 | Gelir vergisi |
+|  |  |  | 02 | Kurumlar vergisi | 091102 | Kurumlar vergisi |
+|  |  |  | 90 | Gelir, kar ve sermaye kazançlarından alınıp ayırımı yapılmayan diğer vergiler | 091190 | Gelir, kar ve sermaye kazançlarından alınıp ayırımı yapılmayan diğer vergiler |
+|  |  | 2 |  | Sosyal Güvenlik Katkı Payları | 0912 | Sosyal Güvenlik Katkı Payları |
+|  |  |  | 01 | Sosyal güvenlik katkı payları | 091201 | Sosyal güvenlik katkı payları |
+|  |  | 3 |  | Mülkiyet Üzerinden Alınan Vergiler | 0913 | Mülkiyet Üzerinden Alınan Vergiler |
+|  |  |  | 01 | Gayrimenkulden düzenli olarak alınan vergiler | 091301 | Gayrimenkulden düzenli olarak alınan vergiler |
+|  |  |  | 02 | Net servet üzerinden düzenli olarak alınan vergiler | 091302 | Net servet üzerinden düzenli olarak alınan vergiler |
+|  |  |  | 03 | Arazi, veraset ve intikal vergileri | 091303 | Arazi, veraset ve intikal vergileri |
+|  |  |  | 04 | Mali ve sermaye muamelelerinden alınan vergiler | 091304 | Mali ve sermaye muamelelerinden alınan vergiler |
+|  |  |  | 05 | Mülkiyet üzerinden bir defalık alınan vergiler | 091305 | Mülkiyet üzerinden bir defalık alınan vergiler |
+|  |  |  | 90 | Mülkiyet üzerinden düzenli olarak alınan diğer vergiler | 091390 | Mülkiyet üzerinden düzenli olarak alınan diğer vergiler |
+|  |  | 4 |  | Dahilde Alınan Mal ve Hizmet Vergisi | 0914 | Dahilde Alınan Mal ve Hizmet Vergisi |
+|  |  |  | 01 | Beyana dayanan katma değer vergisi | 091401 | Beyana dayanan katma değer vergisi |
+|  |  |  | 02 | Basit usulde katma değer vergisi | 091402 | Basit usulde katma değer vergisi |
+|  |  |  | 03 | Ek katma değer vergisi | 091403 | Ek katma değer vergisi |
+|  |  |  | 04 | Özel tüketim vergisi | 091404 | Özel tüketim vergisi |
+|  |  |  | 05 | Mali tekellerin karları | 091405 | Mali tekellerin karları |
+|  |  |  | 06 | Belirli hizmetlerden alınan vergiler | 091406 | Belirli hizmetlerden alınan vergiler |
+|  |  |  | 07 | Mal kullanımı, kullanım izni veya faaliyette bulunma izninden alınan vergiler | 091407 | Mal kullanımı, kullanım izni veya faaliyette bulunma izninden alınan vergiler |
+|  |  |  | 08 | Mal ve hizmetlerden alınan diğer vergiler | 091408 | Mal ve hizmetlerden alınan diğer vergiler |
+|  |  | 5 |  | Uluslararası Ticaret ve Muamelelerden Alınan Vergiler | 0915 | Uluslararası Ticaret ve Muamelelerden Alınan Vergiler |
+|  |  |  | 01 | Gümrük vergileri | 091501 | Gümrük vergileri |
+|  |  |  | 02 | İthalat vergileri | 091502 | İthalat vergileri |
+|  |  |  | 03 | İhracat vergileri | 091503 | İhracat vergileri |
+|  |  |  | 04 | İthalat ve ihracat tekellerinden karlar | 091504 | İthalat ve ihracat tekellerinden karlar |
+|  |  |  | 05 | Kambiyo gelirleri | 091505 | Kambiyo gelirleri |
+|  |  |  | 06 | Kambiyo vergileri | 091506 | Kambiyo vergileri |
+|  |  |  | 90 | Uluslararası ticaret ve muamelelerden alınan diğer vergiler | 091590 | Uluslararası ticaret ve muamelelerden alınan diğer vergiler |
+|  |  | 6 |  | Diğer Vergiler | 0916 | Diğer Vergiler |
+|  |  |  | 02 | Damga vergisi | 091602 | Damga vergisi |
+|  |  |  | 03 | Başka yerde sınıflandırılamayan diğer vergiler | 091603 | Başka yerde sınıflandırılamayan diğer vergiler |
+|  |  |  | 90 | Diğer Vergiler | 091690 | Diğer Vergiler |
+|  |  | 8 |  | İdari Harçlar ve Ücretler, Sanayi Dışı ve Arızi Satışlar | 0918 | İdari Harçlar ve Ücretler, Sanayi Dışı ve Arızi Satışlar |
+|  |  |  | 01 | Harçlar | 091801 | Harçlar |
+|  | 2 |  |  | Vergi Dışı Gelirler | 092 | Vergi Dışı Gelirler |
+|  |  | 1 |  | Teşebbüs ve mülkiyet gelirleri | 0921 | Teşebbüs ve mülkiyet gelirleri |
+|  |  |  | 01 | ... | 092101 | ... |
+|  |  |  | 02 | Döner sermaye ve benzeri kurumlar karları | 092102 | Döner sermaye ve benzeri kurumlar karları |
+|  |  |  | 04 | Kurumlar hasılatı | 092104 | Kurumlar hasılatı |
+|  |  |  | 05 | Hizmet Gelirleri | 092105 | Hizmet Gelirleri |
+|  |  | 2 |  | Mali olmayan teşekkül ve kamu mali kuruluşlarından gelirler | 0922 | Mali olmayan teşekkül ve kamu mali kuruluşlarından gelirler |
+|  |  |  | 01 | Devlet payları | 092201 | Devlet payları |
+|  |  |  | 02 | Hazine portföyü ve iştirak gelirleri | 092202 | Hazine portföyü ve iştirak gelirleri |
+|  |  |  | 03 | KİT ve İDT'nden sağlanacak gelirler | 092203 | KİT ve İDT'nden sağlanacak gelirler |
+|  |  | 3 |  | Diğer mülkiyet gelirleri | 0923 | Diğer mülkiyet gelirleri |
+|  |  |  | 01 | Gayrimenkul kiraları | 092301 | Gayrimenkul kiraları |
+|  |  |  | 02 | Faizler, ikraz ve tavizlerden geri alınanlar | 092302 | Faizler, ikraz ve tavizlerden geri alınanlar |
+|  |  |  | 03 | Menkul kiraları | 092303 | Menkul kiraları |
+|  |  | 4 |  | Harçlar ve ücretler | 0924 | Harçlar ve ücretler |
+|  |  |  | 01 | ... | 092401 | ... |
+|  |  | 5 |  | Para cezaları ve cezalar | 0925 | Para cezaları ve cezalar |
+|  |  |  | 01 | Para cezaları | 092501 | Para cezaları |
+|  |  | 6 |  | Çeşitli vergi dışı gelirler | 0926 | Çeşitli vergi dışı gelirler |
+|  |  |  | 01 | Çeşitli vergi dışı gelirler | 092601 | Çeşitli vergi dışı gelirler |
+|  |  | 7 |  | Kişi ve kurumlardan alınan paylar | 0927 | Kişi ve kurumlardan alınan paylar |
+|  |  |  | 09 | Diğer paylar | 092709 | Diğer paylar |
+|  | 3 |  |  | Diğer Red ve İadeler | 093 | Diğer Red ve İadeler |
+|  |  | 1 |  | Sabit sermaye varlıklarının satışı | 0931 | Sabit sermaye varlıklarının satışı |
+|  |  |  | 01 | Bina satışları | 093101 | Bina satışları |
+|  |  |  | 02 | Diğer taşınmaz satışları | 093102 | Diğer taşınmaz satışları |
+|  |  | 2 |  | Stokların satışı | 0932 | Stokların satışı |
+|  |  |  | 01 | Taşınır mallar satış gelirleri | 093201 | Taşınır mallar satış gelirleri |
+|  |  | 4 |  | Değerli kağıtların satışı | 0934 | Değerli kağıtların satışı |
+|  |  |  | 01 | Değerli kağıtların satışı | 093401 | Değerli kağıtların satışı |
+|  |  | 5 |  | Diğer red ve iadeler | 0935 | Diğer red ve iadeler |
+|  |  |  | 90 | Diğer red ve iadeler | 093590 | Diğer red ve iadeler |

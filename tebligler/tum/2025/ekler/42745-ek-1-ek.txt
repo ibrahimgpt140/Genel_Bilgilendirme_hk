@@ -1,0 +1,2113 @@
+KAYNAK: https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/9.5.42745-Ek.zip
+ADI: ULUSAL MESLEK STANDARTLARINA DAİR TEBLİĞ (TEBLİĞ NO: 2025/12) — EK: Ekleri için tıklayınız
+ANA BELGE: tebligler/tum/2025/42745-ulusal-meslek-standartlarina-dair-teblig-teblig-no-2025-12.txt
+TÜR: Tebliğ (diğer) eki
+RESMÎ GAZETE: 07.12.2025 / 33100
+ALINMA: 22.12.2026
+DÖNÜŞTÜRME: arşiv içeriği (unar); şekil ve biçim için kaynak dosyaya bakınız
+DOSYA SHA-256: 08e254b1a6f06fc800c6822697d5acc437bb3d304f97042091814df4505cc31b
+
+[Dosya: Ek-1 Elektronik Güvenlik Sistemleri Elemanı (Seviye 4).docx]
+
+Ek-1
+
+       ELEKTRONİK GÜVENLİK SİSTEMLERİ ELEMANI (SEVİYE 4) ULUSAL
+                         MESLEK STANDARDI
+
+
+
+    Meslek:                                  Elektronik Güvenlik Sistemleri Elemanı
+
+
+
+
+    Seviye:                                 41
+
+
+
+
+    Referans Kodu:                          25UMS0852-4
+
+
+
+
+                                            Bilişim, Güvenlik ve Elektronik İşverenleri
+    Standardı Hazırlayan Kuruluş(lar):
+                                            Sendikası
+
+
+
+
+    Standardı Doğrulayan Sektör
+                                            MYK Elektrik ve Elektronik Sektör Komitesi
+    Komitesi:
+
+
+
+
+    MYK Yönetim Kurulu Onay Tarih/
+                                            10/10/2025 Tarihli ve 2025/110 Sayılı Karar
+    Sayı:
+
+
+
+
+    Resmî Gazete Tarih/Sayı:                7/12/2025 - 33100
+
+
+
+
+    Revizyon No:                            00
+
+
+
+
+1
+ Mesleğin yeterlilik seviyesi, 8 seviyeli Türkiye Yeterlilikler Çerçevesine göre seviye 4 olarak
+belirlenmiştir.
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                       Sayfa 1
+
+Elektronik Güvenlik Sistemleri Elemanı (Seviye 4)             25UMS0852-4 / 10.10.2025 / 00
+Ulusal Meslek Standardı                                    Referans Kodu / Onay Tarihi / Rev. No
+
+                      TERİMLER, SİMGELER VE KISALTMALAR
+ACİL DURUM: İş yerinin tamamında veya bir kısmında meydana gelebilecek veya iş yerini
+dışarıdan etkileyebilecek yangın, patlama, tehlikeli kimyasal maddelerden kaynaklanan
+yayılım, zehirlenme, salgın hastalık, radyoaktif sızıntı, sabotaj ve doğal afet gibi ivedilikle
+müdahale gerektiren olayları,
+
+AS-BUILT: Bir yapının veya sistemin gerçek inşa edildikten sonraki nihai hâlini belgeleyen
+uygulama projesini,
+
+DARBE SENSÖRÜ: Bir nesneye fiziksel bir darbe geldiğinde bunu algılayarak alarm veren
+sensörü,
+
+ELEKTRONİK GÜVENLİK CİHAZLARI: Güvenlik sağlamak amacıyla kullanılan
+elektronik güvenlik kameraları, pır hareket dedektör, ısı ve duman dedektörü, ışın dedektörleri,
+manyetik kontak, su basma dedektörü, panik butonu, darbe sensörü, harici ve dâhili sirenler ve
+benzeri cihazları,
+
+ELEKTRONİK GÜVENLİK SİSTEMLERİ: Elektronik cihazlarla yapının güvenliğini
+sağlamak amacıyla kullanılan sistemleri,
+
+ELLE STANDART YEDEKLEME: Verilerin manuel olarak yedeklenmesi işlemini,
+
+ETİKET: Üretilen maddeleri tanıtıcı her türlü yazılı veya basılı bilgi, marka, damga ve
+işaretleri içeren ve ürünlerle birlikte sunulan veya ambalajında basılı bulunan tanıtım
+bildirimini,
+
+FIRMWARE: Elektronik cihazların donanımını çalıştıran ve kontrol eden sabit yazılımları,
+
+GÜVENLİK YAZILIMLARI: Bilgisayar sistemlerini ve verilerini korumak için kullanılan
+yazılımları,
+
+HARİCİ VE DÂHİLİ SİRENLER: Güvenlik ihlallerinde sesli uyarı veren iç ve dış mekân
+sirenlerini,
+
+HIRSIZ ALGILAMA EKİPMANLARI: İzinsiz girişleri algılayarak alarm veren cihazları,
+
+ISCO: Uluslararası Standart Meslek Sınıflamasını,
+
+ISI VE DUMAN DEDEKTÖRÜ: Ortamdaki ısı veya duman seviyesindeki anormallikleri
+algılayarak yangın alarmı veren cihazları,
+
+IŞIN DEDEKTÖRLERİ: İki nokta arasında gönderilen ışınların kesilmesi durumunda alarm
+veren cihazları,
+
+İSG: İş Sağlığı ve Güvenliğini,
+
+KALİBRASYON: Doğruluğundan emin olunan (izlenebilirliği sağlanmış) referans ölçüm
+cihazı ile doğruluğundan emin olunamayan bir ölçüm cihazını mukayese ederek ölçüm
+sonuçlarını raporlama işlemini,
+
+© Meslekî Yeterlilik Kurumu, 2025                                                       Sayfa 2
+
+Elektronik Güvenlik Sistemleri Elemanı (Seviye 4)                25UMS0852-4 / 10.10.2025 / 00
+Ulusal Meslek Standardı                                       Referans Kodu / Onay Tarihi / Rev. No
+
+KANAL: Kablo taşıyan koruyucuyu,
+
+KARTLI GEÇİŞ: Bir yapıda yetkilendirilmiş kişilere verilen, kapı, turnike, asansör gibi giriş
+noktalarında bulunan okuyuculara yaklaştırılarak veya geçirilerek giriş izni sağlayan manyetik
+şeritli, çipli veya radyo frekansı ile tanımlama teknolojisi ile çalışan güvenlik sistemini,
+
+KİŞİSEL KORUYUCU DONANIM (KKD): Kişilerce bir veya birden fazla sağlık ve
+güvenlik riskine karşı korunmak amacıyla giyilmek veya tutulmak üzere tasarlanmış ve imal
+edilmiş donanımı,
+
+KONTROL PANELLERİ: Güvenlik sistemlerinin merkezi yönetim ve kontrolünü sağlayan
+panelleri,
+
+KRITİK SİSTEM İŞLEMLERİ: Güvenlik ve işletim açısından hayati öneme sahip olan
+işlemlerini,
+
+KUMANDA DEVRE ELEMANI: Elektrik ve elektronik sistemlerde bir mekanizmayı veya
+süreci kontrol etmek amacıyla kullanılan butonlar, anahtarlar, kontaktörler, röleler, zaman
+röleleri, sensörler, sigortalar, termik röleler, elektronik devre elemanları ve sinyal lambaları gibi
+cihazları,
+
+MANYETİK KONTAK: Kapı veya pencerenin açılmasıyla devreden çıkan ve alarmı
+tetikleyen manyetik sensörleri,
+
+MEKANİK KAPILAR: Genellikle manuel veya otomatik olarak açılıp kapanan fiziksel
+kapıları,
+
+OTOPARK, BARİYER VE OTOMATİK KAPI SİSTEMLERİ: Araç giriş çıkışını kontrol
+eden otomatik sistemleri,
+
+PANİK BUTONU: Acil durumlarda kullanıcının elle basarak yardım çağrısı yapmasını
+sağlayan butonu,
+
+PANO: Bir sistemin çalışması için elektriksel aygıtların içinde olduğu kutuyu/dolabı,
+
+PERSONEL DEVAM KONTROL (PDKS) VE TURNİKE GEÇİŞ SİSTEMLERİ:
+Çalışanların giriş-çıkışlarını kontrol eden ve kayıt altına alan sistemleri,
+
+PIR HAREKET DEDEKTÖRÜ: Ortamdaki hareketleri algılayarak alarm veren pasif infrared
+dedektörleri,
+
+PROJE: Bir ekibin, özgün bir yapı veya özgün bir proses üretim sistemini gerçekleştirmek
+üzere, başlangıcı ve bitişi belirli bir süre ve sınırlı bir finansman içinde, birtakım kaynaklar
+kullanarak, müşteri memnuniyetini, kaliteyi ve olası riskleri yönetmek koşuluyla, tanımlanmış
+teknik ve ticari hedefler doğrultusunda özgün bir planı başlatma, yürütme, kontrol etme ve
+sonuca bağlama sürecini,
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                           Sayfa 3
+
+Elektronik Güvenlik Sistemleri Elemanı (Seviye 4)             25UMS0852-4 / 10.10.2025 / 00
+Ulusal Meslek Standardı                                    Referans Kodu / Onay Tarihi / Rev. No
+
+PUANTAJ: Çalışanların mesai sürelerinin, giriş-çıkış saatlerinin, fazla mesai, izin, tatil ve
+diğer çalışma durumlarının kaydedilmesi ve bu verilerin işlenerek maaş, prim, ek ödeme gibi
+unsurların hesaplanmasında kullanılan bir rapor veya çizelgeyi,
+
+RAMAK KALA OLAY: İş yerinde meydana gelen, çalışan, iş yeri ya da ekipmanını zarara
+uğratma potansiyeli olduğu halde zarara uğratmayan olayı,
+
+RİSK DEĞERLENDİRMESİ: İş yerinde var olan ya da dışarıdan gelebilecek tehlikelerin
+belirlenmesi, bu tehlikelerin riske dönüşmesine yol açan faktörler ile tehlikelerden kaynaklanan
+risklerin analiz edilerek derecelendirilmesi ve kontrol tedbirlerinin kararlaştırılması amacıyla
+yapılması gerekli çalışmaları,
+
+RİSK: Tehlikeden kaynaklanacak kayıp, yaralanma ya da başka zararlı sonuç meydana gelme
+ihtimalini,
+
+SES VE GÖRÜNTÜ KAYIT CİHAZLARI: Güvenlik amacıyla ortamın ses ve görüntüsünü
+kaydeden cihazları,
+
+SESLİ VE IŞIKLI UYARI CİHAZLARI: Tehlike anında sesli ve ışıklı uyarı veren cihazları,
+
+SU BASMA DEDEKTÖRÜ: Su sızıntılarını algılayarak alarm veren dedektörleri,
+
+SÜRDÜRÜLEBİLİRLİK: Doğanın ve gelecek kuşakların kendi gereksinimlerine cevap
+verme yeteneklerini tehlikeye atmadan, çevresel, ekonomik ve sosyal günlük ihtiyaçların temin
+edilmesini ve kalkınmayı,
+
+TAHLİYE VE ANONS SİSTEMLERİ: Acil durumlarda bina tahliyesi için kullanılan sesli
+anons sistemlerini,
+
+TEHLİKE: İş yerinde var olan ya da dışarıdan gelebilecek, çalışanı veya iş yerini
+etkileyebilecek zarar veya hasar verme potansiyelini,
+
+TEKRARLAMA KONTROL PANELİ: Yangın alarm sistemlerinde ana kontrol panelinin
+verilerini ve alarm durumlarını uzak bir noktadan izlemeye, sistem üzerinde kontroller
+yapmaya, alarm susturma veya sıfırlama gibi işlemleri gerçekleştirmeye olanak tanıyan bir ara
+birimini,
+
+TESİSAT VE YERLEŞİM PLANLARI: Bina içindeki tüm tesisatın ve güvenlik
+ekipmanlarının yerleşimini gösteren planları,
+
+VERİ SAKLAMA KURTARMA: Veri kaybını önlemek için yedekleme ve geri yükleme
+işlemlerini kapsayan sistemleri,
+
+YANGIN ALGILAMA VE İHBAR SİSTEMLERİ: Ortamdaki yangın tehlikesini
+algılayarak ihbar eden sistemleri,
+
+ifade eder.
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                       Sayfa 4
+
+Elektronik Güvenlik Sistemleri Elemanı (Seviye 4)            25UMS0852-4 / 10.10.2025 / 00
+Ulusal Meslek Standardı                                   Referans Kodu / Onay Tarihi / Rev. No
+
+1. GİRİŞ
+
+Elektronik Güvenlik Sistemleri Elemanı (Seviye 4) Ulusal Meslek Standardı 19/10/2015 tarihli
+ve 29507 sayılı Resmî Gazete’de yayımlanan Ulusal Meslek Standartlarının ve Ulusal
+Yeterliliklerin Hazırlanması Hakkında Yönetmelik ve 27/11/2007 tarihli ve 26713 sayılı Resmî
+Gazete’de yayımlanan Mesleki Yeterlilik Kurumu Sektör Komitelerinin Kuruluş, Görev,
+Çalışma Usul ve Esasları Hakkında Yönetmelik hükümlerine göre MYK’nın görevlendirdiği
+Bilişim, Güvenlik ve Elektronik İşverenleri Sendikası tarafından hazırlanmış, sektördeki ilgili
+kurum ve kuruluşların görüşleri alınarak değerlendirilmiş ve MYK Elektrik ve Elektronik
+Sektör Komitesi tarafından incelendikten sonra MYK Yönetim Kurulunca onaylanmıştır.
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                      Sayfa 5
+
+Elektronik Güvenlik Sistemleri Elemanı (Seviye 4)                25UMS0852-4 / 10.10.2025 / 00
+Ulusal Meslek Standardı                                       Referans Kodu / Onay Tarihi / Rev. No
+
+2. MESLEK TANITIMI
+
+2.1. Meslek Tanımı
+
+Elektronik Güvenlik Sistemleri Elemanı (Seviye 4) iş sağlığı ve güvenliği ile çevre koruma
+önlemleri, kalite gereklilikleri ve sürdürülebilirlik uygulamaları çerçevesinde elektronik
+güvenlik sistemlerinin alt yapısının donanımsal ve yazılımsal olarak planlanmasına destek
+vererek, elektronik güvenlik, algılama ve uyarı, otopark, bariyer ve otomatik kapı, kartlı geçiş,
+personel devam kontrol sistemlerinin kurulum, test faaliyetleri ile koruyucu ve periyodik bakım
+faaliyetlerini yürüterek sistem ile ilgili sorunların tespit ve çözümünü yapan, çalışmalarını iş
+emirleri ve iş planlamasına göre organize eden, çalışmaları ile ilgili kayıt, arşivleme ve
+raporlama faaliyetlerini yürüten ve mesleki gelişimine ilişkin faaliyetlerde bulunan nitelikli
+kişidir.
+
+2.2. Mesleğin Meslek Sınıflandırma Sistemlerindeki Yeri
+
+ISCO 08: 7421 (Elektronik mekanikerleri ve servis elemanları)
+
+2.3. Mesleğe Yönelik Özel Düzenlemeler
+
+2872 sayılı Çevre Kanunu ve yürürlükteki alt mevzuatı.
+4857 sayılı İş Kanunu ve yürürlükteki alt mevzuatı.
+5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu ve yürürlükteki alt mevzuatı.
+6331 sayılı İş Sağlığı ve Güvenliği Kanunu ve yürürlükteki alt mevzuatı.
+6356 sayılı Sendikalar ve Toplu İş Sözleşmesi Kanunu ve yürürlükteki alt mevzuatı.
+6698 sayılı Kişisel Verilerin Korunması Kanunu ve yürüklükteki alt mevzuatı.
+
+*Mesleğin icrasına yönelik İSG, çevre ve diğer konulardaki mevzuata uyulması esastır.
+
+2.4. Çalışma Ortamı ve Koşulları
+
+Elektronik Güvenlik Sistemleri Elemanı (Seviye 4) güvenlik sistemleri ile ilgili kurulum, bakım
+ve servis hizmetleri sunan kuruluşlarla bu hizmetleri kısmen veya tamamen kendi bünyesinde
+sağlayan her tür kurum ve kuruluşta çalışabilir.
+Elektronik Güvenlik Sistemleri Elemanı (Seviye 4) konutlar, işletmeler, endüstriyel tesisler gibi
+elektronik güvenlik sistemlerinin kurulum ve bakım faaliyetlerinin yürütüldüğü yerlerde açık
+veya kapalı alanlarda çalışabilir. Çalışma ortamında sıcaklık farkı, gürültü, toz, yüksekte
+çalışma, elektrik çarpması gibi olumsuz durum ve koşullara maruz kalabilir. Esnek veya
+vardiyalı çalışma sistemine göre çalışabilir. Elektronik güvenliğinin sağlanacağı yapının
+kapsamına göre yalnız veya Elektronik Güvenlik Uzmanı (Seviye 5) gözetiminde çalışır.
+Çalışmalarında hizmet alan müşteriler, güvenlik görevlileri, bilgi ve iletişim teknolojisi ile ilgili
+mühendis ve teknik personeller, yapı ve inşaat ekipleri ile iletişim kurar ve koordinasyon
+halinde çalışır.
+Mesleğin icrası esnasında iş sağlığı ve güvenliği önlemlerinin alınmasını gerektiren kaza ve
+yaralanma riskleri bulunmaktadır. Mesleğe yönelik olarak ortaya çıkabilecek risklerle
+kaynağında mücadele edilir ve gerekli iş sağlığı ve güvenliği tedbirlerine uyularak bu riskler
+bertaraf edilebilir. Risklerin tamamen ortadan kaldırılamadığı durumlarda ise işveren tarafından
+sağlanan uygun kişisel koruyucu donanım kullanarak çalışır.
+© Meslekî Yeterlilik Kurumu, 2025                                                           Sayfa 6
+
+Elektronik Güvenlik Sistemleri Elemanı (Seviye 4)                                                                                  25UMS0852-4 / 10.10.2025 / 00
+Ulusal Meslek Standardı                                                                                                         Referans Kodu / Onay Tarihi / Rev. No
+
+3. MESLEK PROFİLİ
+
+3.1. Görevler, İşlemler, Başarım Ölçütleri, Mesleki Bilgiler ve Uygulama Becerileri
+
+ Görev      A. İş sağlığı ve güvenliği, çevre koruma önlemleri, kalite gerekliliklerini ve sürdürülebilirlik önlemlerini uygulamak (devamı var)
+
+ İşlemler                              Başarım Ölçütleri
+                                                                                                                               Mesleki Bilgiler ve Uygulama Becerileri
+ Kod        Açıklama                   Kod     Açıklama
+
+                                                                                                                               1. İş sağlığı ve güvenliğinde işverenlerin ve
+                                       A.1.1   İş sağlığı ve güvenliği ile ilgili önlemleri göz önünde bulundurarak               çalışanların hukuki yükümlülükleri
+                                               kendisini ve çevresindekileri riske atmayacak şekilde çalışır.
+                                                                                                                               2. Araç, gereç ve ekipmanların güvenli
+                                                                                                                                  kullanımı ile ilgili talimat ve prosedürler ve
+                                       A.1.2   İş yerindeki makine araç ve gereçlerini ve ilgili donanımlarını sağlık ve          bunları iş süreçlerine uygulama
+                                               güvenlik işaretlerine ve talimatlarına göre kullanarak çalışır.                 3. Kişisel koruyucu donanım türleri, kullanım
+                                                                                                                                  ve bakım özellikleri
+                                               Çalışma ortamında iş süreçlerine göre uygun ve işveren tarafından               4. Kişisel koruyucu donanımları doğru bir
+                                       A.1.3   sağlanan kişisel koruyucu donanımları talimatlara uygun kullanarak
+                                                                                                                                  şekilde seçme, kullanma ve muhafaza etme
+                                               çalışır.
+                                                                                                                               5. Sağlık ve güvenlik işaretleri
+            İş sağlığı ve güvenliği
+ A.1        önlemlerini uygulamak                                                                                              6. Çalışma ortamındaki risk ve tehlikeleri
+                                       A.1.4   Kendisini ve çevresini etkileyeceğini gözlemlediği tehlike, risk ve ramak
+                                               kala olayları yazılı ve/veya sözlü olarak ilgililere raporlar.                     belirleme yöntem ve teknikleri temel bilgisi
+                                                                                                                               7. Acil durum türleri ve acil durum
+                                                                                                                                  talimatlarına uygun davranma
+                                       A.1.5   Acil durum planında belirtilen hususlar dâhilinde alınan önleyici ve
+                                               sınırlandırıcı tedbirleri uygular.                                              8. Çalışma alanının iş sağlığı ve güvenliği
+                                                                                                                                  açısından kontrolü ile uygunsuzluk ve
+                                                                                                                                  eksikliklerin bildirilmesi
+                                       A.1.6   İş yerinde İSG ile ilgili karşılaştığı acil durumları ilgili kişilere iletir.
+
+
+                                       A.1.7   Risk değerlendirme çalışmalarında gözlem ve görüşlerini ilgililere iletir.
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                                                                                                       Sayfa 7
+
+Elektronik Güvenlik Sistemleri Elemanı (Seviye 4)                                                                                     25UMS0852-4 / 10.10.2025 / 00
+Ulusal Meslek Standardı                                                                                                          Referans Kodu / Onay Tarihi / Rev. No
+
+
+ Görev      A. İş sağlığı ve güvenliği, çevre koruma önlemleri, kalite gerekliliklerini ve sürdürülebilirlik önlemlerini uygulamak
+
+ İşlemler                              Başarım Ölçütleri
+                                                                                                                                 Mesleki Bilgiler ve Uygulama Becerileri
+ Kod        Açıklama                   Kod      Açıklama
+
+                                                İş süreçlerinde olası çevre tehlike ve risklere karşı belirlenmiş önlemleri      9. Çevre korumaya ilişkin önlemler ve alınan
+                                       A.2.1
+                                                uygular.                                                                             önlemlerin iş süreçlerinde uygulanması
+                                                İş süreçlerinde ortaya çıkan atıkların (kablolar ve benzeri) tasnifini           10. Kalite sağlamadaki teknik prosedürler
+                                       A.2.2                                                                                     11. Enerji verimliliği uygulamaları
+                                                talimatlara göre yapar.
+                                                                                                                                 12. Kaynak kullanımında temel tasarruf
+            Çevre koruma                        İş süreçlerinde ortaya çıkan atık malzemelerin bertarafını talimatlara göre
+ A.2                                   A.2.3                                                                                         uygulamaları
+            önlemlerini uygulamak               gerçekleştirir.
+                                                                                                                                 13. Sürdürülebilirlik politika ve programları
+                                                Çalıştığı ortamdaki geri kazanılabilir materyallerin toplanmasına ve
+                                       A.2.4
+                                                muhafazasına ilişkin belirlenen önlemleri uygular.
+
+                                                Geri dönüşümü olan atıkların teslim işlemlerini talimatlara göre
+                                       A.2.5
+                                                gerçekleştirir.
+                                       A.3.1    Yürütülen işlerde belirlenmiş kalite gerekliliklerine uygun olarak çalışır.
+                                                Kontrol sonuçlarına göre belirlediği ve yetkisi dâhilinde olan
+                                       A.3.2
+                                                uygunsuzlukları giderir.
+            Kalite gerekliliklerinin
+ A.3                                            Kontrol sonuçlarına göre yetkisi dâhilinde olmayan ve gideremediği
+            uygulamak                  A.3.3
+                                                uygunsuzlukları amirine/ilgililere iletir.
+
+                                       A.3.4    İş süreçlerinin iyileştirilmesine yönelik görüş ve önerilerini amirine iletir.
+
+                                                Sürdürülebilirlik politika ve programları çerçevesinde kaynak kullanımına
+                                       A.4.1    ve israfına yönelik belirlenmiş tasarruf ve geri kazanım yöntemlerini
+                                                uygular.
+            Sürdürülebilirlik
+ A.4                                            Enerji verimliliği sağlayan ekipman, araç veya yöntemleri talimatlara
+            önlemlerini uygulamak      A.4.2
+                                                uygun şekilde kullanarak çalışır.
+                                                  Sürdürülebilirlik ile ilgili iyileştirme önerilerini ilgili birim veya
+                                       A.4.3
+                                                sorumlulara iletir.
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                                                                                           Sayfa 8
+
+Elektronik Güvenlik Sistemleri Elemanı (Seviye 4)                                                                             25UMS0852-4 / 10.10.2025 / 00
+Ulusal Meslek Standardı                                                                                                    Referans Kodu / Onay Tarihi / Rev. No
+
+
+ Görev      B. İş organizasyonu yapmak (devamı var)
+
+ İşlemler                            Başarım Ölçütleri
+                                                                                                                           Mesleki Bilgiler ve Uygulama Becerileri
+ Kod        Açıklama                 Kod     Açıklama
+
+                                             İşletme yöntem, kural ve formatlarına uygun olarak iş emirlerini               1. İş emri türleri, formatları ve içerikleri
+                                     B.1.1
+                                             sistemden/ilgili birimden/amirinden alır.                                      2. İş emrinin alınması ve uygulanması
+                                             Gelen iş emirlerinin içerdiği işlemlere dair mevcut durum hakkında ilgili         süreçleri
+ B.1        İş emirlerini almak      B.1.2
+                                             kaynaklardan bilgi toplar.                                                     3. İş planlaması yapma
+                                             Edindiği bilgilere göre iş emirlerindeki işlerin teknik özelliklerine dair     4. Stok takibi yapma ve malzeme tedarik
+                                     B.1.3
+                                             ilgili amirle gerektiğinde değerlendirme yapar.                                   süreçleri
+                                             Aldığı iş emirlerine ve topladığı bilgilere göre yapılacak faaliyetlerin
+                                     B.2.1
+                                             sınıflamasını ve sıralamasını yaparak tahmini işlem sürelerini saptar.
+                                             İş emrine konu olan bilgisayar ve diğer cihaz donanımlarının özelliklerine
+                                     B.2.2   ve ortam koşullarına göre, uygun çalışma alanının (donanımların
+                                             bulunduğu alan veya özel atölye) yerine karar verir.
+ B.2        İş planlaması yapmak             Yaptığı sıralama ve belirlediği tahmini işlem sürelerini esas alarak eldeki
+                                     B.2.3   iş gücü ve zaman kapasitesine göre işletme formatına uygun şekilde iş
+                                             planını yaparak amirine onaylatır.
+                                             İş planını gerektiğinde, değişen koşullara ve amirin yönlendirmesine göre
+                                     B.2.4
+                                             revize eder.
+                                             Sorumlu olduğu depo kapsamında, sarf malzemesi, donanım ve aletler için
+                                     B.3.1   işletme kural ve yöntemlerine uygun şekilde ve belirlenen ölçütlere göre
+                                             stok takibi yapar.
+                                             Stok takibine ve iş planlamasına göre ilgili görevliden veya amirden
+                                     B.3.2
+                                             malzeme, donanım ve hizmet talebinde bulunur.
+            Faaliyetler için araç,
+ B.3        gereç ve donanım temin           Tedarik edilen malzeme, donanım ve hizmetin kabul ve/veya teslim
+                                     B.3.3
+            etmek                            işlemlerine destek verir.
+                                             Yapılacak işle ilgili araç, gereç ve takımların çalışma durumunu, garanti
+                                     B.3.4   belgesini ve teknik dokümanlarını kontrol ederek teknik talimatlarına göre
+                                             işe hazırlar.
+                                             Kalibrasyon durumu ve kayıtlarını kontrol ederek, varsa ölçümleme
+                                     B.3.5
+                                             ihtiyaçlarını ilgili birime bildirir.
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                                                                                                  Sayfa 9
+
+Elektronik Güvenlik Sistemleri Elemanı (Seviye 4)                                                                                   25UMS0852-4 / 10.10.2025 / 00
+Ulusal Meslek Standardı                                                                                                        Referans Kodu / Onay Tarihi / Rev. No
+
+
+ Görev      B. İş organizasyonu yapmak (devamı var)
+
+ İşlemler                                Başarım Ölçütleri
+                                                                                                                               Mesleki Bilgiler ve Uygulama Becerileri
+ Kod        Açıklama                     Kod     Açıklama
+                                                                                                                               5. Çalışma alanının işe uygunluğunu tespit
+                                                 Çalışmaların kesintisiz ve uygun şekilde sürdürülmesi için, çalışma alanını      etme
+                                         B.4.1
+                                                 inceleyerek özelliklerini ve çalışma noktalarının kapsamını belirler.
+                                                                                                                               6. Araç, gereç ve ekipmanların çalışma
+                                                                                                                                  alanında depolama ve yerleşim düzenleri
+                                                 Çalışma alanının, kapsamına ve belirlenen özelliklerine göre, emniyet ve      7. Çalışma alanında güvenlik koşulları
+                                         B.4.2
+                                                 teknik olarak yapılacak işe uygun ortam koşullarına getirilmesini sağlar.     8. Çalışma alanında temizlik ve düzen
+                                                                                                                                  koşulları
+                                                 Çalışma alanı içerisinde işiyle ilgili olmayan malzemeleri ortamdan           9. Çalışma alanında ergonomik koşullar
+                                         B.4.3
+                                                 uzaklaştırır veya uzaklaştırılmasını sağlar.
+
+                                                 Çalışma alanı ile ilgili araç, gereç ve takımların yerlerini tanımlayarak
+            Çalışılan alanın işe uygun   B.4.4
+ B.4                                             yerlerinde bulundurur.
+            düzenlenmesini sağlamak
+                                                 İş    alanının      olumsuz       özelliklerinin   iyileştirilmesine    ve
+                                         B.4.5
+                                                 standartlaştırılmasına katkı verir.
+
+                                                 Çalışma sonunda, çalışma sahasını işin özelliklerine, etkisine ve bunlarla
+                                         B.4.6
+                                                 ilgili yöntemlere göre temizleyerek düzenler.
+
+                                                 Çalışma alanında kullanılmayan elektrikli araç, gereç ve takımların
+                                         B.4.7
+                                                 elektriğini keser.
+
+                                         B.4.8   Çalışma alanını, gerçekleştirilecek diğer işlemlere uygun şekilde bırakır.
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                                                                                        Sayfa 10
+
+Elektronik Güvenlik Sistemleri Elemanı (Seviye 4)                                                                                25UMS0852-4 / 10.10.2025 / 00
+Ulusal Meslek Standardı                                                                                                       Referans Kodu / Onay Tarihi / Rev. No
+
+
+ Görev      B. İş organizasyonu yapmak (devamı var)
+
+ İşlemler                             Başarım Ölçütleri
+                                                                                                                             Mesleki Bilgiler ve Uygulama Becerileri
+ Kod        Açıklama                  Kod     Açıklama
+
+                                              İş emri, süreç, fire/hata, ölçüm gibi formları işletme formatlarına uygun   10. İş süreçleri ile ilgili formlar ve özellikleri
+                                      B.5.1
+                                              olarak doldurur.                                                            11. Sunum ve raporlama süreçleri
+            Yapılan çalışmaların
+ B.5        form ve kayıtlarının              Doldurulan iş emri ve diğer formları varsa ilgili dijital sisteme girerek 12. Yazılı ve sözlü iletişim teknikleri
+                                      B.5.2                                                                               13. Çalışma alanına yönelik farklı uzmanlık
+            tutulmasını sağlamak              amirlerin kontrol ve onayına sunar.
+                                                                                                                              ihtiyaçlarını tespit etme
+                                      B.5.3   Amirin kontrol ve onayı sonrasında, formları varsa ilgili birimlere iletir.
+                                              Yapılan işlemlerin sonuçları hakkında işletme formatlarına uygun şekilde
+                                      B.6.1
+                                              raporlar hazırlar.
+                                              Gerçekleştirilemeyen işlemleri, nedenleri ile değerlendirerek, amire
+            Üst yönetime              B.6.2
+                                              raporlar.
+ B.6        bilgilendirme ve                  Tamamlanmış işlemler hakkında talep sahibi birime yazılı veya sözlü bilgi
+            raporlama yapmak          B.6.3
+                                              verir.
+                                              İşyeri çalışma kural ve yöntemlerine göre aksaklıkları üstlerine sözlü veya
+                                      B.6.4
+                                              yazılı olarak bildirir.
+
+                                              Çalışma alanı veya yürütülen işlemle ilgili yapılması gerekli elektrik
+                                      B.7.1   tesisat işlemleri için, yetkili meslek elemanı ile iletişim kurarak, bu
+                                              işlemlerin yapılmasını sağlar.
+
+                                              Yürürlükteki standartlara göre keşif yaparak elektronik güvenlik sistem
+            Sorumluluk alanı                  odalarının fiziksel konumlarını ve ısıtma, soğutma, nem gibi çevresel
+                                      B.7.2
+            dışındaki işlemler için           koşul düzenleyiciler ile ilgili işlemler için, bu alanda yetkili meslek
+ B.7                                          elemanı ile iletişim kurarak, gerekli işlemlerin yapılmasını sağlar.
+            diğer meslek elemanları
+            ile iletişim sağlamak
+                                              Telefon hatları ve internet bağlantıları ile ilgili işlemler için, bu alanda
+                                      B.7.3
+                                              yetkili meslek elemanı ile iletişim kurarak, işlemlerin yapılmasını sağlar.
+
+                                              Orta veya ileri düzey karmaşık ağ işlemleri için, bu alanda yetkili meslek
+                                      B.7.4
+                                              elemanı ile iletişim kurarak, işlemlerin yapılmasını sağlar.
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                                                                                                   Sayfa 11
+
+Elektronik Güvenlik Sistemleri Elemanı (Seviye 4)                                                                         25UMS0852-4 / 10.10.2025 / 00
+Ulusal Meslek Standardı                                                                                              Referans Kodu / Onay Tarihi / Rev. No
+
+
+ Görev      B. İş organizasyonu yapmak
+
+ İşlemler                           Başarım Ölçütleri
+                                                                                                                     Mesleki Bilgiler ve Uygulama Becerileri
+ Kod        Açıklama                Kod     Açıklama
+                                                                                                                     14. Arşivleme süreçleri
+                                            İş süreçlerinde kullanılacak yazılımları güvenli ve güncel olarak 15. Arşivleme yazılımlarının seçimi
+                                    B.8.1
+                                            bulundurulmasını sağlar.
+                                                                                                                     16. Arşivlerin güvenlik ve koruma önlemleri
+                                                                                                                     17. Kişisel verilerin korunması mevzuatına
+                                            İş süreçleri sonunda oluşan rapor, form ve benzeri kaynak materyalleri       uyumluluk
+            Dijital arşivleme       B.8.2   sonraki düzeylerde teknik aktarım amacıyla işletme kural ve yöntemlerine
+ B.8                                        uygun olarak arşivler.
+            yaptırmak
+
+
+                                            Dijital arşivin güvenlik ve koruma önlemlerini işletme kural ve
+                                    B.8.3
+                                            yöntemlerine göre uygular.
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                                                                               Sayfa 12
+
+Elektronik Güvenlik Sistemleri Elemanı (Seviye 4)                                                                              25UMS0852-4 / 10.10.2025 / 00
+Ulusal Meslek Standardı                                                                                                     Referans Kodu / Onay Tarihi / Rev. No
+
+
+ Görev      C. Elektronik güvenlik sistemleri alt yapısının oluşturulmasına destek vermek
+
+ İşlemler                              Başarım Ölçütleri
+                                                                                                                          Mesleki Bilgiler ve Uygulama Becerileri
+ Kod        Açıklama                   Kod     Açıklama
+                                               Güvenlik sistemleri ile ilgili risk değerlendirme çalışmalarına destek 1. Elektronik güvenlik sistemlerinin teknik
+            Elektronik güvenlik        C.1.1
+                                               verir.                                                                        özellikleri ve çalışma prensipleri
+            sistemlerinin kurulum
+ C.1                                           Elektronik güvenlik plan ve projesinin seçilen sisteme uyumlu olarak 2. Tesisat ve yerleşim planları bilgisi
+            planlamasına destek
+                                       C.1.2   hazırlanması için sistem ekipmanlarının yerleşim yerlerinin tespit 3. Tahliye ve anons sistemleri teknik
+            vermek
+                                               edilmesine katkıda bulunur.                                                   özellikleri ve çalışma prensipleri
+                                               Yapının içerisinde bulunan farklı alanlar için gerekli algılama ve uyarı 4. Kontrol panelleri kurulumu
+                                       C.2.1   ekipmanlarının yerleşim tespitlerinde bulunarak elektronik güvenlik plan 5. Temel seviye elektrik elektronik
+                                               ve projesini seçilen sisteme uyumlu olarak hazırlanmasına katkı sağlar. 6. Temel bilgisayar kullanımı
+                                                                                                                         7. Elektronik cihazları yapılandırma
+                                               Elektronik güvenlik sistemleri (yangın algılama ve uyarı, hırsız ihbar, 8. Algılama ve ihbar ekipmanları
+                                               otopark, bariyer ve otomatik kapı sistemleri, görüntü ve acil anons 9. Ses ve görüntü cihazları teknik özellikleri
+                                       C.2.2
+                                               sistemleri) ile bunlar üzerinde yürütülecek yazılım ihtiyaçlarının            ve çalışma prensipleri
+                                               belirlenmesine katkı sağlar.                                              10. Elektronik güvenlik cihazların
+                                                                                                                             yapılandırılması
+            Elektronik güvenlik                Yetkili ağ teknolojileri elemanı ile iş birliği içinde belirlenen
+                                                                                                                         11. Elektronik güvenlik sistemlerinin kurulum
+            sistemleri alt yapısının   C.2.3   gereksinimlere uygun elektronik güvenlik alt yapısına ait bir bağlantı ve
+                                                                                                                             tasarımı ve planlaması
+ C.2        donanımsal ve yazılımsal           ağ planı oluşturulmasına katkı sağlar.
+                                                                                                                         12. Elektronik güvenlik sistemlerinde ağ
+            olarak planlanmasına               Seçilen elektronik güvenlik cihazlarının ve yazılımların teknik               bağlantısı ve uzaktan erişim planlaması
+            katkı sağlamak             C.2.4   özelliklerinin (sensör tipi, kayıt süresi ve benzeri) ihtiyaçlara
+                                               uygunluğunu analiz edilmesine katkı sağlar.
+                                               Seçilen elektronik güvenlik cihazları ve yazılımlarının, mevcut işletme
+                                       C.2.5   donanım ve yazılımları ile satın alınacak diğer ürünlerle uyumluluğunun
+                                               kontrol edilmesine katkı sağlar.
+                                               Elektronik güvenlik plan ve projesine uygun satın alma sürecinde işletme
+                                       C.2.6   kural ve yöntemlerine göre onaylama mekanizmasında kendisine düşen
+                                               görevleri yerine getirir.
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                                                                                               Sayfa 13
+
+Elektronik Güvenlik Sistemleri Elemanı (Seviye 4)                                                                                  25UMS0852-4 / 10.10.2025 / 00
+Ulusal Meslek Standardı                                                                                                       Referans Kodu / Onay Tarihi / Rev. No
+
+
+  Görev      D. Elektronik güvenlik sistemlerinin kurulum faaliyetlerini gerçekleştirmek
+
+  İşlemler                            Başarım Ölçütleri
+                                                                                                                             Mesleki Bilgiler ve Uygulama Becerileri
+  Kod        Açıklama                 Kod     Açıklama
+                                                                                                                            1. Teknik dokümanları okuma ve analiz etme
+                                      D.1.1   Elektronik güvenlik sistem tasarımında belirtilmiş olan malzeme listesine
+                                              göre talep formu doldurarak malzemeleri depodan talep eder.                   2. Elektronik güvenlik sistemlerinde
+                                                                                                                               yerleşim planı
+                                              Montajı yapılacak elektronik güvenlik sistemi cihazlarının montaj 3. Elektronik güvenlik sistemlerinde bağlantı
+                                      D.1.2   kılavuzları ile diğer teknik dokümanları (montaj resmi, parça listesi ve         ve montaj özellikleri
+                                              devre şemaları) inceler.
+                                                                                                                            4. Montaj bileşenlerini konumlama
+             Elektronik güvenlik              Sistem kurulumu yapılacak yapı içerisinde bulunan farklı alanlar için 5. Montaj tekniklerini uygulama
+             sisteminin montajını     D.1.3   elektronik güvenlik sisteminin bileşenlerinin algılama mesafesi, hızı, açısı, 6. Elektronik güvenlik sistemlerinin
+  D.1                                         uygulama alanı gibi özelliklerine göre yerleşim tespitlerini yapar.
+             yapmak                                                                                                            işlevselliğini test etme
+                                              Yerleşim planına, montaj kılavuzlarına ve diğer teknik dokümanlara göre 7. Elektronik güvenlik cihazlarının ve
+                                      D.1.4   sistem ekipmanlarının, kontrol panellerinin ve tekrarlama kontrol                yazılımlarının teknik uygunluğunu analiz
+                                              panellerinin montajını gerçekleştirir.                                           etme
+
+                                      D.1.5   Elektronik güvenlik sistemine ait sesli ve ışıklı uyarı cihazlarının
+                                              bağlantılarını gerçekleştirir.
+                                      D.1.6   Elektronik güvenlik tahliye ve anons sistemleri ile entegrasyonlarını
+                                              sağlar.
+                                      D.2.1   Elektronik güvenlik sistemleri kurulumunu fiziksel olarak test eder.
+                                      D.2.2   Yeni bileşenleri daha önce kontrol edilmiş bir ortamda dener.
+
+                                      D.2.3   Çevre birimlerinin işlevlerini kullanarak, işletim sistemi üzerinde sorunsuz
+                                              çalıştıklarını doğrular.
+             Elektronik güvenlik
+  D.2
+             sistemini test etmek     D.2.4   Fiziksel kurulum sonrası sunucu ve tüm elektronik güvenlik sistemlerinin
+                                              çalışmasını kontrol eder.
+
+                                      D.2.5   Ortak kullanıma sunulacak cihazların işletmenin diğer donanım ve
+                                              yazalım ile çalışması için yapılandırılmasına katkıda bulunur.
+                                      D.2.6   Sistemlere bağlı olan ortak donanımların erişimlerini kontrol eder.
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                                                                                      Sayfa 14
+
+Elektronik Güvenlik Sistemleri Elemanı (Seviye 4)                                                                                 25UMS0852-4 / 10.10.2025 / 00
+Ulusal Meslek Standardı                                                                                                        Referans Kodu / Onay Tarihi / Rev. No
+
+
+Görev      E. Otopark ve kartlı geçiş sistemlerinin kurulum faaliyetlerini gerçekleştirmek
+
+İşlemler                            Başarım Ölçütleri
+                                                                                                                               Mesleki Bilgiler ve Uygulama Becerileri
+Kod        Açıklama                 Kod      Açıklama
+
+                                             Elektronik güvenliği sağlanacak yapı içerisinde bulunan otopark, bariyer ve       1. Otopark, bariyer ve otomatik kapı
+                                             otomatik kapı sistemleri gerekli bileşenlerinin ekipman hızı, kapı uzunluğu,         sistemleri teknik özellikleri ve çalışma
+                                    E.1.1
+                                             ağırlığı ve elektrik tesisatına uygun yerleşim tespitlerinin yapılmasına katkı       prensipleri
+           Otopark, bariyer ve               sağlar.                                                                           2. Kartlı ve turnike geçiş sistemleri ve
+           otomatik kapı                     Otopark, bariyer, otomatik kapı sistemleri ve çevre ekipmanları tasarımında          Personel Devam Kontrol (PDKS)
+           sistemlerinin kurulum    E.1.2    belirtilmiş olan malzeme listesine göre talep formu doldurarak malzemeleri           sistemleri teknik özellikleri ve çalışma
+E.1                                                                                                                               prensipleri
+           faaliyetlerini                    depodan talep eder.
+           gerçekleştirmek                   Montajı yapılacak otopark, bariyer ve otomatik kapı sistemleri ile çevre
+                                    E.1.3    ekipmanlarına ait montaj kılavuzları, montaj resimleri, parça listeleri ve
+                                             devre şemaları gibi teknik dokümanların temin edilmesini sağlar.
+                                             Yerleşim planına göre görüntü ve acil anons sistemleri merkez kontrol
+                                    E.1.4
+                                             panellerinin ve dağıtım birimlerinin montaj işlemlerinin yapar.
+                                             Elektronik güvenliğin sağlanacağı yapı içerisindeki Kartlı Geçiş, Personel
+                                             Devam Kontrol Sistemleri (PDKS), kartlı okuyucu, parmak izi ve yüz
+                                    E.2.1    tanıma gibi biyometrik okuyucular ve turnike sistemlerinin gerekli
+                                             bileşenlerinin yerleşim tespitlerini, gerekiyorsa elektrik tesisatı çekilmesini
+           Kartlı Geçiş, Personel            sağlayarak yapar.
+           Devam Kontrol                     Kartlı Geçiş, Personel Devam Kontrol Sistemleri (PDKS) ve Turnike
+           Sistemleri (PDKS),       E.2.2    Sistemleri tasarımında belirtilmiş olan malzeme listesine göre talep formu
+E.2        turnike sistemlerinin             doldurarak malzemeleri depodan talep eder.
+           kurulum faaliyetlerini            Montajı yapılacak Kartlı Geçiş, Personel Devam Kontrol Sistemleri
+           gerçekleştirmek                   (PDKS), Turnike sistemleri ve çevre ekipmanları montaj kılavuzları ile
+                                    E.2.3
+                                             diğer teknik dokümanlarının (montaj resmi, parça listesi ve devre şemaları)
+                                             alınmasını sağlar.
+                                             Yerleşim planına göre kartlı geçiş, personel devam kontrol sistemleri
+                                    E.2.4    (PDKS) ve turnike sistemleri merkez kontrol panellerinin ve dağıtım
+                                             birimlerinin montaj işlemlerini yapar.
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                                                                                                  Sayfa 15
+
+Elektronik Güvenlik Sistemleri Elemanı (Seviye 4)                                                                                 25UMS0852-4 / 10.10.2025 / 00
+Ulusal Meslek Standardı                                                                                                      Referans Kodu / Onay Tarihi / Rev. No
+
+
+ Görev      F. Elektronik güvenlik sistemlerinin bakım ve onarım faaliyetlerini gerçekleştirmek (devamı var)
+
+ İşlemler                             Başarım Ölçütleri
+                                                                                                                         Mesleki Bilgiler ve Uygulama Becerileri
+ Kod        Açıklama                  Kod     Açıklama
+                                                                                                                         1. Bakım faaliyetleri ile ilgili sözleşme ve formlar
+                                      F.1.1   Elektronik güvenlik sistemlerinin kullanım zamanlarını dikkate alarak
+                                                                                                                         2. Güvenlik sistemlerinde periyodik bakım
+                                              bakım ve temizlik faaliyetlerinin planlanmasına katkı sağlar.
+                                                                                                                            durumları ve bileşenleri
+                                                                                                                         3. Arıza bildirim formlarını okuma ve analiz etme
+                                      F.1.2   Bakım planının tanımlanan zamanlarda gerçekleştirilmesini sağlar.
+            Koruyucu ve periyodik                                                                                        4. Mekanik parça arızalarını tespit etme ve
+            bakım faaliyetlerinin                                                                                           giderme
+ F.1                                  F.1.3   Sistem kullanıcılarından geri bildirim toplanmasını sağlar.
+            yürütülmesini sağlamak                                                                                       5. Cihaz ve bağlantı arızalarını tespit etme ve
+                                      F.1.4   Güç ve çevresel koşulların Elektronik Güvenlik Sistemlerine etkilerini        giderme
+                                              inceler.                                                                   6. Yedekleme sistemleri
+                                              Elektronik güvenlik cihazlarının donanım ve yazılımının stabil ve          7. Elle standart yedekleme
+                                      F.1.5
+                                              güncel çalışmasını kontrol ederek gerekli önlemleri alır.
+
+                                      F.2.1   Kullanıcılarla iletişim kurarak kişisel ve ortak kullanımdaki elektronik
+                                              güvenlik sistemleri ile ilgili sorun hakkında genel bilgi alır.
+
+                                      F.2.2   Sorunun ne zaman, hangi işlem sırasında veya sonrasında oluştuğu
+                                              konusunda bilgi alır.
+
+                                      F.2.3   Elektronik güvenlik donanımlarının verdiği olası sesli veya yazılı hata
+            Elektronik güvenlik               bildirimleri konusunda bilgi alır.
+ F.2        sistemlerinin sorunları
+                                      F.2.4   Güç ve çevresel koşulların varsa elektronik güvenlik donanımlarına
+            hakkında bilgi toplamak
+                                              olan olumsuz etkilerinin tespit edilmesine katkı sağlar.
+
+                                      F.2.5   Tespit edilen sesli veya yazılı hata bildirimlerinin anlamlarını, teknik
+                                              dokümanlardan ve internet araştırmalarından faydalanarak analiz eder.
+
+                                              Kendi deneyimleri, dijital arşivdeki daha önce karşılaşılan
+                                      F.2.6   sorun/çözüm kayıtları, teknik dokümanlar, internet araştırmaları ve
+                                              amir direktiflerinden faydalanarak olası sorunları belirler.
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                                                                                         Sayfa 16
+
+Elektronik Güvenlik Sistemleri Elemanı (Seviye 4)                                                                              25UMS0852-4 / 10.10.2025 / 00
+Ulusal Meslek Standardı                                                                                                     Referans Kodu / Onay Tarihi / Rev. No
+
+
+Görev      F. Elektronik güvenlik sistemlerinin bakım ve onarım faaliyetlerini gerçekleştirmek
+
+İşlemler                               Başarım Ölçütleri
+                                                                                                                          Mesleki Bilgiler ve Uygulama Becerileri
+Kod        Açıklama                    Kod     Açıklama
+                                                                                                                          8. Otomatik yedekleme
+                                       F.3.1   Elektronik güvenlik donanımlarının elektrik bağlantılarını ve hattan
+                                                                                                                          9. Veri saklama ve kurtarma
+                                               enerji gelişini kontrol ederek, gerekli enerji beslemesini sağlar.
+                                                                                                                          10. Koruyucu periyodik bakım
+                                                                                                                          11. Sistem test yazılımları
+                                               Elektronik güvenlik donanımlarının birbirleriyle ile olan veri
+                                       F.3.2   bağlantılarının uygun kablolar ile doğru bağlantı noktalarına              12. Kritik sistem işlemleri
+                                               yapılmasını sağlar.
+
+                                               Elektronik güvenlik donanımlarına ait kasa kapaklarının açılarak kasa
+           Basit bağlantı              F.3.3   içerisinin olası yabancı cisim, toz, sıvı teması ve benzeri durumlardan
+F.3        problemlerini ve fiziksel           arındırılmasını sağlar.
+           sorunları gidermek
+                                               Kırık, çatlak, yanık veya sıvı teması gibi etkenlerle tamir edilemeyecek
+                                       F.3.4   düzeyde fiziksel hasara maruz kalan elektronik güvenlik
+                                               donanımlarının ve dâhili bileşenlerinin yenileri ile değiştirilmesini
+                                               sağlar.
+
+                                               Monte edilebilir bileşenlerden oluşan elektronik güvenlik
+                                       F.3.5   donanımlarına ait kasaların içindeki güç ve veri kablolarının teknik
+                                               dokümanlara uygun şekilde takılı olmasını sağlar.
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                                                                                             Sayfa 17
+
+Elektronik Güvenlik Sistemleri Elemanı (Seviye 4)                                                                               25UMS0852-4 / 10.10.2025 / 00
+Ulusal Meslek Standardı                                                                                                    Referans Kodu / Onay Tarihi / Rev. No
+
+
+ Görev      G. Mesleki gelişim faaliyetlerini yürütmek
+
+ İşlemler                                Başarım Ölçütleri
+                                                                                                                         Mesleki Bilgiler ve Uygulama Becerileri
+ Kod        Açıklama                     Kod     Açıklama
+
+                                                 Günlük deneyim ve gözlemler çerçevesinde kendisinin ve ekibindeki       1. Kendisinin ve ekibinin eğitim ihtiyaçlarını
+                                         G.1.1                                                                              tespiti
+                                                 elemanların eğitim ihtiyaçlarının konusunu, içeriğini tespit eder.
+            Eğitim planlaması ve                                                                                         2. Kariyer gelişim süreçleri
+            organizasyonu                        Periyodik ve bir defaya özgü eğitimleri zaman planlaması açısından      3. Mesleki portföy oluşturma, değerlendirme ve
+ G.1                                     G.1.2
+            çalışmalarını                        değerlendirir.                                                             güncelleme
+            gerçekleştirmek                                                                                              4. Mesleki kaynaklar
+                                                 Çalışanların tespit ettiği ihtiyaçlar çerçevesinde düzenlenen eğitim
+                                         G.1.3                                                                           5. Yetişkin eğitimi yöntemlerini uygulama
+                                                 programlarına katılımını sağlar.
+                                                                                                                         6. Temel hizmet içi eğitim programı hazırlama
+                                                 Sektörel gelişmeleri ve mesleki gelişim sağlayacak etkinlikleri takip      ve sunma
+                                         G.2.1
+            Kişisel mesleki gelişimini           eder
+ G.2
+            sağlamak                             Kariyer hedeflerine yönelik eğitimler, çalışmalar ve faaliyetlere
+                                         G.2.2
+                                                 katılarak mesleki gelişimini oluşturur.
+
+                                         G.3.1   Bilgi ve deneyimlerini birlikte çalıştığı kişilere aktarır.
+            Ekibinin mesleki
+ G.3
+            gelişimini desteklemek               Yeni ekip üyelerinin yetişmeleri ve daha yetkin hale gelmelerine iş
+                                         G.3.2
+                                                 süreçleri kapsamında destek verir.
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                                                                                    Sayfa 18
+
+Elektronik Güvenlik Sistemleri Elemanı (Seviye 4)                25UMS0852-4 / 10.10.2025 / 00
+Ulusal Meslek Standardı                                        Referans Kodu / Onay Tarihi / Rev. No
+
+3.2. Kullanılan Araç, Gereç ve Ekipmanlar
+
+  1.  Akıllı telefon veya tablet
+  2.  Anten kablosu
+  3.  Antistatik eleman
+  4.  Bağlama aparatları ve elemanları (cıvata, somun, vida, perçin ve benzerleri)
+  5.  Bilgisayar, ilgili yazılımlar ve donanım elemanları
+  6.  Crimping aleti, çeşitli kablolar, kablo başlığı, kablo kesme makası, kablo soyma ve
+      sonlandırma aparatları, izoleli kablo yüksüğü ve susta/kablo kılavuzu ve benzeri
+  7. Çeşitli markalama kalemleri ve markalama etiketleri, etiketleme makinaları
+  8. DC ayarlı güç kaynakları
+  9. Dimmer
+  10. Elektrik izole malzemeleri ve elektrik/elektronik test ve ölçüm cihazları (ampermetre
+      çeşitleri, avometre, güç analizörü, pensampermetre, haberleşme kablo ölçüm/test cihazı,
+      ohmmetre, voltmetre, wattmetre, akım transformatörü, çok fonksiyonlu test cihazı ve
+      benzeri)
+  11. Ethernet kablo test cihazı
+  12. Faz kalemi/kontrol kalemi ve faz sırası kontrol cihazı
+  13. Fiber optik test cihazları
+  14. Flaşör
+  15. Güç ve izolasyon transformatörü
+  16. Havya ve diğer lehim ısıtıcısı çeşitleri, lehim, lehim pastası, lehim pompaları
+  17. Hoparlör
+  18. IP kamera test cihazı
+  19. Kablosuz sinyal test cihazı
+  20. Kişisel koruyucu donanımlar (yalıtkan baret, yalıtkan eldiven, çelik burunlu ayakkabı
+      ve yüksekte çalışma için emniyet kemeri gibi işe uygun diğer donanımlar)
+  21. Konnektörler (değişik tiplerde)
+  22. Kontrol, hata/fire formları
+  23. Kırıcı ve delici makineler
+  24. Kumanda devre elemanları (stop, start butonu, kontaktör, zaman rölesi, aşırı akım
+      rölesi)
+  25. Merdiven
+  26. Mikrofon
+  27. Mikser
+  28. Osiloskop
+  29. Sinyal jeneratörü
+  30. Soketler
+  31. Termal kamera
+  32. Termik manyetik şalter, kaçak akım koruma rölesi, yangın koruma rölesi, sigorta,
+      minyatür devre kesici ve benzeri
+  33. Temel el aletleri (tornavida takımları, pense, yan keski alyan, açık, yıldız, lokma takımı,
+      tork anahtar takımı ve benzeri)
+  34. Topraklama ekipmanı (topraklama elektrotu (çubuk), şeridi ve benzeri)
+  35. UPS (kesintisiz güç kaynağı)
+  36. Uyarı levhaları
+  37. UV ışık kaynağı
+  38. Yükselteç (amplifikatör)
+  39. Yangın söndürme tüpü
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                       Sayfa 19
+
+Elektronik Güvenlik Sistemleri Elemanı (Seviye 4)             25UMS0852-4 / 10.10.2025 / 00
+Ulusal Meslek Standardı                                    Referans Kodu / Onay Tarihi / Rev. No
+
+3.3. Tutum ve Davranışlar
+
+  1. Acil durum türleri ve acil durum talimatlarına uygun davranmak
+  2. Acil durumlarda sakin ve soğukkanlı davranmak
+  3. Amirine doğru ve zamanında bilgi aktarmak
+  4. Bilgi ve tecrübesi dâhilinde karar vermek
+  5. Çalışma ortamında potansiyel risklere/tehlikelere karşı duyarlı olmak
+  6. Çalışma zamanını iş emrine uygun şekilde etkili ve verimli kullanmak
+  7. Çalıştığı alanı temiz tutmak
+  8. Çevre, kalite ve İSG mevzuatında yer alan düzenlemeleri benimsemek
+  9. Deneyimlerini iş arkadaşlarına aktarmak
+  10. Doğal kaynak kullanımı ve geri kazanım konusunda duyarlı olmak
+  11. Görevi ile ilgili yenilikleri takip etmek ve izlemek
+  12. İşyerine ait araç, gereç ve ekipmanın kullanımına özen göstermek
+  13. İşyeri hiyerarşi ilişkisine saygı göstermek
+  14. Kendi ve diğer kişilerin güvenliğini gözetmek
+  15. Sorumluluklarına uygun iş disiplinine sahip olmak
+  16. Sorumluluklarını bilmek, zamanında yerine getirmek
+  17. Sorumluluğunda çalışanların meslekî gelişimlerini sağlama konusunda istekli olmak
+  18. Süreç kalitesine özen göstermek
+  19. Talimat ve kılavuzlara uygun davranmak
+  20. Tehlike durumlarını dikkatle algılayıp değerlendirmek
+  21. Tehlikeli durumları vakit kaybetmeden ilgililere bildirmek
+  22. Yetkisi dâhilinde olmayan teknik sorunlar hakkında amirlerini bilgilendirmek
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                  Sayfa 20
+
+[Dosya: Ek-2 Elektronik Güvenlik Sistemleri Uzmanı (Seviye 5).docx]
+
+Ek-2
+
+ELEKTRONİK GÜVENLİK SİSTEMLERİ UZMANI (SEVİYE 5) ULUSAL MESLEK
+                         STANDARDI
+
+
+
+    Meslek:                                 Elektronik Güvenlik Sistemleri Uzmanı
+
+
+
+
+    Seviye:                                 51
+
+
+
+
+    Referans Kodu:                          25UMS0853-5
+
+
+
+
+                                            Bilişim, Güvenlik ve Elektronik İşverenleri
+    Standardı Hazırlayan Kuruluş(lar):
+                                            Sendikası
+
+
+
+
+    Standardı Doğrulayan Sektör
+                                            MYK Elektrik ve Elektronik Sektör Komitesi
+    Komitesi:
+
+
+
+
+    MYK Yönetim Kurulu Onay Tarih/
+                                            10/10/2025 Tarihli ve 2025/110 Sayılı Karar
+    Sayı:
+
+
+
+
+    Resmî Gazete Tarih/Sayı:                7/12/2025 - 33100
+
+
+
+
+    Revizyon No:                            00
+
+
+
+                     TERİMLER, SİMGELER VE KISALTMALAR
+
+Mesleğin yeterlilik seviyesi, 8 seviyeli Türkiye Yeterlilikler Çerçevesine göre seviye 5 olarak
+1
+
+
+belirlenmiştir.
+
+© Meslekî Yeterlilik Kurumu, 2025                                                      Sayfa 1
+
+Elektronik Güvenlik Sistemleri Uzmanı (Seviye 5)            25UMS0853-5 / 10.10.2025 / 00
+Ulusal Meslek Standardı                                   Referans Kodu / Onay Tarihi / Rev. No
+
+ACİL DURUM: Yapının tamamında veya bir kısmında meydana gelebilecek veya iş yerini
+dışarıdan etkileyebilecek yangın, patlama, tehlikeli kimyasal maddelerden kaynaklanan
+yayılım, zehirlenme, salgın hastalık, radyoaktif sızıntı, sabotaj ve doğal afet gibi ivedilikle
+müdahale gerektiren olayları,
+
+AS-BUILT: Bir yapının veya sistemin gerçek inşa edildikten sonraki nihai hâlini belgeleyen
+uygulama projesini,
+
+DARBE SENSÖRÜ: Bir nesneye fiziksel bir darbe geldiğinde bunu algılayarak alarm veren
+sensörü,
+
+ELEKTRONİK GÜVENLİK SİSTEMLERİ: Elektronik cihazlarla yapının güvenliğini
+sağlamak amacıyla kullanılan sistemleri,
+
+ELEKTRONİK GÜVENLİK CİHAZLARI: Güvenlik sağlamak amacıyla kullanılan
+elektronik güvenlik kameraları, pır hareket dedektör, ısı ve duman dedektörü, ışın
+dedektörleri, manyetik kontak, su basma dedektörü, panik butonu, darbe sensörü, harici ve
+dahili sirenler ve benzeri cihazları,
+
+ELLE STANDART YEDEKLEME: Verilerin manuel olarak yedeklenmesi işlemini,
+
+ETİKET: Üretilen maddeleri tanıtıcı her türlü yazılı veya basılı bilgi, marka, damga ve
+işaretleri içeren ve ürünlerle birlikte sunulan veya ambalajında basılı bulunan tanıtım
+bildirimini,
+
+FIRMWARE: Elektronik cihazların donanımını çalıştıran ve kontrol eden sabit yazılımları,
+
+GÜVENLİK YAZILIMLARI: Bilgisayar sistemlerini ve verilerini korumak için kullanılan
+yazılımları,
+
+HARİCİ VE DAHİLİ SİRENLER: Güvenlik ihlallerinde sesli uyarı veren iç ve dış mekân
+sirenlerini,
+
+HIRSIZ ALGILAMA EKİPMANLARI: İzinsiz girişleri algılayarak alarm veren cihazları,
+
+ISCO: Uluslararası Standart Meslek Sınıflamasını,
+
+ISI VE DUMAN DEDEKTÖRÜ: Ortamdaki ısı veya duman seviyesindeki anormallikleri
+algılayarak yangın alarmı veren cihazları,
+
+IŞIN DEDEKTÖRLERİ: İki nokta arasında gönderilen ışınların kesilmesi durumunda alarm
+veren cihazları,
+
+İSG: İş Sağlığı ve Güvenliğini,
+
+KALİBRASYON: Doğruluğundan emin olunan (izlenebilirliği sağlanmış) referans ölçüm
+cihazı ile doğruluğundan emin olunamayan bir ölçüm cihazını mukayese ederek ölçüm
+sonuçlarını raporlama işlemini,
+
+KANAL: Kablo taşıyan koruyucuyu,
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                      Sayfa 2
+
+Elektronik Güvenlik Sistemleri Uzmanı (Seviye 5)                25UMS0853-5 / 10.10.2025 / 00
+Ulusal Meslek Standardı                                       Referans Kodu / Onay Tarihi / Rev. No
+
+KARTLI GEÇİŞ: Bir yapıda yetkilendirilmiş kişilere verilen, kapı, turnike, asansör gibi giriş
+noktalarında bulunan okuyuculara yaklaştırılarak veya geçirilerek giriş izni sağlayan manyetik
+şeritli, çipli veya radyo frekansı ile tanımlama teknolojisi ile çalışan güvenlik sistemini,
+
+KİŞİSEL KORUYUCU DONANIM (KKD): Kişilerce bir veya birden fazla sağlık ve
+güvenlik riskine karşı korunmak amacıyla giyilmek veya tutulmak üzere tasarlanmış ve imal
+edilmiş donanımı,
+
+KONTROL PANELLERİ: Güvenlik sistemlerinin merkezi yönetim ve kontrolünü sağlayan
+panelleri,
+
+KRITİK SİSTEM İŞLEMLERİ: Güvenlik ve işletim açısından hayati öneme sahip olan
+işlemlerini,
+
+KUMANDA DEVRE ELEMANI: Elektrik ve elektronik sistemlerde bir mekanizmayı veya
+süreci kontrol etmek amacıyla kullanılan butonlar, anahtarlar, kontaktörler, röleler, zaman
+röleleri, sensörler, sigortalar, termik röleler, elektronik devre elemanları ve sinyal lambaları gibi
+cihazları,
+
+MANYETİK KONTAK: Kapı veya pencerenin açılmasıyla devreden çıkan ve alarmı
+tetikleyen manyetik sensörleri,
+
+MEKANİK KAPILAR: Genellikle manuel veya otomatik olarak açılıp kapanan fiziksel
+kapıları,
+
+OTOPARK, BARIYER, VE OTOMATİK KAPI SİSTEMLERİ: Araç giriş çıkışını kontrol
+eden otomatik sistemleri,
+
+PANİK BUTONU: Acil durumlarda kullanıcının elle basarak yardım çağrısı yapmasını
+sağlayan butonu,
+
+PANO: Bir sistemin çalışması için elektriksel aygıtların içinde olduğu kutuyu/dolabı,
+
+PERSONEL DEVAM KONTROL (PDKS) VE TURNİKE GEÇİŞ SİSTEMLERİ:
+Çalışanların giriş-çıkışlarını kontrol eden ve kayıt altına alan sistemleri,
+
+PIR HAREKET DEDEKTÖRÜ: Ortamdaki hareketleri algılayarak alarm veren pasif infraret
+dedektörleri,
+
+PROJE: Bir ekibin, özgün bir yapı veya özgün bir proses üretim sistemini gerçekleştirmek
+üzere, başlangıcı ve bitişi belirli bir süre ve sınırlı bir finansman içinde, birtakım kaynaklar
+kullanarak, müşteri memnuniyetini, kaliteyi ve olası riskleri yönetmek koşuluyla, tanımlanmış
+teknik ve ticari hedefler doğrultusunda özgün bir planı başlatma, yürütme, kontrol etme ve
+sonuca bağlama sürecini,
+
+PUANTAJ: Çalışanların mesai sürelerinin, giriş-çıkış saatlerinin, fazla mesai, izin, tatil ve
+diğer çalışma durumlarının kaydedilmesi ve bu verilerin işlenerek maaş, prim, ek ödeme gibi
+unsurların hesaplanmasında kullanılan bir rapor veya çizelgeyi,
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                           Sayfa 3
+
+Elektronik Güvenlik Sistemleri Uzmanı (Seviye 5)             25UMS0853-5 / 10.10.2025 / 00
+Ulusal Meslek Standardı                                    Referans Kodu / Onay Tarihi / Rev. No
+
+RAMAK KALA OLAY: İş yerinde meydana gelen, çalışan, iş yeri ya da ekipmanını zarara
+uğratma potansiyeli olduğu halde zarara uğratmayan olayı,
+
+RİSK DEĞERLENDİRMESİ: İş yerinde var olan ya da dışarıdan gelebilecek tehlikelerin
+belirlenmesi, bu tehlikelerin riske dönüşmesine yol açan faktörler ile tehlikelerden kaynaklanan
+risklerin analiz edilerek derecelendirilmesi ve kontrol tedbirlerinin kararlaştırılması amacıyla
+yapılması gerekli çalışmaları,
+
+RİSK: Tehlikeden kaynaklanacak kayıp, yaralanma ya da başka zararlı sonuç meydana gelme
+ihtimalini,
+
+SES VE GÖRÜNTÜ KAYIT CİHAZLARI: Güvenlik amacıyla ortamın ses ve görüntüsünü
+kaydeden cihazları,
+
+SESLİ VE IŞIKLI UYARI CİHAZLARI: Tehlike anında sesli ve ışıklı uyarı veren cihazları,
+
+SU BASMA DEDEKTÖRÜ: Su sızıntılarını algılayarak alarm veren dedektörleri,
+
+SÜRDÜRÜLEBİLİRLİK: Doğanın ve gelecek kuşakların kendi gereksinimlerine cevap
+verme yeteneklerini tehlikeye atmadan, çevresel, ekonomik ve sosyal günlük ihtiyaçların temin
+edilmesini ve kalkınmayı,
+
+TAHLİYE VE ANONS SİSTEMLERİ: Acil durumlarda bina tahliyesi için kullanılan sesli
+anons sistemlerini,
+
+TEHLİKE: İş yerinde var olan ya da dışarıdan gelebilecek, çalışanı veya iş yerini
+etkileyebilecek zarar veya hasar verme potansiyelini,
+
+TEKRARLAMA KONTROL PANELİ: Yangın alarm sistemlerinde ana kontrol panelinin
+verilerini ve alarm durumlarını uzak bir noktadan izlemeye, sistem üzerinde kontroller
+yapmaya, alarm susturma veya sıfırlama gibi işlemleri gerçekleştirmeye olanak tanıyan bir ara
+birimini,
+
+TESİSAT VE YERLEŞİM PLANLARI: Bina içindeki tüm tesisatın ve güvenlik
+ekipmanlarının yerleşimini gösteren planları,
+
+VERİ SAKLAMA KURTARMA: Veri kaybını önlemek için yedekleme ve geri yükleme
+işlemlerini kapsayan sistemleri,
+
+YANGIN ALGILAMA VE İHBAR SİSTEMLERİ: Ortamdaki yangın tehlikesini
+algılayarak ihbar eden sistemleri,
+
+ifade eder.
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                       Sayfa 4
+
+Elektronik Güvenlik Sistemleri Uzmanı (Seviye 5)            25UMS0853-5 / 10.10.2025 / 00
+Ulusal Meslek Standardı                                   Referans Kodu / Onay Tarihi / Rev. No
+
+1. GİRİŞ
+
+Elektronik Güvenlik Sistemleri Uzmanı (Seviye 5) Ulusal Meslek Standardı 19/10/2015 tarihli
+ve 29507 sayılı Resmî Gazete’de yayımlanan Ulusal Meslek Standartlarının ve Ulusal
+Yeterliliklerin Hazırlanması Hakkında Yönetmelik ve 27/11/2007 tarihli ve 26713 sayılı Resmî
+Gazete’de yayımlanan Mesleki Yeterlilik Kurumu Sektör Komitelerinin Kuruluş, Görev,
+Çalışma Usul ve Esasları Hakkında Yönetmelik hükümlerine göre MYK’nın görevlendirdiği
+Bilişim, Güvenlik ve Elektronik İşverenleri Sendikası tarafından hazırlanmış, sektördeki ilgili
+kurum ve kuruluşların görüşleri alınarak değerlendirilmiş ve MYK Elektrik ve Elektronik
+Sektör Komitesi tarafından incelendikten sonra MYK Yönetim Kurulunca onaylanmıştır.
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                      Sayfa 5
+
+Elektronik Güvenlik Sistemleri Uzmanı (Seviye 5)                25UMS0853-5 / 10.10.2025 / 00
+Ulusal Meslek Standardı                                       Referans Kodu / Onay Tarihi / Rev. No
+
+2. MESLEK TANITIMI
+2.1. Meslek Tanımı
+Elektronik Güvenlik Sistemleri Uzmanı (Seviye 5) iş sağlığı ve güvenliği ile çevre koruma
+önlemleri, kalite gereklilikleri ve sürdürülebilirlik uygulamaları çerçevesinde elektronik
+güvenlik sistemlerinin alt yapısının donanımsal ve yazılımsal olarak planlanmasını yapan,
+elektronik güvenlik, algılama ve uyarı, otopark, bariyer ve otomatik kapı, kartlı geçiş, personel
+devam kontrol sistemlerinin kurulum ve test faaliyetleri ile koruyucu ve periyodik bakım
+faaliyetlerini yürüten, sistem ile ilgili sorunların tespit ve çözümünü yapan, çalışmalarına ait
+ilgili kayıt, arşivleme ve raporlama faaliyetlerini yürüten ve mesleki gelişimine ilişkin
+faaliyetlerde bulunan nitelikli kişidir.
+2.2. Mesleğin Meslek Sınıflandırma Sistemlerindeki Yeri
+
+ISCO 08: 3114 (Elektronik mühendisliği teknisyenleri)
+
+2.3. Mesleğe Yönelik Özel Düzenlemeler
+
+2872 sayılı Çevre Kanunu ve yürürlükteki alt mevzuatı.
+4857 sayılı İş Kanunu ve yürürlükteki alt mevzuatı.
+5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu ve yürürlükteki alt mevzuatı.
+6331 sayılı İş Sağlığı ve Güvenliği Kanunu ve yürürlükteki alt mevzuatı.
+6356 sayılı Sendikalar ve Toplu İş Sözleşmesi Kanunu ve yürürlükteki alt mevzuatı.
+6698 sayılı Kişisel Verilerin Korunması Kanunu ve yürüklükteki alt mevzuatı.
+*Mesleğin icrasına yönelik İSG, Çevre ve diğer konulardaki mevzuata uyulması esastır.
+
+2.4. Çalışma Ortamı ve Koşulları
+Elektronik Güvenlik Sistemleri Uzmanı (Seviye 5) güvenlik sistemleri ile ilgili kurulum, bakım
+ve servis hizmetleri sunan kuruluşlarla bu hizmetleri kısmen veya tamamen kendi bünyesinde
+sağlayan her tür kurum ve kuruluşta çalışabilir.
+Elektronik Güvenlik Sistemleri Uzmanı (Seviye 5) konutlar, işletmeler, endüstriyel tesisler gibi
+elektronik güvenlik sistemlerinin kurulum ve bakım faaliyetlerinin yürütüldüğü yerlerde açık
+veya kapalı alanlarda çalışabilir. Çalışma ortamında sıcaklık farkı, gürültü, toz, yüksekte
+çalışma, elektrik çarpması gibi olumsuz durum ve koşullara maruz kalabilir. Esnek veya
+vardiyalı çalışma sistemine göre çalışabilir. Elektronik güvenliğinin sağlanacağı yapının
+kapsamına göre Elektronik Güvenlik Elemanı (Seviye 4) personelini yönlendirir.
+Çalışmalarında hizmet alan müşteriler, güvenlik görevlileri, bilgi ve iletişim teknolojisi ile ilgili
+mühendis ve teknik personeller, yapı ve inşaat ekipleri ile iletişim kurar ve koordinasyon
+halinde çalışır.
+Mesleğin icrası esnasında iş sağlığı ve güvenliği önlemlerinin alınmasını gerektiren kaza ve
+yaralanma riskleri bulunmaktadır. Mesleğe yönelik olarak ortaya çıkabilecek risklerle
+kaynağında mücadele edilir ve gerekli iş sağlığı ve güvenliği tedbirlerine uyularak bu riskler
+bertaraf edilebilir. Risklerin tamamen ortadan kaldırılamadığı durumlarda ise işveren tarafından
+sağlanan uygun kişisel koruyucu donanım kullanarak çalışır.
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                           Sayfa 6
+
+Elektronik Güvenlik Sistemleri Uzmanı (Seviye 5)                                                                          25UMS0853-5 / 10.10.2025 / 00
+Ulusal Meslek Standardı                                                                                                 Referans Kodu / Onay Tarihi / Rev. No
+
+3. MESLEK PROFİLİ
+
+3.1. Görevler, İşlemler, Başarım Ölçütleri, Mesleki Bilgiler ve Uygulama Becerileri
+
+ Görev      A. İş sağlığı ve güvenliği, çevre koruma önlemleri, kalite gereklilikleri ve sürdürülebilirlik önlemlerini uygulamak (devamı var)
+
+ İşlemler                              Başarım Ölçütleri
+                                                                                                                               Mesleki Bilgiler ve Uygulama Becerileri
+ Kod        Açıklama                   Kod     Açıklama
+                                                                                                                               1. İş sağlığı ve güvenliğinde işverenlerin ve
+                                       A.1.1   İş sağlığı ve güvenliği ile ilgili önlemleri göz önünde bulundurarak
+                                                                                                                                  çalışanların hukuki yükümlülükleri
+                                               kendisini ve çevresindekileri riske atmayacak şekilde çalışır.
+                                                                                                                               2. Araç, gereç ve ekipmanların güvenli
+                                                                                                                                  kullanımı ile ilgili talimat ve prosedürler ve
+                                       A.1.2   İş yerindeki makine araç ve gereçlerini ve ilgili donanımlarını sağlık ve
+                                                                                                                                  bunları iş süreçlerine uygulama
+                                               güvenlik işaretlerine ve talimatlarına göre kullanarak çalışır.
+                                                                                                                               3. Kişisel koruyucu donanım türleri, kullanım
+                                                                                                                                  ve bakım özellikleri
+                                               Çalışma ortamında iş süreçlerine göre uygun ve işveren tarafından
+                                       A.1.3                                                                                   4. Kişisel koruyucu donanımları doğru bir
+                                               sağlanan kişisel koruyucu donanımları talimatlara uygun kullanarak
+                                               çalışır.                                                                           şekilde seçme, kullanma ve muhafaza etme
+            İş sağlığı ve güvenliği                                                                                            5. Sağlık ve güvenlik işaretleri
+ A.1        önlemlerini uygulamak
+                                               Kendisini ve çevresini etkileyeceğini gözlemlediği tehlike, risk ve             6. Çalışma ortamındaki risk ve tehlikeleri
+                                       A.1.4
+                                               ramak kala olayları yazılı ve/veya sözlü olarak ilgililere raporlar.               belirleme yöntem ve teknikleri temel bilgisi
+                                                                                                                               7. Acil durum türleri ve acil durum talimatlarına
+                                       A.1.5   Acil durum planında belirtilen hususlar dâhilinde alınan önleyici ve               uygun davranma
+                                               sınırlandırıcı tedbirleri uygular.                                              8. Çalışma alanının iş sağlığı ve güvenliği
+                                                                                                                                  açısından kontrolü ile uygunsuzluk ve
+                                       A.1.6   İş yerinde İSG ile ilgili karşılaştığı acil durumları ilgili kişilere iletir.      eksikliklerin bildirilmesi
+
+
+                                       A.1.7   Risk değerlendirme çalışmalarında gözlem ve görüşlerini ilgililere iletir.
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                                                                                                Sayfa 7
+
+Elektronik Güvenlik Sistemleri Uzmanı (Seviye 5)                                                                      25UMS0853-5 / 10.10.2025 / 00
+Ulusal Meslek Standardı                                                                                             Referans Kodu / Onay Tarihi / Rev. No
+
+
+ Görev      A. İş sağlığı ve güvenliği ve çevre koruma önlemleri, kalite gereklilikleri ve sürdürülebilirlik önlemlerini uygulamak
+
+ İşlemler                              Başarım Ölçütleri
+                                                                                                                              Mesleki Bilgiler ve Uygulama Becerileri
+ Kod        Açıklama                   Kod      Açıklama
+
+                                                İş süreçlerinde olası çevre tehlike ve risklere karşı belirlenmiş önlemleri   9. Çevre korumaya ilişkin önlemler ve alınan
+                                       A.2.1
+                                                uygular.                                                                          önlemlerin iş süreçlerinde uygulanması
+                                                İş süreçlerinde ortaya çıkan atıkların (kablolar ve benzeri) tasnifini        10. Kalite sağlamadaki teknik prosedürler
+                                       A.2.2                                                                                  11. Enerji verimliliği uygulamaları
+                                                talimatlara göre yapar.
+                                                İş süreçlerinde ortaya çıkan atık malzemelerin bertarafını talimatlara        12. Kaynak kullanımında temel tasarruf
+            Çevre koruma               A.2.3                                                                                      uygulamaları
+ A.2                                            göre gerçekleştirir.
+            önlemlerini uygulamak
+                                                                                                                              13. Sürdürülebilirlik politika ve programları
+                                                Çalıştığı ortamdaki geri kazanılabilir materyallerin toplanmasına ve
+                                       A.2.4
+                                                muhafazasına ilişkin belirlenen önlemleri uygular.
+
+                                                Geri dönüşümü olan atıkların teslim işlemlerini talimatlara göre
+                                       A.2.5
+                                                gerçekleştirir.
+                                                Yürütülen işlerde belirlenmiş kalite gerekliliklerine uygun olarak
+                                       A.3.1
+                                                çalışır.
+                                                Kontrol sonuçlarına göre belirlediği ve yetkisi dâhilinde olan
+                                       A.3.2
+            Kalite gerekliliklerinin            uygunsuzlukları giderir.
+ A.3
+            uygulamak                           Kontrol sonuçlarına göre yetkisi dâhilinde olmayan ve gideremediği
+                                       A.3.3
+                                                uygunsuzlukları amirine/ilgililere iletir.
+                                                İş süreçlerinin iyileştirilmesine yönelik görüş ve önerilerini amirine
+                                       A.3.4
+                                                iletir.
+                                                Sürdürülebilirlik politika ve programları çerçevesinde kaynak
+                                       A.4.1    kullanımına ve israfına yönelik belirlenmiş tasarruf ve geri kazanım
+                                                yöntemlerini uygular.
+            Sürdürülebilirlik
+ A.4                                            Enerji verimliliği sağlayan ekipman, araç veya yöntemleri talimatlara
+            önlemlerini uygulamak      A.4.2
+                                                uygun şekilde kullanarak çalışır.
+                                                 Sürdürülebilirlik ile ilgili iyileştirme önerilerini ilgili birim veya
+                                       A.4.3
+                                                sorumlulara iletir.
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                                                                         Sayfa 8
+
+Elektronik Güvenlik Sistemleri Uzmanı (Seviye 5)                                                                     25UMS0853-5 / 10.10.2025 / 00
+Ulusal Meslek Standardı                                                                                            Referans Kodu / Onay Tarihi / Rev. No
+
+
+Görev      B. İş organizasyonu yapmak (devamı var)
+
+İşlemler                            Başarım Ölçütleri
+                                                                                                                                Mesleki Bilgiler ve Uygulama Becerileri
+Kod        Açıklama                 Kod     Açıklama
+
+                                            İşletme yöntem, kural ve formatlarına uygun olarak iş emirlerini                    1. İş emri türleri, formatları ve içerikleri
+                                    B.1.1                                                                                       2. İş emrinin alınması ve uygulanması
+                                            sistemden/ilgili birimden/amirinden alır.
+                                            Gelen iş emirlerinin içerdiği işlemlere dair mevcut durum hakkında ilgili              süreçleri
+           İş emirlerini almak      B.1.2
+B.1                                         kaynaklardan bilgi toplar.                                                          3. İş planlaması yapma
+                                                                                                                                4. Stok takibi yapma ve malzeme tedarik
+                                            Edindiği bilgilere göre iş emirlerindeki işlerin teknik özelliklerine dair ilgili      süreçleri
+                                    B.1.3
+                                            amirle gerektiğinde değerlendirme yapar.
+                                            Aldığı iş emirlerine ve topladığı bilgilere göre yapılacak faaliyetlerin
+                                    B.2.1
+                                            sınıflamasını ve sıralamasını yaparak tahmini işlem sürelerini saptar.
+                                            İş emrine konu olan bilgisayar ve diğer cihaz donanımlarının özelliklerine
+                                    B.2.2   ve ortam koşullarına göre, uygun çalışma alanının (donanımların bulunduğu
+                                            alan veya özel atölye) yerine karar verir.
+           İş planlaması yapmak
+B.2
+                                            Yaptığı sıralama ve belirlediği tahmini işlem sürelerini esas alarak eldeki iş
+                                    B.2.3   gücü ve zaman kapasitesine göre işletme formatına uygun şekilde iş planını
+                                            yaparak amirine onaylatır.
+                                            İş planını gerektiğinde, değişen koşullara ve amirin yönlendirmesine göre
+                                    B.2.4
+                                            revize eder.
+                                            Onaylanmış iş planlamasına göre ekipler/personel arasında iş dağılımı
+                                    B.3.1
+                                            yapar.
+
+                                    B.3.2   İşlerin özelliklerine göre gerekli durumlarda işlere nezaret eder.
+           Personel yönlendirmesi
+B.3        yapmak                           İşe yönlendirdiği personelin; ilgili faaliyete uygun, iş güvenliği tedbir ve
+                                    B.3.3   donanımlarını kontrol edip eksikleri tamamlayarak gerçekleştirilen işleri
+                                            denetler.
+                                            Kendisine tanınan yetki ve sorumluluklar çerçevesinde personelin idari
+                                    B.3.4
+                                            işlemlerini yürütür.
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                                                                          Sayfa 9
+
+Elektronik Güvenlik Sistemleri Uzmanı (Seviye 5)                                                                      25UMS0853-5 / 10.10.2025 / 00
+Ulusal Meslek Standardı                                                                                             Referans Kodu / Onay Tarihi / Rev. No
+
+Görev      B. İş organizasyonu yapmak (devamı var)
+
+İşlemler                                Başarım Ölçütleri
+                                                                                                                                 Mesleki Bilgiler ve Uygulama Becerileri
+Kod        Açıklama                     Kod     Açıklama
+                                                Sorumlu olduğu depo kapsamında, sarf malzemesi, donanım ve aletler için          1. Çalışma alanının işe uygunluğunu tespit
+                                        B.4.1   işletme kural ve yöntemlerine uygun şekilde ve belirlenen ölçütlere göre            etme
+                                                stok takibi yapar.                                                               2. Araç, gereç ve ekipmanların çalışma
+                                                Stok takibine ve iş planlamasına göre ilgili görevliden veya amirden                alanında depolama ve yerleşim düzenleri
+                                        B.4.2
+           Faaliyetler için araç,               malzeme, donanım ve hizmet talebinde bulunur.                                    3. Çalışma alanında güvenlik koşulları
+           gereç ve donanım temin               Tedarik edilen malzeme, donanım ve hizmetin kabul ve/veya teslim                 4. Çalışma alanında temizlik ve düzen
+B.4                                     B.4.3                                                                                       koşulları
+           etmek                                işlemlerine destek verir.
+                                                Yapılacak işle ilgili araç, gereç ve takımların çalışma durumunu, garanti        5. Çalışma alanında ergonomik koşullar
+                                        B.4.4   belgesini ve teknik dokümanlarını kontrol ederek teknik talimatlarına göre
+                                                işe hazırlar.
+                                                Kalibrasyon durumu ve kayıtlarını kontrol ederek, varsa ölçümleme
+                                        B.4.5
+                                                ihtiyaçlarını ilgili birime bildirir.
+                                                Çalışmaların kesintisiz ve uygun şekilde sürdürülmesi için, çalışma alanını
+                                        B.5.1
+                                                inceleyerek özelliklerini ve çalışma noktalarının kapsamını belirler.
+                                                Çalışma alanının, kapsamına ve belirlenen özelliklerine göre, emniyet ve
+                                        B.5.2
+                                                teknik olarak yapılacak işe uygun ortam koşullarına getirilmesini sağlar.
+                                                Çalışma alanı içerisinde işiyle ilgili olmayan malzemeleri ortamdan
+                                        B.5.3
+                                                uzaklaştırır veya uzaklaştırılmasını sağlar.
+                                                Çalışma alanı ile ilgili araç, gereç ve takımların yerlerini tanımlayarak
+                                        B.5.4
+           Çalışılan alanın işe uygun           yerlerinde bulundurur.
+B.5
+           düzenlenmesini sağlamak              İş alanının olumsuz özelliklerinin iyileştirilmesine ve standartlaştırılmasına
+                                        B.5.5
+                                                katkıda bulunur.
+                                                Çalışma sonunda, çalışma sahasını işin özelliklerine, etkisine ve bunlarla
+                                        B.5.6
+                                                ilgili yöntemlere göre temizleyerek düzenler.
+                                                Çalışma alanında kullanılmayan elektrikli araç, gereç ve takımların
+                                        B.5.7
+                                                elektriğini keser.
+
+                                        B.5.8   Çalışma alanını, gerçekleştirilecek diğer işlemlere uygun şekilde bırakır.
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                                                                         Sayfa 10
+
+Elektronik Güvenlik Sistemleri Uzmanı (Seviye 5)                                                                         25UMS0853-5 / 10.10.2025 / 00
+Ulusal Meslek Standardı                                                                                                Referans Kodu / Onay Tarihi / Rev. No
+
+
+Görev      B. İş organizasyonu yapmak (devamı var)
+
+İşlemler                                 Başarım Ölçütleri
+                                                                                                                             Mesleki Bilgiler ve Uygulama Becerileri
+Kod        Açıklama                      Kod     Açıklama
+                                                                                                                             6. İş süreçleri ile ilgili formlar ve özellikleri
+                                                 İş emri, süreç, fire/hata, ölçüm gibi formları işletme formatlarına
+                                         B.6.1                                                                               7. Sunum ve raporlama süreçleri
+                                                 uygun olarak doldurur.
+                                                                                                                             8. Yazılı ve sözlü iletişim teknikleri
+                                                                                                                             9. Çalışma alanına yönelik farklı uzmanlık
+           Yapılan çalışmaların form     B.6.2   Kendisine bağlı ekiplerin doldurduğu formları kontrol eder.                    ihtiyaçlarını tespit etme
+           ve kayıtlarının tutulmasını
+B.6
+           sağlamak                              Doldurulan iş emri ve diğer formları varsa ilgili dijital sisteme girerek
+                                         B.6.3
+                                                 amirlerin kontrol ve onayına sunar.
+
+                                                 Amirin kontrol ve onayı sonrasında, formları varsa ilgili birimlere
+                                         B.6.4
+                                                 iletir.
+
+                                                 Yapılan işlemlerin sonuçları hakkında işletme formatlarına uygun
+                                         B.7.1
+                                                 şekilde raporlar hazırlar.
+
+           Üst yönetime                          Gerçekleştirilemeyen işlemleri, nedenleri ile değerlendirerek, amire
+                                         B.7.2
+           bilgilendirme ve                      raporlar.
+B.7
+           raporlama yapmak                      Tamamlanmış işlemler hakkında talep sahibi birime yazılı veya sözlü
+                                         B.7.3
+                                                 bilgi verir.
+
+                                                 İş yeri çalışma kural ve yöntemlerine göre aksaklıkları üstlerine sözlü
+                                         B.7.4
+                                                 veya yazılı olarak bildirir.
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                                                                            Sayfa 11
+
+Elektronik Güvenlik Sistemleri Uzmanı (Seviye 5)                                                                      25UMS0853-5 / 10.10.2025 / 00
+Ulusal Meslek Standardı                                                                                             Referans Kodu / Onay Tarihi / Rev. No
+
+
+Görev      B. İş organizasyonu yapmak
+
+İşlemler                             Başarım Ölçütleri
+                                                                                                                            Mesleki Bilgiler ve Uygulama Becerileri
+Kod        Açıklama                  Kod     Açıklama
+
+                                             Çalışma alanı veya yürütülen işlemle ilgili yapılması gerekli elektrik         10. Arşivleme süreçleri
+                                     B.8.1   tesisat işlemleri için, yetkili meslek elemanı ile iletişim kurarak, bu        11. Arşivleme yazılımlarının seçimi
+                                             işlemlerin yapılmasını sağlar.                                                 12. Arşivlerin güvenlik ve koruma önlemleri
+                                                                                                                            13. Kişisel verilerin korunması mevzuatına
+                                             Yürürlükte olan standartlar doğrultusunda keşif işlemlerini yaparak
+                                                                                                                                uyumluluk
+                                             elektronik güvenlik sistem fiziksel konumlarını ve ısıtma, soğutma,
+                                     B.8.2   nem gibi çevresel koşul düzenleyiciler ile ilgili işlemler için, bu alanda
+                                             yetkili meslek elemanı ile iletişim kurarak, gerekli işlemlerin
+                                             yapılmasını sağlar.
+           Sorumluluk alanı
+           dışındaki işlemler için           Telefon hatları ve internet bağlantıları ile ilgili işlemler için, bu alanda
+B.8                                  B.8.3   yetkili meslek elemanı ile iletişim kurarak, işlemlerin yapılmasını
+           diğer meslek elemanları
+                                             sağlar.
+           ile iletişim sağlamak
+                                     B.8.4   Orta veya ileri düzey karmaşık ağ işlemleri için, bu alanda yetkili
+                                             meslek elemanı ile iletişim kurarak, işlemlerin yapılmasını sağlar.
+                                             Bilgisayar donanım ve yazılımlarının temin edilmesi için, satın alma
+                                     B.8.5   alanında yetkili meslek elemanı ile iletişim sağlayarak, tedarik
+                                             işlemlerinin yapılmasını sağlar.
+                                             Kullanıcı ihtiyaçlarını karşılamak üzere orta veya ileri düzey karmaşık
+                                     B.8.6   yazılım yapılandırma işlemleri için, bu alanda yetkili meslek elemanı
+                                             ile iletişim kurarak, işlemlerin yapılmasını sağlar.
+
+                                     B.9.1   İş süreçlerinde kullanılacak yazılımları güvenli ve güncel olarak
+                                             bulundurulmasını sağlar.
+           Dijital arşivleme                 İş süreçleri sonunda oluşan rapor, form ve benzeri kaynak materyalleri
+B.9                                  B.9.2   sonraki düzeylerde teknik aktarım amacıyla işletme kural ve
+           yaptırmak
+                                             yöntemlerine uygun olarak arşivler.
+
+                                     B.9.3   Dijital arşivin güvenlik ve koruma önlemlerini işletme kural ve
+                                             yöntemlerine göre uygular.
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                                                                         Sayfa 12
+
+Elektronik Güvenlik Sistemleri Uzmanı (Seviye 5)                                                                     25UMS0853-5 / 10.10.2025 / 00
+Ulusal Meslek Standardı                                                                                            Referans Kodu / Onay Tarihi / Rev. No
+
+
+  Görev      C. Elektronik güvenlik sistemleri alt yapısını oluşturmak (devamı var)
+
+  İşlemler                              Başarım Ölçütleri
+                                                                                                                           Mesleki Bilgiler ve Uygulama Becerileri
+  Kod        Açıklama                   Kod     Açıklama
+
+                                        C.1.1   Güvenlik sistemleri ile ilgili risk değerlendirmesi yapar.                 1. Elektronik güvenlik sistemlerinin teknik
+             Elektronik güvenlik                                                                                               özellikleri ve çalışma prensipleri
+  C.1        sistemlerinin kurulum              Elektronik güvenlik plan ve projesinin seçilen sisteme uyumlu olarak       2. Tesisat ve yerleşim planları bilgisi
+             planlamasını yapmak        C.1.2
+                                                hazırlanması için sistem ekipmanlarının yerleşim yerlerini tespit eder.    3. Tahliye ve anons sistemleri teknik özellikleri
+                                                                                                                               ve çalışma prensipleri
+                                                Yapının içerisinde bulunan farklı alanlar için gerekli algılama ve uyarı
+                                                                                                                           4. Kontrol panelleri kurulumu
+                                        C.2.1   ekipmanlarının yerleşim tespitlerini yaparak elektronik güvenlik plan
+                                                                                                                           5. Temel seviye elektrik elektronik
+                                                ve projesini seçilen sisteme uyumlu olarak hazırlar.
+                                                                                                                           6. Temel bilgisayar kullanımı
+                                                İşletmenin elektronik güvenlik sistemleri (yangın algılama ve uyarı,       7. Elektronik cihazları yapılandırma
+                                                hırsız ihbar, otopark, bariyer ve otomatik kapı sistemleri, görüntü ve     8. Algılama ve ihbar ekipmanları (elektronik
+                                        C.2.2
+                                                acil anons sistemleri) ile bunlar üzerinde yürütülecek yazılım                 güvenlik kameraları, pır hareket dedektör, ısı
+                                                ihtiyaçlarını belirler.                                                        ve duman dedektörü, ışın dedektörleri,
+             Elektronik Güvenlik                Yetkili ağ teknolojileri elemanı ile iş birliği içinde belirlenen              manyetik kontak, su basma dedektörü, panik
+             Sistemleri alt yapısının   C.2.3   gereksinimlere uygun elektronik güvenlik alt yapısına ait bir bağlantı         butonu, darbe sensörü, harici ve dahili sirenler
+             donanımsal ve                      ve ağ planı oluşturulmasını sağlar.                                            ve benzeri)
+  C.2        yazılımsal olarak                                                                                             9. Ses ve görüntü cihazları teknik özellikleri ve
+             planlanmasını yapmak               Seçilen elektronik güvenlik cihazlarının ve yazılımların teknik                çalışma prensipleri
+                                        C.2.4   özelliklerinin (sensör tipi, kayıt süresi ve benzeri) ihtiyaçlara          10. Elektronik güvenlik cihazların yapılandırılması
+                                                uygunluğunu analiz eder.                                                   11. Elektronik güvenlik sistemlerinin kurulum
+                                                                                                                               tasarımı ve planlaması
+                                                Seçilen elektronik güvenlik cihazları ve yazılımlarının, mevcut işletme
+                                                                                                                           12. Elektronik güvenlik sistemlerinde ağ bağlantısı
+                                        C.2.5   donanım ve yazılımları ile satın alınacak diğer ürünlerle
+                                                                                                                               ve uzaktan erişim planlaması
+                                                uyumluluğunun kontrol edilmesini sağlar.
+
+                                                Elektronik güvenlik plan ve projesine uygun satın alma sürecinde
+                                        C.2.6   işletme kural ve yöntemlerine göre onaylama mekanizmasında
+                                                kendisine düşen görevleri yerine getirir.
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                                                                         Sayfa 13
+
+Elektronik Güvenlik Sistemleri Uzmanı (Seviye 5)                                                                   25UMS0853-5 / 10.10.2025 / 00
+Ulusal Meslek Standardı                                                                                          Referans Kodu / Onay Tarihi / Rev. No
+
+
+  Görev      C. Kuruluşun elektronik güvenlik sistemleri alt yapısını oluşturmak
+
+  İşlemler                             Başarım Ölçütleri
+                                                                                                                         Mesleki Bilgiler ve Uygulama Becerileri
+  Kod        Açıklama                  Kod     Açıklama
+                                               Satın alınan elektronik güvenlik cihazlarını işletme kural ve             13. Teknik dokümanları okuma ve analiz etme
+                                       C.3.1   yöntemlerine göre teslim alınması için gerekli görevlendirmeleri          14. Elektronik güvenlik sistemlerinde yerleşim
+                                               yapar.                                                                        planı
+                                                                                                                         15. Elektronik güvenlik sistemlerinde bağlantı ve
+                                               Temin ve tedarik sürecinin, işletme kural ve yöntemlerine uygun
+                                                                                                                             montaj özellikleri
+                                       C.3.2   şekilde ve planlanan zaman çerçevesinde tamamlanmasını sağlamak
+                                                                                                                         16. Montaj bileşenlerini konumlama
+                                               için gerekli denetimleri yapar.
+             Donanım ve yazılımlarla                                                                                     17. Montaj tekniklerini uygulama
+             ilgili tedarik ve temin           Cihazların yazılım kurulum paketleri ile varsa lisans belgeleri ve ürün   18. Elektronik güvenlik sistemlerinin işlevselliğini
+  C.3        süreçlerini organize                                                                                            test etme
+                                       C.3.3   anahtarlarını satın alma türüne uygun biçimde teslim alınıp
+             etmek                             alınmadığını kontrol eder.                                                19. Elektronik güvenlik cihazlarının ve
+                                                                                                                             yazılımlarının teknik uygunluğunu analiz etme
+                                               Kullanım kılavuzlarının, fatura nüshalarının ve garanti belgelerinin
+                                       C.3.4   işletme kurallarına ve yöntemlerine uygun şekilde saklanıp
+                                               saklanmadığını kontrol eder.
+                                               Elektronik güvenlik donanımlarının envanterinin ve demirbaş
+                                       C.3.5
+                                               kayıtlarının tutulmasını sağlar.
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                                                                       Sayfa 14
+
+Elektronik Güvenlik Sistemleri Uzmanı (Seviye 5)                                                                     25UMS0853-5 / 10.10.2025 / 00
+Ulusal Meslek Standardı                                                                                            Referans Kodu / Onay Tarihi / Rev. No
+
+
+  Görev      D. Elektronik güvenlik sistemlerinin kurulum faaliyetlerini gerçekleştirmek (devamı var)
+
+  İşlemler                            Başarım Ölçütleri
+                                                                                                                              Mesleki Bilgiler ve Uygulama Becerileri
+  Kod        Açıklama                 Kod     Açıklama
+                                                                                                                              1. Teknik dokümanları okuma ve analiz etme
+                                      D.1.1   Elektronik güvenlik sistem tasarımında belirtilmiş olan malzeme listesine       2. Elektronik güvenlik sistemlerinde yerleşim
+                                              göre talep formu doldurarak malzemeleri depodan talep eder.
+                                                                                                                                 planı
+                                              Montajı yapılacak elektronik güvenlik sistemi cihazlarının montaj               3. Elektronik güvenlik sistemlerinde bağlantı
+                                      D.1.2   kılavuzları ile diğer teknik dokümanları (montaj resmi, parça listesi ve           ve montaj özellikleri
+                                              devre şemaları) inceler.                                                        4. Montaj bileşenlerini konumlama
+                                                                                                                              5. Montaj tekniklerini uygulama
+                                              Sistem kurulumu yapılacak yapı içerisinde bulunan farklı alanlar için
+             Elektronik güvenlik      D.1.3                                                                                   6. Elektronik güvenlik sistemlerinin
+                                              elektronik güvenlik sisteminin bileşenlerinin algılama mesafesi, hızı, açısı,
+             sisteminin montajını             uygulama alanı gibi özelliklerine göre yerleşim tespitlerini yapar.              işlevselliğini test etme
+  D.1
+             yapmak
+                                              Yerleşim planına, montaj klavuzlarına ve diğer teknik dokümanlara göre
+                                      D.1.4   sistem ekipmanlarının, kontrol panellerinin ve tekrarlama kontrol
+                                              panellerinin montajını gerçekleştirir.
+
+                                      D.1.5   Elektronik güvenlik sistemine ait sesli ve ışıklı uyarı cihazlarının
+                                              bağlantılarını gerçekleştirir
+
+                                      D.1.6   Elektronik güvenlik tahliye ve anons sistemleri ile entegrasyonlarını
+                                              sağlar.
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                                                                        Sayfa 15
+
+Elektronik Güvenlik Sistemleri Uzmanı (Seviye 5)                                                              25UMS0853-5 / 10.10.2025 / 00
+Ulusal Meslek Standardı                                                                                     Referans Kodu / Onay Tarihi / Rev. No
+
+
+  Görev      D. Elektronik güvenlik sistemlerinin kurulum faaliyetlerini gerçekleştirmek
+
+  İşlemler                            Başarım Ölçütleri
+                                                                                                                    Mesleki Bilgiler ve Uygulama Becerileri
+  Kod        Açıklama                 Kod     Açıklama
+
+                                              Elektronik güvenlik sistemleri kurulumunu fiziksel olarak test        7.  Teknik dokümanları okuma ve analiz etme
+                                      D.2.1
+                                              edilmesini sağlar.                                                    8.  Elektronik güvenlik sistemlerinde yerleşim
+                                              Yeni bileşenlerin daha önce kontrol edilmiş bir ortamda denenmesini       planı
+                                      D.2.2                                                                         9. Elektronik güvenlik sistemlerinde bağlantı ve
+                                              sağlar.
+                                              İşletmenin belirlediği standartlara göre tanılama yazılımları ile         montaj özellikleri
+                                      D.2.3   sistemin sorunsuz çalıştığını doğrulayarak tanılama raporlarının      10. Montaj bileşenlerini konumlama
+                                              kaydedilmesini sağlar.                                                11. Montaj tekniklerini uygulama
+                                              Çevre birimlerinin işlevlerini kullanarak, işletim sistemi üzerinde   12. Elektronik güvenlik sistemlerinin
+                                      D.2.4                                                                             işlevselliğini test etme
+                                              sorunsuz çalıştıklarını doğrular.
+                                                                                                                    13. Elektronik güvenlik cihazlarının ve
+             Elektronik güvenlik              Fiziksel kurulum sonrası sunucu ve tüm elektronik güvenlik
+  D.2                                 D.2.5                                                                             yazılımlarının teknik uygunluğunu analiz
+             sistemleri test etmek            sistemlerinin çalışmasını kontrol eder.
+                                                                                                                        etme
+                                              Ortak kullanıma sunulacak cihazların işletmenin diğer donanım ve
+                                      D.2.6
+                                              yazalım ile çalışması için yapılandırılmasına katkı sağlar.
+                                              Sistemlere bağlı olan ortak donanımların erişimlerinin kontrol
+                                      D.2.7
+                                              edilmesini sağlar.
+
+                                      D.2.8   Test sonuçlarını değerlendirilmesine katkı sağlar.
+
+                                              Uygulama işlemleri tamamlanmış olan sistemlere ait projelerin
+                                      D.2.9   uygulamaya göre farklılıkları olması durumunda düzeltme (As-Built)
+                                              projelerine katkıda bulunarak proje birimine iletir.
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                                                                 Sayfa 16
+
+Elektronik Güvenlik Sistemleri Uzmanı (Seviye 5)                                                                      25UMS0853-5 / 10.10.2025 / 00
+Ulusal Meslek Standardı                                                                                             Referans Kodu / Onay Tarihi / Rev. No
+
+
+  Görev      E. Otopark ve kartlı geçiş sistemlerinin kurulum faaliyetlerini gerçekleştirmek (devamı var)
+
+  İşlemler                             Başarım Ölçütleri
+                                                                                                                            Mesleki Bilgiler ve Uygulama Becerileri
+  Kod        Açıklama                  Kod     Açıklama
+                                               Elektronik güvenliği sağlanacak yapı içerisinde bulunan otopark,             1. Otopark, bariyer ve otomatik kapı sistemleri
+                                               bariyer ve otomatik kapı sistemleri gerekli bileşenlerinin ekipman hızı,        teknik özellikleri ve çalışma prensipleri
+                                       E.1.1   kapı uzunluğu, ağırlığı ve elektrik tesisatına uygun yerleşim tespitlerini   2. Kartlı ve turnike geçiş sistemleri ve Personel
+                                               yapar.                                                                          Devam Kontrol (PDKS) sistemleri teknik
+                                                                                                                               özellikleri ve çalışma prensipleri
+                                               Onaylanmış otopark, bariyer ve otomatik kapı sistemleri projesine göre
+                                       E.1.2                                                                                3. HGS yazılımları bilgisi
+                                               iş planları ve emirlerini tanımlayarak iş organizasyonu yapar.
+                                               Otopark, bariyer, otomatik kapı sistemleri ve çevre ekipmanları
+             Otopark, bariyer ve
+                                       E.1.3   tasarımında belirtilmiş olan malzeme listesine göre talep formu
+             otomatik kapı
+                                               doldurarak malzemeleri depodan talep eder.
+             sistemlerinin kurulum
+  E.1
+             faaliyetlerini                    Montajı yapılacak otopark, bariyer ve otomatik kapı sistemleri ile çevre
+             gerçekleştirmek.          E.1.4   ekipmanlarına ait montaj kılavuzları, montaj resimleri, parça listeleri ve
+                                               devre şemaları gibi teknik dokümanların temin edilmesini sağlar.
+                                               Yerleşim planına göre görüntü ve acil anons sistemleri merkez kontrol
+                                       E.1.5   panellerinin ve dağıtım birimlerinin montaj işlemlerinin yapar.
+                                               Otopark, bariyer ve otomatik kapı sistemleri, plaka tanıma ekipmanları
+                                               ve yazılımları ile HGS ürün ve yazılımlarının entegrasyonunu
+                                       E.1.6   sağlayarak, işletmenin belirlediği plaka tanımlarını KVKK uyumuna
+                                               dikkat ederek sisteme girilmesine katkı sağlar.
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                                                                          Sayfa 17
+
+Elektronik Güvenlik Sistemleri Uzmanı (Seviye 5)                                                                       25UMS0853-5 / 10.10.2025 / 00
+Ulusal Meslek Standardı                                                                                              Referans Kodu / Onay Tarihi / Rev. No
+
+
+  Görev      E. Otopark ve kartlı geçiş sistemlerinin kurulum faaliyetlerini gerçekleştirmek
+
+  İşlemler                             Başarım Ölçütleri
+                                                                                                                             Mesleki Bilgiler ve Uygulama Becerileri
+  Kod        Açıklama                  Kod     Açıklama
+
+                                               Elektronik güvenliğin sağlanacağı yapı içerisindeki Kartlı Geçiş,             4. Otopark, bariyer ve otomatik kapı sistemleri
+                                               Personel Devam Kontrol Sistemleri (PDKS), kartlı okuyucu, parmak                 teknik özellikleri ve çalışma prensipleri
+                                       E.2.1   izi ve yüz tanıma gibi biyometrik okuyucular ve turnike sistemlerinin         5. Kartlı ve turnike geçiş sistemleri ve Personel
+                                               gerekli bileşenlerinin yerleşim tespitlerini, gerekiyorsa elektrik tesisatı      Devam Kontrol (PDKS) sistemleri teknik
+                                               çekilmesini sağlayarak yapar.                                                    özellikleri ve çalışma prensipleri
+                                                                                                                             6. HGS yazılımları bilgisi
+                                               Kartlı Geçiş, Personel Devam Kontrol Sistemleri (PDKS) ve Turnike
+                                       E.2.2   Sitemleri projesine göre iş planları ve emirlerini tanımlayarak iş
+                                               organizasyonu yapar.
+
+                                                Kartlı Geçiş, Personel Devam Kontrol Sistemleri (PDKS), Turnike
+                                       E.2.3   Sistemleri ve çevre ekipmanları tasarımında belirtilmiş olan malzeme
+             Kartlı Geçiş, Personel
+                                               listesine göre talep formu doldurarak malzemeleri depodan talep eder.
+             Devam Kontrol
+  E.2
+             Sistemleri (PDKS),                Montajı yapılacak Kartlı Geçiş, Personel Devam Kontrol Sistemleri
+             Turnike Sistemlerinin             (PDKS) ve Turnike sistemleri ve çevre ekipmanları montaj kılavuzları
+             kurulum faaliyetlerini    E.2.4
+                                               ile diğer teknik dokümanlarının (montaj resmi, parça listesi ve devre
+             gerçekleştirmek.                  şemaları) alınmasını sağlar.
+
+                                               Yerleşim planına göre Personel Devam Kontrol Sistemleri (PDKS) ve
+                                       E.2.5   Turnike sistemleri merkez kontrol panellerinin ve dağıtım birimlerinin
+                                               montaj işlemlerini yapar.
+                                               Personelin giriş çıkışlarını tespit ederek puantaja teşkil edecek şekilde
+                                               Personel Devam Kontrol Sistemlerine (PDKS) işletmenin belirlediği
+                                       E.2.6   personel isimlerini KVKK uyumlu sisteme tanımlayarak elektronik
+                                               güvenlik izleme merkezleri ile entegrasyonlarının yapılmasına katkı
+                                               sağlar.
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                                                                           Sayfa 18
+
+Elektronik Güvenlik Sistemleri Uzmanı (Seviye 5)                                                                  25UMS0853-5 / 10.10.2025 / 00
+Ulusal Meslek Standardı                                                                                         Referans Kodu / Onay Tarihi / Rev. No
+
+
+Görev      F. Elektronik güvenlik sistemlerinin bakım faaliyetlerini gerçekleştirmek (devamı var)
+
+İşlemler                            Başarım Ölçütleri
+                                                                                                                     Mesleki Bilgiler ve Uygulama Becerileri
+Kod        Açıklama                 Kod     Açıklama
+
+                                            Yedekleme gereksinimlerini, zamanlarını, yöntemlerini ve saklama         1.  Bakım faaliyetleri ile ilgili sözleşme ve formlar
+                                    F.1.1                                                                            2.  Güvenlik sistemlerinde periyodik bakım
+                                            koşullarını belirleyerek bir yedekleme planı oluşturulmasını sağlar.
+                                            Otomatik yedekleme ve yedekleme denetim döngülerinin çalışır                 durumları ve bileşenleri
+           Bakım öncesi             F.1.2   duruma getirilmesini sağlayarak yedekleme mekanizmalarının               3. Arıza bildirim formlarını okuma ve analiz etme
+           yedekleme yapılmasını            çalışma durumlarını takip eder.                                          4. Mekanik parça arızalarını tespit etme ve
+F.1                                                                                                                      giderme
+           sağlamak
+                                            Kritik sistem işlemleri öncesinde elle standart dışı yedekleme           5. Cihaz ve bağlantı arızalarını tespit etme ve
+                                    F.1.3
+                                            yapılmasını sağlar.                                                          giderme
+                                            Veri kurtarma yöntem ve kurallarını tanımlayarak kurtarma                6. Yedekleme sistemleri
+                                    F.1.4                                                                            7. Elle standart yedekleme
+                                            planlarının oluşturulmasını sağlar.
+                                                                                                                     8. Otomatik yedekleme
+                                            Elektronik güvenlik sistemlerinin kullanım zamanlarını dikkate alarak    9. Veri saklama ve kurtarma
+                                    F.2.1
+                                            bakım ve temizlik faaliyetlerinin planlanmasını sağlar.                  10. Koruyucu periyodik bakım
+                                            Bakım planı dokümantasyonunun oluşturulmasını ve kopyalarının            11. Sistem test yazılımları
+                                    F.2.2
+                                            tüm ilgili personele dağıtılmasını sağlar.                               12. Kritik sistem işlemleri
+                                    F.2.3   Bakım planının tanımlanan zamanlarda gerçekleştirilmesini sağlar.
+                                            İşletim sistemleri ve elektronik güvenlik donanımları ile ilgili
+           Koruyucu ve periyodik    F.2.4   güncelleştirmelerin takip edilerek sistemlerin güncel kalmasının
+F.2        bakım faaliyetlerinin            sağlanmasını sağlar.
+           yürütülmesini sağlamak           Prosedür dışı yapılan yazılım ve donanım değişikliklerinin tespit
+                                    F.2.5
+                                            edilmesini sağlar.
+                                    F.2.6   Sistem kullanıcılarından geri bildirim toplanmasını sağlar.
+                                            Güç ve çevresel koşulların Elektronik Güvenlik Sistemlerine etkilerini
+                                    F.2.7
+                                            inceler.
+                                            Elektronik güvenlik cihazlarının donanım ve yazılımının stabil ve
+                                    F.2.8
+                                            güncel çalışmasını kontrol ederek gerekli önlemleri alır.
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                                                                    Sayfa 19
+
+Elektronik Güvenlik Sistemleri Uzmanı (Seviye 5)                                                                  25UMS0853-5 / 10.10.2025 / 00
+Ulusal Meslek Standardı                                                                                         Referans Kodu / Onay Tarihi / Rev. No
+
+
+Görev      F. Elektronik güvenlik sistemlerinin bakım faaliyetlerini gerçekleştirmek
+
+İşlemler                            Başarım Ölçütleri
+                                                                                                                    Mesleki Bilgiler ve Uygulama Becerileri
+Kod        Açıklama                 Kod     Açıklama
+                                                                                                                    13. Veri güvenliği ve gizliliği ilkeleri
+                                    F.3.1   İşletmenin veri güvenliği ve gizliliği ilkelerine uygun hareket eder.
+                                                                                                                    14. Güvenlik test yazılımları
+                                            Kullanıcılara ait bilgilerin gizliliğini sağlama önlemlerini işletme
+                                    F.3.2
+           Veri güvenliği ve                kural ve yöntemlerine göre uygular.
+F.3        gizliliğini sağlamak
+                                            Elektronik güvenlik sistemlerinin tüm elemanlar için potansiyel
+                                            risklerini ve kuruluşun üst yönetimi tarafından onaylanmış bir
+                                    F.3.3
+                                            seviyeye potansiyel risklerine karşı önlem almak için öncelikli
+                                            eylemleri tanımlar.
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                                                                    Sayfa 20
+
+Elektronik Güvenlik Sistemleri Uzmanı (Seviye 5)                                                                      25UMS0853-5 / 10.10.2025 / 00
+Ulusal Meslek Standardı                                                                                             Referans Kodu / Onay Tarihi / Rev. No
+
+
+Görev      G. Elektronik güvenlik sistemlerinde sorun gidermek (devamı var)
+
+İşlemler                               Başarım Ölçütleri
+                                                                                                                            Mesleki Bilgiler ve Uygulama Becerileri
+Kod        Açıklama                    Kod     Açıklama
+                                               Kullanıcılarla iletişim kurarak kişisel ve ortak kullanımdaki elektronik     1. Sorun giderme prosedürleri
+                                       G.1.1
+                                               güvenlik sistemleri ile ilgili sorun hakkında genel bilgi alır.              2. Güç ve çevresel koşullar
+                                               Sorunun ne zaman, hangi işlem sırasında veya sonrasında oluştuğunu           3. Yazılım hatları çözümleri
+                                       G.1.2
+                                               öğrenir.                                                                     4. Veri iletimi ve bağlantıları
+                                               Elektronik güvenlik donanımlarının verdiği olası sesli veya yazılı hata      5. Dijital arşiv sorunları
+                                       G.1.3
+           Elektronik güvenlik                 bildirimlerinin ne olduğunu öğrenir.
+G.1        sistemlerinin sorunları             Güç ve çevresel koşulların varsa elektronik güvenlik donanımlarına
+                                       G.1.4
+           hakkında bilgi toplamak             olan olumsuz etkilerini tespit eder.
+                                               Tespit edilen sesli veya yazılı hata bildirimlerinin anlamlarını, teknik
+                                       G.1.5
+                                               dokümanlardan ve internet araştırmalarından faydalanarak analiz eder.
+                                               Kendi deneyimleri, dijital arşivdeki daha önce karşılaşılan
+                                       G.1.6   sorun/çözüm       kayıtları,     teknik    dokümanlar      ve     internet
+                                               araştırmalarından faydalanarak olası sorunları belirler.
+                                               Elektronik güvenlik donanımlarının elektrik bağlantılarını ve hattan
+                                       G.2.1
+                                               enerji gelişini kontrol ederek, gerekli enerji beslemesini sağlar.
+                                               Elektronik güvenlik donanımlarının birbirleriyle ile olan veri
+                                       G.2.2   bağlantılarının uygun kablolar ile doğru bağlantı noktalarına
+                                               yapılmasını sağlar.
+                                               Elektronik güvenlik donanımlarına ait kasa kapaklarının açılarak kasa
+           Basit bağlantı              G.2.3   içerisinin olası yabancı cisim, toz, sıvı teması ve benzeri durumlardan
+G.2        problemlerini ve fiziksel           arındırılmasını sağlar.
+           sorunları gidermek                  Kırık, çatlak, yanık veya sıvı teması gibi etkenlerle tamir edilemeyecek
+                                               düzeyde fiziksel hasara maruz kalan elektronik güvenlik
+                                       G.2.4
+                                               donanımlarının ve dâhili bileşenlerinin yenileri ile değiştirilmesini
+                                               sağlar.
+                                               Monte edilebilir bileşenlerden oluşan elektronik güvenlik
+                                       G.2.5   donanımlarına ait kasaların içindeki güç ve veri kablolarının teknik
+                                               dokümanlara uygun şekilde takılı olmasını sağlar.
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                                                                          Sayfa 21
+
+Elektronik Güvenlik Sistemleri Uzmanı (Seviye 5)                                                                 25UMS0853-5 / 10.10.2025 / 00
+Ulusal Meslek Standardı                                                                                        Referans Kodu / Onay Tarihi / Rev. No
+
+
+Görev      G. Elektronik güvenlik sistemlerinde sorun gidermek
+
+İşlemler                             Başarım Ölçütleri
+                                                                                                                       Mesleki Bilgiler ve Uygulama Becerileri
+Kod        Açıklama                  Kod     Açıklama
+
+                                             Elektronik güvenlik izlemesinde elde edilen verilere göre elektronik 6. Güvenlik sistemlerindeki yapılandırma
+                                     G.3.1                                                                           problemlerini belirleme
+                                             güvenlik cihazlarının yapılandırmasındaki problemleri belirler.
+                                                                                                                  7. Güvenlik sistemlerinde donanım ve yazılım
+                                             İşletme kurallarına göre yazılım ve donanım tedarikçileri ile           performansını izleme ve değerlendirme
+                                     G.3.2   performans verilerini paylaşarak, imalatçının belirttiği değerlerden
+                                             sapmalar için düzeltici tedbirleri tanımlar.
+
+                                             Elektronik güvenlik yapısından çıkartılması, değiştirilmesi veya ilave
+                                     G.3.3
+                                             edilmesi gereken donanımları tespit eder.
+           Elektronik güvenlik
+                                             Sorunlu veya ihtiyaç duyulan performansı karşılamayan internet, ağ,
+G.3        yapısındaki sorunları
+                                     G.3.4   telefon kablolarını tespit ederek, kablo türüne göre onarım, ek veya
+           gidermek
+                                             değiştirme yollarından hangisinin uygulanacağına karar verir.
+
+                                     G.3.5   Yeni bağlantı kablolaması yapılması gereken konumları tespit eder.
+
+                                             Yapılacak değişiklikleri yetkili elemanına bildirerek mevcut elektronik
+                                     G.3.6
+                                             güvenlik planının güncellenmesini sağlar.
+
+                                             Güncellenen ağ planına göre uygun             görülen   değişikliklerin
+                                     G.3.7
+                                             uygulanarak test edilmesini sağlar.
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                                                                   Sayfa 22
+
+Elektronik Güvenlik Sistemleri Uzmanı (Seviye 5)                                                                  25UMS0853-5 / 10.10.2025 / 00
+Ulusal Meslek Standardı                                                                                         Referans Kodu / Onay Tarihi / Rev. No
+
+
+ Görev      H. Mesleki gelişim faaliyetlerini yürütmek
+
+ İşlemler                                Başarım Ölçütleri
+                                                                                                                         Mesleki Bilgiler ve Uygulama Becerileri
+ Kod        Açıklama                     Kod     Açıklama
+
+                                                 Günlük deneyim ve gözlemler çerçevesinde kendisinin ve ekibindeki       1. Kendisinin ve ekibinin eğitim ihtiyaçlarını
+                                         H.1.1                                                                              tespiti
+            Eğitim planlaması ve                 elemanların eğitim ihtiyaçlarının konusunu, içeriğini tespit eder.
+                                                 Periyodik ve bir defaya özgü eğitimleri zaman planlaması açısından      2. Kariyer gelişim süreçleri
+            organizasyonu                H.1.2
+ H.1                                             değerlendirir.                                                          3. Mesleki portföy oluşturma, değerlendirme ve
+            çalışmalarını
+                                                                                                                            güncelleme
+            gerçekleştirmek                      Çalışanların tespit ettiği ihtiyaçlar çerçevesinde düzenlenen eğitim
+                                         H.1.3                                                                           4. Mesleki kaynaklar
+                                                 programlarına katılımını sağlar.                                        5. Yetişkin eğitimi yöntemlerini uygulama
+                                                 Sektörel gelişmeleri ve mesleki gelişim sağlayacak etkinlikleri takip   6. Temel hizmet içi eğitim programı hazırlama ve
+                                         H.2.1
+            Kişisel mesleki gelişimini           eder                                                                       sunma
+ H.2
+            sağlamak                             Kariyer hedeflerine yönelik eğitimler, çalışmalar ve faaliyetlere
+                                         H.2.2
+                                                 katılarak mesleki gelişimini oluşturur.
+
+                                         H.3.1   Bilgi ve deneyimlerini birlikte çalıştığı kişilere aktarır.
+            Ekibinin mesleki
+ H.3
+            gelişimini desteklemek               Yeni ekip üyelerinin yetişmeleri ve daha yetkin hale gelmelerine iş
+                                         H.3.2
+                                                 süreçleri kapsamında destek verir.
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                                                                     Sayfa 23
+
+Elektronik Güvenlik Sistemleri Uzmanı (Seviye 5)                   25UMS0853-5 / 10.10.2025 / 00
+Ulusal Meslek Standardı                                         Referans Kodu / Onay Tarihi / Rev. No
+
+3.2. Kullanılan Araç, Gereç ve Ekipmanlar
+
+  1.  Akıllı telefon veya tablet
+  2.  Anten kablosu
+  3.  Antistatik eleman
+  4.  Bağlama aparatları ve elemanları (cıvata, somun, vida, perçin ve benzerleri)
+  5.  Bilgisayar, ilgili yazılımlar ve donanım elemanları
+  6.  Crimping aleti, çeşitli kablolar, kablo başlığı, kablo kesme makası, kablo soyma ve
+      sonlandırma aparatları, izoleli kablo yüksüğü ve susta/kablo kılavuzu ve benzeri
+  7. Çeşitli markalama kalemleri ve markalama etiketleri, etiketleme makinaları
+  8. DC ayarlı güç kaynakları
+  9. Dimmer
+  10. Elektrik izole malzemeleri ve elektrik/elektronik test ve ölçüm cihazları (ampermetre
+      çeşitleri, avometre, güç analizörü, pensampermetre, haberleşme kablo ölçüm/test cihazı,
+      ohmmetre, voltmetre, wattmetre, akım transformatörü, çok fonksiyonlu test cihazı ve
+      benzeri)
+  11. Ethernet kablo test cihazı
+  12. Faz kalemi/kontrol kalemi ve faz sırası kontrol cihazı
+  13. Fiber optik test cihazları
+  14. Flaşör
+  15. Güç ve izolasyon transformatörü
+  16. Havya ve diğer lehim ısıtıcısı çeşitleri, lehim, lehim pastası, lehim pompaları
+  17. Hoparlör
+  18. IP kamera test cihazı
+  19. Kablosuz sinyal test cihazı
+  20. Kişisel koruyucu donanımlar (yalıtkan baret, yalıtkan eldiven, çelik burunlu ayakkabı ve
+      yüksekte çalışma için emniyet kemeri gibi işe uygun diğer donanımlar)
+  21. Konnektörler (değişik tiplerde)
+  22. Kontrol, hata/fire formları
+  23. Kırıcı ve delici makineler
+  24. Kumanda devre elemanları (stop, start butonu, kontaktör, zaman rölesi, aşırı akım rölesi)
+  25. Merdiven
+  26. Mikrofon
+  27. Mikser
+  28. Osiloskop
+  29. Sinyal jeneratörü
+  30. Soketler
+  31. Termal kamera
+  32. Termik manyetik şalter, kaçak akım koruma rölesi, yangın koruma rölesi, sigorta, minyatür
+      devre kesici ve benzeri
+  33. Temel el aletleri (tornavida takımları, pense, yan keski alyan, açık, yıldız, lokma takımı, tork
+      anahtar takımı ve benzeri)
+  34. Topraklama ekipmanı (topraklama elektrotu (çubuk), şeridi ve benzeri)
+  35. UPS (kesintisiz güç kaynağı)
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                           Sayfa 24
+
+Elektronik Güvenlik Sistemleri Uzmanı (Seviye 5)              25UMS0853-5 / 10.10.2025 /00
+Ulusal Meslek Standardı                                    Referans Kodu / Onay Tarihi / Rev. No
+
+  36. Uyarı levhaları
+  37. UV ışık kaynağı
+  38. Yükselteç (amplifikatör)
+  39. Yangın söndürme tüpü
+
+3.3. Tutum ve Davranışlar
+
+  1. Acil durum türleri ve acil durum talimatlarına uygun davranmak
+  2. Acil durumlarda sakin ve soğukkanlı davranmak
+  3. Amirine doğru ve zamanında bilgi aktarmak
+  4. Bilgi ve tecrübesi dâhilinde karar vermek
+  5. Çalışma ortamında potansiyel risklere/tehlikelere karşı duyarlı olmak
+  6. Çalışma zamanını iş emrine uygun şekilde etkili ve verimli kullanmak
+  7. Çalıştığı alanı temiz tutmak
+  8. Çevre, kalite ve İSG mevzuatında yer alan düzenlemeleri benimsemek
+  9. Deneyimlerini iş arkadaşlarına aktarmak
+  10. Doğal kaynak kullanımı ve geri kazanım konusunda duyarlı olmak
+  11. Görevi ile ilgili yenilikleri takip etmek ve izlemek
+  12. İş yerine ait araç, gereç ve ekipmanın kullanımına özen göstermek
+  13. İş yeri hiyerarşi ilişkisine saygı göstermek
+  14. Kendi ve diğer kişilerin güvenliğini gözetmek
+  15. Sorumluluklarına uygun iş disiplinine sahip olmak
+  16. Sorumluluklarını bilmek, zamanında yerine getirmek
+  17. Sorumluluğunda çalışanların meslekî gelişimlerini sağlama konusunda istekli olmak
+  18. Süreç kalitesine özen göstermek
+  19. Talimat ve kılavuzlara uygun davranmak
+  20. Tehlike durumlarını dikkatle algılayıp değerlendirmek
+  21. Tehlikeli durumları vakit kaybetmeden ilgililere bildirmek
+  22. Yetkisi dâhilinde olmayan teknik sorunlar hakkında amirlerini bilgilendirmek
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                     Sayfa 25

@@ -15,7 +15,8 @@ MAHKEME = {'DANISTAYKARAR': 'Danıştay', 'YARGITAYKARARI': 'Yargıtay', 'KYB': 
 VUK = 'Vergi Usul Kanunu'
 KONU_RE = [('Sahte belge', r'sahte\s+(belge|fatura)'),
            ('KDV iadesi', r'kdv\s+iades|katma\s+değer\s+vergisi\s+iades|mahsuben\s+iade|özel\s+esaslar'),
-           ('Vergi ziyaı', r'vergi\s+ziyaı\s+cezas'), ('Tebligat', r'tebligat'), (VUK, r'vergi\s+usul\s+kanun')]
+           ('Vergi ziyaı', r'vergi\s+ziyaı\s+cezas'), ('Tebligat', r'tebligat'), (VUK, r'vergi\s+usul\s+kanun'),
+           ('KDV Kanunu', r'katma\s+değer\s+vergisi\s+kanun|3065\s+sayılı|kdv\s+kanun')]
 kucuk = lambda t: t.replace('İ', 'i').replace('I', 'ı').lower()
 def konu(t):
     k = kucuk(t); r = {g for g, p in KONU_RE if re.search(p, k)}
@@ -34,7 +35,7 @@ for f in KUNYE:
     for l in open(f, encoding='utf-8'):
         o = json.loads(l)
         if 'id' not in o: continue
-        k = kayit.setdefault(o['id'], dict(o, vuk=False)); k['vuk'] |= o['ad'].startswith(('vuk', 'yarg', 'kyb', 'ziya'))
+        k = kayit.setdefault(o['id'], dict(o, vuk=False, kapsam=False)); k['kapsam'] |= not o['ad'].startswith('tum'); k['vuk'] |= o['ad'].startswith(('vuk', 'yarg', 'kyb'))
 def md(x, t, konular, ok, n):
     url = f"https://mevzuat.adalet.gov.tr/ictihat/{x['id']}"; m = MAHKEME[x['tur']]; k = sorted(konular)
     bas = f"{'Danıştay ' if x['tur'] == 'DANISTAYKARAR' else ''}{x['daire']}"
@@ -63,7 +64,7 @@ maskeleme: "Depoya yazılırken {n} yerde kişisel veri … ile değiştirildi"'
 say = {'yazilan': 0, 'zaten_var': 0, 'metinsiz': 0, 'dogrulanmayan': 0, 'maskelenen_karar': 0, 'yalniz_kunye': 0, 'bos': 0}; adli = {}
 for id_, x in kayit.items():
     d4 = x['daire'] == '4. Daire' and tarih_iso(x['tarih']) > '2023-07-19'   # bu tarihten sonra idari dava dairesi
-    x['atla'] = x['tur'] == 'DANISTAYKARAR' and (x['daire'] not in SLUG or (d4 and not x['vuk']))
+    x['atla'] = x['tur'] == 'DANISTAYKARAR' and (x['daire'] not in SLUG or (d4 and not x['kapsam']))
     if x['atla'] or not x['karar'] or not x['esas']: x['atla'] = True; continue
     y = x['karar'].split('/')[0]
     if x['tur'] == 'DANISTAYKARAR': kok, bagil = DAN, os.path.join(SLUG[x['daire']], y, ad(x) + '.md')
@@ -73,9 +74,9 @@ for id_, x in kayit.items():
         else: s = kucuk(x['daire'])
         s = re.sub(r'[^a-z0-9]+', '-', s.translate(str.maketrans('çğıöşüâî', 'cgiosuai'))).strip('-')
         bagil = os.path.join(g, y, f"{s}_{ad(x)}.md"); adli.setdefault(g, []).append(x)
-    x['yol'] = bagil; yol = os.path.join(kok, bagil); kaynak = os.path.join(METIN, id_ + '.html'); x['konular'] = {VUK} if x['vuk'] and not x['ad'].startswith('ziya') else set()
+    x['yol'] = bagil; yol = os.path.join(kok, bagil); kaynak = os.path.join(METIN, id_ + '.html'); x['konular'] = {VUK} if x['vuk'] else set()
     if os.path.exists(yol): say['zaten_var'] += 1; x['konular'] = konu(open(yol, encoding='utf-8').read().split('## Karar metni', 1)[-1]); continue
-    if not os.path.exists(kaynak): say['metinsiz'] += x['vuk']; continue
+    if not os.path.exists(kaynak): say['metinsiz'] += x['kapsam']; continue
     t = metne(open(kaynak, encoding='utf-8').read())
     if len(t) < 150: say['bos'] += 1; continue
     x['konular'] = konu(t)   # etiket metinden: sitenin araması kelimenin geçmediği az sayıda kararı da getiriyor

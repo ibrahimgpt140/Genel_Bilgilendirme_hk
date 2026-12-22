@@ -6,9 +6,9 @@
 | Kaynak | https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4447&MevzuatTur=1&MevzuatTertip=5 |
 | Resmî Gazete | 08.09.1999 / 23810 |
 | Kabul | 25.08.1999 |
-| Alınma | 18.11.2026 (mevzuat.gov.tr güncel metni) |
+| Alınma | 22.12.2026 (mevzuat.gov.tr güncel metni) |
 | PDF | `kaynak-dosyalar/kanun-pdf/1.5.4447.pdf` |
-| SHA-256 | `475d05ce475d350b60ccf7b7955cc9952ca1d1e109e7952acd249e483a22df3e` |
+| SHA-256 | `d518869295a212d5984e03259db9b7ab81d5a7a16a72275c2c49e2331bbd71a4` |
 | Madde bölme | bölündü |
 
 Bölme betiği çıktısı:

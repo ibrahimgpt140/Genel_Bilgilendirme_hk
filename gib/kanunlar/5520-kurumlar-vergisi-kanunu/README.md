@@ -37,7 +37,7 @@ Kaynak: https://gib.gov.tr/mevzuat/kanun/435 (GİB). Resmî Gazete: 2006-06-21 /
 | 31 | [Madde 29 Ödeme süresi](0031-7863-madde-29-odeme-suresi.md) | 2025-03-24 |
 | 32 | [Madde 30 Dar mükellefiyette vergi kesintisi](0032-7563-madde-30-dar-mukellefiyette-vergi-kesintisi.md) | 2026-04-14 |
 | 33 | [Madde 31 Muhtasar beyanname](0033-7860-madde-31-muhtasar-beyanname.md) | 2025-03-24 |
-| 34 | [Madde 32 Kurumlar vergisi ve geçici vergi oranı](0034-7804-madde-32-kurumlar-vergisi-ve-gecici-vergi-orani.md) | 2026-06-10 |
+| 34 | [Madde 32 Kurumlar vergisi ve geçici vergi oranı](0034-7804-madde-32-kurumlar-vergisi-ve-gecici-vergi-orani.md) | 2026-12-11 |
 | 35 | [Madde 32/A İndirimli kurumlar vergisi (5838 Sayılı Kanunun 9 uncu maddesiyle eklenen madde)](0035-7864-madde-32-a-indirimli-kurumlar-vergisi-5838-sayili.md) | 2026-08-27 |
 | 36 | [Madde 32/B Sermaye azaltımında vergileme (7420 Sayılı Kanunun 22 inci maddesiyle eklenen madde)](0036-7865-madde-32-b-sermaye-azaltiminda-vergileme-7420-sayi.md) | 2025-04-09 |
 | 37 | [Madde 32/C Yurt içi asgari kurumlar vergisi (7524 sayılı Kanunun 36 ncı maddesiyle eklenen madde; Yürürlük : 2025 yılı ve izleyen vergilendirme dönemlerinde elde edilen kazançlara, özel hesap dönemine tabi olan kurumların ise 2025 takvim yılında başlayan özel hesap dönemi ve izleyen vergilendirme dönemlerinde elde edilen kazançlarına uygulanmak üzere yayımı tarihinde)](0037-7866-madde-32-c-yurt-ici-asgari-kurumlar-vergisi-7524-s.md) | 2026-06-10 |

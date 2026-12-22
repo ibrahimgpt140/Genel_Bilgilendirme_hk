@@ -7,7 +7,7 @@ kullanmadan önce resmî metinle teyit ediniz.
 | Klasör | İçerik | Dosya |
 |---|---|---|
 | `kararnameler/` | Cumhurbaşkanlığı Kararnameleri, işlenmiş güncel metin (her gün değişiklik kontrolü) | 33 |
-| `kararlar/<yıl>/` | Cumhurbaşkanı Kararları, PDF'ten çıkarılan metin (yeni kararlar her gün, değişiklik kontrolü haftalık) | 4426 |
+| `kararlar/<yıl>/` | Cumhurbaşkanı Kararları, PDF'ten çıkarılan metin (yeni kararlar her gün, değişiklik kontrolü haftalık) | 4428 |
 | `genelgeler/<yıl>/` | Cumhurbaşkanlığı Genelgeleri, PDF'ten çıkarılan metin | 161 |
 
 ## Cumhurbaşkanı Kararları dizini (en yeni önce)
@@ -25,6 +25,7 @@ kullanmadan önce resmî metinle teyit ediniz.
 | 11.12.2026 | 12114 | MERSİN İLİ, TOROSLAR İLÇESİ RESULKÖY MAHALLESİ SINIRLARI İÇERİSİNDE BULUNAN BAZI TAŞINMAZLARIN, "MERSİN-TARSUS PROJESİ (PAMUKLUK)" KAPSAMINDA BULUNAN MERSİN PAM | `kararlar/2026/12114-mersin-ili-toroslar-ilcesi-resulkoy-mahallesi-sinirlari-icerisinde-bul.txt` |
 | 11.12.2026 | 12113 | ŞANLIURFA İLİ, EYYÜBİYE İLÇESİ, ONİKİLER VE ŞIHMAKSUT MAHALLELERİ SINIRLARI İÇERİSİNDE BULUNAN BAZI TAŞINMAZLAR İLE ÜZERLERİNDEKİ MUHDESATIN, EYYÜP PEYGAMBER CA | `kararlar/2026/12113-sanliurfa-ili-eyyubiye-ilcesi-onikiler-ve-sihmaksut-mahalleleri-sinirl.txt` |
 | 11.12.2026 | 12112 | ÇORUM İLİ, ALACA İLÇESİNDE BULUNAN BAZI YERLERDE ARAZİ TOPLULAŞTIRMASI VE TARLA İÇİ GELİŞTİRME HİZMETLERİ YAPILMASI HAKKINDA KARAR (KARAR SAYISI: 12112) | `kararlar/2026/12112-corum-ili-alaca-ilcesinde-bulunan-bazi-yerlerde-arazi-toplulastirmasi.txt` |
+| 10.12.2026 | 12109 | TARIM SİGORTALARI HAVUZU TARAFINDAN 2027 YILINDA KAPSAMA ALINACAK RİSKLER, ÜRÜNLER VE BÖLGELER İLE PRİM DESTEĞİ ORANLARINA İLİŞKİN KARAR (KARAR SAYISI: 12109) | `kararlar/2026/12109-tarim-sigortalari-havuzu-tarafindan-2027-yilinda-kapsama-alinacak-risk.txt` |
 | 10.12.2026 | 12108 | TARIM SİGORTALARI HAVUZU TARAFINDAN 2026 YILINDA KAPSAMA ALINACAK RİSKLER, ÜRÜNLER VE BÖLGELER İLE PRİM DESTEĞİ ORANLARINA İLİŞKİN KARARDA DEĞİŞİKLİK YAPILMASIN | `kararlar/2026/12108-tarim-sigortalari-havuzu-tarafindan-2026-yilinda-kapsama-alinacak-risk.txt` |
 | 10.12.2026 | 12107 | 9/12/2026 TARİHLİ VE 12107 SAYILI CUMHURBAŞKANI KARARININ EKİ KARAR | `kararlar/2026/12107-9-12-2026-tarihli-ve-12107-sayili-cumhurbaskani-kararinin-eki-karar.txt` |
 | 05.12.2026 | 12091 | BAYBURT-GÜMÜŞHANE HAVALİMANI ÜSTYAPI TESİSLERİ VE MÜTEFERRİK İŞLER İNŞAATI İŞİ KAPSAMINDA, HAVALİMANI GİRİŞİNİN D052 BAYBURT-ERZİNCAN DEVLET YOLU ÜZERİNDEN SAĞL | `kararlar/2026/12091-bayburt-gumushane-havalimani-ustyapi-tesisleri-ve-muteferrik-isler-ins.txt` |
@@ -1899,6 +1900,7 @@ kullanmadan önce resmî metinle teyit ediniz.
 | 26.01.2023 | 6734 | KONYA İLİ, MERAM İLÇESİ, DURUNDAY MAHALLESİNDE BULUNAN 27624 ADA 1 PARSEL NUMARALI TAŞINMAZIN, SAVUNMA VE GÜVENLİK AMAÇLI BİNA TESİSİ VE EĞİTİM ATIŞ TATBİKAT SA | `kararlar/2023/6734-konya-ili-meram-ilcesi-durunday-mahallesinde-bulunan-27624-ada-1-parse.txt` |
 | 26.01.2023 | 6733 | ENERJİ NAKİL HATLARININ YAPIMI AMACIYLA BAZI TAŞINMAZLARIN TÜRKİYE ELEKTRİK DAĞITIM ANONİM ŞİRKETİ GENEL MÜDÜRLÜĞÜ TARAFINDAN ACELE KAMULAŞTIRILMASI HAKKINDA KA | `kararlar/2023/6733-enerji-nakil-hatlarinin-yapimi-amaciyla-bazi-tasinmazlarin-turkiye-ele.txt` |
 | 26.01.2023 | 6732 | MARDİN İLİ, SAVUR İLÇESİ, DEVLET MAHALLESİ, 212 ADA 1 PARSELDE KAYITLI TAŞINMAZIN, 2863 SAYILI KÜLTÜR VE TABİAT VARLIKLARINI KORUMA KANUNU HÜKÜMLERİ ÇERÇEVESİND | `kararlar/2023/6732-mardin-ili-savur-ilcesi-devlet-mahallesi-212-ada-1-parselde-kayitli-ta.txt` |
+| 26.01.2023 | 6731 | BAKLAN İLÇESİ DOĞAL GAZ BORU HATTI PROJESİNİN GERÇEKLEŞTİRİLMESİ AMACIYLA BAZI TAŞINMAZLAR İLE SÖZ KONUSU PROJE KAPSAMINDA İNŞA EDİLECEK SABİT TESİSLER, ULAŞIM  | `kararlar/2023/6731-baklan-ilcesi-dogal-gaz-boru-hatti-projesinin-gerceklestirilmesi-amaci.txt` |
 | 26.01.2023 | 6730 | MANİSA GÜRDÜK BARAJI VE SULAMASI İNŞAATI BÜNYESİNDEKİ MANİSA AKHİSAR GÜRDÜK ŞEHİT PİYADE TEĞMEN OSMAN ALP GÖLETİ İKMALİ VE KARAYOLU RÖLEKASYONU İŞİNİN YAPIMI AM | `kararlar/2023/6730-manisa-gurduk-baraji-ve-sulamasi-insaati-bunyesindeki-manisa-akhisar-g.txt` |
 | 26.01.2023 | 6729 | İTHALATTA KORUNMA ÖNLEMLERİ HAKKINDA KARARDA DEĞİŞİKLİK YAPILMASINA DAİR KARAR (KARAR SAYISI: 6729) | `kararlar/2023/6729-ithalatta-korunma-onlemleri-hakkinda-kararda-degisiklik-yapilmasina-da.txt` |
 | 26.01.2023 | 6728 | 5520 SAYILI KURUMLAR VERGİSİ KANUNUNUN GEÇİCİ 14 ÜNCÜ MADDESİNİN DÖRDÜNCÜ FIKRASINDA YER ALAN İSTİSNANIN, KURUMLARIN 31/12/2022 TARİHLİ BİLANÇOLARINDA YER ALAN  | `kararlar/2023/6728-5520-sayili-kurumlar-vergisi-kanununun-gecici-14-uncu-maddesinin-dordu.txt` |

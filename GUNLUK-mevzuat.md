@@ -2,6 +2,88 @@
 
 `araclar/mevzuat/mevzuat_tara.py` her çalıştığında değişen ve yeni eklenen kayıtları buraya yazar (en yeni üstte).
 
+## 22.12.2026 (haftalik)
+
+**Değişen (43)**
+
+- `kanunlar/kvk-5520` (Kanun, +553 karakter, bölündü)
+- `kanunlar/tum/6585-perakende-ticaretin-duzenlenmesi-hakkinda-kanun` (Kanun, +529 karakter, bölündü)
+- `kanunlar/tum/5271-ceza-muhakemesi-kanunu` (Kanun, -225 karakter, bölündü)
+- `kanunlar/tum/4054-rekabetin-korunmasi-hakkinda-kanun` (Kanun, +0 karakter, bölündü)
+- `kanunlar/tum/7474-aile-ve-genclik-fonu-kurulmasi-hakkinda-kanun` (Kanun, -23 karakter, bölündü)
+- `kanunlar/tum/3308-mesleki-egitim-kanunu` (Kanun, +439 karakter, bölündü)
+- `kanunlar/tum/6446-elektrik-piyasasi-kanunu` (Kanun, +460 karakter, bölündü)
+- `kanunlar/tum/5957-sebze-ve-meyveler-ile-yeterli-arz-ve-talep-derinligi-bulunan` (Kanun, +0 karakter, bölündü)
+- `kanunlar/tum/3212-silahli-kuvvetler-ihtiyac-fazlasi-mal-ve-hizmetlerinin-satis` (Kanun, +1 karakter, bölündü)
+- `kanunlar/tum/5300-tarim-urunleri-lisansli-depoculuk-kanunu` (Kanun, +1 karakter, bölündü)
+- `kanunlar/tum/6362-sermaye-piyasasi-kanunu` (Kanun, +1491 karakter, bölündü)
+- `kanunlar/tum/5346-yenilenebilir-enerji-kaynaklarinin-elektrik-enerjisi-uretimi` (Kanun, +329 karakter, bölündü)
+- `kanunlar/tum/2872-cevre-kanunu` (Kanun, +2 karakter, bölündü)
+- `kanunlar/tum/5510-sosyal-sigortalar-ve-genel-saglik-sigortasi-kanunu` (Kanun, +868 karakter, bölündü)
+- `kanunlar/tum/7512-disisleri-teskilatini-guclendirme-vakfi-kanunu` (Kanun, +53 karakter, bölündü)
+- `kanunlar/tum/4447-issizlik-sigortasi-kanunu-sosyal-sigortalar-kanunu-tarim-isc` (Kanun, +194 karakter, bölündü)
+- `kanunlar/tum/4652-polis-yuksek-ogretim-kanunu` (Kanun, +2498 karakter, bölündü)
+- `kanunlar/tum/6563-elektronik-ticaretin-duzenlenmesi-hakkinda-kanun` (Kanun, +2 karakter, bölündü)
+- `kanunlar/tum/7381-nukleer-duzenleme-kanunu` (Kanun, +0 karakter, bölündü)
+- `kanunlar/tum/4646-dogal-gaz-piyasasi-kanunu-elektrik-piyasasi-kanununda-degisi` (Kanun, +1229 karakter, bölündü)
+- `kanunlar/tum/3194-imar-kanunu` (Kanun, +258 karakter, bölündü)
+- `kanunlar/tum/2803-jandarma-teskilat-gorev-ve-yetkileri-kanunu` (Kanun, +4919 karakter, bölündü)
+- `kanunlar/gumruk-4458` (Kanun, +0 karakter, bölündü)
+- `kanunlar/ttk-6102` (Kanun, +14 karakter, bölündü)
+- `kanunlar/otv-4760` (Kanun, +118 karakter, bölündü)
+- `tebligler/vuk-gt-509/tam-metin.txt` (Metin, -414 karakter)
+- `tebligler/kdv-genel-uygulama-28983/tam-metin.txt` (Metin, +951 karakter)
+- `tebligler/genel-tebligler/vergi-usul-kanunu/21317-vergi-usul-kanunu-genel-tebligi-sira-no-465.txt` (Metin, +653 karakter)
+- `tebligler/genel-tebligler/vergi-usul-kanunu/33905-vergi-usul-kanunu-genel-tebligi-sira-no-509.txt` (Metin, -414 karakter)
+- `tebligler/genel-tebligler/muhasebat/39249-muhasebat-genel-mudurlugu-genel-tebligi-sira-no-71-genel-yonetim-mali.txt` (Metin, -159 karakter)
+- `tebligler/genel-tebligler/gelir-vergisi/34002-gelir-vergisi-genel-tebligi-seri-no-309.txt` (Metin, +2236 karakter)
+- `tebligler/genel-tebligler/gumruk/17060-gumruk-genel-tebligi-gumruk-islemleri-seri-no-102.txt` (Metin, +130 karakter)
+- `tebligler/genel-tebligler/milli-emlak/14870-milli-emlak-genel-tebligi-sira-no-334.txt` (Metin, +905 karakter)
+- `yonetmelikler/gumruk-yonetmeligi/tam-metin.txt` (Metin, +0 karakter)
+- `yonetmelikler/ilgili/ttk-ticaret/11493-sigorta-ve-reasurans-ile-emeklilik-sirketlerinin-teknik-karsiliklarina.txt` (Metin, +1516 karakter)
+- `yonetmelikler/ilgili/ttk-ticaret/21069-sigorta-ve-reasurans-ile-emeklilik-sirketlerinin-sermaye-yeterlilikler.txt` (Metin, +3852 karakter)
+- `yonetmelikler/ilgili/ttk-ticaret/11492-sigorta-ve-reasurans-ile-emeklilik-sirketlerinin-mali-bunyelerine-ilis.txt` (Metin, +9961 karakter)
+- `yonetmelikler/ilgili/ttk-ticaret/11443-sigorta-ve-reasurans-sirketleri-ile-emeklilik-sirketlerinin-finansal-r.txt` (Metin, +51 karakter)
+- `yonetmelikler/ilgili/vergi-harc/40896-ormancilik-faaliyetlerinde-kullanilacak-damga-veya-damga-yerine-gecece.txt` (Metin, +936 karakter)
+- `sgk/tebligler/17229-sosyal-guvenlik-kurumu-saglik-uygulama-tebligi.txt` (Metin, +14896 karakter)
+- `cumhurbaskanligi/kararlar/2026/11263-6802-sayili-gider-vergileri-kanununun-34-uncu-maddesinin-besinci-fikra.txt` (CB Kararı, +23 karakter)
+- `cumhurbaskanligi/kararlar/2025/10801-tarim-sigortalari-havuzu-tarafindan-2026-yilinda-kapsama-alinacak-risk.txt` (CB Kararı, +505 karakter)
+- `cumhurbaskanligi/kararlar/2024/8859-2025-2027-yillarinda-yapilacak-bitkisel-uretime-yonelik-desteklemeler.txt` (CB Kararı, +2301 karakter)
+
+**Yeni (1)**
+
+- Cumhurbaşkanı Kararı 12109 — TARIM SİGORTALARI HAVUZU TARAFINDAN 2027 YILINDA KAPSAMA ALINACAK RİSKLER, ÜRÜNLER VE BÖLGELER İLE PRİM DESTEĞİ ORANLARINA İLİŞKİN KARAR (KARAR SAYISI: 12109) (RG 10.12.2026) → `cumhurbaskanligi/kararlar/2026/12109-tarim-sigortalari-havuzu-tarafindan-2027-yilinda-kapsama-alinacak-risk.txt`
+
+## 22.12.2026 (tumu)
+
+**Yeni (5457)**
+
+- Tebliğ (diğer): 1703
+- Kurum yönetmeliği (diğer): 3239
+- CB / BK yönetmeliği (diğer): 290
+- Kanun Hükmünde Kararname: 60
+- MÜLGA KANUN (YÜRÜRLÜKTE DEĞİL; yalnızca geçmiş dönemler için): 165
+
+## 22.12.2026 (tumu)
+
+**Yeni (15)**
+
+- Tebliğ (diğer) 47418 — DOĞAL ÇİÇEK SOĞANLARININ 2027 YILI İHRACAT LİSTESİ HAKKINDA TEBLİĞ (TEBLİĞ NO: 2026/32) (RG 17.12.2026) → `tebligler/tum/2026/47418-dogal-cicek-soganlarinin-2027-yili-ihracat-listesi-hakkinda-teblig-teb.txt`
+- Tebliğ (diğer) 47427 — 6585 SAYILI PERAKENDE TİCARETİN DÜZENLENMESİ HAKKINDA KANUNUN 18 İNCİ MADDESİNE GÖRE 2027 YILINDA UYGULANACAK OLAN İDARİ PARA CEZALARINA İLİŞKİN TEBLİĞ (RG 16.12.2026) → `tebligler/tum/2026/47427-6585-sayili-perakende-ticaretin-duzenlenmesi-hakkinda-kanunun-18-inci.txt`
+- Tebliğ (diğer) 47417 — 6563 SAYILI ELEKTRONİK TİCARETİN DÜZENLENMESİ HAKKINDA KANUNUN 12 NCİ MADDESİNE GÖRE 2027 YILINDA UYGULANACAK OLAN İDARİ PARA CEZALARINA İLİŞKİN TEBLİĞ (RG 16.12.2026) → `tebligler/tum/2026/47417-6563-sayili-elektronik-ticaretin-duzenlenmesi-hakkinda-kanunun-12-nci.txt`
+- Kurum yönetmeliği (diğer) 47409 — DEFTERDARLIKLARIN KURULUŞ VE GÖREV YÖNETMELİĞİ (RG 18.12.2026) → `yonetmelikler/tum/kurum/2026/47409-defterdarliklarin-kurulus-ve-gorev-yonetmeligi.txt`
+- Kurum yönetmeliği (diğer) 47404 — KARAYOLU ALTYAPI GÜVENLİK YÖNETİMİ HAKKINDA YÖNETMELİK (RG 11.12.2026) → `yonetmelikler/tum/kurum/2026/47404-karayolu-altyapi-guvenlik-yonetimi-hakkinda-yonetmelik.txt`
+- Kurum yönetmeliği (diğer) 47403 — MOTORLU ARAÇ SİGORTALARINDA HASAR VE TAZMİNAT İŞLEMLERİNE İLİŞKİN YÖNETMELİK (RG 11.12.2026) → `yonetmelikler/tum/kurum/2026/47403-motorlu-arac-sigortalarinda-hasar-ve-tazminat-islemlerine-iliskin-yone.txt`
+- CB / BK yönetmeliği (diğer) 12092 — TÜRKİYE BİLİMLER AKADEMİSİ TARAFINDAN TERTİPLENECEK ULUSLARARASI ORGANİZASYONLAR VE TOPLANTILARDAN CUMHURBAŞKANI TARAFINDAN BELİRLENENLERİN YÜRÜTÜLMESİNE YÖNELİK 4734 SAYILI KAMU İHALE KANUNUNUN 3 ÜNCÜ MADDESİNİN (z) BENDİ KAPSAMINDA YAPILACAK ALIMLARA İLİŞKİN USUL VE ESASLAR (RG 05.12.2026) → `yonetmelikler/tum/cb-bk/2026/12092-turkiye-bilimler-akademisi-tarafindan-tertiplenecek-uluslararasi-organ.txt`
+- CB / BK yönetmeliği (diğer) 11674 — TÜRK STANDARDLARI ENSTİTÜSÜ TARAFINDAN TERTİPLENECEK ULUSLARARASI ORGANİZASYONLAR VE TOPLANTILARDAN CUMHURBAŞKANI TARAFINDAN BELİRLENENLERİN YÜRÜTÜLMESİNE YÖNELİK 4734 SAYILI KAMU İHALE KANUNUNUN 3 ÜNCÜ MADDESİNİN (Z) BENDİ KAPSAMINDA YAPILACAK ALIMLARA İLİŞKİN USUL VE ESASLAR (RG 28.08.2026) → `yonetmelikler/tum/cb-bk/2026/11674-turk-standardlari-enstitusu-tarafindan-tertiplenecek-uluslararasi-orga.txt`
+- CB / BK yönetmeliği (diğer) 11361 — SAĞLIK RAPORLARI YÖNETMELİĞİ (RG 19.05.2026) → `yonetmelikler/tum/cb-bk/2026/11361-saglik-raporlari-yonetmeligi.txt`
+- Kanun Hükmünde Kararname 703 — ANAYASADA YAPILAN DEĞİŞİKLİKLERE UYUM SAĞLANMASI AMACIYLA BAZI KANUN VE KANUN HÜKMÜNDE KARARNAMELERDE DEĞİŞİKLİK YAPILMASI HAKKINDA KANUN HÜKMÜNDE KARARNAME (RG 09.07.2018) → `kanunlar/khk/703-anayasada-yapilan-degisikliklere-uyum-saglanmasi-amaciyla-bazi-kanun-v.txt`
+- Kanun Hükmünde Kararname 700 — ANAYASADA YAPILAN DEĞİŞİKLİKLERE UYUM SAĞLANMASI AMACIYLA BAZI KANUN VE KANUN HÜKMÜNDE KARARNAMELERDE DEĞİŞİKLİK YAPILMASI HAKKINDA KANUN HÜKMÜNDE KARARNAME (RG 07.07.2018) → `kanunlar/khk/700-anayasada-yapilan-degisikliklere-uyum-saglanmasi-amaciyla-bazi-kanun-v.txt`
+- Kanun Hükmünde Kararname 698 — 477 SAYILI KANUN İLE BAZI KANUNLARDA DEĞİŞİKLİK YAPILMASI HAKKINDA KANUN HÜKMÜNDE KARARNAME (RG 04.07.2018) → `kanunlar/khk/698-477-sayili-kanun-ile-bazi-kanunlarda-degisiklik-yapilmasi-hakkinda-kan.txt`
+- MÜLGA KANUN (YÜRÜRLÜKTE DEĞİL; yalnızca geçmiş dönemler için) 7460 — ÇALIŞMA VE SOSYAL GÜVENLİK EĞİTİM VE ARAŞTIRMA MERKEZİ TEŞKİLAT KANUNU (RG 29.02.1960) → `kanunlar/mulga/7460-tertip3-calisma-ve-sosyal-guvenlik-egitim-ve-arastirma-merkezi-teskilat-kanunu.txt`
+- MÜLGA KANUN (YÜRÜRLÜKTE DEĞİL; yalnızca geçmiş dönemler için) 7354 — ÖĞRETMENLİK MESLEK KANUNU (RG 14.02.2022) → `kanunlar/mulga/7354-ogretmenlik-meslek-kanunu.txt`
+- MÜLGA KANUN (YÜRÜRLÜKTE DEĞİL; yalnızca geçmiş dönemler için) 7338 — VERASET VE İNTİKAL VERGİSİ KANUNUNUN YÜRÜRLÜKTEN KALDIRILMIŞ HÜKÜMLERİ (RG 15.06.1959) → `kanunlar/mulga/7338-tertip3-veraset-ve-intikal-vergisi-kanununun-yururlukten-kaldirilmis-hukumleri.txt`
+
 ## 22.12.2026 (guncelle)
 
 **Yeni (4)**

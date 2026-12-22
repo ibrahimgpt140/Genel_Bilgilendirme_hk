@@ -1,0 +1,221 @@
+KAYNAK: https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=12507&MevzuatTur=9&MevzuatTertip=5
+ADI: ULUSLARARASI BANKA HESAP NUMARASI HAKKINDA TEBLİĞ (SAYI: 2008/6)
+TÜR: Tebliğ (diğer)
+RESMÎ GAZETE: 10.10.2008 / 27020
+ALINMA: 22.12.2026 (mevzuat.gov.tr güncel metni)
+
+ULUSLARARASI BANKA
+HESAP NUMARASI HAKKINDA TEBLİĞ
+(SAYI: 2008/6)
+ 
+Amaç ve kapsam
+MADDE 1 – (Değişik:RG-5/8/2021-31559)
+
+(1) Bu Tebliğin amacı
+uluslararası banka hesap numarasının ödeme hizmeti sağlayıcıları tarafından
+uygulanmasına ilişkin esas ve usulleri belirlemektir.
+Dayanak
+MADDE 2 – (1) Bu Tebliğ,
+14/1/1970 tarihli ve 1211 sayılı Türkiye Cumhuriyet Merkez Bankası Kanununun 4
+üncü maddesinin (I) numaralı fıkrasının (f) bendine dayanılarak çıkarılmıştır.
+Tanımlar 
+MADDE 3 – (1) Bu Tebliğde yer
+alan;
+a) Banka: 19/10/2005
+tarihli ve 5411 sayılı Bankacılık Kanununun 3 üncü maddesinde tanımlanan
+bankaları,
+b) (Değişik:RG-21/12/2012-28504)
+Elektronik Fon Transfer (EFT) Sistemi: Bankalar arası Türk Lirası aktarım
+sistemini ve müşteriler arası Türk Lirası aktarım sistemini,
+c) IBAN-(International
+Bank Account Number): ISO 13616 No.lu standarda göre oluşturulmuş Uluslararası
+Banka Hesap Numarasını, 
+ç) ISO-(International
+Organization for Standardization): Uluslararası Standardizasyon Teşkilatını, 
+d) (Değişik:RG-5/8/2021-31559)
+Müşteri: Ödeme hizmeti sağlayıcılarından hizmet alan gerçek ve tüzel kişileri,
+e) (Ek:RG-5/8/2021-31559)
+Ödeme hizmeti sağlayıcısı: 20/6/2013 tarihli ve 6493 sayılı Ödeme ve
+Menkul Kıymet Mutabakat Sistemleri, Ödeme Hizmetleri ve Elektronik Para
+Kuruluşları Hakkında Kanunun 13 üncü maddesinin birinci fıkrasında sayılan
+kuruluşları,
+ifade eder.
+IBAN yapısı
+MADDE 4 – (1)  (Değişik:RG-5/8/2021-31559)
+IBAN yalnızca bir hesabı işaret eden 26 sayısal/alfabetik karakterden oluşur.
+Soldan sağa karakter dizilimi Ek 1’de gösterilen şekilde aşağıda belirtilen
+esaslara göre yapılır:
+ 
+
+Karakter Sayısı
+
+Karakter Şekli
+
+Açıklama
+
+2
+
+Alfabetik Karakter
+  (A-Z)
+
+Ülke Kodu
+
+2
+
+Sayısal Karakter
+  (0-9)
+
+IBAN Kontrol
+  Basamakları
+
+5
+
+Sayısal Karakter
+  (0-9)
+
+Ödeme Hizmeti
+  Sağlayıcısı Kodu
+
+1
+
+Sayısal Karakter
+  (0-9)
+
+Rezerv Alan
+
+16
+
+Sayısal/Alfabetik
+  Karakter
+
+Hesap Numarası
+  Alanı
+
+ 
+(2) Oluşturulan IBAN
+içinde "İ,Ç,Ğ,Ö,Ş,Ü" harfleri ve küçük harf kullanılmaz.
+(3) Türkiye’nin ülke
+kodu ISO 3166 No.lu standarda göre "TR"dir.
+(4) (Değişik:RG-5/8/2021-31559)
+IBAN oluşturulurken kullanılacak ödeme hizmeti sağlayıcısı kodları Türkiye
+Cumhuriyet Merkez Bankası tarafından belirlenir.
+(5) (Değişik:RG-5/8/2021-31559)
+Hesap numarası alanı için standart bir format yoktur. Ancak hesap numarası
+olarak tespit edilen 16 hanenin sağa dayalı olarak yazılması ve varsa sol
+tarafındaki boşlukların sıfır ile doldurulması zorunludur.
+(6) Rezerv Alan
+Bölümü, tüm hesap numaraları için sıfır olarak doldurulur.
+(7) Kontrol
+basamaklarının hesaplanması ve doğrulanması, bu Tebliğin 2 ve 3 numaralı ekinde
+gösterilen ISO 7064 No.lu standarda göre oluşturulan MOD 97-10 yöntemi kullanılarak
+yapılır.
+IBAN oluşturulması
+MADDE 5 – (Değişik:RG-5/8/2021-31559)
+
+(1) Bankaların nezdlerindeki para
+transferine konu her bir müşteri hesabı için bu Tebliğde belirtilen esaslar
+doğrultusunda, IBAN oluşturmaları ve IBAN bilgisini hesap sahiplerine
+bildirmeleri zorunludur.
+(2) Bankalar
+dışındaki ödeme hizmeti sağlayıcıları da para transferine konu müşteri
+hesapları için IBAN oluşturabilir. Bankalar dışındaki ödeme hizmeti
+sağlayıcılarının para transferine konu müşteri hesapları için IBAN oluşturması,
+6493 sayılı Kanun kapsamında katılımcı olarak yer aldıkları ödeme sisteminin
+sistem kurallarında bu konuda aksine bir hüküm olmadığı sürece zorunlu
+değildir.
+IBAN gösterimi
+MADDE 6 – (1) (Değişik:RG-5/8/2021-31559)
+Bu Tebliğ kapsamında IBAN oluşturan ödeme hizmeti sağlayıcılarının yazılı ve
+elektronik ortamda para transferine konu olan hesaplara ilişkin olarak
+müşterileri için oluşturacakları ve üzerinde hesap numarası bulunan
+belgelerde IBAN’ı göstermeleri zorunludur.
+(2) Elektronik
+ortamda IBAN’ın kullanım formatı tümü bitişik karakterlerden oluşur.
+Karakterlerin arasında boşluk bırakılmaz ve ayraç konulmaz.
+(3) IBAN yazılı
+belgeler üzerinde, soldan başlamak üzere dörder haneden oluşan ve aralarında
+boşluk olan gruplar şeklinde gösterilir. 
+IBAN kullanımı,
+doğrulanması ve istisnalar (Değişik başlık:RG-21/12/2012-28504) 
+MADDE 7 – (1) (Değişik:RG-5/8/2021-31559)
+Avrupa Ekonomik Alanında yer alan ülkelerdeki hesaba yapılan para
+transferlerinde alıcıya ait IBAN’ın doğrulanması ve kullanılması
+zorunludur. Ancak, ödeme hizmeti sağlayıcıları ile yurt dışında sınır ötesi
+ödemeleri gerçekleştiren finansal kuruluşlar arasında kendi nam ve hesaplarına
+gerçekleştirilen işlemler ile talep edilmesine rağmen alıcıya ait IBAN’ın bildirilmeyeceğine
+ilişkin müşterinin beyanının alındığı işlemlerde bu zorunluluk aranmaz. Ödeme
+hizmeti sağlayıcılarının yurt dışındaki finansal kuruluşlarla olan ilişkilerine
+ilişkin düzenlemeler saklıdır.
+(2) (Değişik:RG-5/8/2021-31559) Alıcı hesap numarası
+IBAN olarak belirtilen gelen para transferlerinde IBAN’ın doğrulanması
+zorunludur.
+(3) (Değişik:RG-5/8/2021-31559) Bu Tebliğ kapsamında
+IBAN oluşturan ödeme hizmeti sağlayıcılarınca müşteri hesabından yapılan para
+transferlerinde göndericiye ait IBAN’ın kullanılması zorunludur.
+(4) (Değişik:RG-5/8/2021-31559) Türkiye Cumhuriyet
+Merkez Bankasınca işletilen ödeme sistemlerinde alıcıya ait IBAN’ın doğrulanması
+ve kullanılması zorunludur. Ancak EFT Sistemi aracılığı ile hesaba yapılan para
+transferlerinde, talep edilmesine rağmen alıcıya ait IBAN’ın bildirilmeyeceğine
+ilişkin müşterinin beyanının alındığı işlemlerde bu zorunluluk aranmaz.
+(5) (Ek:RG-21/12/2012-28504)
+Yurt dışındaki bankaların ve diğer finansal kuruluşların bankalarda bulunan
+hesaplarından yapacakları para transferlerinde IBAN’ın kullanılması zorunlu değildir.
+MADDE 8 – (1) (Değişik:RG-5/8/2021-31559)
+Bu Tebliğin 4 üncü maddesinin yedinci fıkrası hükümlerine göre yapılan kontrol
+sonrasında IBAN’ı yanlış olduğu tespit edilen transfer emirleri iade
+edilebilir veya reddedilebilir. 
+Posta ve Telgraf
+Teşkilatı Anonim Şirketine uygulanma 
+EK MADDE 1 –
+(Ek:RG-15/5/2020-31128) (Mülga:RG-5/8/2021-31559) 
+GEÇİCİ MADDE 1 – (Ek:RG-19/12/2009-27437)(1)
+(Mülga:RG-21/12/2012-28504) 
+Yürürlük
+MADDE 9 – (1) Bu Tebliğin 6 ncı
+maddesi ile 7 nci maddesinin birinci fıkrası 1/1/2009 tarihinde, 7 nci
+maddesinin iki, üç ve dördüncü fıkraları ile 8 inci maddesi 1/1/2010 tarihinde,
+diğer maddeleri yayımı tarihinde yürürlüğe girer.
+Yürütme
+MADDE 10 – (1) Bu Tebliğ
+hükümlerini Türkiye Cumhuriyet Merkez Bankası Başkanı yürütür.
+_______________
+(1) : Bu değişiklik 1/1/2010 tarihinde
+yürürlüğe girer.
+ 
+ 
+
+ 
+
+Tebliği
+  Yayımlandığı Resmî Gazete’nin
+
+Tarihi
+
+Sayısı
+
+10/10/2008
+
+27020
+
+Tebliğde
+  Değişiklik Yapan Yönetmeliklerin Yayımlandığı Resmî Gazetelerin
+
+Tarihi
+
+Sayısı
+
+1.       
+
+15/5/2020
+
+31128
+
+2.       
+
+5/8/2021
+
+31559
+
+ 
+ 
+Ekleri için tıklayınız

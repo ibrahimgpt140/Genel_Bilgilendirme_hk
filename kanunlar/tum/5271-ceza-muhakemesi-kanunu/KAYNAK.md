@@ -6,9 +6,9 @@
 | Kaynak | https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5 |
 | Resmî Gazete | 17.12.2004 / 25673 |
 | Kabul | 04.12.2004 |
-| Alınma | 18.11.2026 (mevzuat.gov.tr güncel metni) |
+| Alınma | 22.12.2026 (mevzuat.gov.tr güncel metni) |
 | PDF | `kaynak-dosyalar/kanun-pdf/1.5.5271.pdf` |
-| SHA-256 | `46d9b6447ac516eaf56f2619665a01c079d5aa305b48b7b1a773a87b4045064a` |
+| SHA-256 | `fe59d3e23bbceba230a2bbecc7d40be7692ae0c5f57bf5f6e1a459e6d122c4f9` |
 | Madde bölme | bölündü |
 
 Bölme betiği çıktısı:

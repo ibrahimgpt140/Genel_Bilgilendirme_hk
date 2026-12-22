@@ -3,11 +3,11 @@
 | | |
 |---|---|
 | Kaynak | https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4458.pdf |
-| İndirme tarihi | 16.11.2026 |
-| PDF'in mevzuat.gov.tr'deki oluşturulma tarihi | Wed Sep 30 10:33:54 2026 +03 |
+| İndirme tarihi | 22.12.2026 |
+| PDF'in mevzuat.gov.tr'deki oluşturulma tarihi | Fri Dec 18 10:34:02 2026 UTC |
 | Sayfa sayısı | 113 |
 | PDF dosyası | `kaynak-dosyalar/Gumruk-4458.pdf` |
-| SHA-256 | `9fc0f98d7f3f6cab33d099a61503da780642ac8341695b6978583f80b06f9db1` |
+| SHA-256 | `e43a9a1c5b10aa20f2a710872ef9438b49fbba6fe72753ada2ad7b01645c431a` |
 
 ## İçerik
 

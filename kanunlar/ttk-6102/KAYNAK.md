@@ -3,11 +3,11 @@
 | | |
 |---|---|
 | Kaynak | https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6102.pdf |
-| İndirme tarihi | 16.11.2026 |
-| PDF'in mevzuat.gov.tr'deki oluşturulma tarihi | Wed Sep 23 10:07:59 2026 +03 |
+| İndirme tarihi | 22.12.2026 |
+| PDF'in mevzuat.gov.tr'deki oluşturulma tarihi | Mon Dec 21 08:46:18 2026 UTC |
 | Sayfa sayısı | 410 |
 | PDF dosyası | `kaynak-dosyalar/TTK-6102.pdf` |
-| SHA-256 | `17a80a20583483a1561b2585b292f1741375d488d6fc0c6f7dd39f44b6bd5084` |
+| SHA-256 | `565143ede49b219187ad4fcdc16543ff73dc1fa32d162676cc6d8cd2b41d6ae0` |
 
 ## İçerik
 

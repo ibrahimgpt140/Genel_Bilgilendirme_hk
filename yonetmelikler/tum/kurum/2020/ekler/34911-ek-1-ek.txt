@@ -6786,16 +6786,16 @@ aşağıda sunulmuştur.
 Nominal kesme kuvveti kapasitesi Vn betonun kesme kuvveti kapasitesi Vc ile enine
 donatının kesme kuvveti kapasitesi Vs’in toplamından oluşur:
 
-Vn Vc  Vs 0.8 Ac f ck
+Vn Vc  Vs ≤0.8 Ac f ck
                                                                               TKDY (5.11)
 
 Vn=Kesit toplam kesme kuvveti kapasitesi
 Vc= Kesme kuvveti kapasitesine betonun katkısı
 
 Vc= Kesme kuvveti kapasitesine çeliğin katkısı
-kc1   0.305  0.083 d      ;    0.025 kc1 0.25
+kc1   0.305  0.083 d      ;    0.025 kc1 ≤0.25
                  Nk
-kc2 1  0.073                 ;             kc2 1.5
+kc2 1  0.073                 ;             kc2 ≤1.5
                  Ac
                                                                              TKDY (5.15)
 kc1 0.25
@@ -6813,7 +6813,7 @@ Vn =3034  6141 9175 kN
 Aşağıda görüldüğü üzere, kesme kuvveti için TKDY 4.5.3’te Denk.(4.8) ile verilen
 birinci aşama dayanıma göre değerlendirme kriteri sağlanmış olmaktadır.
 Ve 1302
-       0.141 0.66                                                          TKDY (4.5.3)
+       0.141 ≤0.66                                                          TKDY (4.5.3)
 Vn 9175
 
 Yukarıda verilen hesaplardan da anlaşılabileceği gibi koyulan kayma donatısı yeterlidir.
@@ -6935,7 +6935,7 @@ Boyuna doğrultuda uzun orta ayak üzeri bağlantı plağında: Ve=880 kN / 13 m
 Kesme kapasitesi hesaplanırken betonun kesme kuvvetine katkısı ihmal edilecektir,
 Vc=0.
 
-Vn Vs 0.8 Ac            f ck
+Vn Vs ≤0.8 Ac            f ck
                                                                        TKDY (5.11)
 
 Vn=Kesit toplam kesme kuvveti kapasitesi
@@ -6950,7 +6950,7 @@ Aşağıda görüldüğü üzere, kesme kuvveti için TKDY 4.5.3’te Denk.(4.8)
 birinci aşama dayanıma göre değerlendirme kriteri sağlanmış olmaktadır.
 
 Ve   68
-       0.111 0.66                                                        TKDY (4.5.3)
+       0.111 ≤0.66                                                        TKDY (4.5.3)
 Vn 601
 
 Yukarıda verilen hesaplardan da anlaşılabileceği gibi koyulan kayma donatısı yeterlidir.
@@ -6968,7 +6968,7 @@ Enine doğrultuda kısa orta ayak üzeri bağlantı plağında : Ve=986 kN
 Kesme kapasitesi hesaplanırken betonun kesme kuvvetine katkısı ihmal edilecektir,
 Vc=0.
 
-Vn Vs 0.8 Ac          f ck
+Vn Vs ≤0.8 Ac          f ck
                                                                        TKDY (5.11)
 
 Vn=Kesit toplam kesme kuvveti kapasitesi
@@ -6983,7 +6983,7 @@ Vn =986 kN
 Aşağıda görüldüğü üzere, kesme kuvveti için TKDY 4.5.3’te Denk.(4.8) ile verilen
 birinci aşama dayanıma göre değerlendirme kriteri sağlanmış olmaktadır.
 Ve   986
-        0.1012 0.66                                                       TKDY (4.5.3)
+        0.1012 ≤0.66                                                       TKDY (4.5.3)
 Vn 9743
 
 Yukarıda verilen hesaplardan da anlaşılabileceği gibi koyulan kayma donatısı yeterlidir.
@@ -7134,7 +7134,7 @@ Beton birim şekildeğiştirme kapasitesi:
                504
 s 0.0113          0.125
                45.5
-cu 0.0035  0.07 1.004 x0.125 0.0282  0.018  0.018           TKDY (5.6.1.1)
+cu 0.0035  0.07 1.004 x0.125 0.0282 > 0.018  0.018           TKDY (5.6.1.1)
 
 Yukarıda yapılan sargılı beton modeli hesaplarına göre Kontrollü Hasar (KH) ve
 Göçmenin Önlenmesi (GÖ) performans hedefleri için sargılı betonun birim basınç
@@ -7149,7 +7149,7 @@ Göçmenin Önlenmesi (GÖ) performans hedefleri için sargılı betonun birim b
 
 
         (KH)
-         c    = 0.5  cu 0.009                       ;         c(GÖ) = 0.67  cu 0.01206
+         c    = 0.5  cu ≤0.009                       ;         c(GÖ) = 0.67  cu ≤0.01206
 
 Donatı Çeliği Malzemesi
 
@@ -7383,16 +7383,16 @@ donatının kesme kuvveti kapasitesi Vs’nin toplamından oluşur:
 Nominal kesme kuvveti kapasitesi Vn betonun kesme kuvveti kapasitesi Vc ile enine
 donatının kesme kuvveti kapasitesi Vs’nin toplamından oluşur:
 
-Vn Vc  Vs 0.8 Ac f ck
+Vn Vc  Vs ≤0.8 Ac f ck
                                                                      TKDY (5.11)
 
 Vn=Kesit toplam kesme kuvveti kapasitesi
 
 Vc= Kesme kuvveti kapasitesine betonun katkısı
 Vc= Kesme kuvveti kapasitesine çeliğin katkısı
-kc1   0.305  0.083  d     ;    0.025 kc1 0.25
+kc1   0.305  0.083  d     ;    0.025 kc1 ≤0.25
                  Nk
-kc2 1  0.073                 ;             kc2 1.5
+kc2 1  0.073                 ;             kc2 ≤1.5
                  Ac
                                                                            TKDY (5.15)
 kc1 0.193  0.305  0.083 x1.44 0.378  0.25
@@ -7407,7 +7407,7 @@ Vs                                    x1000 7065kN                     
             s            0.075
 Vn = 4941  7065 12006 kN
 Ve 5098
-        0.425 1.00
+        0.425 ≤1.00
 Vn 12006
 
 Yukarıda verilen hesaplardan da anlaşılabileceği gibi koyulan kayma donatısı yeterlidir.
@@ -7526,7 +7526,7 @@ Boyuna doğrultuda kısa orta ayak üzeri bağlantı plağında: Ve=1256 kN / 13
 Kesme kapasitesi hesaplanırken betonun kesme kuvvetine katkısı ihmal edilecektir,
 Vc=0.
 
-Vn Vs 0.8 Ac            f ck
+Vn Vs ≤0.8 Ac            f ck
                                                                          TKDY (5.11)
 
 Vn=Kesit toplam kesme kuvveti kapasitesi
@@ -7539,7 +7539,7 @@ Vs                                              x1000 692kN            
          s                        0.10
 Vn =96 kN
 Ve   96
-       0.114 1.00
+       0.114 ≤1.00
 Vn 692
 
 Enine doğrultuda kısa orta ayak üzeri bağlantı plağında : Ve=4167 kN
@@ -7553,7 +7553,7 @@ Enine doğrultuda kısa orta ayak üzeri bağlantı plağında : Ve=4167 kN
 Kesme kapasitesi hesaplanırken betonun kesme kuvvetine katkısı ihmal edilecektir,
 Vc=0.
 
-Vn Vs 0.8 Ac            f ck
+Vn Vs ≤0.8 Ac            f ck
                                                                        TKDY (5.11)
 
 Vn=Kesit toplam kesme kuvveti kapasitesi
@@ -7565,7 +7565,7 @@ Vs                                            x1000 601kN           TKD
          s                     0.15
 Vn = 4167 kN
 Ve 4167
-        0.37 0.66                                                   TKDY (4.5.3)
+        0.37 ≤0.66                                                   TKDY (4.5.3)
 Vn 11211
 
 Yukarıda verilen hesaplardan da anlaşılabileceği gibi koyulan kayma donatısı yeterlidir.

@@ -6519,7 +6519,7 @@ Gerekli olan servis kapılarının ‘en az’ sayısı, aşağıdaki gibi olmal
                   9 – 45                              1                       1                          1
                  46 – 70                              2                       1                          1
                 71 – 100                              3                       2                          1
-                  100                                4                       3                          1
+                 > 100                                4                       3                          1
 
 1.7.5.1- Bir körüklü aracın her bir bağımsız bölümünde en az bir servis kapısı olmak zorundadır. Sınıf I körüklü aracın ön
 arabasında en az iki servis kapısı olmak zorundadır.

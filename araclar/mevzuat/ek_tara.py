@@ -4,7 +4,7 @@
 Belgenin sitedeki HTML'inde yer alan ve www.mevzuat.gov.tr ile www.resmigazete.gov.tr altındaki ek dosyalar
 (pdf, doc, docx, rtf, xls, xlsx, htm, zip, rar) indirilir; metinleri belgenin yanındaki
 `ekler/<no>-ek-<sıra>-<kısa-ad>.txt` dosyasına yazılır. Asıl dosyalar depoya konmaz; başlıkta kaynak adresi ve
-SHA-256 değeri bulunur. Metin katmanı olmayan PDF'ler en sonda, süre sınırı içinde OCR ile çevrilir.
+SHA-256 değeri bulunur. Metin katmanı olmayan PDF'ler süre sınırı içinde OCR ile çevrilir.
 
 Yeniden çalıştırılabilir: taranan belgeler `_ek_durum.json` dosyasında tutulur. Belge, ALINMA satırı değişmedikçe
 (yani metni güncellenmedikçe) yeniden taranmaz; dosyası bulunan ek yeniden indirilmez. Hata veren veya OCR bekleyen
@@ -24,7 +24,7 @@ Site notları (22.12.2026): bağlantılar sayfada göreli yazılıdır ("9.5.200
 /mevzuatmetin/yonetmelik/ veya /mevzuatmetin/ altındadır. Bulunmayan dosya 404 yerine 200 kodlu
 /Anasayfa/ErrorPage sayfasına yönlenir. İsteklerin yaklaşık altıda biri yanıtsız kalır, yinelenir.
 """
-import argparse, concurrent.futures as cf, datetime, hashlib, json, multiprocessing, os, pathlib, re, subprocess, sys
+import argparse, concurrent.futures as cf, datetime, hashlib, heapq, json, multiprocessing, os, pathlib, re, subprocess, sys
 import tempfile, threading, time, urllib.parse, zipfile
 
 import requests
@@ -32,7 +32,7 @@ from bs4 import BeautifulSoup
 
 KOK = pathlib.Path(__file__).resolve().parents[2]
 sys.path[:0] = [str(KOK / "araclar" / "mevzuat"), str(KOK / "araclar" / "ocr"), str(KOK / "araclar" / "donustur")]
-from mevzuat_tara import html_metin, iframe_url, metin_zayif, norm, pdf_metin, slug  # noqa: E402
+from mevzuat_tara import harf_say, html_metin, iframe_url, metin_zayif, norm, pdf_metin, slug  # noqa: E402
 
 DURUM = pathlib.Path(__file__).with_name("_ek_durum.json")
 KLASORLER = ["tebligler/tum", "tebligler/ilgili", "tebligler/genel-tebligler", "yonetmelikler/tum", "yonetmelikler/ilgili",
@@ -193,7 +193,7 @@ def soffice(yol, hedef, d):
     """Her çağrı kendi profiliyle çalışır; böylece eş zamanlı dönüştürme yapılabilir."""
     profil = pathlib.Path(tempfile.gettempdir()) / f"ek-lo-{os.getpid()}"
     subprocess.run(["soffice", f"-env:UserInstallation=file://{profil}", "--headless", "--convert-to", hedef, "--outdir", str(d),
-                    str(yol)], capture_output=True, timeout=180)
+                    str(yol)], capture_output=True, timeout=300)
     out = pathlib.Path(d) / (yol.stem + "." + hedef)
     if not out.exists():
         raise RuntimeError("LibreOffice dönüştüremedi")
@@ -208,12 +208,31 @@ def sadelestir(t):
     return re.sub(r"\n{3,}", "\n\n", re.sub(r"(\S) {3,}(?=\|)", r"\1 ", t)).strip()
 
 
+def bozuk(metin):
+    """Yazı tipi eşlemesi hatalı metin: Latin/Yunan harfi, noktalama ve simge dışındaki karakterler belirgin sayıda"""
+    yabanci = sum(1 for c in metin if ord(c) > 0x24F and not (0x370 <= ord(c) < 0x530 or 0x1E00 <= ord(c) < 0x2C00 or 0xF000 <= ord(c) < 0xF100
+                                                           or ord(c) in (0x2C6, 0x2DC, 0xFB01, 0xFB02, 0xFEFF, 0xFFFD)))
+    return yabanci > max(20, 0.01 * len(metin))
+
+
+def taranmis(metin, pdf, ofis=False):
+    """PDF'in metin katmanı yetersiz mi? İçindekiler noktaları ve form çizgileri hesaba katılmaz. Word'den üretilen
+    PDF'te metin gerçektir; yalnızca sayfalar neredeyse boşsa (belge görsellerden oluşuyorsa) OCR gerekir."""
+    metin = re.sub(r"[._…·-]{3,}", " ", metin)
+    if bozuk(metin):
+        return True
+    if ofis:
+        m = re.search(r"Pages:\s+(\d+)", subprocess.run(["pdfinfo", "-"], input=pdf, capture_output=True).stdout.decode("utf-8", "replace"))
+        return harf_say(metin) < 40 * (int(m.group(1)) if m else 1)
+    return metin_zayif(metin, pdf)
+
+
 def cevir(veri, url, derinlik=0):
     """(metin, yöntem). Metin katmanı yetersiz PDF'te OcrGerek."""
     uz = tur_bul(veri, url)
     if uz == ".pdf":
         t = pdf_metin(veri[veri.find(b"%PDF"):])
-        if metin_zayif(t, veri):
+        if taranmis(t, veri):
             raise OcrGerek(veri)
         return t.replace("\f", "\n"), "pdftotext"
     if uz == ".htm":
@@ -235,44 +254,62 @@ def cevir(veri, url, derinlik=0):
             # MarkItDown büyük belgede çok yavaştır; onlar sayfa düzeninden okunur
             with zipfile.ZipFile(f) as z:
                 buyuk = z.getinfo("word/document.xml").file_size > 300_000
+                resimli = any(x.startswith("word/media/") for x in z.namelist())
             t = "" if buyuk else sadelestir(markitdown_metin(f))
         except Exception:
-            t = ""
+            t, resimli = "", False
         satir = [x for x in t.split("\n") if x.strip()]
         dagilmis = "|" not in t and len(satir) > 30 and sum(len(x) <= 25 for x in satir) > 0.6 * len(satir)
         # Metin kutusundaki yazılar ve sekmeyle/çerçeveyle kurulmuş tablolar sayfa düzeninden okunur
-        if len(norm(t)) < 40 or dagilmis:
+        if len(norm(t)) < 40 or dagilmis or bozuk(t) or (resimli and len(norm(t)) < 300):
             t2 = soffice(f, "pdf", tempfile.mkdtemp(dir=d)).read_bytes()
             t = pdf_metin(t2)
-            if metin_zayif(t, t2):
+            if taranmis(t, t2, ofis=True) or (resimli and len(norm(t)) < 300):  # içerik görselde
                 raise OcrGerek(t2)
             return t.replace("\f", "\n"), "LibreOffice PDF çıktısı ve pdftotext"
         return t, "MarkItDown" + ("" if uz == ".docx" else " (LibreOffice ile ön dönüştürme)")
 
 
-def arsiv(f, d, url, derinlik):
-    """Arşivdeki belgelerin metinleri art arda. Açılan dosyalar yalnızca geçici klasöre yazılır."""
+def arsiv(f, d, url, derinlik, ocrla=False):
+    """Arşivdeki belgelerin metinleri art arda. Açılan dosyalar yalnızca geçici klasöre yazılır.
+    Taranmış belge varsa arşivin tamamı OCR kuyruğuna bırakılır; ocrla=True iken bunlar OCR ile çevrilir."""
     if derinlik:
         raise RuntimeError("iç içe arşiv")
     c = pathlib.Path(tempfile.mkdtemp(dir=d))
-    r = subprocess.run(["unar", "-q", "-D", "-o", str(c), str(f)], capture_output=True, timeout=120)
-    parca, atlanan = [], []
+    # Eski Windows arşivlerinde Türkçe dosya adları cp857 ile yazılıdır (UTF-8 işaretli adlar etkilenmez)
+    r = subprocess.run(["unar", "-q", "-D", "-e", "cp857", "-o", str(c), str(f)], capture_output=True, timeout=120)
+    parca, atlanan, sayfa = [], [], 0
     for p in sorted(x for x in c.rglob("*") if x.is_file() and not x.is_symlink()):
         ad = p.relative_to(c).as_posix()
         try:
             parca.append(f"[Dosya: {ad}]\n\n" + cevir(p.read_bytes(), p.name, 1)[0].strip())
-        except OcrGerek:
-            atlanan.append(ad + " (taranmış)")
+        except OcrGerek as e:
+            if not ocrla:
+                raise OcrGerek(f.read_bytes())
+            m, s = ocr_pdf(e.pdf)
+            sayfa += s
+            parca.append(f"[Dosya: {ad}; OCR]\n\n{m}")
         except Exception as e:
             atlanan.append(f"{ad} ({str(e)[:60]})")
     if not parca:
         raise RuntimeError("arşivden metin alınamadı: " + ("; ".join(atlanan) or r.stderr.decode("utf-8", "replace"))[:200])
     if atlanan:
         parca.append("METNE ÇEVRİLEMEYEN DOSYALAR: " + "; ".join(atlanan))
-    return "\n\n".join(parca), "arşiv içeriği (unar)"
+    return "\n\n".join(parca), f"arşiv içeriği (unar){'; taranmış ' + str(sayfa) + ' sayfa OCR' if ocrla else ''}"
 
 
 def ocr_yap(veri):
+    """(metin, sayfa) — PDF veya içinde taranmış PDF bulunan arşiv"""
+    if veri[:4] == b"Rar!" or veri[:2] == b"PK":
+        with tempfile.TemporaryDirectory() as d:
+            f = pathlib.Path(d) / ("a.rar" if veri[:4] == b"Rar!" else "a.zip")
+            f.write_bytes(veri)
+            metin, yontem = arsiv(f, d, "", 0, ocrla=True)
+            return metin, int(re.search(r"taranmış (\d+)", yontem).group(1))
+    return ocr_pdf(veri)
+
+
+def ocr_pdf(veri):
     from ocr_cevir import ocr
     # Türkçe model "%5" yazısını "965" okuyor; İngilizce modelle birlikte ve 300 dpi'de yüzde işareti büyük ölçüde korunur
     metin, sayfa = ocr(veri[veri.find(b"%PDF"):], "a.pdf", 10_000, dpi=300, dil="tur+eng")
@@ -334,11 +371,14 @@ def belgeler(klasorler, nolar):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--sinir", type=int, default=0); ap.add_argument("--no", default=""); ap.add_argument("--yol", action="append")
-    ap.add_argument("--sure", type=float, default=0, help="dakika"); ap.add_argument("--ocr-dk", type=float, default=90)
+    ap.add_argument("--sure", type=float, default=0, help="dakika"); ap.add_argument("--ocr-dk", type=float, default=90, help="OCR toplamı / çekirdek sayısı")
     ap.add_argument("--mb", type=float, default=300, help="yeni metin toplamı sınırı"); ap.add_argument("--is", dest="isci", type=int, default=3)
     ap.add_argument("--oncelik", type=int, default=2, help="0: 'tıklayınız' geçenler, 1: ayrıca 'Ek' geçenler, 2: hepsi")
-    ap.add_argument("--yeniden", action="store_true"); a = ap.parse_args()
+    ap.add_argument("--yeniden", action="store_true"); ap.add_argument("--durum", default="", help="başka bir durum dosyası")
+    a = ap.parse_args()
     t0 = time.time()
+    global DURUM
+    DURUM = pathlib.Path(a.durum) if a.durum else DURUM
     durum = json.loads(DURUM.read_text(encoding="utf-8")) if DURUM.exists() else {}
     say = {"belge": 0, "baglanti": 0, "yazilan": 0, "vardi": 0, "sitede_yok": 0, "hata": 0, "ocr": 0, "ocr_bekleyen": 0, "bayt": 0}
     k_say, dur = threading.Lock(), threading.Event()
@@ -354,7 +394,7 @@ def main():
     if a.sinir:
         is_ = is_[:a.sinir]
     gecici = tempfile.TemporaryDirectory(prefix="ek-tara-")
-    ocr_kuyruk, onbellek = [], {}  # onbellek: aynı dosya birden çok belgeye ekliyse bir kez çevrilir
+    onbellek = {}  # onbellek: aynı dosya birden çok belgeye ekliyse bir kez çevrilir
 
     def kaydet():
         with k_say:
@@ -368,8 +408,9 @@ def main():
 
     def yazildi(e, metin, yontem, sayfa=0):
         h = yaz(e, metin, yontem, sayfa)
-        e["kayit"].update(durum="ocr" if sayfa else "yazildi", dosya=h.name)
-        e["kayit"].pop("neden", None)
+        with k_say:
+            e["kayit"].update(durum="ocr" if sayfa else "yazildi", dosya=h.name)
+            e["kayit"].pop("neden", None)
         artir("yazilan"); artir("bayt", h.stat().st_size)
         if say["bayt"] > a.mb * 1024 * 1024:
             dur.set()
@@ -428,7 +469,7 @@ def main():
                     f.unlink(missing_ok=True)
                 elif s == "ocr":
                     k["durum"] = "ocr-bekliyor"
-                    ocr_kuyruk.append((e, f))
+                    ocr_ekle(e, f)
                 else:
                     k["neden"] = metin
                     artir("hata")
@@ -442,45 +483,80 @@ def main():
             n = say["belge"]
         if n % 20 == 0:
             kaydet()
-            print(f"  {n}/{len(is_)} belge, {int(time.time() - t0)} sn, {json.dumps(say)}, OCR kuyruğu {len(ocr_kuyruk)}", flush=True)
+            print(f"  {n}/{len(is_)} belge, {int(time.time() - t0)} sn, {json.dumps(say)}, OCR bekleyen {len(ocr['sira'])}, OCR {int(ocr['sn'] / cekirdek)} sn", flush=True)
 
+    # OCR taramayla birlikte yürür: kısa belgeler önce. Süre sınırı çekirdek sayısına bölünmüş toplam OCR süresidir.
+    cekirdek = max(1, os.cpu_count() or 1)
+    ocr = {"sn": 0.0, "sira": [], "grup": {}, "sonuc": {}}  # sira: (sayfa, sıra no, dosya) yığını
+    tarama_bitti = threading.Event()
+
+    def sayfa_say(f):
+        m = re.search(r"Pages:\s+(\d+)", subprocess.run(["pdfinfo", str(f)], capture_output=True).stdout.decode("utf-8", "replace"))
+        return int(m.group(1)) if m else 60  # arşiv: sayfa sayısı baştan bilinmez
+
+    def ocr_ekle(e, f):
+        n = sayfa_say(f)
+        with k_say:
+            sonuc = ocr["sonuc"].get(f)
+            if not sonuc:  # aynı ek birden çok belgede olabilir: OCR bir kez yapılır
+                if f not in ocr["grup"]:
+                    heapq.heappush(ocr["sira"], (n, len(ocr["grup"]), f))
+                ocr["grup"].setdefault(f, []).append(e)
+        if sonuc:
+            yazildi(e, sonuc[0], "OCR", sonuc[1])
+            artir("ocr")
+
+    def ocr_isci(i):
+        while not dur.is_set():
+            bitti_mi = tarama_bitti.is_set()
+            with k_say:
+                x = heapq.heappop(ocr["sira"]) if ocr["sira"] and (i < cekirdek // 2 or bitti_mi) else None
+            if not x:
+                if bitti_mi:
+                    return
+                time.sleep(1)
+                continue
+            n, _, f = x
+            if ocr["sn"] + n * 5 > a.ocr_dk * 60 * cekirdek:  # sayfa başına en çok 5 sn; süreyi aşacak belgeye başlanmaz
+                continue
+            t, metin, neden = time.time(), None, ""
+            try:
+                metin, sayfa = ocr_yap(f.read_bytes())
+                if len(norm(re.sub(r"\[Sayfa \d+\]", "", metin))) < 20:
+                    metin, neden = None, "OCR metin bulamadı"
+            except Exception as h:
+                neden = str(h)[:200]
+            with k_say:
+                ocr["sn"] += time.time() - t
+                liste = list(ocr["grup"][f])
+                if metin:
+                    ocr["sonuc"][f] = (metin, sayfa)
+                else:
+                    for e in liste:
+                        e["kayit"]["neden"] = neden
+            for e in liste if metin else []:
+                try:
+                    yazildi(e, metin, "OCR", sayfa)
+                    artir("ocr")
+                except Exception as h:
+                    with k_say:
+                        e["kayit"]["neden"] = str(h)[:200]
+            f.unlink(missing_ok=True)
+
+    ocr_havuz = [threading.Thread(target=ocr_isci, args=(i,), daemon=True) for i in range(cekirdek)]
+    for x in ocr_havuz:
+        x.start()
     with cf.ProcessPoolExecutor(a.isci, mp_context=multiprocessing.get_context("spawn")) as havuz, cf.ThreadPoolExecutor(12) as ag:
         list(ag.map(belge_isle, is_))
     kaydet()
-
-    # OCR: kısa belgeler önce, süre sınırı içinde
-    def sayfa_say(f):
-        m = re.search(r"Pages:\s+(\d+)", subprocess.run(["pdfinfo", str(f)], capture_output=True).stdout.decode("utf-8", "replace"))
-        return int(m.group(1)) if m else 1
-
-    t1 = time.time()
-    # Aynı ek birden çok belgede olabilir: OCR bir kez yapılır
-    grup = {}
-    for e, f in ocr_kuyruk:
-        grup.setdefault(f, []).append(e)
-    sirali = sorted(((sayfa_say(f), f) for f in grup), key=lambda x: x[0])
-
-    def ocr_isle(x):
-        n, f = x
-        kalan = a.ocr_dk * 60 - (time.time() - t1)
-        if kalan <= n * 5 or dur.is_set():  # sayfa başına yaklaşık 5 sn; süreyi aşacak belgeye başlanmaz
-            return
-        try:
-            metin, sayfa = ocr_yap(f.read_bytes())
-            if len(norm(re.sub(r"\[Sayfa \d+\]", "", metin))) < 20:
-                raise RuntimeError("OCR metin bulamadı")
-            for e in grup[f]:
-                yazildi(e, metin, "OCR", sayfa)
-                artir("ocr")
-        except Exception as h:
-            for e in grup[f]:
-                e["kayit"].update(neden=str(h)[:200])
-
-    with cf.ThreadPoolExecutor(max(1, os.cpu_count() or 1)) as havuz2:
-        list(havuz2.map(ocr_isle, sirali))
-    say["ocr_bekleyen"] = sum(e["kayit"]["durum"] == "ocr-bekliyor" for e, _ in ocr_kuyruk)
+    tarama_bitti.set()
+    while any(x.is_alive() for x in ocr_havuz):
+        time.sleep(20)
+        kaydet()
     kaydet()
-    print(json.dumps(dict(say, kalan_belge=toplam - say["belge"], ocr_dk=round((time.time() - t1) / 60, 1),
+
+    say["ocr_bekleyen"] = sum(x["durum"] == "ocr-bekliyor" for d in durum.values() for x in d["ekler"])
+    print(json.dumps(dict(say, kalan_belge=toplam - say["belge"], ocr_dk=round(ocr["sn"] / cekirdek / 60, 1),
                           sure_dk=round((time.time() - t0) / 60, 1), sinir_asildi=dur.is_set()), ensure_ascii=False))
 
 

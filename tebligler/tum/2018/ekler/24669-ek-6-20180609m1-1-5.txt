@@ -1,0 +1,816 @@
+KAYNAK: https://www.resmigazete.gov.tr/eskiler/2018/06/20180609M1-1-5.pdf
+ADI: ULUSAL MESLEK STANDARTLARINA DAİR TEBLİĞ (TEBLİĞ NO: 2018/13) — EK: Ek-5 Su SCADA Operatörü (Seviye 5) Ulusal Meslek Standardı
+ANA BELGE: tebligler/tum/2018/24669-ulusal-meslek-standartlarina-dair-teblig-teblig-no-2018-13.txt
+TÜR: Tebliğ (diğer) eki
+RESMÎ GAZETE: 09.06.2018 / 30446 Mükerrer
+ALINMA: 22.12.2026
+DÖNÜŞTÜRME: OCR; şekil ve biçim için kaynak dosyaya bakınız
+DOSYA SHA-256: aa8790f920998185a5f3e3821f3cf172605e05ccaf8916630b4ee30211afa5ef
+
+OCR İLE ÇEVRİLDİ (Tesseract, Türkçe; 18 sayfa; 22.12.2026). Rakam ve tarihleri kaynak PDF'ten teyit ediniz.
+
+[Sayfa 1]
+Sayfa : 80 RESMİ GAZETE 9 Haziran 2018 — Sayı : 30446 (Mükerrer)
+
+Ek-5
+
+SU SCADA OPERATÖRÜ (SEVİYE 5) ULUSAL MESLEK STANDARDI
+
+Meslek: SU SCADA OPERATÖRÜ
+Seviye: 5!
+Referans Kodu: 18UMS0678-5
+
+Standardı Hazırlayan Kurulus(lar): İSKİ Genel Müdürlüğü
+
+Standardı Doğrulayan Sektör
+
+Komitesi: MYK Çevre Sektör Komitesi
+
+MYK Yönetim Kurulu Onay Tarih/ 28 93.2018 Tarih ve 2018/45 Sayılı Karar
+
+Sayı:
+Resmi Gazete Tarih/Sayı: 9/6/2018 - 30446 (Mükerrer)
+Revizyon No: 00
+
+'Mesleğin yeterlilik seviyesi, sekizli (8) seviye matrisinde seviye beş (5) olarak belirlenmistir.
+
+‘© Mesleki Yeterlilik Kurumu, 20 8
+
+[Sayfa 2]
+9 Haziran 2018 — Sayı : 30446 (Mükerrer) RESMİ GAZETE Sayfa : 81
+
+Su SCADA Operatörü (Seviye 5) 18UMS0678-5 /28.03.2018 /00
+Ulusal Meslek Standardı Referans Kodu / Onay Tarihi / Rev. No
+
+TERİMLER, SİMGELER VE KISALTMALAR
+
+ACİL DURUM: İş yerinin tamamında veya bir kısmında meydana gelebilecek yangın,
+patlama, tehlikeli kimyasal maddelerden kaynaklanan yayılım, doğal afet gibi acil müdahale,
+mücadele, ilkyardım veya tahliye gerektiren olayları,
+
+BASINÇ: Bir yüzey üzerine etkide bulunan dik kuvvetin birim alana düşen miktarını,
+DEBİ: Bir nehir veya boru hattının kesitinden birim zamanda geçen su hacmini,
+
+DEBİMETRE: Bir nehir veya boru hattının kesitinden birim zamanda geçen su hacmini
+ölçmeye yarayan nehir veya boru hattı üzerine yerleştirilmiş enstrümanı,
+
+DEPO: İşletmede suyun dağıtımı için gerektiğinde kullanılmak üzere bekletildiği alanı,
+
+DEPO SEVİYE: Uygulandığı alanda (depo, göl, baraj veya havza) mevcut su yüksekliğini
+ölçmeye yarayan ekipmanı,
+
+DEVREYE ALMA: Herhangi bir sebeple durdurulmuş olan tesis veya kapatılmış bir vananın
+gerekli prosedür sağlanarak işletmeye alınmasını,
+
+İSALE HATTI: Su temininde; kaynaktaki suyu şehir SCADA işletim ağına ya da su
+depolarına taşıyan ana boru(çapı 400 mm ve daha büyük borular) hattını,
+
+İSCO: Uluslararası Standart Meslek Sınıflamasını,
+
+İSG: İş Sağlığı ve Güvenliğini,
+
+İŞLETME BASINCI: Boru hatlarının herhangi bir kısmında işletme dönemi içinde esas alınan
+nizami basınç değerini, . ;
+
+KİŞİSEL KORUYUCU DONANIM (KKD): Çalışanı, yürütülen işten kaynaklanan, sağlık
+ve güvenliği etkileyen bir veya birden fazla riske karşı koruyan, çalışan tarafından giyilen,
+takılan veya tutulan, bu amaca uygun olarak tasarımı yapılmış tüm alet, araç, gereç ve cihazları,
+
+MANEVRA: Sistemin çeşitli kısımlarını devreye almak veya devreden çıkarmak için terfi
+merkezleri ve/veya hat vanaları aracılığı ile yapılan işlemi,
+
+POMPA İLE TERFİ: Suyun depodan ya da direk hattan, deniz seviyesinden yükseğe pompa
+kuvvetiyle iletilmesini,
+
+PROSEDÜR: Bir faaliyet veya süreci gerçekleştirmek için belirlenen yolu ortaya koyan iş
+yerine ait kalite sistem dokümanını,
+
+RİSK: Tehlikeden kaynaklanacak kayıp, yaralanma ya da başka zararlı sonuç meydana gelme
+ihtimalini,
+
+Lae
+Be
+
+© Mesleki Yeterlilik Kurumu, 2018
+
+[Sayfa 3]
+Sayfa : 82 RESMİ GAZETE 9 Haziran 2018 — Sayı : 30446 (Mükerrer)
+
+Su SCADA Operatörü (Seviye 5) 18UMS0678-5 /28.03.2018 /00
+Ulusal Meslek Standardı Referans Kodu / Onay Tarihi / Rev. No
+
+RİSK DEĞERLENDİRMESİ: İş yerinde var olan ya da dışarıdan gelebilecek tehlikelerin
+belirlenmesi, bu tehlikelerin riske dönüşmesine yol açan faktörler ile tehlikelerden kaynaklanan
+risklerin analiz edilerek derecelendirilmesi ve kontrol tedbirlerinin kararlaştırılması amacıyla
+yapılması gerekli çalışmaları,
+
+SCADA (Supervisory control and data acguisition): Yönetimsel kontrol ve veri toplamayı,
+
+SCADA İŞLETİM AĞI: Scada merkezi ile sahadaki istasyonların arasındaki iletişim yapısını
+(uydu-3g modem-gprs modem ve radyo haberleşme sistemi),
+
+SENARYO: Çeşitli sayıdaki debi vana pompa basınç seviye göstergeleri ve benzeri elektronik
+ekipmanların açma/kapama anahtarlama yöntemlerinin SCADA sistemine kayıt edilmesi ve
+gerektiğinde tek bir tuş ile uygulanmasını,
+
+SİSTEM: Bir dağıtım biriminin belirlenmiş bölgesinde işlettiği ve/veya sahip olduğu su
+dağıtım tesisleri ve SCADA işletim ağını,
+
+SU ARITMA TESİSİ (SAT): Mevcut su kaynaklarımızın içme ve kullanma suyu
+ihtiyaçlarımızı karşılamak için çeşitli işlemlerden geçirildiği işletme birimini,
+
+TAHLİYE/DEŞARJ: Sistemdeki suyun arıza, hat veya depo temizliği gibi sebeplerle boru
+hattından ya da depodan uzaklaştırılması işlemini,
+
+TALİMAT: Detay çalışmaların kim tarafından nasıl, nerede ve ne zaman yapılacağını belirten
+iş yerine ait kalite sistem dokümanını,
+
+TEHLİKE: İş yerinde var olan ya da dışarıdan gelebilecek çalışanı veya iş yerini
+etkileyebilecek zarar veya hasar verme potansiyelini,
+
+TERFİ: Suyun pompa ya da cazibe ile depodan/hattan aritma tesislerine veya sehir SCADA
+işletim ağına iletilmesini sağlayan işletme birimini,
+
+UZAK UÇ BİRİM (RTU-PLC): Kontrolü sağlanan istasyonlardaki haberleşme sistemi,
+enstrüman ve ekipmanların SCADA sistemi ile iletişimini sağlayan elektronik birimi,
+
+VANA: Boru içinde bir yerden bir yere taşınan akışkanın akışını ayarlamaya, durdurmaya ve
+durmuş akışı başlatmaya yarayan boruya uygulanmış mekanik enstrümanı,
+
+VERİ: Genel, özel amaçlı işlem ve sistemlerde veya raporlama amaçlı kullanılmak üzere
+toplanan her türlü bilgi ve girdiyi,
+
+YAZILIM: SCADA sistemindeki su dağıtım bilgilerini depolamak, analiz etmek ve
+görüntülemek gibi ihtiyaç ve fonksiyonları kullanıcıya sağlamak üzere yüksek düzeyli
+programlama dilleriyle gerçekleştirilen algoritmaları
+
+ifade eder.
+
+|
+
+© Mesleki Yeterlilik Kurumu, 2018
+
+[Sayfa 4]
+9 Haziran 2018 — Sayı : 30446 (Mükerrer) RESMİ GAZETE Sayfa : 83
+
+Su SCADA Operatörü (Seviye 5) I8UMS0678-5 /28.03.2018 /00
+Ulusal Meslek Standardı Referans Kodu / Onay Tarihi / Rev. No
+1. GİRİŞ
+
+Su SCADA Operatörü (Seviye 5) Ulusal Meslek Standardı 5544 Sayılı Mesleki Yeterlilik
+Kurumu (MYK) Kanunu ile anılan Kanun uyarınca çıkartılan 19/10/2015 tarihli ve 29507 sayılı
+Resmi Gazete'de yayımlanan Ulusal Meslek Standartlarının ve Ulusal Yeterliliklerin
+Hazırlanması Hakkında Yönetmelik ve 27/11/2007 tarihli ve 26713 sayılı Resmi Gazete'de
+yayımlanan Mesleki Yeterlilik Kurumu Sektör Komitelerinin Kuruluş, Görev, Çalışma Usul ve
+Esasları Hakkında Yönetmelik hükümlerine göre MYK'nın görevlendirdiği Istanbul Su ve
+Kanalizasyon İdaresi Genel Müdürlüğü (İSKİ) tarafından hazırlanmış, sektördeki ilgili kurum
+ve kuruluşların görüşleri alınarak değerlendirilmiş ve MYK Çevre Sektör Komitesi tarafından
+incelendikten sonra MYK Yönetim Kurulunca onaylanmıştır.
+
+© Mesleki Yeterlilik Kurumu, 2018
+
+[Sayfa 5]
+Sayfa : 84 RESMİ GAZETE 9 Haziran 2018 — Sayı : 30446 (Mükerrer)
+
+Su SCADA Operatörü (Seviye 5) I$SUMS0678-5 /28.03.2018 /00
+Ulusal Meslek Standardı Referans Kodu / Onay Tarihi / Rev. No
+
+2. MESLEK TANITIMI
+2.1. Meslek Tanımı
+
+Su SCADA Operatörü (Seviye 5); iş sağlığı ve güvenliği ile çevresel koruma önlemlerini
+uygulayarak kalite gereklilikleri çerçevesinde mesleği ile ilgili iş organizasyonu yapan,
+SCADA çalışma envanterini hazırlayan, SCADA ekipmanlarının çalışabilirlik durumlarını
+takip eden, SCADA operasyonlarını yöneten ve mesleki gelişim çalışmalarına katılan kişidir.
+
+2.2. Mesleğin Uluslararası Sınıflandırma Sistemlerindeki Yeri
+ISCO 08: 3132 (Çöp Yakma Fırını ve Su Arıtma Tesisi Operatörleri)
+Sağlık, Güvenlik ve Çevre ile ilgili Düzenlemeler
+
+2872 sayılı Çevre Kanunu ve yürürlükteki alt mevzuatı.
+
+4857 sayılı İş Kanunu ve yürürlükteki alt mevzuatı.
+
+5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu ve yürürlükteki alt mevzuatı.
+6331 sayılı İş Sağlığı ve Güvenliği Kanunu ve yürürlükteki alt mevzuatı,
+
+Ayrıca, iş sağlığı ve güvenliği ve çevre ile ilgili yürürlükte olan kanun, tüzük, yönetmelik ve
+diğer mevzuata uyulması ve konu ile ilgili risk değerlendirmesi yapılması esastır.
+
+2.3. Meslek ile İlgili Diğer Mevzuat
+
+2560 sayılı İstanbul Su ve Kanalizasyon İdaresi Genel Müdürlüğü Kuruluş ve Görevleri
+Hakkında Kanun ve yürürlükteki alt mevzuatı.
+
+5216 sayılı Büyükşehir Belediyesi Kanunu ve yürürlükteki alt mevzuatı.
+
+5393 sayılı Belediye Kanunu ve yürürlükteki alt mevzuatı.
+
+17/2/2005 tarihli ve 25730 sayılı Resmi Gazete'de yayımlanan İnsani Tüketim Amaçlı Sular
+Hakkında Yönetmelik.
+
+11/2/2014 tarihli ve 28910 sayılı Resmi Gazete'de yayımlanan Yüzeysel Sular ve Yeraltı
+Sularının İzlenmesine Dair Yönetmelik,
+
+Ayrıca, meslek ile ilgili yürürlükte olan kanun, tüzük, yönetmelik ve diğer mevzuata uyulması
+esastır. ;
+
+© Mesleki Yeterlilik Kurumu, 2018
+
+[Sayfa 6]
+9 Haziran 2018 — Sayı : 30446 (Mükerrer) RESMİ GAZETE Sayfa : 85
+
+Su SCADA Operatörü (Seviye 5) 18UMS0678-5 /28.03.2018 /00
+Ulusal Meslek Standardı Referans Kodu / Onay Tarihi / Rev. No
+
+2.4. Çalışma Ortamı ve Koşulları
+
+Su SCADA Operatörü (Seviye 5), SCADA işletim ağı izleme ve işletme işlerini kapalı
+alanlarda, iyi aydınlatılmış, havalandırılmış, termal konfor koşullarında ve uygun gürültü
+düzeyinde, ofis ergonomisine uygun hazırlanmış ortamlarda ayakta veya oturarak yapar.
+Çalışma saatleri vardiyalı halde düzenli olmakla birlikte bazı acil durumlarda fazla mesai
+yapması gerekebilir. Herhangi bir uygulamada ya da olumsuz bir durumda sahada bulunan
+ekipler ile iletişim halinde bulunur.
+
+Mesleğin icrası esnasında iş sağlığı ve güvenliği önlemlerinin alınmasını gerektiren kaza,
+yaralanma ve meslek hastalığı riskleri bulunmaktadır. Bu risklerin tamamen bertaraf edilmesi
+ve önlenebilmesi için işveren tarafından gerekli önlemler alınır, Risklerin tamamen ottadan
+kaldırılamadığı durumlarda toplu koruma önlemlerine uygun olarak çalışır, eğer toplu koruma
+önlemleri uygulanamıyorsa işveren tarafından sağlanan uygun kişisel koruyucu donanımı
+kullanarak çalışır.
+
+2.5. Mesleğe İlişkin Diğer Gereklilikler
+
+Mesleğe ilişkin diğer gereklilikler bulunmamaktadır.
+
+© Mesleki Yeterlilik Kurumu, 2018
+
+[Sayfa 7]
+Su SCADA Operatörü (SeviyeS)
+
+Ulusal Meslek Standardı
+
+3. MESLEK PROFİLİ
+
+3.1.Görevler, İşlemler ve Başarım Ölçütleri
+
+18UMS0678-5 /28.03.2018 /00
+Referans Kodu / Onay Tarihi / Rev. No
+
+Görevler İşlemler Başarım Ölçütleri
+Kod | Adı Kod Adı Kod Açıklama
+ANI Çalışma ortamında iş süreçlerine göre KK D”leri talimatlara uygun olarak
+ii kullanır.
+Yapılan çalışmaya ait uyarı işaret ve levhalarının talimatlar doğrultusunda
+A.1.2 yerleştirilmesi, çalışma sırasında muhafaza edilmesi ve iş sahasının güvenliğinin
+sağlanmasına katkıda bulunur.
+A13 Kendisini ve çevresini etkileyeceğini gözlemlediği tehlike, risk ve ramak kala
+> olayları, uygunsuzlukları yazılı ve/veya sözlü olarak ilgililer ile paylaşır.
+N A.1.4 Yetkili olduğu makinelerin bakımları ile periyodik muayenelerini kontrol eder.
+ISG, çevre koruma ve ;
+kalite gerekliliklerini İş sağlığı ve güvenliği Yetkili olduğu makinelerin bakımları ile periyodik muayeneleri sırasında
+A lamak AL | ğlezerini youl ALS u
+(devs am ) énlemlerini uygulamak imi gözlemlediği/tespit ettiği olumsuzlukları amirlerine bildirir.
+evamı var
+ALG İş yerindeki makine, cihaz, araç, gereç, tehlikeli madde, taşıma ekipmanı ve
+ii diğer üretim araçlarını kurallara uygun şekilde kullanır.
+ALI Talimatlar doğrultusunda, İSG ile ilgili önlemleri göz önünde bulundurarak,
+yeni kendisini ve çevresindekileri riske atmayacak şekilde çalışır.
+A.1.8 Risk değerlendirmesi çalışmalarında gözlem ve görüşlerini ilgili birime iletir.
+A.1.9 Risk durumlarına göre, belirlenmiş olan İSG önlemlerini uygular.
+
+© Mesleki Yeterlilik Kurumu, 2018
+
+98 : Bykeg
+
+HLAZVD INSAN
+
+(JOLLOYMIA) OPHOE : TABS — 8107 UeIIZeH 6
+
+[Sayfa 8]
+Su SCADA Operatörü (Seviye 5)
+
+Ulusal Meslek Standardı
+
+18UMS0678-5 / 28.03.2018/00
+Referans Kodu / Onay Tarihi / Rev. No
+
+Görevler İşlemler Başarım Ölçütleri
+Kod | Adı Kod Adı Kod Açıklama
+AZI Acil durum planında belirtilen hususlar dâhilinde alınan önleyici ve sınırlandırıcı
+AZ Acil durum prosedürlerini imi tedbirlere uyar.
+uygulamak i : la soit = . oi las
+A.2.2 İşyerinde sağlık ve güvenlik ile ilgili karşılaştığı acil durumları ilgililere iletir.
+A.3.1 Yaptığı işle ilgili çevresel etkilerin saptanması çalışmalarına katkıda bulunur.
+A.3.2 İş süreçlerinin uygulanması sırasında çevre etkilerini gözlemler.
+A.3.3 Zararlı sonuçların önlenmesi çalışmalarına katkıda bulunur.
+A3 Çevre koruma önlemlerini A.34 Dönüştürülebilen malzemelerin geri kazanımı için gerekli ayırmayı ve
+” uygulamak _ sınıflamayı yapar.
+İSG, çevre koruma ve hlikeli imatl di
+A kalite gerekliliklerini A.3.5 Tehlikeli ve zararlı atıkları talimatlara göre diğer malzemelerden ayrıştırır.
+uygulamak A.3.6 Yanıcı, zehirleyici ve patlayıcı malzemelerin verilen talimatlar ve sağlanan
+ini imkanlar doğrultusunda güvenli bir şekilde tutulmasını sağlar.
+A3.7 Dökülme ve sızıntılara karşı kullanmak için gerekli malzeme ve ekipmanı hazır
+ii bulundurur.
+A4.1 Süreçlerdeki hataların kök nedenlerinin belirlenmesine katkıda bulunur.
+A.4.2 Süreçlerde belirlenmiş kalite kontrollerini tekniklerine uygun olarak yapar.
+Kalite ve verimlilik N sas sas
+A.4 önlemlerini uygulamak A.4.3 Kontrol sonuçlarına göre belirlediği uygunsuzlukları giderir.
+A.4.4 Kontrol sonuçlarına göre gideremediği uygunsuzlukları yetkili birime iletir.
+A 4.5 İş süreçlerini iyileştirilmesine, kalitenin geliştirilmesine yönelik görüş ve
+
+önerilerini yetkili birime iletir.
+
+© Mesleki Yeterlilik Kurumu, 2018
+
+(JOLLOYMIA) OPHOE : TABS — 8107 UeIIZeH 6
+
+HLAZVD INSAN
+
+LQ: ejkeş
+
+[Sayfa 9]
+Su SCADA Operatörü (Seviye 5) 18UMS0678-5 / 28.03.2018 / 00
+Ulusal Meslek Standardı Referans Kodu / Onay Tarihi / Rev. No
+Görevler İşlemler Başarım Ölçütleri
+Kod | Adı Kod Adı Kod Açıklama
+B11 Çalışmaların kesintisiz ve uygun şekilde sürdürülmesine engel oluşturabilecek
+e durumlar için iş alanını inceler.
+oo, | BA İş alanının olumsuz özelliklerinin iyileştirilmesine katkıda bulunur.
+BI Çalışma alanının özelliklerini
+. belirlemek B13 Çalışmanın türü ve kullanılan iş yöntemine göre belirlenen çalışma düzenini
+mi sağlar.
+B.1.4 Uygun olmayan parça ve/veya malzemeleri belirleyerek üstlerine bildirir.
+İşyeri prosedürleri ve talimatlarına göre yıllık, aylık, haftalık ve günlük iş
+B21 larını ol ak takip ed
+B2 is programm yapmak programlarını oluşturarak takip eder.
+B.2.2 Devreden işlere göre iş programını günceller.
+İş organizasyonu yapmak B.3.1 Kullanılan araç, gereç, ekipman ve malzemeyi iş bitiminde temizleyerek kaldırır.
+B
+(devamı var) B32 Sağlık ve güvenlik yönünden tehlikeli maddeleri talimatlara göre dikkatli
+
+kullanır.
+
+İş bitiminde araç, gereç,
+B.3 ekipman ve iş alanı B.3.3
+- temizliğini yapmak
+
+Sağlık ve güvenlik yönünden tehlikeli maddeleri talimatlara göre belirlenmiş
+yerlerde depolar.
+
+B.3.4 Çalışma alanını daha sonra gerçekleştirilecek işlemlere uygun bırakır.
+
+Yapılan veya yapılacak diğer temizlik çalışmaları için üstlerinin verdiği
+
+B35 talimatlar doğrultusunda gerekli işlemleri gerçekleştirir.
+
+B41 Oluşan arızayı inceleyerek oluşan arızanın niteliğine, kapsamına ve ortam
+İlgili arıza ekibini ii özelliklerine göre arıza müdahalesi için en uygun ekibi ve sayısını belirler.
+
+yönlendirmek B42 Gerekli destek programları da kullanılarak arızanın yaşandığı yere en kısa sürede
+ii müdahale edebilecek nitelikteki ekibi seçerek yönlendirir.
+
+© Mesleki Yeterlilik Kurumu, 2018
+
+88 : ej4eş
+
+HLAZVD INSAN
+
+(JOLLOYMIA) OPHOE : TABS — 8107 UeIIZeH 6
+
+[Sayfa 10]
+Su SCADA Operatörü (Seviye 5)
+
+Ulusal Meslek Standardı
+
+18UMS0678-5 / 28.03.2018 / 00
+Referans Kodu / Onay Tarihi / Rev. No
+
+Görevler İşlemler Başarım Ölçütleri
+Kod | Adı Kod Adı Kod Açıklama
+Çalışma yapılacak hat üzerinde suyun kesilmiş olduğu ve iş güvenliğine aykırı
+B.5.1 bir durumun bulunup bulunmadığını SCADA sistemi üzerinden kontrol eder.
+Sahada çalışan ekiplere uygun
+i 5 çalışma ortamının _ _ .
+B İş organizasyonu yapmak B.5 hazırlanmasına yardımcı B.5.2 Kontrol verilerinin doğruluğunu saha personeli ile karşılıklı olarak teyit eder.
+olmak
+B.53 Çalışma yapılacak alanda çalışma yapacak kişilerin ve ekipmanların güvenliğini
+mi sağlamak için gereken önlemleri yaptırarak gerekli birimlere bilgi verir.
+
+© Mesleki Yeterlilik Kurumu, 2018
+
+(JOLLOYMIA) OPHOE : TABS — 8107 UeIIZeH 6
+
+HLAZVD INSAN
+
+68 : Kes
+
+[Sayfa 11]
+Su SCADA Operatörü (Seviye 5)
+
+18UMS0678-5 / 28.03.2018/00
+
+Ulusal Meslek Standardı Referans Kodu / Onay Tarihi / Rev. No
+Görevler İşlemler Başarım Ölçütleri
+Kod | Adı Kod Adı Kod Açıklama
+_. C11 Su SCADA hat şemalarını güncel tutar.
+CA SCADA çalışma envanterini
+. güncel tutmak N ok ,
+C.1.2 Yapılan ilave ve değişikliklerin SCADA sistemine yansıtılmasını sağlar.
+Kullanıcı bilgisayar, yazıcı ve benzeri kullanıcı ara yüzü (UI) gibi çalışma
+C.2.1 donanımlarının ve güvenlik düzeneklerinin işlerliğini talimatlara uygun şekilde
+periyodik olarak kontrol eder.
+Çalışma donanımlarının, C22 Anzah donanımların ve ekipmanların değişimi veya onarımı için gerekli
+Cc SCADA çalışma C2 cihazlarının/aletlerinin “ işlemlerin yapılması için ilgili kişiyi/birimi bilgilendirir.
+envanterini hazırlamak . çalışabilirlik durumlarını
+denetlemek C2.3 Görüntüleme ekipmanlarının doğru bir şekilde çalışıp çalışmadığını kontrol eder.
+C.2.4 Kontrol sonucu uygunsuzluk tespit edilmesi durumunda ilgili birime bilgi verir.
+C34 Tanımlı kullanıcı adı ve sifresi ile sisteme giriş yapar.
+C3 Sisteme giris yapmak
+C.3.2 Belirli periyotlarla şifre değişikliğini gerçekleştirir.
+
+© Mesleki Yeterlilik Kurumu, 2018
+
+06 : Kes
+
+HLAZVD INSAN
+
+(JOLLOYMIA) OPHOE : TABS — 8107 UeIIZeH 6
+
+[Sayfa 12]
+Su SCADA Operatörü (Seviye 5)
+
+Ulusal Meslek Standardı
+
+18UMS0678-5 / 28.03.2018/00
+Referans Kodu / Onay Tarihi / Rev. No
+
+Görevler İşlemler Başarım Ölçütleri
+Kod | Adı Kod Adı Kod Açıklama
+Mevcut sistemdeki elektronik ekipmanların (akıllı elektronik cihaz (ED), uzak
+D.11 uç birim (RTU) gibi) arızalarını/pozisyon hata sinyallerini tespit ederek ilgili
+kişi/birime test raporu ile birlikte bildirir.
+Mevcut sistemdeki elektronik pnömatik sistem elemanların (debimetre, depo
+Saha ekipmanlarındaki arıza D.12 seviye, basmçölçer pompa çalışma sinyali vana, meteorolojik ekipman, su kalite
+D1 ve eksikleri takip etmek cihazları ve benzeri) arızalarını/pozisyon hata sinyallerini tespit ederek ilgili
+” P kişi/birime test raporu ile birlikte bildirir.
+İlgili kişi/birim saha ekibini hata sinyalinin geldiği noktalara yönlendirerek,
+D.1.3 ye tae . i
+sorunun giderilmesi igin gerekli aksiyonu alir.
+D.1.4 Yapılan çalışma sonuçlarını raporlar.
+SCADA kontrol merkezindeki ihti ; .
+SCADA ekipmanlarının D2 malzeme gereksinimlerinin D21 Ihtiyaç listesi olust .
+D çalışabilirlik durumlarim . giderilmesini sağlamak Tedarik edilecek malzemelerin teknik özelliklerinin belirlenmesi çalışmalarına
+takip etmek D.2.2 katılır.
+p31 Mevcut sistemdeki saha değerlerini SCADA ekranından görünen değerlerle
+ii karşılaştırarak dogruluklarmi teyit eder.
+D.3.2 Mevcut sistemdeki elektronik ekipmanların (akıllı elektronik cihaz GED), uzak
+ai uç birim (RTU) gibi) ilgili alarmlarını takip eder.
+SCADA sinyal ve Mevcut sistemdeki elektronik pnömatik sistem elemanlarının (debimetre, depo
+D.3 yav. D.3.3 seviye, basınç ölçer pompa çalışma sinyali vana, meteorolojik ekipman, su kalite
+alarınlarının takibini yapmak N las ay eat .
+cihazları ve benzeri ekipmanların) ilgili alarmlarını takip eder.
+D.3.4 Analog değerlerde oluşan limit aşımlarını (depo seviye, debimetre basınçölçer ve
+idi benzeri cihazlardan gelen üst/alt limit ve anlık durum) takip eder.
+D3.5 Gözlenen değerlerde uygunsuzluk varsa müdahale ederek ilgili kişiye/birime
+
+raporlayıp kayıt altına alır.
+
+© Mesleki Yeterlilik Kurumu, 2018
+
+(JOLLOYMIA) OPHOE : TABS — 8107 UeIIZeH 6
+
+HLAZVD INSAN
+
+16 : ej4eş
+
+[Sayfa 13]
+Su SCADA Operatörü (Seviye 5)
+
+Ulusal Meslek Standardı
+
+18UMS0678-5 / 28.03.2018/00
+Referans Kodu / Onay Tarihi / Rev. No
+
+Görevler İşlemler Başarım Ölçütleri
+Kod | Adı Kod Adı Kod Açıklama
+SCADA işletim ağında oluşan arıza durumlarında; SCADA fonksiyonlarından
+ELİ ; a = ;
+EA SCADA işletim ağında oluşan faydalanarak arızalı bölge yerini en kısa sürede tespit eder.
+arızaları tespit etmek E.12 Tespit ettiği verilerden yararlanarak arıza meydana gelen yeri en kısa sürede
+ii belirler.
+E21 Sistemin işleyişini en az kesintiye uğratacak şekilde, SCADA sistemindeki hazır
+ii senaryoları uygular.
+Arızalı bölgenin izole ; N NN
+E.2 edilmesini sağlamak E.2.2 Gerekli koşullarda, yeni akış manevraları gerçekleştirir.
+£23 Uzaktan müdahalenin mümkün olmadığı durumlarda saha ekibini yönlendirerek
+mii arıza bölgesinin tam olarak izole edilmesini sağlar.
+SCADA operasyonlarını E3.1 Arızanın giderilmesi için ilgili kişi/birimlere bildirimde bulunur.
+E yönetmek
+(devamı var) E3 Sistemi normal durumuna E.3.2 Arızanın giderildiğine dair geri bildirimleri alarak kayda dönüştürür.
+getirmel
+Saha ekipleri ile koordineli olarak planlanan zamanda normal besleme şekline
+E.3.3 geri dönülmesini sağlayacak gerekli SCADA işlemleri veya hazır senaryoları
+gerçekleştirir.
+E.4.1 Planlı su kesintisi yapılacak ilgili bölgenin ön çalışmasını yapar.
+Planlı su kesintilerini E.4.2 Gerekli manevra ve beslemelerin yapılması için koordinasyon sağlar.
+E.4 koordine etmek
+(devamı var) E.4.3 SCADA sisteminde gerekli açma/kapama veya uygun senaryoları oluşturur.
+Su dağıtımının yapıldığı bölgede ilgili Kurumların talebi doğrultusunda ilgili
+E.4.4" kişi/birimlerin bilgisi dahilinde SCADA işletim ağında gerekli SCADA
+
+açma/kapama işlemleri veya hazı senaryoları kullanarak su kesintisini yapar.
+
+*Temiz su SCADA işlemleri için geçerlidir.
+
+© Mesleki Yeterlilik Kurumu, 2018
+
+76: BYARS
+
+HLAZVD INSAN
+
+(JOLLOYMIA) OPHOE : TABS — 8107 UeIIZeH 6
+
+[Sayfa 14]
+Su SCADA Operatörü (Seviye 5)
+
+Ulusal Meslek Standardı
+
+18UMS0678-5 / 28.03.2018 /00
+Referans Kodu / Onay Tarihi / Rev. No
+
+Görevler İşlemler Başarım Ölçütleri
+Kod | Adı Kod Adı Kod Açıklama
+E.4.5* Su dağıtım akış senaryolarını oluşturur.
+* Su dağıtım akış senaryoları simülasyonlarını yaparak, SCADA işletim ağı
+E.4.6 Fi N . .
+yetersiz noktalarının tespit edilmesine yardimci olur.
+E4 Planh su kesintilerini
+. koordine etmek E.4,7" Birim yöneticisine bilgi verir.
+E.4.8" En ideal su dağıtım akış senaryolarını SCADA 'da kayıt altına alır.
+E SCADA operasyonlarını E.4.9" Planlı ve plansız kesintilerde kayıtlı senaryoları uygular.
+yönetmek
+E.5.1 Arıza kayıtlarını raporlar.
+E52 Su kesinti sürelerini kayıt altına alıp, bu konuda gerekli istatistiklerin
+Ni çıkarılmasını sağlar.
+Yapılan çalışmaları
+ES raporlamak
+P E5.3 Arızalı ekipman listesini çıkararak ilgili birime bildirir.
+SCADA sisteminde dağıtımı gerçekleştirilen ve ilgili birim tarafından
+E.5.4* faturalanan suyun takibi, kayıp kaçak suyun araştırılması ve raporlanması için
+
+ilgili birime veri sağlar.
+
+*Temiz su SCADA işlemleri için geçerlidir.
+
+© Mesleki Yeterlilik Kurumu, 2018
+
+(JOLLOYMIA) OPHOE : TABS — 8107 UeIIZeH 6
+
+HLAZVD INSAN
+
+ç6:ej4eş
+
+[Sayfa 15]
+Su SCADA Operatörü (Seviye 5)
+
+Ulusal Meslek Standardı
+
+18UMS0678-5 / 28.03.2018/00
+Referans Kodu / Onay Tarihi / Rev. No
+
+Görevler İşlemler Başarım Ölçütleri
+Kod | Adı Kod Adı Kod Açıklama
+Fil Hizmet içi eğitim programlarının bilgi, beceri ve yetkinliklerin gelişimini
+Fl Mesleki eğitim ile ilgili destekleyecek şekilde oluşturulmasına katkı sağlar.
+. faaliyetlere katkı vermek F12 Gerektiğinde çalışma arkadaşlarına ve diğer çalışanlara bilgi ve deneyimlerini
+F Mesleki gelişim aktarır.
+faaliyetlerine katılmak . . _ NN
+. . ceo F.2.1 Mesleki ve kişisel gelişim için gerekli araştırma faaliyetlerini gerçekleştirir.
+Bireysel mesleki gelişimi
+F.2
+konusunda çalışmalar yapmak . . Ni oa oo
+F.2.2 SCADA yöntemleri ve yeni teknolojiler ile ilgili gelişmeleri takip eder.
+
+© Mesleki Yeterlilik Kurumu, 2018
+
+v6: BARS
+
+HLAZVD INSAN
+
+(JOLLOYMIA) OPHOE : TABS — 8107 UeIIZeH 6
+
+[Sayfa 16]
+9 Haziran 2018 — Sayı : 30446 (Mükerrer) RESMİ GAZETE Sayfa : 95
+
+Su SCADA Operatörü (Seviye 5) 18UMS0678-5 /28.03.2018 /00
+Ulusal Meslek Standardı Referans Kodu / Onay Tarihi / Rev. No
+
+3.2.Kullanılan Araç, Gereç ve Ekipman
+
+SPA A PPP
+
+— —
+-— ©
+
+Bilgisayar çevre birimleri (yazıcı, tarayıcı ve benzeri)
+
+Bilgisayar ve monitörü (CRT, LCD, LED)
+
+Depolama medyaları (CD, DVD, disket ve benzeri)
+
+Dönüştürücüler (DVI, HDMI, USB)
+
+Güvenli kapı giriş kartı
+
+Güvenlik, tanımlama, sorun giderme ve veri kurtarma araçları
+
+İletişim araçları (telefon, cep telefonu, telsiz, kablosuz internet erişim cihazları ve benzeri)
+İşletim sistemleri ve ofis yazılımları
+
+Kesintisiz güç kaynağı (UPS)
+
+. Kırtasiye malzemeleri (kâğıt, kalem, delgeç, tel zımba ve benzeri)
+. Ofis araçları (faks, fotokopi makinesi, projeksiyon cihazı, evrak imha cihazı, hesap makinesi
+
+kilit sistemi içeren evrak dolabı ve benzeri)
+
+3.3.Bilgi ve Beceriler
+
+en aye PEK D>
+
+NNN NN m — mn eke ee ee es
+RP LD RE SEO amp WWW ro
+
+Analitik düşünme yeteneği
+
+Basit ilkyardım bilgisi
+
+Bilgisayar donanımları ve çevre birimleri bilgisi
+
+Ekip yönetim ve yönlendirme becerisi
+
+Ekipman, malzeme koruma ve temizlik bilgisi
+
+Harita okuyabilme becerisi
+
+İnternet kullanım bilgisi
+
+İstemci-sunucu (client-server) mimarisi SCADA sistemleri bağlantı bilgisi
+İş organizasyonu ve planlama becerisi
+
+. İş sağlığı ve güvenliği bilgisi
+
+. İşletim sistemleri ve sunucu yazılımları bilgisi
+
+. Kalite standartları ve uygulama teknikleri bilgisi
+
+. Mesleki matematik ve terim bilgisi
+
+. Ofis programları kullanım bilgisi
+
+. Problem çözme becerisi
+
+. SCADA işletim sistemi kullanabilme becerisi
+
+. Sözlü ve yazılı iletişim becerisi
+
+. Stres yönetimi becerisi
+
+. Teknik dokümanları okuma ve anlama bilgi ve becerisi
+
+. Temel bilgisayar işletmenliği
+
+. Temel çalışma mevzuatı bilgisi
+
+. Temiz su dağıtım SCADA işletim ağı ve bağlantı elemanları bilgisi
+. Veri toplama, kayıt tutma ve raporlama bilgi ve becerisi
+
+. Yangın önleme, yangınla mücadele, acil durum ve tahliye bilgisi
+
+© Mesleki Yeterlilik Kurumu, 2018
+
+[Sayfa 17]
+Sayfa : 96 RESMİ GAZETE 9 Haziran 2018 — Sayı : 30446 (Mükerrer)
+
+Su SCADA Operatörü (Seviye 5) 18UMS0678-5 / 28.03.2018/00
+Ulusal Meslek Standardı Referans Kodu / Onay Tarihi / Rev. No
+
+3.4.Tutum ve Davranışlar
+
+Acil ve stresli durumlarda soğukkanlı olmak
+
+Astlarının iş disiplinini sağlamak
+
+Bilgi, tecrübe ve yetkisi dahilinde karar vermek
+
+Çalışma donanımı ve makinelerin durumunu dikkatle denetlemek
+
+Çalışma zamanını iş emrine uygun şekilde etkili ve verimli kullanmak
+
+Çevre, kalite ve İSG mevzuatında yer alan düzenlemeleri benimsemek
+Deneyimlerini iş arkadaşlarına aktarmak
+
+Dikkatli ve titiz olmak
+
+Doğal kaynakların etkin kullanımı ve geri kazanımı konusunda duyarlı olmak
+
+SPS PPP ER
+
+, Eğitmeye ve öğretmeye istekli olmak
+
+—
+— ©
+
+. Görevi ile ilgili yenilikleri takip etmek ve izlemek
+
+i)
+
+. Hızlı karar verebilmek
+
+—
+e
+
+. İş yeri hiyerarşi ilişkisine saygı göstermek
+
+—
+S
+
+. İş yerine ait araç, gereç ve ekipmanın kullanımına özen göstermek
+
+—
+wn
+
+. Kendisinin ve diğer kişilerin güvenliğini gözetmek
+
+—
+a
+
+. Mesleki gelişim için araştırmaya açık olmak
+
+—
+“I
+
+. Olumsuz çevresel etkileri belirlemek
+
+—
+oo
+
+. Sistem ve sahalarda risk ve tehlike analizi çalışmalarına katkıda bulunmak
+
+—
+hel
+
+. Sorumluluklarını zamanında yerine getirmek
+
+Ww
+>
+
+. Sorumlu olduğu ekibi etkin bir şekilde yönetmek ve yönlendirmek
+. Süreç kalitesine özen göstermek
+
+wv
+No —
+
+. Talimat ve kılavuzlara harfiyen uymak
+
+tv
+Ww
+
+. Taşıma ve kaldırma donanımını doğru şekilde kullanmak
+. Tehlike durumlarında ilgilileri zamanında bilgilendirmek
+. Tehlike durumlarını dikkatle algılayıp değerlendirmek
+
+. Temizlik, düzen ve iş yeri tertibine özen göstermek
+
+e e e wv
+a A U BR
+
+. Vardiya değişimlerinde etkili, açık ve doğru şekilde bilgi paylaşmak
+. Yetkisi dahilinde olmayan kusurlar hakkında ilgilileri bilgilendirmek
+
+N
+i]
+
+© Mesleki Yeterlilik Kurumu, 2018
+
+[Sayfa 18]
+9 Haziran 2018 — Sayı : 30446 (Mükerrer) RESMİ GAZETE Sayfa : 97
+
+Su SCADA Operatörü (Seviye 5) 18UMS0678-5 / 28.03.2018/00
+Ulusal Meslek Standardı Referans Kodu / Onay Tarihi / Rev. No
+
+4. ÖLÇME, DEĞERLENDİRME VE BELGELENDİRME
+
+Su SCADA Operatörü (Seviye 5) meslek standardını esas alan ulusal yeterliliklere göre
+belgelendirme amacıyla yapılacak ölçme ve değerlendirme, gerekli şartların sağlandığı ölçme
+ve değerlendirme merkezlerinde yazılı ve/veya sözlü teorik ve uygulamalı olarak
+gerçekleştirilecektir.
+
+Ölçme ve değerlendirme yöntemi ile uygulama esasları bu meslek standardına göre
+hazırlanacak ulusal yeterliliklerde detaylandırılır. Ölçme ve değerlendirme ile belgelendirmeye
+ilişkin işlemler 15/10/2015 tarihli ve 29503 Sayılı Resmi Gazete'de yayımlanan Mesleki
+Yeterlilik Kurumu, Sınav, Ölçme, Değerlendirme ve Belgelendirme Yönetmeliği çerçevesinde
+yürütülür.
+
+© Mesleki Yeterlilik Kurumu, 2018

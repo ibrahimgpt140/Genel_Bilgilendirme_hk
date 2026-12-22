@@ -1,0 +1,495 @@
+KAYNAK: https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/9.5.39236-Ek.docx
+ADI: BİNA İNŞAATLARINDA KULLANILACAK AHŞAP VE METAL ESASLI KALIPLARIN VE TAŞIYICI KALIP İSKELELERİNİN TASARIM, HESAP VE YAPIM ESASLARI HAKKINDA TEBLİĞ — EK: Ekleri için tıklayınız.
+ANA BELGE: tebligler/tum/2020/39236-bina-insaatlarinda-kullanilacak-ahsap-ve-metal-esasli-kaliplarin-ve-ta.txt
+TÜR: Tebliğ (diğer) eki
+RESMÎ GAZETE: 06.11.2020 / 31296
+ALINMA: 22.12.2026
+DÖNÜŞTÜRME: LibreOffice PDF çıktısı ve pdftotext; şekil ve biçim için kaynak dosyaya bakınız
+DOSYA SHA-256: 5872647c0c18447496ea88c50439e344047655ee10a54bb4987f03a8086eb5cb
+
+EK - 1
+
+      BİNA İNŞAATLARINDA KULLANILACAK AHŞAP VE METAL ESASLI
+     KALIPLARIN VE TAŞIYICI KALIP İSKELELERİNİN TASARIM, HESAP VE
+                            YAPIM ESASLARI
+
+
+
+
+İÇİNDEKİLER
+
+
+
+
+SİMGELER
+
+1     KALIPLAR
+    1.1   Ahşap ve Metal Kalıp Malzemeleri
+    1.2   Kalıp Yükleri
+    1.3   Taşıyıcı Kalıpların Tasarım Esasları
+    1.4   Taşıyıcı Kalıpların Yapım ve Söküm Esasları
+
+2     TAŞIYICI KALIP İSKELELERi
+    2.1   Taşıyıcı Kalıp İskelelerinin Genel Tasarım Esasları
+    2.2   Taşıyıcı Kalıp İskele Malzemeleri
+    2.3   Taşıyıcı Kalıp İskele Yükleri
+    2.4   Taşıyıcı Kalıp İskele Tasarım Esasları
+    2.5   Taşıyıcı Kalıp İskelelerinin Asgari Konstrüktif Esasları
+    2.6   Taşıyıcı Kalıp İskelelerinin Yapım ve Söküm Esasları
+
+
+
+                                                 1
+
+SİMGELER
+
+    = Dikme kesit alanı [mm2]
+    = Birincil destek kirişi kesit alanı [mm2]
+    = İkincil destek kirişi kesit alanı [mm2]
+    = Kalıp levha eğilme için kesit alanı [mm2]
+    = Kalıp levha eğilme için genişliği [mm]
+    = Dikdörtgen ahşap dikme kesiti kısa boyutu [mm]
+    = Ahşap dikme elastisite modülü [MPa]
+    = Birincil destek kirişinin elastisite modülü [MPa]
+    = İkincil destek kirişinin elastisite modülü [MPa]
+    = Kalıp levha elastisite modülü [MPa]
+    = Çelik dikme elastisite modülü [MPa]
+    = Ahşap dikme basınç dayanımı [MPa]
+    = Dikme burkulma gerilmesi [MPa]
+    = Birincil destek kirişi eğilme dayanımı [MPa]
+    = İkincil destek kirişi eğilme dayanımı [MPa]
+    = Kalıp levha eğilme dayanımı [MPa]
+    = Birincil destek kirişi kesme dayanımı [MPa]
+    = İkincil destek kirişi kesme dayanımı [MPa]
+    = Kalıp levha kesme dayanımı [MPa]
+    = Çelik dikme akma dayanımı [MPa]
+    = Sabit yük
+    = Güvenlik katsayısı
+    = Kolon veya perde kalıp yüksekliği [mm]
+    = Birincil destek kirişi kesit atalet momenti [mm4],
+    = İkincil destek kirişi kesit atalet momenti [mm4]
+    = Kalıp levha eğilme için atalet momenti [mm4]
+    = Bağlantı elemanı aralığı [mm]
+    = Birincil destek kirişi aralığı [mm]
+=   Dikmelerin aralığı [mm]
+    = İkincil destek kirişi aralığı [mm]
+    = Dikme etkin boyu [mm]
+    = Kolon, perde duvar veya kiriş yan kalıplarında bağlantı elemanı çekme kapasitesi veya
+      ahşap için dikme eksenel basınç kapasitesi veya çelik/alüminyum için anma
+      karakteristik dayanımı [N]
+    = Dikmelerin ardışık olarak kullanıldığı toplam kat sayısı
+    = Kalıp üzerine etki eden basınç miktarı [MPa]
+    = Dikmelerin ardışık olarak kullanıldığı katlarda sabit ve hareketli yüklerden dolayı
+      hesaplanan toplam kalıp basıncını [MPa]
+=   Kalıp yan yüzüne etki eden maksimum basınç [kPa]
+    = Hareketli yük
+    = Kalıp içerisine beton yerleştirme hızı [m/saat]
+    = Atalet yarıçapı [mm]
+    = Birincil destek kirişi mukavemet momenti [mm3]
+    = İkincil destek kirişi mukavemet momenti [mm3]
+    = Kalıp levha mukavemet momenti [mm3]
+    = Beton döküm sıcaklığı [°C]
+
+
+
+                                            2
+
+       = Beton özgül ağırlığı kN/m3]
+1     KALIPLAR
+
+1.1 Ahşap ve Metal Kalıp Malzemeleri
+    1.1.1 Kalıp malzemesi seçimi, güvenlik, beton yüzey kalitesi ve ekonomiklik ölçütlerine
+      göre yapılmalıdır. Tasarım, seçilen kalıp malzemesine göre proje müellifi tarafından
+      hazırlanmalıdır.
+    1.1.2 Seçilen kalıp malzemesinin yeterli taşıma gücü için dayanıma, yeterli sehim
+      performansı için rijitliğe, tekrar kullanım için ise dayanırlığa/durabiliteye sahip olması
+      gereklidir. Kalıp yüzeyinin pürüzsüz ve sızdırmaz olması gereklidir. Kalıp yüzeyleri
+      vibrasyon işlemine dayanıklı olmalı, mekanik vidalama ve montaja müsaade etmeli ve farklı
+      hava koşullarına dayanıklı olmalıdır.
+    1.1.3 Ahşap esaslı bütün levha çeşitleri için dayanım sınıfları TS EN 12369-1, TS EN
+      12369-2 ve TS EN 12369-3’de verilmektedir. Ayrıca yapı kerestesi için ise dayanım sınıfları
+      ve mekanik özellikleri TS EN 338’de verilmiştir.
+    1.1.4 Metal kalıp malzemesi seçilmesi durumunda üretici firma tarafından verilen malzeme
+      özellikleri kullanılabilir.
+    1.1.5 Kalıp bileşenlerinin elastisite modülü ve dayanım değerleri %5 karakteristik değer
+      olarak alınır. Dayanım değerleri için güvenlik katsayısı, , tüm hesaplarda 2.0 olarak kabul
+      edilir.
+1.2 Kalıp Yükleri
+    1.2.1 Kalıp tasarımında dikkate alınması gereken sabit yükler () kalıp ağırlığı, donatı ağırlığı
+      ve taze beton ağırlığı; hareketli yükler () ise çalışan personel ağırlığı, ekipman ağırlığı,
+      depolanan malzeme ağırlığı ve çarpma yükleridir. Normal ağırlıkta beton kullanılan
+      kalıplarda donatı ve beton ağırlığı toplam en az 25 kN/m 3 alınmalıdır. Hareketli yükler 2,5
+      kN/m2 ve toplam yük ise 5 kN/m2’den az alınamaz.
+    1.2.2 Döşeme ve kiriş kalıplarının tasarımında sabit ve hareketli düşey yüklerin birleşik
+      etkileri () dikkate alınır. Kolon ve perde duvar kalıplarında ise kalıp yan yüzeylerine etki
+      eden beton basıncı () ve kalıba etki etmesi beklenen rüzgâr yükü ayrı ayrı dikkate alınır.
+      Rüzgâr yükü TS 498’e göre hesaplanır ve payandaların tasarımında dikkate alınır.
+    1.2.3 Kalıp yan yüzeylerine etki eden basınç () dağılımı ve farklı kalıp derinlikleri için
+      basınç değerleri Şekil 1’de gösterilmiştir. Basınç değeri, özgül ağırlığı betona eşdeğer (25
+      kN/m3) sıvı basıncına benzer olarak lineer artan ve basınç değerinin Denklem 1’den elde
+      edilen değeri geçtiği derinlikten itibaren sabit alınmalıdır.
+                  [kPa]                                                                      (1)
+     Yukarıdaki denklemde kalıp içerisine beton yerleştirme hızını (beton döküm yüksekliğinin
+     beton döküm süresine oranı) [m/saat], ise beton döküm sıcaklığını göstermektedir. Kolon
+     ve perde duvar kalıplarının tasarımında beklenen maksimum basınç değeri kullanılarak
+     tasarım yapılabilir.
+    1.2.4 Kalıpların tasarımında kalıp ağırlığı, yerleştirilen betonun ağırlığı ve basıncı ile
+      kullanım esnasında etki etmesi beklenen tüm düşey ve yatay yükler dikkate alınmalıdır.
+      Yatay yükler toplam sabit yükün () %2’sinden az alınmamalıdır.
+
+
+
+
+                                                  3
+
+                     Şekil 1. Beton yerleştirmesi sırasında oluşan beton basıncı
+
+1.3 Taşıyıcı Kalıpların Tasarım Esasları
+   Döşeme, kiriş, kolon ve perde duvar kalıp tasarımında kalıp levha kalınlığı, destek
+   kirişlerinin boyutları ve bağlantı aparatlarının tasarımı aşağıdaki adımlar takip edilerek
+   yapılır:
+ 1.3.1 Panel, destek kirişi ve bağlantı aparatı malzeme dayanım sınıfları 1.1’e göre seçilir.
+ 1.3.2 Kalıba etki etmesi beklenen en büyük kalıp basıncı 1.2’ye göre hesaplanır.
+ 1.3.3 Birincil destek kirişlerinin aralığı aşağıdaki şekilde hesaplanır:
+ (a) Döşeme kalıp levhaları ile kolon veya perde duvar yan kalıplarında kullanılacak kalıp
+   levha kalınlığı seçilir. Bu kalınlık için Şekil 2a’da gösterilen birincil destek kirişi aralığı (),
+   Denklem 2’ye göre hesaplanır.
+
+                                                                                                (2)
+
+   Denklem 2’de kalıp üzerine sabit ve hareketli yüklerden dolayı etki eden basıncı [MPa],
+   kalıp levha eğilme dayanımını [MPa], kalıp levha kesme dayanımını [MPa], levha elastisite
+   modülünü [MPa] göstermektedir. mukavemet momenti [mm3], kesit atalet momenti [mm4],
+   kesit alanı [mm2] değerleri 1000 mm genişlik için ( mm) için hesaplanacaktır.
+ (b) Kiriş alt kalıp levhaları için kiriş eksenine dik birincil destek kirişlerinin kullanılması
+   durumunda birincil destek kirişi aralığı (), Denklem 2’ye göre hesaplanır. Denklem 2’de
+   mukavemet momenti, kesit atalet momenti ve             kesit alanı değerleri kiriş genişliği
+   kullanılarak hesaplanacaktır.
+   Kiriş alt kalıp levhaları için kiriş eksenine paralel birincil destek kirişlerinin kullanılması
+   durumunda birincil destek kirişi aralığı (), Denklem 2’ye göre hesaplanır. Denklem 2’de
+   mukavemet momenti, kesit atalet momenti ve kesit alanı ve 1000 mm genişlik ( mm)
+   kullanılarak hesaplanacaktır. değerinin kiriş genişliğinden küçük olması durumunda her iki
+   uçta yer alan boyuna birincil destek kirişlerine ilave birincil destek kirişleri kullanılmalıdır.
+  (c) Kiriş yan kalıp levhaları için birincil destek kirişlerinin aralığı Denklem 2’ye göre
+   hesaplanır. Bu denklemde mukavemet momenti, kesit atalet momenti ve kesit alanı
+   değerleri kiriş yüksekliği için için hesaplanacaktır.
+
+
+
+
+                                                 4
+
+1.3.4 İkincil destek kirişlerinin aralığı aşağıdaki şekilde hesaplanır:
+ Döşeme, kiriş, kolon ve perde duvar kalıplarında kullanılacak birincil destek kiriş boyutları
+ seçilir. Şekil 2a’da gösterilen ikincil destek kirişi aralığı () Denklem 3’e göre hesaplanır.
+
+                                                                                       (3)
+
+ Denklem 3’te birincil destek kirişi eğilme dayanımını [MPa], birincil destek kirişi kesme
+ dayanımını [MPa] göstermektedir. mukavemet momenti [mm 3], kesit atalet momenti
+ [mm4], kesit alanı [mm2] değerleri birincil destek kirişi için hesaplanacaktır.
+
+
+
+
+                           Şekil 2a. Kalıp ve kalıp iskele bileşenleri
+
+
+
+
+                                               5
+
+Şekil 2b. Kalıp ve kalıp iskele bileşenleri
+
+
+
+                   6
+
+1.3.5 Kolon, perde duvar ve kiriş yan kalıplarında kullanılacak bağlantı elemanlarının
+  aralığı aşağıdaki şekilde hesaplanır:
+ İkincil destek kiriş boyutları seçilir. Kolon, perde duvar ve kiriş yan kalıp levhaları için Şekil
+ 2b’de gösterilen ve ikincil destek kirişlerine mesnet olarak kullanılan bağlantı elemanlarının
+ aralığı () Denklem 4’e göre hesaplanır.
+
+                                                                                            (4)
+
+ Denklem 4’te ikincil destek kirişi eğilme dayanımını [MPa], ikincil destek kirişi kesme
+ dayanımını [MPa] göstermektedir. mukavemet momenti, kesit atalet momenti ve kesit
+ alanı değerleri ikincil destek kirişi için hesaplanacaktır. ise bağlantı elemanı çekme
+ kapasitesini göstermektedir. Bağlantı elemanları her ikincil destek kirişinde olacaktır.
+
+ Kolon ve perde duvar kalıplarında 1.2.2’ye göre hesaplanan rüzgâr yüklerinin taşınması için
+ en az bir seviyede payanda kullanılmalı, payandaların tabana ve kalıba bağlantıları yeterli
+ dayanıma sahip olmalıdır (Şekil 3). Bu çubuklar, her iki doğrultuda ve her iki yönde etki
+ edebilecek yatay yükleri taşıyacak şekilde tasarlanmalı ve yerleştirilmelidir. Çubuklara etki
+ eden kuvvet kalıp alt ucunun ve payandanın her iki ucunda mafsal bağlantılı olduğu
+ varsayımı ile bulunur (Şekil 3). Çubuklar hesaplanan eksenel kuvveti taşıyacak şekilde
+ boyutlandırılmalıdır. Payandalar ve alt bağlantılar, kalıbın kaldırma etkisi için oluşacak
+ kuvvetlere karşı yeterli dayanıma sahip olmalıdır.
+
+
+
+
+                    rüzgâr
+
+
+
+
+                             Şekil 3. Payandalar ve etki eden yükler
+
+
+
+
+                                               7
+
+ 1.3.6 1.3.3 veya 1.3.4’e göre hesaplanan birincil ve ikincil destek kirişi sayıları (kiriş yan
+   yüzlerindeki ikincil destek kirişleri hariç) ikişerden az olamaz. Yalnızca iki destek kirişi
+   kullanılması durumunda, hesaplanan aralık 0.8 ile çarpılarak azaltılır.
+ 1.3.7 1.3.5’e göre hesaplanan bağlantı elemanı sayısı ikiden az olmayacaktır. İki bağlantı
+   elemanı kullanılması durumunda, hesaplanan aralık 0.8 ile çarpılarak azaltılır.
+ 1.3.8 Eğik döşeme ve merdiven kalıpları; döşeme kalıpları şeklinde eğimli gerçek boyları
+   kullanılarak tasarlanacaktır.
+ 1.3.9 Döşemelerde ve perde duvarlarda birincil destek kirişlerinin yeri, kalıp levhaların
+   birleşim yerlerine gelecek şekilde seçilmelidir.
+ 1.3.10 Tonoz çatı ve kubbe kalıplarının tasarımı, kalıpların yapısal analizlerinden elde edilen
+   kuvvetler kullanılarak yapılmalıdır.
+1.4 Taşıyıcı Kalıpların Yapım ve Söküm Esasları
+ 1.4.1 Kalıp sökümü ve depolaması aşağıdaki esaslara göre yapılmalıdır:
+ (a) Kalıplar yüzey düzlüğü, sızdırmazlığı, dayanımı ve rijitliği değişmeyecek koşullarda
+   saklanmalıdır. Kalıp levhaları ve destekleri depolama sırasında birbirine zarar vermeyecek
+   şekilde istiflenmelidir.
+ (b) Kolon ve perde duvar kalıp sökümü döşeme ve kiriş kalıp sökümünden önce yapılabilir.
+ (c) Kolon, perde duvar, döşeme ve kiriş kalıpları ve taşıyıcı kalıp iskelelerinin sökümü için
+   önerilen asgari süreler Tablo 4’te verilmiştir. Ancak bu süreler birçok değişkene bağlı olarak
+   (hava sıcaklığı, beton katkı miktarları vb.) değişebileceği için söküm sürelerine şantiye şefi
+   ve yapı denetim sorumlusu tarafından yerinde karar verilebilir.
+
+                            Kalıp Tipi             Kalıp Çekilme Süresi
+                        Perde duvar/Kolon                  1 gün
+                               Kiriş                      14 gün
+                             Döşeme                        7 gün
+
+                           Tablo 4. Kalıp Sökme Asgari Süreleri
+
+ 1.4.2 Kullanım ve kalite kontrolü aşağıdaki esaslara göre yapılmalıdır:
+ (a) Kalıpların betona temas eden yüzeylerine, kalıpların kolay sökülmesi ve beton yüzey
+     pürüzsüzlüğünün sağlanması amacıyla uygun özellikte malzeme sürülür.
+ (b) Kalıplar, kalıp iskelelerine ve dikmelerine düzgün bir şekilde bağlanmalı ve kalıp
+   kurulumu sonrasında beton döküm işleminden önce kalıpta sapma veya hareket olup
+   olmadığı kontrol edilmelidir.
+ (c) Kalıplar kullanım öncesi ve sonrası beton, kimyasal gibi maddelerden temizlenmelidir.
+   Yüzey özelliğini kaybeden veya taşıma gücünde azalma olduğu tespit edilen kalıplar tekrar
+   kullanılmamalıdır.
+ 1.4.3 Güvenlik kriterleri aşağıdaki esaslara göre sağlanmalıdır:
+ (a) Kalıp inşası ve sökümü esnasında teknik şartnamelerde verilen tüm İş Güvenliği
+   kurallarına uyulacaktır. İş Güvenliği için ilgili planlama işlerinin sahada yapılması
+   gereklidir.
+
+
+
+
+                                               8
+
+    (b) Beton yerleştirme esnasında kalıpların davranışı şantiye şefi ile denetim sorumlusu fenni
+      mesuller veya yapı denetim kuruluşunun denetçileri tarafından gözlemlenir.
+    (c) Vinç ile kaldırılacak kalıp ve kalıp iskelelerinin kaldırma noktaları, malzemelerin
+      kaldırılacağı ve indirileceği alanlar ile taşıma güzergahı belirlenmeli ve kaldırma indirme
+      işlemleri esnasında gerekli tüm güvenlik önlemleri alınmalıdır.
+
+2     TAŞIYICI KALIP İSKELELERİ
+
+2.1 Taşıyıcı Kalıp İskelelerinin Genel Tasarım Esasları
+    2.1.1 Taşıyıcı kalıp iskelesi, yapım işleri sırasında meydana gelebilecek tüm yüklere karşı
+      yeterli dayanımda olmalı ve yükleri yük taşıma özelliği olan elemanlara veya temel
+      sistemine veya sağlam zemine aktarmalıdır.
+2.2 Taşıyıcı Kalıp İskele Malzemeleri
+    2.2.1 Taşıyıcı kalıp iskelesi ahşap veya metal esaslı bileşenlerden oluşabilir. Kalıp iskelesi,
+      yalnızca dikmelerden oluşabileceği gibi birden fazla elemanın birleşimi ile oluşturulmuş
+      makas veya çerçeve yapısına da sahip olabilir.
+    2.2.2 Metal esaslı taşıyıcı kalıp iskelelerinin boruları, bağlantıları ve bağlantı plakaları ile ön
+      yapımlı bileşenlerden oluşan yük taşıyıcı kuleler ve kalıp altı iskele sistemleri; TS EN 74-1,
+      TS EN 74-2, TS EN 74-3, TS EN 1065, TS EN 12812, TS EN 12813 ve TS EN 16031
+      standartlarına uygun olmalı ve uygunluk CE veya TSE belgesi ile tevsik edilmelidir.
+    2.2.3 Ahşap esaslı taşıyıcı kalıp iskelelerinde kullanılacak malzemelerin dayanım sınıfları
+      ve mekanik özellikleri TS EN 338 ve TS 1265 standartlarında verilmiştir.
+    2.2.4 Taşıyıcı kalıp iskele bileşenlerinin elastisite modülü ve dayanım değerleri %5
+      karakteristik değer olarak alınır. Dayanım değerleri için güvenlik katsayısı, , tüm hesaplarda
+      2.0 olarak kabul edilir.
+2.3 Taşıyıcı Kalıp İskele Yükleri
+    2.3.1 Doğrudan ve dolaylı olarak kalıp iskeleleri üzerine etki eden yükler TS EN 12812’ye
+      göre hesaplanmalıdır. Rüzgâr yükü hesabında TS 498 dikkate alınmalıdır.
+    2.3.2 Kalınlığı 30 cm’yi geçmeyen döşemeler veya en kesit alanı 0,5 m2’yi geçmeyen
+      kirişler veya net açıklığı 6 m’yi geçmeyen kirişler ve döşemeler veya döşeme betonu üst
+      kotundan tavan betonu alt kotuna kadarki yüksekliği 3,5 m’yi geçmeyen kalıp iskeleleri için
+      bu Tebliğ’de verilen basitleştirilmiş tasarım yaklaşımı kullanılabileceği gibi TS-EN 12812
+      madde 4.3. ile ifade edilen “sınıf B” kalıp iskeleleri tasarımı da kullanılabilir.
+    2.3.3 2.3.2’de kalıp iskeleleri için verilen azami kriterlerden herhangi birinin aşılması
+      halinde, TS-EN 12812 madde 4.3. ifade edilen “sınıf B” kalıp iskeleleri tasarımı kullanılır.
+    2.3.4 Eğik döşeme, merdiven, kubbe, tonoz vb. kat yüksekliğinin değişken olduğu yapılarda
+      hangi tasarım yönteminin kullanılacağına dair karar verilirken en yüksek değer kullanılır.
+    2.3.5 Basitleştirilmiş tasarım yaklaşımı kullanılması halinde iskele dikmesine etki eden
+      yükü bulmak için; ilk olarak kalıp bileşenlerinin ağırlığı ile 1.2’de verilen esaslar
+      kullanılarak sabit ve hareketli düşey yükler hesaplanır. Dikmelerin zemin kattan başlamak
+      üzere ardışık olarak kullanıldığı toplam kat sayısı () belirlenir. Dikmelere etki edecek toplam
+      yük () %10 artırılır ve dikme başına gelen yük, dikme etkin alanından bulunur.
+
+
+
+
+                                                   9
+
+2.4 Taşıyıcı Kalıp İskelesi Tasarım Esasları
+ 2.4.1 Ahşap dikme eksenel basınç kapasitesi Denklem 5b’ye göre hesaplanır. Çelik ve
+   alüminyum dikme anma karakteristik dayanımı için ise; TS EN 1065 ile TS EN 16031’e
+   göre hesap yapılır.
+   Ahşap iskele çubuk:
+
+               ,   ( ≤ 75 olmalıdır.)                                                      (5a)
+
+                                                                                           (5b)
+
+   Yukarıda ve yükleme yönünde ahşap basınç dayanımı ve elastisite modülü değerlerini,
+   dikme etkin boyunu, kesit kısa boyutunu, ise kesit alanını göstermektedir. Etkin boy; yatay
+   yönde çapraz veya yatay elemanlar ile desteklenmiş en uzun dikme boyu alınacaktır.
+ 2.4.2 Döşeme kalıplarının dikmeleri her ikincil destek kirişinde olacaktır. Dikme aralıkları
+   ise Denklem 6’ya göre hesaplanacaktır.
+
+                                                                                           (6)
+
+   Denklem 6’da 2.3.5’e göre dikmelerin ardışık olarak kullanıldığı katlarda sabit ve hareketli
+   yüklerden dolayı hesaplanan toplam kalıp basıncını,          ikincil destek kirişi eğilme
+   dayanımını [MPa], ikincil destek kirişi kesme dayanımını [MPa] göstermektedir.
+   mukavemet momenti, kesit atalet momenti ve kesit alanı değerleri ikincil destek kirişi için
+   hesaplanacaktır. ise dikme eksenel basınç kapasitesini göstermektedir.
+ 2.4.3 Kiriş kalıplarının dikmeleri için; birincil destek kirişleri, kiriş eksenine dik yönde ise
+   dikme tasarımı aşağıdaki şekilde yapılır:
+   Kiriş kalıplarının dikmeleri her ikincil destek kirişinde olacaktır. Dikme aralıkları ise
+   Denklem 7’ye göre hesaplanacaktır.
+
+                                                                                           (7)
+
+   Denklem 7’de [MPa] 2.3.5’e göre dikmelerin ardışık olarak kullanıldığı katlarda sabit ve
+   hareketli yüklerden dolayı hesaplanan toplam kalıp basıncını, ikincil destek kirişi eğilme
+   dayanımını [MPa], ikincil destek kirişi kesme dayanımını [MPa], dikme eksenel basınç
+   kapasitesini [kN] göstermektedir. mukavemet momenti, kesit atalet momenti ve kesit alanı
+   değerleri ikincil destek kirişi için hesaplanacaktır.
+    Hesaplanan dikme sayısı ikiden az olmayacaktır. İki dikme kullanılması durumunda,
+   hesaplanan aralık 0.8 ile çarpılarak azaltılır.
+ 2.4.4 Kiriş kalıplarının dikmeleri için; birincil destek kirişleri kiriş eksenine paralel yönde
+   ise dikme tasarımı aşağıdaki şekilde yapılır:
+   Kiriş kalıplarının dikmeleri her ikincil destek kirişinde olacaktır. Dikme aralıkları ise
+   Denklem 8’e göre hesaplanacaktır.
+
+                                                                                           (8)
+
+
+
+
+                                              10
+
+   Denklem 8’de 2.3.5’e göre dikmelerin ardışık olarak kullanıldığı katlarda sabit ve hareketli
+   yüklerden dolayı hesaplanan toplam kalıp basıncını,          ikincil destek kirişi eğilme
+   dayanımını [MPa], ikincil destek kirişi kesme dayanımını [MPa] göstermektedir.
+   mukavemet momenti, kesit atalet momenti ve kesit alanı değerleri ikincil destek kirişi için
+   hesaplanacaktır. dikme eksenel basınç kapasitesini göstermektedir.
+2.5 Taşıyıcı Kalıp İskelelerinin Asgari Konstrüktif Esasları
+ 2.5.1 Ahşap iskelelerde dikmeler 10 cm  10 cm’den daha küçük ebatlı kullanılamaz. Metal
+   iskelelerde dikmelerin TS EN 1065 deki minimum değerleri taşıması zorunludur.
+ 2.5.2 Ahşap iskele dikmeleri ek yapılmadan tek parça olarak kullanılmalıdır.
+ 2.5.3 Kalıp iskelesinden beton zemine aktarılan kuvvetlerin dayanma plakaları tarafından
+   güvenli bir şekilde taşındığı hesaplarla gösterilmelidir.
+ 2.5.4 İskele ve kalıplarda sıcaklık, oturma, ard-germe kaynaklı oluşabilecek etkiler dikkate
+   alınmalıdır.
+2.6 Taşıyıcı Kalıp İskelelerinin Yapım ve Söküm Esasları
+ 2.6.1 Kalıp iskelesinin kurulacağı alan tüm engellerden arındırılmalıdır.
+ 2.6.2 Çevresel ve hava koşulları sebebi ile oluşabilecek tehlikeli ve olumsuz durumlar iskele
+   kurulum ve söküm esnasında dikkate alınmalıdır.
+ 2.6.3 Güvenlik kriterleri aşağıdaki esaslara göre sağlanmalıdır:
+ (a) Kalıp iskelelerinin etkin ve güvenli çalışabilmesi için teleskopik veya manuel ayarlama
+   bağlantıları kullanılmalıdır.
+ (b) Tüm kalıp iskele elemanlarının şakulünde olduğu kontrol edilmelidir.
+ (c) Kalıp iskele elemanlarının montajı sırasında dikmeler düşey yönde zorlanmadan ve
+   döşeme veya kirişlere itme kuvveti uygulamadan yerleştirilmelidir.
+ (d) Ankraj ve bağlantı aparatları kalıp iskele üreticisinin önerdiği yöntemlerle kullanılmalıdır.
+   Ankraj ve bağlantı aparatları iskele elemanlarının kaymasına izin vermeyecek şekilde
+   sabitlenmelidir.
+ (e) İskelenin duraylılık /stabilitesinin artırılması için çapraz çubuklar kullanılmalı ve kalıp
+   iskele dikmelerinin etkin boyu, desteklenmiş mesafeler arasındaki uzunluk olarak
+   alınmalıdır.
+
+
+
+
+                                              EK-2
+
+                                            FORM – 1
+
+          KALIP VE TAŞIYICI KALIP İSKELESİ KURULUMU KONTROL TUTANAĞI ÖRNEĞİ
+
+     İlgili İdare                      :
+     Yapı Sahibi                       :
+     Yapı Ruhsat Tarihi ve No          :
+     Yapının Adresi                    :
+     Pafta/Ada/Parsel No               :
+     Yapı İnşaat Alanı (m²) ve Cinsi   :
+
+
+                                               11
+
+        Yukarıda belirtilen yapının ......... blok, .......... kat, ........ kotunda yapılan denetimde:
+
+        Kalıp ve taşıyıcı kalıp iskelesi olarak kullanılan malzemenin istenilen nitelikte, kalıp ve taşıyıcı kalıp iskele işçiliğinin
+ve takviyelerinin yeterli olduğu, ölçü, kot, yatay ve düşey düzlemlere uygunluk açısından kalıbın ve taşıyıcı kalıp iskelelerinin
+ruhsat eki projelerine (çizimler veya malzeme, boyut, mekanik özellikler ve uygulama detaylarını gösteren tablolar veya tip
+detaylar) uygun olarak yapıldığı, tespit edilmiştir.
+
+       İş bu tutanak ...../...../...... tarihinde bir nüshası inşaat mühendisi fenni mesul/yapı denetçisi tarafından ilgili idareye
+verilmek üzere üç nüsha düzenlenmiştir.
+
+
+
+
+                              Fenni Mesul/Yapı
+                                  Denetçisi
+                              İnşaat Mühendisi                                                                Şantiye Şefi
+
+                                  Adı-Soyadı                                                                  Adı-Soyadı
+                                    İmza                                                                        İmza
+
+
+
+
+                                                                    12
+
+                                                               FORM – 2
+
+                KALIP VE TAŞIYICI KALIP İSKELESİ SÖKÜMÜ KONTROL TUTANAĞI ÖRNEĞİ
+
+        İlgili İdare                             :
+        Yapı Sahibi                              :
+        Yapı Ruhsat Tarihi ve No                 :
+        Yapının Adresi                           :
+        Pafta/Ada/Parsel No                      :
+        Yapı İnşaat Alanı (m²) ve Cinsi          :
+
+        Yukarıda belirtilen yapının ......... blok, .......... kat, ........ kotunda yapılan denetimde:
+
+        Kalıp ve taşıyıcı kalıp iskelelerinin sökümünde bir mahzur bulunmadığı tespit edilmiştir.
+
+       İş bu tutanak ...../...../...... tarihinde, bir nüshası inşaat mühendisi fenni mesul/yapı denetçisi tarafından ilgili idareye
+verilmek üzere üç nüsha düzenlenmiştir.
+
+
+
+
+                              Fenni Mesul/Yapı
+                                  Denetçisi
+                              İnşaat Mühendisi                                                               Şantiye Şefi
+
+                                  Adı-Soyadı                                                                  Adı-Soyadı
+                                    İmza                                                                        İmza
+
+
+
+
+                                                                    13

@@ -27,6 +27,8 @@ ONCELIK = re.compile(
     r"MALİ MÜŞAVİR|MUHASEBE|MUHASEBAT|MİLLİ EMLAK|DEFTERDAR|SERMAYE PİYASASI|\bSERİ\s*:|BANKA|TİCARET|ŞİRKET|KOOPERATİF|KANUN HÜKMÜNDE|"
     r"GELİRLER GENEL|YENİDEN DEĞERLEME|ENFLASYON|BÜTÇE|DANIŞTAY|\bİHALE KANUNU|İHALELERİ|DÖNER SERMAYE|KAYNAK KULLANIMI|İSTİSNA|MUAFİYET|"
     r"TRANSİT|DAHİLDE İŞLEME|HARİÇTE İŞLEME|KAMU İHALE (?:TEBLİĞ|GENEL|YÖNETMELİ)|İŞ KANUNU|İŞYERİ|İŞ SAĞLIĞI|SİRKÜLER")
+# Aylık firma listeleri (teşvik/izin belgeleri) ve kişi işlemleri: uzun, düzenleyici değil; önceliğe girmez
+LISTE = re.compile(r"BELGE[^\n]*LİSTE|LİSTESİ[^\n]*BELGE|SEKTÖREL DAĞILIM|VEKÂLET ETME|VEKALET ETME")
 KANUN = re.compile(r"^_[^·\n]*(?:KANUN|TBMM)", re.I)
 
 
@@ -34,6 +36,8 @@ def oncelikli_mi(bolum):
     """bolum: '### ad ... _kategori · Kaynak: ..._' ile başlayan madde metni."""
     bas = bolum[:1500].split("\n\n", 2)[:2]
     b = "\n".join(bas).replace("i", "İ").upper()
+    if LISTE.search(b):
+        return False
     return bool(ONCELIK.search(b)) or any(KANUN.search(x) for x in bas)
 
 

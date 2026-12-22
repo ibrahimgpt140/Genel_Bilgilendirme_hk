@@ -34,7 +34,7 @@ KOK = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 DB = os.path.join(KOK, ".dizin", "mevzuat.db")
 UZANTI = (".md", ".txt")
 ATLA_KLASOR = {".git", ".dizin", "node_modules", "__pycache__"}
-AZAMI_BOYUT = 8 * 1024 * 1024
+AZAMI_BOYUT = 32 * 1024 * 1024  # bütçe eklerini taşıyan RG günleri 10-25 MB
 
 # Kısaltma -> kanun numarası (yalnız depoda yer alan ve meslekte yerleşik kısaltmalar)
 KISALTMA = {

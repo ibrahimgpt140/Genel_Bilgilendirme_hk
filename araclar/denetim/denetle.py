@@ -47,7 +47,7 @@ DINI_TATIL = {
     "2026": ["20.03.2026", "21.03.2026", "22.03.2026", "27.05.2026", "28.05.2026", "29.05.2026", "30.05.2026"],
 }
 
-ATLA = re.compile(r"(^|/)(README\.md|dizin\.csv|_dizin\.json|_durum\.json|GUNLUK[^/]*\.md|\.gitignore)$|\.jsonl$|"
+ATLA = re.compile(r"(^|/)(README\.md|dizin(?:-[\d-]+)?\.csv|_dizin\.json|_durum\.json|GUNLUK[^/]*\.md|\.gitignore)$|\.jsonl$|"
                   r"^araclar/|^denetim/|\.(pdf|png|jpe?g|zip|docx?|xlsx?|pptx?)$", re.I)
 MOJIBAKE = re.compile(r"Ã[\x80-\xbf§¼¶±]|Ä[±°ž]|Å[Ÿž\x9f\x9e]|â€[™œ\x9d“”]")
 HATA_SAYFASI = re.compile(r"Dosya Bulunamad[ıi]|404 Not Found|Sayfa bulunamad[ıi]|Access Denied|Request Rejected|"
@@ -208,12 +208,22 @@ def durum_kontrol(gun, isgunu):
 
 
 # ------------------------------------------------------------------ 2. dosya denetimi
-def rg_dizin():
-    t = oku("resmi-gazete/dizin.csv") or ""
+RG_DIZIN_ESKI = "resmi-gazete/dizin-2000-2021.csv"
+
+
+def rg_eski_mi(yol):
+    m = re.match(r"resmi-gazete/(\d{4})/", yol)
+    return bool(m) and m.group(1) < "2022"
+
+
+def rg_dizin(eski=False):
+    """eski=True: 2000-2021 dizini de okunur (yalnızca o yılların dosyası denetlenecekse gerekir)."""
     sayi, basliklar = {}, {}
-    for r in csv.DictReader(io.StringIO(t.lstrip("﻿"))):
-        sayi.setdefault(r["tarih"], set()).add(r["sayi"])
-        basliklar.setdefault(r["tarih"], []).append(r["madde"])
+    for yol in ["resmi-gazete/dizin.csv"] + ([RG_DIZIN_ESKI] if eski else []):
+        t = oku(yol) or ""
+        for r in csv.DictReader(io.StringIO(t.lstrip("﻿"))):
+            sayi.setdefault(r["tarih"], set()).add(r["sayi"])
+            basliklar.setdefault(r["tarih"], []).append(r["madde"])
     return sayi, basliklar
 
 
@@ -436,7 +446,7 @@ def cevrimici_kontrol(isler, sinir, gun):
             continue
         if st != 200:
             continue
-        sayi, maddeler, _ = rg.fihrist_coz(rg.coz(b), f"{rg.SITE}/{g:%Y/%m}")
+        sayi, maddeler, _ = rg.fihrist_coz(rg.coz(b), f"{rg.SITE}/{g:%Y/%m}", f"{g:%Y%m%d}")
         depo = oku(yol) or ""
         eksik = [m["ad"] for m in maddeler if rg.tek(m["ad"])[:60] not in rg.tek(depo)]
         if eksik:
@@ -508,21 +518,22 @@ def main():
     cs = commitler(bas, bit)
     commit_kontrol(cs, gun, isgunu)
 
-    # denetlenecek dosyalar: OCR commit'lerinden örneklem, diğerlerinin tamamı
+    # denetlenecek dosyalar: OCR ve toplu arşiv commit'lerinden örneklem, diğerlerinin tamamı
     random.seed(gun.isoformat())
     hedef, ocr_toplam = {}, 0
     for c in cs:
         dd = [(s, y) for s, y in c["dosyalar"] if s in ("A", "M") and not ATLA.search(y)]
-        if c["mesaj"].startswith("OCR"):
+        if c["mesaj"].startswith(("OCR", "Resmî Gazete arşivi")):
             ocr_toplam += len(dd)
             dd = random.sample(dd, min(len(dd), a.ornek_ocr))
         for s, y in dd:
             hedef[y] = "A" if s == "A" or hedef.get(y) == "A" else "M"
-    toplu_indir(list(hedef) + ["resmi-gazete/dizin.csv", "sgk/kaysis/dizin.csv", "GUNLUK-mevzuat.md",
+    rg_eski = any(rg_eski_mi(y) for y in hedef)
+    toplu_indir(list(hedef) + ([RG_DIZIN_ESKI] if rg_eski else []) + ["resmi-gazete/dizin.csv", "sgk/kaysis/dizin.csv", "GUNLUK-mevzuat.md",
                                "araclar/mevzuat/_durum.json", "gib/_durum.json",
                                "araclar/mevzuat/mevzuat_tara.py", "araclar/rg/rg_cek.py"])
     durum_kontrol(gun, isgunu)
-    rgs, rgb = rg_dizin()
+    rgs, rgb = rg_dizin(rg_eski)
     cevrim = [] if a.cevrimici else None
     for y, s in sorted(hedef.items()):
         dosya_denetle(y, s, rgs, rgb, cevrim)

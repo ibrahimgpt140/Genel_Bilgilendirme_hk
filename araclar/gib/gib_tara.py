@@ -8,10 +8,12 @@ Kullanım:
   python3 araclar/gib/gib_tara.py tam [--ozelge-baslangic 2025-09-01]
       Tüm türleri baştan çeker. Özelgeler yalnızca verilen tarihten itibaren.
   python3 araclar/gib/gib_tara.py guncelle --gun 4
-      Yalnızca son N gün: tarihi son N gün içinde olan kayıtlar yazılır; sayfalar yeniden eskiye
-      okunur ve tamamı sınırdan eski bir sayfada durulur. Tarih alanı olmayan türlerde yalnızca
-      ilk sayfa okunur. Kanun maddeleri taranmaz (değişiklikler Resmî Gazete taramasıyla izlenir).
-      Kullanıcı talimatı (14.12.2026): kullanıcı aksini söylemedikçe görevler 4 günden eskiyi taramaz.
+      Günlük artımlı tarama: tarihi son N gün içinde olan kayıtlar ile tarihi ne olursa olsun DEPODA
+      OLMAYAN kayıtlar yazılır. Tamamı eski ve depoda olan bir sayfada durulur. Tarih alanı olmayan
+      türlerde yalnızca ilk sayfa okunur. Kanun maddeleri taranmaz (değişiklikler Resmî Gazete
+      taramasıyla izlenir).
+      Özelgeler kendi tarihlerinden aylar sonra yayımlandığı için özelge listesinin son
+      OZELGE_GUN günü her çalıştırmada okunur (kullanıcı talimatı, 22.12.2026).
   python3 araclar/gib/gib_tara.py guncelle
       Tümünü yeniden tarar (API güncellenme tarihine göre sıralamaya izin
       vermiyor), yalnızca yeni/değişen dosyaları yazar ve gib/GUNLUK.md'ye ekler.
@@ -44,6 +46,7 @@ TURLER = {
     "taslak":        ("taslaklar",      "Taslak",               "timePublishedAt",  None),
     "uluslararasi-anlasma": ("uluslararasi", "Uluslararası Anlaşma", "creationDate", None),
 }
+OZELGE_GUN = 730  # günlük taramada özelge listesinin geriye doğru okunan süresi (yayım gecikmesi için)
 BES_YIL_TURLER = {"ozelge"}  # 5 yıl kuralının uygulandığı belge türleri
 
 
@@ -191,9 +194,14 @@ def durum_yaz(d):
 
 def tara(ozelge_bas, gun_siniri=None):
     """Tüm türleri çeker; yalnızca yeni/değişen dosyaları yazar ve listesini döndürür.
-    gun_siniri (YYYY-AA-GG) verilirse yalnızca tarihi bu günden yeni olan kayıtlar işlenir."""
+    gun_siniri (YYYY-AA-GG) verilirse tarihi bu günden yeni olanlar ile depoda olmayanlar işlenir."""
     degisen = []
-    for tur, (_, ad, ta, _) in TURLER.items():
+    for tur, (klasor, ad, ta, _) in TURLER.items():
+        d_yol = os.path.join(KOK, klasor)
+        depoda = {f.split("-", 1)[0] for f in os.listdir(d_yol) if f[0].isdigit()} if os.path.isdir(d_yol) else set()
+        sinir = gun_siniri
+        if gun_siniri and tur == "ozelge":
+            sinir = min(gun_siniri, (datetime.now(timezone.utc).date() - timedelta(days=OZELGE_GUN)).isoformat())
         sirala = ta if tur == "ozelge" else "id"
         sayfa, n = 0, 0
         boyut = 100 if gun_siniri else 500
@@ -204,13 +212,13 @@ def tara(ozelge_bas, gun_siniri=None):
             if gun_siniri:
                 if not ta:  # tarih alanı yok: yalnızca ilk sayfa
                     dur = True
-                elif icerik and all(tarih(k, ta) and tarih(k, ta) < gun_siniri for k in icerik):
+                elif icerik and all(tarih(k, ta) and tarih(k, ta) < sinir and str(k["id"]) in depoda for k in icerik):
                     dur = True
             for k in icerik:
                 if tur == "ozelge" and tarih(k, ta) and tarih(k, ta) < ozelge_bas:
                     dur = True
                     break
-                if gun_siniri and ta and (not tarih(k, ta) or tarih(k, ta) < gun_siniri):
+                if gun_siniri and ta and str(k["id"]) in depoda and (not tarih(k, ta) or tarih(k, ta) < sinir):
                     continue
                 yol, d = yaz(tur, k)
                 n += 1

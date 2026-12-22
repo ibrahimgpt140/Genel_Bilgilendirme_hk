@@ -69,8 +69,13 @@ SGK_TUR = {"sgk-teblig": ("Teblig", "tebligler", "Tebliğ (SGK)"),
            "sgk-cyon": ("CumhurbaskanligiVeBakanlarKuruluYonetmelik", "yonetmelikler", "CB / BK yönetmeliği (SGK)")}
 
 
+def buyuk(s):
+    """Türkçe büyük harf: str.upper() "Tebliği"yi "TEBLIĞI" yaptığı için başlık süzgeçleri küçük harfli adları kaçırıyordu."""
+    return s.replace("i", "İ").replace("ı", "I").upper()
+
+
 def sgk_mi(ad):
-    u = re.sub(r"\s+", " ", ad.upper())
+    u = re.sub(r"\s+", " ", buyuk(ad))
     return bool(SGK_AL.search(u)) and not SGK_ATLA.search(u)
 
 
@@ -110,7 +115,7 @@ def ilgili_ek():
 def ilgili_grup(ad, no=None, ek=None):
     if ek and str(no) in ek:
         return ek[str(no)]["grup"]
-    u = re.sub(r"\s+", " ", ad.upper())
+    u = re.sub(r"\s+", " ", buyuk(ad))
     if ILGILI_DIS.search(u):
         return None
     for g, r in ILGILI_GRUP:
@@ -134,7 +139,7 @@ def norm(s):
 
 
 def aile(ad):
-    u = ad.upper()
+    u = buyuk(ad)
     for k, p in AILE:
         if re.search(p, u):
             return k
@@ -541,13 +546,25 @@ def rg_tarihi(k):
     return None
 
 
+GEC_SINIR = 40  # tek listede bundan çok gecikmiş kayıt çıkarsa indirilmez, yalnızca adları bildirilir
+
+
 def gun_suz(yeniler, rapor, anahtar=lambda x: x):
-    """--gun verildiyse yalnızca RG tarihi sınırdan yeni olanları bırakır."""
+    """--gun verildiyse: RG tarihi pencere içindeki yeni kayıtlar + siteye geç eklenen (tarihi pencereden eski
+    ama depoda olmayan) kayıtlar alınır. Geç eklenenler "gec_eklenen"de adıyla bildirilir (22.12.2026; eskiden
+    yalnızca sayılıp atlanıyordu). Tek listede GEC_SINIR'dan çoksa envanter sorunu olabileceği için indirilmez."""
     if not GUN_SINIRI:
         return yeniler
-    kalan = [x for x in yeniler if (rg_tarihi(anahtar(x)) or datetime.date.min) >= GUN_SINIRI]
-    rapor["gun_disi_atlanan"] = rapor.get("gun_disi_atlanan", 0) + len(yeniler) - len(kalan)
-    return kalan
+    guncel = [x for x in yeniler if (rg_tarihi(anahtar(x)) or datetime.date.min) >= GUN_SINIRI]
+    gec = [x for x in yeniler if x not in guncel]
+    alinir = len(gec) <= GEC_SINIR
+    rapor.setdefault("gec_eklenen", []).extend(
+        {"no": anahtar(x)["mevzuatNo"], "ad": re.sub(r"\s+", " ", anahtar(x)["mevAdi"]).strip()[:160],
+         "rg": anahtar(x).get("resmiGazeteTarihi"), "alinacak": alinir} for x in gec[:100])
+    if not alinir:
+        rapor["gun_disi_atlanan"] = rapor.get("gun_disi_atlanan", 0) + len(gec)
+        return guncel
+    return guncel + gec
 
 
 def calistir(kip, kuru, sinir):
@@ -582,7 +599,7 @@ def calistir(kip, kuru, sinir):
             continue
         lst = listeler[anahtar]
         if anahtar == "teblig":
-            lst = [k for k in lst if "GENEL TEBLİĞ" in k["mevAdi"].upper()]
+            lst = [k for k in lst if "GENEL TEBLİĞ" in buyuk(k["mevAdi"])]
         if anahtar == "kanun":
             yeniler = [k for k in lst if (str(k["mevzuatNo"]), str(k["mevzuatTertip"])) not in var_kanun]
         elif anahtar in ("cbkarar", "genelge"):
@@ -708,7 +725,7 @@ def ilgili_tara(rapor, listeler, kuru, sinir):
             rapor["hata"].append({"yol": f"liste:{tur_ad}", "hata": str(e)[:300]})
             continue
         if tur_ad == "Teblig":  # genel tebliğler ve SGK başka bölümlerde
-            lst = [k for k in lst if "GENEL TEBLİĞ" not in k["mevAdi"].upper()]
+            lst = [k for k in lst if "GENEL TEBLİĞ" not in buyuk(k["mevAdi"])]
         lst = [k for k in lst if not sgk_mi(k["mevAdi"])]
         sec = [(k, ilgili_grup(k["mevAdi"], k["mevzuatNo"], ek)) for k in lst]
         sec = [(k, g) for k, g in sec if g]
@@ -775,12 +792,16 @@ def main():
     ap.add_argument("kip", choices=["guncelle", "haftalik", "ilgili"])
     ap.add_argument("--kuru", action="store_true", help="hiçbir dosyaya yazma, yalnızca raporla")
     ap.add_argument("--sinir", type=int, default=0, help="tür başına en çok N yeni kayıt (deneme için)")
-    ap.add_argument("--gun", type=int, default=0, help="yalnızca RG tarihi son N gün içinde olan yeni kayıtlar; değişiklik kontrolü yok")
+    ap.add_argument("--gun", type=int, default=0, help="RG tarihi son N gün içinde olan ve siteye geç eklenen yeni kayıtlar; değişiklik kontrolü yok")
     a = ap.parse_args()
     global GUN_SINIRI
     if a.gun:
         GUN_SINIRI = BUGUN - datetime.timedelta(days=a.gun)
     r = calistir(a.kip, a.kuru, a.sinir)
+    # geç eklenen bir kaydın indirilememesi günlük taramayı başarısız saydırmasın (her gün yeniden denenir, ayrı bildirilir)
+    gec_no = {str(x["no"]) for x in r.get("gec_eklenen", [])}
+    r["gec_hata"] = [h for h in r["hata"] if h["yol"].startswith("yeni:") and h["yol"].rsplit(":", 1)[-1] in gec_no]
+    r["hata"] = [h for h in r["hata"] if h not in r["gec_hata"]]
     ozet = dict(r)
     ozet["yeni_sayi"] = len(r["yeni"])
     if len(r["yeni"]) > 80:

@@ -317,7 +317,17 @@ def ayir(metin):
 def html_kontrol(k, kuru):
     eski = k["yol"].read_text(encoding="utf-8", errors="replace")
     bas, govde = ayir(eski)
-    yeni = html_metin(getir(iframe_url(k["tur"], k["no"], k["tertip"])))
+    rg = any(l.startswith(RG_NOT) for l in bas)
+    try:
+        yeni = html_metin(getir(iframe_url(k["tur"], k["no"], k["tertip"])))
+    except Exception:
+        if rg:  # sitede hâlâ açılmıyor; Resmî Gazete metni kalır
+            return None
+        raise
+    if rg:
+        if len(norm(yeni)) < 100:
+            return None
+        bas = [l for l in bas if not l.startswith(RG_NOT)]
     if norm(yeni) == norm(govde):
         return None
     if len(norm(yeni)) < 100:
@@ -428,12 +438,48 @@ def yeni_pdf_metin(kayit, hedef, tur_ad):
     url = kayit.get("url") or ""
     if not url.startswith("http"):
         url = f"{SITE}/MevzuatMetin/{kayit['mevzuatTur']}.{kayit['mevzuatTertip']}.{kayit['mevzuatNo']}.pdf"
-    veri = getir(url, ikili=True)
-    metin, not_ = pdf_metin_ocr(veri, url)
+    try:
+        veri = getir(url, ikili=True)
+        metin, not_ = pdf_metin_ocr(veri, url)
+    except Exception:
+        yol = rg_yedek(kayit, hedef, tur_ad, url)
+        if yol:
+            return yol, False
+        raise
     hedef.parent.mkdir(parents=True, exist_ok=True)
     hedef.write_text(baslik_satirlari(kayit, tur_ad, url) + f"PDF SHA-256: {hashlib.sha256(veri).hexdigest()}\n\n" + not_ + metin,
                      encoding="utf-8")
     return hedef.relative_to(KOK).as_posix(), "METİN ÇIKARILAMADI" in not_
+
+
+RG_NOT = "METİN KAYNAĞI: Resmî Gazete"
+
+
+def rg_yedek(kayit, hedef, tur_ad, kaynak):
+    """Belge mevzuat.gov.tr'de açılmıyorsa metni depodaki Resmî Gazete arşivinden alır (kullanıcı talimatı, 22.12.2026:
+    hata verince durma, başka yol bul). Bulunamazsa None. Resmî Gazete metni sonraki değişiklikleri içermez."""
+    t = rg_tarihi(kayit)
+    if not t:
+        return None
+    d = KOK / "resmi-gazete" / f"{t:%Y}" / f"{t:%m}" / f"{t:%Y%m%d}.md"
+    if not d.exists():
+        return None
+    ad, no = slug(kayit["mevAdi"].strip(), 2000), str(kayit["mevzuatNo"])
+    for b in re.split(r"(?m)^### (?=.+\n\n_)", d.read_text(encoding="utf-8"))[1:]:
+        baslik, _, govde = b.partition("\n")
+        cb = tur_ad.startswith("Cumhurbaşkanı Kararı") and re.search(rf"Karar Sayısı: {re.escape(no)}\)", baslik)
+        if not (cb or slug(baslik, 2000) == ad):
+            continue
+        m = re.match(r"\s*_.*?Kaynak: (\S+?)_\s*\n", govde)
+        metin = govde[m.end():].strip() if m else govde.strip()
+        if len(norm(metin)) < 100:
+            return None
+        hedef.parent.mkdir(parents=True, exist_ok=True)
+        hedef.write_text(baslik_satirlari(kayit, tur_ad, kaynak).replace(" (mevzuat.gov.tr güncel metni)", "").rstrip("\n")
+                         + f"\n{RG_NOT} ({m.group(1) if m else d.name}); mevzuat.gov.tr'de belge açılmadığı için yayım metni alındı, "
+                         "sonraki değişiklikler işlenmemiş olabilir\n\n" + metin + "\n", encoding="utf-8")
+        return hedef.relative_to(KOK).as_posix()
+    return None
 
 
 def yeni_kanun(kayit):
@@ -722,8 +768,16 @@ def calistir(kip, kuru, sinir):
             p = env.get(k.get("url") or "")
             if not p:
                 return None
-            veri = getir(k["url"], ikili=True)
             eski_metin = p.read_text(encoding="utf-8", errors="replace")
+            if RG_NOT in eski_metin[:4000]:  # sitede açılmadığı için RG'den alınmıştı; açıldıysa siteden yenilenir
+                try:
+                    pdf_metin(getir(k["url"], ikili=True))
+                except Exception:
+                    return None
+                if not kuru:
+                    yeni_pdf_metin(k, p, "Cumhurbaşkanı Kararı")
+                return {"yol": p.relative_to(KOK).as_posix(), "fark": 0}
+            veri = getir(k["url"], ikili=True)
             if f"PDF SHA-256: {hashlib.sha256(veri).hexdigest()}" in eski_metin:
                 return None  # PDF değişmemiş (OCR'lı metinler pdftotext çıktısıyla karşılaştırılmaz)
             yeni = pdf_metin(veri)
@@ -833,8 +887,14 @@ def tumu_tara(rapor, kuru, sinir):
                 return yeni_html(k, hedef, etiket), False
             except Exception:  # HTML metni olmayan kayıtlar: PDF'ten metin
                 url = f"{SITE}/MevzuatMetin/{tur}.{tertip}.{no}.pdf"
-                veri = getir(url, ikili=True)
-                metin, not_ = pdf_metin_ocr(veri, url)
+                try:
+                    veri = getir(url, ikili=True)
+                    metin, not_ = pdf_metin_ocr(veri, url)
+                except Exception:
+                    yol = rg_yedek(k, hedef, etiket, kaynak_url(tur, no, tertip))
+                    if yol:
+                        return yol, False
+                    raise
                 hedef.parent.mkdir(parents=True, exist_ok=True)
                 hedef.write_text(baslik_satirlari(k, etiket, kaynak_url(tur, no, tertip))
                                  + f"PDF: {url}\nPDF SHA-256: {hashlib.sha256(veri).hexdigest()}\n\n" + not_ + metin, encoding="utf-8")

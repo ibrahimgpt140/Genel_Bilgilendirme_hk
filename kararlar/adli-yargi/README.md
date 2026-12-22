@@ -11,5 +11,5 @@ Kaynak: [UYAP Mevzuat ve İçtihat Programı](https://mevzuat.adalet.gov.tr/) (T
 | `dizin/*.csv` | Kapsamdaki tüm kararların künyesi ve resmî bağlantısı |
 
 - `dizin` satırında `tam_metin` boşsa metin henüz alınmamıştır ya da metinde kişi adı veya kimlik/vergi numarası bulunduğu için depoya alınmamıştır; karar `kaynak` bağlantısından okunur.
-- 11. Ceza Dairesinin kararlarının çoğu VUK 359 (kaçakçılık suçu) davalarıdır; metinleri aşamalı olarak alınmaktadır.
+- 11. Ceza Dairesinin kararlarının çoğu VUK 359 (kaçakçılık suçu) davalarıdır; metinleri aşamalı olarak alınmaktadır. 2025'te iş bölümü değişikliği nedeniyle başka daireye gönderilen dosyaların kalıp kararlarında esasa girilmediği için yalnızca künye yazılmıştır (`konular`: "Dosya devri (esasa girilmedi)").
 - Arama kelimesinin geçmesi, uyuşmazlığın esasının vergi olduğu anlamına gelmez; dayanak göstermeden önce metin okunur.

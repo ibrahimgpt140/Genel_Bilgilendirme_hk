@@ -22,6 +22,7 @@ def konu(t):
     k = kucuk(t); r = {g for g, p in KONU_RE if re.search(p, k)}
     if re.search(r'iade\s+talebi', k) and re.search(r'katma\s+değer\s+vergisi', k): r.add('KDV iadesi')
     return r
+DEVIR = re.compile(r'devredilmesine\s+karar\s+verilmiş\s+olup.{0,200}?gönderilmesine', re.S)
 def metne(h):
     h = re.sub(r'<(style|script)\b.*?</\1>', '', h, flags=re.I | re.S)
     t = re.sub(r'<br\s*/?>|</(p|div|tr|li|h\d)\s*>', '\n', h, flags=re.I); t = re.sub(r'</td\s*>', ' ', t, flags=re.I)
@@ -61,7 +62,7 @@ maskeleme: "Depoya yazılırken {n} yerde kişisel veri … ile değiştirildi"'
 
 {t}
 '''
-say = {'yazilan': 0, 'zaten_var': 0, 'metinsiz': 0, 'dogrulanmayan': 0, 'maskelenen_karar': 0, 'yalniz_kunye': 0, 'bos': 0}; adli = {}
+say = {'yazilan': 0, 'zaten_var': 0, 'metinsiz': 0, 'dogrulanmayan': 0, 'maskelenen_karar': 0, 'yalniz_kunye': 0, 'devir': 0, 'bos': 0}; adli = {}
 for id_, x in kayit.items():
     d4 = x['daire'] == '4. Daire' and tarih_iso(x['tarih']) > '2023-07-19'   # bu tarihten sonra idari dava dairesi
     x['atla'] = x['tur'] == 'DANISTAYKARAR' and (x['daire'] not in SLUG or (d4 and not x['kapsam']))
@@ -81,6 +82,7 @@ for id_, x in kayit.items():
     if len(t) < 150: say['bos'] += 1; continue
     x['konular'] = konu(t)   # etiket metinden: sitenin araması kelimenin geçmediği az sayıda kararı da getiriyor
     if x['tur'] != 'DANISTAYKARAR' and (adlar(t) or numaralar(t)): say['yalniz_kunye'] += 1; continue   # adli yargı kararlarında kişi adı sık geçer: metin alınmaz, künye ve bağlantı dizinde kalır
+    if x['tur'] == 'YARGITAYKARARI' and len(t) < 4000 and DEVIR.search(kucuk(t)): x['konular'] = {'Dosya devri (esasa girilmedi)'}; say['devir'] += 1; continue   # iş bölümü nedeniyle gönderme kararı: içtihat değeri yok, yalnızca künye
     t, n = maskele(t); say['maskelenen_karar'] += n > 0
     tn = re.sub(r'\s+', '', t); ok = re.search(re.escape(x['esas']).replace('/', r'/(?:\d+-)?') + r'\D', tn) is not None and x['karar'] in tn; say['dogrulanmayan'] += not ok
     os.makedirs(os.path.dirname(yol), exist_ok=True); open(yol, 'w', encoding='utf-8').write(md(x, t, x['konular'], ok, n)); say['yazilan'] += 1

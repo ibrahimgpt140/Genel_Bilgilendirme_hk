@@ -109,7 +109,7 @@ kaynak fiyatın %60'ını geçemez. Gerçek kaynak fiyatı %60'lık sınırın a
 yeni gerçek kaynak fiyatın %60'ı olacak şekilde hesaplanır. Bundan sonra yeni gerçek kaynak
 fiyat yeni mihenk kaynak fiyat olarak kullanılır. Bu usul referans ürünlerin tüm eşdeğer ürünleri
 için de aynı şekilde uygulanır. Gerçek kaynak fiyatı %80'lik sınırın altına inen fiyat korumalı
-referans ürünün fiyatında, mihenk kaynak fiyatın %80'i ile 9o100'ü arasında kalacak şekilde
+referans ürünün fiyatında, mihenk kaynak fiyatın %80'i ile %100'ü arasında kalacak şekilde
 artış olursa kaynak fiyat ilk gerçek kaynak fiyatın %80'ini geçemez. Gerçek kaynak fiyatı
 %80'lik sınırın altına inen fiyat korumalı referans ürünün fiyatında, mihenk kaynak fiyatın
 üzerine çıkacak şekilde artış olursa kaynak fiyat oluşan yeni gerçek kaynak fiyatın %80'i olacak

@@ -687,9 +687,9 @@ boyunca veya lastik çevresi etrafındaki herhangi bir noktadaki malzemenin kal�
 
 6.6.8.1 Radyal katlı ve çapraz kuşaklı lastikler için (mm):
 
-                1,5  (A+B)  5                                     (en az 1,5 mm, en fazla 5,0)
-                A1                                         (en az 1,0 mm)
-                B  0,5                                     (en az 0,5 mm)
+                1,5  (A+B) ≤ 5                                     (en az 1,5 mm, en fazla 5,0)
+                A≥1                                         (en az 1,0 mm)
+                B ≥ 0,5                                     (en az 0,5 mm)
 
 
 
@@ -702,11 +702,11 @@ boyunca veya lastik çevresi etrafındaki herhangi bir noktadaki malzemenin kal�
                 B = Perdahlama sonrası kuşak üzerindeki esas malzemenin en az kalınlığı
 
 6.6.8.2 Çapraz katlı lastikler için:
-Darbe katı üzerindeki esas malzeme kalınlığı  0,00 mm olmalı,
+Darbe katı üzerindeki esas malzeme kalınlığı ≥ 0,00 mm olmalı,
 
-Perdahlanan kabak lastik hattının üzerindeki yeni malzemenin ortalama kalınlığı  2,00 mm olmalı,
+Perdahlanan kabak lastik hattının üzerindeki yeni malzemenin ortalama kalınlığı ≥ 2,00 mm olmalı,
 
-Sırt desen yivlerinin tabanının altındaki esas ve yeni malzemenin birleşik kalınlığı  2,00 mm ve  5,00 mm
+Sırt desen yivlerinin tabanının altındaki esas ve yeni malzemenin birleşik kalınlığı ≥ 2,00 mm ve ≤ 5,00 mm
 olmalıdır.
 
 6.6.9 Kaplanmış bir lastiğin kullanım tanımı, orijinal lastiğe göre daha yüksek bir hız sembolü veya daha
@@ -1998,9 +1998,9 @@ yeni malzemenin ortalama kalınlığı Madde 6.4.8.1 ve Madde 6.4.8.2’de veril
 
 6.4.8.1 Radyal katlı lastikler için (mm):
 
-                3  (A+B)  13                    (en az 3,0 mm; en fazla 13,0)
-                A2                                       (en az 2,0 mm)
-                B0                                       (en az 0,0 mm)
+                3  (A+B) ≤ 13                    (en az 3,0 mm; en fazla 13,0)
+                A≥2                                       (en az 2,0 mm)
+                B≥0                                       (en az 0,0 mm)
 
 
 
@@ -2012,12 +2012,12 @@ yeni malzemenin ortalama kalınlığı Madde 6.4.8.1 ve Madde 6.4.8.2’de veril
 
 
 6.4.8.2 Çapraz Katlı lastikler için:
-Darbe katı üzerindeki esas malzeme kalınlığı  0,80 mm olmalıdır;
-Perdahlanan kabak lastik hattının üzerindeki yeni malzemenin ortalama kalınlığı  2,00 mm olmalıdır;
+Darbe katı üzerindeki esas malzeme kalınlığı ≥ 0,80 mm olmalıdır;
+Perdahlanan kabak lastik hattının üzerindeki yeni malzemenin ortalama kalınlığı ≥ 2,00 mm olmalıdır;
 
                                                        37
 
-Sırt desen oluklarının tabanının altındaki esas ve yeni malzemenin birleşik kalınlığı  3,00 mm ve  13,00
+Sırt desen oluklarının tabanının altındaki esas ve yeni malzemenin birleşik kalınlığı ≥ 3,00 mm ve ≤ 13,00
 mm olmalıdır.
 
 6.4.9, Gözden geçirilmiş kullanım tanımlamasında kullanılacak aynı karkas için orijinal (ilk ömür) lastiğin
@@ -2355,9 +2355,9 @@ kaçınılmalıdır.
 
                                                 İşaretlemelerin asgari yüksekliği
                                                               (mm)
-                          Jant çapı  kod 20 veya  508         Jant çapı > kod 20 veya > 508 mm
-                          mm veya kesit genişliği  235 veya veya kesit genişliği > 235 veya > 9”
-                           9” olan lastikler                   olan lastikler
+                          Jant çapı  kod 20 veya ≤ 508         Jant çapı > kod 20 veya > 508 mm
+                          mm veya kesit genişliği ≤ 235 veya veya kesit genişliği > 235 veya > 9”
+                          ≤ 9” olan lastikler                   olan lastikler
                    b                          6                                    9
                    c                                            4
                    d                                            6
@@ -2728,7 +2728,7 @@ Basınç endeksi              bar                        kPa
 
   Hız                                      Yük kapasite değişimi (%)
 (km/h)            Tüm yük endeksleri            Yük endeksleri                Yük endeksleri
-                                                     122 1)                        121 1)
+                                                    ≥ 122 1)                       ≤ 121 1)
                       Hız sembolü                Hız sembolü                    Hız sembolü
             F         G         J       K         L          M        L         M           N      P2)
     0     +150      +150     +150      +150     +150      +150      +110      +110      +110     +110

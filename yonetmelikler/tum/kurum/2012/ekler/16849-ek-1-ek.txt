@@ -902,10 +902,10 @@ elemanlar kütle ve düşey yük olarak dikkate alınacaktır.
                                         B grubu kolonlar
 
 
-                                         0.0005          2.0        0.01
-                                          0.006          5.0        0.03
-                                         0.0005          1.0        0.005
-                                          0.006          2.5       0.0075
+                                         ≤0.0005          2.0        0.01
+                                          ≥0.006          5.0        0.03
+                                         ≤0.0005          1.0        0.005
+                                          ≥0.006          2.5       0.0075
                                         C grubu kolonlar
 
 
@@ -934,24 +934,24 @@ elemanlar kütle ve düşey yük olarak dikkate alınacaktır.
                                        A grubu perdeler
                                              Başlık Bölgesi
                                                   Var              6.0           0.0300
-                                0.9
+                                ≤0.9
                                                   Yok              4.0           0.0150
                <0.1
                                                   Var              3.5           0.0150
-                                1.3
+                                ≥1.3
                                                   Yok              2.0           0.0075
                                                   Var              3.5           0.0200
-                                0.9
+                                ≤0.9
                                                   Yok              2.0           0.0100
                >0.25
                                                   Var              2.0           0.0100
-                                1.3
+                                ≥1.3
                                                   Yok              1.5           0.0050
                                         B grubu perdeler
 
 
-                               0.9                4.0                  0.0200
-                               1.3                2.0                  0.0100
+                               ≤0.9                4.0                  0.0200
+                               ≥1.3                2.0                  0.0100
 
 
 
@@ -1092,18 +1092,18 @@ Tablo 4.6 Perde ve Kolon Eksenel Basınç Gerilme Ortalamasına Bağlı Kat Kesm
                                                                  Grubu
                                          küçük durumu
                                               Var                    A          0.0350
-                        0.9
+                        ≤0.9
                                               Yok                    B          0.0300
             <0.0
                                               Var                    A          0.0300
-                        1.3
+                        ≥1.3
                                               Yok                    B          0.0150
                                               Var                    A          0.0300
-                        0.9
+                        ≤0.9
                                               Yok                    B          0.0150
             >0.50
                                               Var                    A          0.0200
-                        1.3
+                        ≥1.3
                                               Yok                    B          0.0075
 
 

@@ -315,7 +315,7 @@ TS ise aşağıdaki şekilde tanımlanır:
                          Tablo 1.1. Kısa periyod zemin katsayısı Fa
                                         Kısa Periyod Spektral İvmesi (g)a
        Zemin Sınıfı*
-                            SS  0.25   SS = 0.50    SS = 0.75   SS =1.0      SS  1.25
+                            SS ≤ 0.25   SS = 0.50    SS = 0.75   SS =1.0      SS ≥ 1.25
                A                0.8        0.8          0.8        0.8           0.8
                B                1.0        1.0          1.0        1.0           1.0
                C                1.2        1.2          1.1        1.0           1.0
@@ -334,7 +334,7 @@ TS ise aşağıdaki şekilde tanımlanır:
                          Tablo 1.2. 1.0 s periyodu zemin katsayısı Fv
                                       1.0 sn periyodunda Spektral İvme (g)a
           Zemin Sınıfı*
-                             S1  0.1    S1 = 0.20   S1 = 0.3   S1 = 0.4    S1  0.5
+                             S1 ≤ 0.1    S1 = 0.20   S1 = 0.3   S1 = 0.4    S1 ≥ 0.5
                 A               0.8         0.8        0.8         0.8         0.8
                 B               1.0         1.0        1.0         1.0         1.0
                 C               1.7         1.6        1.5         1.4         1.3
@@ -1279,7 +1279,7 @@ cm veya  30 cm olacaktır.
 Özel Sınıf’a ve Normal Sınıf’a giren tüm rıhtım ve iskelelerde çelik boru kazıkların et
 kalınlıklarının aşağıdaki koşulu sağlaması zorunludur:
                                     D       E
-                                        c s  80
+                                        c s ≤ 80
                                     t       y
                                                                            (2.4)
 
@@ -1312,7 +1312,7 @@ yapılmadığı bütün durumlarda c = 0.08 alınacaktır.
 Özel Sınıfa ve Normal Sınıfa giren rıhtım ve iskelelerde betonarme ve öngerilmeli kazıkların
 spiral enine donatıları en az Denk.(2.5)’de verilen kadar olacaktır:
                                                     f ck
-                                    s  0.12
+                                    s ≥ 0.12
                                                    f ywk
                                                                                    (2.5)
 
@@ -1912,7 +1912,7 @@ Betonarme veya öngerilmeli beton kazıklarda zemin içinde oluşan plastik kesi
 alta ve/veya üste doğru en az 2D mesafede spiral enine donatı miktarı aşağıdaki değerden
 daha az olmayacaktır.
                           f ck        N + Fp                             f ck
-              s 0.16          0.5 +          + 0.13(l  0.01)  0.12
+              s 0.16          0.5 +          + 0.13(l  0.01) ≥ 0.12
                          f ywk        Ac f ck                           f ywk
                                                                                      (2.27)
 
@@ -2340,7 +2340,7 @@ kapasitelerine eriştiği sonlu uzunluktaki bölgeler boyunca, plastik şekilde�
 yayılı biçimde oluştuğu varsayılmaktadır. Plastik mafsal boyu olarak da adlandırılan plastik
 şekildeğiştirme bölgesi’nin uzunluğu (Lp), betonarme orta ayaklarda Denk.(3.7) ile
 belirlenecektir.
-                          Lp = 0.08 H + 0.022 fyk db  0.044 fyk db                      (3.7)
+                          Lp = 0.08 H + 0.022 fyk db ≥ 0.044 fyk db                      (3.7)
 
 Kazıklarda ise plastik şekildeğiştirme bölgesi’nin uzunluğu, çalışan doğrultudaki kesit boyutu
 (h)’nin yarısına eşit alınacaktır (Lp = 0.5 h).
@@ -7358,13 +7358,13 @@ B.2. ZEMİN SINIFLARI
 B.2.1 – İvme Spektrumu’nda esas alınan zemin sınıfları aşağıdaki gibi tanımlanmaktadır:
 
 A Sınıfı: Sert kaya, kayma dalgası hızı,     > 1500 m/sn
-B Sınıfı: Kaya, (760 m/sn <       1500 m/sn)
-C Sınıfı: Çok sıkı zeminler ve yumuşak kaya, (360 m/sn <          760 m/sn) veya
+B Sınıfı: Kaya, (760 m/sn <      ≤ 1500 m/sn)
+C Sınıfı: Çok sıkı zeminler ve yumuşak kaya, (360 m/sn <         ≤ 760 m/sn) veya
               > 50 veya     > 100 kPa
-D Sınıfı: Katı zeminler, (180 m/sn <        360 m/sn) veya (15       50) veya
-            (50 kPa       100 kPa)
+D Sınıfı: Katı zeminler, (180 m/sn <       ≤ 360 m/sn) veya (15      ≤ 50) veya
+            (50 kPa      ≤ 100 kPa)
 E sınıfı:    < 180 m/sn veya    < 15 veya      < 50 kPa olan zemin profili veya 3 metreden
-          kalın yumuşak kil bulunan zemin profili (PI >20, w  %40 ve       < 25 kPa)
+          kalın yumuşak kil bulunan zemin profili (PI >20, w ≥ %40 ve       < 25 kPa)
 F Sınıfı: Sahaya özel değerlendirme gerektiren zeminler:
 (1) Deprem etkisi altında potansiyel çökme veya göçme duyarlılığı olan zeminler (örneğin
 sıvılaşabilen zeminler), yüksek derecede hassas killer ve zayıf çimentolanmış zeminler, vb.
@@ -7422,7 +7422,7 @@ B.3.1 – F sınıfı zemin için tanımlanan dört grup kontrol edilir. Saha bu
 birine giriyor ise Zemin Sınıfı F olarak değerlendirilir ve sahaya özel değerlendirme yapılır.
 
 B.3.2 – 3 metreden kalın yumuşak kil tabakası olup olmadığı kontrol edilir (gerekli kriterler
-PI >20, w  %40 ve      < 25 kPa). Var ise Zemin Sınıfı E olarak atanır.
+PI >20, w ≥ %40 ve      < 25 kPa). Var ise Zemin Sınıfı E olarak atanır.
 B.3.3 – Aksi bütün durumlarda, B.2.3’te en üst 30 m için tanımlanan eşdeğer kayma dalgası
 hızı ( ), eşdeğer penetrasyon sayısı ( veya        ) veya eşdeğer drenajsız kayma dayanımı (
    )’nun birisinden yararlanarak B.2.1’e göre zemin sınıflandırması yapılır.

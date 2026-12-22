@@ -1634,7 +1634,7 @@ Bu bölümde çeşitli yükler altında elastomer deprem yalıtım mesnetlerinde
                5.1.4.1. Eksenel yükler altında elastomer deprem yalıtım mesnedinde oluşan kesme birim
                        şekil-değiştirmesi
 Elastomer deprem yalıtım mesnetlerinin düşey yükler altındaki kesme birim şekil değiştirmesi, γ N, şekil
-katsayısı, S15 olan elastomer deprem yalıtım mesnetleri için Denklem Error: Reference source not
+katsayısı, S≤15 olan elastomer deprem yalıtım mesnetleri için Denklem Error: Reference source not
 found’den, şekil katsayısı S>15 olan elastomer deprem yalıtım mesnetleri için ise Denklem Error:
 Reference source not found’dan hesaplanır.
 
@@ -1734,18 +1734,18 @@ Yukarıdaki denklemlerde;
 γD          Arttırılmış depremsel yerdeğiştirme den dolayı elastomer yalıtım mesnedinde oluşan kesme
             birim şekil değiştirmesi. γD Denklem Error: Reference source not found’ten hesaplanır.
 γND                 Deprem durumundaki tüm eksenel yükler altında elastomer yalıtım mesnedinde oluşan
-            kesme birim şekil değiştirmesi. γND, şekil katsayısı, S15 olan elastomer deprem yalıtım
+            kesme birim şekil değiştirmesi. γND, şekil katsayısı, S≤15 olan elastomer deprem yalıtım
             mesnetleri için Denklem Error: Reference source not found’den, S>15 olan elastomer deprem
             yalıtım mesnetleri için ise Denklem Error: Reference source not found’dan hesaplanır.
 γN,dö               Döngüsel eksenel yüklerden dolayı elastomer yalıtım mesnedinde oluşan kesme birim
             şekil değiştirmesi. Hesaplarda kullanılan döngüsel eksenel yük, kamyon yükü altında oluşan
             maksimum mesnet reaksiyonunun %80’inden elde edilir (düzgün yayılı hareketli yük hariç).
-            γN,dö şekil katsayısı, S15 olan elastomer deprem yalıtım mesnetleri için Denklem Error:
+            γN,dö şekil katsayısı, S≤15 olan elastomer deprem yalıtım mesnetleri için Denklem Error:
             Reference source not found’den, S>15 olan elastomer deprem yalıtım mesnetleri için ise
             Denklem Error: Reference source not found’dan hesaplanır.
 γN,sb               Sabit eksenel yüklerden dolayı elastomer yalıtım mesnedinde oluşan kesme birim şekil
             değiştirmesi. Hesaplarda kullanılan sabit eksenel yük, kamyon dışındaki düzgün yayılı
-            hareketli yük ile diğer servis yüklerinin toplamından elde edilir. γN,sb şekil katsayısı, S15 olan
+            hareketli yük ile diğer servis yüklerinin toplamından elde edilir. γN,sb şekil katsayısı, S≤15 olan
             elastomer deprem yalıtım mesnetleri için Denklem Error: Reference source not found’den,
             S>15 olan elastomer deprem yalıtım mesnetleri için ise Denklem Error: Reference source not
             found’dan hesaplanır.
@@ -1826,7 +1826,7 @@ Bu yönetmelik kapsamında tasarlanacak olan elastomer mesnetlerde çekme eksene
 verilmemektedir. Elastomer mesnetlerde çekme eksenel kuvvetlerinin beklendiği durumlarda ya kalkmayı
 engelleyici cihazlar kullanılmalı ya da köprü üst yapısı ile mesnet arasına kesme kamalı bir montaj plakası
 yerleştirilmelidir (Şekil DEPREM YALITIM MESNETLERİ .24Şekil DEPREM YALITIM
-MESNETLERİ .25). Bu sayede deprem esnasında belirli limitler içerisinde (d Düşey  25 mm) havalanan
+MESNETLERİ .25). Bu sayede deprem esnasında belirli limitler içerisinde (d Düşey ≤ 25 mm) havalanan
 köprü, elastomer mesnede eksenel çekme kuvvetleri iletmeyecektir.
 
 Düşük sönümlü elastomer deprem yalıtım mesnedi, Bölüm 1.7’deki koşulları sağlamadığından tek başına

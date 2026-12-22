@@ -49,7 +49,7 @@ materyalden oluşan malzeme.
 Homojen olmayan malzeme (Kompozit): Homojen malzeme tanımına uymayan; ana ve/veya tali bileşen
 olarak bir veya birden fazla bileşenden oluşan malzeme.
 Ana bileşen: Homojen olmayan bir malzemenin önemli kısmını oluşturan malzeme. Kütlesi birim alan
-başına  1,0 kg/m2 ve kalınlığı  1,0 mm olan bir katman, ana bileşen olarak kabul edilir.
+başına ≥ 1,0 kg/m2 ve kalınlığı ≥ 1,0 mm olan bir katman, ana bileşen olarak kabul edilir.
 Tali bileşen: Homojen olmayan bir malzemenin önemli kısmını oluşturmayan malzeme. Kütlesi birim
 alan başına < 1,0 kg/m2 ve kalınlığı < 1,0 mm olan bir katman tali bileşen olarak kabul edilir.
 İç tali bileşen: Her iki kenarından en az bir ana bileşen ile kaplı olan tali bileşen.
@@ -69,39 +69,39 @@ tek bir tali bileşen olarak kabul edilir.
       Döşemeler, Boru İzolasyon Malzemeleri ve Elektrik Kabloları Dışındaki Yapı Malzemeleri İçin Yangına
                                             Tepki Performans Sınıfları
       Sınıf Test Yöntemi/Yöntemleri              Sınıflandırma Kriteri               Ek sınıflandırma
-       A1   TS EN ISO 1182(1)        T  30oC ve                                            -
-            ve                       m  %50 ve
+       A1   TS EN ISO 1182(1)        T ≤ 30oC ve                                            -
+            ve                       m ≤ %50 ve
                                      tf = 0 (devamlı alev olmayacak)
 
-             TS 1913 EN ISO 1716             PCS  2,0 MJ.kg-1 (1) ve                                                  -
-                                             PCS  2,0 MJ.kg-1 (2)(2a) ve
-                                             PCS  1,4 MJ.m-2 (3) ve
-                                             PCS  2,0 MJ.kg-1 (4)
+             TS 1913 EN ISO 1716             PCS ≤ 2,0 MJ.kg-1 (1) ve                                                  -
+                                             PCS ≤ 2,0 MJ.kg-1 (2)(2a) ve
+                                             PCS ≤ 1,4 MJ.m-2 (3) ve
+                                             PCS ≤ 2,0 MJ.kg-1 (4)
 
-       A2    TS EN ISO 1182(1) veya          T  50oC ve m  %50 ve tf  20s                                         -
+       A2    TS EN ISO 1182(1) veya          T ≤ 50oC ve m ≤ %50 ve tf ≤ 20s                                         -
 
-             TS 1913 EN ISO 1716             PCS  3,0 MJ.kg-1 (1) ve                                                  -
-             ve                              PCS  4,0 MJ.m-2 (2) ve
-                                             PCS  4,0 MJ.m-2 (3)
-                                             PCS  3,0 MJ.kg-1 (4)
-             TS EN 13823 (SBI)               FIGRA  120 W.s-1 ve                                  Duman oluşumu(5) ve yanma
+             TS 1913 EN ISO 1716             PCS ≤ 3,0 MJ.kg-1 (1) ve                                                  -
+             ve                              PCS ≤ 4,0 MJ.m-2 (2) ve
+                                             PCS ≤ 4,0 MJ.m-2 (3)
+                                             PCS ≤ 3,0 MJ.kg-1 (4)
+             TS EN 13823 (SBI)               FIGRA ≤ 120 W.s-1 ve                                  Duman oluşumu(5) ve yanma
                                              LFS < numune kenarı ve                                damlaları/tanecikleri(6)
-                                             THR600s  7,5 MJ
-       B     TS EN 13823 (SBI)               FIGRA  120 W.s-1 ve                                  Duman oluşumu(5) ve yanma
+                                             THR600s ≤ 7,5 MJ
+       B     TS EN 13823 (SBI)               FIGRA ≤ 120 W.s-1 ve                                  Duman oluşumu(5) ve yanma
              ve                              LFS < numune kenarı ve                                damlaları/tanecikleri(6)
-                                             THR600s  7,5 MJ
-             TS EN ISO 11925-2 (8)           60s içerisinde Fs  150mm
+                                             THR600s ≤ 7,5 MJ
+             TS EN ISO 11925-2 (8)           60s içerisinde Fs ≤ 150mm
              Maruz kalma süresi= 30s
-       C     TS EN 13823 (SBI) ve            FIGRA  250 W.s-1 ve                                  Duman oluşumu(5) ve yanma
+       C     TS EN 13823 (SBI) ve            FIGRA ≤ 250 W.s-1 ve                                  Duman oluşumu(5) ve yanma
                                              LFS < numune kenarı ve                                damlaları/tanecikleri(6)
-                                             THR600s  15 MJ
-             TS EN ISO 11925-2(8)    60s içerisinde Fs  150mm
+                                             THR600s ≤ 15 MJ
+             TS EN ISO 11925-2(8)    60s içerisinde Fs ≤ 150mm
              Maruz kalma süresi= 30s
-       D     TS EN 13823 (SBI) ve            FIGRA  750 W.s-1                                     Duman oluşumu(5) ve yanma
+       D     TS EN 13823 (SBI) ve            FIGRA ≤ 750 W.s-1                                     Duman oluşumu(5) ve yanma
                                                                                                    damlaları/tanecikleri(6)
-             TS EN ISO 11925-2(8)    60s içerisinde Fs  150mm
+             TS EN ISO 11925-2(8)    60s içerisinde Fs ≤ 150mm
              Maruz kalma = 30s
-       E     TS EN ISO 11925-2(8)    20s içerisinde Fs  150mm                                     Yanma damlaları/tanecikleri(7)
+       E     TS EN ISO 11925-2(8)    20s içerisinde Fs ≤ 150mm                                     Yanma damlaları/tanecikleri(7)
              Maruz kalma süresi= 15s
        F     TS EN ISO 11925-2(8) 20s içerisinde Fs > 150 mm
              Maruz kalma süresi= 15s
@@ -110,14 +110,14 @@ tek bir tali bileşen olarak kabul edilir.
 (2)
     Homojen olmayan malzemelerin herhangi bir dış tali bileşeni için
 (2a)
-     Seçenek olarak, herhangi bir dış tali bileşeni PCS’si  2,0 MJ.m-2 olan bir malzeme. Bu durumda malzeme TS EN 13823 (SBI) standardında
-verilen şu kriterleri sağlamalıdır: FIGRA  20 W.s-1; ve LFS < numune kenarı, ve THR600s  4.0 MJ ve s1 ve d0.
+     Seçenek olarak, herhangi bir dış tali bileşeni PCS’si ≤ 2,0 MJ.m-2 olan bir malzeme. Bu durumda malzeme TS EN 13823 (SBI) standardında
+verilen şu kriterleri sağlamalıdır: FIGRA ≤ 20 W.s-1; ve LFS < numune kenarı, ve THR600s ≤ 4.0 MJ ve s1 ve d0.
 (3)
     Homojen olmayan malzemelerin herhangi bir iç tali bileşeni için
 (4)
     Malzemenin tamamı için
 (5)
-    s1 = SMOGRA  30m2.s-2 ve STP600s 50 m2; s2 = SMOGRA  180m2.s-2 ve TSP600s 200 m2; s3 = s1 veya s2 olmayan
+    s1 = SMOGRA ≤ 30m2.s-2 ve STP600s≤ 50 m2; s2 = SMOGRA ≤ 180m2.s-2 ve TSP600s≤ 200 m2; s3 = s1 veya s2 olmayan
 (6)
     TS EN 13823 (SBI)’e göre, 600s içerisinde d0 = Yanma damlaları/tanecikleri yok; TS EN 13823 (SBI)’e göre, 600s içerisinde d1 = 10s’den
 daha uzun süren yanma damlaları/tanecikleri yok; d2 = d0 ve d1 olmayan; TS EN ISO 11925-2’ye göre kâğıdın tutuşması d2 sınıflandırmasına
@@ -136,37 +136,37 @@ karşılık gelir.
 
                                  Döşemeler için Yangına Tepki Performans Sınıfları
       Sınıf        Test Yöntemi/Yöntemleri            Sınıflandırma Kriteri        Ek sınıflandırma
-      A1FL     TS EN ISO 1182(1)                T  30oC ve                               -
-               ve                               m  %50 ve
+      A1FL     TS EN ISO 1182(1)                T ≤ 30oC ve                               -
+               ve                               m ≤ %50 ve
                                                 tf = 0 (devamlı alev yok)
-               TS 1913 EN ISO 1716              PCS  2,0 MJ.kg-1“1” ve                    -
-                                                PCS  2,0 MJ.kg-1“2” ve
-                                                PCS  1,4 MJ.m-2“2” ve
-                                                PCS  2,0 MJ.kg-1“4”
+               TS 1913 EN ISO 1716              PCS ≤ 2,0 MJ.kg-1“1” ve                    -
+                                                PCS ≤ 2,0 MJ.kg-1“2” ve
+                                                PCS ≤ 1,4 MJ.m-2“2” ve
+                                                PCS ≤ 2,0 MJ.kg-1“4”
       A2FL     TS EN ISO 1182   “1”
-                                                T  50oC ve                               -
-               ya da                            m  %50 ve
-                                                tf  20s
-               TS 1913 EN ISO 1716              PCS  3,0 MJ.kg-1“1” ve                    -
-               ve                               PCS  4,0 MJ.m-2“2” ve
-                                                PCS  4,0 MJ.m-2“3” ve
-                                                PCS  3,0 MJ.kg-1“4”
+                                                T ≤ 50oC ve                               -
+               ya da                            m ≤ %50 ve
+                                                tf ≤ 20s
+               TS 1913 EN ISO 1716              PCS ≤ 3,0 MJ.kg-1“1” ve                    -
+               ve                               PCS ≤ 4,0 MJ.m-2“2” ve
+                                                PCS ≤ 4,0 MJ.m-2“3” ve
+                                                PCS ≤ 3,0 MJ.kg-1“4”
                TS EN ISO 9239-1   “5”
-                                                Kritik akı“6”  8,0 kW.m-2  Duman oluşumu “7”
-      BFL      TS EN ISO 9239-1“5”              Kritik akı“6”  8,0 kW.m-2  Duman oluşumu “7”
+                                                Kritik akı“6” ≥ 8,0 kW.m-2  Duman oluşumu “7”
+      BFL      TS EN ISO 9239-1“5”              Kritik akı“6” ≥ 8,0 kW.m-2  Duman oluşumu “7”
                ve
-               TS EN ISO 11925-2“8”             20s içerisinde Fs  150mm
+               TS EN ISO 11925-2“8”             20s içerisinde Fs ≤ 150mm
                Maruz kalma süresi = 15s
-      CFL      TS EN ISO 9239-1“5”              Kritik akı“6”  4,5 kW.m-2  Duman oluşumu “7”
+      CFL      TS EN ISO 9239-1“5”              Kritik akı“6” ≥ 4,5 kW.m-2  Duman oluşumu “7”
                ve
 
-               TS EN ISO 11925-2“8”                        20s içerisinde Fs  150mm
+               TS EN ISO 11925-2“8”                        20s içerisinde Fs ≤ 150mm
                Maruz kalma süresi= 15s
-      DFL      TS EN ISO 9239-1“5”                         Kritik akı “6”  3,0 kW.m-2               Duman oluşumu “7”
+      DFL      TS EN ISO 9239-1“5”                         Kritik akı “6” ≥ 3,0 kW.m-2               Duman oluşumu “7”
                ve
-               TS EN ISO 11925-2“8”                        20s içerisinde Fs  150mm
+               TS EN ISO 11925-2“8”                        20s içerisinde Fs ≤ 150mm
                Maruz kalma süresi = 15s
-      EFL      TS EN ISO 11925-2“8”                        20s içerisinde Fs  150mm
+      EFL      TS EN ISO 11925-2“8”                        20s içerisinde Fs ≤ 150mm
                Maruz kalma süresi= 15s
       FFL      TS EN ISO 11925-2“8”                        20s içerisinde Fs > 150 mm
                Maruz kalma süresi= 15s
@@ -184,7 +184,7 @@ karşılık gelir.
     Kritik akı; alevin söndüğü andaki veya 30 dakikalık bir deney süresinden sonraki ısı akısı (hangisi daha düşük ise) (başka bir deyişle,
 alevin 30 dakika içerisinde yayıldığı en uzak mesafeyi karşılayan akı)
 "7"
-    s1 = Duman  %750 x dak; s2 = s1 olmayan
+    s1 = Duman ≤ %750 x dak; s2 = s1 olmayan
 “8”
     Yüzeyden aleve maruz bırakma ve mamulün son kullanım uygulaması için uygunsa, kenardan da aleve maruz bırakma şartları altında.
 
@@ -631,7 +631,7 @@ P                          15               30       60        90      120
 Notlar                 -
 
 Uygulama alanları      Küçük çaplı güç veya sinyal kabloları ya da sistemleri (< 20 mm çap ve iletken kesit
-                       alanı  2,5 mm² olanlar)
+                       alanı ≤ 2,5 mm² olanlar)
 Standart(lar)          TS EN 13501-3; TS EN 50200
 Sınıflandırma:
 PH                         15               30                 60       90      120
@@ -1488,7 +1488,7 @@ fazla 3 mm kalınlığında dış tabaka uygulanabilir,
                             parçası
                                                                             Arkasında
                         Profilli yüzey
-                                                                9/6        20mm açık
+                                                                9/6        ≤20mm açık
                           olsun veya
                                                                          hava boşluğu ile
                         olmaksızın ve

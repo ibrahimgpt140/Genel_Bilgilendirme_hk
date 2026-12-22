@@ -128,7 +128,7 @@ Lambanın bozulmadan önceki açma ve kapatma sayısını test etmek amacıyla, 
 | 6000 saatteki lamba çalışmaya devam etme faktörü | ≥ 0,50 | ≥ 0,70 |
 | Lümen sürekliliği | 2000 saatte: ≥ %85 (ikinci lamba zarfına sahip lambalar için ≥ %80) | 2000 saatte: ≥ %88 (ikinci lamba zarfına sahip lambalar için ≥ %83)  6000 saatte: ≥ %70 |
 | Bozulmadan önceki anahtarlama çevrim sayısı | ≥ saat cinsinden lamba ömrünün yarısı  Lamba başlama süresi > 0,3 saniye ise; ≥ 10000 | ≥ saat cinsinden lamba ömrü  Lamba başlama süresi > 0,3 saniye ise; ≥ 30000 |
-| Başlama süresi |  2,0 saniye | P < 10 W ise; < 1,5 saniye  P ≥ 10 W ise; < 1,0 saniye |
+| Başlama süresi | < 2,0 saniye | P < 10 W ise; < 1,5 saniye  P ≥ 10 W ise; < 1,0 saniye |
 | Lambanın Φ değerinin %60’ına  kadar ısınma süresi | < 60 saniye veya amalgam  halde cıva içeren lambalar için < 120 saniye | < 40 saniye veya amalgam  halde cıva içeren lambalar için < 100 saniye |
 | Erken arıza oranı | 200 saatte ≤ %2,0 | 400 saatte ≤ %2,0 |
 | UVA + UVB ışıması | ≤ 2,0 mW/klm | ≤ 2,0 mW/klm |

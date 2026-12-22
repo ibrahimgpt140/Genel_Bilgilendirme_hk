@@ -276,8 +276,8 @@ Açıklamalar:
  (   )       Surber                                                                Göl alan büyüklüğü (ha.):
  (   )       Silindir Örnekleyici
  (   )       Kolonizasyon Örnekleyici                                              (   )        1 nokta < 50 ha.
- (   )       Hava Kaldırmalı Örnekleyici                                           (   )        2 nokta  50 - 500 ha.
-                                                                                   (   )        3 nokta  500 ha.
+ (   )       Hava Kaldırmalı Örnekleyici                                           (   )        2 nokta ≤ 50 - 500 ha.
+                                                                                   (   )        3 nokta ≥ 500 ha.
                                                                                    (   )        Kıyı bölgesi örneklemesi**
 
 

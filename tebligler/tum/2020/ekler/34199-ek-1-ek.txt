@@ -7753,13 +7753,13 @@ Tablo-1: TS EN 1886 Standardına Göre Isıl Geçirgenlik Sınıfları
                   Sınıfı
                                                               [W/(m2xK)]
 
-                    T1                                          U  0,5
+                    T1                                          U ≤ 0,5
 
-                    T2                                        0,5 U 1,0
+                    T2                                        0,5 U ≤1,0
 
-                    T3                                        1,0 U 1,4
+                    T3                                        1,0 U ≤1,4
 
-                    T4                                       1,4 U 2,0
+                    T4                                       1,4 U ≤ 2,0
 
                     T5                                      Gereksinim Yok
 
@@ -7773,13 +7773,13 @@ Tablo-2: TS EN 1886 Standardına Göre Isıl Köprüleme Sınıfları
 
                Sınıfı                           Isı Köprüleme Faktörü
 
-                TB1                                  0,75  Kb  1
+                TB1                                  0,75  Kb < 1
 
-                TB2                                 0,6  Kb  0,75
+                TB2                                 0,6  Kb < 0,75
 
-                TB3                                 0,45  Kb  0,60
+                TB3                                 0,45  Kb < 0,60
 
-                TB4                                 0,30  Kb  0,45
+                TB4                                 0,30  Kb < 0,45
 
                 TB5                                   Özellik Yok
 

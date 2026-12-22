@@ -480,8 +480,8 @@ Her çalışma koşulunda, bu ekteki madde 5.2.1’de istenen bilgilere dayanara
 hesaplanan ortalama yük, o çalışma koşulundaki ortalama ölçülen yükten aşağıda belirtilen
 değerlerden fazla ayrılmamalıdır.
 
-a) Motor gücü Ek XIV’e göre tespit edildiğinde 907'den fazla.
-b) Ek Ie göre Dünya Uyumlaştırılmış Sabit Durum Çevrimi (WHSC) sırasında 2010'dan fazla.
+a) Motor gücü Ek XIV’e göre tespit edildiğinde %7'den fazla.
+b) Ek Ie göre Dünya Uyumlaştırılmış Sabit Durum Çevrimi (WHSC) sırasında %10'dan fazla.
 
 BM/AEK 85 Regülasyonu, imalat sürecindeki değişkenliği dikkate alarak, motorun fiili azami
 yükünün referans azami yükten %5 farklı olmasına müsaade etmektedir. Bu tolerans yukarıdaki
@@ -1389,7 +1389,7 @@ ve/veya çizimi
 
 3.293.
 
-Motor anma devrinde ve 96100 yükte
+Motor anma devrinde ve %100 yükte
 müsaade edilen azami egzoz karşı
 basıncı (sadece sıkıştırma ateşlemeli
 motorlarda): ........................ kPa ©
@@ -3241,7 +3241,7 @@ Kullanım sırasındaki uygunluk deneyinde taşıma kapasitesi için tekrarlanab
 faydalanılabilir.
 
 Araç açısından temsili taşıma kapasitesini gösterecek istatistik bulunmaması halinde aracın taşıma
-kapasitesi, azami araç taşıma kapasitesinin %50’si ila 9060”1 arasında olmalıdır.
+kapasitesi, azami araç taşıma kapasitesinin %50’si ila %60”1 arasında olmalıdır.
 
 Azami taşıma kapasitesi, 2007/46/AT Yönetmeliğinin Ek Dinde belirtilen şekilde aracın teknik
 açıdan müsaade edilen azami yüklü kütlesi ile, aracın yürür vaziyetteki kütlesi arasındaki farktır.
@@ -3323,18 +3323,18 @@ Kırsal alandaki araç hızı ise saatte 50 km/saat ila 75 km/saat arasında olm
 
 Otoyoldaki araç hızı ise saatte 75 km/saat’nin üzerinde olmalıdır.
 
-Mı ve N; kategorisindeki araçlar için seyahat oranları şu şekildedir: yaklaşık 9645 kent içi, %25
-kırsal alan ve arkasından 9630 otoyol.
+Mı ve N; kategorisindeki araçlar için seyahat oranları şu şekildedir: yaklaşık %45 kent içi, %25
+kırsal alan ve arkasından %30 otoyol.
 
-Mp ve Ms kategorisindeki araçlar için seyahat oranları şu şekildedir: yaklaşık 9045 kent içi, 9025
+Mp ve Ms kategorisindeki araçlar için seyahat oranları şu şekildedir: yaklaşık %45 kent içi, %25
 kırsal alan ve arkasından %30 otoyol. 2001/85/AT Yönetmeliğinin Ek Dinde tanımlanan Sınıf, If
-veya Sınıf A kapsamındaki Mz ve Mg araçları ise 9670 kent içinde 9030'da kırsal alanda
+veya Sınıf A kapsamındaki Mz ve Mg araçları ise %70 kent içinde %30'da kırsal alanda
 çalıştırılarak kontrol edilmelidir.
 
-N; kategorisindeki araçlar için seyahat oranları şu şekildedir: yaklaşık 9045 kent içi, 9025 kırsal ve
+N; kategorisindeki araçlar için seyahat oranları şu şekildedir: yaklaşık %45 kent içi, %25 kırsal ve
 arkasından %30 otoyol.
 
-N3 kategorisindeki araçlar için seyahat oranları şu şekildedir: yaklaşık %20 kent içi, 9025 kırsal ve
+N3 kategorisindeki araçlar için seyahat oranları şu şekildedir: yaklaşık %20 kent içi, %25 kırsal ve
 arkasından %55 otoyol.
 
 WHDC veritabanından alınmış ve aşağıda gösterilen karakteristik seyahat değerleri dağılımı,
@@ -3342,9 +3342,9 @@ seyahatin değerlendirilmesi açısından yol gösterebilir.
 
 a) Hızlanma: Zamanın %26.9’u,
 
-b) Yavaşlama: Zamanın “422.6'sı;
+b) Yavaşlama: Zamanın %22.6'sı;
 
-©) Seyir: Zamanın 9038. Vi;
+©) Seyir: Zamanın %38. Vi;
 
 d) Durma (araç hızı 0): Zamanın 412.41.
 Çalışma şartları
@@ -4262,13 +4262,13 @@ Sıfır kayması
 
 Sıfir yanıtı, en azından 30 saniye boyunca, bir sıfır gazına, gürültü dahil olmak üzere verilen
 ortalama yanıt olarak tanımlanır, Sıfır yanıtının kayması, kullanılan en düşük aralık üzerinden,
-ölçeğin tamamından 942'den az olmalıdır.
+ölçeğin tamamından %2'den az olmalıdır.
 
 Hassasiyet kayması
 
 Hassasiyet yanıtı en azından 30 saniye boyunca bir minimum/maksimum değer ayarında
 kullanılan gaza, gürültü dahil olmak üzere verilen ortalama yanıt olarak tanımlanır. Hassasiyet
-yanıtının kayması, kullanılan en düşük aralık üzerinden, ölçeğin tamamından 962'den az olmalıdır.
+yanıtının kayması, kullanılan en düşük aralık üzerinden, ölçeğin tamamından %2'den az olmalıdır.
 
 Kaymanın doğrulanması
 
@@ -4281,11 +4281,11 @@ aralıkları sıfırlanır ve minimum/maksimum değer ayarı yapılır.
 Analiz cihazındaki kayma ile ilgili olarak aşağıdaki hükümler geçerlidir.
 
 a) Deney öncesi ve deney sonrası sonuçlar arasındaki fark, bu İlavedeki madde 2.7.2 ve madde
-2.7.)'te belirtildiği gibi 962'den az ise, ölçülen konsantrasyonlar düzeltilmeden kullanılabilir veya
+2.7.)'te belirtildiği gibi %2'den az ise, ölçülen konsantrasyonlar düzeltilmeden kullanılabilir veya
 bu İlavedeki madde 2.7.5’e göre kayma düzeltilebilir.
 
 b) Deney öncesi ve deney sonrası sonuçlar, bu İlavedeki madde 2.7.2 ve madde 2.7.3'te
-belirtildiği gibi 9462'ye eşit veya “42'den fazla ise deney geçersiz kabul edilir veya ölçülen
+belirtildiği gibi %2'ye eşit veya %2'den fazla ise deney geçersiz kabul edilir veya ölçülen
 konsantrasyonlar bu İlavedeki madde 2.7.5’e göre kayma düzeltilebilir.
 
 Kaymanın düzeltilmesi
@@ -4294,7 +4294,7 @@ Bu İlavedeki madde 2.7.4’e göre kayma düzeltilecekse, düzeltilen konsantra
 49 Regülasyonunun Ek 4B'sinin madde 8.6.1’ine göre hesaplanır.
 
 Düzeltilmemiş ve düzeltilmiş fren özgül emisyon değerleri arasındaki fark düzeltilmemiş fren
-özgül emisyon değerlerinden + %6 farklı olabilir. Kaymanın 9466'dan fazla olması halinde deney
+özgül emisyon değerlerinden + %6 farklı olabilir. Kaymanın %6'dan fazla olması halinde deney
 geçersiz kabul edilir. Kayma düzeltilecekse, emisyonların raporlanması sırasında sadece kayma
 düzeltmesi yapılmış emisyon sonuçları kullanılmalıdır.
 
@@ -4542,16 +4542,16 @@ Geçerli pencerelerin seçilmesi
 4.3.
 
 Geçerli pencereler, ortalama gücü, azami motor gücünün %20’si olan güç eşik değerini aşan
-pencerelerdir. Geçerli pencerelerin yüzdesi, 9650'ye eşit olmalı veya bu değerden yüksek
+pencerelerdir. Geçerli pencerelerin yüzdesi, %50'ye eşit olmalı veya bu değerden yüksek
 olmalıdır,
 
-Geçerli pencerelerin yüzdesi, 9650'den az ise, daha düşük güç eşik değerleri kullanarak veriler
-tekrar değerlendirilmelidir. Geçerli pencerelerin yüzdesi, 9650'ye eşit veya 9650'den fazla olana
-kadar güç eşik değerleri 941 'lik adımlar halinde azaltılmalıdır.
+Geçerli pencerelerin yüzdesi, %50'den az ise, daha düşük güç eşik değerleri kullanarak veriler
+tekrar değerlendirilmelidir. Geçerli pencerelerin yüzdesi, %50'ye eşit veya %50'den fazla olana
+kadar güç eşik değerleri %1 'lik adımlar halinde azaltılmalıdır.
 
-Her halükarda, en düşük eşik değer 9015'ten az olmamalıdır.
+Her halükarda, en düşük eşik değer %15'ten az olmamalıdır.
 
-Geçerli pencerelerin yüzdesi, 9015'lik güç eşik değeri üzerinden 9050'den az ise deney geçersiz
+Geçerli pencerelerin yüzdesi, %15'lik güç eşik değeri üzerinden %50'den az ise deney geçersiz
 kabul edilmelidir.
 
 Uygunluk faktörlerinin hesaplanması
@@ -4617,20 +4617,20 @@ Buna göre;
 
 - Pinax azami motor gücüdür(k W).
 
-4.3.1.1. Geçerli pencerelerin yüzdesi 9450'den az ise daha uzun süreli pencere kullanılarak veriler yeniden
+4.3.1.1. Geçerli pencerelerin yüzdesi %50'den az ise daha uzun süreli pencere kullanılarak veriler yeniden
 
 4312.
 43.13.
 
 432.
 
-değerlendirilmelidir. Bu amaçla, geçerli pencerelerin yüzdesi 9050 veya daha fazla olana kadar, bu
+değerlendirilmelidir. Bu amaçla, geçerli pencerelerin yüzdesi %50 veya daha fazla olana kadar, bu
 İlavedeki madde 4.3.1'de verilen formülün 0,2 değeri, 0,01 değerindeki adımlarla azaltılır.
 
 Her halükarda, yukarıdaki formülde azaltılan değer 0,15'ten az olmamalıdır.
 
 Geçerli pencerelerin yüzdesi, bu İlavedeki madde 4.3.1, madde 4.3.1.1 ve madde 4.3.1.2’ye göre
-hesaplanan azami pencere süresinin 9050 sinden az ise deney geçersizdir.
+hesaplanan azami pencere süresinin %50 sinden az ise deney geçersizdir.
 
 Uygunluk faktörlerinin hesaplanması
 Uygunluk faktörleri her bir pencere ve her bir kirletici için aşağıdaki şekilde hesaplanmalıdır:
@@ -4799,11 +4799,11 @@ LPG “© | 1,2811 | 0,001602 | 0,000976 | 0,000510 | 0001533 | 0,001115 | 0,000
 
 © yakıta bağlıdır.
 ® 1 = 2 ise, kuru hava, 273 K, 101,3 kPa.
-© y değeri kütle dağılımı: C 9466 - 9676; H = %22 - %25; N=% 0 - %12 için % 0,2 hassasiyetindedir.
+© y değeri kütle dağılımı: C %66 - %76; H = %22 - %25; N=% 0 - %12 için % 0,2 hassasiyetindedir.
 
 [Sayfa 77]
 @ CHy93’ye göre NMHC (toplam HC için CHy’tin gas katsayısı kullanılmalıdır).
-© y değeri kütle dağılımı: C; 9570 - %90; Cy = 9010 - 9430 için 940,2 hassasiyetindedir.
+© y değeri kütle dağılımı: C; %70 - %90; Cy = %10 - %30 için %0,2 hassasiyetindedir.
 
 24. o Emisyonların seyreltilmiş gaz ile ölçülmesi halinde, BM/AEK 49 Regülasyonunun Ek 4B’sinin
 madde 8.5.2.3.1’indeki Tablo 6 yerine aşağıdaki tablo kullanılmalıdır.
@@ -4831,10 +4831,10 @@ LPG“ | 1293 | 0001588 | 0,000967 | 0,000505 | 0,001519 | 0,001104 | 0,000553
 
 © 4 =2 ise, kuru hava, 273 K, 101,3 kPa.
 
-© y değeri kütle dağılımı: C= 9466 - 9476; H=%22 - 425; N= 94 0 - %12 için % 0,2 hassasiyetindedir.
+© y değeri kütle dağılımı: C= %66 - %76; H=%22 - 425; N= 94 0 - %12 için % 0,2 hassasiyetindedir.
 © CHp.s’ye göre NMHC (toplam HC için CHş'ün Hogs katsayısı kullanılmalıdır).
 
-© y degeri kütle dağılımı: Cs =% 70 - 9690; Oy - 94 10 - 9430 için % 0,2 hassasiyetindedir.
+© y degeri kütle dağılımı: Cs =% 70 - %90; Oy - 94 10 - %30 için % 0,2 hassasiyetindedir.
 
 2.5. Amonyak (NE), bu ekteki İlave 1’e göre tespit edilmelidir.
 
@@ -4937,7 +4937,7 @@ Analiz cihazındaki kayma
 . Mümkün olan en kısa sürede ancak her halükarda deney çevriminin başlamasından sonra en fazla
 
 30 dakika sonra veya daldırma dönemi içinde analiz cihazının sıfır ve hassasiyet yanıtları tespit
-edilmelidir. Deney öncesi ve deney sonrası sonuçlar arasındaki fark, tam ölçekte 902'den az
+edilmelidir. Deney öncesi ve deney sonrası sonuçlar arasındaki fark, tam ölçekte %2'den az
 olmalıdır.
 
 Aşağıdaki durumlarda analiz cihazının kaymasına gerek yoktur.
@@ -5011,7 +5011,7 @@ Analiz cihazının asgari tespit sınırı, tüm deney koşulları altında <2 p
 Hassasiyet
 
 Analiz cihazının okuduğu değerin, referans değerden sapması olarak tanımlanan hassasiyet,
-okunan değeri + 903'ten fazla aşmamalı veya + 2 ppm'den fazla olmamalıdır (hangisi daha
+okunan değeri + %3'ten fazla aşmamalı veya + 2 ppm'den fazla olmamalıdır (hangisi daha
 
 büyükse).
 
@@ -5604,7 +5604,7 @@ sınıfı ve IIT sınıfı Mz kategorisindeki araçlar
 Hizmet birikim programının, yakıt tüketim bazında belirlenmesi ile hızlandırılmış yaşlanma
 yapılmasına müsaade edilir. Bu belirlenme tipik yakıt tüketimi ile yaşlanma çevrimindeki yakıt
 tüketimi arasındaki orana dayanmalıdır, ancak yaşlanma çevrimindeki yakıt tüketimi, kullanım
-sırasındaki tipik yakıt tüketimini 9630'dan fazla aşmamalıdır.
+sırasındaki tipik yakıt tüketimini %30'dan fazla aşmamalıdır.
 
 Hizmet birikim programı, tip onayı başvurusu sırasında eksiksiz bir şekilde tarif edilmeli ve
 herhangi bir deneye başlamadan önce tip onay kuruluşuna rapor edilmelidir.
@@ -6108,7 +6108,7 @@ b) Yakıt tartısı,
 
 Yakıt akış ölçüm sistemi aşağıdaki özelliklere sahip olmalıdır.
 
-a) Sonucun + %2’si veya tam ölçeğin + 940,3” seviyesinde bir doğruluk (hangisi daha iyiyse).
+a) Sonucun + %2’si veya tam ölçeğin + %0,3” seviyesinde bir doğruluk (hangisi daha iyiyse).
 b) Tam ölçeğin + % | seviyesinde veya daha iyi bir hassasiyet.
 
 ©) 5 saniyeyi geçmeyen bir yükselme süresi.
@@ -6317,8 +6317,8 @@ ops N 3 EN-ISO 3675
 
 15 °C’de yoğunluk kg/m §33 837 EN ISO 12185
 Damıtma:
-— “50 noktası °C 245 — EN-ISO 3405
-— “095 noktası °C 345 350 | EN-ISO 3405
+— %50 noktası °C 245 — EN-ISO 3405
+— %95 noktası °C 345 350 | EN-ISO 3405
 — nihai kaynama noktası °C — 360 | EN-ISO 3405
 Parlama Noktası °C 55 —  |EN22719
 CFPP °C — -5 | EN116
@@ -6331,7 +6331,7 @@ Kükürt muhtevası mg/kg — 10 | EN-Is0 20884
 sat) şerit korozyomu(50°C'de 3 | ganda | — | Smif1 | EN-ISO 2160
 
 e,
-Dy karbon kalıntısı (9610 % mim Ni 0,2 | EN-ISO 10370
+Dy karbon kalıntısı (%10 % mim Ni 0,2 | EN-ISO 10370
 Kül muhtevası Ya mim — 0,01 | EN-ISO 6245
 Toplam kirlilik mg/kg — 24 EN 12662
 Su muhtevası % m/m — 0,02 | EN-ISO 12937
@@ -6895,7 +6895,7 @@ Tüm izleme işlemi grupları (g) için aşağıdaki koşulların karşılanmas�
 Değerlendirme kapsamındaki OBD motor ailesine ait motorlar ile donatılmış tüm araçların TUPR,
 değerlerinin ortalaması olan TUPRg, TUPR(min)'e eşittir veya bu değerden yüksektir.
 
-Bu ekteki madde 6.2.3.1 kapsamında değerlendirilen tüm motorların 9450'den fazlası TUPR,
+Bu ekteki madde 6.2.3.1 kapsamında değerlendirilen tüm motorların %50'den fazlası TUPR,
 değerine eşit veya IUPR(min) değerinden yüksek bir değere sahiptir,
 
 Belgelendirme şartları
@@ -6964,7 +6964,7 @@ başka deneyler isteyebilir.
 
 Onay kuruluşu tarafından yetkilendirilmiş kuruluşlar, bu ekteki madde 6.5.2'ye uygun olarak, bu
 ekteki madde 6.23'ün şartlarına uyulmadığını ispatlamak için, en azından 30 araçlık bir
-örneklemeye dayanarak, 9695 istatistiksel güvenilirlik seviyesi ile bu ekteki madde 6.2.3'ün
+örneklemeye dayanarak, %95 istatistiksel güvenilirlik seviyesi ile bu ekteki madde 6.2.3'ün
 şartlarından en azından birinin karşılanmadığını ispatlamalıdır.
 
 Bu ekteki 6.5.2.1 maddesine göre imalatçının yine bu ekteki 6.23 maddesinin şartlarına
@@ -7186,13 +7186,13 @@ Prensip
 
 Motorun ilgili deney için belirlenmiş çalışma koşulları altında, wall-flow tipi, bozulmuş bir dizel
 parçacık filtresinde ölçülen basınç düşüşü (delta basıncı) aynı türden temiz ve bozulmamış wall-
-How tipi bir dizel parçacık filtresinde ölçülen basınç düşüşünün 9060'ını aşarsa veya 9460'nın
+How tipi bir dizel parçacık filtresinde ölçülen basınç düşüşünün %60'ını aşarsa veya %60'nın
 altında kalmazsa, söz konusu dizel parçacık filtresi, Yeterli Bozulmuş Aksam olarak kabul edilir.
 
 İmalatçı, söz konusu temiz ve bozulmamış, wall-flow tipi dizel parçacık filtresinin, bozulmamış
 filtrenin bozulmadan önce verdiği karşı basınca eşit bir karşı basınç verdiğini ispatlamalıdır.
 
-İmalatçının talebi üzerine, onay kuruluşu istisna olarak, %60 yerine 9650'lik bir basınç düşme
+İmalatçının talebi üzerine, onay kuruluşu istisna olarak, %60 yerine %50'lik bir basınç düşme
 eşiğini kabul edebilir, İmalatçının böyle bir sapmaya ilişkin bir başvuruda bulunabilmesi için,
 talebinin sağlam teknik gerekçelerle (örneğin; filtrelerin kalitesinin yükselmesi ve benzeri)
 desteklenmesi gerekir.
@@ -7204,8 +7204,8 @@ Yeterlilik süreci
 
 Wall-flow tipi bozulmuş bir dizel parçacık filtresinin yeterli kabul edilebilmesi için, söz konusu
 wall-flow tipi dizel parçacık filtresi ile donatılmış motor, BM/AEK 49 Regülasyonu Ek 4B'de yer
-verilen WHSC deney çevrimindeki mod 9 için verilen hıza ve yük değerlerine (455
-normalleştirilmiş hız ve 9450 normalleştirilmiş tork) göre stabilize edilmiş sabit durum koşulları
+verilen WHSC deney çevrimindeki mod 9 için verilen hıza ve yük değerlerine (%55
+normalleştirilmiş hız ve %50 normalleştirilmiş tork) göre stabilize edilmiş sabit durum koşulları
 altında çalıştırılmalıdır.
 
 Wall-flow tipi bozulmuş bir dizel parçacık filtresinin “Yeterli Bozulmuş Aksam” olarak kabul
@@ -7467,7 +7467,7 @@ sırasındaki performansının bu ekteki madde 6.5.1'e göre ispatlanmış kabul
 herhangi bir izleme grubu (g) için aşağıdaki koşulların karşılanması ile mümkündür.
 
 a) Değerlendirilen örneklemdeki IUPR, değerlerinin ortalama değeri IUPR(min) değerinin
-9088'inden büyüktür, ve
+%88'inden büyüktür, ve
 
 b) Değerlendirilen örneklemdeki tüm motorların % 34’tinden fazlasının TUPR, değeri TUPR(min)
 değerine eşittir veya bu değerden yüksektir.
@@ -8475,7 +8475,7 @@ edebilir.
 a) Bu ekteki madde 2.3.7'ye göre örneklenen araçlar için kaldı kararı verilmiştir.
 
 b) Deneye tabi tutulan motor sisteminin, Ek II İlave 1'de tanımlanan ölçme ve hesaplama
-prosedürlerine göre tespit edilen egzoz emisyonu uygunluk faktörünün 9690 kümülatif yüzdeliği,
+prosedürlerine göre tespit edilen egzoz emisyonu uygunluk faktörünün %90 kümülatif yüzdeliği,
 2.0 değerini aşmamaktadır.
 
 [Sayfa 134]
@@ -8612,7 +8612,7 @@ Ayıraç sistemi ve dozaj sistemi 72 saat süreyle veya ayıracın büyük kısm
 
 Bu ekteki madde 2.4.2.2.1'de belirtilen soğukta tutma döneminin sonunda motor aşağıdaki gibi
 266 K (-7°C) ortam sıcaklığında çalıştırılmalı ve kullanılmalıdır. 10 ila 20 dakika rölantide,
-arkasından 50 dakikaya kadar en fazla 9040 yük ile.
+arkasından 50 dakikaya kadar en fazla %40 yük ile.
 
 Ayıraç dozaj sistemi, bu ekteki madde 24221 ve madde 2.4.2.2.2’de tanımlanan deney
 
@@ -9049,7 +9049,7 @@ Sürücü uyarı sisteminin devreye girmesi
 
 İmalatçı tarafından tanımlanacak bir süre içinde (bu süre, bu ekteki madde 8.3.1'de tanımlanan
 azami süreden uzun olmamalıdır). ortalama ayıraç tüketimi ile motor sisteminin ortalama talep
-edilen ayıraç tüketimi arasında 9620'den fazla bir sapma varsa, bu ekteki madde 4'te tanımlanan
+edilen ayıraç tüketimi arasında %20'den fazla bir sapma varsa, bu ekteki madde 4'te tanımlanan
 sürücü uyarı sistemi devreye girmelidir. Uyarı sisteminde bir mesaj gösterge sistemi varsa, uyarı
 nedenini gösteren bir mesaj göstermelidir (Örnek; “üre dozlaması hatalı”, “AdBlue dozlaması
 hatalı? veya “ayıraç dozlaması hatalı”).
@@ -9057,7 +9057,7 @@ hatalı? veya “ayıraç dozlaması hatalı”).
 Bu Tebliğin 13 üncü maddesinin yedinci fıkrasında belirtilen geçiş döneminin sonuna kadar,
 imalatçı tarafından tanımlanacak bir süre içinde (bu süre, bu ekteki madde 8.3.1'de tanımlanan
 azami süreden uzun olmamalıdır), ortalama ayıraç tüketimi ile motor sisteminin ortalama talep
-edilen ayıraç tüketimi arasında 9650'den fazla bir sapma varsa, bu ekteki madde 4'te tanımlanan
+edilen ayıraç tüketimi arasında %50'den fazla bir sapma varsa, bu ekteki madde 4'te tanımlanan
 sürücü uyarı sistemi devreye girmelidir.
 
 Ayıraç dozlamasında bit kesinti olması halinde bu ekteki madde 4'te tanımlanan sürücü uyarı
@@ -9356,7 +9356,7 @@ Ayıracın bulunmaması durumunda uyarı sisteminin devreye girdiğini ispatlama
 sistemi, imalatçının takdirine göre bir veya daha fazla çalışma dizisinde çalıştırılmalıdır.
 
 İspat çalışması, depo içinde imalatçı ve kuruluşunun üzerinde mutabık kaldığı ayıraç seviyesi ile
-başlamalıdır (ancak bu seviye, deponun nominal kapasitesinin 9010'undan az olmamalıdır).
+başlamalıdır (ancak bu seviye, deponun nominal kapasitesinin %10'undan az olmamalıdır).
 
 Aşağıdaki koşulların aynı anda karşılanması halinde uyarı sisteminin doğru şekilde performans
 gösterdiği kabul edilmelidir.
@@ -9552,7 +9552,7 @@ sisteminin henüz devreye girmediği bir duruma getirmelidir.
 
 Araç, seçilen hata ile ilişkili sayaç bu ekteki İlave 2 Tablo 2'de gösterilen sayıdaki çalışma saatine
 ulaşana veya ayıraç deposu boşalana veya depodaki ayıraç seviyesi imalatçının ağır seviye ikna
-sistemini devreye sokmak için seçtiği gibi deponun nominal dolu kapasitesinin 942.5'inin altına
+sistemini devreye sokmak için seçtiği gibi deponun nominal dolu kapasitesinin %2.5'inin altına
 inene kadar çalışmalıdır.
 
 İmalatçı, bu İlavedeki madde 5.4.1'de bahsedilen “yeniden çalıştırdıktan sonra çalışmayı engelle”

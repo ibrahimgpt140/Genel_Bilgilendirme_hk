@@ -404,11 +404,20 @@ def ocr_pdf(veri):
     return "\n\n".join(parca), len(parca)
 
 
+def simge_duzelt(t):
+    """Symbol yazı tipindeki karşılaştırma işaretleri özel kullanım alanı koduyla gelir (U+F0B3 = ≥); rakamdan önce gelenler
+    gerçek karşılığına çevrilir. U+F0A3 Wingdings'te onay kutusudur; ancak metinde başka Symbol işareti de varsa ≤ sayılır."""
+    esle = {"\uf0b3": "≥", "\uf03c": "<", "\uf03e": ">"}
+    if re.search("[\uf0b3\uf03c\uf03e\uf03d\uf044\uf02b]", t):
+        esle["\uf0a3"] = "≤"
+    return re.sub("([" + "".join(esle) + r"])([ \uf020]?)(?=%?[ \uf020]?\d)", lambda m: esle[m[1]] + (" " if m[2] else ""), t)
+
+
 def cevir_guvenli(yol, url):
     """Süreç havuzunda çalışır: ('ok', metin, yöntem) / ('ocr', '', '') / ('hata', açıklama, '')"""
     try:
         t, y = cevir(pathlib.Path(yol).read_bytes(), url)
-        t = t.replace("\0", "").strip()
+        t = simge_duzelt(t.replace("\0", "")).strip()
         if len(norm(t)) < 20:
             return "hata", "metin çıkmadı", ""
         return "ok", t, y

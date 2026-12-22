@@ -724,7 +724,7 @@ Tablo 6 - Hızlı karıştırma odalarıyla ilgili tasarım ölçütleri
  Temas süresi (t), s                         30-300                            60
  Reynolds sayısı (NRe)
          Türbülanslı akım                    >10000                            >10000
-         Laminer akım                        20                               20
+         Laminer akım                        ≤20                               ≤20
  Şaşırtma perdesi kalınlığı (m)              Tank genişliğinin % 10’u          Her kısımda 0,095
                                                                                (veya 0,10)
 
@@ -871,13 +871,13 @@ Tablo 11 - Yavaş karıştırma ünitesi boyutlandırma kriterleri
  Temas süresi                                     15 – 45 dakika               30 dakika
                                                   (sertlik giderimi için 45-
                                                   60 dakika)
- Bölme sayısı                                      2 adet                3 adet
+ Bölme sayısı                                     ≥ 2 adet                3 adet
  Hız gradyanı                                     100-10 s-1              74-20 s-1 (2 bölme için)
                                                                           90-50-20 s-1 (3 bölme için)
- Yatay su hızı                                    0,15 m/s  v  0,45 m/s 0, 30 m/s
+ Yatay su hızı                                    0,15 m/s  v ≤ 0,45 m/s 0, 30 m/s
  Pedal alanı                                      %10-%25                 %15
  (Yavaş karıştırıcının en kesit alanına oranı)
- Pedalların çevresel hızı                         0,1 m/s  v  0,75 m/s       0,3-0,5 m/s
+ Pedalların çevresel hızı                         0,1 m/s  v ≤ 0,75 m/s       0,3-0,5 m/s
  Havuz duvarları ve tabanı ile pedal ucu          15-50 cm                     50 cm
  arasındaki açıklık
  Yatay milli pedal                                4:1                          4:1
@@ -895,7 +895,7 @@ Tablo 11 - Yavaş karıştırma ünitesi boyutlandırma kriterleri
  Düşey milli pedal                                2/3                          2/3
  Pedal yüksekliği/Su derinliği oranı
  Hız gradyanı (G). Zaman (t)                      104-2.105                    104-2.105
- Yavaş karıştırma çıkışı durultucu veya            0,1 m/sn                    0,1 m/sn
+ Yavaş karıştırma çıkışı durultucu veya           ≤ 0,1 m/sn                   ≤ 0,1 m/sn
  çöktürme tankı giriş borusu su hızı
 
 
@@ -1026,15 +1026,15 @@ Tablo 14 - Dikdörtgen çöktürme tanklarının boyutlandırma kriterleri
                 Kenar su derinliği                3-5 m
                 Uzunluk                           30 m (Rüzgar sınırlaması)
                                                   60 m (Zincir ve paletli sınırlaması)
-                                                  80-90 m (Gezici köprülü)
+                                                  ≥80-90 m (Gezici köprülü)
                 Genişlik                          6 m-24 m (Zincirli ve paletli)
                                                   30 m (Gezici köprülü)
-                Uzunluk/Genişlik (L:W)            4:1-6:1 (6:1’de olabilir)
+                Uzunluk/Genişlik (L:W)            4:1-6:1 (≥6:1’de olabilir)
                 Uzunluk/Çöktürme bölgesi          15:1
                 derinliği (L:D)
                 Yatay su hızı                     0,005-0,018 m/sn
                 Temas süresi                      2-8 saat
-                Froude sayısı                     10-5
+                Froude sayısı                     ≥10-5
                 Reynolds sayısı                   <20000
                 Çıkış bölmesi
                 Savak uzunluğu                    Tank uzunluğunun 1/3-1/2’si
@@ -1093,7 +1093,7 @@ kullanılan formüller
      Kenar su derinliği üzerinde 0,6 m hava payı bırakınız.
      Belirlenen tank ebatları ile çöktürme tankı hacmini hesaplayınız. Çöktürme hacmini debiye bölerek
      temas süresini () hesaplayınız. Temas süresinin Tablo 14’de belirtilen aralıkta olduğunu kontrol
-     ediniz. Su sıcaklığının 10 oC olması durumunda temas süresinin 6-8 saat aralığında olması tavsiye
+     ediniz. Su sıcaklığının ≤10 oC olması durumunda temas süresinin 6-8 saat aralığında olması tavsiye
      edilmektedir.
      Tablo 15’deki yatay akış hızı (v) formülünü kullanarak yatay akış hızını hesaplayınız ve Tablo 14’de
      belirtilen aralıkta olduğunu kontrol ediniz.
@@ -1171,25 +1171,25 @@ Tablo 16 - Çamur yataklı durultucu tanklarının boyutlandırma kriterleri
 Tablo 17 - Lamelli durultucu tanklarının boyutlandırma kriterleri
        Parametre                          Değer
        Giriş Bölmesi
-       Düfüzör duvarına mesafe            2 m
+       Düfüzör duvarına mesafe            ≤2 m
        Difüzör delik çapı                 0,1-0,2 m
        Çökelme bölmesi
        Yüzey yükü                         60-180 m3/m2.gün
        Kenar su derinliği
-       Uzunluk                            60 m
+       Uzunluk                            ≤60 m
        Genişlik                           6-24 m
        Derinlik                           4,5-5,5 m
-       Temas süresi                       60 dakika
+       Temas süresi                       ≤60 dakika
        Lamel yüksekliği                   0,5-2 m
        Lamel hacmi/tank hacmi             <0,75
-       Levha açısı                        55o
-       Tüp açısı                          60°
+       Levha açısı                        ≥55o
+       Tüp açısı                          ≥60°
        Tüpün hidrolik çapı                0,05-0,08 m
        Tüpteki su hızı                    0,0025-0,0033 m/s
        Yaklaşım hızı                      0,010 m/s
        Tüplerin altındaki derinlik        2m
        Reynolds sayısı                    <50
-       Froude sayısı                      10-5
+       Froude sayısı                      ≥10-5
        Oluk uzunluğu                      Tank uzunluğuna eşit
        Olukların aralıkları               1,5 m
        Olukların konulduğu irtifa         Tüp veya levhaların 0,6-1 m yukarısında
@@ -1205,7 +1205,7 @@ Tablo 17 - Lamelli durultucu tanklarının boyutlandırma kriterleri
 25
 
      Su giriş yapısı ile çöktürme bölgesine suyu dağıtacak olan difüzör duvarı arasındaki mesafe Tablo
-     17’de belirtildiği üzere 2 m olarak seçilir.
+     17’de belirtildiği üzere ≤2 m olarak seçilir.
 
      Difüzör duvarı üzerindeki orifislerin çapları 0,1 m ile 0,2 m aralığında seçilir.
 
@@ -1236,7 +1236,7 @@ Tablo 17 - Lamelli durultucu tanklarının boyutlandırma kriterleri
 
      Tüplerin altındaki derinlik değerini, Tablo 17’de belirtilen 2 m değerinde seçiniz.
 
-     Su sıcaklığının 10 oC olması durumunda temas süresi 90-120 dakika aralığında seçilebilir ve düşük
+     Su sıcaklığının ≤10 oC olması durumunda temas süresi 90-120 dakika aralığında seçilebilir ve düşük
      bulanıklık değerlerinde çamur geri devri yapılabilir.
 
      Tablo 15’deki Froude sayısı (Fr) formülünü kullanarak Froude sayısını hesaplayınız ve Tablo 17’de
@@ -1584,8 +1584,8 @@ kullanılan formüller
 
 
      Tablo 28’de belirtilen filtre sayısı (N) formülü ile filtre sayısını belirleyiniz.
-     Filtre sayısı 4 adet ise sabit seviyeli filtre işletimi yapılabilir.
-     Filtre sayısı 4 adet ise sabit seviyeli veya azalan debili filtre işletimi yapılabilir.
+     Filtre sayısı ≤4 adet ise sabit seviyeli filtre işletimi yapılabilir.
+     Filtre sayısı ≥4 adet ise sabit seviyeli veya azalan debili filtre işletimi yapılabilir.
      Filtre malzemesi türünü dikkate alarak Tablo 20 veya Tablo 21 veya Tablo veya Tablo
      23’de belirtilen aralıklarda filtre hızını seçiniz.
      Tablo 28’de belirtilen filtre yatak alanı (A) formülünü kullanarak filtre yatak alanını
@@ -1594,7 +1594,7 @@ kullanılan formüller
      ediniz.
      Tablo 19’da tavsiye edilen filtre yatak alanının uzunluk ve genişlik oranları dikkate alarak
      uzunluk ve genişlik değerlerini belirleyiniz.
-     Filtre yatağı üzerindeki su yüksekliğini 1,8 m olarak seçiniz.
+     Filtre yatağı üzerindeki su yüksekliğini ≥1,8 m olarak seçiniz.
      Filtre drenaj tabakası ile filtre tabanı arasındaki boşluk mesafesini 45 cm - 90 cm aralığında
      seçiniz.
      Filtre taban sisteminde kullanılacak nozul sayısını nozul özellikleri dikkate alınarak 25 -75
@@ -1733,11 +1733,11 @@ Tablo 31- Şaşırtmalı temas tankı boyutlandırma kriterleri
  Parametre                                            Değer                Tavsiye edilen
                                                                            değer
  Temas süresi                                         30-120 dakika        60 dakika
- Temas tankı toplam akış uzunluğunun (LT) tankın      40                  40
+ Temas tankı toplam akış uzunluğunun (LT) tankın      ≥40                  40
  genişliğine (W) oranı
  Temas tankı yüksekliğinin (h) tankın genişliğe (W)   1-3                  2
  oranı
- Temas tankı perde açıklığının (Lb) temas tankı       0.5                 0.5
+ Temas tankı perde açıklığının (Lb) temas tankı       ≤0.5                 ≤0.5
  uzunluğuna (L) oranı
  Temas tankı perde açıklığının (Lb) tankın            0.9-1                1
  genişliğine (W) oranı

@@ -66,18 +66,18 @@ ambalaja 36 mm eninde ve 75 mm boyunda bir etiket bağlı olmalıdır,
 olmalıdır,
 
 (c) Etiketin çek renkli versiyonlarına ilişkin olarak, renkler CMYK — açık mavi (cyan),
-morumsu kırmızı (magenta), sarı (yellow) ve siyah (black) olmalıdır, bu örneğe göre: 00-70-X-00: 960
+morumsu kırmızı (magenta), sarı (yellow) ve siyah (black) olmalıdır, bu örneğe göre: 00-70-X-00: %0
 cam göbeği, %70 morumsu kırmızı, %100 sarı, %0 siyah,
 
 (d) Etiket aşağıdaki tüm şartlara uygun olmalıdır (rakamlar yukarıdaki şekle atıfta bulunur, renk
 özellikleri yalnız etiketin çok renkli versiyonu için geçerlidir):
 
-1 Bordür çizgisi: 2 pt — renk: Açık mavi 96100 — yuvarlak köşeler: | mm.
+1 Bordür çizgisi: 2 pt — renk: Açık mavi %100 — yuvarlak köşeler: | mm.
 2 AB logosu — renkler: X-80-00-00 ve 00-00-X-00,
 3 Enerji logosu: renk: X-00-00-00. Resimli şema belirtildiği gibi: AB logosu ve enerji
 logosu (birleşik): en: 30 mm, boy: 9 mm.
 
-4 Alt logo bordürü: 1 pt — renk: Açık mavi 96100 — boy: 30 mm.
+4 Alt logo bordürü: 1 pt — renk: Açık mavi %100 — boy: 30 mm.
 SAH-E ölçeği
 — Ok: boy: 5 mm, boşluk: 0,8 mm — renkler:
 
@@ -269,20 +269,20 @@ olmalıdır. Arka plan saydam olduğunda satıcı, etiketin beyaz bir zemine vey
 okunmasını koruyan açık gri bir zemine uygulanmasını sağlayacaktır,
 
 (c) Renkler CMYK — açık mavi (cyan), morumsu kırmızı (magenta), sarı (yellow) ve siyah
-(black) olmalıdır, bu örneğe göre: 00-70-X-00: 960 açık mavi, 9670 morumsu kırmızı, 90100 sarı, %0
+(black) olmalıdır, bu örneğe göre: 00-70-X-00: %0 açık mavi, %70 morumsu kırmızı, %100 sarı, %0
 siyah,
 
 (d) Etiket aşağıdaki tüm şartlara uygun olmalıdır (rakamlar yukarıdaki şekle atıfta bulunur):
 
-i Bordür çizgisi: 2 pt — renk: Açık mavi 90100 — yuvarlak köşeler: 1 mm.
+i Bordür çizgisi: 2 pt — renk: Açık mavi %100 — yuvarlak köşeler: 1 mm.
 
-2 Alt logo bordürü: | pt — renk: Açık mavi 96100 — boy: 43 mm.
+2 Alt logo bordürü: | pt — renk: Açık mavi %100 — boy: 43 mm.
 
-3 Armatür logosu: çizgi: 1 pt— renk: Açık mavi 90100 — Boyut: 13 mm * 13 mm —
+3 Armatür logosu: çizgi: 1 pt— renk: Açık mavi %100 — Boyut: 13 mm * 13 mm —
 yuvarlak köşeler: 1 mm. Resimli şema belirtildiği gibi, veya etikete ait armatürü daha
 iyi tanımladığı takdirde tedarikçinin kendi resimli şeması veya fotografi.
 
-4 Metin: Calibri Normal 9 pt veya daha büyük, 90100 siyah
+4 Metin: Calibri Normal 9 pt veya daha büyük, %100 siyah
 
 5 Att-E ölçeği
 
@@ -300,7 +300,7 @@ Son sınıf! 00-X-X-00.
 
 Üst yazı, beyaz, tek bir sırada hizalanmış.
 
-6 LED metni: Verdana Normal 15 pt, 90100 siyah
+6 LED metni: Verdana Normal 15 pt, %100 siyah
 
 7 Çarpı: renk: 13-X-X-04, çizği: 3 pt.
 

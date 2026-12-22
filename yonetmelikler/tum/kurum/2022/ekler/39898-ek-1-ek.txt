@@ -1647,7 +1647,7 @@ Bu Uygulama Esaslarında yer alan kavramlara ilişkin tanımlar aşağıda veril
 
 Kriterler                                        Kategori-1             Kategori-2             Kategori-3
 
-Kazı Derinliği (H)                                 0-7m                  7 - 25 m               > 25 m
+Kazı Derinliği (H)                                 0-7m                  <7 - 25 m               > 25 m
 
 Kazı Taban Seviyesi Üzerinde Yeraltı
                                                      yok               her durumda            her durumda
@@ -1759,14 +1759,14 @@ Bu adımlar bir akış diyagramı şeklinde aşağıda Şekil 1.1’de gösteril
                                                                               Konsol (2)     Yatay Destekli      Yatay Destekli (6)   Tipik    En iyi (3)        (5)
                                                                                                   (6)
 Palplanşlı    Destek                                Kaya hariç        tüm
-                          Çakma                                              5m             12 m               10m’ye kadar         1/75         1/100         orta             iyi             var
+                          Çakma                                              <5m            < 12 m               10m’ye kadar         1/75         1/100         orta             iyi             var
 Yapısı                                              zeminler
 Berlin Duvarı (King       Foraj (delgi) veya        Tüm    zeminler    ve
-                                                                             4m             15 m               Uygulanmaz           1/75         1/75         yüksek           yok              yok
+                                                                             <4m            < 15 m               Uygulanmaz           1/75         1/75         yüksek           yok              yok
 Post)                     çakma                     kaya
 Zemin      Karıştırma                               Kaya hariç tüm
                           Jetgrout        veya
-Duvarı (Soil Mixed                                  zeminler, tercihen iri   4m            10 m’ye kadar        5 m’ye kadar         1/75         1/100         orta             iyi            sınırlı
+Duvarı (Soil Mixed                                  zeminler, tercihen iri   <4m            10 m’ye kadar        5 m’ye kadar         1/75         1/100         orta             iyi            sınırlı
                           mekanik karıştırma
 Wall)                                               daneli zeminler
                           Anolu açık kazı ve
@@ -1774,7 +1774,7 @@ Ankrajlı BA Perde                                   Kaya ve sert kil (9)     Uy
                           tek yüz kalıplı perde
                                                     Sert kil (serbest
                           İksalı elle kazı ve tek   basınç dayanımı, qu
-Kuyu Perde                                                                   7m            20 m’ye kadar        Uygulanmaz           1/100        1/150      orta-yüksek        yok              var
+Kuyu Perde                                                                   <7m            20 m’ye kadar        Uygulanmaz           1/100        1/150      orta-yüksek        yok              var
                           yüz kalıplı perde         ≥400kPa), ayrışmış
                                                     kaya ve kaya
                           Anolu açık kazı ve        Kaya ve ara kazı
@@ -1787,32 +1787,32 @@ Yapısı                    beton perde
                                                     zeminler (12)
                                                     Kaya ve ara kazı
 Mini Kazıklı Destek                                 kademelerinde
-                          D30cm foraj                                       Uygulanmaz     20 m’ye kadar (11)   Uygulanmaz           1/75         1/100         orta            yok              yok
+                          D<30cm foraj                                       Uygulanmaz     20 m’ye kadar (11)   Uygulanmaz           1/75         1/100         orta            yok              yok
 Yapısı                                              stabilitesini koruyan
                                                     zeminler (12)
                           Sürekli Burgu Kazık       Tüm zeminler ve
-                                                                             7m            16 m’ye kadar        Uygulanmaz           1/75         1/100        az-orta          yok         ek önlemle (7)
+                                                                             <7m            16 m’ye kadar        Uygulanmaz           1/75         1/100        az-orta          yok         ek önlemle (7)
 Aralıklı Kazıklı Destek   (CFA)                     kaya
 Yapısı                    Foraj
                                                     Tüm zeminler ve
-                                                                             7m            25 m’ye kadar        Uygulanmaz           1/75         1/125        az-orta          yok         ek önlemle (7)
+                                                                             <7m            25 m’ye kadar        Uygulanmaz           1/75         1/125        az-orta          yok         ek önlemle (7)
                                                     kaya
                           Donatısız kazık için
                                                     Tüm    zeminler    ve                                                             1/75
-                          SBK (CFA), donatılı                                7m            16 m’ye kadar        10 m’ye kadar                   1/100 (1)      az-orta           iyi           var (8)
+                          SBK (CFA), donatılı                                <7m            16 m’ye kadar        10 m’ye kadar                   1/100 (1)      az-orta           iyi           var (8)
 Kesişen Kazıklı Destek                              kaya                                                                               (1)
                           kazık için foraj
 Yapısı                    Donatılı ve donatısız     Tüm zeminler ve                                                                   1/75
-                                                                             7m            25 m’ye kadar        15 m’ye kadar                   1/125 (1)      az-orta       iyi-çok iyi       var (8)
+                                                                             <7m            25 m’ye kadar        15 m’ye kadar                   1/125 (1)      az-orta       iyi-çok iyi       var (8)
                           kazık için foraj          kaya                                                                               (1)
                                                     Tüm zeminler ve
-                          Mekanik Grab                                       8m            25 m’ye kadar        15 m’ye kadar        1/75         1/100          az          iyi-çok iyi       var (8)
+                          Mekanik Grab                                       <8m            25 m’ye kadar        15 m’ye kadar        1/75         1/100          az          iyi-çok iyi       var (8)
                                                     kaya
                                                     Tüm zeminler ve
-Diyafram Duvar            Hidrolik Grab             SBD3.0 MPa olan         8m            35m’ye kadar         25 m’ye kadar        1/100        1/150          az           çok iyi            var
+Diyafram Duvar            Hidrolik Grab             SBD<3.0 MPa olan         <8m            35m’ye kadar         25 m’ye kadar        1/100        1/150          az           çok iyi            var
                                                     kayalar (13)
                                                     Tüm zeminler ve
-                          Freze (Cutter)                                     8m             35 m                40 m               1/150        1/400          az           çok iyi            var
+                          Freze (Cutter)                                     <8m            > 35 m               > 40 m               1/150        1/400          az           çok iyi            var
                                                     kaya
 
 
@@ -2459,7 +2459,7 @@ tanımlanır.
          tüm değerleri, Geoteknik Sorumlu tarafından güvenli tarafta kalacak şekilde dikkate
          alınan özel koşullara göre seçilmelidir.
 2.9.3.4. Toptan göçme analizinde kısmı faktörler kullanılmaması durumunda geçici kazı destek
-         yapılarında GS1.35, kalıcı kazı destek yapılarında GS  1.5 şartı aranır.
+         yapılarında GS≥1.35, kalıcı kazı destek yapılarında GS ≥ 1.5 şartı aranır.
 
       Tablo 2.1. Depremsiz Durumda ULS Hesabı İçin Kısmi Katsayılar (A, M,R)
             Kısmi Katsayı Seti                                       A       M       R
@@ -2898,7 +2898,7 @@ yer değiştirmesine bağlı olarak Tablo 2.8’de verilmiştir.
   (Tüm KK-1 ve KK-2’nin H<15m                -                      -                       -
    olduğu geçici sistemler için)
    Geçici destek sistemlerinde
-   (KK-2’nin H15m olduğu ve               DD-4                     -                     DD-4
+   (KK-2’nin H≥15m olduğu ve               DD-4                     -                     DD-4
   KK-3 olan geçici sistemler için)
     Kalıcı destek sistemlerinde
                                            DD-2                  DD-2a                    DD-2
@@ -3514,7 +3514,7 @@ trapez dağılım göstermektedir. Tipik dağılımlar Şekil 3.2’te verilmekt
     H: kazı derinliği,
     Su : drenajsız kayma mukavemetidir.
 
-    Eğer Ns>6.0 ise m=0.4, Ns6.0 ise m=1.0 olacaktır.
+    Eğer Ns>6.0 ise m=0.4, Ns≤6.0 ise m=1.0 olacaktır.
 
 
                                         52
@@ -3808,11 +3808,11 @@ olarak seçilir. Buna göre:
  Aşama 1 – LEM Kontrol (ULS - GEO)
  Kazı destek yapısına ait sayısal model Tablo 2.1’de verilen A ve R kısmi katsayı setleri kullanılarak
  LEM ile analiz edilir.
- En düşük güvenlik sayısının GS  1.00 olması hedeflenir.
+ En düşük güvenlik sayısının GS ≥ 1.00 olması hedeflenir.
  Aşama 2 – ULS Kontrol (ULS – HYD, ULS – UPL vb.)
  Yeraltı suyu etkisiyle olası borulanma ve kaldırma türü göçme durumları için analiz yapılması
  gerektiğinde, Tablo 2.2’de tanımlanan kısmi katsayılar ve Bölüm 2.16’da tariflenen esaslar
- kullanılarak güvenlik sayısının GS  1.00 olması hedeflenir.
+ kullanılarak güvenlik sayısının GS ≥ 1.00 olması hedeflenir.
  Proje özelinde olası diğer tüm göçme sınır durumları için gerekli analizler benzer bir yaklaşımla
  yapılır.
  Aşama 3 – SLS Kontrol (SLS – GEO)
@@ -4448,7 +4448,7 @@ Tablo 3.13. Uygunluk Testi için Pp Yükündeki Minimum ve Uzatılmış Gözlem 
   süreleri ile       Deplasman
      test                                ≤ 0.5           ≤ 0.5               ≤ 0.5             ≤ 0.5
                    ∆s=sb-sa (mm) *
-  * Δs  0.5 mm şartının sağlanmaması durumunda testler durdurulmadan devam ettirilecektir.
+  * Δs ≤ 0.5 mm şartının sağlanmaması durumunda testler durdurulmadan devam ettirilecektir.
                        Aşağıdaki kriterlerin sağlandığı kontrol edilmelidir.
 
    Uzatılmış           ta (dk)            10              20                     20             60

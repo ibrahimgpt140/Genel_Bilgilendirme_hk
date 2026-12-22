@@ -1332,7 +1332,7 @@ göre tasarımlarında kullanılmak üzere verilmektedir.
        Genleşme Derzi
 
 
-3.4.5 - Yüksek deprem tehlikesinin (DD-2 seviyesinde PGA D  0.15 g) olduğu bölgelerde
+3.4.5 - Yüksek deprem tehlikesinin (DD-2 seviyesinde PGA D ≥ 0.15 g) olduğu bölgelerde
 betonarme ve öngerilmeli silindir boru hatlarında kaynaklama, kelepçeleme, bulonlama,
 segmanlama veya kauçuk contalı bağlantılar ile sünek davranış sağlanacaktır.
 3.4.6 - Kötü zemin koşullarıyla beraber yüksek deprem tehlikesinin (DD-2 seviyesinde PGAD 
@@ -2478,13 +2478,13 @@ yerdeğiştirme (c)
 
 Kıyı ötesi gömülü veya deniz
 tabanı üstünden giden boru
-hattı, yer sarsıntısına bağlı   t  0.01                                               (8.20)
+hattı, yer sarsıntısına bağlı   t ≤ 0.01                                               (8.20)
 en büyük çekme birim
 yerdeğiştirme (t)
 
 Kıyı ötesi gömülü veya deniz
 tabanı üstünden giden boru
-hattı, yer sarsıntısına bağlı   c  0.01                                               (8.21)
+hattı, yer sarsıntısına bağlı   c ≤ 0.01                                               (8.21)
 en büyük basınç birim
 yerdeğiştirme (c)
 
@@ -3878,7 +3878,7 @@ Yukarıdaki denklemde, (.)r ile belirtilen terimler ilgili referans duruma karş
            Tablo 4.2 Düşey deprem hareketi bileşeniyle ilgili olan (düşey yöndeki) solunum
                             titreşim mod hesabında kullanılacak Cv değerleri
                                   
-                   tw / R                  0.001        0.002     0.003         0.005
+                   tw / R                  0.001        0.002     0.003        ≥ 0.005
                                0.0005
                    H/R                                    Cv
                    0.3         0.043       0.061        0.088     0.108         0.140
@@ -5081,7 +5081,7 @@ değerler arasında interpolasyon yapılacaktır.
 
                                                 46
 
-                                   Çelik: tw / R 0.0005                                                             Çelik: tw / R = 0.001
+                                   Çelik: tw / R ≤0.0005                                                             Çelik: tw / R = 0.001
                    1.7                                                                               1.9
                                          Vs30 =150 [m/s]                                             1.8                    Vs30 =180 [m/s ]
                    1.6
@@ -5111,7 +5111,7 @@ değerler arasında interpolasyon yapılacaktır.
 
                                          (a)                                                                                 (b)
 
-                               Çelik: tw / R 0.002                                                                          Betonarme
+                               Çelik: tw / R ≥0.002                                                                          Betonarme
                    1.9                                                                               1.7
                                                      Vs30 =240 [m/s]
                    1.8                                                                                                         Vs30 =240 [m/s]
@@ -5151,7 +5151,7 @@ değerler arasında interpolasyon yapılacaktır.
 
                                                                            47
 
-Tablo A.1 Zemin-yapı etkileşimli çelik tankların (tw / R  0.0005) darbesel periyodunun rijit mesnetli
+Tablo A.1 Zemin-yapı etkileşimli çelik tankların (tw / R ≤ 0.0005) darbesel periyodunun rijit mesnetli
                                          tankın periyoduna oranı, Ti
                                                        Vs30
                   H/R       150       180       240            300     450     900
@@ -5203,7 +5203,7 @@ Tablo A.2 Zemin-yapı etkileşimli çelik tankların (tw / R = 0.001) darbesel p
 
                                                  48
 
-Tablo A.3 Zemin-yapı etkileşimli çelik tankların (tw / R  0.002) darbesel periyodunun rijit mesnetli
+Tablo A.3 Zemin-yapı etkileşimli çelik tankların (tw / R ≥ 0.002) darbesel periyodunun rijit mesnetli
                                         tankın periyoduna oranı, Ti
                                                       Vs30
                   H/R      240       300       360            460     600     900
@@ -5255,7 +5255,7 @@ Tablo A.4 Zemin-yapı etkileşimli betonarme tankların etkili darbesel periyodu
 
                                                  49
 
-                                    Çelik: tw / R 0.0005                                                     Çelik: tw / R = 0.001
+                                    Çelik: tw / R ≤0.0005                                                     Çelik: tw / R = 0.001
                    25%                                                                      30%
                                     Vs30 =150 [m/s]                                                            Vs30 =180 [m/s]
                                                                                             25%
@@ -5287,7 +5287,7 @@ Sönüm oranı,  i
                                                 H/R                                                                      H/R
                                          (a)                                                                       (b)
 
-                                    Çelik: tw / R 0.002                                                         Betonarme
+                                    Çelik: tw / R ≥0.002                                                         Betonarme
                    35%                                                                      30%
                                     Vs30 =240 [m/s]
                    30%                                                                                       Vs30 =240 [m/s]
@@ -5325,7 +5325,7 @@ Sönüm oranı,  i
 
                                                                     50
 
-Tablo A.5 Zemin-yapı etkileşimli çelik tankların (tw / R  0.0005) darbesel titreşim modu etkili sönüm
+Tablo A.5 Zemin-yapı etkileşimli çelik tankların (tw / R ≤ 0.0005) darbesel titreşim modu etkili sönüm
                                                     oranı, i
                                                     Vs30
                    H/R      240        300      360       460       600       900
@@ -5377,7 +5377,7 @@ Tablo A.6 Zemin-yapı etkileşimli çelik tankların (tw / R = 0.001) darbesel t
 
                                                  51
 
-  Tablo A.7 Zemin-yapı etkileşimli çelik tankların (tw / R  0.002) darbesel titreşim modu etkili sönüm
+  Tablo A.7 Zemin-yapı etkileşimli çelik tankların (tw / R ≥ 0.002) darbesel titreşim modu etkili sönüm
                                                       oranı, i
                                                      Vs30
                     H/R      240        300      360       460         600     900

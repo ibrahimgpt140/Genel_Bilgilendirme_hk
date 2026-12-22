@@ -340,17 +340,17 @@ Aracın resmi spesifik CO2 emisyon sınıfı tablo 1'e göre belirtilir.
              Resmi Spesifik CO2 Emisyon Sınıfı               Resmi Spesifik CO2 Emisyonu Ec (g/km)
 
                                   A                                              0
-                                  B                                         1  Ec  50
-                                  C                                        51  Ec  75
-                                  D                                        76  Ec  90
-                                  E                                       91  Ec  100
-                                  F                                      101  Ec  110
-                                  G                                      111  Ec  130
-                                  H                                      131  Ec  150
-                                  I                                      151  Ec  170
-                                  J                                      171  Ec  190
-                                  K                                      191  Ec  225
-                                  L                                      226  Ec  255
+                                  B                                         1  Ec < 50
+                                  C                                        51  Ec < 75
+                                  D                                        76  Ec < 90
+                                  E                                       91  Ec < 100
+                                  F                                      101  Ec < 110
+                                  G                                      111  Ec < 130
+                                  H                                      131  Ec < 150
+                                  I                                      151  Ec < 170
+                                  J                                      171  Ec < 190
+                                  K                                      191  Ec < 225
+                                  L                                      226  Ec < 255
                                   M                                             Ec > 256
 
 

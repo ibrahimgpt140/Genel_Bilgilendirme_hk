@@ -12,9 +12,9 @@ DOSYA SHA-256: 24661ee100c9f9fbf366b02e4415f98e6c14ab0f561c5c10fd8ef8b247e4a13a
 
        Çevre iznine tabi bir tesis için Ek 5 de herhangi bir emisyon sınırlaması getirilmemişse Ek-1 de verilen
 emisyon sınırlarına ve Ek-4 de belirtilen esaslara uyulması mecburidir.
-       Sanayi tesislerinde bulunan ve ısıl güçleri 1 MW olan ısınma amaçlı kullanılan yakma tesisleri emisyon
+       Sanayi tesislerinde bulunan ve ısıl güçleri >1 MW olan ısınma amaçlı kullanılan yakma tesisleri emisyon
 iznine tabi olmamakla birlikte bu Yönetmelikte yer alan emisyon sınır değerlerini sağlayacak şekilde faaliyet
-göstermek zorundadır. Isıl gücü  1 MW olan ısınma amaçlı kullanılan yakma tesisleri, Isınmadan Kaynaklanan
+göstermek zorundadır. Isıl gücü ≤ 1 MW olan ısınma amaçlı kullanılan yakma tesisleri, Isınmadan Kaynaklanan
 Hava Kirliliğinin Kontrolü hakkındaki mevzuatın hüküm ve sınır değerlerine tabidir.
        İşletmelerde, özel toz, buhar ve kanserojen madde analizi yapılacak parametreler tesislerin kullanmış
 olduğu hammadde, tesislerde gerçekleşen reaksiyonlar ve prosesleri dikkate alınarak belirlenmelidir. Emisyon
@@ -873,7 +873,7 @@ kütlesel debinin belirlenebilmesi için hacimsel debinin de sürekli ölçülme
         Atık gazlar serbest hava akımı tarafından, engellenmeden taşınabilecek biçimde dikey çıkışla atmosfere
 verilmelidir. Bu amaçla; baca kullanılmalı, anma ısıl gücü 500 kW’ın üzerindeki tesisler için, gazların bacadan
 çıkış hızları en az 4 m/s olmalıdır. Tesisin üretimi ve dizaynı gereği; baca çapının daraltılamadığı ve cebri
-çekişin uygulanamadığı hallerde baca gazı hızı en az 3 m/s olmalıdır. 300 kW  anma ısıl gücü 500 kW olan
+çekişin uygulanamadığı hallerde baca gazı hızı en az 3 m/s olmalıdır. 300 kW  anma ısıl gücü ≤500 kW olan
 tesislerde baca gazı hızı en az 2 m/s olmalıdır. Anma ısıl gücü 300 kW’ın altında olan tesislerde baca gazı hızı 2
 m/s’nin altında olabilir.
         2) Üretim Şeklinden Kaynaklanan Baca Gazları Hızı;

@@ -1100,7 +1100,7 @@ dışı uygulamaların yapıldığı olgularda artırılmış tek
 anestezi puanı alınır, Artırılmış anestezi puanının
 hesaplanmasında yapılan cerrahi işlemlerin (Aynı veya
 ayrı kesiden yapılan işlemlerin indirimli toplam
-puanları, 90100*9450*...veya 9010049030...) toplam
+puanları, %100+%50+...veya %100+%30...) toplam
 puanları değerlendirilir. Kullanılacak olan artırılmış
 anestezi puanları aşağıdadır.
 Birden fazla ameliyatın veya ameliyathane dişi
@@ -1538,7 +1538,7 @@ KODU İŞLEM ADI AÇIKLAMA PUANI
 602040 İrortkollis düzeltilmesi |||*<*<*<(<( 0 | 0000000 | me
 Tüm burun ve paranazal sinüs ameliyatları aynı
 Paranazal Sinüsler organın bölümleri kabul edilerek bütün ikincil
-ameliyatlar 7630 oranında faturalandırılır.
+ameliyatlar %30 oranında faturalandırılır.
 602050 |Antrokoanal polip eksizyonu 0 0 1288
 602060 İBOS rinoresi cerrahisi, eksternal yaklaşım BT VT)
 602070 İadeli -Luc ameliyatı, tek taraf 602080, 602320 602530 ile birlikt fturlandırılmaz. 3425
@@ -6243,7 +6243,7 @@ JAynı gün, bu başlık altında yer alan işlemlerden birden
 
 fazla yapılması halinde işlem puanı yüksek olanın
 
-tamamı, diğerlerinin her birinin 96 50'si
+tamamı, diğerlerinin her birinin % 50'si
 
 faturalandırıır.
 EE ÇT
@@ -6276,7 +6276,7 @@ tedavide aynı hasta için bir ayda en fazla bir adet
 I-Manyetik Rezonans Görüntüleme faturalandırılır.
 Aynı gün, bu başlık altnda yer alan işlemlerden birden
 fazla yapılması halinde işlem puanı yüksek olanın
-tamamı, diğerlerinin her birinin “6 50'si
+tamamı, diğerlerinin her birinin % 50'si
 faturalandırılır.
 | 804170 İM, akciğer ve mediasten “|| 0000 İmes)
 | 804180 (MR, abdomen, a 00 00000 masaj
@@ -10156,7 +10156,7 @@ EN KE > EE
 | peo3on0 | Tiroplsi << 0000 Tİ sase |
 | e6o2040 | Tatili düzeltilmesi “İİ e İİ ie |
 "Tüm burun ve paranazal sinüs ameliyatları aynı organın bölümleri,
-Paranazal Sinüsler kabul edilerek tüm ikincil ameliyatlar “625 oranında
+Paranazal Sinüsler kabul edilerek tüm ikincil ameliyatlar %25 oranında
 faturalandırılacaktır.
 ER ET KE ET
 İ P602060 | BOS rinresi cerahisi, ekstemal yaklaşım | “|| 0 00000 AB İİ ass |

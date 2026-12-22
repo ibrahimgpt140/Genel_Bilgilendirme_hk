@@ -27,9 +27,9 @@ GENELGE
 Bilindiği üzere, 22/5/2003 tarihli ve 4857 sayılı İş Kanununun 30 uncu maddesinin 10 uncu
 fıkrasında, Bakanlar Kurulunca belirlenecek oranların üstünde özürlü, eski hükümlü ve terör mağduru
 çalıştıran işverenlerin kontenjan fazlası işçiler için özürlü ve eski hükümlü çalıştırmakla yükümlü
-olmadıkları halde özürlü çalıştıran veya çalışma gücünü W 80*den fazla kaybetmiş özürlüyü çalıştıran
+olmadıkları halde özürlü çalıştıran veya çalışma gücünü % 80*den fazla kaybetmiş özürlüyü çalıştıran
 işverenlerin bu şekilde çalıştırdıkları her bir özürlü için 506 sayılı Sosyal Sigortalar Kanununa göre
-ödemeleri gereken işveren sigorta prim hisselerinin “o 50*sinin kendilerince, 96 50'sinin ise Hazinece
+ödemeleri gereken işveren sigorta prim hisselerinin % 50*sinin kendilerince, % 50'sinin ise Hazinece
 ödeneceği hükme bağlamış ve sözkonusu hükmün uygulanmasına ilişkin usul ve esaslar devredilen
 Sosyal Sigortalar Kurumu Başkanlığının 5/12/2003 tarihli, 16-303 Ek sayılı ve 9/3/2005 tarihli,
 16-331 Ek sayılı Genelgeleri ile açıklanmıştır.
@@ -182,18 +182,18 @@ SİGORTALI ÇALIŞTIRAN İŞYERLERİ GİRİŞ” menüsü vasıtasıyla
 
 İşyeri Ünvanı :
 
-Hazine Payı : (I:Kontenjan dahilinde/Korumalı İşy.Özürlü Sigortalı-90100
+Hazine Payı : (I:Kontenjan dahilinde/Korumalı İşy.Özürlü Sigortalı-%100
 
-2:Zorunluluk Dışı Özürlü Sigortalı-9050)
+2:Zorunluluk Dışı Özürlü Sigortalı-%50)
 
 Başvuruda bulunan işverene ait işyeri sicil numarası sisteme girildikten sonra,
 
-- 96 3 oranında özürlü çalıştırmakla yükümlü olan özel sektör işyerleri ile korumalı işyerleri
+- % 3 oranında özürlü çalıştırmakla yükümlü olan özel sektör işyerleri ile korumalı işyerleri
 için Hazine Payı bölümüne | kodu (“Hazine Payı (o: 1 Kontenjan dahilinde/Korumalı İşy.Özürlü
-Sigortalı-20100)”,
+Sigortalı-%100)”,
 
 - Özürlü sigortalı çalıştırmakla yükümlü olmadığı halde özürlü sigortalı çalıştıran işyerleri için
-Hazine Payı bölümüne 2 kodu (Hazine Payı :2 Zorunluluk Dışı Özürlü Sigortalı-650),
+Hazine Payı bölümüne 2 kodu (Hazine Payı :2 Zorunluluk Dışı Özürlü Sigortalı-%50),
 
 verilecektir.
 
@@ -211,14 +211,14 @@ kodlama yapıldıktan sonra,
 
 -Aynı il sınırları içinde elli veya daha fazla sigortalı çalıştıran işyeri işverenleri, kontenjan
 dahilindeki özürlü sigortalılarını 14857 sayılı Kanun türünü seçmek suretiyle sigorta primi işveren
-hissesi teşvikinden We 100 oranında, kontenjan haricindeki özürlü sigortalılarını 54857 sayılı Kanun
-türünü seçmek suretiyle sigorta primi işveren hissesi teşvikinden “e 50 oranında,
+hissesi teşvikinden % 100 oranında, kontenjan haricindeki özürlü sigortalılarını 54857 sayılı Kanun
+türünü seçmek suretiyle sigorta primi işveren hissesi teşvikinden % 50 oranında,
 
 - Korumalı işyeri işverenleri, 14857 sayılı Kanun türünü seçmek suretiyle sigorta primi işveren
-hissesi teşvikinden Yo 100 oranında,
+hissesi teşvikinden % 100 oranında,
 
 - Özürlü sigortalı çalıştırmakla yükümlü olmayan işverenleri ise, 54857 sayılı Kanun türünü
-seçmek suretiyle sigorta primi işveren hissesi teşvikinden Yo 50 oranında,
+seçmek suretiyle sigorta primi işveren hissesi teşvikinden % 50 oranında,
 
 İstifade edeceklerdir.
 
@@ -292,7 +292,7 @@ dolayı Kuruma bildirilen SPEK tutarının 800,00 YTL olduğu varsayıldığınd
 
 Teşvik dikkate alınmadan özürlü sigortalı için ödenmesi gereken sigorta prim tutarı;
 
-İşveren Hissesi : 34 (prim nispeti) - 14 (sigortalı hissesi) > 9 20
+İşveren Hissesi : 34 (prim nispeti) - 14 (sigortalı hissesi) = % 20
 
 800,00 YILx 20/100- o 160,00 YTL
 
@@ -320,7 +320,7 @@ SPEK alt sınırı x İşveren Hissesi/100 — Hazinece karşılanacak tutar
 
 Hazinece karşılanacak olan tutar;
 
-SPEK alt sınırı x İşveren Hissesi x “6 50 — Hazinece karşılanacak tutar
+SPEK alt sınırı x İşveren Hissesi x % 50 — Hazinece karşılanacak tutar
 
 638,70 YTL x 20/100 x50/100- 63.87 YTL
 
@@ -394,7 +394,7 @@ hesaplanan kontenjan dahilindeki özürlü sigortalı fiilen hangi işyerinde is
 işyerinden Kuruma bildirimi yapılacaktır.
 
 3.2 506 sayılı Kanun kapsamına girecek nitelikte özürlü sigortalı çalıştırılmadığının veya sigorta
-primi işveren hissesi teşvikinden “o 50 oranında yararlanılması gerektiği halde Yo 100 oranında
+primi işveren hissesi teşvikinden % 50 oranında yararlanılması gerektiği halde % 100 oranında
 yararlanıldığının anlaşılması halinde, evvelce Hazine tarafından yersiz olarak karşılanmış olan sigorta
 prim tutarları, anılan Kanunun 80 inci maddesi dikkate alınmak suretiyle ödeme vadesinin bittiği tarihi
 takip eden aydan başlanarak hesaplanacak gecikme cezası ve gecikme zammı ile birlikte işverenlerden
@@ -404,7 +404,7 @@ tahsil edilecektir.
 sigorta primi işveren hissesi teşvikinden yararlanabilmek amacıyla 14857 veya 54857 sayılı Kanun
 türünü seçmek suretiyle gönderen işyerlerinin listesi alınarak, bu işyerlerinde anılan Kanun
 maddesinde belirtildiği şekilde özürlü sigortalı çalıştırıp çalıştırılmadığı veya sigorta primi işveren
-hissesi teşvikinden Wo 50 oranında yararlanması gerektiği halde 96 100 oranında yararlanan işyerlerinin
+hissesi teşvikinden % 50 oranında yararlanması gerektiği halde % 100 oranında yararlanan işyerlerinin
 bulunup bulunmadığı ya da Türkiye İş Kurumu İl/Şube Müdürlüklerince bildirilen kişiler haricinde
 bildirimi yapılan kişilerin bulunup bulunmadığı, aylık prim ve hizmet belgeleri ile Türkiye İş Kurumu
 İl/Şube Müdürlüklerince onaylanmış (Ek-1) belgeleri karşılaştırılmak suretiyle her ay düzenli olarak

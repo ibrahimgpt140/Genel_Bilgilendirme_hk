@@ -2729,12 +2729,12 @@ Rijitleştirilmiş Enkesit Parçası
        TABLO 5.1B – EĞİLME MOMENTİNİN BASINÇ BİLEŞENİ ETKİSİNDEKİ
       ENKESİT PARÇALARI İÇİN GENİŞLİK / KALINLIK ORANLARI (DEVAM)
 [a]
-      : kc  4   h tw ve 0.35  kc  0.76
+      : kc  4   h tw ve 0.35  kc ≤ 0.76
 [b]
-   : Narin gövdeli I-enkesitli elemanlar için ve kompakt veya kompakt olmayan gövdeli, Wext / Wexc  0.7 olan,
+   : Narin gövdeli I-enkesitli elemanlar için ve kompakt veya kompakt olmayan gövdeli, Wext / Wexc ≥ 0.7 olan,
 yapma I-enkesitli elemanların kuvvetli eksenleri etrafında eğilme etkisinde olması halinde, FL  0.7 Fy .
 Kompakt veya kompakt olmayan gövdeli, Wext / Wexc < 0.7 olan, yapma I-enkesitli elemanların kuvvetli eksenleri
-etrafında eğilme etkisinde olması halinde ise, FL  Fy Wext Wexc  0.5Fy .
+etrafında eğilme etkisinde olması halinde ise, FL  Fy Wext Wexc ≥ 0.5Fy .
 [c]
          : My, en dış lifin akmasına karşı gelen eğilme momenti ve Mp, plastik eğilme momenti ( M p  FyWpx ).
 E        : Çelik elastisite modülü, (200000 MPa).
@@ -2916,11 +2916,11 @@ rijitlikleri aşağıda açıklandığı şekilde azaltılacaktır.
     kuvvet düzeyine bağlı olarak, eğilme rijitlikleri ayrıca bir τb katsayısı ile çarpılacaktır.
     Kompozit elemanlar için bu katsayının uygulanmasında Bölüm 12.2.5’te verilen kurallar
     geçerlidir. Bu katsayı
-(1) Pr / Pns  0.5 için
+(1) Pr / Pns ≤ 0.5 için
 
                      b  1.0                                                          (6.2)
 
-(2) Pr / Pns  0.5 için
+(2) Pr / Pns > 0.5 için
 
                     b  4(Pr / Pns ) 1  (Pr / Pns )                              (6.3)
 denklemleri ile hesaplanacaktır.
@@ -3093,7 +3093,7 @@ P1t   : Yapı sisteminin yatay yerdeğiştirmelerinden dolayı, YDKT veya GKT y�
 Eğilme momenti ve eksenel basınç kuvveti etkisindeki elemanlar için, elemanın her iki eğilme
 doğrultusunda uygulanacak B1 arttırma katsayısı Denk.(6.9) ile hesaplanacaktır.
                            Cm
-                  B1            1                                                  (6.9)
+                  B1            ≥1                                                  (6.9)
                              Pr
                           1
                              Pel
@@ -3132,7 +3132,7 @@ kullanılmasına izin verilebilir.
 Sistemin her katında, her iki yanal yerdeğiştirme doğrultusunda uygulanacak B2 arttırma
 katsayısı Denk.(6.12) ile hesaplanacaktır.
                              1
-                  B2               1                                                 (6.12)
+                  B2               ≥1                                                 (6.12)
                              Pkat
                           1
                              Pe,kat
@@ -3174,7 +3174,7 @@ Bu bölümde verilen kurallar statik yükleme durumu için geçerlidir. Yorulma 
 elemanlar için tasarım kuralları Ek-2’de verilmektedir.
 7.1.1 – Narinlik Oranı Sınırı
 Çekme kuvveti etkisindeki elemanlarda stabilite bir tasarım kriteri olmamasına karşın, bu tür
-elemanlarda narinlik oranı, L/i  300 olmalıdır. Ancak, bu sınır çelik kablolar ve miller için
+elemanlarda narinlik oranı, L/i ≤ 300 olmalıdır. Ancak, bu sınır çelik kablolar ve miller için
 geçerli değildir.
 7.1.2 – Kayıpsız ve Net Enkesit Alanları
 Çekme etkisi altındaki elemanların bu bölümde tanımlanacak olası göçme sınır durumları
@@ -3229,8 +3229,8 @@ Durum       Çekme Elemanı Tanımı                                            
                                                                         b
         U-profiller, T-enkesitli elemanlar
                                                                                         l2
-                                              l  1.3D U  1.0
-        Bir birleşim levhasına bağlanan            D  l  1.3D
+                                              l ≥ 1.3D U  1.0
+        Bir birleşim levhasına bağlanan            D  l < 1.3D
 
 
                                                                                              D
@@ -3268,10 +3268,10 @@ Durum       Çekme Elemanı Tanımı                                            
 
           TABLO - 7.1 GERİLME DÜZENSİZLİĞİ ETKİ KATSAYISI (DEVAM)
                            Başlıkların kuvvet
-                           doğrultusunda bir      bf / d  2 / 3 U  0.90
+                           doğrultusunda bir      bf / d ≥ 2 / 3 U  0.90
                            sırada 3 veya daha
                            fazla bulonla
-                                                  bf / d  2 / 3  U  0.85
+                                                  bf / d < 2 / 3  U  0.85
              I ve ½ I      bağlandığı birleşim
    7
              enkesitli     Gövdenin kuvvet
@@ -3374,9 +3374,9 @@ edilecektir.
 
       (tp  bp / 50).
 (3) Bağ levhalarındaki bulonların veya belirli aralıklarla düzenlenen süreksiz kaynakların
-    arasındaki uzaklık 150mm’den küçük olacaktır, (s  150mm).
+    arasındaki uzaklık 150mm’den küçük olacaktır, (s ≤ 150mm).
 (4) Bağ levhaları arasındaki uzaklığın en büyük değeri, amaks, bir parçanın minimum atalet
-    yarıçapının 300 katını aşmayacaktır, (amaks  300ii).
+    yarıçapının 300 katını aşmayacaktır, (amaks ≤ 300ii).
 Buradaki terimler aşağıda açıklanmıştır.
 Lp         : Bağ levhalarının çubuk boyunca uzunluğu.
 tp         : Bağ levhası kalınlığı.
@@ -3393,7 +3393,7 @@ ii         : Bir parçanın minimum atalet yarıçapı.
 
                                                                       a
                      a                        a
-                                      a  300ii                                       a  600mm
+                                      a ≤ 300ii                                       a ≤ 600mm
 
 
 
@@ -3403,7 +3403,7 @@ ii         : Bir parçanın minimum atalet yarıçapı.
 
                          a               a
                                                          a                 a
-                                          *              *                              bp  50tp
+                                          *              *                              bp ≤ 50tp
                                                           L                Lp
                                 a  14tf ;14tp ;200mm                                 Lp 
                                                                                                2bp
@@ -3430,7 +3430,7 @@ bu bölümde belirtilen kurallara göre yapılacaktır.
 
 8.1.1 – Narinlik Oranı Sınırı
 Basınç elemanlarının, Bölüm 6 veya Bölüm 16’ya göre belirlenen burkulma boyu (Lc = KL)
-kullanılarak hesaplanan narinlik oranı, Lc/i  200 olacaktır.
+kullanılarak hesaplanan narinlik oranı, Lc/i ≤ 200 olacaktır.
 Buradaki terimler aşağıda açıklanmıştır.
 Lc : Eleman burkulma boyu (=KL).
 i : Atalet yarıçapı.
@@ -3454,7 +3454,7 @@ ile hesaplanacaktır.
                   Pn  Fcr Ag                                                         (8.1)
 Burada, kritik burkulma gerilmesi, Fcr, Denk.(8.2) veya Denk.(8.3) ile elde edilecektir.
 Lc        E               Fy
-    4.71         (veya         2.25 ) için
+   ≤ 4.71         (veya        ≤ 2.25 ) için
 i         Fy              Fe
 
                               Fy
@@ -3463,7 +3463,7 @@ i         Fy              Fe
                                 
 
 Lc        E               Fy
-    4.71         (veya         2.25 ) için
+   > 4.71         (veya        > 2.25 ) için
 i         Fy              Fe
 
                   Fcr  0.877 Fe                                                      (8.3)
@@ -3497,7 +3497,7 @@ korniyer, T-enkesitler, vb.), enkesiti çift simetri eksenli bazı yapma basın�
 şekilli yapma enkesitler) ve simetri ekseni bulunmayan basınç elemanlarını kapsar. Ayrıca,
 burulmaya karşı desteklenmeyen uzunluğu, yanal ötelenmeye karşı desteklenmeyen
 uzunluğunu aşan enkesiti çift simetri eksenli tüm basınç elemanları ve uzun kol boyunun
-kalınlığına oranı, b / t  0.71 E / Fy olan tek korniyerden oluşan basınç elemanlarının
+kalınlığına oranı, b / t > 0.71 E / Fy olan tek korniyerden oluşan basınç elemanlarının
 tasarımında, bu bölümde verilen koşullar göz önüne alınacaktır.
 Burulmalı ve eğilmeli-burulmalı burkulma sınır durumlarında karakteristik basınç kuvveti
 dayanımı, Denk.(8.1) ile hesaplanacaktır.
@@ -3623,7 +3623,7 @@ burkulma gerilmesi, Fe, analizle belirlenecektir.
 Tek korniyerden oluşan basınç elemanlarında, karakteristik basınç kuvveti dayanımı, Pn,
 eğilmeli burkulma sınır durumu esas alınarak Bölüm 8.2.1 veya Bölüm 8.5’e göre veya
 eğilmeli burulmalı burkulma sınır durumu esas alınarak Bölüm 8.2.2’ye göre hesaplanan
-değerlerin en küçüğü olarak alınacaktır. Kol uzunluğunun kalınlığına oranı, b / t  0.71 E / Fy
+değerlerin en küçüğü olarak alınacaktır. Kol uzunluğunun kalınlığına oranı, b / t ≤ 0.71 E / Fy
 olan tek korniyerden oluşan basınç elemanlarında eğilmeli burulmalı burkulma sınır
 durumunun esas alınmasına gerek yoktur.
 Aşağıda verilen koşulları sağlayan, tek korniyerden oluşan basınç elemanlarında,
@@ -3648,10 +3648,10 @@ Bölüm 11’e göre boyutlandırılacaktır.
     (tarafına) bağlanıyorsa etkin narinlik oranı, Denk.(8.15) veya Denk.(8.16) ile
     hesaplanacaktır.
        L                        Lc             L
-(i)        80    için              72  0.75                                               (8.15)
+(i)       ≤ 80    için              72  0.75                                               (8.15)
        ia                       i              ia
        L                        Lc             L
-(ii)       80    için              32  1.25                                               (8.16)
+(ii)      > 80    için              32  1.25                                               (8.16)
        ia                       i              ia
 Kısa kolları ile bağlanan farklı kollu korniyerlerde, Denk.(8.15) veya Denk.(8.16) ile
 hesaplanan etkin narinlik oranı, 4 (bl / bs )  1 ile elde edilen değer kadar arttırılacaktır.
@@ -3665,10 +3665,10 @@ küçük olamaz (Lc/i ≥ 0.95L / iz).
     birlikte düğüm noktası levhasının veya başlık elemanının aynı yüzüne (tarafına)
     bağlanıyorsa etkin narinlik oranı Denk.(8.17) veya Denk.(8.18)’da tanımlanmaktadır.
        L                     Lc            L
-(i)        75    için           60  0.8                                                   (8.17)
+(i)       ≤ 75    için           60  0.8                                                   (8.17)
        ia                    i             ia
         L                    Lc        L
-(ii)        75   için           45                                                        (8.18)
+(ii)       > 75   için           45                                                        (8.18)
         ia                   i         ia
 Kol uzunluklarının oranı 1.7’den az olan ve kısa kolları ile bağlanan korniyerlerde,
 Denk.(8.17) ve Denk.(8.18) ile hesaplanan narinlik oranı,                6 (bl / bs )2  1   kadar
@@ -3707,13 +3707,13 @@ verilen esaslara göre belirlenecektir. Elemanların etkin narinlik oranları, b
 (ii) Kaynaklı birleşimler ve bulonların Tablo 13.11’de tanımlanan A, B veya C sınıfı yüzey
      hazırlığı ile kontrollü sıkıldığı birleşimler.
                     a                        Lc   Lc 
-                        40      için        i   i                                (8.20)
+                       ≤ 40      için        i   i                                (8.20)
                     ii                       m  o
                                                                      2
                                                     Lc   Ki a 
                                                              2
                     a                        Lc 
-                        40      için                                          (8.21)
+                       > 40      için                                          (8.21)
                     ii                       i m  i o  ii 
 Buradaki terimler aşağıda açıklanmıştır.
 (Lc/i)m : Etkin narinlik oranı.
@@ -3808,7 +3808,7 @@ tutulacaktır.
 
 
                                                                  s/2
-                      s4d                                       s/2
+                      s≤4d                                       s/2
 
                                         Lbp                        s/2
                                                                        s/2               s
@@ -3818,7 +3818,7 @@ tutulacaktır.
                  tp                     tp
 
                                                              
-                                                         s  1.12tp E Fy ;400mm      
+                                                         s ≤ 1.12tp E Fy ;400mm      
                              (a)                                       (b)
 
 
@@ -3845,7 +3845,7 @@ Levhanın Profile Birleşiminde Ara Bağlantılar
 
                                      
                                                                     y1        y
-       s  0.75tp E Fy ;200mm                                                           tp
+       s ≤ 0.75tp E Fy ;200mm                                                           tp
                                                                 x                       x
                                                                              bp
                                                                     y1        y
@@ -3868,7 +3868,7 @@ Levhanın Profile Birleşiminde Ara Bağlantılar
                   y                                                  x                       x
                                                                          v
                                                                                   y
-                      a  15ii                                                a  70ii
+                      a ≤ 15ii                                                a ≤ 70ii
 
                           (e)                                                     (f)
 
@@ -3931,11 +3931,11 @@ Fel   : Denk.(8.25) ile hesaplanan yerel elastik burkulma gerilmesi.
 Eksenel basınç kuvveti etkisindeki narin enkesitli boru enkesitlerde, etkin alan, Ae, aşağıda
 tanımlanmaktadır.
       D        E
-(a)      0.11                      için      Ae  Ag                               (8.26a)
+(a)     ≤ 0.11                      için      Ae  Ag                               (8.26a)
       t        Fy
 
            E D        E                             0.038E 2 
-               0.45                         Ae              
+              < 0.45                         Ae              
                                                     F ( D / t ) 3  g
 (b) 0.11                            için                              A             (8.26b)
            Fy t       Fy                            y              
@@ -4153,7 +4153,7 @@ E     : Yapısal çelik elastisite modülü (200000 MPa).
 rf   : Kompakt olmayan başlık parçası için narinlik sınır değeri, (Tablo 5.1B).
 
 kc    : Rijitleştirilmemiş narin elemanlar için katsayı, 0.35  kc  4                        
-                                                                                   h / tw  0.76 .
+                                                                                   h / tw ≤ 0.76 .
 
 h     : Bölüm 5.4.1’de tanımlanan enkesit ölçüsü.
 tw    : Gövde kalınlığı.
@@ -4179,10 +4179,10 @@ değerlerin en küçüğü olarak alınacaktır.
 Elastik olmayan burkulma sınır durumunda, Denk.(9.11) ve Denk.(9.19)’da kullanılacak
 olan, azaltılmış akma gerilmesi, FL, Denk.(9.12a) ve Denk.(9.12b)’de verilmiştir.
                   Wext
-                        0.7            için   FL  0.7 Fy                                           (9.12a)
+                       ≥ 0.7            için   FL  0.7 Fy                                           (9.12a)
                   Wexc
                   Wext                                   Wext
-                        0.7            için   FL  Fy         0.5Fy                                (9.12b)
+                       < 0.7            için   FL  Fy        ≥ 0.5Fy                                (9.12b)
                   Wexc                                   Wexc
 (c) Lb > Lr olması durumunda, karakteristik eğilme momenti dayanımı, Mn, Denk.(9.13) ile
     belirlenecektir.
@@ -4219,7 +4219,7 @@ Denk(9.16b) ile verilmektedir.
 
 Denk.(9.16a) ve Denk.(9.16b)’de kullanılan plastik eğilme momenti, Mp, Denk.(9.17) ile
 verilen değeri aşmamalıdır.
-                   M p  FyWpx  1.6FyWexc                                                   (9.17)
+                   M p  FyWpx ≤ 1.6FyWexc                                                   (9.17)
 (2) Iyc / Iy ≤ 0.23 olması durumunda Rpc = 1.0 olarak alınacaktır.
 Lp ve Lr sınır uzunlukları ise Denk.(9.18) ve Denk.(9.19) ile belirlenecektir.
                                 E
@@ -4318,7 +4318,7 @@ Wexc : Basınç bölgesi için x-ekseni etrafında elastik mukavemet momenti.
 
 kc                                                       
       : Rijitleştirilmemiş narin elemanlar için katsayı, 0.35  kc  4                 
-                                                                           h / tw  0.76 .
+                                                                           h / tw ≤ 0.76 .
 
 h     : Bölüm 5.4.1.2’de tanımlanan enkesit ölçüsü.
 hc    : Bölüm 5.4.1.2’de tanımlanan enkesit ölçüsü.
@@ -4381,12 +4381,12 @@ Burada etkin atalet yarıçapı, it, Bölüm 9.4’te tanımlandığı gibidir.
 Eğilme dayanımı azaltma katsayısı, Rpg, Denk.(9.31) ile verilmektedir.
 
                                     aw      h        E 
-                  Rpg  1                   c  5.7      1.0                        (9.31)
+                  Rpg  1                   c  5.7     ≤ 1.0                        (9.31)
                                1200  300aw  tw     Fy 
 
 Denk.(9.31)’de kullanılacak olan aw değeri, Denk.(9.32) ile verilen sınır değeri aşamaz.
                           hctw
-                  aw             10                                                   (9.32)
+                  aw            ≤ 10                                                   (9.32)
                           bfctfc
 9.5.2 – Basınç Başlığı Yerel Burkulma Sınır Durumu
 Basınç başlığının yerel burkulma sınır durumunda karakteristik eğilme momenti dayanımı, Mn
@@ -4434,7 +4434,7 @@ Wexc : Basınç bölgesi için x-ekseni etrafında elastik mukavemet momenti.
 
 kc                                                             
       : Rijitleştirilmemiş narin elemanlar için katsayı, 0.35  kc  4                 
-                                                                           h / tw  0.76 .
+                                                                           h / tw ≤ 0.76 .
 
 Lb    : Basınç başlığında yanal yerdeğiştirmenin ve enkesit burulmasının önlendiği noktalar
       arasındaki eleman uzunluğu (stabilite bağlantısı ile desteklenmeyen eleman uzunluğu).
@@ -4456,7 +4456,7 @@ eğilme momenti dayanımı, Mn, aşağıda verilen esaslar doğrultusunda hesapl
 küçüğü olarak alınacaktır.
 9.6.1 – Akma Sınır Durumu
 Akma sınır durumu için karakteristik moment dayanımı, Mn, Denk.(9.39) ile belirlenecektir.
-                   M n  M p  FyWpy  1.6FyWey                                     (9.39)
+                   M n  M p  FyWpy ≤ 1.6FyWey                                     (9.39)
 
 9.6.2 – Yerel Burkulma Sınır Durumu
 (a) Enkesitin başlık parçalarının Tablo 5.1B’ye göre, kompakt olma koşulunu sağlaması
@@ -4561,7 +4561,7 @@ tw    : Gövde kalınlığı.
 
 9.8   BORU ENKESİTLİ ELEMANLAR
 
-Çap / kalınlık oranı, (D/t)  0.45E / Fy koşulunu sağlayan ve Tablo 5.1B’e göre kompakt,
+Çap / kalınlık oranı, (D/t) ≤ 0.45E / Fy koşulunu sağlayan ve Tablo 5.1B’e göre kompakt,
 kompakt olmayan veya narin sınıfında olan boru enkesitli elemanların karakteristik eğilme
 momenti dayanımı, Mn, aşağıda verilen esaslar doğrultusunda hesaplanan değerlerin küçüğü
 olarak alınacaktır. Yukarıdaki koşulları sağlamayan elemanlar bu bölümün kapsamı
@@ -4616,7 +4616,7 @@ belirlenecektir.
 Akma momenti, My = FyWex, olmak üzere, plastik eğilme momenti dayanımı, Mp, aşağıda
 tanımlanmaktadır.
 (a)   T-enkesitin gövdesi veya çift korniyer enkesitin gövde kolları çekme etkisinde ise,
-                  M p  FyWpx  1.6M y                                                (9.53a)
+                  M p  FyWpx ≤ 1.6M y                                                (9.53a)
 (b)   T-enkesitin gövdesi basınç etkisinde ise,
                   Mp  My                                                             (9.53b)
 
@@ -4702,7 +4702,7 @@ doğrultusunda elde edilecektir.
                                                                                                  65
 
                                                     f   pf 
-                  M n  M p   M p  0.7 FyWexc                1.6M y
+                  M n  M p   M p  0.7 FyWexc               ≤ 1.6M y
                                                       
                                                                                              (9.61)
                                                    rf      pf 
@@ -4726,11 +4726,11 @@ Wexc : Basınç bölgesi için elastik mukavemet momenti.
                   M n  FcrWex                                                               (9.63)
 Kritik gerilme, Fcr, T-enkesitin (d / tw) oranına bağlı olarak, Denk.(9.64a), Denk.(9.64b) ve
 Denk.(9.64c) ile verilmiştir.
-               d / tw  0.84 E / Fy      için       Fcr  Fy                                 (9.64a)
+               d / tw ≤ 0.84 E / Fy      için       Fcr  Fy                                 (9.64a)
 
-0.84 E / Fy  d / tw  1.52 E / Fy       için   Fcr  1.43  0.515(d / tw ) Fy / E  Fy   (9.64b)
+0.84 E / Fy  d / tw ≤ 1.52 E / Fy       için   Fcr  1.43  0.515(d / tw ) Fy / E  Fy   (9.64b)
 
-               d / tw  1.52 E / Fy      için   Fcr  1.52E (d / tw )2                       (9.64c)
+               d / tw > 1.52 E / Fy      için   Fcr  1.52E (d / tw )2                       (9.64c)
 
 (b) Çift korniyer enkesitlerde gövde kollarının basınç etkisinde olması durumunda,
     karakteristik eğilme momenti dayanımı, Mn, Bölüm 9.10.3’e göre belirlenecektir.
@@ -4765,15 +4765,15 @@ dönmeye karşı sürekli olarak desteklenmediği durumda, karakteristik eğilme
 dayanımı, Mn, aşağıda tanımlandığı gibi belirlenecektir. Zayıf asal eksen etrafında eğilme
 etkisi için yanal burulmalı burkulma sınır durumunun göz önüne alınmasına gerek yoktur.
         My
-(a)           1.0 için karakteristik      eğilme     momenti       dayanımı,   Mn,   Denk.(9.66)     ile
+(a)          ≤ 1.0 için karakteristik      eğilme     momenti       dayanımı,   Mn,   Denk.(9.66)     ile
         M cr
       hesaplanacaktır.
                                       My 
-                    M n  1.92  1.17       M y  1.5M y                                   (9.66)
+                    M n  1.92  1.17       M y ≤ 1.5M y                                   (9.66)
                                      M cr 
 
         My
-(b)           1.0 için karakteristik      eğilme     momenti       dayanımı,   Mn,   Denk.(9.67)     ile
+(b)          > 1.0 için karakteristik      eğilme     momenti       dayanımı,   Mn,   Denk.(9.67)     ile
         M cr
       hesaplanacaktır.
                                      M 
@@ -4843,7 +4843,7 @@ korniyerler için βw = 0 olarak alınacaktır, (Şekil 9.2).
 Buradaki terimler aşağıda açıklanmıştır.
 t    : Korniyerin kol kalınlığı.
 b    : Korniyerin kol uzunluğu.
-Cb   : Denk.(9.1)’e göre hesaplanan moment düzeltme katsayısı, ( Cb 1.5 olarak alınacaktır)
+Cb   : Denk.(9.1)’e göre hesaplanan moment düzeltme katsayısı, ( Cb ≤1.5 olarak alınacaktır)
 Lb   : Stabilite elemanlarının desteklediği noktalar arasındaki eleman uzunluğu.
 iz   : Zayıf asal eksen etrafındaki atalet yarıçapı.
 A    : Korniyerin enkesit alanı.
@@ -4893,18 +4893,18 @@ doğrultusunda hesaplanan değerlerin küçüğü olarak alınacaktır.
 Dairesel enkesitli elemanlar ile zayıf asal eksenleri etrafında eğilme momenti etkisindeki
 dikdörtgen enkesitli elemanların akma sınır durumu için karakteristik eğilme momenti
 dayanımı, Mn, Denk.(9.74) ile belirlenecektir.
-                  M n  M p  FyWp  1.6M y                                         (9.74)
+                  M n  M p  FyWp ≤ 1.6M y                                         (9.74)
 
 9.11.2 – Yanal Burulmalı Burkulma Sınır Durumu
 Yanal burulmalı burkulma sınır durumu için karakteristik eğilme momenti dayanımı, Mn,
 aşağıda tanımlandığı şekilde belirlenecektir.
 (a) Dairesel enkesitli elemanlarda, kuvvetli asal eksenleri etrafında eğilme etkisindeki
-    dikdörtgen enkesitli elemanlarda Lb d / t 2  0.08( E / Fy ) olması halinde ve zayıf asal
+    dikdörtgen enkesitli elemanlarda Lb d / t 2 ≤ 0.08( E / Fy ) olması halinde ve zayıf asal
     eksenleri etrafında eğilme etkisindeki dikdörtgen enkesitli elemanlarda bu sınır durumun
     göz önüne alınmasına gerek yoktur. Bu durumda karakteristik eğilme momenti dayanımı,
     Mn, Denk.(9.74) ile belirlenir.
 (b) Kuvvetli asal eksenlerinde eğilme etkisindeki dikdörtgen enkesitli elemanlarda
-    0.08( E / Fy )  Lb d / t 2  1.9( E / Fy ) olması durumunda karakteristik eğilme momenti
+    0.08( E / Fy )  Lb d / t 2 ≤ 1.9( E / Fy ) olması durumunda karakteristik eğilme momenti
     dayanımı, Mn, Denk.(9.75) ile belirlenecektir.
 
 
@@ -4914,7 +4914,7 @@ aşağıda tanımlandığı şekilde belirlenecektir.
                   M n  Cb 1.52  0.274  b2   M y  M p                           (9.75)
                                          t E
 (c) Kuvvetli asal eksenlerinde eğilme etkisindeki dikdörtgen enkesitli elemanlarda
-    Lb d / t 2  1.9( E / Fy ) olması durumunda ise, karakteristik eğilme momenti dayanımı, Mn,
+    Lb d / t 2 > 1.9( E / Fy ) olması durumunda ise, karakteristik eğilme momenti dayanımı, Mn,
     Denk.(9.76) ile hesaplanacaktır.
                                   1.9 ECb 
                   M n  FcrWex              W  Mp
@@ -4973,23 +4973,23 @@ Afg    : Bölüm 5.4.3 (a) esas alınarak belirlenen çekme başlığı kayıps�
 Afn    : Bölüm 5.4.3 (b) esas alınarak belirlenen çekme başlığı net enkesit alanı.
 Wex : x-ekseni etrafındaki en küçük elastik mukavemet momenti.
 Yt     : Çelik akma gerilmesinin çekme dayanımına oranı ile belirlenen düzeltme katsayısı
-       =1.0 (Fy / Fu  0.8 için)
+       =1.0 (Fy / Fu ≤ 0.8 için)
        =1.1 (Fy / Fu > 0.8 için)
 9.13.2 – I-Enkesitli Eğilme Elemanları
 Tek simetri eksenine sahip I-enkesitli eğilme elemanları aşağıda verilen koşulu sağlayacaktır.
                              I yc
-                     0.1            0.9                                                  (9.82)
+                     0.1           ≤ 0.9                                                  (9.82)
                              Iy
 I-enkesitin, Tablo 5.1B’ye göre narin gövde parçalı olması durumunda ise bu koşula ek
 olarak, aşağıda verilen koşul da sağlanacaktır.
       a                 h               E
-(a)      1.5 için                12.0                                                  (9.83a)
+(a)     ≤ 1.5 için                12.0                                                  (9.83a)
       h                  tw maks        Fy
 
       a                 h               E
-(b)      1.5 için                0.40                                                  (9.83b)
+(b)     > 1.5 için                0.40                                                  (9.83b)
       h                  tw maks        Fy
-Rijitlik levhalarının kullanılmadığı durumda, (h / tw)  260 olmalıdır. Ayrıca, gövde alanı
+Rijitlik levhalarının kullanılmadığı durumda, (h / tw) ≤ 260 olmalıdır. Ayrıca, gövde alanı
 basınç başlığı alanının 10 katını aşmayacaktır.
 Buradaki terimler aşağıda açıklanmıştır.
 Iyc : Basınç başlığının y-ekseni etrafındaki atalet momenti.
@@ -5062,7 +5062,7 @@ desteklenmeyen uzunluğu, Lb, aşağıda verilen Lm değerlerini aşmayacaktır.
 (b) Kuvvetli eksenleri etrafında eğilme momenti etkisindeki simetrik kutu enkesitler ve
     dikdörtgen dolu enkesitler:
                                      M   E           E
-                   Lm  0.17  0.10  1     iy  0.10   iy                         (9.86)
+                   Lm  0.17  0.10  1     iy ≥ 0.10   iy                         (9.86)
                                                           Fy 
                                      M 2    Fy        
 Buradaki terimler aşağıda açıklanmıştır.
@@ -5108,29 +5108,29 @@ kesme kuvveti dayanımı, Vn, aşağıda verilen esaslar doğrultusunda Denk.(10
 hesaplanacaktır.
                  Vn  0.6Fy Aw Cv1                                                    (10.1)
 
-(a) I-enkesitli hadde profillerinin gövdelerinde, h / tw  2.24 E / Fy olması durumunda,
+(a) I-enkesitli hadde profillerinin gövdelerinde, h / tw ≤ 2.24 E / Fy olması durumunda,
 
                           ϕv = 1.00 (YDKT)        veya             Ωv=1.50 (GKT)
     ve Cv1=1.0 olarak alınacaktır.
 (b) Tüm diğer I-enkesitli ve U-enkesitli elemanlarda, Cv1 katsayısı aşağıda tanımlandığı gibi
     alınacaktır.
-           h / tw  1.10 kv E / Fy   için Cv1  1.0                                   (10.2a)
+           h / tw ≤ 1.10 kv E / Fy   için Cv1  1.0                                   (10.2a)
 
                                                   1.10 kv E / Fy
-           h / tw  1.10 kv E / Fy   için Cv1                                        (10.2b)
+           h / tw > 1.10 kv E / Fy   için Cv1                                        (10.2b)
                                                           h / tw
 Gövde levhası burkulma katsayısı, kv aşağıda tanımlanmıştır.
 (1) Gövdede düşey ara rijitlik levhalarının kullanılmadığı durumda,
                  kv = 5.34                                                            (10.3a)
 (2) Gövdede düşey ara rijitlik levhalarının kullanılması durumunda
                                                  5
-                  a h  3.0 için kv  5                                              (10.3b)
+                  a h ≤ 3.0 için kv  5                                              (10.3b)
                                              ( a / h) 2
 
 
                                                                                                74
 
-                      a h  3.0 için kv  5.34                                         (10.3c)
+                      a h > 3.0 için kv  5.34                                         (10.3c)
 Buradaki terimler aşağıda açıklanmıştır.
 Vn     : Karakteristik kesme kuvveti dayanımı.
 Fy     : Yapısal çelik karakteristik akma gerilmesi.
@@ -5146,22 +5146,22 @@ tw     : Gövde kalınlığı.
 Cv1    : Gövde kesme kuvveti dayanım katsayısı.
 10.2.2 – Çekme Alanı Katkısı Dikkate Alındığında Kesme Kuvveti Dayanımı
 Kesme kuvveti dayanımının hesabında çekme alanı katkısı, gövde düzleminde kesme kuvveti
-etkisinde olan I- ve U-enkesitlerde, a / h  3 olacak şekilde rijitlik levhaları kullanılarak
+etkisinde olan I- ve U-enkesitlerde, a / h ≤ 3 olacak şekilde rijitlik levhaları kullanılarak
 gövde panellerinin oluşturulması koşulu ile sadece iç gövde panellerinde göz önüne
 alınacaktır.
 Karakteristik kesme kuvveti dayanımı, Vn, aşağıda verildiği şekilde hesaplanacaktır.
-(a) h / tw  1.10 kv E / Fy için
+(a) h / tw ≤ 1.10 kv E / Fy için
 
                       Vn  0.6Fy Aw                                                    (10.4)
 
-(b) h / tw  1.10 kv E / Fy için
+(b) h / tw > 1.10 kv E / Fy için
 
 (1) Aşağıdaki koşulların sağlanması durumunda,
-(i) 2 Aw / ( Afc  Aft )  2.5
+(i) 2 Aw / ( Afc  Aft ) ≤ 2.5
 
-(ii) h / bfc  6.0
+(ii) h / bfc ≤ 6.0
 
-(iii) h / bft  6.0
+(iii) h / bft ≤ 6.0
 
                                                  1  Cv2          
                       Vn  0.6 Fy Aw  Cv2                                           (10.5a)
@@ -5182,17 +5182,17 @@ Karakteristik kesme kuvveti dayanımı, Vn, aşağıda verildiği şekilde hesap
                                                                                                 75
 
 Burada Cv2, aşağıda tanımlandığı şekilde göz önüne alınacaktır.
-(i) h / tw  1.10 kv E / Fy        için
+(i) h / tw ≤ 1.10 kv E / Fy        için
 
                     Cv2  1.0                                                          (10.6a)
 
-(ii) 1.10 kv E / Fy  h / tw  1.37 kv E / Fy için
+(ii) 1.10 kv E / Fy  h / tw ≤ 1.37 kv E / Fy için
 
                             1.10 kv E / Fy
                     Cv2                                                               (10.6b)
                                   h / tw
 
-(iii) h / tw  1.37 kv E / Fy      için
+(iii) h / tw > 1.37 kv E / Fy      için
 
                              1.51kv E
                     Cv2                                                               (10.6c)
@@ -5216,7 +5216,7 @@ Karakteristik kesme kuvveti dayanımının hesabında, Bölüm 10.2.1 ve Bölüm
 belirlenen değerlerin büyüğünün kullanılmasına izin verilmektedir.
 10.2.3 – Düşey Ara Rijitlik Levhaları
 Düşey ara rijitlik levhalarının aşağıdaki koşulları sağlaması gerekmektedir.
-(a) Gövde narinliğinin h / tw  2.46 E / Fy olması durumunda veya çekme alanı katkısı göz
+(a) Gövde narinliğinin h / tw ≤ 2.46 E / Fy olması durumunda veya çekme alanı katkısı göz
       önüne alınmaksızın, kv = 5.34 alınarak Bölüm 10.2.1’e göre hesaplanan kayma dayanımı
       yeterli ise kiriş gövdesinde ara rijitlik levhaları kullanmaya gerek yoktur.
 (b) Düşey ara rijitlik levhalarının tekil yük veya mesnet tepkisini aktarmak amacıyla değil,
@@ -5238,7 +5238,7 @@ Düşey ara rijitlik levhalarının aşağıdaki koşulları sağlaması gerekme
 (d) Rijitlik levhasının b / t oranı, Denk.(10.7) ile verilen değer ile sınırlandırılacaktır.
 
                     b         E
-                       0.56                                                                 (10.7)
+                      ≤ 0.56                                                                 (10.7)
                      t st    Fyst
 
 (e) Tek veya çift rijitlik levhası için minimum atalet momenti, Ist, Denk.(10.8) ile verilen
@@ -5252,12 +5252,12 @@ Düşey ara rijitlik levhalarının aşağıdaki koşulları sağlaması gerekme
 
                              2.5            
                     I st2            2
-                                          2  bptw3  0.5bptw3                                (10.10)
+                                          2  bptw3 ≥ 0.5bptw3                                (10.10)
                              ( a / h)       
                     bp  min(a; h)
 
                             V  Vc2 
-                    w   r          0                                                      (10.11)
+                    w   r          ≥0                                                      (10.11)
                            Vc1  Vc2 
 Buradaki terimler aşağıda açıklanmıştır.
 (b / t)st : Rijitlik levhasının genişlik / kalınlık oranı.
@@ -5313,13 +5313,13 @@ Kayma etkisinde burkulma sınır durumu için kritik gerilme, Fcr, Denk.(10.14a)
 Denk.(10.14b) ile hesaplanan kritik gerilmelerin büyüğü olarak alınacaktır.
                               1.60 E
                    Fcr                     5/4
-                                                   0.6 Fy                          (10.14a)
+                                                  ≤ 0.6 Fy                          (10.14a)
                              Lv  D 
                                  
                              D t 
                             0.78E
                    Fcr             3/2
-                                           0.6 Fy                                  (10.14b)
+                                          ≤ 0.6 Fy                                  (10.14b)
                            D
                             
                             t 
@@ -5386,19 +5386,19 @@ Geometrik eksenleri (x ve/veya y) etrafında eğilme etkisindeki çift ve tek si
 elemanlarda eğilme momenti ve eksenel basınç kuvveti etkileşimi Denk.(11.1a) ve Denk.
 (11.1b) ile sınırlandırılacaktır.
       Pr
-(a)       0.2 için
+(a)      ≥ 0.2 için
       Pc
 
                       Pr 8  M rx M ry 
-                                       1.0                                    (11.1a)
+                                      ≤ 1.0                                    (11.1a)
                       Pc 9  M cx M cy 
 
       Pr
-(b)       0.2 için
+(b)      < 0.2 için
       Pc
 
                        Pr  M rx M ry 
-                                       1.0                                    (11.1b)
+                                      ≤ 1.0                                    (11.1b)
                       2 Pc  M cx M cy 
 
 Buradaki terimler aşağıda açıklanmıştır.
@@ -5478,10 +5478,10 @@ ayrı ayrı aşağıda açıklandığı şekilde dikkate alınmasına izin veril
                   Pr            P   M rx 
                                                  2
 
-                      1.5  0.5 r            1.0                               (11.2)
+                      1.5  0.5 r           ≤ 1.0                               (11.2)
                   Pcy           Pcy   Cb M cx 
 
-Mry / Mcy  0.05 olan elemanlar için Bölüm 11.1.1’de verilen esaslar uygulanacaktır.
+Mry / Mcy ≥ 0.05 olan elemanlar için Bölüm 11.1.1’de verilen esaslar uygulanacaktır.
 Buradaki terimler aşağıda açıklanmıştır.
 Lcz   : z-ekseni (boyuna eksen) etrafında burkulma durumunda burkulma boyu (= KzLz).
 Lcy   : y-ekseni etrafında burkulma durumunda burkulma boyu (= KyLy).
@@ -5501,7 +5501,7 @@ gerilmelerin etkileşimi Denk.(11.3) ile sınırlandırılacaktır. Herhangi bir
 elemanlar için Bölüm 11.1’de verilen esaslar yerine, bu bölümde belirtilen kurallar esas
 alınabilir.
                   f ra f rbw f rbz
-                                  1.0                                               (11.3)
+                                 ≤ 1.0                                               (11.3)
                   Fca Fcbw Fcbz
 Buradaki terimler aşağıda açıklanmıştır.
 fra     : YDKT veya GKT yük birleşimleri için, dikkate alınan noktada Bölüm 6 esas
@@ -5568,13 +5568,13 @@ Kritik gerilme, Fcr, aşağıda tanımlanmıştır.
     kritik gerilme, Fcr, olarak alınacaktır.
                               1.23E
                     Fcr                     54
-                                                   0.6 Fy                              (11.5a)
+                                                  ≤ 0.6 Fy                              (11.5a)
                               L D
                                  
                               D t 
                             0.60 E
                     Fcr            32
-                                          0.6 Fy                                       (11.5b)
+                                         ≤ 0.6 Fy                                       (11.5b)
                             D
                              
                              t 
@@ -5592,13 +5592,13 @@ D : Boru enkesitin dış çapı.
 t : Boru enkesitin et kalınlığı, (bk. Bölüm 5.4.2).
 (b) Kutu enkesitli elemanlar için kritik gerilme, Fcr, aşağıdaki denklemler ile belirlenecektir.
 h        E
-   2.45                             için            Fcr  0.6 Fy                       (11.7)
+  ≤ 2.45                             için            Fcr  0.6 Fy                       (11.7)
 t        Fy
 
 
 2.45
        E h
-           3.07
+          ≤ 3.07
                   E
                                      için            Fcr 
                                                                     
@@ -5607,7 +5607,7 @@ t        Fy
                                                                           
                                                                          t
      E h                                                     0.4582 E
-3.07     260                       için            Fcr            2                  (11.9)
+3.07    ≤ 260                       için            Fcr            2                  (11.9)
      Fy t                                                      h
                                                                 
                                                                t
@@ -5631,7 +5631,7 @@ Tr’nin Tc’nin %20’sini aşması halinde ise bu etkileşim, göz önüne al
 Denk.(11.11) ile sınırlandırılacaktır.
                                            2
                     Pr M r   Vr Tr 
-                                1.0                                           (11.11)
+                               ≤ 1.0                                           (11.11)
                     Pc M c   Vc Tc 
 Buradaki terimler aşağıda açıklanmıştır.
 Pr    : YDKT veya GKT yük birleşimleri için Bölüm 6 esas alınarak elde edilen gerekli
@@ -5677,7 +5677,7 @@ başlıklarda, bulon deliklerinin bulunduğu enkesitte, başlığın çekme etki
 (kırılma) dayanımı Denk.(11.13) ile verilen koşulu sağlayacaktır. Bu koşul, eğilme momenti
 ve eksenel kuvvet nedeniyle çekme etkisindeki her bir başlık için ayrı ayrı kontrol edilecektir.
                   Pr M rx
-                          1.0                                                        (11.13)
+                         ≤ 1.0                                                        (11.13)
                   Pc M cx
 Buradaki terimler aşağıda açıklanmıştır.
 Pr   : Bulon deliklerinin bulunduğu enkesitin YDKT veya GKT yük birleşimleri için Bölüm
@@ -5864,7 +5864,7 @@ kompozit elemanların tasarımına ilişkin kurallar yer almaktadır.
     daha fazla olamaz.
 (c) Denk.(12.2) ile tanımlanan boyuna donatı oranı, sr’nin minimum değeri 0.004 olacaktır.
                            Asr
-                   ρsr         0.004                                                  (12.2)
+                   ρsr        ≥ 0.004                                                  (12.2)
                            Ag
 Buradaki terimler aşağıda açıklanmıştır.
 Ag : Kompozit elemanın toplam enkesit alanı.
@@ -5878,10 +5878,10 @@ alınarak, Denk.(12.3) veya Denk.(12.4) ile hesaplanacaktır.
 
     P                                             Pno
                                                        
-(a) no  2.25         için          Pn  Pno 0.658 Pe                                 (12.3)
+(a) no ≤ 2.25         için          Pn  Pno 0.658 Pe                                 (12.3)
     Pe                                               
       Pno
-(b)        2.25   için          Pn = 0.877Pe                                           (12.4)
+(b)       > 2.25   için          Pn = 0.877Pe                                           (12.4)
       Pe
 
 
@@ -5903,7 +5903,7 @@ Ec    : Beton elastisite modülü Denk.(12.1).
  EI e  Es Is  Esr Isr  C1Ec Ic                                                   (12.6)
 
                A  Asr 
-C1  0.25  3  s          0.7
+C1  0.25  3  s         ≤ 0.7
                A 
                   g    
 Es    : Yapısal çelik elastisite modülü (200000 MPa).
@@ -5999,7 +5999,7 @@ Denk.(12.15) ile hesaplanacaktır.
  EI e  Es Is  Esr Isr  C3 Ec I c                                             (12.15)
 Buradaki terimler aşağıda açıklanmıştır.
                A  Asr 
-C3  0.45  3  s          0.9
+C3  0.45  3  s         ≤ 0.9
                A 
                   g    
 Ac     : Beton enkesit alanı.
@@ -6064,7 +6064,7 @@ hesaplanabilir.
                                                                   I   I              (12.17b)
                                    min( As Fy , 0.85 f ck Ac )         
 
-Denk.(12.17b)’de  Qn / min( As Fy ;0.85 f ck Ac )   0.50 olacaktır.
+Denk.(12.17b)’de  Qn / min( As Fy ;0.85 f ck Ac )  ≥ 0.50 olacaktır.
 
 Buradaki terimler aşağıda açıklanmıştır.
 I     : Kompozit kiriş enkesiti atalet momenti.
@@ -6108,7 +6108,7 @@ isimlendirilir.
 Pozitif tasarım eğilme momenti dayanımı, bMn, (YDKT) veya pozitif güvenli eğilme momenti
 dayanımı, Mn/b, (GKT) için karakteristik eğilme momenti dayanımı, Mn, aşağıdaki koşullar
 esas alınarak belirlenecektir.
-(a) h / tw  3.76 E / Fy olması durumunda, karakteristik eğilme momenti dayanımı, Mn,
+(a) h / tw ≤ 3.76 E / Fy olması durumunda, karakteristik eğilme momenti dayanımı, Mn,
       akma sınır durumu için, kompozit enkesitte plastik gerilme dağılımı yöntemi ile
       belirlenecektir.
 
@@ -6182,7 +6182,7 @@ fck    : Beton karakteristik basınç dayanımı.
 b      : Beton döşeme etkin genişliği.
 Denk.(12.20b)’de betonarme döşemenin etkin genişliği içindeki boyuna donatı alanının
 katkısı da göz önüne alınabilir.
-(b) h / tw  3.76 E / Fy     olması durumunda, yerel burkulma nedeniyle, plastik eğilme
+(b) h / tw > 3.76 E / Fy     olması durumunda, yerel burkulma nedeniyle, plastik eğilme
       momenti dayanımına ulaşılamamaktadır. Bu durumda, karakteristik eğilme momenti
       dayanımı, Mn, yapım aşamasında geçici desteklerin etkisi aşağıda belirtildiği gibi göz
       önüne alınarak, elastik gerilme dağılımı yöntemi ile, çelik elemanın en dış lifinde akma
@@ -6258,14 +6258,14 @@ negatif eğilme momenti dayanımı Bölüm 12.4.2.2’ye göre belirlenecektir.
                                  min. 12mm
                                                                min. 50mm
 
-                                                               hr  75mm
+                                                               hr ≤ 75mm
                                          wr   min. 38mm
                                       min. 50mm
 
                                  min. 12mm
                                                                min. 50mm
 
-                                                               hr  75mm
+                                                               hr ≤ 75mm
                                          wr    min. 38mm
                                       min. 50mm
 
@@ -6546,14 +6546,14 @@ Eksenel kuvvet ve iki eksenli eğilme etkisindeki kompozit elemanlarda, bu yönt
 basitleştirilerek, A, C ve B noktaları arasında doğrusal enterpolasyon ile elde edilen
 aşağıdaki etkileşim ifadeleri kullanılacaktır.
                                 M rx M ry
-Pr  PC   durumunda                       1.0                                                  (12.28a)
+Pr  PC   durumunda                      ≤ 1.0                                                  (12.28a)
                                 M Cx M Cy
 
 
                                                                                                       104
 
                             Pr  PC M rx M ry
-Pr  PC    durumunda                         1.0                               (12.28b)
+Pr  PC    durumunda                        ≤ 1.0                               (12.28b)
                             PA  PC M Cx M Cy
 Buradaki terimler aşağıda açıklanmıştır.
 Pr    : YDKT veya GKT yük birleşimleri altında gerekli eksenel basınç kuvveti dayanımı.
@@ -6712,7 +6712,7 @@ h2 bf                                                             As : Çelik en
 h2/2                                                              Wcn  h1hn2  Wsn
                                                     PTE
                                                                    tw       bf 
-                                                                   2  hn  2  için
+                                                                   2  hn ≤ 2  için
                                                                                
                  D                                                       0.85 f ck  Ac  As  2tf b f   2 Fy  As  2tf bf 
                                                                   hn 
@@ -6721,7 +6721,7 @@ h2/2                                                              Wcn  h1hn2 
                                                                   Wsn  Wpy  2tf  f  hn  f  hn 
                                                                                   2        2      
   hn                                                PTE                 bf 
-                                                    TE             hn  2  için
+                                                    TE             hn > 2  için
                                                                            
                                                                         0.85 f ck  Ac  As   2Fy As
                                                                   hn 
@@ -7040,9 +7040,9 @@ Fin   : Karakteristik aderans gerilmesi .
 
                                                                                          112
 
-Fin  2100  t / H 2   0.7MPa (Kutu enkesitler için).
+Fin  2100  t / H 2  ≤ 0.7MPa (Kutu enkesitler için).
 
-Fin  5300  t / D2   1.4MPa (Boru enkesitler için).
+Fin  5300  t / D2  ≤ 1.4MPa (Boru enkesitler için).
 
 H     : Kutu enkesitin büyük boyutu, (mm).
 D     : Boru enkesitin dış çapı, (mm).
@@ -7136,7 +7136,7 @@ Rp      : Bir katsayı.
 Aşağıdaki durumlarda bu katsayı Rp = 0.75 olarak alınacaktır.
 (a) Doğrudan çelik profile kaynaklanan başlıklı çelik ankrajlarda.
 (b) Başlıklı çelik ankrajların, hadveleri çelik kiriş boyuna eksenine dik olarak yerleştirilen
-    çelik döşeme sacının oluşturduğu kompozit döşeme içinde kalması ve eog  50mm olması
+    çelik döşeme sacının oluşturduğu kompozit döşeme içinde kalması ve eog ≥ 50mm olması
     durumunda.
 (c) Başlıklı çelik ankrajların, çelik döşeme sacını veya besleme elemanı olarak kullanılan
     çelik levhaları geçerek ve hadveleri çelik kiriş boyuna eksenine paralel olarak yerleştirilen
@@ -7163,10 +7163,10 @@ eog :     Başlıklı çelik ankraj gövdesinin kenarından itibaren hadve yüks
                            Döşeme sacı hadvelerinin kirişe
                            paralel olarak yerleştirilmesi durumu
                                           wr
-                                               1.5                 1.00   0.75
+                                              ≥ 1.5                 1.00   0.75
                                            hr
                                             wr
-                                                1.5                0.85** 0.75
+                                               < 1.5                0.85** 0.75
                                             hr
                            Döşeme sacı hadvelerinin kirişe dik
                            olarak yerleştirilmesi durumu
@@ -7180,7 +7180,7 @@ eog :     Başlıklı çelik ankraj gövdesinin kenarından itibaren hadve yüks
                            **
                                : Başlıklı tek çelik ankraj için.
                            *
-                               : eog  50mm için Rp = 0.75 olarak alınabilir.
+                               : eog ≥ 50mm için Rp = 0.75 olarak alınabilir.
 12.8.2.2 – Çelik U-Profil Ankrajların Dayanımı
 Beton içine gömülü bir U-profil ankrajın karakteristik kayma dayanımı, Qn, Denk.(12.36) ile
 hesaplanacaktır.
@@ -7255,9 +7255,9 @@ uygulama sınırları Tablo 12.7’de özetlenmiştir.
 çapları, gövde çaplarının 1.6 katına eşit veya daha büyük olacaktır.
                TABLO 12.7 – hsa/dsa ORANLARI İÇİN SINIR KOŞULLAR
                   Yükleme Durumu                                          hsa / dsa
-                  Kayma Etkisi                                          hsa / dsa  5
-                  Çekme Etkisi                                          hsa / dsa  8
-                  Kayma ve Çekmenin Birlikte Ortak Etkisi               hsa / dsa  8
+                  Kayma Etkisi                                          hsa / dsa ≥ 5
+                  Çekme Etkisi                                          hsa / dsa ≥ 8
+                  Kayma ve Çekmenin Birlikte Ortak Etkisi               hsa / dsa ≥ 8
                   hsa / dsa : Başlıklı çelik ankrajın toplam yüksekliğinin çapına oranı.
 
 12.8.3.1 – Kompozit Etkileşim İçin Başlıklı Çelik Ankrajların Kayma Dayanımı
@@ -7319,7 +7319,7 @@ başlıklı çelik ankrajın kayma ve çekmenin ortak etkisinde etkileşimli day
                   t = 0.75 (YDKT)         veya       t = 2.00 (GKT)
 alınarak, Denk.(12.39) ile sınırlandırılacaktır.
                     Q 5 3  Q  5 3 
-                    rt    rv    1.0                                         (12.39)
+                    rt    rv   ≤ 1.0                                         (12.39)
                     Qct   Qcv  
 Buradaki terimler aşağıda açıklanmıştır.
 Qrv   : YDKT veya GKT yük birleşimleri altında gerekli kesme kuvveti dayanımı.
@@ -7601,12 +7601,12 @@ alınarak belirlenecektir.
      TABLO 13.3 – KISMİ PENETRASYONLU KÜT KAYNAKLARIN MİNİMUM
                            ETKİN KALINLIKLARI
              Birleşen İnce Elemanın Kalınlığı, t (mm)            Minimum Etkin Kalınlık,a (mm)
-                               t6                                            3
-                             6 < t  13                                       5
-                            13 < t  19                                       6
-                            19 < t  38                                       8
-                            38 < t  57                                      10
-                            57 < t  150                                     13
+                               t≤6                                            3
+                             6 < t ≤ 13                                       5
+                            13 < t ≤ 19                                       6
+                            19 < t ≤ 38                                       8
+                            38 < t ≤ 57                                      10
+                            57 < t ≤ 150                                     13
                               150 < t                                        16
        a
          : bk.Tablo 13.1
@@ -7638,9 +7638,9 @@ köşe kaynaklar için geçerli değildir.
          TABLO 13.4 – KÖŞE KAYNAKLARIN MİNİMUM KALINLIKLARI
                Birleşen İnce Elemanın Kalınlığı, t            Minimum Köşe Kaynak Kalınlığı,a
                                (mm)                                      (mm)
-                                t6                                        3.0
-                             6 < t  13                                    3.5
-                            13 < t  19                                    4.0
+                                t≤6                                        3.0
+                             6 < t ≤ 13                                    3.5
+                            13 < t ≤ 19                                    4.0
                                19 < t                                      5.5
       a
         : Tek geçişli kaynaklar kullanılmalıdır.
@@ -7672,8 +7672,8 @@ her birinin uzunluğu kaynaklar arası dik uzaklıktan daha küçük olamaz, (Ş
                    Şekil 13.3 – Sadece boyuna kaynak uygulanan uç birleşimi
 Elemanların kaynaklı uç birleşimlerinde etkin kaynak uzunluğu aşağıdaki koşullar dikkate
 alınarak hesaplanacaktır.
-                    L  150a için        Le  L
-                   150a  L  400a için Le  βL                    β=1.2  0.0014  L a   1.0
+                    L ≤ 150a için        Le  L
+                   150a  L ≤ 400a için Le  βL                    β=1.2  0.0014  L a  ≤ 1.0
                    400a  L için Le  250a
 Buradaki terimler aşağıda açıklanmıştır.
 L : Kaynak uzunluğu.
@@ -7751,20 +7751,20 @@ tutularak izin verilebilir.
 
                                          a
                                         .5
-                                     1
+                                     ≥1
 
 
 
 
                                                                         a
                                                                         .5
-                                                                       1
+                                                                       ≥1
               Şekil 13.6 – Çekme etkisindeki bir elemana köşe kaynaklı bağlantı
 (b) Mafsallı bağlantıların teşkilinde kullanılan elemanların, uç dönüşleri yapılarak uygulanan
     köşe kaynaklarının dönüş uzunlukları, kaynak kalınlığının 5 katını ve kenar uzunluğun
     yarısını aşamaz, (Şekil 13.7).
                                                             a
-                                                 ş    5
+                                                 ş   ≤  5
                                               nü
                                            Dö
                                      3a
@@ -7786,12 +7786,12 @@ tutularak izin verilebilir.
 
 
                                                                                   .5a
-                                                                             1
+                                                                             ≤1
 
 
 
                                                                  .5a
-                                                            1
+                                                            ≤1
 
 
      Şekil 13.8 – Bir düzlemin farklı yüzeylerindeki köşe kaynaklar için uygulama detayı
@@ -8128,7 +8128,7 @@ pulların kullanılması gerekiyorsa, bu pullar levha pulların en dış yüzeyi
 
 13.3.6 – Delikler Arası Minimum Uzaklık
 Standart dairesel, büyük dairesel ve oval deliklerin merkezleri arasındaki uzaklık, s,
-karakteristik bulon çapı d’nin 3 katından az olmamalıdır, (s  3d). Ancak yerinde
+karakteristik bulon çapı d’nin 3 katından az olmamalıdır, (s ≥ 3d). Ancak yerinde
 uygulanabilirliğinin gösterilmesi koşuluyla, bu uzaklığın, s < 3d olarak belirlenmesine izin
 verilebilir.
 
@@ -8173,7 +8173,7 @@ birleşimler için geçerli değildir.
           mm                                  Kısa Oval Delik      Uzun Oval Delika          Boyuna Eksen
           ≤ 22                   2                    3
            24                    3                    3                   0.75d                    0
-           27                   3                    5
+          ≥ 27                   3                    5
  a
    : Oval delik uzunluğunun izin verilen maksimum değerden (bk. Tablo 13.8) daha kısa olması halinde, C’nin
  maksimum uzunluk ile gerçek oval delik uzunluğu farkının yarısı kadar azaltılmasına izin verilir.
@@ -8256,7 +8256,7 @@ alınarak belirlenecektir.
 Buradaki terimler aşağıda açıklanmıştır.
 Du : Bulon montajı sırasında uygulanan ortalama önçekme kuvvetinin karakteristik minimum
    önçekme kuvvetine oranını gösteren bir katsayı olarak tanımlanır ve 1.0 değerine eşit
-   alınacaktır. Uygunluğu gösterilmek koşuluyla, Du  1.13 olmak üzere, farklı değerler de
+   alınacaktır. Uygunluğu gösterilmek koşuluyla, Du ≤ 1.13 olmak üzere, farklı değerler de
    kullanılabilir.
 ns : Sürtünme etkili kayma düzlemi sayısı.
 Tb : Tablo 13.6’da verilen minimum bulon önçekme kuvveti.
@@ -8388,7 +8388,7 @@ Anv   : Kayma gerilmesi etkisindeki net alan.
 Karakteristik blok kırılma dayanımı, Rn, kesme yüzeyi veya yüzeyleri boyunca akma ve
 kırılma sınır durumları ile çekme yüzeyi boyunca kopma sınır durumları esas alınarak,
 Denk.(13.19) ile hesaplanacaktır.
-                   Rn  0.60Fu Anv  U bs Fu Ant  0.60Fy Agv  U bs Fu Ant            (13.19)
+                   Rn  0.60Fu Anv  U bs Fu Ant ≤ 0.60Fy Agv  U bs Fu Ant            (13.19)
 
 Tasarım blok kırılma dayanımı, Rn (YDKT) veya güvenli blok kırılma dayanımı, Rn/
 (GKT),
@@ -8475,7 +8475,7 @@ bağlantısında kullanılması halinde, kesme kuvveti dayanımı azaltılmadan 
 aktarımını sağlayan bir bulonun, 6mm’den daha kalın besleme levhalarının bağlantısında
 kullanılması halinde ise, aşağıdaki koşullardan biri uygulanacaktır.
 (a) Bulonların kesme kuvveti dayanımı aşağıdaki katsayı ile çarpılarak azaltılacaktır.
-                                    1  0.0154  t  6   0.85
+                                    1  0.0154  t  6  ≥ 0.85
 Buradaki terim aşağıda açıklanmıştır.
 t : Toplam besleme levhası kalınlığı.
 (b) Besleme levhaları ile birleşen elemanlar birbirlerine, bağlanan elemandaki toplam
@@ -8520,7 +8520,7 @@ Denk.(13.22) veya Denk.(13.23) ile aşağıda verildiği şekilde hesaplanacakt�
 (a) Beton yüzey alanının taban levhası alanına eşit olması halinde,
                    Pp  0.85 fck A1                                                 (13.22)
 (b) Beton yüzey alanının taban levhası alanından büyük olması halinde,
-                   Pp  0.85 fck A1 A2 A1  1.7 fck A1                              (13.23)
+                   Pp  0.85 fck A1 A2 A1 ≤ 1.7 fck A1                              (13.23)
 
 Tasarım ezilme dayanımı, cPp (YDKT) veya güvenli ezilme dayanımı, Pp/c (GKT),
                              = 0.65 (YDKT)       veya    = 2.31 (GKT)
@@ -8899,7 +8899,7 @@ Denk.(13.31)’de kırılma çizgisi alanı, Asf, Denk.(13.32) ile tanımlanmakt
                    Asf  2t (a  d / 2)                                             (13.32)
 (c) Ezilme sınır durumu için Bölüm 13.6(a)’da verilen koşullar uygulanacaktır. Milin
     değiştirilebilir olması halinde, ayrıca Denk.(13.33) ile verilen koşul da sağlanacaktır.
-                   Bs  0.6Fy Apb                                                   (13.33)
+                   Bs ≤ 0.6Fy Apb                                                   (13.33)
 (d) Kayıpsız alanda akma sınır durumu için Bölüm 7.2.1’de verilen koşullar esas alınacaktır.
 Buradaki terimler aşağıda açıklanmıştır.
 Fu    : Yapısal çelik karakteristik çekme dayanımı.
@@ -8924,7 +8924,7 @@ Mil deliğinin açılacağı birleşim elemanının boyutları için aşağıdak
     büyük olmalıdır.
 (c) Mil birleşim elemanın geometrisi Şekil 13.11’de verilen boyutlara uygun olmalıdır.
 
-                                                    a                       a  4 3 be    w  2be  d
+                                                    a                       a ≥ 4 3 be    w ≥ 2be  d
                                          c
                                                                   a + d/2                ca
                                                 d           b
@@ -8941,7 +8941,7 @@ Mil deliğinin açılacağı birleşim elemanının boyutları için aşağıdak
 etkileşimi Denk.(13.34) ile sınırlandırılacaktır.
                             2        2
                     M r   Vr 
-                           1                                                              (13.34)
+                           ≤1                                                              (13.34)
                     c   Vc 
                      M
 Buradaki terimler aşağıda açıklanmıştır.
@@ -8954,7 +8954,7 @@ Vc    : Mevcut kesme kuvveti dayanımı, (= Vn veya Vn/).
     Denk.(13.36) ile verilen koşul da sağlanacaktır.
                    M n  1.8We Fym                                                              (13.35)
 
-                   M s  0.8We Fym                                                              (13.36)
+                   M s ≤ 0.8We Fym                                                              (13.36)
 Tasarım eğilme momenti dayanımı, Mn (YDKT) veya güvenli eğilme momenti dayanımı,
 Mn/ (GKT),
                    = 0.75 (YDKT)            veya        = 2.00 (GKT)
@@ -8975,7 +8975,7 @@ alınarak belirlenecektir.
     yüzeyleri arasındaki gerekli ezilme gerilmesi, fr, Denk.(13.38) ile sınırlandırılacaktır.
 
                                  EBs  d h  d 
-                   f r  0.591                      2.5Fy                                               (13.38)
+                   f r  0.591                     ≤ 2.5Fy                                               (13.38)
                                       d 2t
                                              0.5V r           0.5V r
 
@@ -9343,9 +9343,9 @@ Boru ve kutu enkesitli elemanların gerekli dayanımları, Pro ve Mro, birleşim
 gerilmesi etkisindeki tarafı için belirlenecektir.
 
                                 TABLO 14.1.1A –TABLO 14.1.1 İÇİN UYGULAMA SINIRLARI
-Levhadan etkiyen kuvvetin açısı                                                                     30o
+Levhadan etkiyen kuvvetin açısı                                                                    ≥ 30o
                            Levhadan etkiyen eksenel kuvvet veya eğilme momenti etkisindeki T-
-                                                                                                  D/t  50
+                                                                                                  D/t ≤ 50
                            birleşimlerinde
 Boru profil cidarının
   yerel narinliği
@@ -9354,16 +9354,16 @@ Boru profil cidarının
 
 
                            Levhadan etkiyen eksenel kuvvet veya eğilme momenti etkisindeki X-
-                                                                                                  D/t  40
+                                                                                                  D/t ≤ 40
                            birleşimlerinde
 
-                           Levhadan etkiyen kesme kuvveti etkisinde                               D/t  0.11E/Fy
+                           Levhadan etkiyen kesme kuvveti etkisinde                               D/t ≤ 0.11E/Fy
 
-                           Basınç kuvveti etkisindeki kapak levhası birleşiminde                  D/t  0.11E/Fy
+                           Basınç kuvveti etkisindeki kapak levhası birleşiminde                  D/t ≤ 0.11E/Fy
 
-Enine levha birleşimlerinde genişlik oranı                                                        0.2 < Bp/D  1.0
-Akma gerilmesi                                                                                    Fy  360 MPa
-Süneklik                                                                                          Fy/Fu  0.8
+Enine levha birleşimlerinde genişlik oranı                                                        0.2 < Bp/D ≤ 1.0
+Akma gerilmesi                                                                                    Fy ≤ 360 MPa
+Süneklik                                                                                          Fy/Fu ≤ 0.8
 
 
 
@@ -9401,7 +9401,7 @@ ve X-birleşimi                                                       10
         10Bp                                                     = 1.00 (YDKT) veya  = 1.50 (GKT)
 Bep            Bp                                             Kutu enkesit cidarında yerel buruşma
        Bt                                                       T-birleşimlerde levhanın basınç etkisinde olması ve
-k : Kutu enkesitin dış köşe yarıçapı  1.5t                     β = 1.0 için
+k : Kutu enkesitin dış köşe yarıçapı ≥ 1.5t                     β = 1.0 için
                                                                                 3lb 
                                                                 Rn  1.6t 2 1        EFy Qf            (14.1.10)
                                                                              H  3t 
@@ -9510,7 +9510,7 @@ Bağlanan yüzeyin çekme etkisinde olduğu birleşim için
 Qf = 1.0                                                                                   (14.1.5a)
 Bağlanan yüzeyin basınç etkisinde olduğu enine levhalı birleşim için
               U
-Qf  1.3  0.4  1.0                                                                       (14.1.16)
+Qf  1.3  0.4 ≤ 1.0                                                                       (14.1.16)
               
 Bağlanan yüzeyin basınç etkisinde olduğu boyuna levhalı veya kutu enkesitli elemanın gövdesini yararak
 geçen boyuna levhalı birleşim için
@@ -9533,9 +9533,9 @@ tarafı için belirlenecektir.
 
 
                               TABLO 14.1.2A – TABLO 14.1.2 İÇİN UYGULAMA SINIRLARI
-Levhadan etkiyen kuvvetin açısı                                                               30o
+Levhadan etkiyen kuvvetin açısı                                                              ≥ 30o
                            Enine levhalı birleşimlerde kutu enkesitin kuvvet etkisindeki
-                                                                                            B/t veya H/t  35
+                                                                                            B/t veya H/t ≤ 35
 Kutu enkesit cidarının
 
 
@@ -9548,17 +9548,17 @@ Kutu enkesit cidarının
 
 
                            Boyuna levhalı veya kutu enkesitli eleman gövdesini yararak
-                           geçen boyuna levhalı birleşimlerde kutu enkesitin kuvvet         B/t veya H/t  40
+                           geçen boyuna levhalı birleşimlerde kutu enkesitin kuvvet         B/t veya H/t ≤ 40
                            etkisindeki cidarında
                                                                                             (B3t)/t
                            Kesme kuvveti etkisindeki levhalı birleşimlerde kutu enkesitin   veya
                            kuvvet etkisindeki cidarında
-                                                                                            (H3t) /t 1.40 E Fy
+                                                                                            (H3t) /t ≤1.40 E Fy
 
-Enine levhalı birleşimlerinde genişlik oranı                                                0.25 < Bp / B  1.0
+Enine levhalı birleşimlerinde genişlik oranı                                                0.25 < Bp / B ≤ 1.0
 
-Akma gerilmesi                                                                              Fy  360 MPa
-Süneklik                                                                                    Fy /Fu  0.8
+Akma gerilmesi                                                                              Fy ≤ 360 MPa
+Süneklik                                                                                    Fy /Fu ≤ 0.8
 
 
 
@@ -9667,29 +9667,29 @@ Qg   0.2 1   0.5 g                                               
 
 
                 TABLO 14.2.1A –TABLO 14.2.1 İÇİN UYGULAMA SINIRLARI
-Başlık ve örgü elemanları arasındaki dar açı                              30o
+Başlık ve örgü elemanları arasındaki dar açı                             ≥ 30o
 
-K-birleşimlerinde birleşim dışmerkezliği                                0.55  e/D 0.25
+K-birleşimlerinde birleşim dışmerkezliği                                0.55  e/D ≤0.25
 T-birleşimleri, Y-birleşimleri ve K-birleşimlerinde başlık elemanı
-                                                                        D/t  50
+                                                                        D/t ≤ 50
 cidarında yerel narinlik
-X-birleşimlerinde başlık elemanı cidarında yerel narinlik               D/t  40
+X-birleşimlerinde başlık elemanı cidarında yerel narinlik               D/t ≤ 40
 
-Basınç etkisindeki örgü elemanlarının yerel narinliği                   Db /tb  50 ve          Db /tb  0.05E/Fyb
+Basınç etkisindeki örgü elemanlarının yerel narinliği                   Db /tb ≤ 50 ve          Db /tb ≤ 0.05E/Fyb
 T-birleşimleri, Y-birleşimleri, X-birleşimleri ve bindirmeli K-
-                                                                        0.2 < Db /D  1.0
+                                                                        0.2 < Db /D ≤ 1.0
 birleşimlerinde çap oranı
-Ara uzaklıklı K-birleşimlerinde çap oranı                               0.4 < Db /D  1.0
+Ara uzaklıklı K-birleşimlerinde çap oranı                               0.4 < Db /D ≤ 1.0
 
 K-birleşimlerinde ara uzaklık                                            g  tb basınç  tb çekme
 
-Bindirmeli K-birleşimlerinde Ov =lov / lp oranı,                        25%  Ov  100%
+Bindirmeli K-birleşimlerinde Ov =lov / lp oranı,                        25%  Ov ≤ 100%
 
 Bindirmeli K-birleşimlerinde örgü elemanı tasarım et kalınlığı          tb (üst eleman)  tb (alt eleman)
 
-Akma gerilmesi                                                          Fy  360 MPa               Fyb  360 MPa
+Akma gerilmesi                                                          Fy ≤ 360 MPa               Fyb ≤ 360 MPa
 
-Süneklik                                                                Fy /Fu  0.8               Fyb /Fub  0.8
+Süneklik                                                                Fy /Fu ≤ 0.8               Fyb /Fub ≤ 0.8
 
 
 
@@ -9701,7 +9701,7 @@ TABLO 14.2.2 – KUTU ENKESİTLİ ELEMANLARDAN OLUŞAN KAFES SİSTEM
                                                                     Göçme Sınır Durumları ve Birleşimin
                       BirleşimTipi
                                                                       Karakteristik Eksenel Dayanımı
-T-birleşimi, Y- birleşimi ve X-birleşimi                    Başlık elemanı cidarında plastikleşme, β  0.85 için
+T-birleşimi, Y- birleşimi ve X-birleşimi                    Başlık elemanı cidarında plastikleşme, β ≤ 0.85 için
                                                                                2           4 
                                       tb                    Pn sin   Fy t 2                    Qf (14.2.7)
                                                                                1   
@@ -9710,9 +9710,9 @@ T-birleşimi, Y- birleşimi ve X-birleşimi                    Başlık elemanı
                                   P
                                            Bb
                                                              = 1.00 (YDKT)  = 1.50 (GKT)
-                                                            Kayma etkisinde akma (zımbalama), 0.85    1  1 
+                                                            Kayma etkisinde akma (zımbalama), 0.85   ≤ 1  1 
                                                t
-                                                            veya B t  10 için
+                                                            veya B t ≤ 10 için
                                                             Pn sin   0.6FytB  2  2eop 
                                                         H
                                                                                                       (14.2.8)
@@ -9721,7 +9721,7 @@ T-birleşimi, Y- birleşimi ve X-birleşimi                    Başlık elemanı
    P                 T- veya Y- birleşimi için
                      mevcut değildir                        Başlık elemanı cidarında yerel akma, β=1.0 için
                                                             Pn sin   2Fyt  5k  lb               (14.2.9)
-k : Kutu enkesitin dış köşe yarıçapı  1.5t
+k : Kutu enkesitin dış köşe yarıçapı ≥ 1.5t
                                                              = 1.00 (YDKT) veya  = 1.50 (GKT)
 Başlık elemanı cidarında kayma kontrolü için                T-birleşimi veya Y-birleşimi için başlık elemanı
                                                             cidarında yerel buruşma, β=1.0 ve örgü elemanının
@@ -9801,7 +9801,7 @@ Ara uzaklıklı K-birleşimi                                   Başlık elemanı
                                                                      10  Fy t 
                                                             beoi                   Bb  Bb      (14.2.13)
                                                                      B t  Fyb tb 
-                                                            Kare enkesitli örgü elemanları veya B/t  15 için
+                                                            Kare enkesitli örgü elemanları veya B/t ≥ 15 için
                                                             kontrol edilmeyecektir.
 
 
@@ -9820,18 +9820,18 @@ Bindirmeli K-birleşimi                                                   Eşit 
                                                                           = 0.95 (YDKT) veya  = 1.58 (GKT)
  tb          P                            P         Bb
                      j           i
-                                                                          %25  Ov  %50 için
+                                                                          %25  Ov < %50 için
                                                                                           O                                  
                                                         t               Pn,i  Fybi tbi  v  2 H bi  4tbi   beoi  beov     (14.2.17)
                                                                                            50                                
                                      -e
                                                                   H
-                                                                          %50  Ov  %80 için
+                                                                          %50  Ov < %80 için
                                                                           Pn,i  Fybi tbi  2H bi  4tbi  beoi  beov 
                                                          B
                                                                                                                                    (14.2.18)
 Bindirmeli K-birleşimlerinde kuvvetler şekilde
-gösterildiğinin tersi yönde olabilir.                                     %80  Ov  %100 için
+gösterildiğinin tersi yönde olabilir.                                     %80  Ov < %100 için
                                                                           Pn,i  Fybi tbi  2H bi  4tbi  Bbi  beov             (14.2.19)
 
                                                                                    10  Fy t 
@@ -9853,11 +9853,11 @@ Qf = 1.0                                                                        
 
 Başlık elemanında bağlanan yüzeyin basınç etkisinde olduğu T-birleşim, Y-birleşim ve X-birleşim için
                U
-Qf  1.3  0.4  1.0                                                                  (14.1.16)
+Qf  1.3  0.4 ≤ 1.0                                                                  (14.1.16)
                 
 Başlık elemanında bağlanan yüzeyin basınç etkisinde olduğu ara uzaklıklı K-birleşim için
                U
-Qf  1.3  0.4      1.0                                                              (14.2.23)
+Qf  1.3  0.4     ≤ 1.0                                                              (14.2.23)
                ef
 ef   Bb  H b  basınç örgü elemanı   Bb  H b  çekme örgü elemanı  / 4B                                                  (14.2.24)
                                                                          
@@ -9878,49 +9878,49 @@ tarafı için belirlenecektir.
                                                                                                                                               168
 
              TABLO 14.2.2A –TABLO 14.2.2 İÇİN UYGULAMA SINIRLARI
-Başlık ve örgü elemanları arasındaki dar açı                      30o
+Başlık ve örgü elemanları arasındaki dar açı                     ≥ 30o
 
-K-birleşimleri için birleşim dışmerkezliği                      -0.55  e/H  0.25
+K-birleşimleri için birleşim dışmerkezliği                      -0.55  e/H ≤ 0.25
 Ara uzaklıklı K-birleşimleri, T-birleşimleri, Y-birleşimleri,
-                                                                B/t ve H/t  35
+                                                                B/t ve H/t ≤ 35
 X-birleşimlerinde başlık elemanlarının yerel narinliği
 Bindirmeli K-birleşimlerinde başlık elemanlarının yerel
-                                                                B/t  30 ve H/t  35
+                                                                B/t ≤ 30 ve H/t ≤ 35
 narinliği
 Çekme kuvveti etkisindeki örgü elemanlarının yerel
-                                                                Bb /tb ve Hb /tb  35
+                                                                Bb /tb ve Hb /tb ≤ 35
 narinliği
-Ara uzaklıklı K-birleşimleri, T-birleşimleri, Y-birleşimleri,   Bb /tb ve Hb /tb  1.25
+Ara uzaklıklı K-birleşimleri, T-birleşimleri, Y-birleşimleri,   Bb /tb ve Hb /tb ≤ 1.25
                                                                                                  E
 X-birleşimlerinde basınç kuvveti etkisindeki örgü                                               Fyb
-elemanlarının yerel narinliği                                   Bb /tb ve Hb /tb  35
-Bindirmeli K-birleşimlerinde basınç kuvveti etkisindeki         Bb /tb ve Hb /tb  1.1
+elemanlarının yerel narinliği                                   Bb /tb ve Hb /tb ≤ 35
+Bindirmeli K-birleşimlerinde basınç kuvveti etkisindeki         Bb /tb ve Hb /tb ≤ 1.1
                                                                                              E
 örgü elemanlarının yerel narinliği                                                          Fyb
 T-birleşimleri, Y-birleşimleri, X-birleşimleri ve bindirmeli
-                                                                Bb /B ve Hb /B  0.25
+                                                                Bb /B ve Hb /B ≥ 0.25
 K-birleşimlerinde genişlik oranı
-Enkesit oranı                                                   0.5  H /B  2.0           ve      0.5  Hb /Bb  2.0
+Enkesit oranı                                                   0.5  H /B ≤ 2.0           ve      0.5  Hb /Bb ≤ 2.0
 
-Bindirmeli K-birleşimleri için Ov =lov / lp oranı,              % 25  Ov  %100
+Bindirmeli K-birleşimleri için Ov =lov / lp oranı,              % 25  Ov ≤ %100
 Örgü elemanı genişlik ve tasarım et kalınlığı oranı (i indisi
-üstteki örgü elemanını, j indisi ise alttaki örgü elemanını     Bbi /Bbj  0.75       ve         tbi /tbj 1.0
+üstteki örgü elemanını, j indisi ise alttaki örgü elemanını     Bbi /Bbj ≥ 0.75       ve         tbi /tbj ≤1.0
 göstermektedir).
                                                                                                  
-Ara uzaklıklı K-birleşimlerinde genişlik oranı                  Bb /B ve Hb /H  0.1              ve βef  0.35
+Ara uzaklıklı K-birleşimlerinde genişlik oranı                  Bb /B ve Hb /H ≥ 0.1              ve βef ≥ 0.35
                                                                                                 50
-K-birleşimlerinde ara uzaklık oranı                               g B  0.5 1 ef 
+K-birleşimlerinde ara uzaklık oranı                               g B ≥ 0.5 1 ef 
                                                                 g  tb basınç  tb çekme
 
 K-birleşimlerinde ara uzaklık                                   e/H oranının belirtilen sınırları aşması halinde,
                                                                 birleşim iki Y-birleşimi olarak göz önüne
                                                                 alınacaktır.
 İki örgü elemanın kare olması durumunda
-                                                                (Bb)küçük eleman  0.63 × (Bb)büyük eleman
+                                                                (Bb)küçük eleman ≥ 0.63 × (Bb)büyük eleman
 örgü elemanı boyutu
-Akma gerilmesi                                                  Fy  360 MPa ve                 Fyb  360 MPa
+Akma gerilmesi                                                  Fy ≤ 360 MPa ve                 Fyb ≤ 360 MPa
 
-Süneklik                                                        Fy/Fu  0.8           ve        Fyb/Fub  0.8
+Süneklik                                                        Fy/Fu ≤ 0.8           ve        Fyb/Fub ≤ 0.8
 
 
 
@@ -9985,7 +9985,7 @@ Eksenel kuvvet, düzlemi içinde ve düzlemi dışında eğilme momenti veya bun
 altında olan T-birleşimi, Y-birleşimi ve X-birleşimi örgü elemanları
                     2
 Pr  M r-ip   M r-op 
-                    1.0                                                                         (14.3.5)
+                   ≤ 1.0                                                                         (14.3.5)
 Pc  M c-ip   M c-op 
 Mc-ip   : Düzlem içi mevcut eğilme momenti dayanımı, (= Mn) veya (=Mn / ), (Tablo 14.3.1).
 Mc-op   : Düzlem dışı mevcut eğilme momenti, (=Mn) veya (=Mn / ), (Tablo 14.3.1).
@@ -9998,19 +9998,19 @@ Pr      : YDKT veya GKT yük birleşimleri altında gerekli eksenel kuvvet dayan
                                                                                                                    170
 
             TABLO 14.3.1A –TABLO 14.3.1 İÇİN UYGULAMA SINIRLARI
-Başlık ve örgü elemanları arasındaki dar açı                     30o
+Başlık ve örgü elemanları arasındaki dar açı                    ≥ 30o
 T-birleşimleri, Y-birleşimlerinde başlık elemanlarının yerel
-                                                               D/t  50
+                                                               D/t ≤ 50
 narinliği
-X-birleşimlerinde başlık elemanlarının yerel narinliği         D/t  40
+X-birleşimlerinde başlık elemanlarının yerel narinliği         D/t ≤ 40
 
-Örgü elemanlarının yerel narinliği                             Db /tb  50 ve      Db /tb  0.05E/Fy
+Örgü elemanlarının yerel narinliği                             Db /tb ≤ 50 ve      Db /tb ≤ 0.05E/Fy
 
-Genişlik oranı                                                 0.2 < Db /D  1.0
+Genişlik oranı                                                 0.2 < Db /D ≤ 1.0
 
-Akma gerilmesi                                                 Fy  360 MPa        Fyb  360 MPa
+Akma gerilmesi                                                 Fy ≤ 360 MPa        Fyb ≤ 360 MPa
 
-Süneklik                                                       Fy/Fu  0.8             Fyb/Fub  0.8
+Süneklik                                                       Fy/Fu ≤ 0.8             Fyb/Fub ≤ 0.8
 
 
 
@@ -10090,7 +10090,7 @@ Başlık elemanının bağlanan yüzeyinin çekme kuvveti etkisinde olduğu birl
 Qf = 1.0                                                                                        (14.1.15a)
 Başlık elemanının bağlanan yüzeyinin basınç kuvveti etkisinde olduğu birleşim için,
               U
-Qf  1.3  0.4  1.0                                                                            (14.1.16)
+Qf  1.3  0.4 ≤ 1.0                                                                            (14.1.16)
               
           Pro   M ro
 U                                                                                             (14.1.6)
@@ -10113,7 +10113,7 @@ beoi                 Bb  Bb                                         
 Eksenel kuvvet, düzlemi içinde ve düzlemi dışında eğilme momenti veya bunların herhangi bileşik etkileri
 altında olan T-birleşimi, Y-birleşimi ve X-birleşimi örgü elemanları
  Pr  M r-ip   M r-op 
-                         1.0                                                        (14.3.13)
+                        ≤ 1.0                                                        (14.3.13)
  Pc  M c-ip   M c-op 
 Mc-ip : Düzlem içi mevcut eğilme momenti dayanımı, (= Mn) veya (=Mn / ), (Tablo 14.3.2).
 Mc-op : Düzlem dışı mevcut eğilme momenti, (=Mn) veya (=Mn / ), (Tablo 14.3.2).
@@ -10126,18 +10126,18 @@ Pr      : YDKT veya GKT yük birleşimleri altında gerekli eksenel kuvvet dayan
                  TABLO 14.3.2A –TABLO 14.3.2’NİN UYGULAMA SINIRLARI
 Başlık ve örgü elemanları arasındaki dar açı              90o
 
-Başlık elemanı yerel narinliği                          B/t ve H/t  35
-                                                        Bb /tb ve Hb /tb  35
+Başlık elemanı yerel narinliği                          B/t ve H/t ≤ 35
+                                                        Bb /tb ve Hb /tb ≤ 35
 Örgü elemanı yerel narinliği
-                                                        Bb /tb ve Hb /tb  1.25 E / Fyb
+                                                        Bb /tb ve Hb /tb ≤ 1.25 E / Fyb
 
-Genişlik oranı                                          Bb /B  0.25
+Genişlik oranı                                          Bb /B ≥ 0.25
 
-Enkesit oranı                                           0.5  Hb /Bb  2.0 ve 0.5 H/B  2.0
+Enkesit oranı                                           0.5  Hb /Bb ≤ 2.0 ve 0.5 H/B ≤ 2.0
 
-Akma gerilmesi                                          Fy  360 MPa ve         Fyb  360 MPa
+Akma gerilmesi                                          Fy ≤ 360 MPa ve         Fyb ≤ 360 MPa
 
-Süneklik                                                Fy/Fu  0.8       ve    Fyb/Fub  0.8
+Süneklik                                                Fy/Fu ≤ 0.8       ve    Fyb/Fub ≤ 0.8
 
 
 
@@ -10150,7 +10150,7 @@ Süneklik                                                Fy/Fu  0.8       ve 
 Eksenel yük etkisinde enine levhalı T-birleşimi ve X-
 birleşimi
                                                                                              10   Fy t 
-            R                                                                        le  2                 Bp  2 Bp            (14.4.4)
+            R                                                                        le  2                 Bp ≤ 2 Bp            (14.4.4)
                                                      Bp                                      B t   Fyp tp 
           tp
                                                                                      le : Enine levhanın her iki tarafındaki toplam etkin
@@ -10186,7 +10186,7 @@ birleşimi, Y-birleşimi ve X-birleşimi                                        
 
 
 
-A - A Kesiti                                                                         β > 0.85 veya θ > 50o için beoi /2  2t olacaktır.
+A - A Kesiti                                                                         β > 0.85 veya θ > 50o için beoi /2 ≤ 2t olacaktır.
                         Hb
                        sin         Etkin kaynak
 
@@ -10260,16 +10260,16 @@ Bindirmeli K-birleşimlerinde kuvvet yönleri                              %80 �
 
 
         Bbj                                                                        10  Fybjtbj 
-               0.85 ve  j  50 olması halinde,                         beov                        Bbi  Bbi                      (14.2.21)
+              ≤ 0.85 ve  j ≤ 50 olması halinde,                         beov                        Bbi  Bbi                      (14.2.21)
                                                                                   Bbj t bj  Fybjtbi 
         B
                        Denk.(14.4.13)
-                                                                         Bbi /B > 0.85 veya θi > 50o için beoi / 2  2t olacaktır.
-                                                                         Bbi /Bbj > 0.85 veya (180θiθj) > 50o için beov /2  2tbj olacaktır.
+                                                                         Bbi /B > 0.85 veya θi > 50o için beoi / 2 ≤ 2t olacaktır.
+                                                                         Bbi /Bbj > 0.85 veya (180θiθj) > 50o için beov /2 ≤ 2tbj olacaktır.
    A-A Kesiti H bj  1.2tbj
                                                                          i indisi üstte kalan örgü elemanını ve j ise altta kalan elemanı
                            sin j                                        tanımlamaktadır.
-                                                                         Bbj /B  0.85 veya θj  50o için
+                                                                         Bbj /B ≤ 0.85 veya θj ≤ 50o için
                                                                                  2 H bj
                                                                           le,j           2beoj                               (14.4.13)
                                                                                  sin  j
@@ -10277,7 +10277,7 @@ Bindirmeli K-birleşimlerinde kuvvet yönleri                              %80 �
                                                                          beoj                   Bbj  Bbj                           (14.4.14)
                                                                                   B t  Fybjtbj 
         Bbj
-               0.85 ve  j  50 olması halinde,                         Bbj /B > 0.85 veya θj > 50o için
+              > 0.85 ve  j > 50 olması halinde,                         Bbj /B > 0.85 veya θj > 50o için
         B                                                                le,j  2  H bj  1.2tbj  / sin  j                          (14.4.15)
                        Denk.(14.4.15)
 
@@ -10733,9 +10733,9 @@ yöntemleri kullanılarak gösterilmelidir.
 Güvenli tarafta kalan bir yaklaşımla, çatı taşıyıcı sistemi için aşağıda verilen koşulların
 sağlanması durumunda, çatı sisteminin yeterli dayanım ve rijitliğe sahip olduğu kabul
 edilebilir.
-                   Cp  0.9Cs  0.25                                               (Ek 1.1)
+                   Cp  0.9Cs ≤ 0.25                                               (Ek 1.1)
 
-                   I d  3940 S 4                                                  (Ek 1.2)
+                   I d ≥ 3940 S 4                                                  (Ek 1.2)
 Buradaki terimler aşağıda açıklanmıştır.
        504Ls L4p
 Cp                                                                                (Ek 1.3)
@@ -10836,7 +10836,7 @@ FSR, Tablo Ek 2.1’de verilen gerilme sınıfları için aşağıdaki kurallar 
     aralığı, FSR, gerilme sınıfı C için Denk.(Ek 2.3) ile belirlenecektir.
                                          0.333
                          14.4 1011 
-                  FSR                          69 MPa                            (Ek 2.3)
+                  FSR                         ≥ 69 MPa                            (Ek 2.3)
                             nSR     
 (2) Çatlak başlangıcının kaynak kökünde oluşması durumunun esas alınması halinde, takviye
     köşe kaynağının kullanıldığı veya kullanılmadığı kısmi penetrasyonlu küt kaynakla
@@ -10850,7 +10850,7 @@ FSR, Tablo Ek 2.1’de verilen gerilme sınıfları için aşağıdaki kurallar 
                                  nSR     
                                       2a         w
                           1.12  1.01   1.24   
-                                       tp         tp    1.0
+                                       tp         tp   ≤ 1.0
                   RKPK                 0.167                                      (Ek 2.5)
                                         tp
                                                           
@@ -10869,7 +10869,7 @@ FSR, Tablo Ek 2.1’de verilen gerilme sınıfları için aşağıdaki kurallar 
                     FSR  RKK                                                     (Ek 2.6)
                                   nSR     
                            0.1  1.24  w tp  
-                    RKK                         1.0                             (Ek 2.7)
+                    RKK                        ≤ 1.0                             (Ek 2.7)
                                   tp0.167      
                                                
 Buradaki terimler aşağıda açıklanmıştır.
@@ -10902,7 +10902,7 @@ Denk.(Ek 2.8) ile hesaplanan güvenli gerilme aralığını aşmayacaktır, (Ger
 Çekme gerilmeleri etkisindeki net enkesit alanı, At, Denk (Ek 2.9) ile hesaplanmalıdır.
                                            0.333
                            1.28 1011 
-                    FSR                          48 MPa                         (Ek 2.8)
+                    FSR                         ≥ 48 MPa                         (Ek 2.8)
                               nSR     
                            
                     At       d  0.9382 p 
@@ -10995,7 +10995,7 @@ alın kaynağı uygulanan veya uygulanmayan, kaynaklı                          
 takviye levhalarının ucundaki esas metal veya kiriş                                birleştiği yüzeyde
 başlığından daha geniş, alın kaynağı uygulanan,                                    veya boyuna
 kaynaklı takviye levhalarının ucundaki esas metal.                                 kaynağın
-Başlık kalınlığı, tf  20 mm                                E     11 × 108     31  sonlandığı noktada
+Başlık kalınlığı, tf ≤ 20 mm                                E     11 × 108     31  sonlandığı noktada
                                                                                    veya geniş takviye
 Başlık kalınlığı, tf > 20 mm                                E   3.9 ×  10 8
                                                                                18  levhalı başlığın
@@ -11153,7 +11153,7 @@ boyuna köşe kaynaklı uç birleşiminde esas                                 k
 metal. Kaynaklar eleman eksenine göre                                     bitim noktasından
 dışmerkezlik        oluşturmayacak        şekilde                         başlayan, esas
 konumlanmalıdır.                                                          metalde ilerleyen
-Kalınlık, t  12 mm                                  E     11 × 108   31
+Kalınlık, t ≤ 12 mm                                  E     11 × 108   31
 Kalınlık, t > 12 mm                                  E   3.9 × 108   18
                BÖLÜM 5 – KUVVETE DİK DOĞRULTUDA KAYNAKLI BİRLEŞİMLER
 (5.1) Kaynaklarının uygunluğu radyografik
@@ -11170,13 +11170,13 @@ küt kaynağın bitişiğinde
 (5.2) Kaynakların uygunluğu radyografik veya                              Kaynak metalinde
 ultrasonik tespitle belirlenen ve kaynakları                              veya erime
 gerilme doğrultusunda taşlanan, eleman                                    yüzeyinde veya
-kalınlıkları veya genişlikleri boyunca geçiş                              Fy  620 MPa için
+kalınlıkları veya genişlikleri boyunca geçiş                              Fy ≥ 620 MPa için
 (pah) eğimlerinin 1/2.5’ten büyük olmadığı tam                            geçiş bölgesinin
 penetrasyonlu küt kaynaklı eklerde esas metal                             başlangıcındaki iç
 ve kaynak metali içinde veya tam penetrasyonlu                            süreksizliklerde
 küt kaynağın bitişik yüzeyinde
 Fy < 620 MPa                                         B    120 × 108  110
-Fy  620 MPa                                        B     61 × 108   83
+Fy ≥ 620 MPa                                        B     61 × 108   83
 (5.3) Kaynakların uygunluğu radyografik veya                              Kaynak metalinde
 ultrasonik tespitle belirlenen ve kaynakları                              veya erime yüzeyi
 gerilme doğrultusunda taşlanan, küt kaynak                                boyunca oluşan iç
@@ -11233,17 +11233,17 @@ penetrasyonlu küt kaynağın bitişik yüzeyinde
 
         (a)                                       (b)                       (c)
                                                                                                               (d)
-                                             F y  620 MPa
+                                             F y ≥ 620 MPa
                                              Gerilme sınıfı B'
 5.3
-                                             R 600
+                                             R ≥ 600
                                                   TPK-Bitiş
 
 
 
                                                                     (b)                   (c)
                     (a)
-                              F y  620 MPa
+                              F y ≥ 620 MPa
                               Gerilme sınıfı B'
 5.4
                                                                                   Eğilme etkisinde çekme gerilmeleri
@@ -11377,11 +11377,11 @@ yarıçapına sahip ve sadece ekseni doğrultusu                             nok
 boyunca yük etkisindeki tam penetrasyonlu küt
 kaynakla bağlanan birleşim detaylarında esas
 metal.
-R  600 mm                                         B    120 × 108   110
-600 mm > R  150 mm
+R ≥ 600 mm                                         B    120 × 108   110
+600 mm > R ≥ 150 mm
                                                                  8
                                                    C     44 × 10     69
-150 mm > R  50 mm
+150 mm > R ≥ 50 mm
                                                                  8
                                                    D     22 × 10     48
 50 mm > R                                          E     11 × 108    31
@@ -11393,20 +11393,20 @@ yük etkisinde olan veya olmayan, enine yük
 etkisindeki tam penetrasyonlu küt kaynakla
 birleştirilen eşit kalınlıklı esas metal.
 Kaynak yüzeyinin fazlalığı taşlandığında:                                Elemanda veya
-R  600mm                                          B    120 × 108   110  parçada veya
-600mm > R  150mm                                  C     44 × 108    69  kaynakta geçiş
-150mm > R  50mm                                   D     22 × 10 8
+R ≥ 600mm                                          B    120 × 108   110  parçada veya
+600mm > R ≥ 150mm                                  C     44 × 108    69  kaynakta geçiş
+150mm > R ≥ 50mm                                   D     22 × 10 8
                                                                      48  eğriliğinin teğet
                                                                          olduğu noktanın
 50mm > R                                           E     11 × 108    31  yakınında
 Kaynak yüzeyinin fazlalığı taşlanmadığında:
-R  600mm                                          C     44 × 108    69  Elemanın veya
+R ≥ 600mm                                          C     44 × 108    69  Elemanın veya
                                                                          parçanın kenarı
-600mm > R  150mm
+600mm > R ≥ 150mm
                                                                  8
                                                    C     44 × 10     69
                                                                          boyunca kaynağın
-150mm > R  50mm
+150mm > R ≥ 50mm
                                                                  8
                                                    D     22 × 10     48  ucunda
                                                                  8
@@ -11425,7 +11425,7 @@ R > 50 mm                                          D     22 × 10     48
                                                                          kaynağın ucunda
 
                                                                           Küçük geçiş
-R  50 mm                                     E       11 × 108     31     yarıçapı içinde
+R ≤ 50 mm                                     E       11 × 108     31     yarıçapı içinde
                                                                           kaynak bitiminde
 Kaynak yüzeyinin fazlalığı taşlanmadığında:
                                                                           Daha ince metalin
@@ -11505,7 +11505,7 @@ paralel kısmi penetrasyonlu küt kaynak veya                                   
 köşe kaynak ile birleşiminde esas metal.                                       metal içine doğru
                                                                                ilerleyen
 R > 50 mm                                               D     22 × 108     48
-R  50 mm                                               E     11 × 108     31
+R ≤ 50 mm                                               E     11 × 108     31
      BÖLÜM 7 – GERİLME DEĞİŞİMİNDE SÜREKSİZLİĞE YOL AÇAN KISA ELEMANLARIN
                                          BAĞLANDIĞI ESAS METAL
 (7.1) Geçiş yarıçapına sahip olmayan, yük                                      Kaynak bitiminde
@@ -11518,7 +11518,7 @@ detaylarda esas metal.                                                         b
 a < 50mm                                                C     44 × 108     69
 50mm  a  min (12b veya 100mm)                         D     22 × 108     48
 a > 100mm ise b >20mm                                   E     11 × 108     31
-a > min (12b veya 100mm) ise b  20mm                   E    3.9 × 108    18
+a > min (12b veya 100mm) ise b ≤ 20mm                   E    3.9 × 108    18
 (7.2)    Kaynak bitiş         yüzeyi    taşlanarak                             Kaynak bitiminde
 düzleştirilen R geçiş yarıçapına sahip, enine yük                              esas metal içinde
 etkisinde olan veya olmayan, boyuna yük                                        başlayarak esas
@@ -11526,7 +11526,7 @@ etkisindeki kısmi penetrasyonlu küt kaynaklı                                 
 veya köşe kaynaklı birleşim detayında esas                                     ilerleyen
 metal.
 R > 50 mm                                               D     22 × 108     48
-R  50 mm                                               E     11 × 108     31
+R ≤ 50 mm                                               E     11 × 108     31
                            BÖLÜM 8 – DİĞER DURUMLAR
                                                                                Esas metalde
 (8.1) Başlıklı çelik ankrajın otomatik kaynak

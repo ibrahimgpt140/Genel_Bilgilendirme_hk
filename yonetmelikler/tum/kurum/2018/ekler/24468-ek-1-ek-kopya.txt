@@ -3329,7 +3329,7 @@ binalar Tablo 4.4’te verilmiştir.
                             Bina Türü                         İzin Verilen Bina Yükseklik Sınıfı
                                                             DTS = 1, 1a, 2, 2a   DTS = 3, 3a, 4, 4a
           Her bir katta burulma düzensizliği katsayısının
-          bi  2.0 koşulunu sağladığı ve ayrıca B2 türü
+          bi ≤ 2.0 koşulunu sağladığı ve ayrıca B2 türü
           düzensizliğinin olmadığı binalar
 
                                                      57
@@ -6980,7 +6980,7 @@ ile verilen enine donatıların en az 2/3’ü, minimum enine donatı olarak kul
 
                             b                            c          b
                                        a                                       a
-                       6
+                       ≥6
                                  e                                        e
                    1
 
@@ -7530,7 +7530,7 @@ kullanılacaktır.
 
                                                 143
 
-                 50                                        sk
+                ≤ 50                                        sk
                 mm
 
                                        hk
@@ -7541,8 +7541,8 @@ kullanılacaktır.
                  = 2 hk    (TS-500’ e göre enine donatı)      = 2 hk
 
                            sk hk/4
-                           sk 8 ( = en küçük boyuna donatı çapı)
-                           sk 150 mm
+                           sk≤ 8 ( = en küçük boyuna donatı çapı)
+                           sk≤ 150 mm
 
                                             Şekil 7.8
 

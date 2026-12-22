@@ -1,0 +1,41 @@
+---
+tur: Duyuru eki
+baslik: "12.MADDE DUYURUSU 09.09.2021.pdf"
+duyuru: "Bedeli Ödenecek İlaçlar Listesinde Yapılan Düzenlemeler Hakkında Duyuru 2021/34"
+tarih: 2021-09-08
+kaynak: https://www.sgk.gov.tr/Download/DownloadFile?f=e94cd90a-975d-4bc2-ad7b-408eaeae8bf3.pdf&d=5441e627-647a-47c2-a247-30decb0d565e
+sha256: b1b82e70e69859b5b92e575785139f495c76c63682ef9a72eb642d9f3e52ef79
+yontem: pdftotext
+alindi: 2026-12-22
+---
+
+# 12.MADDE DUYURUSU 09.09.2021.pdf
+
+T.C.
+   SOSYAL GÜVENLİK KURUMU BAŞKANLIĞI
+   Genel Sağlık Sigortası Genel Müdürlüğü
+
+   08.09.2021
+
+   DUYURU
+
+   BEDELİ ÖDENECEK İLAÇLAR LİSTESİNDE YAPILAN DÜZENLEMELER HAKKINDA
+   DUYURU 2021/34
+
+5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu gereği oluşturulan Sosyal
+Güvenlik Kurumu İlaç Geri Ödeme Yönetmeliği’nin 12 nci maddesi gereği Bedeli Ödenecek
+İlaçlar Listesi’nde yapılan düzenlemeler ekte yer almaktadır.
+
+Bu düzenlemeler 09.09.2021 tarihinde yürürlüğe girecektir.
+
+Tüm ilgililere duyurulur.
+
+Ek:
+
+1) Bedeli Ödenecek İlaçlar Listesinde (EK-4/A) Düzenlenen İlaçlar
+2) Bedeli Ödenecek İlaçlar Listesinde (EK-4/A) Pasiflenen İlaçlar
+3) Bedeli Ödenecek İlaçlar Listesinde (EK-4/A) Aktiflenen İlaçlar
+
+Birim Adı: Genel Sağlık Sigortası Genel Müdürlüğü / İlaç Daire Başkanlığı
+İrtibat : Ecz.Saadet KÜÇÜKÇONGAR E-posta : gssgm_idb@sgk.gov.tr Tlf:(312) 2078939
+Adres   : Ziyabey Cad. No:6 06510 Balgat / ANKARA

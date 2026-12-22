@@ -19,4 +19,4 @@ Kaynak: [mevzuat.adalet.gov.tr](https://mevzuat.adalet.gov.tr/) (T.C. Adalet Bak
 - `konular` alanındaki "Vergi Usul Kanunu" ve "KDV Kanunu" etiketleri, metinde kanunun adının geçtiğini gösterir; uyuşmazlığın esasının bu kanundan doğduğu anlamına gelmez.
 - Aynı künye iki belge numarasıyla kayıtlıysa tam metin tek dosyadır; dizinde iki belge numarası da durur.
 - Site aşırı talepte 1 dakika beklenmesini ister; betik buna uyar. Aynı anda ikiden fazla kopya çalıştırılmamalıdır.
-- Kararlar kaynakta anonimleştirilmiştir. Depo herkese açık olduğu için ek denetim yapılır (`kisisel_veri.py`): Danıştay kararlarında gözden kaçmış ad ve numaralar "…" ile değiştirilir ve dosyanın `maskeleme` alanında belirtilir; Yargıtay ve hukuk mahkemesi kararlarında kişi adı veya numara bulunursa tam metin alınmaz, yalnızca künye ve resmî bağlantı dizine yazılır. Denetim kural tabanlıdır, kesin sonuç vermez.
+- Kararlar kaynakta anonimleştirilmiştir. Depo herkese açık olduğu için ek denetim yapılır (`kisisel_veri.py`): gözden kaçmış kişi adı ve numaralar "…" ile değiştirilir ve dosyanın `maskeleme` alanında belirtilir. Denetim kural tabanlıdır, kesin sonuç vermez.

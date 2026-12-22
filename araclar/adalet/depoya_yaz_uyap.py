@@ -6,7 +6,7 @@ Var olan dosyanın ve dizin satırının üzerine yazılmaz; yalnızca eksik ola
 """
 import sys, os, json, csv, re, html
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from kisisel_veri import maskele, adlar, numaralar
+from kisisel_veri import maskele
 REPO, ALINMA, METIN = sys.argv[1:4]; KUNYE = sys.argv[4:]
 DAN = os.path.join(REPO, 'kararlar', 'danistay'); ADLI = os.path.join(REPO, 'kararlar', 'adli-yargi')
 SLUG = {'Vergi Dava Daireleri Kurulu': 'vddk', '3. Daire': '3-daire', '4. Daire': '4-daire', '7. Daire': '7-daire', '9. Daire': '9-daire'}
@@ -62,7 +62,7 @@ maskeleme: "Depoya yazılırken {n} yerde kişisel veri … ile değiştirildi"'
 
 {t}
 '''
-say = {'yazilan': 0, 'zaten_var': 0, 'metinsiz': 0, 'dogrulanmayan': 0, 'maskelenen_karar': 0, 'yalniz_kunye': 0, 'devir': 0, 'bos': 0}; adli = {}
+say = {'yazilan': 0, 'zaten_var': 0, 'metinsiz': 0, 'dogrulanmayan': 0, 'maskelenen_karar': 0, 'devir': 0, 'bos': 0}; adli = {}
 for id_, x in kayit.items():
     d4 = x['daire'] == '4. Daire' and tarih_iso(x['tarih']) > '2023-07-19'   # bu tarihten sonra idari dava dairesi
     x['atla'] = x['tur'] == 'DANISTAYKARAR' and (x['daire'] not in SLUG or (d4 and not x['kapsam']))
@@ -81,7 +81,6 @@ for id_, x in kayit.items():
     t = metne(open(kaynak, encoding='utf-8').read())
     if len(t) < 150: say['bos'] += 1; continue
     x['konular'] = konu(t)   # etiket metinden: sitenin araması kelimenin geçmediği az sayıda kararı da getiriyor
-    if x['tur'] != 'DANISTAYKARAR' and (adlar(t) or numaralar(t)): say['yalniz_kunye'] += 1; continue   # adli yargı kararlarında kişi adı sık geçer: metin alınmaz, künye ve bağlantı dizinde kalır
     if x['tur'] == 'YARGITAYKARARI' and len(t) < 4000 and DEVIR.search(kucuk(t)): x['konular'] = {'Dosya devri (esasa girilmedi)'}; say['devir'] += 1; continue   # iş bölümü nedeniyle gönderme kararı: içtihat değeri yok, yalnızca künye
     t, n = maskele(t); say['maskelenen_karar'] += n > 0
     tn = re.sub(r'\s+', '', t); ok = re.search(re.escape(x['esas']).replace('/', r'/(?:\d+-)?') + r'\D', tn) is not None and x['karar'] in tn; say['dogrulanmayan'] += not ok

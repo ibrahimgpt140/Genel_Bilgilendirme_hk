@@ -195,7 +195,8 @@ def main():
     yok_ = [f for f, b in bas_.items() if "DURUM: KAYSİS'te bu kaydın dosyası yok" in b]
     html_ = sum("KAYSİS resmî HTML belge" in b for b in bas_.values())
     ocr_ = sum("Türkçe OCR ile" in b for b in bas_.values())
-    k2_ = [f for f, b in bas_.items() if "BULUNAMADI" in b]
+    # sayı/başlığı PDF görüntüsünden göz ile teyit edilenler (dizin.csv: "evet (göz ile teyit)") tutmayan sayılmaz
+    k2_ = [f for f, b in bas_.items() if "BULUNAMADI" in b and "göz ile teyit edildi" not in b]
     gecen = len(fs) - len(k2_) - len(yok_)
     md = ["# SGK mevzuatı — KAYSİS (kms.kaysis.gov.tr)", "",
           f"Kaynak: Sosyal Güvenlik Kurumu Başkanlığının KAYSİS kurum sayfası (https://kms.kaysis.gov.tr/Home/Kurum/22620739). Son güncelleme: {tarih_tr}.",

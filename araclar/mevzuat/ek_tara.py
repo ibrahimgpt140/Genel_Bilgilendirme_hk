@@ -600,6 +600,8 @@ def main():
                 else:
                     for e in liste:
                         e["kayit"]["neden"] = neden
+                        if neden == "OCR metin bulamadı":  # yalnızca şekil/fotoğraf: yeniden denenmez
+                            e["kayit"]["durum"] = "metin-yok"
             for e in liste if metin else []:
                 try:
                     yazildi(e, metin, "OCR", sayfa)

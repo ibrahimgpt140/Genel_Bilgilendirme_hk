@@ -4,6 +4,7 @@ daire: Denizli Bölge Adliye Mahkemesi 4. Hukuk Dairesi
 esas_no: "2026/1746"
 karar_no: "2026/1309"
 karar_tarihi: "08.06.2026"
+tarih_notu: "Kaynak künyesindeki tarih (08.06.2026) karar metninden teyit edilemedi"
 belge_no: "1211424700"
 kaynak: https://mevzuat.adalet.gov.tr/ictihat/1211424700
 alinma_tarihi: "22.12.2026"

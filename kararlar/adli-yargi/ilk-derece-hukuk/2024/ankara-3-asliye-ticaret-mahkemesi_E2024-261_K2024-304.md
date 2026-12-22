@@ -4,6 +4,7 @@ daire: Ankara 3. Asliye Ticaret Mahkemesi
 esas_no: "2024/261"
 karar_no: "2024/304"
 karar_tarihi: "19.04.2024"
+tarih_notu: "Kaynak künyesindeki tarih (19.04.2024) karar metninden teyit edilemedi"
 belge_no: "1018726300"
 kaynak: https://mevzuat.adalet.gov.tr/ictihat/1018726300
 alinma_tarihi: "22.12.2026"

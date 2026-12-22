@@ -4,6 +4,7 @@ daire: İstanbul 18. Asliye Ticaret Mahkemesi
 esas_no: "2017/1136"
 karar_no: "2019/842"
 karar_tarihi: "10.10.2019"
+tarih_notu: "Kaynak künyesindeki tarih (10.10.2019) karar metninden teyit edilemedi"
 belge_no: "536900900"
 kaynak: https://mevzuat.adalet.gov.tr/ictihat/536900900
 alinma_tarihi: "22.12.2026"

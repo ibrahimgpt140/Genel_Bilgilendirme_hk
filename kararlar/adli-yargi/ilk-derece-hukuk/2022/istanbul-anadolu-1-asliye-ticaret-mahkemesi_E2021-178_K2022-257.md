@@ -4,6 +4,7 @@ daire: İstanbul Anadolu 1. Asliye Ticaret Mahkemesi
 esas_no: "2021/178"
 karar_no: "2022/257"
 karar_tarihi: "30.03.2022"
+tarih_notu: "Kaynak künyesindeki tarih (30.03.2022) karar metninden teyit edilemedi"
 belge_no: "762362200"
 kaynak: https://mevzuat.adalet.gov.tr/ictihat/762362200
 alinma_tarihi: "22.12.2026"

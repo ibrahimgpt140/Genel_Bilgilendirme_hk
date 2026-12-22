@@ -4,6 +4,7 @@ daire: Ankara 9. Asliye Ticaret Mahkemesi
 esas_no: "2022/556"
 karar_no: "2024/41"
 karar_tarihi: "18.01.2024"
+tarih_notu: "Kaynak künyesindeki tarih (18.01.2024) karar metninden teyit edilemedi"
 belge_no: "1104516200"
 kaynak: https://mevzuat.adalet.gov.tr/ictihat/1104516200
 alinma_tarihi: "22.12.2026"

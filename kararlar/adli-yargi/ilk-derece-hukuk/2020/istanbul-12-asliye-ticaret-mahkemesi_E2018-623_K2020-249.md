@@ -4,6 +4,7 @@ daire: İstanbul 12. Asliye Ticaret Mahkemesi
 esas_no: "2018/623"
 karar_no: "2020/249"
 karar_tarihi: "05.03.2020"
+tarih_notu: "Kaynak künyesindeki tarih (05.03.2020) karar metninden teyit edilemedi"
 belge_no: "577582300"
 kaynak: https://mevzuat.adalet.gov.tr/ictihat/577582300
 alinma_tarihi: "22.12.2026"

@@ -4,6 +4,7 @@ daire: Hukuk Genel Kurulu
 esas_no: "2022/32"
 karar_no: "2022/405"
 karar_tarihi: "29.03.2022"
+tarih_notu: "Kaynak künyesindeki tarih (29.03.2022) karar metninden teyit edilemedi"
 belge_no: "781986900"
 kaynak: https://mevzuat.adalet.gov.tr/ictihat/781986900
 alinma_tarihi: "22.12.2026"

@@ -4,6 +4,7 @@ daire: Konya 1. Asliye Ticaret Mahkemesi
 esas_no: "2023/133"
 karar_no: "2025/633"
 karar_tarihi: "09.10.2025"
+tarih_notu: "Kaynak künyesindeki tarih (09.10.2025) karar metninden teyit edilemedi"
 belge_no: "1184292000"
 kaynak: https://mevzuat.adalet.gov.tr/ictihat/1184292000
 alinma_tarihi: "22.12.2026"

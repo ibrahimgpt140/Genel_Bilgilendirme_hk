@@ -4,6 +4,7 @@ daire: İstanbul Anadolu 5. Asliye Ticaret Mahkemesi
 esas_no: "2024/189"
 karar_no: "2025/39"
 karar_tarihi: "15.01.2025"
+tarih_notu: "Kaynak künyesindeki tarih (15.01.2025) karar metninden teyit edilemedi"
 belge_no: "1109825800"
 kaynak: https://mevzuat.adalet.gov.tr/ictihat/1109825800
 alinma_tarihi: "22.12.2026"

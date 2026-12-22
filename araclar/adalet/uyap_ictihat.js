@@ -42,7 +42,7 @@ async function kunye(sorguF, cikti) {
       const d = await iste('searchDocuments', { pageSize: SAYFA, pageNumber: s, ...q.data, sortFields: ['KARAR_TARIHI'], sortDirection: 'desc' });
       if (d.hata) { hata = d.hata; break; }
       total = d.total || 0;
-      for (const x of d.emsalKararList || []) gor.set(x.documentId, { ad: q.ad, id: x.documentId, tur: x.itemType?.name, daire: x.birimAdi, esas: x.esasNo, karar: x.kararNo, tarih: x.kararTarihiStr });
+      for (const x of d.emsalKararList || []) gor.set(x.documentId, { ad: q.ad, id: x.documentId, tur: x.itemType?.name, daire: x.birimAdi, esas: x.esasNo, karar: x.kararNo, tarih: x.kararTarihiStr || '' });
       if (!(d.emsalKararList || []).length) break;
       await bekle(ARA_MS);
     }

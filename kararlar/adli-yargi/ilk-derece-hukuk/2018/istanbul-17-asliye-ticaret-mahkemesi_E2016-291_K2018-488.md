@@ -4,6 +4,7 @@ daire: İstanbul 17. Asliye Ticaret Mahkemesi
 esas_no: "2016/291"
 karar_no: "2018/488"
 karar_tarihi: "11.12.2018"
+tarih_notu: "Kaynak künyesindeki tarih (11.12.2018) karar metninden teyit edilemedi"
 belge_no: "504788900"
 kaynak: https://mevzuat.adalet.gov.tr/ictihat/504788900
 alinma_tarihi: "22.12.2026"

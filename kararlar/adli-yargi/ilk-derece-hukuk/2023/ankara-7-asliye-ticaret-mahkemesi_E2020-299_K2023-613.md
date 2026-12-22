@@ -4,6 +4,7 @@ daire: Ankara 7. Asliye Ticaret Mahkemesi
 esas_no: "2020/299"
 karar_no: "2023/613"
 karar_tarihi: "19.09.2023"
+tarih_notu: "Kaynak künyesindeki tarih (19.09.2023) karar metninden teyit edilemedi"
 belge_no: "955927700"
 kaynak: https://mevzuat.adalet.gov.tr/ictihat/955927700
 alinma_tarihi: "22.12.2026"

@@ -4,6 +4,7 @@ daire: İstanbul Anadolu 3. Asliye Ticaret Mahkemesi
 esas_no: "2020/357"
 karar_no: "2021/322"
 karar_tarihi: "02.03.2021"
+tarih_notu: "Kaynak künyesindeki tarih (02.03.2021) karar metninden teyit edilemedi"
 belge_no: "638596900"
 kaynak: https://mevzuat.adalet.gov.tr/ictihat/638596900
 alinma_tarihi: "22.12.2026"

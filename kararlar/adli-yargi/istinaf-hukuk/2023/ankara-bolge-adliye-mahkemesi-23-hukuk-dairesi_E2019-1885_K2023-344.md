@@ -4,6 +4,7 @@ daire: Ankara Bölge Adliye Mahkemesi 23. Hukuk Dairesi
 esas_no: "2019/1885"
 karar_no: "2023/344"
 karar_tarihi: "22.02.2023"
+tarih_notu: "Kaynak künyesindeki tarih (22.02.2023) karar metninden teyit edilemedi"
 belge_no: "871171700"
 kaynak: https://mevzuat.adalet.gov.tr/ictihat/871171700
 alinma_tarihi: "22.12.2026"

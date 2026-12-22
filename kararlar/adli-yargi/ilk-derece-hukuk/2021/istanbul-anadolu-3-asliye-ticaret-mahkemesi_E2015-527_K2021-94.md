@@ -4,6 +4,7 @@ daire: İstanbul Anadolu 3. Asliye Ticaret Mahkemesi
 esas_no: "2015/527"
 karar_no: "2021/94"
 karar_tarihi: "19.01.2021"
+tarih_notu: "Kaynak künyesindeki tarih (19.01.2021) karar metninden teyit edilemedi"
 belge_no: "638593500"
 kaynak: https://mevzuat.adalet.gov.tr/ictihat/638593500
 alinma_tarihi: "22.12.2026"

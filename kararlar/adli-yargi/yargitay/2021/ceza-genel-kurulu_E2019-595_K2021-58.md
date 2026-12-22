@@ -4,6 +4,7 @@ daire: Ceza Genel Kurulu
 esas_no: "2019/595"
 karar_no: "2021/58"
 karar_tarihi: "25.02.2021"
+tarih_notu: "Kaynak künyesindeki tarih (25.02.2021) karar metninden teyit edilemedi"
 belge_no: "660483500"
 kaynak: https://mevzuat.adalet.gov.tr/ictihat/660483500
 alinma_tarihi: "22.12.2026"

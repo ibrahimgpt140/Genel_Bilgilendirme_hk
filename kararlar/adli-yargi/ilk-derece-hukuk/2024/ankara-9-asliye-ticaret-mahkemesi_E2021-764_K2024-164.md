@@ -4,6 +4,7 @@ daire: Ankara 9. Asliye Ticaret Mahkemesi
 esas_no: "2021/764"
 karar_no: "2024/164"
 karar_tarihi: "29.02.2024"
+tarih_notu: "Kaynak künyesindeki tarih (29.02.2024) karar metninden teyit edilemedi"
 belge_no: "1105000600"
 kaynak: https://mevzuat.adalet.gov.tr/ictihat/1105000600
 alinma_tarihi: "22.12.2026"

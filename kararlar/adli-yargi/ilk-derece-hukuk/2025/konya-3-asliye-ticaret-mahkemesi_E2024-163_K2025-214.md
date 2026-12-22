@@ -4,6 +4,7 @@ daire: Konya 3. Asliye Ticaret Mahkemesi
 esas_no: "2024/163"
 karar_no: "2025/214"
 karar_tarihi: "22.04.2025"
+tarih_notu: "Kaynak künyesindeki tarih (22.04.2025) karar metninden teyit edilemedi"
 belge_no: "1142502100"
 kaynak: https://mevzuat.adalet.gov.tr/ictihat/1142502100
 alinma_tarihi: "22.12.2026"

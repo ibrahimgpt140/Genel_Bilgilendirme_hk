@@ -4,6 +4,7 @@ daire: Ankara 3. Asliye Ticaret Mahkemesi
 esas_no: "2022/641"
 karar_no: "2024/789"
 karar_tarihi: "26.11.2024"
+tarih_notu: "Kaynak künyesindeki tarih (26.11.2024) karar metninden teyit edilemedi"
 belge_no: "1232255300"
 kaynak: https://mevzuat.adalet.gov.tr/ictihat/1232255300
 alinma_tarihi: "22.12.2026"

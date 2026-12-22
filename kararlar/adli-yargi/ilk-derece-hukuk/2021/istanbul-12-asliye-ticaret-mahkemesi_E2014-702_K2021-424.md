@@ -4,6 +4,7 @@ daire: İstanbul 12. Asliye Ticaret Mahkemesi
 esas_no: "2014/702"
 karar_no: "2021/424"
 karar_tarihi: "28.06.2021"
+tarih_notu: "Kaynak künyesindeki tarih (28.06.2021) karar metninden teyit edilemedi"
 belge_no: "710610500"
 kaynak: https://mevzuat.adalet.gov.tr/ictihat/710610500
 alinma_tarihi: "22.12.2026"

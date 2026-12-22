@@ -3,7 +3,8 @@ mahkeme: Yargıtay
 daire: Ceza Genel Kurulu
 esas_no: "2009/31"
 karar_no: "2009/165"
-karar_tarihi: "None"
+karar_tarihi: "16.06.2009"
+tarih_notu: "Kaynak künyesinde boş; karar metnindeki tarihe göre düzeltildi"
 belge_no: "16852400"
 kaynak: https://mevzuat.adalet.gov.tr/ictihat/16852400
 alinma_tarihi: "22.12.2026"
@@ -11,7 +12,7 @@ konular: [Sahte belge, Vergi Usul Kanunu]
 dogrulama: "Esas ve karar numarası karar metninde bulundu"
 ---
 
-# Ceza Genel Kurulu – E: 2009/31, K: 2009/165 (None)
+# Ceza Genel Kurulu – E: 2009/31, K: 2009/165 (16.06.2009)
 
 **Kaynak:** [UYAP Mevzuat ve İçtihat Programı, belge no 16852400](https://mevzuat.adalet.gov.tr/ictihat/16852400) · İndirilme: 22.12.2026 · **Konular:** Sahte belge, Vergi Usul Kanunu
 

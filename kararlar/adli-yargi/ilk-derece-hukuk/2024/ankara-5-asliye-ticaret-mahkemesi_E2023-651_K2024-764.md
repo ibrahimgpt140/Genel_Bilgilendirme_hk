@@ -4,6 +4,7 @@ daire: Ankara 5. Asliye Ticaret Mahkemesi
 esas_no: "2023/651"
 karar_no: "2024/764"
 karar_tarihi: "12.11.2024"
+tarih_notu: "Kaynak künyesindeki tarih (12.11.2024) karar metninden teyit edilemedi"
 belge_no: "1160876800"
 kaynak: https://mevzuat.adalet.gov.tr/ictihat/1160876800
 alinma_tarihi: "22.12.2026"

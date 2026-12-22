@@ -4,6 +4,7 @@ daire: İstanbul 12. Asliye Ticaret Mahkemesi
 esas_no: "2017/1120"
 karar_no: "2019/212"
 karar_tarihi: "12.03.2019"
+tarih_notu: "Kaynak künyesindeki tarih (12.03.2019) karar metninden teyit edilemedi"
 belge_no: "494172500"
 kaynak: https://mevzuat.adalet.gov.tr/ictihat/494172500
 alinma_tarihi: "22.12.2026"

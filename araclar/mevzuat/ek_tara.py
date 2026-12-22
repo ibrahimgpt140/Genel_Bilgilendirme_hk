@@ -232,7 +232,10 @@ def cevir(veri, url, derinlik=0):
         if uz != ".docx":
             f = soffice(f, "docx", tempfile.mkdtemp(dir=d))
         try:
-            t = sadelestir(markitdown_metin(f))
+            # MarkItDown büyük belgede çok yavaştır; onlar sayfa düzeninden okunur
+            with zipfile.ZipFile(f) as z:
+                buyuk = z.getinfo("word/document.xml").file_size > 300_000
+            t = "" if buyuk else sadelestir(markitdown_metin(f))
         except Exception:
             t = ""
         satir = [x for x in t.split("\n") if x.strip()]
@@ -351,7 +354,7 @@ def main():
     if a.sinir:
         is_ = is_[:a.sinir]
     gecici = tempfile.TemporaryDirectory(prefix="ek-tara-")
-    ocr_kuyruk = []
+    ocr_kuyruk, onbellek = [], {}  # onbellek: aynı dosya birden çok belgeye ekliyse bir kez çevrilir
 
     def kaydet():
         with k_say:
@@ -414,8 +417,12 @@ def main():
                     continue
                 e = {"belge": b, "sira": sira, "ad": l["ad"], "url": k["url"], "sha": hashlib.sha256(veri).hexdigest(), "kayit": k}
                 f = pathlib.Path(gecici.name) / e["sha"]
-                f.write_bytes(veri)
-                s, metin, yontem = havuz.submit(cevir_guvenli, str(f), e["url"]).result()
+                with k_say:
+                    is2 = onbellek.get(e["sha"])
+                    if not is2:
+                        f.write_bytes(veri)
+                        is2 = onbellek[e["sha"]] = havuz.submit(cevir_guvenli, str(f), e["url"])
+                s, metin, yontem = is2.result()
                 if s == "ok":
                     yazildi(e, metin, yontem)
                     f.unlink(missing_ok=True)
@@ -433,11 +440,11 @@ def main():
             durum[r] = kayit
             say["belge"] += 1
             n = say["belge"]
-        if n % 50 == 0:
+        if n % 20 == 0:
             kaydet()
             print(f"  {n}/{len(is_)} belge, {int(time.time() - t0)} sn, {json.dumps(say)}, OCR kuyruğu {len(ocr_kuyruk)}", flush=True)
 
-    with cf.ProcessPoolExecutor(a.isci, mp_context=multiprocessing.get_context("spawn")) as havuz, cf.ThreadPoolExecutor(8) as ag:
+    with cf.ProcessPoolExecutor(a.isci, mp_context=multiprocessing.get_context("spawn")) as havuz, cf.ThreadPoolExecutor(12) as ag:
         list(ag.map(belge_isle, is_))
     kaydet()
 

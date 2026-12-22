@@ -6,9 +6,9 @@
 | Kaynak | https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=7512&MevzuatTur=1&MevzuatTertip=5 |
 | Resmî Gazete | 06.06.2024 / 32568 |
 | Kabul | 30.05.2024 |
-| Alınma | 18.11.2026 (mevzuat.gov.tr güncel metni) |
+| Alınma | 22.12.2026 (mevzuat.gov.tr güncel metni) |
 | PDF | `kaynak-dosyalar/kanun-pdf/1.5.7512.pdf` |
-| SHA-256 | `2789b84b7874651889e97346df28504516362d6f3143f968d400de994341d2cb` |
+| SHA-256 | `2e3768abe193405c997417cc43d23978cc1df5bcec7d66c8b94ecab38f1b4d3d` |
 | Madde bölme | bölündü |
 
 Bölme betiği çıktısı:

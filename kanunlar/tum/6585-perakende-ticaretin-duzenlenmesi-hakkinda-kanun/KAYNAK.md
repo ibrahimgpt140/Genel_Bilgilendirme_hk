@@ -6,9 +6,9 @@
 | Kaynak | https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6585&MevzuatTur=1&MevzuatTertip=5 |
 | Resmî Gazete | 29.01.2015 / 29251 |
 | Kabul | 14.01.2015 |
-| Alınma | 18.11.2026 (mevzuat.gov.tr güncel metni) |
+| Alınma | 22.12.2026 (mevzuat.gov.tr güncel metni) |
 | PDF | `kaynak-dosyalar/kanun-pdf/1.5.6585.pdf` |
-| SHA-256 | `6a8a03db4e366aa1364362060993f81420c0e8fcc1e88e36357b6b2f7320b55e` |
+| SHA-256 | `c5d43fdc1a56dc041242524ba2ed414307c059f751ee35dad0f0c00d66aed5d1` |
 | Madde bölme | bölündü |
 
 Bölme betiği çıktısı:

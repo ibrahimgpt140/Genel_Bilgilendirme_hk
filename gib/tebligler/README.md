@@ -1,4 +1,4 @@
-# GİB Tebliğ dizini (2500 kayıt)
+# GİB Tebliğ dizini (2501 kayıt)
 
 Kaynak: gib.gov.tr mevzuat. En yeni üstte.
 
@@ -9,8 +9,8 @@ Kaynak: gib.gov.tr mevzuat. En yeni üstte.
 | 2026-12-16 | 33462 | 213 VERGİ USUL KANUNU | [600 SIRA NOLU VERGİ USUL KANUNU GENEL TEBLİĞİ (SIRA NO: 435)’NDE DEĞİŞİKLİK YAPILMASINA DAİR TEBLİĞ](11924-600-sira-nolu-vergi-usul-kanunu-genel-tebligi-sira-no-435-nde-degisikl.md) |
 | 2026-12-03 | 33449 | 6183 AMME ALACAKLARININ TAHSİL USULÜ HAKKINDA KANUN | [TAHSİLAT GENEL TEBLİĞİ  (SERİ:B SIRA NO:21)](11923-tahsilat-genel-tebligi-seri-b-sira-no-21.md) |
 | 2026-11-27 | 33443 | 6183 AMME ALACAKLARININ TAHSİL USULÜ HAKKINDA KANUN | [TAHSİLAT GENEL TEBLİĞİ (SERİ:C SIRA NO:10)](11922-tahsilat-genel-tebligi-seri-c-sira-no-10.md) |
-| 2026-11-24 | 33440 | 213 VERGİ USUL KANUNU | [598 Sıra Nolu Vergi Usul Kanunu Genel Tebliği (Sıra No: 509)’nde Değişiklik Yapılmasına Dair Tebliğ](11920-598-sira-nolu-vergi-usul-kanunu-genel-tebligi-sira-no-509-nde-degisikl.md) |
-| 2026-11-24 | 33440 | 213 VERGİ USUL KANUNU | [599 Sıra Nolu Vergi Usul Kanunu Genel Tebliği](11921-599-sira-nolu-vergi-usul-kanunu-genel-tebligi.md) |
+| 2026-11-24 | 33440 | 213 VERGİ USUL KANUNU | [598 SIRA NOLU VERGİ USUL KANUNU GENEL TEBLİĞİ (SIRA NO: 509)’NDE DEĞİŞİKLİK YAPILMASINA DAİR TEBLİĞ](11920-598-sira-nolu-vergi-usul-kanunu-genel-tebligi-sira-no-509-nde-degisikl.md) |
+| 2026-11-24 | 33440 | 213 VERGİ USUL KANUNU | [599 SIRA NOLU VERGİ USUL KANUNU GENEL TEBLİĞİ](11921-599-sira-nolu-vergi-usul-kanunu-genel-tebligi.md) |
 | 2026-11-10 | 33426 | 213 VERGİ USUL KANUNU | [597 SIRA NOLU VERGİ USUL KANUNU GENEL TEBLİĞİ](11919-597-sira-nolu-vergi-usul-kanunu-genel-tebligi.md) |
 | 2026-10-11 | 33397 | 213 VERGİ USUL KANUNU | [596 SIRA NOLU VERGİ USUL KANUNU GENEL TEBLİĞİ](11884-596-sira-nolu-vergi-usul-kanunu-genel-tebligi.md) |
 | 2026-09-05 | 33361 | 213 VERGİ USUL KANUNU | [595 SIRA NOLU VERGİ USUL KANUNU GENEL TEBLİĞİ (SIRA NO: 538)’NDE DEĞİŞİKLİK YAPILMASINA DAİR TEBLİĞ](11882-595-sira-nolu-vergi-usul-kanunu-genel-tebligi-sira-no-538-nde-degisikl.md) |
@@ -351,6 +351,7 @@ Kaynak: gib.gov.tr mevzuat. En yeni üstte.
 | 2019-12-27 | 30991 (2. Mükerrer) | 1319 EMLAK VERGİSİ KANUNU | [76 SERİ NO'LU EMLAK VERGİSİ KANUNU GENEL TEBLİĞİ](11018-76-seri-no-lu-emlak-vergisi-kanunu-genel-tebligi.md) |
 | 2019-12-23 | 30987 | 213 VERGİ USUL KANUNU | [512 SIRA NOLU VERGİ USUL KANUNU GENEL TEBLİĞİ](7898-512-sira-nolu-vergi-usul-kanunu-genel-tebligi.md) |
 | 2019-12-03 | 30967 | 193 GELİR VERGİSİ KANUNU | [309 SERİ NO'LU GELİR VERGİSİ GENEL TEBLİĞİ](6681-309-seri-no-lu-gelir-vergisi-genel-tebligi.md) |
+| 2019-12-03 | 30967 | 193 GELİR VERGİSİ KANUNU | [309 SERİ NO'LU GELİR VERGİSİ GENEL TEBLİĞİ (GÜNCEL HALİ)](11927-309-seri-no-lu-gelir-vergisi-genel-tebligi-guncel-hali.md) |
 | 2019-11-20 | 30954 | 193 GELİR VERGİSİ KANUNU | [308 SERİ NO'LU GELİR VERGİSİ GENEL TEBLİĞİ](6682-308-seri-no-lu-gelir-vergisi-genel-tebligi.md) |
 | 2019-11-08 | 30942 | 3065 KATMA DEĞER VERGİSİ KANUNU | [28 SERİ NO'LU KATMA DEĞER VERGİSİ GENEL UYGULAMA TEBLİĞİNDE DEĞİŞİKLİK YAPILMASINA DAİR TEBLİĞ](9074-28-seri-no-lu-katma-deger-vergisi-genel-uygulama-tebliginde-degisiklik.md) |
 | 2019-11-02 | 30936 | 213 VERGİ USUL KANUNU | [1 SIRA NOLU TURİZM PAYI BEYANNAMESİ GENEL TEBLİĞİ](7899-1-sira-nolu-turizm-payi-beyannamesi-genel-tebligi.md) |

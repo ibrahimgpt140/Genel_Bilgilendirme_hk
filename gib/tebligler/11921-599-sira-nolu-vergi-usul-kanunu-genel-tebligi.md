@@ -1,16 +1,16 @@
 ---
 tur: Tebliğ
 gib_id: 11921
-baslik: "599 Sıra Nolu Vergi Usul Kanunu Genel Tebliği"
+baslik: "599 SIRA NOLU VERGİ USUL KANUNU GENEL TEBLİĞİ"
 tarih: 2026-11-24
 sayi: "33440"
 kanun: "213 VERGİ USUL KANUNU"
 kaynak: https://gib.gov.tr/mevzuat/kanun/434/teblig/11921
-gib_guncelleme: 2026-11-24T09:18:47
-alindi: 2026-11-24
+gib_guncelleme: 2026-12-10T14:38:42
+alindi: 2026-12-22
 ---
 
-# 599 Sıra Nolu Vergi Usul Kanunu Genel Tebliği
+# 599 SIRA NOLU VERGİ USUL KANUNU GENEL TEBLİĞİ
 
 Bilindiği üzere, 213 sayılı Vergi Usul Kanununun mükerrer 298 inci maddesinin (B) fıkrasına göre, yeniden değerleme oranı, yeniden değerleme yapılacak yılın Ekim ayında (Ekim ayı dâhil) bir önceki yılın aynı dönemine göre Türkiye İstatistik Kurumunun Yurt İçi Üretici Fiyat Endeksinde meydana gelen ortalama fiyat artış oranı olup bu oranın Hazine ve Maliye Bakanlığınca Resmî Gazete ile ilan edilmesi gerekmektedir.
 

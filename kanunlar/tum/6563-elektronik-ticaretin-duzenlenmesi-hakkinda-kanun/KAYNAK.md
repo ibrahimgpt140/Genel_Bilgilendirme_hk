@@ -6,9 +6,9 @@
 | Kaynak | https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6563&MevzuatTur=1&MevzuatTertip=5 |
 | Resmî Gazete | 05.11.2014 / 29166 |
 | Kabul | 23.10.2014 |
-| Alınma | 18.11.2026 (mevzuat.gov.tr güncel metni) |
+| Alınma | 22.12.2026 (mevzuat.gov.tr güncel metni) |
 | PDF | `kaynak-dosyalar/kanun-pdf/1.5.6563.pdf` |
-| SHA-256 | `694e91667476fad13303b41295fbd6936c3c23d879ba50a8717a5961da9eb539` |
+| SHA-256 | `1305143fbcd988928ac0cd2b4ad7e15b8501e0105d8729115647b7b51bad224b` |
 | Madde bölme | bölündü |
 
 Bölme betiği çıktısı:

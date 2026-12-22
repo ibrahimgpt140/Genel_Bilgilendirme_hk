@@ -6,9 +6,9 @@
 | Kaynak | https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2803&MevzuatTur=1&MevzuatTertip=5 |
 | Resmî Gazete | 12.03.1983 / 17985 |
 | Kabul | 10.03.1983 |
-| Alınma | 18.11.2026 (mevzuat.gov.tr güncel metni) |
+| Alınma | 22.12.2026 (mevzuat.gov.tr güncel metni) |
 | PDF | `kaynak-dosyalar/kanun-pdf/1.5.2803.pdf` |
-| SHA-256 | `89f520a1b81f3844e3ffe135ca5061496392dd443f28607d14957955359d42d7` |
+| SHA-256 | `16266afa779305a9b85b3192ae3eeac5874271b3ce37470e37e896d30291ecb9` |
 | Madde bölme | bölündü |
 
 Bölme betiği çıktısı:

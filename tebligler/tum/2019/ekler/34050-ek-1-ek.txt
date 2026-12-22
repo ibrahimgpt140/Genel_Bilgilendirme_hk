@@ -1,0 +1,477 @@
+KAYNAK: https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/9.5.34050-Ek.doc
+ADI: ELEKTRİK GİRİŞ GÜCÜ 125 W İLE 500 kW ARASINDA OLAN MOTORLARLA TAHRİK EDİLEN FANLARLA İLGİLİ ÇEVREYE DUYARLI TASARIM GEREKLERİNE DAİR TEBLİĞ (SVGM: 2019/15) — EK: Ekler için tıklayınız.
+ANA BELGE: tebligler/tum/2019/34050-elektrik-giris-gucu-125-w-ile-500-kw-arasinda-olan-motorlarla-tahrik-e.txt
+TÜR: Tebliğ (diğer) eki
+RESMÎ GAZETE: 20.12.2019 / 30984
+ALINMA: 22.12.2026
+DÖNÜŞTÜRME: LibreOffice PDF çıktısı ve pdftotext; şekil ve biçim için kaynak dosyaya bakınız
+DOSYA SHA-256: 33cc83fa3a662d3b6a750facaada91a6f7ef88863a1d74a0ba1d4e9b4b16bf9f
+
+EK I
+                     FANLAR İÇİN ÇEVREYE DUYARLI TASARIM GEREKLİLİKLERİ
+1. Bu Eke Yönelik Tanımlar
+     (1) Ölçüm kategorisi: Test edilen fanın giriş ve çıkış koşullarını tanımlayan bir deney, ölçüm
+     veya kullanım düzenlemesini,
+     (2) Ölçüm kategorisi A: Fan ölçümlerinin, giriş ve çıkış serbest koşullarında yapıldığı düzeni,
+     (3) Ölçüm kategorisi B: Fan ölçümlerinin, giriş serbest ve çıkışına kanal takılmış haldeyken
+     yapıldığı düzeni,
+     (4) Ölçüm kategorisi C: Fan ölçümlerinin, girişine kanal takılmış ve çıkış serbest haldeyken
+     yapıldığı düzeni,
+     (5) Ölçüm kategorisi D: Fan ölçümlerinin, giriş ve çıkışına kanal takılmış haldeyken yapıldığı
+     düzeni,
+     (6) Verimlilik kategorisi: Statik verimlilik ya da toplam verimlilik şeklinde fan enerji verimliliğini
+     belirlemek için kullanılan fan gaz çıkış enerjisi biçimini; bu tanıma ilişkin olarak;
+      (a) Fan statik basıncı (psf): Fan statik verimliliği için verimlilik denkleminde fan gaz gücünü
+     belirlemek için kullanılır.
+      (b) Fan toplam basıncı (pf): Toplam verimlilik için verimlilik denkleminde fan gaz gücünü
+     belirlemek için kullanılır.
+     (7) Statik verimlilik: "Fan statik basıncı" (psf) ölçümünü esas alan fana ait enerji verimliliğini,
+     (8) Fan statik basıncı (psf): Fan toplam basıncından (pf), fan dinamik basıncı değerinin çıkarılması
+     sonrasında Mach faktörü ile düzeltilmiş basıncı,
+     (9) Durgun basınç: Hareketli bir gazın izentropik bir süreç ile durağan hale getirildiği noktada
+     ölçülen basınç değerini,
+     (10) Dinamik basınç: Kütlesel debi, çıkıştaki ortalama gaz yoğunluğu ve fan çıkış alanı
+     kullanılarak hesaplanan basınç değerini,
+     (11) Mach faktörü: Durgun basınçtan, etrafındaki gaza kıyasla durağan haldeki bir noktada
+     uygulanan mutlak sıfır basınca göre olan basınç değerinin çıkarılması ve bunun sonucunun
+     dinamik basınca bölünmesi ile elde edilen ve bir noktadaki dinamik basınca uygulanan
+     düzeltme faktörünü,
+     (12) Toplam verimlilik: Fan toplam basıncı (pf) ölçümünü esas alan fana ait enerji verimliliğini,
+     (13) Fan toplam basıncı (pf): Fan çıkışındaki durgun basınç ile fan girişindeki durgun basınç
+     değerleri arasındaki farkı,
+     (14) Verimlilik derecesi: Optimum enerji verimliliği noktasında belirli bir elektrik giriş gücüne
+     sahip bir fanın hedef enerji verimliliğinin hesaplanmasında kullanılan bir parametreyi (fan
+     enerji verimliliği hesaplamasında "N" parametresi şeklinde ifade edilir),
+     (15) Hedef enerji verimliliği (ηhedef): İlgili şartlara uygunluk sağlamak için bir fanın ulaşması
+     gereken ve optimum enerji verimliliği noktasındaki elektrik giriş gücünü esas alan asgari enerji
+     verimliliğini; burada ηhedef , geçerli enerji verimliliği denklemindeki optimum enerji verimliliği
+     noktasında kW cinsinden ifade edilen fanın elektrik gücü girişi P e(d) ve verimlilik derecesine ait
+     uygun tamsayı değeri N (Ek I, Kısım 2, Tablo 1) kullanılarak Ek II, Kısım 3’te yer verilen uygun
+     eşitlikten elde edilen çıkış değerini,
+     (16) Değişken hızlı sürücü (VSD): Motorun sadece besleme voltajını değiştiren değişken gerilimli
+     motor kontrol cihazları hariç olmak üzere; motor tarafından tahrik edilen yükün tork-hız
+
+
+                                                                                                           1
+
+        özelliklerine göre motorun mekanik güç çıkışını kontrol etmek amacıyla elektrik motorunu
+        besleyen elektrik gücünü sürekli şekilde düzenleyen, motor ve fana entegre edilmiş (veya
+        bunlarla tek bir sistem olarak çalışan) bir elektronik güç dönüştürücüsünü,
+        (17) Genel verimlilik: Uygulanabilirliğine göre "statik verim" ya da "toplam verim"i,
+        ifade eder.
+
+2. Fan Enerji Verimliliği Gereklilikleri
+        Fanlar için asgari enerji verimliliği gereklilikleri Tablo 1’de yer almaktadır.
+
+
+                                                           Tablo 1
+                               Fanlar için asgari enerji verimliliği gereklilikleri
+
+
+                                Ölçüm                                                                                     Verimlilik
+                                            Verimlilik kategorisi      Güç aralığı P
+              Fan tipleri      kategorisi                                                    Hedef enerji verimliliği     derecesi
+                                            (statik veya toplam)          (kW)
+                                 (A-D)                                                                                       (N)
+
+Aksiyel fan                      A, C             statik
+                                                                     0,125 ≤ P ≤ 10     ηhedef= 2,74 · ln(P) – 6,33 + N
+                                                                                                                              40
+                                                                      10 < P ≤ 500      ηhedef= 0,78 · ln(P) – 1,88 + N
+                                 B, D            toplam
+                                                                     0,125 ≤ P ≤ 10     ηhedef= 2,74 · ln(P) – 6,33 + N
+                                                                                                                              58
+                                                                      10 < P ≤ 500      ηhedef= 0,78 · ln(P) – 1,88 + N
+Öne eğimli santrifüj fan ve       A, C            statik            0,125 ≤ P ≤ 10     ηhedef= 2,74 · ln(P) – 6,33 + N       44
+radyal kanatlı santrifüj fan
+                                                                    10 < P ≤ 500       ηhedef= 0,78 · ln(P) – 1,88 + N
+                                  B, D           toplam             0,125 ≤ P ≤ 10     ηhedef= 2,74 · ln(P) – 6,33 + N       49
+                                                                    10 < P ≤ 500       ηhedef= 0,78 · ln(P) – 1,88 + N
+Muhafazasız geriye eğimli         A, C            statik            0,125 ≤ P ≤ 10     ηhedef= 4,56 · ln(P) – 10,5 + N       62
+santrifüj fan                                                       10 < P ≤ 500       ηhedef= 1,1 · ln(P) – 2,6 + N
+Muhafazalı geriye eğimli          A, C            statik            0,125 ≤ P ≤ 10     ηhedef= 4,56 · ln(P) – 10,5 + N       61
+santrifüj fan                                                       10 < P ≤ 500       ηhedef= 1,1 · ln(P) – 2,6 + N
+                                  B, D           toplam             0,125 ≤ P ≤ 10     ηhedef= 4,56 · ln(P) – 10,5 + N       64
+                                                                    10 < P ≤ 500       ηhedef= 1,1 · ln(P) – 2,6 + N
+Karma akışlı fan                  A, C            statik            0,125 ≤ P ≤ 10     ηhedef= 4,56 · ln(P) – 10,5 + N       50
+                                                                    10 < P ≤ 500       ηhedef= 1,1 · ln(P) – 2,6 + N
+                                 B, D            toplam             0,125 ≤ P ≤ 10     ηhedef= 4,56 · ln(P) – 10,5 + N       62
+                                                                    10 < P ≤ 500       ηhedef= 1,1 · ln(P) – 2,6 + N
+Çapraz akışlı fan                B, D            toplam             0,125 ≤ P ≤ 10     ηhedef= 1,14 · ln(P) – 2,6 + N        21
+                                                                    10 < P ≤ 500                   ηhedef = N
+
+
+
+
+                                                                                                                                       2
+
+3. Fanlara İlişkin Ürün Bilgilendirme Gereklilikleri
+    1. Bu Kısmın 2 nci maddesinde yer alan, fanlara ilişkin bilgiler aşağıdakiler üzerinde kolayca
+       görülebilecek şekilde belirtilmelidir:
+        (a) Fanlara ait teknik dosyada;
+        (b) Fan imalatçılarının ücretsiz bir şekilde erişilebilen internet sitelerinde.
+
+    2. Fanlara ilişkin olarak aşağıdaki bilgiler belirtilmelidir:
+
+         (1) Genel verimin (η), virgülden sonra bir basamağa yuvarlandığı bilgisi;
+         (2) Enerji verimliliğini belirlemede kullanılan ölçüm kategorisi (A-D);
+         (3) Verimlilik kategorisi (statik veya toplam);
+         (4) Optimum enerji verimliliği noktasındaki verimlilik derecesi;
+         (5) Fan verimliliği hesaplamasında VSD kullanımının dikkate alınıp alınmadığı ve alındı ise
+             VSD'nin fana entegre mi olduğu ya da VSD'nin fanla birlikte takılıp takılmadığı bilgisi;
+         (6) İmalat yılı;
+         (7) İmalatçının adı veya ticari markası, ticaret sicil numarası ve imalat yeri;
+         (8) Ürünün model numarası;
+         (9) Optimum enerji verimliliğinde motor anma güç giriş(ler)i (kW), debi(ler) ve basınç(lar);
+         (10)Optimum enerji verimliliği noktasındaki dakikada devir hızı;
+         (11)Özgül oran;
+         (12)Söküm, geri dönüşüm veya kullanım ömrü sonundaki bertaraf işlemlerini kolaylaştıracak
+             bilgiler;
+         (13)Çevre üzerindeki etkilerin en aza indirilmesi ve fanın montajı, kullanımı ve bakımı
+             açısından optimal kullanım ömrünün elde edilmesine ilişkin bilgiler;
+         (14)Fan enerji verimliliği belirlenirken kullanılan, fanla birlikte sunulmayan ve ölçüm
+             kategorisinde tarif edilmemiş olan diğer unsurlar (kanallar gibi) hakkında açıklama.
+
+    3. Teknik dosyada yer alan bilgiler, bu Kısmın 2 nci maddesinde belirtilen sırada sunulmalıdır.
+       Listede kullanılan ifadelerin bire bir aynısının kullanılması zorunlu değildir. Metin yerine
+       grafikler, şekiller veya semboller kullanılabilir.
+
+    4. Bu Kısmın 2 nci maddesinin (1) ila (5) numaralı alt paragraflarında belirtilen bilgiler, fanın
+       sınıflandırma plakasının üzerine veya yakınlarına kalıcı bir şekilde işaretlenmelidir; burada söz
+       konusu (5) numaralı alt paragraf için aşağıdaki sözcük biçimlerinden biri kullanılır:
+         (a) ‘Bu fanla birlikte bir değişken hızlı sürücü takılmalıdır’
+         (b) ‘Bu fana bir değişken hızlı sürücü entegre edilmiştir’
+
+    5. İmalatçılar, fanların montajı, kurulumu veya bakımı esnasında alınması gereken özel
+       tedbirlere ilişkin bilgileri kullanım kitapçığında belirtmelidir. Bu Kısmın 2 nci maddesinin (5)
+       numaralı alt paragrafında, fanla birlikte VSD takılması gerekli kılınıyor ise imalatçılar montaj
+       sonrası optimal kullanımı sağlamak amacıyla VSD hakkında ayrıntılı bilgiler sunmalıdır.
+
+
+
+
+                                                                                                      3
+
+                                                      EK II
+                                       ÖLÇÜMLER VE HESAPLAMALAR
+
+1. Bu Eke Yönelik Tanımlar
+   (1)    Giriş durgun hacim debisi (q): Birim zamanda fandan geçen (m 3/s) ve fan tarafından hareket
+          ettirilen gazın kütlesi (kg/s) bölü gazın fan girişindeki yoğunluğu (kg/m 3) şeklinde hesaplanan
+          gaz hacmini,
+
+   (2)    Sıkıştırılabilirlik faktörü: Deney esnasında gaz akışının maruz kaldığı sıkışma miktarını tarif
+          eden ve fanın gaz üzerinde gerçekleştirdiği mekanik işin aynı kütle akışı, giriş yoğunluğu ve
+          basınç oranına sahip sıkıştırılamayan bir akışkanın maruz kalacağı işe oranı (fan basıncı
+          "toplam basınç" (kp) ya da "statik basınç" (kps) olarak alınır) şeklinde hesaplanan boyutsuz bir
+          sayıyı,
+
+   (3)    kps : Fan statik gaz gücü hesaplamasına yönelik sıkıştırılabilirlik katsayısını,
+
+   (4)    kp : Fan toplam gaz gücü hesaplamasına yönelik sıkıştırılabilirlik katsayısını,
+
+   (5)    Son montaj: Elektrik enerjisini daha fazla parça veya aksam eklenmesine ihtiyaç duymadan
+          fan gaz gücüne dönüştürebilen tüm elemanları içeren bir fanın bitirilmiş veya yerinde monte
+          edilmiş halini,
+
+   (6)    Son olmayan montaj: En azından pervaneden meydana gelen, elektrik enerjisini fan gaz
+          gücüne dönüştürmek için dışarıdan güç beslemesi yapılan ve haricen sağlanacak bir veya
+          daha fazla aksama ihtiyaç duyan fan parçaları düzeneğini,
+
+   (7)    Doğrudan tahrik: Pervanenin motor miline doğrudan veya eş eksenli bir bağlantı ile
+          sabitlendiği ve pervane devrinin motorun dönme hızıyla aynı olduğu bir fan tahrik düzeneğini,
+
+   (8)    Aktarma: Doğrudan tahrikli şekilde olmayan bir fana yönelik olan ve kayışlı tahrik, dişli kutusu
+          veya kayar kavrama kullanan aktarma organları bulunabilen tahrik düzeneğini,
+
+   (9)    Düşük verimli tahrik: Genişliği, yüksekliğinin üç katından az olan bir kayış veya yüksek verimli
+          tahrik haricinde başka bir aktarma biçimi kullanan aktarmayı,
+
+   (10) Yüksek verimli tahrik: Genişliği, yüksekliğinin en az üç katı olan bir kayış, dişli kayış veya dişli
+          parçalar kullanan aktarmayı,
+          ifade eder.
+
+2. Ölçüm Yöntemi
+         Bu Tebliğ gerekliliklerine uyumun sağlanması ve bu uyumun doğrulanması amacıyla ölçümler
+         ve hesaplamalar yapılırken uyumlaştırılmış standartlardaki yöntemler de dahil olmak üzere
+         genel düzeyde kabul gören ve sonuçlarının düşük belirsizliğe sahip olduğu kabul edilen en son
+         yöntemleri esas alan güvenilir, doğru ve tekrarlanabilir yöntemler kullanılarak yapılır.
+
+3. Hesaplama Yöntemi
+         Belirli bir fanın enerji verimliliğini hesaplamada kullanılan metodoloji; gaz gücünün, motora
+         beslenen elektrik gücü girişine oranını esas alır. Burada fan gaz gücü, fan boyunca ortaya çıkan
+
+
+
+                                                                                                          4
+
+      basınç farkı ile gazın hacimsel debisinin çarpılmasıyla elde edilir. Basınç, statik basınç ya da
+      toplam basınç olup ölçüm ve verim kategorisine bağlı olarak statik ve dinamik basıncın
+      toplamıdır.
+
+3.1. Fanın son montaj şeklinde sunulması durumunda optimum enerji verimliliği noktasında fana
+     beslenen elektrik gücü girişi ile gaz gücü ölçülmelidir:
+
+    (a)   Eğer fan değişkin hızlı sürücü içermiyor ise genel verimi hesaplamak için aşağıdaki eşitlik
+          kullanılır:
+
+                                                   ηe = Pu(s) / Pe
+          Bu eşitlikte;
+
+          ηe : Genel verimi,
+          Pu(s) : Optimal enerji verimliliği noktasında çalıştırıldığında, fanın bu Ekin 3.3 üncü maddesine
+          göre belirlenen gaz gücünü,
+          Pe : Fan optimal enerji verimliliği noktasında çalışırken fan motoruna gelen şebeke giriş
+          terminallerinde ölçülen gücü,
+          ifade eder.
+
+    (b)   Eğer fan değişkin hızlı sürücü içeriyor ise genel verimi hesaplamak için aşağıdaki eşitlik
+          kullanılır:
+
+                                               ηe = (Pu(s) / Ped ) · Cc
+          Bu eşitlikte;
+
+      ηe : Genel verimi,
+      Pu(s) : Optimal enerji verimliliği noktasında çalıştırıldığında, fanın bu Ekin 3.3 üncü maddesine
+      göre belirlenen gaz gücünü,
+      Ped : Fan optimal enerji verimliliği noktasında çalışırken fana ait değişken hızlı sürücüye gelen
+      şebeke giriş terminallerinde ölçülen gücü,
+      Cc : Aşağıdaki değere sahip kısmi yük telafi faktörünü;
+          (a) Değişken hızlı sürücüye sahip motorlarda Ped ≥ 5 kW ise Cc = 1,04.
+          (b) Değişken hızlı sürücüye sahip motorlarda Ped < 5 kW ise Cc = – 0,03 ln(Ped) + 1,088.
+      ifade eder.
+3.2. Fanın son olmayan montaj şeklinde sunulması durumunda fan genel verimi, aşağıdaki eşitlik
+     kullanılarak pervanenin optimum enerji verimliliği noktasında hesaplanır:
+
+                                            ηe = ηr · ηm · ηT · Cm · Cc
+          Bu eşitlikte;
+          ηe : Genel verimi,
+          ηr : Pu(s) /Pa değerine göre pervane verimini,
+
+          ηr teriminde yer alan;
+          Pu(s) : Bu Ekin 3.3 üncü maddesine göre ve pervaneye ait optimal enerji verimliliğinde
+          belirlenen gaz gücünü,
+          Pa : Pervaneye ait optimal enerji verimliliği noktasındaki fan mili gücünü,
+
+          ηm : Uygulanabilir ise 7/2/2012 tarihli ve 28197 sayılı Resmî Gazete’de yayımlanan Elektrik
+          Motorları ile İlgili Çevreye Duyarlı Tasarım Gereklerine Dair Tebliğ (SGM-2012/2) uyarınca
+          nominal anma motor verimini,
+
+
+                                                                                                         5
+
+          ifade eder. Motorun anılan SGM-2012/2 sayılı Tebliğ kapsamında yer almaması veya motor
+          sunulmamış olması durumunda aşağıdaki değerlerden faydalanılarak motor için varsayılan bir
+          ηm değeri belirlenir:
+          (1) Eğer tavsiye edilen elektrik giriş gücü Pe ≥ 0,75 kW ise;
+          ηm = 0,000278*(x3) – 0,019247*(x2) + 0,104395*x + 0,809761
+          Burada;
+          x = Lg (Pe)’dir. Pe ;bu Ekin 3.1 inci maddesinin (a) bendinde tanımlanmıştır.
+
+          (2) Eğer tavsiye edilen motor giriş gücü Pe < 0,75 kW ise;
+          ηm = 0,1462*ln(Pe) + 0,8381
+          Pe : Bu Ekin 3.1 inci maddesinin (a) bendinde tanımlanmıştır. Fan imalatçısı tarafından tavsiye
+          edilen elektrik giriş gücü (Pe), fanın optimum enerji verimliliği noktasına erişebilmesini
+          sağlamalıdır. Bu aşamada, uygulanabilir ise aktarma sistemlerinden kaynaklanan kayıplar
+          dikkate alınır.
+
+      ηT : Aşağıdaki varsayılan değerlerin kullanılmasını gerektiren tahrik düzeninin verimini ifade
+      eder:
+      (1) Doğrudan tahrik için ηT = 1,0;
+      (2) Eğer aktarma, bu Ekin Kısım 1’inin (9) numaralı alt paragrafında tarif edildiği gibi düşük
+      verimli tahrikse ve;
+                (a) Pa ≥ 5 kW ise ηT = 0,96 veya
+                (b) 1 kW < Pa < 5 kW ise ηT = 0,0175 * Pa + 0,8725 veya
+                (c) Pa ≤ 1 kW ise ηT = 0,89.
+      (3) Eğer aktarma, bu Ekin Kısım 1’inin (10) numaralı alt paragrafında tarif edildiği gibi yüksek
+      verimli tahrikse ve;
+                (a) Pa ≥ 5 kW ise ηT = 0,98 veya
+                (b) 1 kW < Pa < 5 kW ise ηT = 0,01 * Pa + 0,93 veya
+                (c) Pa ≤ 1 kW ise ηT = 0,94.
+      Cm : Aksamların eşleştirilmesiyle ilgili telafi faktörünün 0,9’a eşit olduğunu ifade eder.
+      Cc : Kısmi yük telafi faktörünün;
+                (a) Değişken hızlı sürücüye sahip olmayan motorlarda Cc = 1,0,
+                (b) Değişken hızlı sürücüye sahip motorlarda Ped ≥ 5 kW ise Cc = 1,04,
+                (c) Değişken hızlı sürücüye sahip motorlarda Ped < 5 kW ise Cc = – 0,03 ln(Ped) + 1,088,
+                olduğunu ifade eder.
+3.3. Fan gaz gücü olan Pu(s) (kW), fan tedarikçisi tarafından seçilen ölçüm kategorisi aşağıda
+     belirtilen deney yöntemine göre hesaplanır:
+
+    (a) Eğer fan ölçümü, ölçüm kategorisi A'ya göre yapılır ise fan statik gaz gücü olan P us değeri,
+        Pus = q · psf · kps eşitliği ile hesaplanır.
+    (b) Eğer fan ölçümü, ölçüm kategorisi B'ye göre yapılır ise fan gaz gücü olan P u değeri,
+        Pu = q · pf · kp eşitliği ile hesaplanır.
+    (c) Eğer fan ölçümü, ölçüm kategorisi C'ye göre yapılır ise fan statik gaz gücü olan P us değeri,
+        Pus = q · psf · kps eşitliği ile hesaplanır.
+    (e) Eğer fan ölçümü, ölçüm kategorisi D'ye göre yapılır ise fan gaz gücü olan P u değeri,
+        Pu = q · pf · kp eşitliği ile hesaplanır.
+4. Hedef Enerji Verimliliğinin Hesaplanmasında Kullanılan Metodoloji
+      Hedef enerji verimliliği, belirli bir tipteki fanın bu Tebliğde yer verilen şartlara uygunluk
+      sağlayabilmesi için ulaşması gereken ve yüzde cinsinden ifade edilen enerji verimliliği değeridir.
+      Hedef enerji verimliliği, elektrik giriş gücü Pe(d) ve Ek I'de tarif edilen şekilde asgari verimlilik
+      sınıfını kapsayan verimlilik formülleri ile hesaplanır. Tam güç aralığı iki formülün kapsamında
+
+
+
+
+                                                                                                         6
+
+      yer almaktadır: Bir tanesi 0,125 kW ile 10 kW (bu değer dahil) arasındaki diğeri ise 10 kW ile
+      500 kW (bu değer dahil) arasındaki elektrik giriş gücüne sahip fanlar içindir.
+
+      Farklı fan tiplerinin özelliklerini yansıtabilmek amacıyla enerji verimliliği formülleri geliştirilmiş
+      olan üç farklı fan tipi serisi bulunmaktadır:
+
+4.1. Aksiyel fanlar, öne eğimli santrifüj fanlar ve radyal kanatlı santrifüj fanların (içinde aksiyel fan
+     bulunan) hedef enerji verimliliği, aşağıdaki eşitlik kullanılarak hesaplanır:
+
+             Güç aralığı (P) 0,125 kW ... 10 kW arası         Güç aralığı (P) 10 kW ... 500 kW arası
+
+                  ηhedef = 2,74 · ln(P) – 6,33 + N                ηhedef = 0,78 · ln(P) – 1,88 + N
+
+
+      Burada giriş gücü olan P, elektrik giriş gücü olan P e(d)’dir; N ise gerekli enerji verimliliği sınıfına
+      ait tam sayıdır.
+
+4.2. Muhafazasız geriye eğimli santrifüj fanlar, muhafazalı geriye eğimli santrifüj fanlar ve karma
+     akışlı fanların hedef enerji verimliliği aşağıdaki eşitlik kullanılarak hesaplanır:
+
+             Güç aralığı (P) 0,125 kW ... 10 kW arası         Güç aralığı (P) 10 kW ... 500 kW arası
+
+                  ηhedef = 4,56 · ln(P) – 10,5 + N                  ηhedef = 1,1 · ln(P) – 2,6 + N
+
+
+      Burada giriş gücü olan P, elektrik giriş gücü olan P e(d)’dir; N ise gerekli enerji verimliliği sınıfına
+      ait tam sayıdır.
+
+4.3. Çapraz akışlı fanların hedef enerji verimliliği, aşağıdaki eşitlikler kullanılarak hesaplanır:
+
+             Güç aralığı (P) 0,125 kW ... 10 kW arası         Güç aralığı (P) 10 kW ... 500 kW arası
+
+                  ηhedef = 1,14 · ln(P) – 2,6 + N                             ηhedef = N
+
+
+      Burada giriş gücü olan P, elektrik giriş gücü olan P e(d)’dir; N ise gerekli enerji verimliliği sınıfına
+      ait tam sayıdır.
+
+5. Hedef Enerji Verimliliğinin Uygulanması
+      Asgari enerji verimliliği şartlarına uygunluk sağlamak için bu Ekin Kısım 3’ünde verilen uygun
+      yönteme göre hesaplanan fan genel verimi (η e), verimlilik sınıfı ile belirlenen hedef değere
+      (ηhedef) eşit veya daha yüksek olmalıdır.
+
+
+
+
+                                                                                                            7
+
+                                                  EK III
+
+                                   ÜRÜN UYGUNLUK DOĞRULAMASI
+
+Bu Ekte tanımlanan doğrulama toleransları yalnızca Bakanlık tarafından ölçülen parametrelerin
+doğrulanmasıyla ilgilidir ve imalatçı veya ithalatçı tarafından hiçbir şekilde teknik dosyadaki
+değerlerin belirlenmesinde ya da uygunluğunun sağlanmasına yönelik bir fikir vermesi veya daha iyi
+performans göstermeleri amacıyla müsaade edilen bir tolerans olarak kullanılamaz.
+
+Bakanlık, bir ürün modelinin Enerji ile İlgili Ürünlerin Çevreye Duyarlı Tasarımına İlişkin Yönetmelik
+uyarınca bu Tebliğin gereklerine uygunluğunu bu Ekte yer alan şartlar için doğrularken aşağıda
+belirtilen prosedürü uygular:
+
+(1) Bakanlık model başına bir numuneyi doğrular.
+
+(2) Modelin aşağıdaki tüm şartları sağlaması halinde bu Tebliğde belirtilen gereklere uygun olduğu
+kabul edilir:
+
+     (a) Enerji ile İlgili Ürünlerin Çevreye Duyarlı Tasarımına İlişkin Yönetmeliğin Ek IV'ünün birinci
+paragrafının (3) numaralı fıkrası uyarınca teknik dosyada verilen değerler (beyan edilen değerler) ve
+uygulanabilir olduğunda, bu değerleri hesaplamak için kullanılan değerler, imalatçı ve ithalatçı
+açısından anılan fıkranın (f) bendine göre gerçekleştirilen ölçüm sonuçlarından daha uygun değilse;
+
+     (b) Beyan edilen değerler bu Tebliğde belirtilen gerekleri sağlıyorsa ve üretici veya ithalatçı
+tarafından yayımlanan herhangi bir ürün bilgisi, kendileri açısından, beyan edilen değerlerden daha
+uygun olan değerleri içermiyorsa,
+
+    (c) Bakanlık, modelin bir birimini test ettiğinde, elde edilen değerler (test sırasında ölçülen
+parametrelerin değerleri ve bu ölçümler kullanılarak hesaplanan değerler) Tablo 2'de verilen
+doğrulama toleranslarına uygunsa.
+
+(3) Bu Ekin ikinci paragrafının (2) numaralı fıkrasının (a) ve (b) bentlerinde belirtilen sonuçlara
+ulaşılamıyorsa modelin bu Tebliğe uygun olmadığı kabul edilir.
+
+(4) Bu Ekin ikinci paragrafının (2) numaralı fıkrasının (c) bendinde belirtilen sonuca ulaşılamıyorsa;
+
+    (a) Yılda beş adetten daha az sayıda üretilen modeller için, modelin bu Tebliğe uygun olmadığı
+kabul edilir.
+
+     (b) Yılda beş adet ve daha fazla sayıda üretilen modeller için, Bakanlık aynı modelden 3 numune
+daha alarak test eder. Söz konusu 3 numuneden elde edilen değerlerin aritmetik ortalaması, bu Ekte
+yer alan Tablo 2'de verilen doğrulama toleranslarına uygunsa modelin uygulanabilir gereklilikleri
+karşıladığı kabul edilir.
+
+(5) Bu Ekin ikinci paragrafının (4) numaralı fıkrasının (b) bendinde belirtilen sonuca ulaşılamıyorsa
+modelin bu Tebliğe uygun olmadığı kabul edilir.
+
+(6) Bu Ekin ikinci paragrafının (3) ve (6) numaralı fıkraları ile (4) numaralı fıkrasının (a) bendine göre,
+modelin uygunsuz olduğuna dair karar alınmasını takiben, Bakanlık konuyla ilgili tüm bilgiyi
+Komisyona ve üye ülkelere Ticaret Bakanlığı aracılığıyla gecikmeksizin bildirir.
+
+Bakanlık, ölçüm ve hesaplamalarda bu Tebliğin Ek II’sinde belirtilen metotları kullanır.
+
+
+
+                                                                                                         8
+
+Bakanlık, sadece Tablo 2’de verilen doğrulama toleranslarını uygular ve bu Ekte atıf yapılan
+gereklilikler için sadece bu Ekin ikinci paragrafının (1) ila (6) numaralı fıkralarında açıklanan
+prosedürleri kullanır. Uyumlaştırılmış standartlarda ya da başka bir ölçüm metodunda belirtilen
+toleranslar gibi diğer toleransların hiçbiri uygulanmaz.
+
+
+
+                                             Tablo 2
+
+                                     Doğrulama Toleransları
+
+                 Parametreler                                 Doğrulama Toleransları
+                                                 Elde edilen değer, beyan edilen değerin %90’ını
+                Genel verim (ηe)
+                                                 temsil eden değerden daha düşük olamaz.
+
+
+
+
+                                                                                                   9
+
+                                                            EK IV
+                                     KARŞILAŞTIRMALI DEĞERLENDİRMELER
+
+
+Bu Tebliğ yürürlüğe girdiğinde fan piyasasında mevcut bulunan en iyi teknoloji, bu Ekte yer alan Tablo
+3’te belirtildiği gibidir. Tüm uygulamalarda veya bu Tebliğ kapsamındaki tam güç aralıklarında bu
+kıstaslara uygunluk sağlamak mümkün olmayabilir.
+
+
+                                                           Tablo 3
+                                           Fanlar için karşılaştırmalı değerlendirmeler
+                                                                       Verimlilik kategorisi
+                   Fan tipleri             Ölçüm kategorisi (A-D)                              Verimlilik sınıfı
+                                                                       (statik veya toplam)
+     Aksiyel fan                                    A, C                       statik                 65
+                                                    B, D                      toplam                  75
+     Öne eğimli santrifüj fan ve radyal             A, C                       statik                 62
+     kanatlı santrifüj fan
+                                                    B, D                      toplam                  65
+     Muhafazasız geriye eğimli santrifüj
+     fan                                            A, C                       statik                 70
+
+     Muhafazalı geriye eğimli santrifüj             A, C                       statik                 72
+     fan
+                                                    B, D                      toplam                  75
+     Karma akışlı fan                               A, C                       statik                 61
+                                                    B, D                      toplam                  65
+     Çapraz akışlı fan                              B, D                      toplam                  32
+
+
+
+
+                                                                                                                   10

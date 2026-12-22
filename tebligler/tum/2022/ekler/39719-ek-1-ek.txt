@@ -1,0 +1,621 @@
+KAYNAK: https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/9.5.39719-ek.xlsx
+ADI: YATAKLI SAĞLIK TESİSLERİNDE ACİL SERVİS HİZMETLERİNİN UYGULAMA USUL VE ESASLARI HAKKINDA TEBLİĞ — EK: Ekleri için tıklayınız.
+ANA BELGE: tebligler/tum/2022/39719-yatakli-saglik-tesislerinde-acil-servis-hizmetlerinin-uygulama-usul-ve.txt
+TÜR: Tebliğ (diğer) eki
+RESMÎ GAZETE: 13.09.2022 / 31952
+ALINMA: 22.12.2026
+DÖNÜŞTÜRME: openpyxl/xlrd (hücre biçimine göre); şekil ve biçim için kaynak dosyaya bakınız
+DOSYA SHA-256: e2267fcb3c7c59c670a36dd06eb2e5a209e1bd174149696ad53c7280f0054a0f
+
+## Sayfa: Ek-1
+
+| S1 | S2 | S3 | S4 | S5 | S6 |
+|---|---|---|---|---|---|
+|  | EK-1 (Değişik:RG-13/5/2023-32189) |  |  |  |  |
+| ACİL SERVİS  SEVİYELERİ (Personel ve Fiziki Alan Kriterleri) |  |  |  |  |  |
+|  | Asgari Acil Servis Seviyeleri | Acil Ünitesi | I.Seviye | II.Seviye | III.Seviye |
+| 1 | Hastane rolüne göre acil servis seviyeleri  (Değişik satır:RG-11/10/2024-32689) | E Rol Grubu Hastaneleri, Dal Hastaneleri (Kurum türü; Lepra, Meslek Hastalıkları, Göz Hastalıkları, Ruh Sağlığı ve Hastalıkları Olanlar Fizik Tedavi ve Rehabilitasyon Olanlar), Özel Hastaneler. | C, D, E Rol Grubundaki Hastaneler,  Dal Hastaneleri (Kurum Türü; Kemik Hastalıkları, Göz Hastalıkları, Ruh Sağlığı ve Hastalıkları Olanlar), Özel Hastaneler. | B , C, D Rol Grubu Hastaneler Dal Hastaneleri (Kurum Türü;  Kadın Doğum ve Çocuk Hastalıkları Hastaneleri Olanlar), Özel Hastaneler. | A-I, A-II, B Rol Grubu Hastaneler,  Üniversite Hastaneleri,  Özel Hastaneler. |
+| 2 | Tabip/Asistan sayısı | 1 ve üzeri | 1 ve üzeri | 2 ve üzeri | 4 ve üzeri |
+| 3 | Hemşire / ATT / Sağlık Memuru | 1 ve üzeri | 2 ve üzeri | 4 ve üzeri | 8 ve üzeri |
+| 4 | Tedavi alanı | - | 200 m² ve üzeri (BRÜT) | 400 m² ve üzeri (BRÜT) | 600 m² ve üzeri (BRÜT) |
+| 5 | Hasta bekleme alanı | Tercihli | En az 25 m² | En az 50 m² | En az 100 m² |
+| 6 | Ayaktan hasta girişi | Zorunlu | Zorunlu | Zorunlu | Zorunlu |
+| 7 | Ambulans hasta girişi | Bulunmaz | Tercihli | Tercihli | Zorunlu |
+| 8 | Sundurma | Tercihli | Zorunlu | Zorunlu | Zorunlu |
+| 9 | Triyaj alanı | Bulunmaz | Tercihli | Tercihli | Zorunlu |
+| 10 | Muayene odası/alanı | Zorunlu | Zorunlu | Zorunlu | Zorunlu |
+| 11 | Müşahede odası/alanı | Bulunmaz | Zorunlu | Zorunlu | Zorunlu |
+| 12 | Müdahale odası/alanı | Bulunmaz | Tercihli | Zorunlu | Zorunlu |
+| 13 | Travma odası/alanı | Bulunmaz | Bulunmaz | Tercihli | Zorunlu (dal hastanelerinde tercihli) |
+| 14 | Resüsitasyon odası/alanı | Zorunlu (muayene odası ile birlikte olabilir) | Zorunlu | Zorunlu | Zorunlu |
+| 15 | Acil ameliyathane | Bulunmaz | Bulunmaz | Bulunmaz | Tercihli |
+| 16 | Kritik bakım ünitesi | Bulunmaz | Bulunmaz | Tercihli | Tercihli |
+| 17 | Acil laboratuvar | Bulunmaz | Bulunmaz | Tercihli | Tercihli |
+| 18 | Kan alma/ Numune teslim odası/alanı | Bulunmaz | Tercihli | Tercihli | Tercihli |
+| 19 | Acil görüntüleme | Bulunmaz | Bulunmaz | Tercihli | Zorunlu |
+| 20 | Alçı odası | Bulunmaz | Tercihli | Tercihli | Zorunlu |
+| 21 | Pansuman/enjeksiyon odası | Bulunmaz | Tercihli | Zorunlu | Zorunlu |
+| 22 | Personel odası/odaları | Zorunlu | Zorunlu | Zorunlu | Zorunlu |
+| 23 | Psikodestek odası | Bulunmaz (ruh sağlığı hastanelerinde tercihli) | Tercihli | Tercihli | Tercihli |
+| 24 | Bebek bakım ve emzirme odası | Bulunmaz | Tercihli | Tercihli (çocuk hastaneleri için zorunlu) | Zorunlu |
+| 25 | Acil psikiyatri odası | Bulunmaz | Bulunmaz (ruh sağlığı hastanelerinde tercihli) | Tercihli | Tercihli |
+| 26 | Tutuklu muayene odası | Bulunmaz | Tercihli | Tercihli | Tercihli |
+| 27 | Hasta izolasyon odası | Bulunmaz | Tercihli | Tercihli | Zorunlu |
+| 28 | KBRN dekontaminasyon ünitesi | Bulunmaz | Tercihli | Tercihli | Tercihli |
+| 29 | İdari sorumlu odası | Bulunmaz | Tercihli | Zorunlu | Zorunlu |
+| 30 | Acil servis sekretarya odası | Tercihli | Zorunlu | Zorunlu | Zorunlu |
+| 31 | Tıbbi malzeme deposu | Bulunmaz | Tercihli | Tercihli | Zorunlu |
+| 32 | Temiz depo/dolap | Bulunmaz | Tercihli | Tercihli | Zorunlu |
+| 33 | Kirli depo/dolap | Bulunmaz | Tercihli | Tercihli | Zorunlu |
+| 34 | Temizlik odası | Bulunmaz | Tercihli | Tercihli | Zorunlu |
+| 35 | Emanet odası/dolabı/kasası | Tercihli | Zorunlu | Zorunlu | Zorunlu |
+| 36 | Bilgilendirme ekranları ve/veya anons sistemi | Bulunmaz | Bulunmaz | Tercihli | Zorunlu |
+| 37 | Helikopter Ambulans iniş alanı | Bulunmaz | * | * |  |
+|  | *1 adet Helipad alanı fiziki şartları uygun olan hastaneler için geçerlidir. |  |  |  |  |
+| Acil Servislerin Bünyesinde Bulunan Birimler /Alanlar ve Özellikleri |  |  |  |  |  |
+| 1 | Ayaktan hasta girişi | Ambulans ile gelen hastalar hariç diğer acil hastaların doğrudan triyaj odasına yönlenmesini sağlayan uygun geçiş ve genişlikte alan. |  |  |  |
+| 2 | Ambulans girişi | Ambulans  ile gelen hastaların acil servis girişine kadar olan mesafede olumsuz hava koşullarından etkilenmemesi için üstü kapalı ve sedye ile hasta nakline uygun alan. |  |  |  |
+| 3 | Sundurma | Ambulans veya özel araç ile gelen hastaların acil servis girişine kadar olan mesafede olumsuz hava koşullarından etkilenmemesi için üstü kapalı ve sedye ile hasta nakline uygun alan. |  |  |  |
+| 4 | Triyaj | Tabip veya triyaj eğitimi alan sağlık personelinin çalıştığı, acile başvuran hastaların ilk karşılandığı, tedavi önceliğinin belirlendiği ve hangi bölümde, kim tarafından tedavi edileceğine karar verildiği birimdir. |  |  |  |
+| 5 | Hasta bekleme alanı | Hasta yakınlarının beklemesi için oluşturulan, pencereli, acil girişine ve kantine yakın, sıcak ve soğuktan korumalı, ergonomik oturma düzeninin olduğu alan. |  |  |  |
+| 6 | Tedavi alanı | Bekleme alanı, destek alanı, görüntüleme ünitesi ve laboratuarlar hariç olmak üzere acil serviste hastalara tanı ve tedavi girişimlerinin yapıldığı tüm alanların toplamı. |  |  |  |
+| 7 | Hasta muayene odası/alanı | Hastaların muayene, teşhis ve tedavisinin yapıldığı müstakil oda ya da paravanla bölünmüş alan. |  |  |  |
+| 8 | Müşahede odası/alanı | Hasta muayene odalarında ilk muayene ve tedavilerinin yapılıp kesin taburcu ve/veya yatış endikasyonu verilemeyen hastaların bakım ve tedavisinin yapıldığı alan. |  |  |  |
+| 9 | Müdahale odası | Her türlü sütür atma ve alma, alçı ve benzeri cerrahi işlemlerinin yapılabildiği oda. |  |  |  |
+| 10 | Travma odası/alanı | Herhangi bir nedenle travma geçirmiş hastaların ilk muayene, tedavi ve bakımlarının yapıldığı, ileri travma yaşam desteği kapsamında girişimsel işlemlerin yapıldığı yerlerdir. |  |  |  |
+| 11 | Resusitasyon odası | Herhangi bir nedenle solunum ve/veya kardiyak arrest olan ya da olma ihtimali yüksek olan hastaların  muayene, tetkik ve müdahalesinin yapıldığı alan. |  |  |  |
+| 12 | Acil ameliyathane | Hayatı tehdit eden ve hızlı agresif yaklaşım ve acil olarak eş zamanlı değerlendirme ve tedavi gerektiren durumlara sahip hastaların hızlı bir şekilde vakit kaybetmeden ameliyatlarının yapılabileceği ameliyathane birimleri. |  |  |  |
+| 13 | Kritik bakım ünitesi | Hayati tehlike arz eden hastalıkları ya da yaralanmaları olan kişilere uygulanan yaşamsal tanı ve tedavi girişimleri ile tıbbi bakımın yapıldığı oda. |  |  |  |
+| 14 | Acil laboratuvar | Acil servis hastalarının kan ve idrar gibi numunelerinin acil serviste alınabildiği, laboratuvarın acil servis içi veya komşuluğunda olan veya analizlerinin acil ve öncelikli olarak yapıldığı ve sonuçların acil hizmet-sonuç süreleri içinde verilebildiği laboratuvar. |  |  |  |
+| 15 | Kan alma | Yeşil alan ve sarı alan kısmına yakın konumda hastadan kan alınması için uygun donanımı bulunan bir oda/alan. |  |  |  |
+| 16 | Numune teslim | Kan alma kısmına yakın konumda hastadan alınan numunelerin teslim alınarak ilgili laboratuvara naklinin sağlanması için kullanılan bir oda/alan. |  |  |  |
+| 17 | Acil görüntüleme | Mobil ve sabit röntgen, bilgisayarlı tomografi, ultrasonografi gibi tıbbi donanımlı, acil servis hastalarına 24 saat hizmet verebilen, acil servis içi veya komşuluğunda olan veya işlemlerin acil ve öncelikli olarak yapıldığı ve sonuçların acil hizmet-sonuç süreleri içinde verilebildiği görüntüleme birimi. |  |  |  |
+| 18 | Alçı odası | Yeşil alan ve sarı alan kısmına yakın konumda içinde alçı atığı lavabosu ve gerekli donanımı bulunan oda. |  |  |  |
+| 19 | Pansuman enjeksiyon odası | Acil servise kolay ulaşılabilir konumda tıbbi donanımı ve lavabosu bulunan pansuman - enjeksiyon odası/odaları. |  |  |  |
+| 20 | Personel odası/odaları | Acil serviste çalışan doktor, hemşire ve diğer personeller için yeterli sayıda gündüz ve gece kullanımına uygun içinde tuvalet ve lavabo bulunan dinlenme/soyunma oda/odaları. |  |  |  |
+| 21 | Bebek bakım ve emzirme odası | Acil serviste bebek bakımı ve emzirmeye yönelik donanıma sahip bir oda. |  |  |  |
+| 22 | Acil psikiyatri odası | Acil servislerde hastanın kendine zarar vermesini önleyecek şekilde tefriş edilmiş, oda kapısında hastanın takibine uygun, mahremiyeti bozmayacak şekilde gözlem imkanı bulunan ve gerekli diğer donanıma sahip oda. |  |  |  |
+| 23 | Psikodestek odası | Acil serviste durumu kritik olan veya hayatını kaybeden hasta yakınlarının teskin edilmesi amacıyla kullanılan genel kullanım alanları dışında bulunan bir oda. |  |  |  |
+| 24 | Tutuklu muayene odası | Tutuklu hastaların acil muayene ve tedavisinin yapılabileceği güvenlik tedbirleri sağlanmış acil servis içinde veya yakın komşuluğunda oda. |  |  |  |
+| 25 | İzolasyon odası | Acil servislerde bulaşıcılığı yüksek hastalar için diğer hastalardan ayrılmış oda. |  |  |  |
+| 26 | KBRN Dekontaminasyon ünitesi | Nükleer, kimyasal ve biyolojik ajanlara maruz kalanların dekontaminasyonlarının sağlandığı alanlardır. |  |  |  |
+| 27 | İdari sorumlu odası | Mesai saatleri içerisinde klinik idari sorumlusu tarafından kullanılan mesai saatleri dışında hastanenin sevk ve idaresini yürüten idari sorumlu hekim tarafından kullanılan bir oda. |  |  |  |
+| 28 | Acil Servis Sekreterya odası | Acil vakalar ve adli vakalar için  dokümantasyon kaydı ve arşivlenmesi için oda/odaları. |  |  |  |
+| 29 | Tıbbi malzeme deposu | Acil serviste sık kullanılan sarf malzeme ve ilaçların uygun koşullarda depolandığı ve çabuk ulaşılabilirliğinin sağlandığı bir depo/dolap. |  |  |  |
+| 30 | Temiz depo/dolap | Acil serviste çarşaf ve benzeri temiz malzemelerin depolanması için kullanılan oda/dolap. |  |  |  |
+| 31 | Kirli depo/dolap | Acil serviste kirli malzemelerin, gerekirse temizlenebilmesi için içerisinde tezgâh, lavabo ve atık giderinin bulunduğu bir oda/dolap. |  |  |  |
+| 32 | Temizlik odası | Acil servis genel temizliğinde kullanılacak malzemelerin hazırlandığı/depolandığı içinde lavabo ve paspas yıkama evyesi bulunan oda. |  |  |  |
+| 33 | Emanet odası/dolap | Acil serviste hastaların kıymetli eşyalarının muhafaza edileceği içinde kilitli dolaplar bulunan bir oda/dolap. |  |  |  |
+| 34 | Bilgilendirme ekranları ve/veya anons sistemi | Hasta bekleme alanında hasta ve yakınlarını bilgilendirmede kullanılan sistemler. |  |  |  |
+| 35 | Helikopter Ambulans iniş alanı | Helikopterlerin iniş ve kalkış yaptığı alan. |  |  |  |
+
+## Sayfa: Ek-2
+
+| S1 | S2 | S3 | S4 | S5 |
+|---|---|---|---|---|
+| EK-2 |  |  |  |  |
+| Asgari Tıbbi Cihaz ve Donanım |  |  |  |  |
+|  | Acil Ünitesi | I. Seviye | II.Seviye | III.Seviye |
+| Gerekli  Tıbbi  Donanım | Hasta kayıt işlem ekipmanları ve görüşmelerin kayıt altına alındığı telefon sistemi | Hasta kayıt işlem ekipmanları ve görüşmelerin kayıt altına alındığı telefon sistemi | Hasta kayıt işlem ekipmanları ve görüşmelerin kayıt altına alındığı telefon sistemi | Hasta kayıt işlem ekipmanları ve görüşmelerin kayıt altına alındığı telefon sistemi |
+|  | Tekerlekli sandalye ve taşıma amaçlı hasta sedyesi | Tekerlekli sandalye ve taşıma amaçlı hasta sedyesi | Tekerlekli sandalye ve taşıma amaçlı hasta sedyesi | Tekerlekli sandalye ve taşıma amaçlı hasta sedyesi |
+|  | Odanın koşullarına uygun muayene masası veya sedye | Odanın koşullarına uygun muayene masaları ve sedyeler. Kullanılan sedyelerin manevra kabiliyeti yüksek, çeşitli pozisyonlara sokulabilen, serum askısı ve seyyar oksijen tüpü taşıyabilen yeri olmalıdır. | Odanın koşullarına uygun muayene masaları ve sedyeler. Kullanılan sedyelerin manevra kabiliyeti yüksek, çeşitli pozisyonlara sokulabilen, serum askısı ve seyyar oksijen tüpü taşıyabilen yeri olmalıdır. | Odanın koşullarına uygun muayene masaları ve sedyeler. Kullanılan sedyelerin manevra kabiliyeti yüksek, çeşitli pozisyonlara sokulabilen, serum askısı ve seyyar oksijen tüpü taşıyabilen yeri olmalıdır. |
+|  | Taşınabilir veya duvara monte otoskop ve oftalmoskoplar | Taşınabilir veya duvara monte otoskop ve oftalmoskoplar | Taşınabilir veya duvara monte otoskop ve oftalmoskoplar | Taşınabilir veya duvara monte otoskop ve oftalmoskoplar |
+|  | Erişkin ve çocuk için uygun tedavi protokolünü içeren hasta kartları (Sağlık Bilgi Yönetim Sistemi bulunması halinde zorunlu değildir.) | Erişkin ve çocuk için uygun tedavi protokolünü içeren hasta kartları (Sağlık Bilgi Yönetim Sistemi bulunması halinde zorunlu değildir.) | Erişkin ve çocuk için uygun tedavi protokolünü içeren hasta kartları (Sağlık Bilgi Yönetim Sistemi bulunması halinde zorunlu değildir.) | Erişkin ve çocuk için uygun tedavi protokolünü içeren hasta kartları (Sağlık Bilgi Yönetim Sistemi bulunması halinde zorunlu değildir.) |
+|  | Negatoskop ve sarı ışık kaynağı (pacs yok ise) | Negatoskop ve sarı ışık kaynağı (pacs yok ise) | Negatoskop ve sarı ışık kaynağı (pacs yok ise) | Negatoskop ve sarı ışık kaynağı (pacs yok ise) |
+|  | Manuel ya da duvara monte tansiyon aletleri (erişkin ve çocuk manşonlu) ve steteskop. Termometre, nabız oksimetre | Manuel ya da duvara monte tansiyon aletleri (erişkin ve çocuk manşonlu) ve steteskop. Termometre, nabız oksimetre | Manuel ya da duvara monte tansiyon aletleri (erişkin ve çocuk manşonlu) ve steteskop. Termometre, nabız oksimetre | Manuel ya da duvara monte tansiyon aletleri (erişkin ve çocuk manşonlu) ve steteskop. Termometre, nabız oksimetre |
+|  | Portable veya sabit oksijen | Portable veya sabit oksijen | Portable veya sabit oksijen | Portable veya sabit oksijen |
+|  | Erişkin ve pediatrik hazneli respiratuar maske | Erişkin ve pediatrik hazneli respiratuar maske | Erişkin ve pediatrik hazneli respiratuar maske | Erişkin ve pediatrik hazneli respiratuar maske |
+|  | Nebülizatör | Nebülizatör | Nebülizatör | Nebülizatör |
+|  | EKG cihazı | EKG cihazı | EKG cihazı | EKG cihazı |
+|  | Glukometre, alkol ölçüm cihazı (kanda bakılabiliyorsa tercihli) | Glukometre, alkol ölçüm cihazı (kanda bakılabiliyorsa tercihli) | Glukometre, alkol ölçüm cihazı (kanda bakılabiliyorsa tercihli) | Glukometre, alkol ölçüm cihazı (kanda bakılabiliyorsa tercihli) |
+| Gerekli  Tıbbi  Donanım | Kan ve hava yolu ile bulaşan hastalıklardan korunabilmek için gerekli olan maske, elbise, eldiven gibi kişisel korunma malzemeleri | Kan ve hava yolu ile bulaşan hastalıklardan korunabilmek için gerekli olan maske, elbise, eldiven gibi kişisel korunma malzemeleri | Kan ve hava yolu ile bulaşan hastalıklardan korunabilmek için gerekli olan maske, elbise, eldiven gibi kişisel korunma malzemeleri | Kan ve hava yolu ile bulaşan hastalıklardan korunabilmek için gerekli olan maske, elbise, eldiven gibi kişisel korunma malzemeleri |
+|  | Damar yolu malzemeleri ve serum setleri, numune tüpleri | Damar yolu malzemeleri ve serum setleri, numune tüpleri | Damar yolu malzemeleri ve serum setleri, numune tüpleri | Damar yolu malzemeleri ve serum setleri, numune tüpleri |
+|  | Sabit veya mobil röntgen cihazı (kolay ulaşılabilir yerde) | Sabit veya mobil röntgen cihazı (kolay ulaşılabilir yerde) | Acil servis içerisinde veya aynı katta kolay ulaşılabilir yerde sabit veya mobil röntgen cihazı | Acil servis içerisinde veya aynı katta kolay ulaşılabilir yerde sabit veya mobil röntgen cihazı |
+|  | Göz dal hastanelerinde veya göz branşının fiilen acil servis nöbeti tuttuğu hallerde tonometre, biyomikroskop, ışık mikroskobu zorunludur.(Hastane içerisinde olması yeterlidir) | Göz dal hastanelerinde veya göz branşının fiilen acil servis nöbeti tuttuğu hallerde tonometre, biyomikroskop, ışık mikroskobu zorunludur.(Hastane içerisinde olması yeterlidir) | Göz dal hastanelerinde veya göz branşının fiilen acil servis nöbeti tuttuğu hallerde tonometre, biyomikroskop, ışık mikroskobu zorunludur.(Hastane içerisinde olması yeterlidir) | Göz hastalıkları branşının fiilen acil servis nöbeti tuttuğu hallerde tonometre, biyomikroskop, ışık mikroskobu zorunludur.(acil  içerisinde olması gereklidir) |
+|  | Stapler/sütür/ doku yapıştırıcısı ve küçük cerrahi seti | Stapler/sütür/ doku yapıştırıcısı ve küçük cerrahi seti | Stapler/sütür/ doku yapıştırıcısı ve küçük cerrahi seti | Stapler/sütür/ doku yapıştırıcısı ve küçük cerrahi seti |
+|  | Alçı ve atel yapılabilmesi için gerekli olan malzeme ve setler | Alçı ve atel yapılabilmesi için gerekli olan malzeme ve setler | Alçı ve atel yapılabilmesi için gerekli olan malzeme ve setler | Alçı ve atel yapılabilmesi için gerekli olan malzeme ve setler |
+|  | Buzdolabı - çabuk bozulan ilaç ve malzemeleri korumak için | Buzdolabı - çabuk bozulan ilaç ve malzemeleri korumak için | Buzdolabı - çabuk bozulan ilaç ve malzemeleri korumak için | Buzdolabı - çabuk bozulan ilaç ve malzemeleri korumak için |
+|  | Boy ve kilo ölçme aletleri | Boy ve kilo ölçme aletleri | Boy ve kilo ölçme aletleri | Boy ve kilo ölçme aletleri |
+|  |  |  | Acil obstetrik girişim ekipmanı ve masası (tercihli) | Acil obstetrik girişim ekipmanı ve masası |
+|  |  | Hastalar için hemşire çağırma sistemi (ihtiyaç halinde) | Hastalar için hemşire çağırma sistemi (ihtiyaç halinde) | Hastalar için hemşire çağırma sistemi |
+|  |  | Gastrik lavaj aletleri ve geniş lümenli tüpler, nazogastrik tüpler | Gastrik lavaj aletleri ve geniş lümenli tüpler, nazogastrik tüpler | Gastrik lavaj aletleri ve geniş lümenli tüpler, nazogastrik tüpler |
+|  |  |  | İntraosseöz iğneler (çocuk ve erişkin boylarda) (tercihli) | İntraosseöz iğneler (çocuk ve erişkin boylarda) (tercihli) |
+|  |  |  | İnfüzyon/kan pompaları  veya ayarlı ilaç infüzyon setleri | İnfüzyon/kan pompaları  veya ayarlı ilaç infüzyon setleri |
+|  |  |  | Kan ve sıvı ısıtıcı cihaz | Kan ve sıvı ısıtıcı cihaz |
+|  |  |  | Erişkin ve çocuklar için lomber ponksiyon seti ile malzemeleri, Toraks drenaj malzemeleri | Erişkin ve çocuklar için lomber ponksiyon seti ile malzemeleri, Toraks drenaj malzemeleri |
+|  |  |  | Isıtıcı battaniyeler | Isıtıcı battaniyeler |
+| Gerekli  Tıbbi  Donanım |  |  | Bilgisayarlı Tomografi  (hastane içerisinde olması yeterlidir) | Bilgisayarlı Tomografi (hastane içerisinde olması yeterlidir) |
+|  |  |  | Ultrasonografi, Vasküler doppler (hastane içerisinde ve ulaşılabilir olması yeterlidir) | Ultrasonografi (vasküler doppler ve Ekokardiyografi özelliği olan) |
+|  |  |  | Manyetik rezonans görüntüleme (tercihli) (Hastane içerisinde olması yeterlidir) | Manyetik rezonans görüntüleme (Hastane içerisinde olması yeterlidir) |
+|  |  |  |  | Fizyolojik Monitör |
+| Resüsitasyon  Odası  Donanımı | Acil müdahale arabası | Acil müdahale arabası | Acil müdahale arabası | Acil müdahale arabası |
+|  | 2.5-8.5 mm iç çaplı, kaflı ve kafsız endotrakeal tüpler ve/veya laringeal mask airway ve/veya combitube | 2.5-8.5 mm iç çaplı, kaflı ve kafsız endotrakeal tüpler ve/veya laringeal mask airway ve/veya combitube | 2.5-8.5 mm iç çaplı, kaflı ve kafsız endotrakeal tüpler ve/veya laringeal mask airway ve/veya combitube | 2.5-8.5 mm iç çaplı, kaflı ve kafsız endotrakeal tüpler ve/veya laringeal mask airway ve/veya combitube |
+|  | Laringoskop takımları | Laringoskop takımları | Laringoskop takımları | Laringoskop takımları |
+|  | Oral ve nazal airwayler | Oral ve nazal airwayler | Oral ve nazal airwayler | Oral ve nazal airwayler |
+|  | Aspirasyon sistemi | Aspirasyon sistemi | Aspirasyon sistemi | Aspirasyon sistemi |
+|  | Balon Valf Maske erişkin, pediyatrik ve infant boyutlarında | Balon Valf Maske erişkin, pediyatrik ve infant boyutlarında | Balon Valf Maske erişkin, pediyatrik ve infant boyutlarında | Balon Valf Maske erişkin, pediyatrik ve infant boyutlarında |
+|  | Oksijen tedavisi için gerekli olan nazal kanül ve/veya yüz maskesi | Oksijen tedavisi için gerekli olan nazal kanül ve/veya yüz maskesi | Oksijen tedavisi için gerekli olan nazal kanül ve/veya yüz maskesi | Oksijen tedavisi için gerekli olan nazal kanül ve/veya yüz maskesi |
+|  | Non invaziv kan basıncı ve pulse oksimetre monitörü | Non invaziv kan basıncı ve pulse oksimetre monitörü | Non invaziv kan basıncı ve pulse oksimetre monitörü | Non invaziv kan basıncı ve pulse oksimetre monitörü |
+|  | Kalp masajı tahtası (sert zeminli sedye kullanılıyor ise gerekli değil) | Kalp masajı tahtası (sert zeminli sedye kullanılıyor ise gerekli değil) | Kalp masajı tahtası (sert zeminli sedye kullanılıyor ise gerekli değil) | Kalp masajı tahtası (sert zeminli sedye kullanılıyor ise gerekli değil) |
+|  | Servikal boyunluklar - erişkin ve çocuk boylarda, ve sırt tahtası | Servikal boyunluklar - erişkin ve çocuk boylarda, ve sırt tahtası | Servikal boyunluklar - erişkin ve çocuk boylarda, ve sırt tahtası | Servikal boyunluklar - erişkin ve çocuk boylarda, ve sırt tahtası |
+|  | Çeşitli tipte üriner kateterler, idrar torbaları | Çeşitli tipte üriner kateterler, idrar torbaları | Çeşitli tipte üriner kateterler, idrar torbaları | Çeşitli tipte üriner kateterler, idrar torbaları |
+|  | LMA veya EOA laringeal maske ve özofagus tıkayıcı airway | LMA veya EOA laringeal maske ve özofagus tıkayıcı airway | LMA veya EOA laringeal maske ve özofagus tıkayıcı airway | LMA veya EOA laringeal maske ve özofagus tıkayıcı airway |
+|  | 12 derivasyonlu EKG cihazı | 12 derivasyonlu EKG cihazı | 12 derivasyonlu EKG cihazı | 12 derivasyonlu EKG cihazı |
+|  | Defibrilatör (manuel ya da otomatik olabilir) | Defibrilatör (manuel ya da otomatik olabilir) | Defibrilatör (manuel ya da otomatik olabilir) | Defibrilatör (manuel ya da otomatik olabilir) |
+|  |  | Kapalı göğüs drenaj seti (tercihli) | Kapalı göğüs drenaj seti | Kapalı göğüs drenaj seti |
+|  |  | Göğüs tüpü malzemeleri ve aletleri (tercihli) | Göğüs tüpü malzemeleri ve aletleri | Göğüs tüpü malzemeleri ve aletleri |
+|  |  | Tedavi arabası | Tedavi arabası | Tedavi arabası |
+| Resüsitasyon  Odası  Donanımı |  |  | Trakeostomi seti ve malzemeleri (tercihli) | Trakeostomi seti ve malzemeleri |
+|  |  |  | Krikotirotomi seti ve malzemeleri (tercihli) | Krikotirotomi seti ve malzemeleri |
+|  |  |  | Acil torakotomi seti ve aletleri (tercihli) | Acil torakotomi seti ve aletleri |
+|  |  |  | End tidal CO2 monitorü (tercihli) Pediyatrik ve internal kaşıkları, uygun eksternal pacemaker özelliği olan monitor/defibrilatör | End tidal CO2 monitorü (tercihli)   Pediyatrik ve internal kaşıkları, uygun eksternal pacemaker özelliği olan monitor/defibrilatör |
+|  |  |  | Transvenöz ve/veya transtorasik pacemaker cihazı (tercihli) | Transvenöz ve/veya transtorasik pacemaker cihazı |
+|  |  |  | Santral venöz (CV) kateterleri ve takmak için gerekli olan malzemeler | Santral venöz (CV) kateterleri ve takmak için gerekli olan malzemeler |
+|  |  |  | Transport Ventilatör (Disposible olabilir) (tercihli) | Transport Ventilatör (Disposible olabilir) |
+|  |  |  | Cut down seti ve malzemeleri (tercihli) | Cut down seti ve malzemeleri (tercihli) |
+|  |  |  | Peritoneal lavaj seti ve malzemeleri | Peritoneal lavaj seti ve malzemeleri |
+|  |  |  | Yenidoğan resusitasyonu için radyan ısıtıcılar (tercihli) | Yenidoğan resusitasyonu için radyan ısıtıcılar (tercihli) |
+|  |  |  | Santral venöz basınç (CVP) ölçümü için gerekli olan monitör ( tercihli) | Santral venöz basınç (CVP) ölçümü için gerekli olan monitör (tercihli) |
+|  |  |  | Perikardiyosentez seti ve malzemeleri (tercihli) | Perikardiyosentez seti ve malzemeleri (tercihli) |
+|  |  |  |  | BİPAB/CPAP ventilasyon sistemi |
+|  |  |  |  | Hastayı ısıtan veya serinleten battaniyeler |
+|  |  |  |  | Fiberoptik laringoskop (tercihli) |
+|  |  |  |  | Peak flow metre |
+|  |  |  |  | İnvazive özellikli monitor |
+
+## Sayfa: Ek-3
+
+| S1 | S2 | S3 | S4 | S5 |
+|---|---|---|---|---|
+| EK-3 |  |  |  |  |
+| ACİL SERVİSTE BULUNDURULMASI GEREKEN ASGARİ  İLAÇ LİSTESİ |  |  |  |  |
+|  | Acil Ünitesi | Seviye I | Seviye II | Seviye III |
+| Anestezikler |  | Anestezi indüksiyon ajanları – Benzodiazepinler (IV), Barbitüratlar (IV), Propofol (IV) | Anestezi indüksiyon ajanları – Benzodiazepinler (IV), Barbitüratlar (IV), Propofol (IV) | Anestezi indüksiyon ajanları – Benzodiazepinler (IV), Barbitüratlar (IV), Propofol (IV) |
+|  |  | Diğer anestezikler – Ketamin (IV, IM), etomidat | Diğer anestezikler – Ketamin (IV, IM), etomidat | Diğer anestezikler – Ketamin (IV, IM), etomidat |
+|  |  | Lokal anestezikler – Lidokain,  Prilokain (IV ve/veya topikal) | Lokal anestezikler – Lidokain,  Prilokain (IV ve/veya topikal) | Lokal anestezikler – Lidokain,  Prilokain (IV ve/veya topikal) |
+| Paralizan ilaçlar |  | Roküronyum, süksinilkolin | Roküronyum, süksinilkolin | Roküronyum, süksinilkolin |
+| Sedatif – hipnotik ajanlar | Diazepam (IV, IM, suppozituvar) | Diazepam (IV, IM, suppozituvar) | Diazepam (IV, IM, suppozituvar) | Diazepam (IV, IM, suppozituvar) |
+|  |  | Benzodiazepinler – Midazolam (IV) | Benzodiazepinler – Midazolam (IV) | Benzodiazepinler – Midazolam (IV) |
+|  |  | Barbitüratlar (IV) – Thiopental (IV) | Barbitüratlar (IV) – Thiopental (IV) | Barbitüratlar (IV) – Thiopental (IV) |
+| Akciğerler ile ilgili preperatlar | Bronkodilatörler | Bronkodilatörler | Bronkodilatörler | Bronkodilatörler |
+|  | Nebulize streoidler | Nebulize streoidler | Nebulize streoidler | Nebulize streoidler |
+|  |  | Mukolitikler | Mukolitikler | Mukolitikler |
+|  |  | Antikolinerjikler | Antikolinerjikler | Antikolinerjikler |
+| Antikonvülzanlar | Benzodiazepinler (IV) | Benzodiazepinler (IV) | Benzodiazepinler (IV) | Benzodiazepinler (IV) |
+|  |  |  |  | Fenitoin (IV),Valproik asit (IV), Levetirasetam (IV) |
+| Elektrolit replasmanları |  | Potasyum (IV), Kalsiyum (IV), Magnezyum (IV), Sodyum bikarbonat (IV) | Potasyum (IV), Kalsiyum (IV), Magnezyum (IV), Sodyum bikarbonat (IV) | Potasyum (IV), Kalsiyum (IV), Magnezyum (IV), Sodyum bikarbonat (IV) |
+| Gastrointestinal ilaçlar | Antiasitler | Antiasitler | Antiasitler | Antiasitler |
+|  | Antispazmotikler | Antispazmotikler | Antispazmotikler | Antispazmotikler |
+|  | Antiemetikler – Metoklopramid (IV/IM) | Antiemetikler – Metoklopramid (IV/IM) | Antiemetikler –  Metoklopramid (IV/IM) | Antiemetikler – Metoklopramid (IV/IM) |
+|  | Proton pompa inhibitörleri (IV) | Proton pompa inhibitörleri (IV) | Proton pompa inhibitörleri (IV) | Proton pompa inhibitörleri (IV) |
+|  |  | Laksatifler (rektal) | Laksatifler (rektal) | Laksatifler (rektal) |
+|  |  |  |  | Ondansetron (IV,PO) veya granisetron |
+|  |  |  |  | Gastrointestinal antihemorajikler – Somatostatin veya analogları (Hastane eczanesinden temin edilebilir) |
+| Göz, kulak, burun ve boğaz ilaçları |  | Topikal anestezikler | Topikal anestezikler | Topikal anestezikler |
+|  |  | Topikal antibiyotikler | Topikal antibiyotikler | Topikal antibiyotikler |
+|  |  |  | Topikal nazal vazokonstriktörler- Traneksamik asit (IV) | Topikal nazal vazokonstriktörler –  Traneksamik asit (IV) |
+|  |  |  |  | Topikal midriyatik ajanlar |
+| Hormonlar ve sentetik alt grupları |  | Adrenal glikokortikoidler – Metil prednizolon (IV), Deksametazon (IV) | Adrenal glikokortikoidler – Metil prednizolon (IV), Deksametazon (IV) | Adrenal glikokortikoidler – Metil prednizolon (IV), Deksametazon (IV) |
+|  |  |  |  | Glukagon  (Hastane eczanesinden temin edilebilir) |
+| Antidiyabetik ajanlar |  | Hızlı ve kısa etkili insülin IV-SC | Hızlı ve kısa etkili insülin IV-SC | Hızlı ve kısa etkili insülin IV-SC |
+| Narkotik olmayan analjezikler ve antipiretikler | Parasetamol (PO, IV) | Parasetamol (PO, IV) | Parasetamol (PO, IV) | Parasetamol (PO, IV) |
+|  | Steroid olmayan anti-enflamatuar ajanlar (IM, IV) | Steroid olmayan anti-enflamatuar ajanlar (IM, IV) | Steroid olmayan anti-enflamatuar ajanlar (IM, IV) | Steroid olmayan anti-enflamatuar ajanlar (IM, IV) |
+| Narkotik-Opiat  analjezikler |  |  |  | Opiat analjezikler – Morfin sülfat (IV/IM) / Fentanil (IV) / Tramadol (IV, IM) |
+| Kardiyovasküler ilaçlar | Antihipertansif ajanlar – ACE inhibitörleri (kaptopril) (PO), amlodipine (PO) | Antihipertansif ajanlar – ACE inhibitörleri (kaptopril) (PO), amlodipine (PO) | Antihipertansif ajanlar – ACE inhibitörleri (kaptopril) (PO), amlodipine (PO) | Antihipertansif ajanlar – ACE inhibitörleri (kaptopril) (PO), amlodipine (PO) |
+|  | Diüretikler – Furosemid (IV) | Diüretikler – Furosemid (IV) | Diüretikler – Furosemid (IV) | Diüretikler – Furosemid (IV) |
+|  | Vazodilatatör ajanlar – Nitrogliserin (IV, SL) | Vazodilatatör ajanlar – Nitrogliserin (IV, SL) | Vazodilatatör ajanlar – Nitrogliserin (IV, SL) | Vazodilatatör ajanlar – Nitrogliserin (IV, SL) |
+|  | Vazopressörler – Adrenalin, atropin (IV) | Vazopressörler – Adrenalin, atropin (IV) | Vazopressörler – Adrenalin, atropin (IV) | Vazopressörler – Adrenalin, atropin (IV) |
+|  | Potasyum kanal blokerleri – Amiodaron (IV) | Potasyum kanal blokerleri – Amiodaron (IV) | Potasyum kanal blokerleri – Amiodaron (IV) | Potasyum kanal blokerleri – Amiodaron (IV) |
+|  | Kalsiyum kanal blokerleri – Diltizem (IV). | Kalsiyum kanal blokerleri – Diltizem (IV). | Kalsiyum kanal blokerleri – Diltizem (IV). | Kalsiyum kanal blokerleri – Diltizem (IV). |
+|  |  | Antiaritmik ilaçlar | Antiaritmik ilaçlar | Antiaritmik ilaçlar |
+|  |  | Adenozin | Adenozin | Adenozin |
+|  |  | Sodyum kanal blokerleri – Grup 1b – Lidokain %2 (IV)  (tercihli) Grup 1c – Propafenon (IV, PO) (tercihli) | Sodyum kanal blokerleri – Grup 1b – Lidokain %2 (IV)  (tercihli) Grup 1c – Propafenon (IV, PO) (tercihli) | Sodyum kanal blokerleri – Grup 1b – Lidokain %2 (IV) / Grup 1c – Propafenon (IV, PO) |
+|  |  | Beta-blokerler – Metoprolol (IV), Esmolol (IV, tercihli) | Beta-blokerler – Metoprolol (IV), Esmolol (IV) | Beta-blokerler – Metoprolol (IV), Esmolol (IV) |
+|  |  | Mannitol(IV) | Mannitol(IV) | Mannitol(IV) |
+|  |  | Dobutamin(tercihli), Dopamin, Noradrenalin | Dobutamin(tercihli), Dopamin, Noradrenalin | Dobutamine, Dopamin, Noradrenalin |
+|  |  |  |  | Nikardipin Hidroklorür (IV) |
+|  |  |  |  | Alfametil Dopa (PO), Nifedipin (tercihli) (PO), Hidralazin (IV) |
+|  |  |  |  | Sodyum Nitroprussid (IV) |
+| Koagülan ajanlar |  | Antikoagülanlar – Fraksiyone heparin ya da düşük moleküler ağırlıklı heparin | Antikoagülanlar – Fraksiyone heparin ya da düşük moleküler ağırlıklı heparin | Antikoagülanlar – Fraksiyone heparin ya da düşük moleküler ağırlıklı heparin |
+|  |  | Antiplateletler – Asetil Salisilik Asit 300 mg (PO), Clopidogrel (PO) / tikagrelor (PO) / prasugrel (PO) | Antiplateletler – Asetil Salisilik Asit 300 mg (PO), Clopidogrel (PO) / tikagrelor (PO) / prasugrel (PO) | Antiplateletler – Asetil Salisilik Asit 300 mg (PO), Clopidogrel (PO) / tikagrelor (PO) / prasugrel (PO) |
+|  |  | Antikoagülan antidotları – Protamin sülfat (tercihli) | Antikoagülan antidotları – Protamin sülfat (tercihli) | Antikoagülan antidotları – Protamin sülfat |
+|  |  |  |  | İnsan Protrombin Kompleksi (Hastane eczanesinden temin edilebilir, tercihli) |
+| Parenteral replasman sıvıları | %0.9 NaCl, Ringer laktat, %5 Dextroz, %10 Dextroz | %0.9 NaCl, Ringer laktat, %5 Dextroz, %10 Dextroz | %0.9 NaCl, Ringer laktat, %5 Dextroz, %10 Dextroz | %0.9 NaCl, Ringer laktat, %5 Dextroz, %10 Dextroz |
+|  |  | %3 NaCL, %20 Dextroz, %30 Dextroz (tercihli), 1/3İzodeks, %5Dextroz+%0,45NaCl | %3 NaCL, %20 Dextroz, %30 Dextroz (tercihli), 1/3İzodeks, %5Dextroz+%0,45NaCl | %3 NaCL, %20 Dextroz, %30 Dextroz, 1/3İzodeks, %5Dextroz+%0,45NaCl |
+| Serumlar, toksoidler, aşılar ve antivenomlar | Tetanoz aşısı | Tetanoz aşısı | Tetanoz aşısı | Tetanoz aşısı |
+| Sistemik kullanım için antibiyotikler |  | I. kuşak sefalosporinler – Sefazolin sodyum (IV) | I. kuşak sefalosporinler – Sefazolin sodyum (IV) | I. kuşak sefalosporinler – Sefazolin sodyum (IV) |
+|  |  | III. kuşak sefalosporin (IV) – Seftriakson 1 gr flk | III. kuşak sefalosporin (IV) – Seftriakson 1 gr flk | III. kuşak sefalosporin (IV) – Seftriakson 1 gr flk |
+|  |  | I. kuşak kinolonlar – Ciprofloksasin (IV) | I. kuşak kinolonlar – Ciprofloksasin (IV) | I. kuşak kinolonlar – Ciprofloksasin (IV) |
+|  |  | Aminoglikozid (IV) – Gentamisin (IV) | Aminoglikozid (IV) – Gentamisin (IV) | Aminoglikozid (IV) – Gentamisin (IV) |
+|  |  | Beta Laktamlı Penisilinler (IV) | Beta Laktamlı Penisilinler (IV) | Beta Laktamlı Penisilinler (IV) |
+|  |  | Metranidazol (IV) | Metranidazol (IV) | Metranidazol (IV) |
+| Topikal antibiyotikler |  | Fusidik asit, rifampisin | Fusidik asit, rifampisin | Fusidik asit, rifampisin |
+| Toksikoloji ile ilgili antidotlar |  | Atropin (IV) | Atropin (IV) | Atropin (IV) |
+|  |  | NaHCO3 (IV) | NaHCO3 (IV) | NaHCO3 (IV) |
+|  |  | N-Asetil sistein (PO veya IV) | N-Asetil sistein (PO veya IV) | N-Asetil sistein (PO veya IV) |
+|  |  |  | Naloksan (IV), Flumazenil (IV) | Naloksan (IV), Flumazenil (IV) |
+| Trombolitik ajanlar |  | Streptokinaz, rt-PA, vb (herhangi biri )(tercihli) | Streptokinaz, rt-PA, vb (herhangi biri) (tercihli) | Streptokinaz, rt-PA, vb (herhangi biri) |
+| Vitaminler |  | Vitamin K (IV-IM), Vitamin B1-B6-B12 komplex (IV)- (tercihli) | Vitamin K (IV-IM), Vitamin B1-B6-B12 komplex (IV) | Vitamin K (IV-IM), Vitamin B1-B6-B12 komplex (IV) |
+| Kadın hastalıkları ve doğum ile ilgili ilaçlar |  |  | Rho (D) immün globulin (Rho-Gam) (tercihli) | Rho (D) immün globulin (Rho-Gam) (tercihli) |
+|  |  |  | Oksitosik ilaçlar – Metiler (IV) (tercihli) | Oksitosik ilaçlar – Metiler (IV) (tercihli) |
+| Absorbanlar | Aktif kömür (PO) | Aktif kömür (PO) | Aktif kömür (PO) | Aktif kömür (PO) |
+|  |  |  |  | Pralidoksim (IV) (tercihli) |
+| Antihistaminikler (IV) | Feniramin hidrojen maleat | Feniramin hidrojen maleat | Feniramin hidrojen maleat | Feniramin hidrojen maleat |
+|  |  |  |  | Sugammadex (IV) (tercihli) |
+| Psikoterapötik ilaçlar |  |  |  | Biperiden (IV), Haloperidol (IV) / Olanzapin (IV) |
+| Kolinesteraz inhibitörleri | Neostigmin,Piridostigmin, Fizostigmin vb.(herhangi biri-tercihli) | Neostigmin,Piridostigmin, Fizostigmin vb.(herhangi biri-tercihli) | Neostigmin,Piridostigmin, Fizostigmin vb.(herhangi biri) | Neostigmin,Piridostigmin, Fizostigmin vb.(herhangi biri) |
+
+## Sayfa: Ek-4
+
+| S1 | S2 | S3 | S4 |
+|---|---|---|---|
+| EK-4 |  |  |  |
+| RENK KODLAMASI VE TRİYAJ UYGULAMASI |  |  |  |
+| RENK | ALAN VE VAKA NİTELİĞİ | VAKANIN YÖNLENDİRİLDİĞİ BİRİM KRİTERLERİ | ÖRNEK DURUMLAR |
+| Yeşil | Ayaktan başvuran, genel durumu itibariyle stabil olan, akut semptomları sebebiyle beklemesi hayati tehdit, morbidite veya komplikasyon oluşturmayacak basit sağlık sorunları bulunan hastalar. | Bu kategoride olan hastalalar acil servis içerisinde yeşil alanda muayene edilmelidir. | * Genel durumu ve hayati bulguları stabil olan hastada her türlü basit belirti |
+|  |  |  | * Yüksek risk taşımayan ve hafif derecedeki her türlü ağrı |
+|  |  |  | * Aktif yakınması olmayan düşük riskli hastalık öyküsü |
+| Sarı | Kategori 1: Hayatı tehdit etme olasılığı, uzuv kaybı riski ve önemli morbidite oranı olan durumlar. | Bu kategoride değerlendirilen hastalar hekim veya triaj eğitimi almış sağlık personelinin bilgisi dahilinde doğrudan ilgili tanı/tedavi alanına alınmalıdır. | * Diastolik>110 mmHg, Sistolik>180 mmHg olan kan basıncı yüksekliği |
+|  |  |  | * Herhangi bir nedenle orta derecede kan kaybı |
+|  |  |  | * Yardımcı solunum kaslarının solunuma katılmadığı orta derecede solunum sıkıntısı |
+|  |  |  | * Nöbet geçirme öyküsü (uyanık) |
+|  |  |  | * Ateş yüksekliği olan onkoloji hastası veya steroid kullanan hasta |
+|  |  |  | * İnatçı kusma |
+|  |  |  | * Amnezi ile birlikte kafa travması olan ancak bilinci açık hasta |
+|  |  |  | * Kardiyak öykü ile uyumlu olmayan göğüs ağrısı |
+|  |  |  | * 65 yaş üstü karın ağrısı olan hasta |
+|  |  |  | * Şiddetli karın ağrısı olan hasta |
+|  |  |  | * Deformite, ciddi laserasyon ve ezilme yaralanması içeren ekstremite yaralanması |
+|  |  |  | * Suistimal riski veya şüphesi olan hasta |
+|  |  |  | * Stresli ve kendine zarar verme riski olan hasta |
+|  | Kategori 2: Orta ve uzamış dönem belirtileri olan ve ciddiyet potansiyeli taşıyan durumlar. (Solunum sayısı, nabız, kan basıncı, oksijen saturasyonu, vücut sıcaklığı anormal olan hastalar ile medikal tedavi ihtiyacı olan hastalar ve subjektif ağrı skoru maksimum skorun % 80'i olan hastalardır ) | Bu kategoride değerlendirilen hastalar hekim veya triaj eğitimi almış sağlık personelinin bilgisi dahilinde doğrudan ilgili tanı/tedavi alanına alınmalıdır. | * Basit kanamalar |
+|  |  |  | * Göğüs ağrısı ve solunum sıkıntısı olmayan basit göğüs yaralanmaları |
+|  |  |  | * Solunum sıkıntısı olmayan yutma zorluğu |
+|  |  |  | * Bilinç kaybı olmayan minör kafa travmaları |
+|  |  |  | * Dehidratasyon belirtileri olmayan kusma ve ishaller |
+|  |  |  | * Normal görme fonksiyonu olan göz inflamasyonları veya gözde yabancı cisim |
+|  |  |  | * Minör ekstremite travması (ayak bileği burkulması, muhtemel basit fraktür, komplike olmayan laserasyon) normal vital bulgular |
+|  |  |  | * Şiddetli olmayan karın ağrısı |
+|  |  |  | * Zarar verme riski olmayan davranış bozukluğu olan hastalar |
+| Kırmızı | Kategori 1: Hayatı tehdit eden ve hızlı agresif yaklaşım ve acil olarak eş zamanlı değerlendirme ve tedavi gerektiren durumlar. Bu durumlarda hasta hiç bekletilmeden kırmızı alana alınır. | Kırmızı ana renk kodunda değerlendirilen hastalardan bilinci kapalı, hava yolu güvenliği, solunum ve dolaşımı olmayan hastalar derhal yeniden canlandırma (resusitasyon) odasına alınacaktır. | * Kardiyak arrest |
+|  |  |  | * Solunumsal arrest |
+|  |  |  | * Havayolu tıkanıklığı riski |
+|  |  |  | * Major çoklu travma |
+|  |  |  | * Solunum sayısı < 10/dakika |
+|  |  |  | * Sadece ağrıya yanıt veren veya yanıtsız olan hastalar |
+|  |  |  | * Devam eden veya uzamış nöbet |
+|  | Kategori 2: Hayatı tehdit etme olasılığı yüksek olan ve 10 dakika içerisinde değerlendirilip tedavi edilmesi gerekli durumlar. | Bilinci kapanabilecek, hava yolu güvensiz ve solunumu durabileceği ön görülen hastalar doğrudan kırmızı alana alınacaktır. | * İlaç aşırı alımı olan hastanın yanıtsız veya hipoventilasyonda olması |
+|  |  |  | * Kardiyak ağrıya benzer göğüs ağrısı |
+|  |  |  | * Yardımcı solunum kaslarının solunuma katıldığı veya bakılabiliyor ise pulseoksimetri değerinin<%90’nın altında olduğu ciddi nefes darlığı olan hastalar |
+|  |  |  | * Şiddetli stridor veya yutkunma güçlüğü ile beraber olan havayolu tıkanıklığı riski |
+|  |  |  | * Dolaşım bozukluğu |
+|  |  |  | -Nemli, soğuk deri, perfüzyon bozukluğu |
+|  |  |  | -Kalp hızı<50 veya >150 olması |
+|  |  |  | -Hemodinamik bulgularla beraber olan hipotansiyon |
+|  |  |  | * Akut hemiparazi/disfazi |
+|  |  |  | * Letarji ile birlikte ateş (her yaş) |
+|  |  |  | * İrrigasyon gerektiren asit/alkali ile göz teması |
+|  |  |  | * Major fraktür veya ampütasyon gibi ciddi lokalize travma |
+|  |  |  | * Herhangi bir nedenle olan ciddi ağrı |
+|  |  |  | -Önemli sedatif veya diğer toksik maddelerin oral alımı |
+|  |  |  | * Davranışsal/Psikiyatrik |
+|  |  |  | -Şiddet içeren agresif davranışlar |
+|  |  |  | -Kendine veya diğerlerine zarar veren davranışlar |
+
+## Sayfa: Ek-5
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 |
+|---|---|---|---|---|---|---|---|---|
+| EK - 5 |  |  |  |  |  |  |  |  |
+| ACİL SERVİS SEVİYE TESPİT VE DENETİM FORMU |  |  |  |  |  |  |  |  |
+| Denetlenen Sağlık Kurumunun; |  |  |  |  |  |  |  |  |
+| Adı |  |  |  |  | : |  |  |  |
+| İli |  |  |  |  | : |  |  |  |
+| Denetleme Tarihi |  |  |  |  | :       /       /20 |  |  |  |
+| Toplam yatak sayısı (ruhsatlı/tescil edilmiş) |  |  |  |  | : |  |  |  |
+| Toplam tabip sayısı |  |  |  |  | : |  |  |  |
+| A. ACİL SERVİS FİZİKİ DEĞERLENDİRMESİ |  |  |  |  |  |  |  |  |
+|  | ACİL SERVİSİN KONUMU |  |  |  |  | EVET | HAYIR | AÇIKLAMA |
+|  | 1. | Sağlık tesisinin ana girişinden ayrı ve giriş katında veya ambulans ile direkt ulaşılabilir olan katta mı? |  |  |  |  |  |  |
+|  | 2. | Anayola yakın, yaya ve araç trafiği bakımından kolay ulaşılabilir mi? |  |  |  |  |  |  |
+|  | 3. | Görüntüleme, laboratuvar, ameliyathane, yoğun bakım ünitesi ve morga kolay ulaşıma uygun bağlantısı olan konumda mı? |  |  |  |  |  |  |
+|  | 4. | Ambulans hasta girişi, ayaktan hasta girişi ile ayrı mı? |  |  |  |  |  |  |
+|  | 5. | Ambulans, hasta nakil araçları, engelli araçları ve resmi araçlar, personel ve resmi araçlar için uygun ve yeterli genişlikte otopark alanı ayrılmış mı? |  |  |  |  |  |  |
+|  | 6. | Acil girişi önünde ambulans ve hasta nakli yapılan araç trafiği için kolay manevraya uygun bir ulaşım alanı mevcut mu? |  |  |  |  |  |  |
+|  | 7. | En fazla % 8 eğimli sedye rampası mevcut mu? |  |  |  |  |  |  |
+|  | 8. | Acil servis girişinde tekerlekli sandalye ve sedyelerin muhafazası için uygun bir bölüm ayrılmış mı? |  |  |  |  |  |  |
+|  | 9. | Hastane çevresindeki cadde ve sokaklara hastane acil servisini gösteren işaret ve yönlendirme levhaları konulmuş mu? |  |  |  |  |  |  |
+|  | 10. | Hastane girişinde acil servisin yerini gösteren yeteri kadar büyüklükte ve geceleri de okunabilecek şekilde beyaz zemin üzerine kırmızı yazı ile ışıklandırılmış yönlendirme levhaları mevcut mu? |  |  |  |  |  |  |
+|  | 11. | Acil servis girişlerinin belirlenmesi amacıyla, beyaz zemin üzerine ters "C" harfi şeklinde kırmızı hilal ve altında koyu mavi harflerle "ACİL" ibaresinin yer aldığı tabela var mı? |  |  |  |  |  |  |
+|  | 12. | “ACİL SERVİS” yazılı tabela en az 20 metreden okunabilecek büyüklükte ve ışıklandırılmış mı? |  |  |  |  |  |  |
+|  | 13. | Nöbetçi eczaneleri gösteren ışıklı levha veya pano acil servisin kolayca görülebilir bir yerine asılmış mı? |  |  |  |  |  |  |
+|  | 14. | Çocuk hastaları erişkin hastalardan ayrı değerlendirecek şekilde gerekli fiziki düzenleme yapılmış mı? |  |  |  |  |  |  |
+|  | 15. | Helikopter ambulansların iniş ve kalkışları için alan ayrılmış mı?  (Fiziki şartları uygun olan hastaneler için geçerlidir) |  |  |  |  |  |  |
+|  | ACİL SERVİS BÜNYESİNDEKİ BİRİM ve ALANLARI FİZİKİ DURUMU |  |  |  |  | EVET | HAYIR | AÇIKLAMA |
+|  | 16. | Zeminler kolay kırılmaz, yüzeyi mat ve kaymayı önleyen, girintisiz ve kolay temizlenebilir mi? |  |  |  |  |  |  |
+|  | 17. | Personel soyunma- giyinme (bayan/erkek ayrı), personel dinlenme odası, güvenlik odası mevcut mu? |  |  |  |  |  |  |
+|  | 18. | Kadın ve erkekler için bekleme yeri ile bağlantılı, engellilerin de yararlanacağı şekilde düzenlenmiş tuvalet ve lavabo mevcut mu? |  |  |  |  |  |  |
+|  | 19. | Hasta yakını bilgilendirme panosu ile anons sistemi var mı? |  |  |  |  |  |  |
+|  | 20. | Resüsitasyon odası var mı? |  |  |  |  |  |  |
+|  | 21. | Müşahede odası/alanı var mı? |  |  |  |  |  |  |
+|  | 22. | Müdahale odası/alanı var mı? |  |  |  |  |  |  |
+|  | 23. | Travma Müdahale odası/alanı var mı? |  |  |  |  |  |  |
+|  | 24. | Acil servise mahsus görüntüleme ünitesi var mı? |  |  |  |  |  |  |
+|  | 25. | İzolasyon odası var mı? |  |  |  |  |  |  |
+|  | 26. | KBRN dekontaminasyon ünitesi var mı? |  |  |  |  |  |  |
+|  | 27. | Tıbbi malzeme deposu var mı? |  |  |  |  |  |  |
+|  | 28. | Pansuman/enjeksiyon odası var mı? |  |  |  |  |  |  |
+|  | 29. | Emanet odası/dolabı/kasası var mı? |  |  |  |  |  |  |
+|  | 30. | Alçı odası var mı? |  |  |  |  |  |  |
+|  | 31. | Tutuklu muayene odası var mı? |  |  |  |  |  |  |
+|  | 32. | Psikodestek odası var mı? |  |  |  |  |  |  |
+|  | 33. | Bebek bakım ve emzirme odası var mı? |  |  |  |  |  |  |
+|  | 34. | Temizlik odası, kirli depo-temiz depo/dolap var mı? |  |  |  |  |  |  |
+|  | 35. | İdari sorumlu odası var mı? |  |  |  |  |  |  |
+|  | BİRİM, ALAN, ALAN ÖLÇÜLERİ |  |  |  |  | EVET | HAYIR | AÇIKLAMA |
+|  | I. Seviye İçin Değerlendirilir. |  |  |  |  |  |  |  |
+|  | 36. | Acil servis alanı toplam ölçüsü brüt 200 m² ve üzerinde mi? |  |  |  |  |  |  |
+|  | 37. | Bekleme alanı toplam ölçüsü 25 m² ve üzerinde mi? |  |  |  |  |  |  |
+|  | II. Seviye İçin Değerlendirilir. |  |  |  |  |  |  |  |
+|  | 38. | Acil sevis alanı toplam ölçüsü brüt 400 m² ve üzerinde mi? |  |  |  |  |  |  |
+|  | 39. | Bekleme alanı toplam ölçüsü 50 m² ve üzerinde mi? |  |  |  |  |  |  |
+|  | III.Seviye için değerlendirilir |  |  |  |  |  |  |  |
+|  | 40. | Acil sevis alanı toplam ölçüsü brüt 600 m² ve üzerinde mi? |  |  |  |  |  |  |
+|  | 41. | Bekleme alanı toplam ölçüsü 100 m² ve üzerinde mi? |  |  |  |  |  |  |
+| B. PERSONEL VE HİZMET DURUMU DEĞERLENDİRİLMESİ |  |  |  |  |  |  |  |  |
+|  | PERSONEL DURUMU |  |  |  |  | EVET | HAYIR | AÇIKLAMA |
+|  | I.Seviye için değerlendirilecektir. |  |  |  |  |  |  |  |
+|  | 1. | Her vardiya için en az 1 tabip görevlendirilmiş mi? |  |  |  |  |  |  |
+|  | 2. | Her vardiya için en az 2 hemşire/ATT/sağlık memuru görevlendirilmiş mi? |  |  |  |  |  |  |
+|  | II. Seviye için değerlendirilecektir |  |  |  |  |  |  |  |
+|  | 3. | Her vardiya için en az 2 tabip görevlendirilmiş mi? |  |  |  |  |  |  |
+|  | 4. | Her vardiya için en az 4 hemşire/ATT/sağlık memuru görevlendirilmiş mi? |  |  |  |  |  |  |
+|  | III. Seviye için değerlendirilecektir |  |  |  |  |  |  |  |
+|  | 5. | Her vardiya için en az 4 tabip görevlendirilmiş mi? |  |  |  |  |  |  |
+|  | 6. | Her vardiya için en az 8 hemşire/ATT/sağlık memuru (toplum sağlığı) görevlendirilmiş mi? |  |  |  |  |  |  |
+|  | HİZMET DURUMU |  |  |  |  | EVET | HAYIR | AÇIKLAMA |
+|  | 7. | Acil servis hizmetleri 24 saat esasına dayalı olarak kesintisiz yürütülecek şekilde planlanmış mı? |  |  |  |  |  |  |
+|  | 8. | Triyaj ve Renk Kodu uygulaması yapılıyor mu? |  |  |  |  |  |  |
+|  | 9. | İlk kayıt, güvenlik ve triyaj uygulaması için yeterli alan ayrılmış mı? |  |  |  |  |  |  |
+|  | 10. | Dahili ve cerrahi branşlarda nöbet/havuz nöbeti tutuluyor mu? |  |  |  |  |  |  |
+|  | 11. | Bakanlık tarafından belirlenen çalışma elbiseleri mevzuatına uygun olarak giyiniliyor ve tanıtım kartı kullanılıyor mu? |  |  |  |  |  |  |
+|  | 12. | Hastane Afet Planı hazırlanmış mı? |  |  |  |  |  |  |
+|  | ACİL SERVİSİN GÜVENLİK DURUMU |  |  |  |  | EVET | HAYIR | AÇIKLAMA |
+|  | 13. | a) Acil servislerde güvenlik hizmeti, güvenlik personeli ve/veya resmi kolluk kuvveti vasıtasıyla yeterli sayıda güvenlik kamerası desteğiyle sağlanıyor mu? |  |  |  |  |  |  |
+|  |  | b) Kameraların yerleşimi hasta mahremiyetini ihlal ediyor mu ve izleme sistemi ses kaydını da içeriyor mu? |  |  |  |  |  |  |
+|  |  | c) Kayıtlar 6 ay süre ile saklanıyor mu? |  |  |  |  |  |  |
+|  | 14. | Tıbbi işlemlerin gerçekleştirildiği alanlara ve cerrahi müdahale, ameliyathane, yoğun bakım gibi kritik birimlere görevli personel dışında ilgisi olmayan kişilerin girmesi; ilgilisine göre açılma özelliği olan kapılar konulmak suretiyle engelleniyor mu? |  |  |  |  |  |  |
+|  | 15. | Görevli personel, hasta, hasta yakını, ziyaretçi, ambulans, hasta nakil aracı veya sedye ile getirilen acil hastaların alındığı girişler gerekli idari ve teknik önlemler alınarak kontrol altında tutuluyor mu? |  |  |  |  |  |  |
+|  | 16. | Acil servisle ilişkili otopark alanlarında da yeterli ışıklandırma, gözetleme kameraları ve güvenlik personeli ile gerekli güvenlik önlemleri alınıyor mu? |  |  |  |  |  |  |
+| C. TIBBİ CİHAZ VE DONANIM DURUMU |  |  |  |  |  |  |  |  |
+|  | GENEL TIBBİ DONANIM |  |  |  |  | EVET | HAYIR | AÇIKLAMA |
+|  | I., II. ve III. seviye acil servisler için müşterek değerlendirilir |  |  |  |  |  |  |  |
+|  | 1. | Acil Servis Alanına Uygun Tıbbi Cihaz ve Ekipmanlar |  |  |  |  |  |  |
+|  |  | ◾ Hasta kayıt işlem ekipmanları ve görüşmelerin kayıt altına alındığı telefon sistemi |  |  |  |  |  |  |
+|  |  | ◾ Muayene masaları |  |  |  |  |  |  |
+|  |  | ◾ Sedyeler (çeşitli pozisyonlara sokulabilen, serum askısı ve seyyar oksijen tüpü taşıyabilen tipte) |  |  |  |  |  |  |
+|  |  | ◾ Tekerlekli sandalye (yeteri kadar) |  |  |  |  |  |  |
+|  |  | ◾ Manuel ya da duvara monte tansiyon aletleri (erişkin ve çocuk manşonlu) ve steteskop |  |  |  |  |  |  |
+|  |  | ◾ Taşınabilir veya duvara monte otoskop ve oftalmoskoplar |  |  |  |  |  |  |
+|  |  | ◾ Nabız pulse oksimetre, Termometre |  |  |  |  |  |  |
+|  |  | ◾ Erişkin ve pediatrik hazneli respiratuar maske |  |  |  |  |  |  |
+|  |  | ◾ Portable veya sabit oksijen |  |  |  |  |  |  |
+|  |  | ◾ Glukometre, alkol ölçüm cihazı (kanda bakılabiliyorsa tercihli) |  |  |  |  |  |  |
+|  |  | ◾ Göz dal hastanelerinde veya göz branşının fiilen acil servis nöbeti tuttuğu hallerde tonometre, biyomikroskop, ışık mikroskobu zorunludur. (Hastane içerisinde olması yeterlidir) |  |  |  |  |  |  |
+|  |  | ◾ Nebülizatör |  |  |  |  |  |  |
+|  |  | ◾ EKG cihazı |  |  |  |  |  |  |
+|  | 2. | Girişimsel İşlemler İçin Tıbbi ve Cerrahi Materyaller |  |  |  |  |  |  |
+|  |  | ◾ Damar yolu malzemeleri ve setler |  |  |  |  |  |  |
+|  |  | ◾ Gastrik lavaj aletleri, geniş lümenli tüpler, nazogastrik tüpler ve foley sondalar |  |  |  |  |  |  |
+|  |  | ◾ Erişkin ve pediatrik hazneli respiratuar maskeler |  |  |  |  |  |  |
+|  |  | ◾ Stapler/sütür/ doku yapıştırıcısı ve küçük cerrahi seti |  |  |  |  |  |  |
+|  |  | ◾ Kulak irrigasyon seti |  |  |  |  |  |  |
+|  |  | ◾ Alçı ve atel yapılabilmesi için gerekli olan malzeme ve setler |  |  |  |  |  |  |
+|  | 3. | Görüntüleme Cihazları |  |  |  |  |  |  |
+|  |  | Röntgen cihazı (acil servisten kolay ulaşılabilir yerde) |  |  |  |  |  |  |
+|  | 4. | Atık Ürünler ve Enfeksiyonlardan Korunmak İçin |  |  |  |  |  |  |
+|  |  | ◾ Enfekte atıkların toplanabileceği çöp konteynırları |  |  |  |  |  |  |
+|  |  | ◾ Kesici aletlerin atılacağı kutular |  |  |  |  |  |  |
+|  |  | ◾ Kan ve hava yolu ile bulaşan hastalıklardan korunabilmek için gerekli olan maske, elbise, eldiven gibi kişisel korunma malzemeleri |  |  |  |  |  |  |
+|  | 5. | Diğer Donanım Unsurları |  |  |  |  |  |  |
+|  |  | ◾ Çabuk bozulan ilaç ve malzemelerin muhafazası için buzdolabı, |  |  |  |  |  |  |
+|  |  | ◾ Boy ve kilo ölçme aletleri, |  |  |  |  |  |  |
+|  | 6. | Erişkin/Çocuk İçin Uygun Tedavi Protokolünü İçeren Hasta Kartları Mevcut mu? |  |  |  |  |  |  |
+|  | I. Seviyeye İlave Olarak II. Seviye İçin Değerlendirilir |  |  |  |  |  |  |  |
+|  | 7. | Acil Servis Alanına Uygun |  |  |  |  |  |  |
+|  |  | ◾ Jinekolojik muayene masası (Kadın hastalıkları ve doğum branşı bulunan hastanelerde) |  |  |  |  |  |  |
+|  | 8. | Tıbbi Cihaz ve Ekipmanlar |  |  |  |  |  |  |
+|  |  | ◾ Jinekolojik muayene için gerekli olan malzemeler (Kadın hastalıkları ve doğum branşı bulunan hastanelerde) |  |  |  |  |  |  |
+|  |  | ◾ Pediyatrik ve internal kaşıkları, uygun eksternal pacemaker özelliği olan monitor/defibrilatör |  |  |  |  |  |  |
+|  |  | ◾ Santral venöz (CV) kateterleri ve takmak için gerekli olan malzemeler |  |  |  |  |  |  |
+|  |  | ◾ Peritoneal lavaj seti ve malzemeleri |  |  |  |  |  |  |
+|  |  | ◾ İnfüzyon pompaları veya ayarlı ilaç infüzyon setleri |  |  |  |  |  |  |
+|  |  | ◾ Kan ve sıvı ısıtıcı cihaz |  |  |  |  |  |  |
+|  |  | ◾ Erişkin ve çocuklar için kapalı göğüs drenaj seti, göğüs tüpü malzemeleri ve aletleri |  |  |  |  |  |  |
+|  |  | ◾ Erişkin ve çocuklar için lomber ponksiyon seti ile malzemeleri |  |  |  |  |  |  |
+|  | 9. | Görüntüleme Cihazları |  |  |  |  |  |  |
+|  |  | ◾ Acil servis içerisinde veya aynı katta kolay ulaşılabilir yerde sabit veya mobil röntgen cihazı |  |  |  |  |  |  |
+|  |  | ◾ Ultrasonografi (Hastane içerisinde ve ulaşılabilir olması yeterlidir) |  |  |  |  |  |  |
+|  |  | ◾ Vasküler doppler (Hastane içerisinde ve ulaşılabilir olması yeterlidir) |  |  |  |  |  |  |
+|  |  | ◾ Bilgisayarlı Tomografi (Hastane içerisinde olması yeterlidir) |  |  |  |  |  |  |
+|  | 10. | Diğer Donanım Unsurları |  |  |  |  |  |  |
+|  |  | ◾ Isıtıcı battaniyeler. |  |  |  |  |  |  |
+|  | I ve II. Seviyeye ilave Olarak III. Seviye için Değerlendirilir |  |  |  |  |  |  |  |
+|  | 11. | Tıbbi Cihaz ve Ekipmanlar |  |  |  |  |  |  |
+|  |  | ◾ Fizyolojik Monitör, |  |  |  |  |  |  |
+|  |  | ◾ Transvenöz ve/veya transtorasik pacemaker cihazı |  |  |  |  |  |  |
+|  |  | ◾ Transport Ventilatör (Disposible olabilir) |  |  |  |  |  |  |
+|  |  | ◾ BİPAB/CPAP ventilasyon sistemi |  |  |  |  |  |  |
+|  |  | ◾ Peak flow metre |  |  |  |  |  |  |
+|  |  | ◾ İnvazive özellikli monitör |  |  |  |  |  |  |
+|  |  | ◾ Hastayı ısıtan veya serinleten battaniyeler |  |  |  |  |  |  |
+|  | 12. | Girişimsel İşlemler için Tıbbi ve Cerrahi Materyaller |  |  |  |  |  |  |
+|  |  | ◾ İntraosseöz iğneler (çocuk ve erişkin boylarda) |  |  |  |  |  |  |
+|  |  | ◾ Trakeostomi seti ve malzemeleri |  |  |  |  |  |  |
+|  |  | ◾ Krikotirotomi seti ve malzemeleri |  |  |  |  |  |  |
+|  |  | ◾ Acil torakotomi seti ve aletleri |  |  |  |  |  |  |
+|  | 13. | Görüntüleme Cihazları |  |  |  |  |  |  |
+|  |  | ◾ Manyetik rezonans görüntüleme (Hastane içerisinde olması yeterlidir) |  |  |  |  |  |  |
+|  | RESUSİTASYON ODASI İÇİN GEREKLİ TIBBİ DONANIM |  |  |  |  | EVET | HAYIR | AÇIKLAMA |
+|  | I, II ve III. Seviye İçin Müşterek Değerlendirilir. |  |  |  |  |  |  |  |
+|  | 1. | Acil müdahale arabası |  |  |  |  |  |  |
+|  | 2. | Havayolu Malzemeleri |  |  |  |  |  |  |
+|  |  | ◾ 2.5-8.5 mm iç çaplı, kaflı ve kafsız endotrakeal tüpler ve/veya laringeal mask airway ve/veya combitube |  |  |  |  |  |  |
+|  |  | ◾ Laringoskop takımları |  |  |  |  |  |  |
+|  |  | ◾ Oral ve nazal airwayler |  |  |  |  |  |  |
+|  |  | ◾ Aspirasyon sistemi, |  |  |  |  |  |  |
+|  |  | ◾ Balon Valf Maske erişkin, pediyatrik ve infant boyutlarda |  |  |  |  |  |  |
+|  |  | ◾ LMA veya EOA laringeal maske ve özofagus tıkayıcı airway |  |  |  |  |  |  |
+|  | 3. | Solunum İle İlgili Malzemeler |  |  |  |  |  |  |
+|  |  | ◾ Oksijen tedavisi için gerekli olan nazal kanül, yüz maskesi ve seyyar oksijen tüpleri |  |  |  |  |  |  |
+|  |  | ◾ Non invaziv kan basıncı ve pulse oksimetre monitörü |  |  |  |  |  |  |
+|  | 4. | Dolaşım İle İlgili Malzemeler |  |  |  |  |  |  |
+|  |  | ◾ Defibrilatör (Manuel ya da otomatik olabilir) |  |  |  |  |  |  |
+|  |  | ◾ Noninvazif otomatik kan basıncı monitörleri |  |  |  |  |  |  |
+|  |  | ◾ Manuel tansiyon aleti (çocuk manşonlu) |  |  |  |  |  |  |
+|  |  | ◾ IV kataterler, setler, tüpler |  |  |  |  |  |  |
+|  |  | ◾ 12 derivasyonlu EKG cihazı |  |  |  |  |  |  |
+|  |  | ◾ Kalp masajı tahtası (sert yüzeyli sedye kullanılıyor ise aranmaz) |  |  |  |  |  |  |
+|  | 5. | Travma ve Diğer Resüsitasyon Girişimleri İçin |  |  |  |  |  |  |
+|  |  | ◾ Servikal boyunlukla- erişkin ve çocuk boylarda |  |  |  |  |  |  |
+|  |  | ◾ Kısa-uzun travma tahtası |  |  |  |  |  |  |
+|  |  | ◾ Çeşitli tipte üriner kateterler, idrar torbaları ve nazogastrik sondalar |  |  |  |  |  |  |
+|  | RESUSİTASYON ODASI İÇİN GEREKLİ TIBBİ DONANIM |  |  |  |  | EVET | HAYIR | AÇIKLAMA |
+|  | I. Seviyeye İlave Olarak II. Seviye İçin Değerlendirilir |  |  |  |  |  |  |  |
+|  |  | Santral venöz (CV) kateterleri ve takmak için gerekli olan malzemeler |  |  |  |  |  |  |
+|  |  | Peritoneal lavaj seti ve malzemeleri |  |  |  |  |  |  |
+|  |  | Kapalı göğüs drenaj seti, göğüs tüpü malzemeleri ve aletleri |  |  |  |  |  |  |
+|  |  | Isıtıcı battaniye |  |  |  |  |  |  |
+|  |  | Kan ve sıvı ısıtıcı cihaz |  |  |  |  |  |  |
+|  | I.ve II. Seviyeye İlave Olarak III. Seviye İçin Değerlendirilir |  |  |  |  |  |  |  |
+|  | 1. | Havayolu Malzemeleri |  |  |  |  |  |  |
+|  |  | ◾ Trakeostomi seti ve malzemeleri |  |  |  |  |  |  |
+|  |  | ◾ Krikotirotomi seti ve malzemeleri |  |  |  |  |  |  |
+|  | 2. | Solunum İle İlgili Malzemeler |  |  |  |  |  |  |
+|  |  | ◾ Peak flow metre |  |  |  |  |  |  |
+|  |  | ◾ BİPAB/CPAP ventilasyon sistemi |  |  |  |  |  |  |
+|  |  | ◾ Transport Ventilatör (Disposible olabilir) |  |  |  |  |  |  |
+|  | 3. | Dolaşım İle İlgili Malzemeler |  |  |  |  |  |  |
+|  |  | ◾ Transvenöz ve/veya transtorasik pacemaker cihazı |  |  |  |  |  |  |
+|  | 4. | Travma ve Diğer Resüsitasyon Girişimleri İçin |  |  |  |  |  |  |
+|  |  | ◾ Acil torakotomi seti ve aletleri |  |  |  |  |  |  |
+|  |  | ◾ Hipotermi termometreleri |  |  |  |  |  |  |
+|  | 5. | Diğer Donanım Unsurları |  |  |  |  |  |  |
+|  |  | ◾ Hastayı ısıtan ve serinleten battaniyeler |  |  |  |  |  |  |
+| D. İLAÇ DURUMU |  |  |  |  |  |  |  |  |
+|  | ASGARİ BULUNMASI GEREKEN İLAÇLAR |  |  |  |  | EVET | HAYIR | AÇIKLAMA |
+|  | I, II ve III. Seviye İçin Müşterek Değerlendirilir |  |  |  |  |  |  |  |
+|  | 1. | Anestezikler; Benzodiazepinler (IV), Barbitüratlar (IV), Propofol (IV), Ketamin (IV, IM), Etomidat, Lidokain, Prilokain (IV ve/veya topikal) |  |  |  |  |  |  |
+|  | 2. | Paralizan ilaçlar; Roküronyum, süksinilkolin |  |  |  |  |  |  |
+|  | 3. | Sedatif – hipnotik ajanlar; Benzodiazepinler- Midazolam (IV), Diazepam (IV, IM, suppozituvar), Barbitüratlar (IV) – Thiopental (IV) |  |  |  |  |  |  |
+|  | 4. | Antikonvülzanlar; Benzodiazepinler (IV) |  |  |  |  |  |  |
+|  | 5. | Antihistaminikler; Feniramin hidrojen maleat |  |  |  |  |  |  |
+|  | 6. | Akciğerler ile ilgili preperatlar; Bronkodilatörler, Nebulize streoidler, Mukolitikler, Antikolinerjikler |  |  |  |  |  |  |
+|  | 7. | Gastrointestinal ilaçlar; Antiasitler, Antispazmotikler, Antiemetikler – Metoklopramid (IV/IM), Proton pompa inhibitörleri (IV), Laksatifler (rektal) |  |  |  |  |  |  |
+|  | 8. | Elektrolit replasmanları; Potasyum (IV), Kalsiyum (IV), Magnezyum (IV), Sodyum bikarbonat (IV) |  |  |  |  |  |  |
+|  | 9. | Göz, kulak, burun ve boğaz ilaçları; Topikal anestezikler, Topikal antibiyotikler |  |  |  |  |  |  |
+|  | 10. | Hormonlar ve sentetik alt grupları; Adrenal glikokortikoidler – Metil prednizolon (IV), Deksametazon (IV) |  |  |  |  |  |  |
+|  | 11. | Kardiyovasküler ilaçlarAntihipertansif ajanlar – ACE inhibitörleri (kaptopril) (PO), amlodipine (PO), Diüretikler – Furosemid (IV), Vazodilatatör ajanlar – Nitrogliserin (IV, SL), Vazopressörler – Adrenalin, atropin (IV)  Antiaritmik ilaçlar;Potasyum kanal blokerleri – Amiodaron (IV), Kalsiyum kanal blokerleri – Diltizem (IV), Adenozin, Sodyum kanal blokerleri – Grup 1b – Lidokain %2 (IV) / Grup 1c – Propafenon (IV, PO), Beta-blokerler – Metoprolol (IV), Mannitol(IV), Dopamin, Noradrenalin |  |  |  |  |  |  |
+|  | 12. | Koagülan ajanlar; Antikoagülanlar – Fraksiyone heparin ya da düşük moleküler ağırlıklı heparin Antiplateletler – Asetil Salisilik Asit 300 mg (PO), Clopidogrel (PO) / tikagrelor (PO) / prasugrel (PO) |  |  |  |  |  |  |
+|  | 13. | Parenteral replasman sıvıları; %0,9 NaCl, Ringer laktat, %5 Dextroz, %10 Dextroz, %3 NaCL, %20 Dextroz, %30 Dextroz, 1/3İzodeks, %5Dextroz+%0,45NaCl |  |  |  |  |  |  |
+|  | 14. | Serumlar, toksoidler, aşılar ve antiveninler – Tetanoz aşısı |  |  |  |  |  |  |
+|  | 15. | Sistemik kullanım için antibiyotikler ; III. kuşak sefalosporin (IV) – Seftriakson 1 gr flk, I. kuşak kinolonlar – Ciprofloksasin (IV), Aminoglikozid (IV) – Gentamisin (IV), Beta Laktamlı Penisilinler (IV), Metranidazol (IV) |  |  |  |  |  |  |
+|  | 16. | Antidiyabetik ajanlar; Hızlı ve kısa etkili insülin IV-SC |  |  |  |  |  |  |
+|  | 17. | Toksikoloji ile ilgili antidotlar; Atropin (IV), NaHCO3 (IV), N-Asetil sistein (PO veya IV) |  |  |  |  |  |  |
+|  | 18. | Narkotik olmayan analjezikler ve antipiretikler; Parasetamol (PO, IV), Steroid olmayan anti-enflamatuar ajanlar (IM, IV) |  |  |  |  |  |  |
+|  | 19. | Topikal antibiyotikler ; Fusidik asit, rifampisin |  |  |  |  |  |  |
+|  | Not1: | Acil servis seviyelerine göre istenen ilaçların listesi bu Tebliğin Ek-3’ünde detaylı olarak listelenmiştir. |  |  |  |  |  |  |
+|  | Not2: | Dönem içerisinde tedarik sıkıntısı yaşanan ilaçlar denetim dışı tutulacaktır. |  |  |  |  |  |  |
+|  | Değerlendirme Sonucu |  |  |  |  |  |  |  |
+|  | I. Seviye Acil  Servis |  | :    Uygun □ | Uygun Değil □ | Açıklama: __________________________ |  |  |  |
+|  | II. Seviye Acil Servis |  | :    Uygun □ | Uygun Değil □ | Açıklama: __________________________ |  |  |  |
+|  | III.  Seviye Acil Servis |  | :    Uygun □ | Uygun Değil □ | Açıklama: __________________________ |  |  |  |
+|  | Komisyonunun  görüşleri   : |  |  |  |  |  |  |  |
+|  | Komisyon Üyeleri                : |  |  |  |  |  |  |  |
+|  | Üye |  | Üye | Üye | Üye | Üye |  | Komisyon Başkanı |
+|  | Adı-Soyadı (imza) |  | Adı-Soyadı (imza) | Adı-Soyadı (imza) | Adı-Soyadı (imza) | Adı-Soyadı (imza) |  | Adı-Soyadı (imza) |
+
+## Sayfa: Ek-6
+
+| S1 | S2 | S3 | S4 | S5 |
+|---|---|---|---|---|
+| EK - 6 (Ek:RG-11/10/2024-32689) |  |  |  |  |
+| ACİL ÜNİTESİ DENETİM FORMU |  |  |  |  |
+| Denetlenen Sağlık Kurumunun; |  |  |  |  |
+| Adı |  | : |  |  |
+| İli |  | : |  |  |
+| Denetleme Tarihi |  | :       /       /20 |  |  |
+| Toplam yatak sayısı (ruhsatlı/tescil edilmiş) |  | : |  |  |
+| Toplam tabip sayısı |  | : |  |  |
+| A. PERSONEL VE FİZİKİ ALAN KRİTERLERİ |  |  |  |  |
+| 1. | Tabip/Asistan sayısı |  |  |  |
+| 2. | Hemşire / ATT / Sağlık Memuru |  |  |  |
+| 3. | Ayaktan hasta girişi |  |  |  |
+| 4. | Muayene odası/alanı |  |  |  |
+| 5. | Resüsitasyon odası/alanı |  |  |  |
+| 6. | Personel odası/odaları |  |  |  |
+| B. ASGARİ TIBBİ CİHAZ VE DONANIM |  |  |  |  |
+| GEREKLİ  TIBBİ  DONANIM |  | EVET | HAYIR | AÇIKLAMA |
+| 1. | Hasta kayıt işlem ekipmanları ve görüşmelerin kayıt altına alındığı telefon sistemi |  |  |  |
+| 2. | Tekerlekli sandalye ve taşıma amaçlı hasta sedyesi |  |  |  |
+| 3. | Odanın koşullarına uygun muayene masası veya sedye. |  |  |  |
+| 4. | Taşınabilir veya duvara monte otoskop ve oftalmoskoplar |  |  |  |
+| 5. | Erişkin ve çocuk için uygun tedavi protokolünü içeren hasta kartları (Sağlık bilgi yönetim sistemi bulunması halinde zorunlu değildir.) |  |  |  |
+| 6. | Negatoskop ve sarı ışık kaynağı (pacs yok ise) |  |  |  |
+| 7. | Manuel ya da duvara monte tansiyon aletleri (Erişkin ve çocuk manşonlu) ve steteskop. Termometre, nabız oksimetre (TANSİYON ALETİ) |  |  |  |
+| 8. | Portable veya sabit oksijen |  |  |  |
+| 9. | Erişkin ve pediatrik hazneli respiratuar maske |  |  |  |
+| 10. | Nebülizatör |  |  |  |
+| 11. | EKG cihazı |  |  |  |
+| 12. | Glukometre, alkol ölçüm cihazı (kanda bakılabiliyorsa tercihli) |  |  |  |
+| 13. | Kan ve hava yolu ile bulaşan hastalıklardan korunabilmek için gerekli olan maske, elbise, eldiven gibi kişisel korunma malzemeleri |  |  |  |
+| 14. | Damar yolu malzemeleri ve serum setleri, numune tüpleri |  |  |  |
+| 15. | Sabit veya mobil röntgen cihazı (Kolay ulaşılabilir yerde) |  |  |  |
+| 16. | Göz dal hastanelerinde veya göz branşının fiilen acil servis nöbeti tuttuğu hallerde tonometre, biyomikroskop, ışık mikroskobu zorunludur.(Hastane içerisinde olması yeterlidir) |  |  |  |
+| 17. | Stapler/sütür/ doku yapıştırıcısı ve küçük cerrahi seti |  |  |  |
+| 18. | Alçı ve atel yapılabilmesi için gerekli olan malzeme ve setler |  |  |  |
+| 19. | Buzdolabı - çabuk bozulan ilaç ve malzemeleri korumak için |  |  |  |
+| 20. | Boy ve kilo ölçme aletleri |  |  |  |
+| RESÜSİTASYON  ODASI  DONANIMI |  |  |  |  |
+| 21. | Acil müdahale arabası |  |  |  |
+| 22. | 2.5-8.5 mm iç çaplı, kaflı ve kafsız endotrakeal tüpler ve/veya laringeal mask airway ve/veya combitube |  |  |  |
+| 23. | Laringoskop takımları |  |  |  |
+| 24. | Oral ve nazal airwayler, |  |  |  |
+| 25. | Aspirasyon sistemi |  |  |  |
+| 26. | Balon Valf Maske erişkin, pediyatrik ve infant boyutlarında |  |  |  |
+| 27. | Oksijen tedavisi için gerekli olan nazal kanül ve/veya yüz maskesi |  |  |  |
+| 28. | Non invaziv kan basıncı ve pulse oksimetre monitörü |  |  |  |
+| 29. | Kalp masajı tahtası (sert zeminli sedye kullanılıyor ise gerekli değil) |  |  |  |
+| 30. | Servikal boyunluklar - erişkin ve çocuk boylarda, ve sırt tahtası |  |  |  |
+| 31. | Çeşitli tipte üriner kateterler, idrar torbaları |  |  |  |
+| 32. | LMA veya EOA laringeal maske ve özofagus tıkayıcı airway |  |  |  |
+| 33. | 12 derivasyonlu EKG cihazı |  |  |  |
+| 34. | Defibrilatör (Manuel ya da otomatik olabilir) |  |  |  |
+| C. ACİL ÜNİTESİNDE BULUNDURULMASI GEREKEN ASGARİ  İLAÇ LİSTESİ |  |  |  |  |
+| 1. | Diazepam (IV, IM, suppozituvar) |  |  |  |
+| 2. | Bronkodilatörler |  |  |  |
+| 3. | Nebulize streoidler |  |  |  |
+| 4. | Benzodiazepinler (IV) |  |  |  |
+| 5. | Antiasitler |  |  |  |
+| 6. | Antispazmotikler |  |  |  |
+| 7. | Antiemetikler – Metoklopramid (IV/IM) |  |  |  |
+| 8. | Proton pompa inhibitörleri (IV) |  |  |  |
+| 9. | Parasetamol (PO, IV) |  |  |  |
+| 10. | Steroid olmayan anti-enflamatuar ajanlar (IM, IV) |  |  |  |
+| 11. | Antihipertansif ajanlar – ACE inhibitörleri (kaptopril) (PO), amlodipine (PO) |  |  |  |
+| 12. | Diüretikler – Furosemid (IV) |  |  |  |
+| 13. | Vazodilatatör ajanlar – Nitrogliserin (IV, SL) |  |  |  |
+| 14. | Vazopressörler – Adrenalin, atropin (IV) |  |  |  |
+| 15. | Potasyum kanal blokerleri – Amiodaron (IV) |  |  |  |
+| 16. | Kalsiyum kanal blokerleri – Diltizem (IV). |  |  |  |
+| 17. | %0.9 NaCl, Ringer laktat, %5 Dextroz, %10 Dextroz |  |  |  |
+| 18. | Tetanoz aşısı |  |  |  |
+| 19. | Aktif kömür (PO) |  |  |  |
+| 20. | Feniramin hidrojen maleat |  |  |  |
+| 21. | Neostigmin,Piridostigmin, Fizostigmin vb. |  |  |  |
+| Değerlendirme Sonucu |  |  |  |  |
+|  | O   UYGUN |  |  |  |
+|  | O   UYGUN DEĞİL |  |  |  |
+| Komisyonunun  görüşleri   : |  |  |  |  |
+| Komisyon Üyeleri                : |  |  |  |  |
+|  | ÜYE              ÜYE              ÜYE              ÜYE              ÜYE            BAŞKAN |  |  |  |

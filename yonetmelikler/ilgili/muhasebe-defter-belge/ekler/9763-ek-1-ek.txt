@@ -1,0 +1,232 @@
+KAYNAK: https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.9763-Ek.xls
+ADI: KAMU KURUM VE KURULUŞLARINCA İŞLETİLEN SOSYAL TESİSLERİN MUHASEBE UYGULAMALARINA DAİR ESAS VE USULLER — EK: Ekleri İçin Tıklayınız
+ANA BELGE: yonetmelikler/ilgili/muhasebe-defter-belge/9763-kamu-kurum-ve-kuruluslarinca-isletilen-sosyal-tesislerin-muhasebe-uygu.txt
+TÜR: Kurum yönetmeliği eki
+RESMÎ GAZETE: 30.12.2005 / 26039
+ALINMA: 22.12.2026
+DÖNÜŞTÜRME: openpyxl/xlrd (hücre biçimine göre); şekil ve biçim için kaynak dosyaya bakınız
+DOSYA SHA-256: 2bd8eb804ea40a79c5ff1440062a72a6c4d141c2a886193693d33edfb0b0b823
+
+## Sayfa: ÖR1.Muh.Fişi
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 | S11 | S12 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| MUHASEBE FİŞİ |  |  |  |  |  |  |  |  |  |  |  |
+| Sosyal Tesisin ve Kurumun Adı |  |  |  |  |  |  | İ l g i l i n i n | Adı,Soyadı/Unvanı |  |  |  |
+|  |  |  |  |  |  |  |  | T.C./ Vergi Kimlik No |  |  |  |
+|  |  |  |  |  |  |  |  | Banka Şube Adı |  |  |  |
+| Yevmiyenin |  | Tarihi |  |  |  |  |  | Banka Hesap Numarası |  |  |  |
+|  |  | No.su |  |  |  |  |  | Bağlı Olduğu Vergi Dairesi |  |  |  |
+| Hesap No. | Açıklamalar |  |  |  |  | T u t a r |  |  |  | Hesap / Ayrıntı Adı |  |
+|  |  |  |  |  |  | B o r ç |  | A l a c a k |  |  |  |
+|  |  |  |  |  |  | YTL | YKr | YTL | YKr |  |  |
+| Toplam: |  |  |  |  |  |  |  |  |  |  |  |
+| TAHSİLAT VE ÖDEMELERDE |  |  |  |  |  |  |  |  |  | AÇIKLAMA VE EKLER |  |
+| Alındı  No. |  |  | Çek No. / Gönderme Emri No/Talimat No. |  |  |  |  |  |  |  |  |
+| ÖN ÖDEMELERDE |  |  |  |  |  |  |  |  |  |  |  |
+| Ön Ödemenin Verildiği Tarih |  | Yevmiye Numarası |  |  | İlgilinin Üzerindeki Avans Tutarı |  |  |  |  |  |  |
+|  |  |  |  |  | YTL |  |  | YKr |  |  |  |
+|  |  |  |  |  |  |  |  |  | Tahsil Edilmiştir/ |  |  |
+| ..... / ..... / 20..... |  |  |  | ..... / ..... / 20 ..... |  |  |  |  | Ödenmiştir |  |  |
+| Sosyal Tesis Yetkilisi * |  |  |  | Muhasebe Görevlisi |  |  |  |  | ...../...../20..... |  |  |
+| Adı, Soyadı |  |  |  | Adı, Soyadı |  |  |  |  | Görevlinin |  |  |
+|  |  |  |  |  |  |  |  |  | Adı, Soyadı |  |  |
+| Yalnız  :...................................................................................................................................................................................................  Aldım. |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  | Örnek:1 |
+| * Sosyal tesis harcamalarından sorumlu en üst amir. |  |  |  |  |  |  |  |  |  |  |  |
+
+## Sayfa: ÖR2.İşletmeDefteri
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 | S11 | S12 | S13 | S14 | S15 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| İŞLETME DEFTERİ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Kurumu       : |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Sosyal Tesisin Adı: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  | Sayfa No: |  |
+| GİDERLER |  |  |  |  |  |  |  | GELİRLER |  |  |  |  |  |  |
+| Sıra | Tarih* | Personel | Mal ve Hizmet | Sermaye | Diğer | Tutarı |  | Sıra | Tarih* | Mal ve Hizmet | Diğer |  | Tutarı |  |
+| No* |  | Giderleri | Alım Giderleri | Giderleri | Giderler | YTL | YKr | No* |  | Satış Gelirleri | Gelirler |  | YTL | YKr |
+|  |  |  |  |  | TOPLAM |  |  |  |  |  |  | TOPLAM |  |  |
+| * Sıra no ve tarih kayda esas belgenin üzerine şerh edilecektir. |  |  |  |  |  |  |  |  |  |  |  |  | Örnek:2 |  |
+
+## Sayfa: ÖR 3 Mad.Dur.Var.Def
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 | S11 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Kurumu: |  |  |  |  |  |  |  |  |  |  |
+| Sosyal Tesisin Adı: |  |  |  |  |  |  |  |  |  |  |
+| MADDİ DURAN VARLIKLAR DEFTERİ |  |  |  |  |  |  |  |  |  |  |
+| Maddi Duran Varlık Sıra No | Edinilmeye Esas Belgenin Tarihi ve Numarası | Elde Edilme Tutarı |  | Elden Çıkarıldığı Tarih | Elden Çıkarılma Tutarı |  | Birikmiş Amortisman Tutarı |  | Elden Çıkarılma Nedeni | Verildiği Yer |
+|  |  | YTL | YKr |  | YTL | YKr | YTL | YKr |  |  |
+|  |  |  |  |  |  |  |  |  |  | Örnek:3 |
+
+## Sayfa: ÖR4.AlındıKayıtDef.
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 | S11 | S12 | S13 | S14 | S15 | S16 | S17 | S18 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  |  |  |  |  |  |  |  |  | ALINDI KAYIT DEFTERİ |  |  |  |  |  |  |  |  |
+| Alındının Adı: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| GELEN VEYA TESLİM ALINAN |  |  |  |  |  |  |  |  |  | VERİLEN VEYA GÖNDERİLEN |  |  |  |  |  |  |  |
+| Sıra Numarası | Geldiği Tarih | Gelen Yazının |  | Nereden Geldiği veya Kim Tarafından Teslim Edildiği | Cilt | Yaprak | Numaralar |  | Açıklama | Verildiği veya Gönderildiği Tarih | Kime Verildiği veya Nereye Gönderildiği | Alanın İmzası veya Gönderme Yazısının veya Posta Makbuzunun |  | Geri Alınan |  |  | Açıklama |
+|  |  | Tarihi | Numarası |  |  |  | Başlangıç | Bitiş |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | Tarihi | Numarası / İmzası | Alınma Tarihi | Kullanılmış Yaprakları | Kullanılmamış Yaprakları |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Örnek:4 |
+| Not 1: Alındılar 1, 5, 10, 50 ve 100' lük ciltler halinde kaydedilir ve aynı şekilde çıkış kaydı yapılır. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Not 2: Defter; alındılar, çek, makbuz vb. belgeler itibariyle bölümlere ayrılır. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+
+## Sayfa: ÖR5.Mizan
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 | S11 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| .................................MİZANI |  |  |  |  |  |  |  |  |  |  |
+| Kurumun Adı: |  |  |  |  |  |  | Yıl           : |  |  |  |
+| Sosyal Tesisin Adı: |  |  |  |  |  |  | Ay           : |  |  |  |
+| Hesap | Yardımcı Hesap | Hesap Adı | Borç Tutarı |  | Alacak Tutarı |  | Borç Kalanı |  | Alacak Kalanı |  |
+| Kodu | Kodu |  | YTL | YKr | YTL | YKr | YTL | YKr | YTL | YKr |
+|  |  | TOPLAM |  |  |  |  |  |  |  |  |
+|  |  | DÜZENLEYEN |  |  |  | ONAYLAYAN |  |  |  |  |
+|  |  | ...../...../20.. |  |  |  | ...../...../20.. |  |  |  |  |
+|  |  |  |  |  |  |  | Örnek: 5 |  |  |  |
+
+## Sayfa: ÖR6.Bilanço
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 | S11 |
+|---|---|---|---|---|---|---|---|---|---|---|
+|  | Kurumu   : |  |  |  |  |  |  |  |  |  |
+|  | Sosyal Tesisin Adı: |  |  |  |  |  |  |  |  |  |
+| ...................................................................................BİLANÇOSU |  |  |  |  |  |  |  |  |  |  |
+| AKTİF |  |  |  | ..../..../........ |  |  |  |  |  | PASİF |
+|  |  |  | YTL | YKr |  |  |  |  | YTL | YKr |
+| I | DÖNEN VARLIKLAR |  |  |  | III | KISA VADELİ YABANCI KAYNAKLAR |  |  |  |  |
+| A | Hazır Değerler |  |  |  | A | Faaliyet Borçları |  |  |  |  |
+| 1 | Kasa Hesabı |  |  |  | 1 | Satıcılar Hesabı |  |  |  |  |
+| 2 | Alınan Çekler Hesabı |  |  |  | B | Emanet Yabancı Kaynaklar |  |  |  |  |
+| 3 | Banka Hesabı |  |  |  | 1 | Alınan Depozito ve Teminatlar Hesabı |  |  |  |  |
+| 4 | Verilen Çekler ve Ödeme Emirleri Hesabı (-) |  |  |  | C | Ödenecek Diğer Yükümlülükler |  |  |  |  |
+| 5 | Diğer Hazır Değerler Hesabı |  |  |  | 1 | Ödenecek Vergi ve Fonlar Hesabı |  |  |  |  |
+| 6 | Banka Kredi Kartlarında Alacaklar Hesabı |  |  |  | 2 | Ödenecek Sosyal Güvenli Kesintileri Hesabı |  |  |  |  |
+| B | Faaliyet Alacakları |  |  |  | D | Diğer Kısa Vadeli Yabancı Kaynaklar |  |  |  |  |
+| 1 | Alıcılar Hesabı |  |  |  | 1 | Sayım Fazlaları Hesabı |  |  |  |  |
+| 2 | Verilen Depozito ve Teminatlar Hesabı |  |  |  | 2 | Diğer Çeşitli Kısa Vadeli Yabancı Kaynaklar Hesabı |  |  |  |  |
+| C | Diğer Alacaklar |  |  |  | V | ÖZ KAYNAKLAR |  |  |  |  |
+| 1 | Kişilerden Alacaklar Hesabı |  |  |  | A | Sermaye |  |  |  |  |
+| D | Stoklar |  |  |  | 1 | Sermaye Hesabı |  |  |  |  |
+| 1 | İlk Madde ve Malzeme Hesabı |  |  |  | B | Geçmiş Yıllar Kârları |  |  |  |  |
+| 2 | Ticari Mallar Hesabı |  |  |  | 1 | Geçmiş Yıllar Kârları Hesabı |  |  |  |  |
+| 3 | Diğer Stoklar Hesabı |  |  |  | C | Geçmiş Yıllar Zararları |  |  |  |  |
+| E | Ön Ödemeler |  |  |  | 1 | Geçmiş Yıllar Zararları Hesabı (-) |  |  |  |  |
+| 1 | İş Avans ve Kredileri Hesabı |  |  |  | D | Dönem Net Kârı/Zararı |  |  |  |  |
+| 2 | Personel Avansları Hesabı |  |  |  | 1 | Dönem Net Kârı Hesabı |  |  |  |  |
+| F | Diğer Dönen Varlıklar |  |  |  | 2 | Dönem Net Zararı Hesabı (-) |  |  |  |  |
+| 1 | Sayım Noksanları Hesabı |  |  |  |  |  |  |  |  |  |
+| 2 | Diğer Çeşitli Dönen Varlıklar Hesabı |  |  |  |  |  |  |  |  |  |
+| II | DURAN VARLIKLAR |  |  |  |  |  |  |  |  |  |
+| A | Maddi Duran Varlıklar |  |  |  |  |  |  |  |  |  |
+| 1 | Tesis, Makine ve Cihazlar Hesabı |  |  |  |  |  |  |  |  |  |
+| 2 | Demirbaşlar Hesabı |  |  |  |  |  |  |  |  |  |
+| 3 | Birikmiş Amortismanlar Hesabı (-) |  |  |  |  |  |  |  |  |  |
+|  |  | Aktif Toplamı |  |  |  |  |  | Pasif Toplamı |  |  |
+|  | Bilanço Dipnotları |  | DÜZENLEYEN |  |  |  | ONAYLAYAN |  |  |  |
+|  | ...     ...................................................... |  |  |  |  |  |  |  |  |  |
+|  | ...     ...................................................... |  | ......./....../20....   İmza |  |  |  | ......./......./20.....   İmza |  |  |  |
+|  | ...     ...................................................... |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  | Örnek:6 |  |
+
+## Sayfa: ÖR7.Gel.Tab.
+
+| S1 | S2 | S3 | S4 |
+|---|---|---|---|
+| Kurumu    : |  |  |  |
+| Sosyal Tesisin Adı: |  |  |  |
+| ......................................... GELİR TABLOSU |  |  |  |
+| ..../..../........ |  |  |  |
+|  |  | YTL | YKr |
+| A- BRÜT MAL VE HİZMET SATIŞLARI |  |  |  |
+| 1-Mal ve Hizmet Satış Gelirleri |  |  |  |
+| B- SATIŞ İNDİRİMLERİ (-) |  |  |  |
+| 1-İndirim, İade ve İskontolar(-) |  |  |  |
+| C- NET MAL VE HİZMET SATIŞLARI |  |  |  |
+| D- MAL VE HİZMET SATIŞ MALİYETİ(-) |  |  |  |
+| 1-Mal ve Hizmet Alım Giderleri(-) |  |  |  |
+| BRÜT MAL VE HİZMET SATIŞ KÂRI VE ZARARI |  |  |  |
+| E- FAALİYET GİDERLERİ(-) |  |  |  |
+| 1-Personel Giderleri |  |  |  |
+| 2-Sermaye Giderleri |  |  |  |
+| 3-Diğer Giderler |  |  |  |
+| FAALİYET KÂRI VAYA ZARARI |  |  |  |
+| F- DİĞER GELİRLER |  |  |  |
+| 1- Diğer Gelirler |  |  |  |
+| DÖNEM NET KÂRI VAYA ZARARI |  |  |  |
+| Dipnotlar               : |  |  |  |
+| 1: .......................... |  |  |  |
+| 2: .......................... |  |  |  |
+|  | DÜZENLEYEN | ONAYLAYAN |  |
+|  | ..../...../.....        İmza | ..../...../.....        İmza |  |
+|  |  |  | Örnek:7 |
+
+## Sayfa: ÖR8.İşl.Hes.Öz.
+
+| S1 | S2 | S3 | S4 | S5 | S6 |
+|---|---|---|---|---|---|
+| Kurumu      : |  |  |  |  |  |
+| Sosyal Tesisin Adı: |  |  |  |  |  |
+| ....................................... İŞLETME HESABI ÖZETİ |  |  |  |  |  |
+| ..../..../........ |  |  |  |  |  |
+| GİDERLER | YTL | YKr | GELİRLER | YTL | YKr |
+| 01.Personel Giderleri |  |  | Önceki Yıldan Devir |  |  |
+| 02.Mal ve Hizmet Alım Giderleri |  |  | 01.Mal ve Hizmet Satış Gelirleri |  |  |
+| 03.Sermaye Giderleri |  |  | 02.Diğer Gelirler |  |  |
+| 04.Diğer Giderler |  |  |  |  |  |
+| Ara Toplam |  |  | Ara Toplam |  |  |
+| Kasa |  |  | Borçlar |  |  |
+| Banka |  |  |  |  |  |
+| Alacaklar |  |  |  |  |  |
+| Genel Toplam |  |  | Genel Toplam |  |  |
+|  | DÜZENLEYEN |  | ONAYLAYAN |  |  |
+|  | ..../...../.....        İmza |  | ..../...../.....        İmza |  |  |
+|  |  |  |  |  | Örnek:8 |
+
+## Sayfa: ÖR9-A.Kons.Gel.Gid.
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 | S11 | S12 | S13 | S14 | S15 | S16 | S17 | S18 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Kurumu : |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Sayfa No: |  |
+| Sosyal Tesis Sayısı : |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| SOSYAL TESİSLER KONSOLİDE GELİR-GİDER TABLOSU* |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Sıra No | Sosyal Tesisin Adı | GİDERLER |  |  |  |  |  |  |  |  |  | GELİRLER |  |  |  |  |  |
+|  |  | Personel Giderleri |  | Mal ve Hizmet Alım Giderleri |  | Sermaye Giderleri |  | Diğer Giderler |  | TOPLAM |  | Mal ve Hizmet Satış Gelirleri |  | Diğer Gelirler |  | TOPLAM |  |
+|  |  | YTL | YKr | YTL | YKr | YTL | YKr | YTL | YKr | YTL | YKr | YTL | YKr | YTL | YKr | YTL | YKr |
+| Genel Toplam |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| * Bilanço  hesabı esasına ve işletme hesabı esasına tabi sosyal tesislerin tamamı için düzenlenecektir. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Örnek:9/A |
+
+## Sayfa: ÖR9-B
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 |
+|---|---|---|---|---|---|---|
+| Kurumu : |  |  |  |  | Sayfa No: |  |
+| Sosyal Tesis Sayısı : |  |  |  |  |  |  |
+| SOSYAL TESİSLERİN ÇEŞİTLERİNE GÖRE KONSOLİDE GELİR-GİDER TABLOSU |  |  |  |  |  |  |
+| A- BİLANÇ0 HESABI ESASINA TABİ OLAN SOSYAL TESİSLER | GİDER |  | GELİR |  | FARK |  |
+|  | (1) |  | (2) |  | (2-1) |  |
+|  | YTL | YKr | YTL | YKr | YTL | YKr |
+| I- Eğitim ve Dinlenme Tesisleri |  |  |  |  |  |  |
+| II- Misafirhaneler |  |  |  |  |  |  |
+| III- Kreşler |  |  |  |  |  |  |
+| IV- Anaokulları |  |  |  |  |  |  |
+| V- Spor Tesisleri |  |  |  |  |  |  |
+| VI- Yemekhaneler |  |  |  |  |  |  |
+| VII- Diğer Sosyal Tesisler |  |  |  |  |  |  |
+| TOPLAM (A) |  |  |  |  |  |  |
+| B-İŞLETME HESABI ESASINA TABİ OLAN SOSYAL TESİSLER | GİDER |  | GELİR |  | FARK |  |
+|  | (1) |  | (2) |  | (2-1) |  |
+|  | YTL | YKr | YTL | YKr | YTL | YKr |
+| I- Eğitim ve Dinlenme Tesisleri |  |  |  |  |  |  |
+| II- Misafirhaneler |  |  |  |  |  |  |
+| III- Kreşler |  |  |  |  |  |  |
+| IV- Anaokulları |  |  |  |  |  |  |
+| V- Spor Tesisleri |  |  |  |  |  |  |
+| VI- Yemekhaneler |  |  |  |  |  |  |
+| VIII- Diğer Sosyal Tesisler |  |  |  |  |  |  |
+| TOPLAM (B) |  |  |  |  |  |  |
+| GENEL TOPLAM (A+B) |  |  |  |  |  |  |
+|  |  |  |  |  |  | Örnek:9/B |

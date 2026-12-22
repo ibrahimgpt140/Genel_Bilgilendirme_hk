@@ -1,0 +1,2057 @@
+KAYNAK: https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/9.5.11420-ekonomik-gider.xls
+ADI: 2008-2010 DÖNEMİ BÜTÇE ÇAĞRISI — EK: Ekonomik Sınıflandırma (Gider)
+ANA BELGE: tebligler/tum/2007/11420-2008-2010-donemi-butce-cagrisi.txt
+TÜR: Tebliğ (diğer) eki
+RESMÎ GAZETE: 03.07.2007 / 26571
+ALINMA: 22.12.2026
+DÖNÜŞTÜRME: openpyxl/xlrd (hücre biçimine göre); şekil ve biçim için kaynak dosyaya bakınız
+DOSYA SHA-256: 002b1d77adf72aaff3b64c73c42f93a111b151da7a97ca8459e4dc6a6f002160
+
+## Sayfa: EK KS-1
+
+| S1 | S2 |
+|---|---|
+|  | EK: ES1 |
+| EKONOMİK SINIFLANDIRMA |  |
+| (EK: ES 1, 2, 3, 4, 5, 6, ABS-R) |  |
+| ANALİTİK BÜTÇE SINIFLANDIRMASI                                                                                       BİRİNCİ DÜZEY GİDER KODLARI |  |
+| I | GİDERİN EKONOMİK SINIFLANDIRMASI |
+| 1 | PERSONEL GİDERLERİ |
+| 2 | SOSYAL GÜVENLİK KURUMLARINA DEVLET PRİMİ GİDERLERİ |
+| 3 | MAL VE HİZMET ALIM GİDERLERİ |
+| 4 | FAİZ  GİDERLERİ |
+| 5 | CARİ TRANSFERLER |
+| 6 | SERMAYE GİDERLERİ |
+| 7 | SERMAYE TRANSFERLERİ |
+| 8 | BORÇ VERME |
+| 9 | YEDEK ÖDENEKLER |
+
+## Sayfa: EK KS-2
+
+| S1 | S2 | S3 |
+|---|---|---|
+| EK: ES2 |  |  |
+| ANALİTİK BÜTÇE SINIFLANDIRMASI                                                                                      İKİNCİ DÜZEY GİDER KODLARI |  |  |
+| I | II | GİDERİN EKONOMİK SINIFLANDIRMASI |
+| 1 |  | PERSONEL GİDERLERİ |
+| 1 | 1 | MEMURLAR |
+| 1 | 2 | SÖZLEŞMELİ  PERSONEL |
+| 1 | 3 | İŞÇİLER |
+| 1 | 4 | GEÇİCİ PERSONEL |
+| 1 | 5 | DİĞER PERSONEL |
+| 1 | 7 | MİLLETVEKİLLERİ |
+| 1 | 8 | CUMHURBAŞKANI ÖDENEĞİ |
+| 1 | 9 | İSTİHBARAT PERSONELİ |
+| 2 |  | SOSYAL GÜVENLİK KURUMLARINA DEVLET PRİMİ GİDERLERİ |
+| 2 | 1 | MEMURLAR |
+| 2 | 2 | SÖZLEŞMELİ PERSONEL |
+| 2 | 3 | İŞÇİLER |
+| 2 | 4 | GEÇİCİ PERSONEL |
+| 2 | 5 | DİĞER PERSONEL |
+| 2 | 7 | MİLLETVEKİLLERİ |
+| 2 | 9 | İSTİHBARAT PERSONELİ |
+| 3 |  | MAL VE HİZMET ALIM GİDERLERİ |
+| 3 | 1 | ÜRETİME YÖNELİK MAL VE MALZEME ALIMLARI |
+| 3 | 2 | TÜKETİME YÖNELİK MAL VE MALZEME ALIMLARI |
+| 3 | 3 | YOLLUKLAR |
+| 3 | 4 | GÖREV GİDERLERİ |
+| 3 | 5 | HİZMET ALIMLARI |
+| 3 | 6 | TEMSİL VE TANITMA GİDERLERİ |
+| 3 | 7 | MENKUL MAL,GAYRİMADDİ HAK ALIM, BAKIM VE ONARIM GİDERLERİ |
+| 3 | 8 | GAYRİMENKUL MAL BAKIM VE ONARIM GİDERLERİ |
+| 3 | 9 | TEDAVİ VE CENAZE GİDERLERİ |
+| 4 |  | FAİZ  GİDERLERİ |
+| 4 | 1 | KAMU KURUMLARINA ÖDENEN İÇ BORÇ FAİZ GİDERLERİ |
+| 4 | 2 | DİĞER İÇ BORÇ FAİZ GİDERLERİ |
+| 4 | 3 | DIŞ BORÇ FAİZ GİDERLERİ |
+| 4 | 4 | İSKONTO GİDERLERİ |
+| 4 | 5 | KISA VADELİ NAKİT İŞLEMLERE AİT FAİZ GİDERLERİ |
+| 5 |  | CARİ TRANSFERLER |
+| 5 | 1 | GÖREV ZARARLARI |
+| 5 | 2 | HAZİNE YARDIMLARI |
+| 5 | 3 | KAR AMACI GÜTMEYEN KURULUŞLARA YAPILAN TRANSFERLER |
+| 5 | 4 | HANE HALKINA YAPILAN TRANSFERLER |
+| 5 | 5 | DEVLET SOSYAL GÜVENLİK KURUMLARINDAN HANE HALKINA |
+| 5 | 6 | YURTDIŞINA YAPILAN TRANSFERLER |
+| 5 | 8 | GELİRLERDEN AYRILAN PAYLAR |
+| 6 |  | SERMAYE GİDERLERİ |
+| 6 | 1 | MAMUL MAL ALIMLARI |
+| 6 | 2 | MENKUL SERMAYE ÜRETİM GİDERLERİ |
+| 6 | 3 | GAYRİ MADDİ HAK ALIMLARI |
+| 6 | 4 | GAYRİMENKUL ALIMLARI VE KAMULAŞTIRMASI |
+| 6 | 5 | GAYRİMENKUL SERMAYE ÜRETİM GİDERLERİ |
+| 6 | 6 | MENKUL MALLARIN BÜYÜK ONARIM GİDERLERİ |
+| 6 | 7 | GAYRİMENKUL BÜYÜK ONARIM GİDERLERİ |
+| 6 | 8 | STOK ALIMLARI |
+| 6 | 9 | DİĞER SERMAYE GİDERLERİ |
+| 7 |  | SERMAYE TRANSFERLERİ |
+| 7 | 1 | YURTİÇİ SERMAYE TRANSFERLERİ |
+| 7 | 2 | YURTDIŞI SERMAYE TRANSFERLERİ |
+| 8 |  | BORÇ VERME |
+| 8 | 1 | YURTİÇİ BORÇ VERME |
+| 8 | 2 | YURTDIŞI BORÇ VERME |
+| 9 |  | YEDEK ÖDENEKLER |
+| 9 | 1 | PERSONEL GİDERLERİNİ KARŞILAMA ÖDENEĞİ |
+| 9 | 2 | KUR FARKLARINI KARŞILAMA ÖDENEĞİ |
+| 9 | 3 | YATIRIMLARI HIZLANDIRMA ÖDENEĞİ |
+| 9 | 4 | ÖNGÖRÜLMEYEN GİDERLER ÖDENEĞİ |
+| 9 | 5 | DOĞAL AFET GİDERLERİNİ KARŞILAMA ÖDENEĞİ |
+| 9 | 6 | YEDEK ÖDENEK |
+| 9 | 7 | YENİ KURULACAK DAİRE VE İDARELERİN İHTİYAÇLARINI KARŞILAMA ÖDENEĞİ |
+| 9 | 8 | MÜLTECİ VE GÖÇMEN GİDERLERİ ÖDENEĞİ |
+| 9 | 9 | DİĞER YEDEK ÖDENEKLER |
+
+## Sayfa: EK KS-3
+
+| S1 | S2 | S3 | S4 |
+|---|---|---|---|
+|  |  |  | EK: ES3 |
+| ANALİTİK BÜTÇE SINIFLANDIRMASI                                                                                          ÜÇÜNCÜ DÜZEY GİDER KODLARI |  |  |  |
+| I | II | III | GİDERİN EKONOMİK SINIFLANDIRMASI |
+| 1 |  |  | PERSONEL GİDERLERİ |
+| 1 | 1 |  | MEMURLAR |
+| 1 | 1 | 1 | Temel Maaşlar |
+| 1 | 1 | 2 | Zamlar ve Tazminatlar |
+| 1 | 1 | 3 | Ödenekler |
+| 1 | 1 | 4 | Sosyal Haklar |
+| 1 | 1 | 5 | Ek Çalışma Karşılıkları |
+| 1 | 1 | 6 | Ödül ve İkramiyeler |
+| 1 | 1 | 9 | Diğer Giderler |
+| 1 | 2 |  | SÖZLEŞMELİ  PERSONEL |
+| 1 | 2 | 1 | Ücretler |
+| 1 | 2 | 2 | Zamlar ve Tazminatlar |
+| 1 | 2 | 3 | Ödenekler |
+| 1 | 2 | 4 | Sosyal Haklar |
+| 1 | 2 | 5 | Ek Çalışma Karşılıkları |
+| 1 | 2 | 6 | Ödül ve İkramiyeler |
+| 1 | 2 | 9 | Diğer Giderler |
+| 1 | 3 |  | İŞÇİLER |
+| 1 | 3 | 1 | İşçilerin Ücretleri |
+| 1 | 3 | 2 | İşçilerin İhbar ve Kıdem Tazminatları |
+| 1 | 3 | 3 | İşçilerin Sosyal Hakları |
+| 1 | 3 | 4 | İşçilerin Fazla Mesaileri |
+| 1 | 3 | 5 | İşçilerin Ödül ve İkramiyeleri |
+| 1 | 3 | 9 | İşçilerin Diğer Ödemeleri |
+| 1 | 4 |  | GEÇİCİ PERSONEL |
+| 1 | 4 | 1 | Ücretler |
+| 1 | 5 |  | DİĞER PERSONEL |
+| 1 | 5 | 1 | Ücret ve Diğer Ödemeler |
+| 1 | 7 |  | Milletvekilleri |
+| 1 | 7 | 2 | Zamlar ve Tazminatlar |
+| 1 | 7 | 3 | Ödenekler |
+| 1 | 7 | 4 | Sosyal Haklar |
+| 1 | 8 |  | Cumhurbaşkanı Ödeneği |
+| 1 | 8 | 1 | Cumhurbaşkanı Ödeneği |
+| 1 | 9 |  | İstihbarat Personeli |
+| 1 | 9 | 1 | İstihbarat Personeli Giderleri |
+| 2 |  |  | SOSYAL GÜVENLİK KURUMLARINA DEVLET PRİMİ GİDERLERİ |
+| 2 | 1 |  | MEMURLAR |
+| 2 | 1 | 1 | Emekli Sandığına |
+| 2 | 1 | 6 | Sosyal Güvenlik Kurumuna |
+| 2 | 2 |  | SÖZLEŞMELİ PERSONEL |
+| 2 | 2 | 1 | Emekli Sandığına |
+| 2 | 2 | 2 | Sosyal Sigortalar Kurumuna |
+| 2 | 2 | 4 | İşsizlik Sigortası Fonuna |
+| 2 | 2 | 6 | Sosyal Güvenlik Kurumuna |
+| 2 | 2 | 9 | Diğer Sigorta Kurumlarına |
+| 2 | 3 |  | İŞÇİLER |
+| 2 | 3 | 1 | Emekli Sandığına |
+| 2 | 3 | 2 | Sosyal Sigortalar Kurumuna |
+| 2 | 3 | 4 | İşsizlik Sigortası Fonuna |
+| 2 | 3 | 6 | Sosyal Güvenlik Kurumuna |
+| 2 | 4 |  | GEÇİCİ PERSONEL |
+| 2 | 4 | 1 | Emekli Sandığına |
+| 2 | 4 | 2 | Sosyal Sigortalar Kurumuna |
+| 2 | 4 | 6 | Sosyal Güvenlik Kurumuna |
+| 2 | 5 |  | DİĞER PERSONEL |
+| 2 | 5 | 1 | Emekli Sandığına |
+| 2 | 5 | 2 | Sosyal Sigortalar Kurumuna |
+| 2 | 5 | 3 | Özel Sigorta Prim Giderleri |
+| 2 | 5 | 6 | Sosyal Güvenlik Kurumuna |
+| 2 | 7 |  | MİLLETVEKİLLERİ |
+| 2 | 7 | 1 | Emekli Sandığına |
+| 2 | 7 | 6 | Sosyal Güvenlik Kurumuna |
+| 2 | 9 |  | İSTİHBARAT PERSONELİ |
+| 2 | 9 | 1 | Emekli Sandığına |
+| 2 | 9 | 2 | Sosyal Sigortalar Kurumuna |
+| 2 | 9 | 6 | Sosyal Güvenlik Kurumuna |
+| 3 |  |  | MAL VE HİZMET ALIM GİDERLERİ |
+| 3 | 1 |  | ÜRETİME YÖNELİK MAL VE MALZEME ALIMLARI |
+| 3 | 1 | 1 | Hammadde Alımları |
+| 3 | 1 | 2 | Gıda Ürünleri İçecekler ve Tütün  Alımları |
+| 3 | 1 | 3 | Tekstil ve Tekstil Ürünler Deri ve Deri Ürünleri  Alımları |
+| 3 | 1 | 4 | Kereste ve Kereste Ürünleri  Alımları |
+| 3 | 1 | 5 | Kağıt ve Kağıt Ürünleri  Alımları |
+| 3 | 1 | 6 | Kimyevi Ürün  Alımları |
+| 3 | 1 | 7 | Kauçuk ve Plastik Ürün  Alımları |
+| 3 | 1 | 8 | Metal Ürünü alımları |
+| 3 | 1 | 9 | Diğer Mal ve Malzeme  Alımları |
+| 3 | 2 |  | TÜKETİME YÖNELİK MAL VE MALZEME ALIMLARI |
+| 3 | 2 | 1 | Kırtasiye ve Büro Malzemesi  Alımları |
+| 3 | 2 | 2 | Su ve Temizlik Malzemesi Alımları |
+| 3 | 2 | 3 | Enerji Alımları |
+| 3 | 2 | 4 | Yiyecek, İçecek ve Yem Alımları |
+| 3 | 2 | 5 | Giyim ve Kuşam Alımları |
+| 3 | 2 | 6 | Özel Malzeme Alımları |
+| 3 | 2 | 7 | Güvenlik ve Savunmaya Yönelik Mal, Malzeme ve Hizmet Alımları, Yapımları ve Giderleri |
+| 3 | 2 | 8 | NATO Giderleri İle Gayrimenkul Alım ve Kamulaştırma Giderleri |
+| 3 | 2 | 9 | Diğer Tüketim Mal ve Malzemesi Alımları |
+| 3 | 3 |  | YOLLUKLAR |
+| 3 | 3 | 1 | Yurtiçi Geçici Görev Yollukları |
+| 3 | 3 | 2 | Yurtiçi Sürekli Görev Yollukları |
+| 3 | 3 | 3 | Yurtdışı Geçici Görev Yollukları |
+| 3 | 3 | 4 | Yurtdışı Sürekli Görev Yollukları |
+| 3 | 3 | 5 | Yolluk Tazminatları |
+| 3 | 3 | 6 | Uluslararası  Profesör Uzman, Memur ve Öğrenci Mübadele Giderleri |
+| 3 | 4 |  | GÖREV GİDERLERİ |
+| 3 | 4 | 1 | Tahliye Giderleri |
+| 3 | 4 | 2 | Yasal Giderler |
+| 3 | 4 | 3 | Ödenecek Vergi, Resim,  Harçlar ve Benzeri Giderler |
+| 3 | 4 | 4 | Kültür Varlıkları Alımı ve Korunması Giderleri |
+| 3 | 4 | 5 | Gizli Hizmet Giderleri |
+| 3 | 4 | 9 | Diğer Görev Giderleri |
+| 3 | 5 |  | HİZMET ALIMLARI |
+| 3 | 5 | 1 | Müşavir Firma ve Kişilere Ödemeler |
+| 3 | 5 | 2 | Haberleşme Giderleri |
+| 3 | 5 | 3 | Taşıma Giderleri |
+| 3 | 5 | 4 | Tarifeye Bağlı Ödemeler |
+| 3 | 5 | 5 | Kiralar |
+| 3 | 5 | 6 | Devlet Borçları Genel Giderleri |
+| 3 | 5 | 9 | Diğer Hizmet Alımları |
+| 3 | 6 |  | TEMSİL VE TANITMA GİDERLERİ |
+| 3 | 6 | 1 | Temsil Giderleri |
+| 3 | 6 | 2 | Tanıtma Giderleri |
+| 3 | 7 |  | MENKUL MAL,GAYRİMADDİ HAK ALIM, BAKIM VE ONARIM GİDERLERİ |
+| 3 | 7 | 1 | Menkul Mal  Alım Giderleri |
+| 3 | 7 | 2 | Gayri Maddi Hak Alımları |
+| 3 | 7 | 3 | Bakım ve Onarım Giderleri |
+| 3 | 8 |  | GAYRİMENKUL MAL BAKIM VE ONARIM GİDERLERİ |
+| 3 | 8 | 1 | Hizmet Binası  Bakım ve Onarım Giderleri |
+| 3 | 8 | 2 | Lojman  Bakım ve Onarımı Giderleri |
+| 3 | 8 | 3 | Sosyal Tesis  Bakım ve Onarımı Giderleri |
+| 3 | 8 | 4 | Gemi  Bakım ve Onarımı Giderleri |
+| 3 | 8 | 5 | Tersane Bakım ve Onarımı Giderleri |
+| 3 | 8 | 6 | Yol  Bakım ve Onarımı Giderleri |
+| 3 | 8 | 9 | Diğer Taşınmaz Yapım, Bakım ve Onarım Giderleri |
+| 3 | 9 |  | TEDAVİ VE CENAZE GİDERLERİ |
+| 3 | 9 | 1 | Kamu Personeli Tedavi ve Sağlık Malzemesi Giderleri |
+| 3 | 9 | 2 | Kamu Personeli İlaç Giderleri |
+| 3 | 9 | 3 | Cenaze Giderleri |
+| 3 | 9 | 6 | Milletvekili Tedavi ve Sağlık Malzemesi Giderleri |
+| 3 | 9 | 7 | Milletvekili İlaç Giderleri |
+| 3 | 9 | 8 | Diğer Tedavi ve Sağlık Malzemesi Giderleri |
+| 3 | 9 | 9 | Diğer İlaç Giderleri |
+| 4 |  |  | FAİZ  GİDERLERİ |
+| 4 | 1 |  | KAMU KURUMLARINA ÖDENEN İÇ BORÇ FAİZ GİDERLERİ |
+| 4 | 1 | 1 | Devlet Tahvili |
+| 4 | 1 | 2 | Hazine Bonosu |
+| 4 | 2 |  | DİĞER İÇ BORÇ FAİZ GİDERLERİ |
+| 4 | 2 | 1 | Devlet Tahvili |
+| 4 | 2 | 2 | Hazine Bonosu |
+| 4 | 2 | 9 | Diğer İç Borç Faiz Giderleri |
+| 4 | 3 |  | DIŞ BORÇ FAİZ GİDERLERİ |
+| 4 | 3 | 1 | ABD Doları Cinsinden Dış Borç Faiz Giderleri |
+| 4 | 3 | 2 | Euro Cinsinden Borç Faiz Giderleri |
+| 4 | 3 | 3 | Japon Yeni Cinsinden Dış Borç Faiz Giderleri |
+| 4 | 3 | 9 | Diğer Dış Borç Faiz Giderleri |
+| 4 | 4 |  | İSKONTO GİDERLERİ |
+| 4 | 4 | 1 | İç Borç İskonto Giderleri |
+| 4 | 4 | 2 | Dış Borç İskonto Giderleri |
+| 4 | 5 |  | KISA VADELİ NAKİT İŞLEMLERE AİT FAİZ GİDERLERİ |
+| 4 | 5 | 1 | Kısa Vadeli Nakit İşlemlere Ait Faiz Giderleri |
+| 5 |  |  | CARİ TRANSFERLER |
+| 5 | 1 |  | GÖREV ZARARLARI |
+| 5 | 1 | 1 | Kamu Teşebbüslerine |
+| 5 | 1 | 2 | Sosyal Güvenlik Kurumlarına |
+| 5 | 1 | 3 | Mali Kurumlara |
+| 5 | 1 | 4 | Döner Sermaye İşletmelerinin Açıkları |
+| 5 | 1 | 5 | Fonlara |
+| 5 | 1 | 9 | Diğerlerine |
+| 5 | 2 |  | HAZİNE YARDIMLARI |
+| 5 | 2 | 1 | Genel Bütçeye Hazine Yardımı |
+| 5 | 2 | 2 | Özel Bütçeli İdarelere Hazine Yardımları |
+| 5 | 2 | 3 | Düzenleyici ve Denetleyici Kurumlara Hazine Yardımları |
+| 5 | 2 | 4 | Sosyal Güvenlik Kurumlarına Hazine Yardımları |
+| 5 | 2 | 5 | Mahalli İdarelere Hazine Yardımları |
+| 5 | 2 | 6 | Giderlere Katılma Payları |
+| 5 | 2 | 7 | Yüksek Öğretim Kurumlarına Hazine Yardımları |
+| 5 | 2 | 8 | Yüksek Öğretim Kurumlarına Hazine Yardımları |
+| 5 | 2 | 9 | Diğer Hazine Yardımları |
+| 5 | 3 |  | KAR AMACI GÜTMEYEN KURULUŞLARA YAPILAN TRANSFERLER |
+| 5 | 3 | 1 | Kar Amacı Gütmeyen Kuruluşlara |
+| 5 | 4 |  | HANE HALKINA YAPILAN TRANSFERLER |
+| 5 | 4 | 1 | Burslar ve Harçlıklar |
+| 5 | 4 | 2 | Eğitim Amaçlı Diğer Transferler |
+| 5 | 4 | 3 | Sağlık Amaçlı Transferler |
+| 5 | 4 | 4 | Yiyecek Amaçlı Transferler |
+| 5 | 4 | 5 | Barınma Amaçlı Transferler |
+| 5 | 4 | 6 | Tarımsal Amaçlı Transferler |
+| 5 | 4 | 7 | Sosyal Amaçlı Transferler |
+| 5 | 4 | 8 | Ekonomik/Mali Amaçlı Transferler |
+| 5 | 4 | 9 | Hane Halkına Yapılan Diğer Transferler |
+| 5 | 5 |  | DEVLET SOSYAL GÜVENLİK KURUMLARINDAN HANE HALKINA |
+| 5 | 5 | 1 | Emekli Sandığı |
+| 5 | 5 | 2 | Sosyal Sigortalar Kurumu |
+| 5 | 5 | 3 | Bağ-Kur |
+| 5 | 5 | 4 | Türkiye İş Kurumu |
+| 5 | 5 | 6 | Sosyal Güvenlik Kurumu |
+| 5 | 6 |  | YURTDIŞINA YAPILAN TRANSFERLER |
+| 5 | 6 | 1 | Dış Ülkelere Yapılan Yardımlar |
+| 5 | 6 | 2 | Uluslararası Kuruluşlara Yapılan Ödemeler |
+| 5 | 6 | 3 | Uluslarüstü Kuruluşlara |
+| 5 | 6 | 4 | Uluslarüstü Kuruluşlardan Merkezlerine |
+| 5 | 6 | 5 | Eğitim Kurumlarına |
+| 5 | 6 | 9 | Diğer Yurtdışı Transferleri |
+| 5 | 8 |  | GELİRLERDEN AYRILAN PAYLAR |
+| 5 | 8 | 1 | Genel Bütçeye Verilen Paylar |
+| 5 | 8 | 2 | Özel Bütçeli İdarelere Verilen Paylar |
+| 5 | 8 | 3 | Düzenleyici ve Denetleyici Kurumlara Verilen Paylar |
+| 5 | 8 | 4 | Sosyal Güvenlik Kurumlarına Verilen Paylar |
+| 5 | 8 | 5 | Mahalli İdarelere Verilen Paylar |
+| 5 | 8 | 6 | Fonlara Verilen Paylar |
+| 5 | 8 | 7 | Döner Sermayelere Verilen Paylar |
+| 5 | 8 | 9 | Diğerlerine Verilen Paylar |
+| 6 |  |  | SERMAYE GİDERLERİ |
+| 6 | 1 |  | MAMUL MAL ALIMLARI |
+| 6 | 1 | 1 | Büro ve İşyeri Mefruşatı Alımları |
+| 6 | 1 | 2 | Büro ve İşyeri Makine Teçhizat Alımları |
+| 6 | 1 | 3 | Avadanlık Alımları |
+| 6 | 1 | 4 | Taşıt Alımları |
+| 6 | 1 | 5 | İş Makinası Alımları |
+| 6 | 1 | 6 | Yayın Alımları |
+| 6 | 1 | 7 | Kültür Varlığı Alımları ve Korunması Giderleri |
+| 6 | 2 |  | MENKUL SERMAYE ÜRETİM GİDERLERİ |
+| 6 | 2 | 1 | Müşavir Firma ve Kişilere Ödemeler |
+| 6 | 2 | 2 | Hammadde Alımları |
+| 6 | 2 | 3 | Gıda Ürünleri, İçecekler ve Tütün  Alımları |
+| 6 | 2 | 4 | Tekstil ve Tekstil Ürünleri, Deri ve Deri Ürünleri  Alımları |
+| 6 | 2 | 5 | Kereste ve Kereste Ürünleri  Alımları |
+| 6 | 2 | 6 | Kağıt ve Kağıt Ürünleri  Alımları |
+| 6 | 2 | 7 | Kimyevi Madde İle Kauçuk ve Plastik Ürün  Alımları |
+| 6 | 2 | 8 | Metal Ürün  Alımları |
+| 6 | 2 | 9 | Diğer Alımlar |
+| 6 | 3 |  | GAYRİ MADDİ HAK ALIMLARI |
+| 6 | 3 | 1 | Bilgisayar Yazılımı Alımları |
+| 6 | 3 | 2 | Harita Plan Proje Alımları |
+| 6 | 3 | 3 | Lisans Alımları |
+| 6 | 3 | 4 | Patent Alımları |
+| 6 | 3 | 9 | Diğer Fikri Hak Alımları |
+| 6 | 4 |  | GAYRİMENKUL ALIMLARI VE KAMULAŞTIRMASI |
+| 6 | 4 | 1 | Arazi Alım ve Kamulaştırması Giderleri |
+| 6 | 4 | 2 | Arsa Alım ve Kamulaştırması Giderleri |
+| 6 | 4 | 3 | Bina Alım ve Kamulaştırması Giderleri |
+| 6 | 4 | 4 | Gemi Alımları |
+| 6 | 4 | 5 | Tersane Alımları |
+| 6 | 5 |  | GAYRİMENKUL SERMAYE ÜRETİM GİDERLERİ |
+| 6 | 5 | 1 | Müşavir Firma ve Kişilere Ödemeler |
+| 6 | 5 | 2 | Malzeme Giderleri |
+| 6 | 5 | 3 | Taşıma Giderleri |
+| 6 | 5 | 4 | Enerji Giderleri |
+| 6 | 5 | 5 | Haberleşme Giderleri |
+| 6 | 5 | 6 | Kira Giderleri |
+| 6 | 5 | 7 | Müteahhitlik Giderleri |
+| 6 | 5 | 9 | Diğer Giderler |
+| 6 | 6 |  | MENKUL MALLARIN BÜYÜK ONARIM GİDERLERİ |
+| 6 | 6 | 1 | Müşavir Firma ve Kişilere Ödemeler |
+| 6 | 6 | 2 | Malzeme Giderleri |
+| 6 | 6 | 3 | Taşıma Giderleri |
+| 6 | 6 | 4 | Enerji Giderleri |
+| 6 | 6 | 5 | Haberleşme Giderleri |
+| 6 | 6 | 6 | Kiralar |
+| 6 | 6 | 7 | Müteahhitlik Hizmetleri |
+| 6 | 6 | 9 | Diğer Giderler |
+| 6 | 7 |  | GAYRİMENKUL BÜYÜK ONARIM GİDERLERİ |
+| 6 | 7 | 1 | Müşavir Firma ve Kişilere Ödemeler |
+| 6 | 7 | 2 | Malzeme Giderleri |
+| 6 | 7 | 3 | Taşıma Giderleri |
+| 6 | 7 | 4 | Enerji Giderleri |
+| 6 | 7 | 5 | Haberleşme Giderleri |
+| 6 | 7 | 6 | Kiralar |
+| 6 | 7 | 7 | Müteahhitlik Giderleri |
+| 6 | 7 | 9 | Diğer Giderler |
+| 6 | 8 |  | STOK ALIMLARI |
+| 6 | 8 | 1 | Stratejik ve Acil Durum Malzemesi |
+| 6 | 8 | 2 | Tarımsal Ürünler |
+| 6 | 8 | 3 | Sanayi Ürünleri Alımları |
+| 6 | 8 | 4 | Hammadde Alımları |
+| 6 | 8 | 9 | Diğer Alımlar |
+| 6 | 9 |  | DİĞER SERMAYE GİDERLERİ |
+| 6 | 9 | 1 | Gizli Hizmet Giderleri |
+| 6 | 9 | 2 | Yolluk Giderleri |
+| 6 | 9 | 9 | Diğer Sermaye Giderleri |
+| 7 |  |  | SERMAYE TRANSFERLERİ |
+| 7 | 1 |  | YURTİÇİ SERMAYE TRANSFERLERİ |
+| 7 | 1 | 1 | Genel Bütçeye Sermaye Transferleri |
+| 7 | 1 | 2 | Özel Bütçeli İdarelere Sermaye Transferleri |
+| 7 | 1 | 3 | Düzenleyici ve Denetleyici Kurumlara Sermaye Transferleri |
+| 7 | 1 | 4 | Sosyal Güvenlik Kurumlarına Sermaye Transferleri |
+| 7 | 1 | 5 | Mahalli İdarelere Sermaye Transferleri |
+| 7 | 1 | 6 | Kamu Teşebbüslerine, Döner Sermayelere, Fonlara ve Mali Kurumlara Sermaye Transferleri |
+| 7 | 1 | 7 | Yüksek Öğretim Kurumlarına Sermaye Transferleri |
+| 7 | 1 | 8 | Yüksek Öğretim Kurumlarına Sermaye Transferleri |
+| 7 | 1 | 9 | Diğer Sermaye Transferleri |
+| 7 | 2 |  | YURTDIŞI SERMAYE TRANSFERLERİ |
+| 7 | 2 | 1 | Dış Ülkelere Yapılan Yardımlar |
+| 7 | 2 | 2 | Uluslararası Kuruluşlara Yapılan Ödemeler |
+| 7 | 2 | 3 | Uluslarüstü Kuruluşlara |
+| 7 | 2 | 4 | Uluslarüstü Kuruluşlardan Merkezlerine |
+| 7 | 2 | 5 | Eğitim Kurumlarına |
+| 7 | 2 | 9 | Diğer Sermaye Transferleri |
+| 8 |  |  | BORÇ VERME |
+| 8 | 1 |  | YURTİÇİ BORÇ VERME |
+| 8 | 1 | 1 | Genel Bütçeye Borç Verme |
+| 8 | 1 | 2 | Özel Bütçeli İdarelere Borç Verme |
+| 8 | 1 | 3 | Düzenleyici ve Denetleyici Kurumlara Borç Verme |
+| 8 | 1 | 4 | Sosyal Güvenlik Kurumlarına Borç Verme |
+| 8 | 1 | 5 | Mahalli İdarelere Borç Verme |
+| 8 | 1 | 6 | Kamu Teşebbüslerine, Döner Sermayelere, Fonlara ve Mali Kurumlara Borç Verme |
+| 8 | 1 | 7 | Yüksek Öğretim Kurumlarına Borç Verme |
+| 8 | 1 | 8 | Yüksek Öğretim Kurumlarına Borç Verme |
+| 8 | 1 | 9 | Diğer Yurtiçi Borç Verme |
+| 8 | 2 |  | YURTDIŞI BORÇ VERME |
+| 8 | 2 | 1 | Dış Ülkelere Yapılan Yardımlar |
+| 8 | 2 | 2 | Uluslararası Kuruluşlara Yapılan Ödemeler |
+| 8 | 2 | 3 | Uluslar üstü Kuruluşlara |
+| 8 | 2 | 9 | Diğer Dışarıya Borç Verme |
+| 9 |  |  | YEDEK ÖDENEKLER |
+| 9 | 1 |  | PERSONEL GİDERLERİNİ KARŞILAMA ÖDENEĞİ |
+| 9 | 1 | 1 | Personel Giderlerini Karşılama Ödeneği |
+| 9 | 2 |  | KUR FARKLARINI KARŞILAMA ÖDENEĞİ |
+| 9 | 2 | 1 | Kur Farklarını Karşılama Ödeneği |
+| 9 | 3 |  | YATIRIMLARI HIZLANDIRMA ÖDENEĞİ |
+| 9 | 3 | 1 | Yatırımları Hızlandırma Ödeneği |
+| 9 | 4 |  | ÖNGÖRÜLMEYEN GİDERLER ÖDENEĞİ |
+| 9 | 4 | 1 | Öngörülmeyen Giderler Ödeneği |
+| 9 | 5 |  | DOĞAL AFET GİDERLERİNİ KARŞILAMA ÖDENEĞİ |
+| 9 | 5 | 1 | Doğal Afet Giderlerini Karşılama Ödeneği |
+| 9 | 6 |  | YEDEK ÖDENEK |
+| 9 | 6 | 1 | Yedek Ödenek |
+| 9 | 7 |  | YENİ KURULACAK DAİRE VE İDARELERİN İHTİYAÇLARINI KARŞILAMA ÖDENEĞİ |
+| 9 | 7 | 1 | Yeni Kurulacak Daire ve İdarelerin İhtiyaçlarını Karşılama Ödeneği |
+| 9 | 8 |  | MÜLTECİ VE GÖÇMEN GİDERLERİ ÖDENEĞİ |
+| 9 | 8 | 1 | Mülteci ve Göçmen Giderleri Ödeneği |
+| 9 | 9 |  | DİĞER YEDEK ÖDENEKLER |
+| 9 | 9 | 1 | Diğer Yedek Ödenekler |
+
+## Sayfa: EK KS-4
+
+| S1 | S2 | S3 | S4 | S5 |
+|---|---|---|---|---|
+|  |  |  |  | EK: ES4 |
+| ANALİTİK BÜTÇE SINIFLANDIRMASI |  |  |  |  |
+| DÖRDÜNCÜ DÜZEY GİDER KODLARI |  |  |  |  |
+| I | II | III | IV | GİDERİN EKONOMİK SINIFLANDIRMASI |
+| 1 |  |  |  | PERSONEL GİDERLERİ |
+| 1 | 1 |  |  | MEMURLAR |
+| 1 | 1 | 1 |  | Temel Maaşlar |
+| 1 | 1 | 1 | 1 | Temel Maaşlar |
+| 1 | 1 | 2 |  | Zamlar ve Tazminatlar |
+| 1 | 1 | 2 | 1 | Zamlar ve Tazminatlar |
+| 1 | 1 | 3 |  | Ödenekler |
+| 1 | 1 | 3 | 1 | Ödenekler |
+| 1 | 1 | 4 |  | Sosyal Haklar |
+| 10 | 1 | 4 | 1 | Sosyal Haklar |
+| 1 | 1 | 5 |  | Ek Çalışma Karşılıkları |
+| 1 | 1 | 5 | 1 | Ek Çalışma Karşılıkları |
+| 1 | 1 | 6 |  | Ödül ve İkramiyeler |
+| 1 | 1 | 6 | 1 | Ödül ve İkramiyeler |
+| 1 | 1 | 9 |  | Diğer Giderler |
+| 1 | 1 | 9 | 1 | Diğer Giderler |
+| 1 | 2 |  |  | SÖZLEŞMELİ  PERSONEL |
+| 1 | 2 | 1 |  | Ücretler |
+| 1 | 2 | 1 | 1 | 657 S.K. 4/B Sözleşmeli Personel Ücretleri |
+| 1 | 2 | 1 | 2 | Kadro Karşılığı Sözleşmeli Personel Ücretleri |
+| 1 | 2 | 1 | 3 | Akademik Sözleşmeli Personelin Ücretleri |
+| 1 | 2 | 1 | 4 | Yabancı Uyruklu Sözleşmeli Personelin Ücretleri |
+| 1 | 2 | 1 | 5 | Sözleşmeli Sanatçıların  Ücretleri |
+| 1 | 2 | 1 | 90 | Diğer Sözleşmeli Personel Ücretleri |
+| 1 | 2 | 2 |  | Zamlar ve Tazminatlar |
+| 1 | 2 | 2 | 1 | 657 S.K. 4/B Sözleşmeli Personel Zam ve Tazminatları |
+| 1 | 2 | 2 | 2 | Kadro Karşılığı Sözleşmeli Personel Zam ve Tazminatları |
+| 1 | 2 | 2 | 3 | Akademik Sözleşmeli Personelin Zam ve Tazminatları |
+| 1 | 2 | 2 | 4 | Yabancı Uyruklu Sözleşmeli Personelin Zam ve Tazminatları |
+| 1 | 2 | 2 | 5 | Sözleşmeli Sanatçıların  Zam ve Tazminatları |
+| 1 | 2 | 2 | 90 | Diğer Sözleşmeli Personel Zam ve Tazminatları |
+| 1 | 2 | 3 |  | Ödenekler |
+| 1 | 2 | 3 | 1 | 657 S.K. 4/B Sözleşmeli Personel Ödenekleri |
+| 1 | 2 | 3 | 2 | Kadro Karşılığı Sözleşmeli Personel Ödenekleri |
+| 1 | 2 | 3 | 3 | Akademik Sözleşmeli Personelin Ödenekleri |
+| 1 | 2 | 3 | 4 | Yabancı Uyruklu Sözleşmeli Personelin Ödenekleri |
+| 1 | 2 | 3 | 5 | Sözleşmeli Sanatçıların Ödenekleri |
+| 1 | 2 | 3 | 90 | Diğer Sözleşmeli Personel Ödenekleri |
+| 1 | 2 | 4 |  | Sosyal Haklar |
+| 1 | 2 | 4 | 1 | 657 S.K. 4/B Sözleşmeli Personel Sosyal Hakları |
+| 1 | 2 | 4 | 2 | Kadro Karşılığı Sözleşmeli Personel Sosyal Hakları |
+| 1 | 2 | 4 | 3 | Akademik Sözleşmeli Personelin Sosyal Hakları |
+| 1 | 2 | 4 | 4 | Yabancı Uyruklu Sözleşmeli Personelin Sosyal Hakları |
+| 1 | 2 | 4 | 5 | Sözleşmeli Sanatçıların Sosyal Hakları |
+| 1 | 2 | 4 | 90 | Diğer Sözleşmeli Personelin Sosyal Hakları |
+| 1 | 2 | 5 |  | Ek Çalışma Karşılıkları |
+| 1 | 2 | 5 | 1 | 657 S.K. 4/B Sözleşmeli Personelin Ek Çalışma Karşılıkları |
+| 1 | 2 | 5 | 2 | Kadro Karşılığı Sözleşmeli Personelin Ek Çalışma Karşılıkları |
+| 1 | 2 | 5 | 3 | Akademik Sözleşmeli Personelin Ek Çalışma Karşılıkları |
+| 1 | 2 | 5 | 4 | Yabancı Uyruklu Sözleşmeli Personelin Ek Çalışma Karşılıkları |
+| 1 | 2 | 5 | 5 | Sözleşmeli Sanatçıların Ek Çalışma Karşılıkları |
+| 1 | 2 | 5 | 90 | Diğer Sözleşmeli Personelin Ek Çalışma Karşılıkları |
+| 1 | 2 | 6 |  | Ödül ve İkramiyeler |
+| 1 | 2 | 6 | 1 | 657 S.K. 4/B Sözleşmeli Personelin Ödül ve İkramiyeleri |
+| 1 | 2 | 6 | 2 | Kadro Karşılığı Sözleşmeli Personelin Ödül ve İkramiyeleri |
+| 1 | 2 | 6 | 3 | Akademik Sözleşmeli Personelin Ödül ve İkramiyeleri |
+| 1 | 2 | 6 | 4 | Yabancı Uyruklu Sözleşmeli Personelin Ödül ve İkramiyeleri |
+| 1 | 2 | 6 | 5 | Sözleşmeli Sanatçıların Ödül ve İkramiyeleri |
+| 1 | 2 | 6 | 90 | Diğer Sözleşmeli Personel Ödül ve İkramiyelerin |
+| 1 | 2 | 9 |  | Diğer Giderler |
+| 1 | 2 | 9 | 1 | 657 S.K. 4/B Sözleşmeli Personelin Diğer Giderleri |
+| 1 | 2 | 9 | 2 | Kadro Karşılığı Sözleşmeli Personelin Diğer Giderleri |
+| 1 | 2 | 9 | 3 | Akademik Sözleşmeli Personelin Diğer Giderleri |
+| 1 | 2 | 9 | 4 | Yabancı Uyruklu Sözleşmeli Personelin Diğer Giderleri |
+| 1 | 2 | 9 | 5 | Sözleşmeli Sanatçıların Diğer Giderleri |
+| 1 | 2 | 9 | 90 | Sözleşmeli Personelin Diğer Giderleri |
+| 1 | 3 |  |  | İŞÇİLER |
+| 1 | 3 | 1 |  | İşçilerin Ücretleri |
+| 1 | 3 | 1 | 1 | Sürekli İşçilerin Ücretleri |
+| 1 | 3 | 1 | 2 | Geçici İşçilerin Ücretleri |
+| 1 | 3 | 2 |  | İşçilerin İhbar ve Kıdem Tazminatları |
+| 1 | 3 | 2 | 1 | Sürekli İşçilerin İhbar ve Kıdem Tazminatları |
+| 1 | 3 | 2 | 2 | Geçici İşçilerin İhbar ve Kıdem Tazminatları |
+| 1 | 3 | 3 |  | İşçilerin Sosyal Hakları |
+| 1 | 3 | 3 | 1 | Sürekli İşçilerin Sosyal Hakları |
+| 1 | 3 | 3 | 2 | Geçici İşçilerin Sosyal Hakları |
+| 1 | 3 | 4 |  | İşçilerin Fazla Mesaileri |
+| 1 | 3 | 4 | 1 | Sürekli İşçilerin Fazla Mesaileri |
+| 1 | 3 | 4 | 2 | Geçici İşçilerin Fazla Mesaileri |
+| 1 | 3 | 5 |  | İşçilerin Ödül ve İkramiyeleri |
+| 1 | 3 | 5 | 1 | Sürekli İşçilerin Ödül ve İkramiyeleri |
+| 1 | 3 | 5 | 2 | Geçici İşçilerin Ödül ve İkramiyeleri |
+| 1 | 3 | 9 |  | İşçilerin Diğer Ödemeleri |
+| 1 | 3 | 9 | 1 | Sürekli İşçilerin Diğer Ödemeleri |
+| 1 | 3 | 9 | 2 | Geçici İşçilerin Diğer Ödemeleri |
+| 1 | 4 |  |  | GEÇİCİ PERSONEL |
+| 1 | 4 | 1 |  | Ücretler |
+| 1 | 4 | 1 | 1 | Vizesiz Geçici İşçilerin Ücretleri |
+| 1 | 4 | 1 | 2 | Aday Çırak, Çırak ve Stajyer Öğrencilerin Ücretleri |
+| 1 | 4 | 1 | 3 | Usta Öğreticilere Yapılacak Ödemeler |
+| 1 | 4 | 1 | 4 | 657 sayılı Kanunun 4/C  Kapsamında Çalışanlara Yapılacak Ödemeler |
+| 1 | 4 | 1 | 90 | Diğer Geçici Personele Yapılacak Ödemeler |
+| 1 | 5 |  |  | DİĞER PERSONEL |
+| 1 | 5 | 1 |  | Ücret ve Diğer Ödemeler |
+| 1 | 5 | 1 | 1 | Muhtarların Ücretleri |
+| 1 | 5 | 1 | 2 | Geçici Köy Korucularının Ücretleri |
+| 1 | 5 | 1 | 3 | Er - Erbaş Harçlıkları |
+| 1 | 5 | 1 | 4 | Öğrenci Harçlıkları |
+| 1 | 5 | 1 | 5 | Yurtdışı Öğrenimde Ödenen Aylıklar |
+| 1 | 5 | 1 | 6 | Hükümlü Ücretleri |
+| 1 | 5 | 1 | 51 | Belediye Başkanına Yapılan Ödemeler |
+| 1 | 5 | 1 | 52 | Belediye Meclis Üyelerine Yapılan Ödemeler |
+| 1 | 5 | 1 | 53 | İl Genel Meclisi Üyelerine Yapılan Ödemeler |
+| 1 | 5 | 1 | 54 | Birlik Başkanlarına Yapılan Ödemeler |
+| 1 | 5 | 1 | 55 | Birlik Meclis Üyelerine Yapılan Ödemeler |
+| 1 | 5 | 1 | 90 | Diğer Personele Yapılan Diğer Ödemeler |
+| 1 | 7 |  |  | MİLLETVEKİLLERİ |
+| 1 | 7 | 2 |  | Zamlar ve Tazminatlar |
+| 1 | 7 | 2 | 1 | Zamlar ve Tazminatlar |
+| 1 | 7 | 3 |  | Ödenekler |
+| 1 | 7 | 3 | 1 | Ödenekler |
+| 1 | 7 | 4 |  | Sosyal Haklar |
+| 1 | 7 | 4 | 1 | Sosyal Haklar |
+| 1 | 8 |  |  | CUMHURBAŞKANI ÖDENEĞİ |
+| 1 | 8 | 1 |  | Cumhurbaşkanı Ödeneği |
+| 1 | 8 | 1 | 1 | Cumhurbaşkanı Ödeneği |
+| 1 | 9 |  |  | İSTİHBARAT PERSONELİ |
+| 1 | 9 | 1 |  | İstihbarat Personeli Giderleri |
+| 1 | 9 | 1 | 1 | İstihbarat Personeli Giderleri |
+| 2 |  |  |  | SOSYAL GÜVENLİK KURUMLARINA DEVLET PRİMİ GİDERLERİ |
+| 2 | 1 |  |  | MEMURLAR |
+| 2 | 1 | 1 |  | Emekli Sandığına |
+| 2 | 1 | 1 | 1 | Emekli Sandığına |
+| 2 | 1 | 6 |  | Sosyal Güvenlik Kurumuna |
+| 2 | 1 | 6 | 1 | Sosyal Güvenlik Primi Ödemeleri |
+| 2 | 1 | 6 | 2 | Sağlık Primi Ödemeleri |
+| 2 | 2 |  |  | SÖZLEŞMELİ PERSONEL |
+| 2 | 2 | 1 |  | Emekli Sandığına |
+| 2 | 2 | 1 | 1 | Emekli Sandığına |
+| 2 | 2 | 2 |  | Sosyal Sigortalar Kurumuna |
+| 2 | 2 | 2 | 1 | Sosyal Sigortalar Kurumuna |
+| 2 | 2 | 4 |  | İşsizlik Sigortası Fonuna |
+| 2 | 2 | 4 | 1 | İşsizlik Sigortası Fonuna |
+| 2 | 2 | 6 |  | Sosyal Güvenlik Kurumuna |
+| 2 | 2 | 6 | 1 | Sosyal Güvenlik Primi Ödemeleri |
+| 2 | 2 | 6 | 2 | Sağlık Primi Ödemeleri |
+| 2 | 2 | 9 |  | Diğer Sigorta Kurumlarına |
+| 2 | 2 | 9 | 1 | Diğer Sigorta Kurumlarına |
+| 2 | 3 |  |  | İŞÇİLER |
+| 2 | 3 | 1 |  | Emekli Sandığına |
+| 2 | 3 | 1 | 1 | Emekli Sandığına |
+| 2 | 3 | 2 |  | Sosyal Sigortalar Kurumuna |
+| 2 | 3 | 2 | 1 | Sosyal Sigortalar Kurumuna |
+| 2 | 3 | 4 |  | İşsizlik Sigortası Fonuna |
+| 2 | 3 | 4 | 1 | İşsizlik Sigortası Fonuna |
+| 2 | 3 | 6 |  | Sosyal Güvenlik Kurumuna |
+| 2 | 3 | 6 | 1 | Sosyal Güvenlik Primi Ödemeleri |
+| 2 | 3 | 6 | 2 | Sağlık Primi Ödemeleri |
+| 2 | 4 |  |  | GEÇİCİ PERSONEL |
+| 2 | 4 | 1 |  | Emekli Sandığına |
+| 2 | 4 | 1 | 1 | Emekli Sandığına |
+| 2 | 4 | 2 |  | Sosyal Sigortalar Kurumuna |
+| 2 | 4 | 2 | 1 | Sosyal Sigortalar Kurumuna |
+| 2 | 4 | 4 |  | İşsizlik Sigortası Fonuna |
+| 2 | 4 | 4 | 1 | İşsizlik Sigortası Fonuna |
+| 2 | 4 | 6 |  | Sosyal Güvenlik Kurumuna |
+| 2 | 4 | 6 | 1 | Sosyal Güvenlik Primi Ödemeleri |
+| 2 | 4 | 6 | 2 | Sağlık Primi Ödemeleri |
+| 2 | 5 |  |  | DİĞER PERSONEL |
+| 2 | 5 | 1 |  | Emekli Sandığına |
+| 2 | 5 | 1 | 1 | Emekli Sandığına |
+| 2 | 5 | 2 |  | Sosyal Sigortalar Kurumuna |
+| 2 | 5 | 2 | 1 | Sosyal Sigortalar Kurumuna |
+| 2 | 5 | 3 |  | Özel Sigorta Prim Giderleri |
+| 2 | 5 | 3 | 1 | Özel Sigorta Prim Giderleri |
+| 2 | 5 | 4 |  | İşsizlik Sigortası Fonuna |
+| 2 | 5 | 4 | 1 | İşsizlik Sigortası Fonuna |
+| 2 | 5 | 6 |  | Sosyal Güvenlik Kurumuna |
+| 2 | 5 | 6 | 1 | Sosyal Güvenlik Primi Ödemeleri |
+| 2 | 5 | 6 | 2 | Sağlık Primi Ödemeleri |
+| 2 | 7 |  |  | MİLLETVEKİLLERİ |
+| 2 | 7 | 1 |  | Emekli Sandığına |
+| 2 | 7 | 1 | 1 | Emekli Sandığına |
+| 2 | 7 | 6 |  | Sosyal Güvenlik Kurumuna |
+| 2 | 7 | 6 | 1 | Sosyal Güvenlik Primi Ödemeleri |
+| 2 | 7 | 6 | 2 | Sağlık Primi Ödemeleri |
+| 2 | 9 |  |  | İSTİHBARAT PERSONELİ |
+| 2 | 9 | 1 |  | Emekli Sandığına |
+| 2 | 9 | 1 | 1 | Emekli Sandığına |
+| 2 | 9 | 2 |  | Sosyal Sigortalar Kurumuna |
+| 2 | 9 | 2 | 1 | Sosyal Sigortalar Kurumuna |
+| 2 | 9 | 6 |  | Sosyal Güvenlik Kurumuna |
+| 2 | 9 | 6 | 1 | Sosyal Güvenlik Primi Ödemeleri |
+| 2 | 9 | 6 | 2 | Sağlık Primi Ödemeleri |
+| 3 |  |  |  | MAL VE HİZMET ALIM GİDERLERİ |
+| 3 | 1 |  |  | ÜRETİME YÖNELİK MAL VE MALZEME ALIMLARI |
+| 3 | 1 | 1 |  | Hammadde Alımları |
+| 3 | 1 | 1 | 1 | Hammadde Alımları |
+| 3 | 1 | 2 |  | Gıda Ürünleri İçecekler ve Tütün  Alımları |
+| 3 | 1 | 2 | 1 | Gıda Ürünleri İçecekler ve Tütün  Alımları |
+| 3 | 1 | 3 |  | Tekstil ve Tekstil Ürünler Deri ve Deri Ürünleri  Alımları |
+| 3 | 1 | 3 | 1 | Tekstil ve Tekstil Ürünler Deri ve Deri Ürünleri  Alımları |
+| 3 | 1 | 4 |  | Kereste ve Kereste Ürünleri  Alımları |
+| 3 | 1 | 4 | 1 | Kereste ve Kereste Ürünleri  Alımları |
+| 3 | 1 | 5 |  | Kağıt ve Kağıt Ürünleri  Alımları |
+| 3 | 1 | 5 | 1 | Kağıt ve Kağıt Ürünleri  Alımları |
+| 3 | 1 | 6 |  | Kimyevi Ürün  Alımları |
+| 3 | 1 | 6 | 1 | Kimyevi Ürün  Alımları |
+| 3 | 1 | 7 |  | Kauçuk ve Plastik Ürün  Alımları |
+| 3 | 1 | 7 | 1 | Kauçuk ve Plastik Ürün  Alımları |
+| 3 | 1 | 8 |  | Metal Ürünü Alımları |
+| 3 | 1 | 8 | 1 | Metal Ürünü Alımları |
+| 3 | 1 | 9 |  | Diğer Mal ve Malzeme  Alımları |
+| 3 | 1 | 9 | 1 | Diğer Mal ve Malzeme  Alımları |
+| 3 | 2 |  |  | TÜKETİME YÖNELİK MAL VE MALZEME ALIMLARI |
+| 3 | 2 | 1 |  | Kırtasiye ve Büro Malzemesi  Alımları |
+| 3 | 2 | 1 | 1 | Kırtasiye Alımları |
+| 3 | 2 | 1 | 2 | Büro  Malzemesi Alımları |
+| 3 | 2 | 1 | 3 | Periyodik Yayın Alımları |
+| 3 | 2 | 1 | 4 | Diğer Yayın Alımları |
+| 3 | 2 | 1 | 5 | Baskı ve Cilt Giderleri |
+| 3 | 2 | 1 | 90 | Diğer Kırtasiye ve Büro Malzemesi Alımları |
+| 3 | 2 | 2 |  | Su ve Temizlik Malzemesi Alımları |
+| 3 | 2 | 2 | 1 | Su Alımları |
+| 3 | 2 | 2 | 2 | Temizlik Malzemesi Alımları |
+| 3 | 2 | 3 |  | Enerji Alımları |
+| 3 | 2 | 3 | 1 | Yakacak  Alımları |
+| 3 | 2 | 3 | 2 | Akaryakıt ve Yağ  Alımları |
+| 3 | 2 | 3 | 3 | Elektrik Alımları |
+| 3 | 2 | 3 | 90 | Diğer Enerji Alımları |
+| 3 | 2 | 4 |  | Yiyecek, İçecek ve Yem Alımları |
+| 3 | 2 | 4 | 1 | Yiyecek Alımları |
+| 3 | 2 | 4 | 2 | İçecek Alımları |
+| 3 | 2 | 4 | 3 | Yem Alımları |
+| 3 | 2 | 4 | 90 | Diğer Yiyecek, İçecek ve Yem Alımları |
+| 3 | 2 | 5 |  | Giyim ve Kuşam Alımları |
+| 3 | 2 | 5 | 1 | Giyecek Alımları |
+| 3 | 2 | 5 | 2 | Spor Malzemeleri Alımları |
+| 3 | 2 | 5 | 3 | Tören Malzemeleri Alımları |
+| 3 | 2 | 5 | 4 | Bando Malzemeleri Alımları |
+| 3 | 2 | 5 | 5 | Kuşam Alımları |
+| 3 | 2 | 5 | 90 | Diğer Giyim ve Kuşam Alımları |
+| 3 | 2 | 6 |  | Özel Malzeme Alımları |
+| 3 | 2 | 6 | 1 | Laboratuvar Malzemesi ile Kimyevi ve Temrinlik Malzeme Alımları |
+| 3 | 2 | 6 | 2 | Tıbbi Malzeme ve İlaç Alımları |
+| 3 | 2 | 6 | 3 | Zirai Malzeme ve İlaç Alımları |
+| 3 | 2 | 6 | 4 | Canlı Hayvan Alım, Bakım ve Diğer Giderleri |
+| 3 | 2 | 6 | 90 | Diğer Özel Malzeme Alımları |
+| 3 | 2 | 7 |  | Güvenlik ve Savunmaya Yönelik Mal, Malzeme ve Hizmet Alımları, Yapımları ve Giderleri |
+| 3 | 2 | 7 | 1 | Güvenlik ve Savunmaya Yönelik Silah, Araç, Gereç ve Savaş Teçhizatı Alımları |
+| 3 | 2 | 7 | 2 | Güvenlik ve Savunmaya Yönelik Silah, Araç, Gereç ve Savaş Teçhizatı İşletme, Bakım ve İdame Giderleri |
+| 3 | 2 | 7 | 3 | Mühimmat Alımları |
+| 3 | 2 | 7 | 4 | Güvenlik ve Savunmaya Yönelik Araştırma-Geliştirme Giderleri |
+| 3 | 2 | 7 | 5 | Güvenlik ve Savunmaya Yönelik Hizmet Alım Giderleri |
+| 3 | 2 | 7 | 6 | Savunma Projeleri ve Acil İhtiyaç Giderleri |
+| 3 | 2 | 7 | 9 | Güvenlik ve Savunmaya Yönelik Diğer Giderler |
+| 3 | 2 | 7 | 11 | Güvenlik ve Savunmaya Yönelik Makine-Teçhizat Alımları |
+| 3 | 2 | 7 | 12 | Güvenlik ve Savunmaya Yönelik Makine-Teçhizat Büyük Onarımları |
+| 3 | 2 | 7 | 21 | Güvenlik ve Savunmaya Yönelik Gayrimenkul Yapım Giderleri |
+| 3 | 2 | 7 | 22 | Güvenlik ve Savunmaya Yönelik Gayrimenkul Büyük Onarım Giderleri |
+| 3 | 2 | 7 | 31 | Nato Altyapısına İlişkin Gayrimenkul Yapım Giderleri |
+| 3 | 2 | 7 | 32 | Nato Altyapısına İlişkin Gayrimenkul Büyük Onarım Giderleri |
+| 3 | 2 | 7 | 90 | Diğer Savunma Mal ve  Malzeme Alımları ve Yapımları |
+| 3 | 2 | 8 |  | NATO Giderleri İle Gayrimenkul Alım ve Kamulaştırma Giderleri |
+| 3 | 2 | 8 | 1 | Gayrimenkul Alım ve Kamulaştırma Giderleri |
+| 3 | 2 | 8 | 2 | NATO Altyapısına İlişkin Gayrimenkul Alım ve Kamulaştırma Giderleri |
+| 3 | 2 | 8 | 3 | NATO Giderleri |
+| 3 | 2 | 9 |  | Diğer Tüketim Mal ve Malzemesi Alımları |
+| 3 | 2 | 9 | 1 | Bahçe Malzemesi Alımları ile Yapım ve Bakım Giderleri |
+| 3 | 2 | 9 | 90 | Diğer Tüketim Mal ve Malzemesi Alımları |
+| 3 | 3 |  |  | YOLLUKLAR |
+| 3 | 3 | 1 |  | Yurtiçi Geçici Görev Yollukları |
+| 3 | 3 | 1 | 1 | Yurtiçi Geçici Görev Yollukları |
+| 3 | 3 | 1 | 2 | Yurtiçi Tedavi Yollukları |
+| 3 | 3 | 2 |  | Yurtiçi Sürekli Görev Yollukları |
+| 3 | 3 | 2 | 1 | Yurtiçi Sürekli Görev Yollukları |
+| 3 | 3 | 3 |  | Yurtdışı Geçici Görev Yollukları |
+| 3 | 3 | 3 | 1 | Yurtdışı Geçici Görev Yollukları |
+| 3 | 3 | 3 | 2 | Yurtdışı Tedavi Yollukları |
+| 3 | 3 | 4 |  | Yurtdışı Sürekli Görev Yollukları |
+| 3 | 3 | 4 | 1 | Yurtdışı Sürekli Görev Yollukları |
+| 3 | 3 | 5 |  | Yolluk Tazminatları |
+| 3 | 3 | 5 | 1 | Seyyar Görev Tazminatları |
+| 3 | 3 | 5 | 2 | Arazi Tazminatları |
+| 3 | 3 | 6 |  | Uluslararası  Profesör Uzman, Memur ve Öğrenci Mübadele Giderleri |
+| 3 | 3 | 6 | 1 | Profesör Uzman ve Memur Mübadele Giderleri |
+| 3 | 3 | 6 | 2 | Öğrenci Mübadele Giderleri |
+| 3 | 4 |  |  | GÖREV GİDERLERİ |
+| 3 | 4 | 1 |  | Tahliye Giderleri |
+| 3 | 4 | 1 | 1 | Yurtdışı Tahliye Giderleri |
+| 3 | 4 | 1 | 2 | Afet Bölgesi Tahliye Giderleri |
+| 3 | 4 | 1 | 3 | Mülteci Tahliye Giderleri |
+| 3 | 4 | 1 | 90 | Diğer Tahliye Giderleri |
+| 3 | 4 | 2 |  | Yasal Giderler |
+| 3 | 4 | 2 | 1 | Beyiye Aidatları |
+| 3 | 4 | 2 | 2 | Oranı Kanunla Belirlenmiş Aidat ve İkramiyeler |
+| 3 | 4 | 2 | 3 | Kusursuz Tazminatlar |
+| 3 | 4 | 2 | 4 | Mahkeme Harç ve Giderleri |
+| 3 | 4 | 2 | 5 | Ödül, İkramiye ve Benzeri Ödemeler |
+| 3 | 4 | 2 | 90 | Diğer Yasal Giderler |
+| 3 | 4 | 3 |  | Ödenecek Vergi, Resim,  Harçlar ve Benzeri Giderler |
+| 3 | 4 | 3 | 1 | Vergi Ödemeleri ve Benzeri Giderler |
+| 3 | 4 | 3 | 2 | İşletme Ruhsatı Ödemeleri ve Benzeri Giderler |
+| 3 | 4 | 3 | 90 | Diğer Vergi, Resim ve Harçlar ve Benzeri Giderler |
+| 3 | 4 | 4 |  | Kültür Varlıkları Alımı ve Korunması Giderleri |
+| 3 | 4 | 4 | 1 | Arkeolojik Kazı Giderleri |
+| 3 | 4 | 4 | 2 | Restorasyon ve Yenileme Giderleri |
+| 3 | 4 | 4 | 3 | Kültür Varlıkları Alımı |
+| 3 | 4 | 4 | 4 | Sergi Giderleri |
+| 3 | 4 | 4 | 90 | Kültür Varlıklarının Korunmasına İlişkin Diğer Giderler |
+| 3 | 4 | 5 |  | Gizli Hizmet Giderleri |
+| 3 | 4 | 5 | 1 | Gizli Hizmet Giderleri |
+| 3 | 4 | 5 | 2 | Barışı Destekleme ve Koruma Harekat Giderleri |
+| 3 | 4 | 9 |  | Diğer Görev Giderleri |
+| 3 | 4 | 9 | 1 | Karantina Giderleri |
+| 3 | 4 | 9 | 2 | Güvenlik Kuvvetleri Nezaretinde Bulundurma Giderleri |
+| 3 | 4 | 9 | 3 | Yurtdışına Çıkarma ve Yurtiçinde Yer Değiştirme Giderleri |
+| 3 | 4 | 9 | 90 | Diğer Görev Giderleri |
+| 3 | 5 |  |  | HİZMET ALIMLARI |
+| 3 | 5 | 1 |  | Müşavir Firma ve Kişilere Ödemeler |
+| 3 | 5 | 1 | 1 | Etüt-Proje Bilirkişi Ekspertiz Giderleri |
+| 3 | 5 | 1 | 2 | Araştırma ve Geliştirme Giderleri |
+| 3 | 5 | 1 | 3 | Bilgisayar Hizmeti Alımları |
+| 3 | 5 | 1 | 4 | Müteahhitlik Hizmetleri |
+| 3 | 5 | 1 | 5 | Harita Yapım ve Alım Giderleri |
+| 3 | 5 | 1 | 6 | Enformasyon ve Raporlama Giderleri |
+| 3 | 5 | 1 | 7 | Danışma Yönetim ve İşletim Giderleri |
+| 3 | 5 | 1 | 8 | Temizlik Hizmeti Alım Giderleri |
+| 3 | 5 | 1 | 90 | Diğer Müşavir Firma ve Kişilere Ödemeler |
+| 3 | 5 | 2 |  | Haberleşme Giderleri |
+| 3 | 5 | 2 | 1 | Posta ve Telgraf Giderleri |
+| 3 | 5 | 2 | 2 | Telefon Abonelik ve Kullanım Ücretleri |
+| 3 | 5 | 2 | 3 | Bilgiye Abonelik Giderleri |
+| 3 | 5 | 2 | 4 | Haberleşme Cihazları Ruhsat ve Kullanım Giderleri |
+| 3 | 5 | 2 | 5 | Uydu Haberleşme Giderleri |
+| 3 | 5 | 2 | 6 | Hat Kira Giderleri |
+| 3 | 5 | 2 | 90 | Diğer Haberleşme Giderleri |
+| 3 | 5 | 3 |  | Taşıma Giderleri |
+| 3 | 5 | 3 | 1 | Taşımaya İlişkin Beslenme, Barındırma Giderleri |
+| 3 | 5 | 3 | 2 | Yolcu Taşıma Giderleri |
+| 3 | 5 | 3 | 3 | Yük Taşıma Giderleri |
+| 3 | 5 | 3 | 4 | Geçiş Ücretleri |
+| 3 | 5 | 3 | 90 | Diğer Taşıma Giderleri |
+| 3 | 5 | 4 |  | Tarifeye Bağlı Ödemeler |
+| 3 | 5 | 4 | 1 | İlan Giderleri |
+| 3 | 5 | 4 | 2 | Sigorta Giderleri |
+| 3 | 5 | 4 | 3 | Komisyon Giderleri |
+| 3 | 5 | 4 | 4 | Kovuşturma Giderleri |
+| 3 | 5 | 4 | 90 | Diğer Tarifeye Bağlı Ödemeler |
+| 3 | 5 | 5 |  | Kiralar |
+| 3 | 5 | 5 | 1 | Dayanıklı Mal ve Malzeme Kiralaması Giderleri |
+| 3 | 5 | 5 | 2 | Taşıt Kiralaması Giderleri |
+| 3 | 5 | 5 | 3 | İş Makinası Kiralaması Giderleri |
+| 3 | 5 | 5 | 4 | Canlı Hayvan Kiralaması Giderleri |
+| 3 | 5 | 5 | 5 | Hizmet Binası Kiralama Giderleri |
+| 3 | 5 | 5 | 6 | Lojman Kiralama Giderleri |
+| 3 | 5 | 5 | 7 | Arsa ve Arazi Kiralaması Giderleri |
+| 3 | 5 | 5 | 8 | Yüzer Taşıt Kiralaması Giderleri |
+| 3 | 5 | 5 | 9 | Hava Taşıtı Kiralaması Giderleri |
+| 3 | 5 | 5 | 10 | Bilgisayar ve Bilgisayar Sistemleri ve Yazılımları Kiralaması Giderleri |
+| 3 | 5 | 5 | 11 | Tersane Kiralaması Giderleri |
+| 3 | 5 | 5 | 12 | Personel Servisi Kiralama Giderleri |
+| 3 | 5 | 5 | 90 | Diğer Kiralama Giderleri |
+| 3 | 5 | 6 |  | Devlet Borçları Genel Giderleri |
+| 3 | 5 | 6 | 1 | Hazine Bonosu Genel Giderleri |
+| 3 | 5 | 6 | 2 | Tahvil Genel  Giderleri |
+| 3 | 5 | 6 | 3 | Dış Borçlanma Genel Giderleri |
+| 3 | 5 | 6 | 51 | Mahalli İdarelerin İç Borçlanma Genel Giderleri |
+| 3 | 5 | 6 | 52 | Mahalli İdarelerin Dış Borçlanma Genel Giderleri |
+| 3 | 5 | 9 |  | Diğer Hizmet Alımları |
+| 3 | 5 | 9 | 1 | Yurtiçi Staj ve Öğrenim Giderleri |
+| 3 | 5 | 9 | 2 | Yurtdışı Staj ve Öğrenim Giderleri |
+| 3 | 5 | 9 | 3 | Kurslara Katılma ve Eğitim Giderleri |
+| 3 | 5 | 9 | 4 | Öğretim Üyesi Yetiştirme Projesi Giderleri |
+| 3 | 5 | 9 | 10 | Lojman İşletme Maliyetlerine Katılım Giderleri |
+| 3 | 5 | 9 | 11 | Diğer Binaların İşletme Maliyetlerine Katılım Giderleri |
+| 3 | 5 | 9 | 90 | Diğer Hizmet Alımları |
+| 3 | 6 |  |  | TEMSİL VE TANITMA GİDERLERİ |
+| 3 | 6 | 1 |  | Temsil Giderleri |
+| 3 | 6 | 1 | 1 | Temsil, Ağırlama, Tören, Fuar, Organizasyon Giderleri |
+| 3 | 6 | 2 |  | Tanıtma Giderleri |
+| 3 | 6 | 2 | 1 | Tanıtma, Ağırlama, Tören, Fuar, Organizasyon Giderleri |
+| 3 | 7 |  |  | MENKUL MAL,GAYRİMADDİ HAK ALIM, BAKIM VE ONARIM GİDERLERİ |
+| 3 | 7 | 1 |  | Menkul Mal  Alım Giderleri |
+| 3 | 7 | 1 | 1 | Büro ve İşyeri Mal ve Malzeme Alımları |
+| 3 | 7 | 1 | 2 | Büro ve İşyeri Makine ve Techizat Alımları |
+| 3 | 7 | 1 | 3 | Avadanlık ve Yedek Parça Alımları |
+| 3 | 7 | 1 | 4 | Yangından Korunma Malzemeleri Alımları |
+| 3 | 7 | 1 | 90 | Diğer Dayanıklı Mal ve Malzeme Alımları |
+| 3 | 7 | 2 |  | Gayri Maddi Hak Alımları |
+| 3 | 7 | 2 | 1 | Bilgisayar Yazılım Alımları ve Yapımları |
+| 3 | 7 | 2 | 2 | Fikri Hak Alımları |
+| 3 | 7 | 2 | 90 | Diğer Gayri Maddi Hak Alımları |
+| 3 | 7 | 3 |  | Bakım ve Onarım Giderleri |
+| 3 | 7 | 3 | 1 | Tefrişat Bakım ve Onarım Giderleri |
+| 3 | 7 | 3 | 2 | Makine Teçhizat Bakım ve Onarım Giderleri |
+| 3 | 7 | 3 | 3 | Taşıt Bakım ve Onarım Giderleri |
+| 3 | 7 | 3 | 4 | İş Makinası Onarım Giderleri |
+| 3 | 7 | 3 | 90 | Diğer Bakım ve Onarım Giderleri |
+| 3 | 8 |  |  | GAYRİMENKUL MAL BAKIM VE ONARIM GİDERLERİ |
+| 3 | 8 | 1 |  | Hizmet Binası  Bakım ve Onarım Giderleri |
+| 3 | 8 | 1 | 1 | Büro Bakım ve Onarımı Giderleri |
+| 3 | 8 | 1 | 2 | Okul Bakım ve Onarımı Giderleri |
+| 3 | 8 | 1 | 3 | Hastane Bakım ve Onarımı Giderleri |
+| 3 | 8 | 1 | 4 | Atölye ve Tesis Binaları Bakım ve Onarımı Giderleri |
+| 3 | 8 | 1 | 90 | Diğer Hizmet Binası  Bakım ve Onarım Giderleri |
+| 3 | 8 | 2 |  | Lojman  Bakım ve Onarımı Giderleri |
+| 3 | 8 | 2 | 1 | Lojman Bakım ve Onarımı Giderleri |
+| 3 | 8 | 3 |  | Sosyal Tesis  Bakım ve Onarımı Giderleri |
+| 3 | 8 | 3 | 1 | Sosyal Tesis  Bakım ve Onarımı Giderleri |
+| 3 | 8 | 4 |  | Gemi  Bakım ve Onarımı Giderleri |
+| 3 | 8 | 4 | 1 | Gemi  Bakım ve Onarımı Giderleri |
+| 3 | 8 | 5 |  | Tersane Bakım ve Onarımı Giderleri |
+| 3 | 8 | 5 | 1 | Tersane Bakım ve Onarımı Giderleri |
+| 3 | 8 | 5 | 2 | Yüzer Tersane Bakım ve Onarım Giderleri |
+| 3 | 8 | 6 |  | Yol  Bakım ve Onarımı Giderleri |
+| 3 | 8 | 6 | 1 | Yol  Bakım ve Onarımı Giderleri |
+| 3 | 8 | 9 |  | Diğer Taşınmaz Yapım, Bakım ve Onarım Giderleri |
+| 3 | 8 | 9 | 1 | Diğer Taşınmaz Yapım, Bakım ve Onarım Giderleri |
+| 3 | 9 |  |  | TEDAVİ VE CENAZE GİDERLERİ |
+| 3 | 9 | 1 |  | Kamu Personeli Tedavi ve Sağlık Malzemesi Giderleri |
+| 3 | 9 | 1 | 1 | Kamu Personeli Tedavi ve Sağlık Malzemesi Giderleri |
+| 3 | 9 | 2 |  | Kamu Personeli İlaç Giderleri |
+| 3 | 9 | 2 | 1 | Kamu Personeli İlaç Giderleri |
+| 3 | 9 | 3 |  | Cenaze Giderleri |
+| 3 | 9 | 3 | 1 | Cenaze Giderleri |
+| 3 | 9 | 3 | 2 | Mezar ve Şehitlik Yapım ve Bakım Giderleri |
+| 3 | 9 | 6 |  | Milletvekili Tedavi ve Sağlık Malzemesi Giderleri |
+| 3 | 9 | 6 | 1 | Milletvekili Tedavi ve Sağlık Malzemesi Giderleri |
+| 3 | 9 | 7 |  | Milletvekili İlaç Giderleri |
+| 3 | 9 | 7 | 1 | Milletvekili İlaç Giderleri |
+| 3 | 9 | 8 |  | Diğer Tedavi ve Sağlık Malzemesi Giderleri |
+| 3 | 9 | 8 | 1 | Öğrenci  Tedavi ve Sağlık Malzemesi Giderleri |
+| 3 | 9 | 8 | 2 | Er ve Erbaş Tedavi ve Sağlık Malzemesi Giderleri |
+| 3 | 9 | 8 | 3 | Tutuklu ve Hükümlülerin Tedavi ve Sağlık Malzemesi Giderleri |
+| 3 | 9 | 8 | 4 | Sosyal Güvenliği Bulunmayanların Tedavi ve Sağlık Malzemesi Giderleri |
+| 3 | 9 | 8 | 90 | Diğer Tedavi ve Sağlık Malzemesi Giderleri |
+| 3 | 9 | 9 |  | Diğer İlaç Giderleri |
+| 3 | 9 | 9 | 1 | Öğrenci  İlaç Giderleri |
+| 3 | 9 | 9 | 2 | Er ve Erbaş İlaç Giderleri |
+| 3 | 9 | 9 | 3 | Tutuklu ve Hükümlülerin İlaç Giderleri |
+| 3 | 9 | 9 | 4 | Sosyal Güvenliği Bulunmayanların İlaç Giderleri |
+| 3 | 9 | 9 | 90 | Diğer İlaç Giderleri |
+| 4 |  |  |  | FAİZ  GİDERLERİ |
+| 4 | 1 |  |  | KAMU KURUMLARINA ÖDENEN İÇ BORÇ FAİZ GİDERLERİ |
+| 4 | 1 | 1 |  | Devlet Tahvili |
+| 4 | 1 | 1 | 1 | YTL Cinsinden Tahvillerin Faiz Giderleri |
+| 4 | 1 | 1 | 2 | Dövize Endeksli ve Döviz Cinsinden Tahvillerin Faiz Giderleri |
+| 4 | 1 | 2 |  | Hazine Bonosu |
+| 4 | 1 | 2 | 1 | YTL Cinsinden Bonoların Faiz Giderleri |
+| 4 | 1 | 2 | 2 | Dövize Endeksli ve Döviz Cinsinden Bonoların Faiz Giderleri |
+| 4 | 2 |  |  | DİĞER İÇ BORÇ FAİZ GİDERLERİ |
+| 4 | 2 | 1 |  | Devlet Tahvili |
+| 4 | 2 | 1 | 1 | YTL Cinsinden Tahvillerin Faiz Giderleri |
+| 4 | 2 | 1 | 2 | Dövize Endeksli ve Döviz Cinsinden Tahvillerin Faiz Giderleri |
+| 4 | 2 | 2 |  | Hazine Bonosu |
+| 4 | 2 | 2 | 1 | YTL Cinsinden Bonoların Faiz Giderleri |
+| 4 | 2 | 2 | 2 | Dövize Endeksli ve Döviz Cinsinden Bonoların Faiz Giderleri |
+| 4 | 2 | 9 |  | Diğer İç Borç Faiz Giderleri |
+| 4 | 2 | 9 | 1 | YTL Cinsinden Diğer İç Borç Faiz Giderleri |
+| 4 | 2 | 9 | 2 | Dövize Endeksli ve Döviz Cinsinden Diğer İç Borç Faiz Giderleri |
+| 4 | 3 |  |  | DIŞ BORÇ FAİZ GİDERLERİ |
+| 4 | 3 | 1 |  | ABD Doları Cinsinden Dış Borç Faiz Giderleri |
+| 4 | 3 | 1 | 1 | ABD Doları Cinsinden Dış Borç Faiz Giderleri |
+| 4 | 3 | 2 |  | Euro Cinsinden Borç Faiz Giderleri |
+| 4 | 3 | 2 | 1 | Euro Cinsinden Dış Borç Faiz Giderleri |
+| 4 | 3 | 3 |  | Japon Yeni Cinsinden Dış Borç Faiz Giderleri |
+| 4 | 3 | 3 | 1 | Japon Yeni Cinsinden Dış Borç Faiz Giderleri |
+| 4 | 3 | 9 |  | Diğer Dış Borç Faiz Giderleri |
+| 4 | 3 | 9 | 1 | Diğer Dış Borç Faiz Giderleri |
+| 4 | 4 |  |  | İSKONTO GİDERLERİ |
+| 4 | 4 | 1 |  | İç Borç İskonto Giderleri |
+| 4 | 4 | 1 | 1 | Devlet Tahvili İskonto Giderleri |
+| 4 | 4 | 1 | 2 | Hazine Bonosu İskonto Giderleri |
+| 4 | 4 | 2 |  | Dış Borç İskonto Giderleri |
+| 4 | 4 | 2 | 1 | Dış Borç İskonto Giderleri |
+| 4 | 5 |  |  | KISA VADELİ NAKİT İŞLEMLERE AİT FAİZ GİDERLERİ |
+| 4 | 5 | 1 |  | Kısa Vadeli Nakit İşlemlere Ait Faiz Giderleri |
+| 4 | 5 | 1 | 1 | YTL Cinsinden Kısa Vadeli Nakit İşlemlere Ait Faiz Giderleri |
+| 4 | 5 | 1 | 2 | Döviz Cinsinden Kısa Vadeli Nakit İşlemlere Ait Faiz Giderleri |
+| 5 |  |  |  | CARİ TRANSFERLER |
+| 5 | 1 |  |  | GÖREV ZARARLARI |
+| 5 | 1 | 1 |  | Kamu Teşebbüslerine |
+| 5 | 1 | 1 | 1 | Gemi Sanayiine |
+| 5 | 1 | 1 | 2 | T.C. Devlet Demiryollarına |
+| 5 | 1 | 1 | 3 | Tarım İşletmelerine |
+| 5 | 1 | 1 | 4 | Toprak Mahsulleri Ofisine |
+| 5 | 1 | 1 | 5 | Tekele |
+| 5 | 1 | 1 | 6 | Çay-Kur'a |
+| 5 | 1 | 1 | 7 | TEDAŞ'ne |
+| 5 | 1 | 1 | 8 | ÜAŞ'ne |
+| 5 | 1 | 1 | 9 | EİAŞ'ne |
+| 5 | 1 | 1 | 10 | TETAŞ'ne |
+| 5 | 1 | 1 | 11 | TTK'ya |
+| 5 | 1 | 1 | 12 | Üretici Birliklerine |
+| 5 | 1 | 1 | 13 | Tarım Kredi Kooperatiflerine |
+| 5 | 1 | 1 | 14 | TŞFAŞ'ye |
+| 5 | 1 | 1 | 15 | Sümer Halı AŞ'ye |
+| 5 | 1 | 1 | 16 | MKE |
+| 5 | 1 | 1 | 17 | SEKA |
+| 5 | 1 | 1 | 18 | Türkiye Kömür İşletmeleri Kurumuna |
+| 5 | 1 | 1 | 19 | Et ve Balık Kurumuna |
+| 5 | 1 | 1 | 90 | Diğer Teşebbüslere |
+| 5 | 1 | 2 |  | Sosyal Güvenlik Kurumlarına |
+| 5 | 1 | 2 | 1 | T.C. Emekli Sandığı Genel Müdürlüğü'ne |
+| 5 | 1 | 2 | 2 | Sosyal Sigortalar Kurumu Başkanlığı'na |
+| 5 | 1 | 2 | 3 | Bağ-Kur' Genel Müdürlüğü'ne |
+| 5 | 1 | 2 | 4 | Türkiye İş Kurumu Genel Müdürlüğü'ne |
+| 5 | 1 | 2 | 5 | Ereğli Kömür Havzası Amele Birliği Biriktirme ve Yardım Sandığı Başkanlığı'na |
+| 5 | 1 | 2 | 90 | Diğer Sosyal Güvenlik Kurumlarına |
+| 5 | 1 | 2 | 5 | Sosyal Güvenlik Kurumu'na |
+| 5 | 1 | 3 |  | Mali Kurumlara |
+| 5 | 1 | 3 | 1 | Ziraat Bankası'na |
+| 5 | 1 | 3 | 2 | Kalkınma Bankası'na |
+| 5 | 1 | 3 | 3 | Eximbank'a |
+| 5 | 1 | 3 | 4 | Halk Bankası'na |
+| 5 | 1 | 3 | 90 | Diğer Mali Kurumlara |
+| 5 | 1 | 4 |  | Döner Sermaye İşletmelerinin Açıkları |
+| 5 | 1 | 4 | 1 | Sağlık Bakanlığı Döner Sermaye İşletmelerinin Açıkları |
+| 5 | 1 | 4 | 2 | Ceza ve Tevkifevleri Döner Sermaye İşletmelerinin Açıkları |
+| 5 | 1 | 4 | 3 | Milli Eğitim Bakanlığı  Döner Sermaye İşletmelerinin Açıkları |
+| 5 | 1 | 4 | 90 | Diğer  Döner Sermaye İşletmelerinin Açıkları |
+| 5 | 1 | 5 |  | Fonlara |
+| 5 | 1 | 5 | 1 | Geliştirme ve Destekleme Fonuna |
+| 5 | 1 | 5 | 2 | Sosyal Yardımlaşma ve Dayanışmayı Teşvik Fonuna |
+| 5 | 1 | 5 | 3 | İşsizlik Sigortası Fonu'na |
+| 5 | 1 | 5 | 90 | Diğer Fonlara |
+| 5 | 1 | 9 |  | Diğerlerine |
+| 5 | 1 | 9 | 1 | TRT ye Yapılacak ödemeler |
+| 5 | 2 |  |  | HAZİNE YARDIMLARI |
+| 5 | 2 | 1 |  | Genel Bütçeye Hazine Yardımı |
+| 5 | 2 | 1 | 01 | Genel Bütçeye Hazine Yardımı |
+| 5 | 2 | 2 |  | Özel Bütçeli İdarelere Hazine Yardımları |
+| 5 | 2 | 2 | 1 | Öğrenci Seçme ve Yerleştirme Merkezi'ne |
+| 5 | 2 | 2 | 2 | Atatürk Kültür, Dil Tarih Yüksek Kurumu Başkanlığı'na |
+| 5 | 2 | 2 | 3 | Atatürk Araştırma Merkezi'ne |
+| 5 | 2 | 2 | 4 | Atatürk Kültür Merkezi'ne |
+| 5 | 2 | 2 | 5 | Türk Dil Kurumu Başkanlığı'na |
+| 5 | 2 | 2 | 6 | Türk Tarih Kurumu Başkanlığı'na |
+| 5 | 2 | 2 | 7 | Türkiye ve Ortadoğu Amme İdaresi Enstitüsü'ne |
+| 5 | 2 | 2 | 8 | Türkiye Bilimsel ve Teknik Araştırma Kurumu Başkanlığı'na |
+| 5 | 2 | 2 | 9 | Türkiye Bilimler Akademisi Başkanlığı'na |
+| 5 | 2 | 2 | 10 | Türkiye Adalet Akademisi Başkanlığı'na |
+| 5 | 2 | 2 | 11 | Avrupa Birliği Eğitim ve Gençlik Programları Merkezi Başkanlığı'na |
+| 5 | 2 | 2 | 12 | Çalışma ve Sosyal Güvenlik Eğitim Merkezi Başkanlığı'na |
+| 5 | 2 | 2 | 13 | Kredi ve Yurtlar Kurumu Genel Müdürlüğü'ne |
+| 5 | 2 | 2 | 14 | Gençlik ve Spor Genel Müdürlüğü'ne |
+| 5 | 2 | 2 | 15 | Devlet Tiyatroları Genel Müdürlüğü'ne |
+| 5 | 2 | 2 | 16 | Devlet Opera ve Balesi Genel Müdürlüğü'ne |
+| 5 | 2 | 2 | 17 | Orman Genel Müdürlüğü'ne |
+| 5 | 2 | 2 | 18 | Vakıflar Genel Müdürlüğü'ne |
+| 5 | 2 | 2 | 19 | Hudut ve Sahiller Sağlık Genel Müdürlüğü'ne |
+| 5 | 2 | 2 | 20 | Türkiye Muhasebe Standartları Kuruluna |
+| 5 | 2 | 2 | 21 | Türk Akreditasyon Kurumu'na |
+| 5 | 2 | 2 | 22 | Türk Standartları Enstitüsü'ne |
+| 5 | 2 | 2 | 23 | Milli Prodüktivite Merkezi'ne |
+| 5 | 2 | 2 | 24 | Türk Patent Enstitüsü'ne |
+| 5 | 2 | 2 | 25 | Türkiye Sanayi Sevk ve İdare Entitüsü'ne |
+| 5 | 2 | 2 | 26 | Ulusal Bor Araştırma Enstitüsü'ne |
+| 5 | 2 | 2 | 27 | Türkiye Atom Enerjisi Kurumu'na |
+| 5 | 2 | 2 | 28 | Savunma Sanayi Müsteşarlığı'na |
+| 5 | 2 | 2 | 29 | MSB Akaryakıt İkmal ve NATO POL Tesisleri İşletme Başkanlığı'na |
+| 5 | 2 | 2 | 30 | Küçük ve Orta Ölçekli Sanayi Geliştirme ve Destekleme İdaresi Başkanlığı'na |
+| 5 | 2 | 2 | 31 | İhracatı Geliştirme Etüd Merkezi Başkanlığı'na |
+| 5 | 2 | 2 | 32 | Türk İşbirliği ve Kalkınma İdaresi Başkanlığı'na |
+| 5 | 2 | 2 | 33 | Özel Çevre Koruma Kurumu Başkanlığı'na |
+| 5 | 2 | 2 | 34 | GAP Bölge Kalkınma İdaresi Başkanlığı'na |
+| 5 | 2 | 2 | 35 | Özelleştirme İdaresi Başkanlığı'na |
+| 5 | 2 | 2 | 36 | Toplu Konut İdaresi Başkanlığı'na |
+| 5 | 2 | 2 | 37 | Arsa Ofisi Genel Müdürlüğü'ne |
+| 5 | 2 | 2 | 38 | Doğal Afet Sigortaları Kurumu'na |
+| 5 | 2 | 2 | 39 | Elektrik İşleri Etüd İdaresi Genel Müdürlüğü'ne |
+| 5 | 2 | 2 | 40 | Maden Tetkik ve Arama Genel Müdürlüğü'ne |
+| 5 | 2 | 2 | 41 | Ceza ve İnfaz Kurumları ile Tutukevleri İş Yurtları Kurumu'na |
+| 5 | 2 | 2 | 42 | Adli Tıp Kurumu Başkanlığı'na |
+| 5 | 2 | 2 | 43 | Refik Saydam Hıfzıssıhha Merkezi Başkanlığı'na |
+| 5 | 2 | 2 | 44 | Yüksek İhtisas ve Araştırma Hastanesi 'ne |
+| 5 | 2 | 2 | 45 | Milli Piyango İdaresi Genel Müdürlüğü'ne |
+| 5 | 2 | 2 | 46 | Spor-Toto Genel Müdürlüğü'ne |
+| 5 | 2 | 2 | 49 | Sivil Havacılık Genel Müdürlüğü'ne |
+| 5 | 2 | 3 |  | Düzenleyici ve Denetleyici Kurumlara Hazine Yardımları |
+| 5 | 2 | 3 | 1 | Radyo ve Televizyon Üst Kurulu'na |
+| 5 | 2 | 3 | 2 | Telekomünikasyon Kurumu'na |
+| 5 | 2 | 3 | 3 | Sermaye Piyasası Kurulu'na |
+| 5 | 2 | 3 | 4 | Bankacılık Düzenleme ve Denetleme Kurumu'na |
+| 5 | 2 | 3 | 5 | Enerji Piyasası Düzenleme Kurumu'na |
+| 5 | 2 | 3 | 6 | Kamu İhale Kurumu'na |
+| 5 | 2 | 3 | 7 | Rekabet Kurumu'na |
+| 5 | 2 | 3 | 8 | Şeker Kurumuı'na |
+| 5 | 2 | 3 | 9 | Tütün, Tütün Mamülleri ve Alkollü İçkiler Piyasası Düzenleme Kurumu'na |
+| 5 | 2 | 3 | 10 | Tasarruf  Mevduatı Sigorta Fonu'na |
+| 5 | 2 | 4 |  | Sosyal Güvenlik Kurumlarına Hazine Yardımları |
+| 5 | 2 | 4 | 4 | Türkiye İş Kurumu Genel Müdürlüğü'ne |
+| 5 | 2 | 4 | 5 | Ereğli Kömür Havzası Amele Birliği Biriktirme ve Yardım Sandığı Başkanlığı'na |
+| 5 | 2 | 4 | 6 | Sosyal Güvenlik Kurumu'na |
+| 5 | 2 | 4 | 90 | Diğer Sosyal Güvenlik Kurumlarına |
+| 5 | 2 | 5 |  | Mahalli İdarelere Hazine Yardımları |
+| 5 | 2 | 5 | 1 | İl Özel İdarelerine |
+| 5 | 2 | 5 | 2 | Belediyelere |
+| 5 | 2 | 5 | 3 | Köylere |
+| 5 | 2 | 5 | 4 | Mahalli İdare Birliklerine |
+| 5 | 2 | 5 | 5 | Bağlı İdarelere |
+| 5 | 2 | 6 |  | Giderlere Katılma Payları |
+| 5 | 2 | 6 | 1 | Genel Bütçeye Aktarılan Paylar |
+| 5 | 2 | 6 | 2 | Özel Bütçelere Aktarılan Paylar |
+| 5 | 2 | 6 | 3 | Mahalli İdarelere Aktarılan Paylar |
+| 5 | 2 | 6 | 8 | Fonlara Aktarılan Paylar |
+| 5 | 2 | 6 | 9 | Diğerlerine Aktarılan Paylar |
+| 5 | 2 | 6 | 10 | Emekli Sandığı Yönetim Giderlerine Katılma Payları |
+| 5 | 2 | 6 | 11 | Yüksek Denetleme Kurulu Yönetim Giderlerine Katılma Payları |
+| 5 | 2 | 6 | 19 | Diğer Yönetim Giderlerine Katılma Payları |
+| 5 | 2 | 7 |  | Yüksek Öğretim Kurumlarına Hazine Yardımları |
+| 5 | 2 | 7 | 1 | Yüksek Öğretim Kurulu'na |
+| 5 | 2 | 7 | 2 | Ankara Üniversitesi'ne |
+| 5 | 2 | 7 | 3 | Ortadoğu Teknik Üniversitesi'ne |
+| 5 | 2 | 7 | 4 | Hacettepe Üniversitesi'ne |
+| 5 | 2 | 7 | 5 | Gazi Üniversitesi'ne |
+| 5 | 2 | 7 | 6 | İstanbul Üniversitesi'ne |
+| 5 | 2 | 7 | 7 | İstanbul Teknik Üniversitesi'ne |
+| 5 | 2 | 7 | 8 | Boğaziçi Üniversitesi'ne |
+| 5 | 2 | 7 | 9 | Marmara Üniversitesi'ne |
+| 5 | 2 | 7 | 10 | Yıldız Teknik Üniversitesi'ne |
+| 5 | 2 | 7 | 11 | Mimar Sinan Üniversitesi'ne |
+| 5 | 2 | 7 | 12 | Ege Üniversitesi'ne |
+| 5 | 2 | 7 | 13 | Dokuz Eylül Üniversitesi'ne |
+| 5 | 2 | 7 | 14 | Trakya Üniversitesi'ne |
+| 5 | 2 | 7 | 15 | Uludağ Üniversitesi'ne |
+| 5 | 2 | 7 | 16 | Anadolu Üniversitesi'ne |
+| 5 | 2 | 7 | 17 | Selçuk Üniversitesi'ne |
+| 5 | 2 | 7 | 18 | Akdeniz Üniversitesi'ne |
+| 5 | 2 | 7 | 19 | Erciyes Üniversitesi'ne |
+| 5 | 2 | 7 | 20 | Cumhuriyet Üniversitesi'ne |
+| 5 | 2 | 7 | 21 | Çukurova Üniversitesi'ne |
+| 5 | 2 | 7 | 22 | Ondokuz Mayıs Üniversitesi'ne |
+| 5 | 2 | 7 | 23 | Karadeniz Teknik Üniversitesi'ne |
+| 5 | 2 | 7 | 24 | Atatürk Üniversitesi'ne |
+| 5 | 2 | 7 | 25 | İnönü Üniversitesi'ne |
+| 5 | 2 | 7 | 26 | Fırat Üniversitesi'ne |
+| 5 | 2 | 7 | 27 | Dicle Üniversitesi'ne |
+| 5 | 2 | 7 | 28 | Yüzüncüyıl Üniversitesi'ne |
+| 5 | 2 | 7 | 29 | Gaziantep Üniversitesi'ne |
+| 5 | 2 | 7 | 30 | İzmir Yüksek Teknoloji Enstitüsü'ne |
+| 5 | 2 | 7 | 31 | Gebze Yüksek Teknoloji Enstitüsü'ne |
+| 5 | 2 | 7 | 32 | Harran Üniversitesi'ne |
+| 5 | 2 | 7 | 33 | Süleyman Demirel Üniversitesi'ne |
+| 5 | 2 | 7 | 34 | Adnan Menderes Üniversitesi'ne |
+| 5 | 2 | 7 | 35 | Zonguldak Karaelmas Üniversitesi'ne |
+| 5 | 2 | 7 | 36 | Mersin Üniversitesi'ne |
+| 5 | 2 | 7 | 37 | Pamukkale Üniversitesi'ne |
+| 5 | 2 | 7 | 38 | Balıkesir Üniversitesi'ne |
+| 5 | 2 | 7 | 39 | Kocaeli Üniversitesi'ne |
+| 5 | 2 | 7 | 40 | Sakarya Üniversitesi'ne |
+| 5 | 2 | 7 | 41 | Celal Bayar Üniversitesi'ne |
+| 5 | 2 | 7 | 42 | Abant İzzet Baysal Üniversitesi'ne |
+| 5 | 2 | 7 | 43 | Mustafa Kemal Üniversitesi'ne |
+| 5 | 2 | 7 | 44 | Afyon Kocatepe Üniversitesi'ne |
+| 5 | 2 | 7 | 45 | Kafkas Üniversitesi'ne |
+| 5 | 2 | 7 | 46 | Çanakkale 18 Mart Üniversitesi'ne |
+| 5 | 2 | 7 | 47 | Niğde Üniversitesi'ne |
+| 5 | 2 | 7 | 48 | Dumlupınar Üniversitesi'ne |
+| 5 | 2 | 7 | 49 | Gaziosmanpaşa Üniversitesi'ne |
+| 5 | 2 | 7 | 50 | Muğla Üniversitesi'ne |
+| 5 | 2 | 7 | 51 | Kahramanmaraş Sütçü İmam Üniversitesi'ne |
+| 5 | 2 | 7 | 52 | Kırıkkale Üniversitesi'ne |
+| 5 | 2 | 7 | 53 | Eskişehir Osmangazi Üniversitesi'ne |
+| 5 | 2 | 7 | 54 | Galatasaray Üniversitesi'ne |
+| 5 | 2 | 7 | 55 | Ahi Evran Üniversitesi'ne |
+| 5 | 2 | 7 | 56 | Kastamonu Üniversitesi'ne |
+| 5 | 2 | 7 | 57 | Düzce Üniversitesi'ne |
+| 5 | 2 | 7 | 58 | Mehmet Akif Ersoy Üniversitesi'ne |
+| 5 | 2 | 7 | 59 | Uşak Üniversitesi'ne |
+| 5 | 2 | 7 | 60 | Rize Üniversitesi'ne |
+| 5 | 2 | 7 | 61 | Namık Kemal Üniversitesi'ne |
+| 5 | 2 | 7 | 62 | Erzincan Üniversitesi'ne |
+| 5 | 2 | 7 | 63 | Aksaray Üniversitesi'ne |
+| 5 | 2 | 7 | 64 | Giresun Üniversitesi'ne |
+| 5 | 2 | 7 | 65 | Hitit Üniversitesi'ne |
+| 5 | 2 | 7 | 66 | Bozok Üniversitesi'ne |
+| 5 | 2 | 7 | 67 | Adıyaman Üniversitesi'ne |
+| 5 | 2 | 7 | 68 | Ordu Üniversitesi'ne |
+| 5 | 2 | 7 | 69 | Amasya Üniversitesi'ne |
+| 5 | 2 | 7 | 70 | Karamanoğlu Mehmetbey Üniversitesi'ne |
+| 5 | 2 | 7 | 71 | Ağrı Dağı Üniversitesi'ne |
+| 5 | 2 | 7 | 72 | Sinop Üniversitesi'ne |
+| 5 | 2 | 7 | 73 | Siirt Üniversitesi'ne |
+| 5 | 2 | 7 | 74 | Nevşehir Üniversitesi'ne |
+| 5 | 2 | 7 | 75 | Karabük Üniversitesi'ne |
+| 5 | 2 | 7 | 76 | Kilis Yedi Aralık Üniversitesi'ne |
+| 5 | 2 | 7 | 77 | Çankırı Karatekin Üniversitesi'ne |
+| 5 | 2 | 7 | 78 | Artvin Çoruh Üniversitesi'ne |
+| 5 | 2 | 7 | 79 | Bilecik Üniversitesi'ne |
+| 5 | 2 | 7 | 80 | Bitlis Eren Üniversitesi'ne |
+| 5 | 2 | 7 | 81 | Kırklareli Üniversitesi'ne |
+| 5 | 2 | 7 | 82 | Osmaniye Korkut Ata Üniversitesi'ne |
+| 5 | 2 | 7 | 83 | Bingöl Üniversitesi'ne |
+| 5 | 2 | 7 | 84 | Muş Alparslan Üniversitesi'ne |
+| 5 | 2 | 7 | 85 | Mardin Artuklu Üniversitesi'ne |
+| 5 | 2 | 7 | 86 | Batman Üniversitesi'ne |
+| 5 | 2 | 8 |  | Yüksek Öğretim Kurumlarına Hazine Yardımları |
+| 5 | 2 | 8 | 80 | Üniversitelerin Özel Ödenek Karşılıkları |
+| 5 | 2 | 9 |  | Diğer Hazine Yardımları |
+| 5 | 2 | 9 | 1 | … |
+| 5 | 2 | 9 | 2 | … |
+| 5 | 2 | 9 | 3 | … |
+| 5 | 2 | 9 | 11 | Gençlik ve Spor İl Müdürlüklerine |
+| 5 | 2 | 9 | 12 | Merkezi Finans ve İhale Birimi'ne |
+| 5 | 2 | 9 | 13 | Yüksek İhtisas ve Araştırma Hastanesi'ne |
+| 5 | 2 | 9 | 90 | Diğer Hazine Yardımları |
+| 5 | 3 |  |  | KAR AMACI GÜTMEYEN KURULUŞLARA YAPILAN TRANSFERLER |
+| 5 | 3 | 1 |  | Kar Amacı Gütmeyen Kuruluşlara |
+| 5 | 3 | 1 | 1 | Dernek, Birlik, Kurum, Kuruluş, Sandık vb. Kuruluşlara |
+| 5 | 3 | 1 | 2 | Vakıf Üniversitelerine |
+| 5 | 3 | 1 | 3 | Kamu İşveren Sendikalarına |
+| 5 | 3 | 1 | 4 | Siyasi Partilere |
+| 5 | 3 | 1 | 5 | Memurların Öğle Yemeğine Yardım |
+| 5 | 3 | 1 | 6 | Sosyal Amaçlı Fonlara |
+| 5 | 3 | 1 | 7 | Seçim Giderleri İçin Yapılacak Ödemeler |
+| 5 | 3 | 1 | 8 | Türk Kültür Varlığının Korunması ve Tanıtımı Giderleri |
+| 5 | 3 | 1 | 9 | Siyasi Tanıtma Giderleri |
+| 5 | 3 | 1 | 10 | Mesleki Yeterlilik Kurumuna Yapılacak Ödemeler |
+| 5 | 3 | 1 | 90 | Diğerlerine |
+| 5 | 4 |  |  | HANE HALKINA YAPILAN TRANSFERLER |
+| 5 | 4 | 1 |  | Burslar ve Harçlıklar |
+| 5 | 4 | 1 | 1 | Yurtiçi Burslar ve Harçlıklar |
+| 5 | 4 | 1 | 2 | Yurtdışı Burslar |
+| 5 | 4 | 1 | 3 | Yabancı Uyruklu Kişilere Burslar ve Harçlıklar |
+| 5 | 4 | 1 | 90 | Diğer Transferler |
+| 5 | 4 | 2 |  | Eğitim Amaçlı Diğer Transferler |
+| 5 | 4 | 2 | 1 | Eğitim Amaçlı Diğer Transferler |
+| 5 | 4 | 2 | 2 | Yabancı Uyruklu Kişilere Eğitim Amaçlı Transferler |
+| 5 | 4 | 3 |  | Sağlık Amaçlı Transferler |
+| 5 | 4 | 3 | 1 | Sağlık Amaçlı Transferler |
+| 5 | 4 | 4 |  | Yiyecek Amaçlı Transferler |
+| 5 | 4 | 4 | 1 | Yiyecek Amaçlı Transferler |
+| 5 | 4 | 5 |  | Barınma Amaçlı Transferler |
+| 5 | 4 | 5 | 1 | Koruyucu Ailelere Yardım Ödemeleri |
+| 5 | 4 | 5 | 90 | Diğer Barınma Amaçlı Transferler |
+| 5 | 4 | 6 |  | Tarımsal Amaçlı Transferler |
+| 5 | 4 | 6 | 1 | Doğrudan Gelir Desteği Ödemeleri |
+| 5 | 4 | 6 | 2 | Ürün Destekleme Ödemeleri |
+| 5 | 4 | 6 | 3 | Hayvancılık Destekleme Ödemeleri |
+| 5 | 4 | 6 | 4 | Tarım Reformu Uygulama Projesi |
+| 5 | 4 | 6 | 5 | Kırsal Kalkınma Hibeleri |
+| 5 | 4 | 6 | 6 | ÇATAK Programı |
+| 5 | 4 | 6 | 7 | İlave Doğrudan Gelir Desteği Ödemeleri |
+| 5 | 4 | 6 | 8 | Mazot Desteği Ödemeleri |
+| 5 | 4 | 6 | 9 | Gübre Desteği Ödemeleri |
+| 5 | 4 | 6 | 10 | Alan Bazlı Diğer Destekleme Ödemeleri |
+| 5 | 4 | 6 | 11 | Kütlü Pamuk Desteği Ödemeleri |
+| 5 | 4 | 6 | 12 | Yağlık Ayçiçeği Desteği Ödemeleri |
+| 5 | 4 | 6 | 13 | Soya Fasülyesi Desteği Ödemeleri |
+| 5 | 4 | 6 | 14 | Kanola Desteği Ödemeleri |
+| 5 | 4 | 6 | 15 | Dane Mısır Desteği Ödemeleri |
+| 5 | 4 | 6 | 16 | Zeytinyağı Desteği Ödemeleri |
+| 5 | 4 | 6 | 17 | Aspir Desteği Ödemeleri |
+| 5 | 4 | 6 | 18 | Çay Desteği Ödemeleri |
+| 5 | 4 | 6 | 19 | Buğday Desteği Ödemeleri |
+| 5 | 4 | 6 | 20 | Çeltik Desteği Ödemeleri |
+| 5 | 4 | 6 | 21 | Diğer Hububat Destekleri Ödemeleri |
+| 5 | 4 | 6 | 22 | Diğer Fark Ödemeleri |
+| 5 | 4 | 6 | 23 | Yem Bitkileri Üretimi Desteği Ödemeleri |
+| 5 | 4 | 6 | 24 | Alet ve Makine Desteği Ödemeleri |
+| 5 | 4 | 6 | 25 | Sertifikalı Yem Bitkileri Tohumluğu Üretim Desteği Ödemeleri |
+| 5 | 4 | 6 | 26 | Damızlık Büyükbaş Hayvan Desteği (Düve) Ödemeleri |
+| 5 | 4 | 6 | 27 | Suni Tohumlama Desteği Ödemeleri |
+| 5 | 4 | 6 | 28 | Süt Desteği Ödemeleri |
+| 5 | 4 | 6 | 29 | Et Desteği Ödemeleri |
+| 5 | 4 | 6 | 30 | Buzağı Desteği Ödemeleri |
+| 5 | 4 | 6 | 31 | Arıcılık ve Bal Desteği Ödemeleri |
+| 5 | 4 | 6 | 32 | Hastalıklardan Ari İşletme Desteği Ödemeleri |
+| 5 | 4 | 6 | 33 | Aşı Desteği Ödemeleri |
+| 5 | 4 | 6 | 34 | Su Ürünleri Desteği Ödemeleri |
+| 5 | 4 | 6 | 35 | Sağım Hijyeni ve Süt Kalitesi Desteği Ödemeleri |
+| 5 | 4 | 6 | 36 | Islah Amaçlı Küçük Baş Hayvan Yetiştirici Birlikleri Desteği Ödemeleri |
+| 5 | 4 | 6 | 37 | Hayvan Gen Kaynakları Desteği Ödemeleri |
+| 5 | 4 | 6 | 38 | Tiftik Üretimi Desteği Ödemeleri |
+| 5 | 4 | 6 | 39 | İpek Böceği Desteği Ödemeleri |
+| 5 | 4 | 6 | 40 | Gıda Güvenliği Desteği Ödemeleri |
+| 5 | 4 | 6 | 41 | Hayvan Kimlik Sistemi Desteği Ödemeleri |
+| 5 | 4 | 6 | 42 | Kanatlı Hayvan Hastalıkları Tazminatı Desteği Ödemeleri |
+| 5 | 4 | 6 | 43 | Büyük Baş Hayvan Hastalıkları Tazminatı Desteği Ödemeleri |
+| 5 | 4 | 6 | 44 | Diğer Hayvancılık Destekleri Ödemeleri |
+| 5 | 4 | 6 | 45 | Çevre Amaçlı Tarımsal Alanların Korunması Desteği (ÇATAK) Ödemeleri |
+| 5 | 4 | 6 | 46 | Alternatif Ürün Desteği Ödemeleri |
+| 5 | 4 | 6 | 47 | Kurumsal Kapasite Geliştirme Desteği (IRFO) Ödemeleri |
+| 5 | 4 | 6 | 48 | Köy Bazlı Katılımcı Yatırım Programı Desteği Ödemeleri |
+| 5 | 4 | 6 | 49 | Kırsal Kalkınma Destekleri Ödemeleri |
+| 5 | 4 | 6 | 50 | Bitkisel Ürün Sigortası Desteği Ödemeleri |
+| 5 | 4 | 6 | 51 | Süt Sığırı Sigortası Desteği Ödemeleri |
+| 5 | 4 | 6 | 52 | Sera Sigortası Desteği Ödemeleri |
+| 5 | 4 | 6 | 53 | Kümes Hayvanları Sigortası Desteği Ödemeleri |
+| 5 | 4 | 6 | 54 | Hasar Fazlası Desteği Ödemeleri |
+| 5 | 4 | 6 | 55 | Diğer Tarım Sigortası Destekleri Ödemeleri |
+| 5 | 4 | 6 | 56 | Patetes Siğili Desteği Ödemeleri |
+| 5 | 4 | 6 | 57 | Çay Budama Tazminatı Desteği Ödemeleri |
+| 5 | 4 | 6 | 58 | Çay Budama Masrafları Ödemeleri |
+| 5 | 4 | 6 | 59 | Çevre Amaçlı Tarımsal Destekleme Ödemeleri |
+| 5 | 4 | 6 | 60 | Ar-Ge Destekleri Ödemeleri |
+| 5 | 4 | 6 | 61 | Sertifikalı Tohum Kullanım Desteği Ödemeleri |
+| 5 | 4 | 6 | 62 | Sertifikalı Fidan Kullanım Desteği Ödemeleri |
+| 5 | 4 | 6 | 63 | Süt Pazarlama Desteği Ödemeleri |
+| 5 | 4 | 6 | 64 | Özel Yayım Desteği Ödemeleri |
+| 5 | 4 | 6 | 65 | Çiftlik Muhasebe Veri Ağı (ÇMVA) Katılım Primi |
+| 5 | 4 | 6 | 90 | Diğer Tarımsal Amaçlı Transferler |
+| 5 | 4 | 7 |  | Sosyal Amaçlı Transferler |
+| 5 | 4 | 7 | 1 | Muhtaç ve Körlere Yardım |
+| 5 | 4 | 7 | 2 | Vakıf İlgililerine Yapılan Ödemeler |
+| 5 | 4 | 7 | 51 | Muhtaç Asker Ailelerine Yardım |
+| 5 | 4 | 7 | 90 | Diğer Sosyal Amaçlı Transferler |
+| 5 | 4 | 8 |  | Ekonomik/Mali Amaçlı Transferler |
+| 5 | 4 | 8 | 1 | Ekonomik/Mali Amaçlı Transferler |
+| 5 | 4 | 9 |  | Hane Halkına Yapılan Diğer Transferler |
+| 5 | 4 | 9 | 1 | Hane Halkına Yapılan Diğer Transferler |
+| 5 | 4 | 9 | 8 | Türk Kültür Varlığının Korunması ve Tanıtımı Giderleri |
+| 5 | 4 | 9 | 9 | Siyasi Tanıtma Giderleri |
+| 5 | 4 | 9 | 10 | Şans Oyunları İkramiye Ödemeleri |
+| 5 | 5 |  |  | DEVLET SOSYAL GÜVENLİK KURUMLARINDAN HANE HALKINA YAPILAN FAYDA ÖDEMELERİ |
+| 5 | 5 | 1 |  | Emekli Sandığı |
+| 5 | 5 | 1 | 1 | Emekli Aylıkları |
+| 5 | 5 | 1 | 10 | Evlenme İkramiyeleri |
+| 5 | 5 | 1 | 15 | Toptan Ödemeler |
+| 5 | 5 | 1 | 16 | Emeklilere Vergi İadesi Ödemeleri |
+| 5 | 5 | 1 | 20 | Emeklilerin Tedavi Giderleri |
+| 5 | 5 | 1 | 21 | Emeklilerin İlaç Giderleri |
+| 5 | 5 | 1 | 35 | Emekli İkramiyeleri |
+| 5 | 5 | 1 | 36 | Emekli Ölüm Yardımları |
+| 5 | 5 | 1 | 37 | Makam, Temsil ve Görev Tazminatı |
+| 5 | 5 | 1 | 38 | Vatani Hizmet Aylıkları |
+| 5 | 5 | 1 | 39 | Subay Kadrosuzluk Tazminatı |
+| 5 | 5 | 1 | 40 | Diğer Tazminatlar |
+| 5 | 5 | 1 | 41 | Sosyal Yardım Zammı |
+| 5 | 5 | 1 | 45 | Şehit Dul ve Yetimlerine Ek Ödeme |
+| 5 | 5 | 1 | 46 | Yaşlılık Aylığı Ödemeleri |
+| 5 | 5 | 2 |  | Sosyal Sigortalar Kurumu |
+| 5 | 5 | 2 | 1 | Sosyal Sigortalar Kurumu |
+| 5 | 5 | 3 |  | Bağ-Kur |
+| 5 | 5 | 3 | 1 | Malullük Ödemeleri |
+| 5 | 5 | 3 | 2 | Yaşlılık Ödemeleri |
+| 5 | 5 | 3 | 3 | Ölüm Ödemeleri |
+| 5 | 5 | 3 | 15 | Tedavi Giderleri |
+| 5 | 5 | 3 | 16 | İlaç Giderleri |
+| 5 | 5 | 4 |  | Türkiye İş Kurumu |
+| 5 | 5 | 4 | 1 | Türkiye İş Kurumu |
+| 5 | 5 | 6 |  | Sosyal Güvenlik Kurumu |
+| 5 | 5 | 6 | 1 | Emeklilere ve Diğer Hak Sahiplerine Yapılan Ödemeler |
+| 5 | 5 | 6 | 2 | Emekliler ve Diğer Hak Sahiplerinin Tedavi ve Sağlık Malzemesi Giderleri |
+| 5 | 5 | 6 | 3 | Emekliler ve Diğer Hak Sahiplerinin İlaç Giderleri |
+| 5 | 5 | 6 | 4 | Sosyal Güvenliği Olmayanlara Yapılan Ödemeler |
+| 5 | 5 | 6 | 5 | Sosyal Güvenliği Olmayanların Tedavi ve Sağlık Malzemesi Giderleri |
+| 5 | 5 | 6 | 6 | Sosyal Güvenliği Olmayanların İlaç Giderleri |
+| 5 | 5 | 6 | 90 | Diğer Giderler |
+| 5 | 6 |  |  | YURTDIŞINA YAPILAN TRANSFERLER |
+| 5 | 6 | 1 |  | Dış Ülkelere Yapılan Yardımlar |
+| 5 | 6 | 1 | 1 | Kuzey Kıbrıs Türk Cumhuriyeti'ne |
+| 5 | 6 | 1 | 90 | Diğer Ülkelere |
+| 5 | 6 | 2 |  | Uluslararası Kuruluşlara Yapılan Ödemeler |
+| 5 | 6 | 2 | 1 | Uluslararası Kuruluşlara Üyelik Aidatı Ödemeleri |
+| 5 | 6 | 2 | 2 | Uluslararası Kuruluşlara Katkı Ödemeleri |
+| 5 | 6 | 2 | 3 | Uluslararası Kuruluşlara Yardım Ödemeleri |
+| 5 | 6 | 2 | 90 | Uluslararası Kuruluşlara Diğer Ödemeler |
+| 5 | 6 | 3 |  | Uluslarüstü Kuruluşlara |
+| 5 | 6 | 3 | 1 | Uluslarüstü Kuruluşlara |
+| 5 | 6 | 4 |  | Uluslarüstü Kuruluşlardan Merkezlerine |
+| 5 | 6 | 4 | 1 | Uluslarüstü Kuruluşlardan Merkezlerine |
+| 5 | 6 | 5 |  | Eğitim Kurumlarına |
+| 5 | 6 | 5 | 1 | Hoca Ahmet Yesevi Uluslararası Türk Kazak Üniversitesine |
+| 5 | 6 | 5 | 2 | Kırgızistan-Türkiye Manas Üniversitesine |
+| 5 | 6 | 9 |  | Diğer Yurtdışı Transferleri |
+| 5 | 6 | 9 | 1 | Diğer Yurtdışı Transferleri |
+| 5 | 6 | 9 | 8 | Türk Kültür Varlığının Korunması ve Tanıtımı Giderleri |
+| 5 | 6 | 9 | 9 | Siyasi Tanıtma Giderleri |
+| 5 | 8 |  |  | GELİRLERDEN AYRILAN PAYLAR |
+| 5 | 8 | 1 |  | Genel Bütçeye Verilen Paylar |
+| 5 | 8 | 1 | 1 | Genel Bütçeye Verilen Paylar |
+| 5 | 8 | 1 | 2 | Eğitime Katkı Payı |
+| 5 | 8 | 2 |  | Özel Bütçeli İdarelere Verilen Paylar |
+| 5 | 8 | 2 | 1 | Toplu Konut İdaresi Başkanlığına Verilen Paylar |
+| 5 | 8 | 2 | 2 | Yükseköğrenim Kredi Yurtlar Kurumuna Verilen Paylar |
+| 5 | 8 | 3 |  | Düzenleyici ve Denetleyici Kurumlara Verilen Paylar |
+| 5 | 8 | 3 | 1 | Şeker Kurumuna Verilen Paylar |
+| 5 | 8 | 4 |  | Sosyal Güvenlik Kurumlarına Verilen Paylar |
+| 5 | 8 | 4 | 1 | Sosyal Güvenlik Kurumlarına Verilen Paylar |
+| 5 | 8 | 5 |  | Mahalli İdarelere Verilen Paylar |
+| 5 | 8 | 5 | 1 | Genel Bütçe Gelirlerinden İl Özel İdarelerine Ayrılan Paylar |
+| 5 | 8 | 5 | 2 | Genel Bütçe Gelirlerinden Büyükşehir Belediyelere Ayrılan Paylar |
+| 5 | 8 | 5 | 3 | Genel Bütçe Gelirlerinden Diğer Belediyelere Ayrılan Paylar |
+| 5 | 8 | 6 | 4 | Tanıtma Fonuna Verilen Paylar |
+| 5 | 8 | 6 |  | Fonlara Verilen Paylar |
+| 5 | 8 | 6 | 1 | Savunma Sanayi Destekleme Fonuna Verilen Paylar |
+| 5 | 8 | 6 | 2 | Sosyal Yardımlaşma ve Dayanışmayı Teşvik Fonuna Verilen Paylar |
+| 5 | 8 | 6 | 3 | Sivil Savunma Fonuna Verilen Paylar |
+| 5 | 8 | 7 |  | Döner Sermayelere Verilen Paylar |
+| 5 | 8 | 7 | 1 | Denizcilik Müsteşarlığına Bağlı Döner Sermaye İşletmelerine Verilen Paylar |
+| 5 | 8 | 7 | 2 | Çevre ve Orman Bakanlığına Bağlı Döner Sermaye İşletmelerine Verilen Paylar |
+| 5 | 8 | 9 |  | Diğerlerine Verilen Paylar |
+| 5 | 8 | 9 | 1 | Türkiye Barolar Birliğine Verilen Paylar |
+| 5 | 8 | 9 | 2 | Türkiye Odalar ve Borsalar Birliğine Verilen Paylar |
+| 5 | 8 | 9 | 3 | Türkiye Esnaf ve Sanatkarlar Konfederasyonuna Bağlı Odalara Verilen Paylar |
+| 5 | 8 | 9 | 4 | Olimpiyat Oyunları Hazırlık ve Düzenleme Kuruluna Verilen Paylar |
+| 5 | 8 | 9 | 51 | İller Bankasına Verilen Paylar |
+| 6 |  |  |  | SERMAYE GİDERLERİ |
+| 6 | 1 |  |  | MAMUL MAL ALIMLARI |
+| 6 | 1 | 1 |  | Büro ve İşyeri Mefruşatı Alımları |
+| 6 | 1 | 1 | 1 | Büro Mefruşatı Alımları |
+| 6 | 1 | 1 | 2 | İşyeri Mefruşatı Alımları |
+| 6 | 1 | 1 | 3 | Okul Mefruşatı Alımları |
+| 6 | 1 | 1 | 4 | Hastane Mefruşatı Alımları |
+| 6 | 1 | 1 | 5 | Sosyal Tesis Mefruşatı Alımları |
+| 6 | 1 | 1 | 90 | Diğer Mefruşat Alımları |
+| 6 | 1 | 2 |  | Büro ve İşyeri Makine Teçhizat Alımları |
+| 6 | 1 | 2 | 1 | Büro Makinaları Alımları |
+| 6 | 1 | 2 | 2 | Bilgisayar Alımları |
+| 6 | 1 | 2 | 3 | Tıbbi Cihaz Alımları |
+| 6 | 1 | 2 | 4 | Laboratuar Cihazı Alımları |
+| 6 | 1 | 2 | 5 | İşyeri Makine Teçhizat Alımları |
+| 6 | 1 | 2 | 90 | Diğer Makine Teçhizat Alımları |
+| 6 | 1 | 3 |  | Avadanlık Alımları |
+| 6 | 1 | 3 | 1 | Tamir Bakım Aleti Alımları |
+| 6 | 1 | 3 | 2 | Atölye Gereçleri Alımları |
+| 6 | 1 | 3 | 3 | Tıbbi Gereçler Alımları |
+| 6 | 1 | 3 | 4 | Laboratuar Gereçleri Alımları |
+| 6 | 1 | 3 | 5 | Zirai Gereç Alımları |
+| 6 | 1 | 3 | 90 | Diğer Avadanlık Alımları |
+| 6 | 1 | 4 |  | Taşıt Alımları |
+| 6 | 1 | 4 | 1 | Kara Taşıtı  Alımları |
+| 6 | 1 | 4 | 30 | Demiryolu Taşıtı  Alımları |
+| 6 | 1 | 4 | 40 | Deniz ve Suyolu Taşıtı  Alımları |
+| 6 | 1 | 4 | 41 | İmal Ettirilecek Deniz ve Suyolu Taşıtları |
+| 6 | 1 | 4 | 50 | Denizaltı Taşıtı  Alımları |
+| 6 | 1 | 4 | 60 | Havayolu Taşıtı  Alımları |
+| 6 | 1 | 4 | 70 | Uzay Taşıtı  Alımları |
+| 6 | 1 | 4 | 90 | Diğer Taşıt Alımları |
+| 6 | 1 | 5 |  | İş Makinası Alımları |
+| 6 | 1 | 5 | 1 | Sabit iş Makinası Alımları |
+| 6 | 1 | 5 | 30 | Hareketli İş Makinası Alımları |
+| 6 | 1 | 6 |  | Yayın Alımları ve Yapımları |
+| 6 | 1 | 6 | 1 | Basılı Yayın Alımları ve Yapımları |
+| 6 | 1 | 6 | 2 | El Yazması Alımları ve Yapımları |
+| 6 | 1 | 6 | 3 | Elektronik Ortamda Yayın Alımları ve Yapımları |
+| 6 | 1 | 6 | 4 | Görüntülü Yayın Alımları ve Yapımları |
+| 6 | 1 | 6 | 90 | Diğer Yayın Alımları ve Yapımları |
+| 6 | 1 | 7 |  | Kültür Varlığı Yapımları, Alımları ve Korunması Giderleri |
+| 6 | 1 | 7 | 1 | Arkeolojik Kazı Giderleri |
+| 6 | 1 | 7 | 2 | Tablo-Heykel Yapım, Alım ve Onarımları |
+| 6 | 1 | 7 | 3 | Eski Eser Alım ve Onarımları |
+| 6 | 1 | 7 | 90 | Diğer Kültür Varlığı Yapım, Alım ve Korunması Giderleri |
+| 6 | 2 |  |  | MENKUL SERMAYE ÜRETİM GİDERLERİ |
+| 6 | 2 | 1 |  | Müşavir Firma ve Kişilere Ödemeler |
+| 6 | 2 | 1 | 1 | Proje Giderleri |
+| 6 | 2 | 1 | 2 | Müşavirlik Giderleri |
+| 6 | 2 | 1 | 3 | Kontrol Giderleri |
+| 6 | 2 | 1 | 90 | Diğer Giderler |
+| 6 | 2 | 2 |  | Hammadde Alımları |
+| 6 | 2 | 2 | 1 | Hammadde Alımları |
+| 6 | 2 | 3 |  | Gıda Ürünleri, İçecekler ve Tütün  Alımları |
+| 6 | 2 | 3 | 1 | Gıda Ürünleri, İçecekler ve Tütün  Alımları |
+| 6 | 2 | 4 |  | Tekstil ve Tekstil Ürünleri, Deri ve Deri Ürünleri  Alımları |
+| 6 | 2 | 4 | 1 | Tekstil ve Tekstil Ürünleri, Deri ve Deri Ürünleri  Alımları |
+| 6 | 2 | 5 |  | Kereste ve Kereste Ürünleri  Alımları |
+| 6 | 2 | 5 | 1 | Kereste ve Kereste Ürünleri  Alımları |
+| 6 | 2 | 6 |  | Kağıt ve Kağıt Ürünleri  Alımları |
+| 6 | 2 | 6 | 1 | Kağıt ve Kağıt Ürünleri  Alımları |
+| 6 | 2 | 7 |  | Kimyevi Madde İle Kauçuk ve Plastik Ürün  Alımları |
+| 6 | 2 | 7 | 1 | Kimyevi Madde İle Kauçuk ve Plastik Ürün  Alımları |
+| 6 | 2 | 8 |  | Metal Ürün  Alımları |
+| 6 | 2 | 8 | 1 | Metal Ürün  Alımları |
+| 6 | 2 | 9 |  | Diğer Alımlar |
+| 6 | 2 | 9 | 1 | Diğer Alımlar |
+| 6 | 3 |  |  | GAYRİ MADDİ HAK ALIMLARI |
+| 6 | 3 | 1 |  | Bilgisayar Yazılımı Alımları |
+| 6 | 3 | 1 | 1 | Bilgisayar Yazılımı Alımları |
+| 6 | 3 | 2 |  | Harita Plan Proje Alımları |
+| 6 | 3 | 2 | 1 | Harita Alımları |
+| 6 | 3 | 2 | 2 | Plan Proje Alımları |
+| 6 | 3 | 3 |  | Lisans Alımları |
+| 6 | 3 | 3 | 1 | Lisans Alımları |
+| 6 | 3 | 4 |  | Patent Alımları |
+| 6 | 3 | 4 | 1 | Patent Alımları |
+| 6 | 3 | 9 |  | Diğer Fikri Hak Alımları |
+| 6 | 3 | 9 | 1 | Diğer Fikri Hak Alımları |
+| 6 | 4 |  |  | GAYRİMENKUL ALIMLARI VE KAMULAŞTIRMASI |
+| 6 | 4 | 1 |  | Arazi Alım ve Kamulaştırma Giderleri |
+| 6 | 4 | 1 | 1 | Zirai Arazi Alım ve Kamulaştırma Giderleri |
+| 6 | 4 | 1 | 2 | Sınai Arazi  Alım ve Kamulaştırma Giderleri |
+| 6 | 4 | 1 | 3 | İskan Arazisi Alım ve Kamulaştırma Giderleri |
+| 6 | 4 | 1 | 4 | Orman Arazisi Alım ve Kamulaştırma Giderleri |
+| 6 | 4 | 1 | 5 | Turizm Arazisi Alım ve Kamulaştırma Giderleri |
+| 6 | 4 | 1 | 6 | Göl ve Baraj için Arazi Alım ve Kamulaştırma Giderleri |
+| 6 | 4 | 1 | 7 | Yol için Arazi Alım ve Kamulaştırma Giderleri |
+| 6 | 4 | 1 | 8 | Güvenlik ve Savunma İçin Arazi Alım ve Kamulaştırma Giderleri |
+| 6 | 4 | 1 | 9 | İçme Suyu Tesisi Arazi Alım ve Kamulaştırma Giderleri |
+| 6 | 4 | 1 | 10 | Kanalizasyon Yapımı İçin Arazi Alım ve Kamulaştırma Giderleri |
+| 6 | 4 | 1 | 90 | Diğer Gayrimenkul Alım ve Kamulaştırma Giderleri |
+| 6 | 4 | 2 |  | Arsa Alım ve Kamulaştırması Giderleri |
+| 6 | 4 | 2 | 1 | Hizmet Binası İçin Arsa Alım ve Kamulaştırma Giderleri |
+| 6 | 4 | 2 | 2 | Lojman İçin Arsa Alım ve Kamulaştırma Giderleri |
+| 6 | 4 | 2 | 3 | Sosyal Tesis İçin Arsa Alım ve Kamulaştırma Giderleri |
+| 6 | 4 | 2 | 4 | Güvenlik ve Savunma İçin Arsa Alım ve Kamulaştırma Giderleri |
+| 6 | 4 | 2 | 5 | Yol Yapımı İçin Arsa Alım ve Kamulaştırma Giderleri |
+| 6 | 4 | 2 | 6 | İçme Suyu Tesisi Arsa Alım ve Kamulaştırma Giderleri |
+| 6 | 4 | 2 | 7 | Kanalizasyon Yapımı İçin Arsa Alım ve Kamulaştırma Giderleri |
+| 6 | 4 | 2 | 90 | Diğer Arsa Alım ve Kamulaştırma Giderleri |
+| 6 | 4 | 3 |  | Bina Alım ve Kamulaştırma Giderleri |
+| 6 | 4 | 3 | 1 | Hizmet Binası İçin Alım ve Kamulaştırma Giderleri |
+| 6 | 4 | 3 | 2 | Lojman İçin Bina Alım ve Kamulaştırma Giderleri |
+| 6 | 4 | 3 | 3 | Sosyal Tesis İçin Bina Alım ve Kamulaştırma Giderleri |
+| 6 | 4 | 3 | 90 | Diğer Bina Alım ve Kamulaştırma Giderleri |
+| 6 | 4 | 4 |  | Gemi Alımları |
+| 6 | 4 | 4 | 1 | Yolcu Gemisi Alımları |
+| 6 | 4 | 4 | 2 | Yük Gemisi Alımları |
+| 6 | 4 | 4 | 3 | Araştırma Gemisi Alımları |
+| 6 | 4 | 4 | 4 | Feribot Alımları |
+| 6 | 4 | 4 | 5 | Tanker Alımları |
+| 6 | 4 | 5 |  | Tersane Alımları |
+| 6 | 4 | 5 | 1 | Tersane Alımları |
+| 6 | 4 | 5 | 2 | Yüzer Tersane Alımları |
+| 6 | 5 |  |  | GAYRİMENKUL SERMAYE ÜRETİM GİDERLERİ |
+| 6 | 5 | 1 |  | Müşavir Firma ve Kişilere Ödemeler |
+| 6 | 5 | 1 | 1 | Proje Giderleri |
+| 6 | 5 | 1 | 2 | Müşavirlik Giderleri |
+| 6 | 5 | 1 | 3 | Kontrol Giderleri |
+| 6 | 5 | 1 | 90 | Diğer Giderler |
+| 6 | 5 | 2 |  | Malzeme Giderleri |
+| 6 | 5 | 2 | 1 | İnşaat Malzemesi Giderleri |
+| 6 | 5 | 2 | 2 | Elektrik Tesisatı Giderleri |
+| 6 | 5 | 2 | 3 | Sıhhi Tesisat Giderleri |
+| 6 | 5 | 2 | 4 | Özel Tesisat Giderleri |
+| 6 | 5 | 2 | 90 | Diğer Giderler |
+| 6 | 5 | 3 |  | Taşıma Giderleri |
+| 6 | 5 | 3 | 1 | Taşımaya ilişkin Beslenme, Barındırma Giderleri |
+| 6 | 5 | 3 | 2 | Yolcu Taşıma Giderleri |
+| 6 | 5 | 3 | 3 | Yük Taşıma Giderleri |
+| 6 | 5 | 3 | 90 | Diğer Taşıma Giderleri |
+| 6 | 5 | 4 |  | Enerji Giderleri |
+| 6 | 5 | 4 | 1 | Yakacak  Alımları |
+| 6 | 5 | 4 | 2 | Akaryakıt ve Yağ  Alımları |
+| 6 | 5 | 4 | 3 | Elektrik Alımları |
+| 6 | 5 | 4 | 90 | Diğer Enerji Alımları |
+| 6 | 5 | 5 |  | Haberleşme Giderleri |
+| 6 | 5 | 5 | 1 | Posta ve Telgraf Giderleri |
+| 6 | 5 | 5 | 2 | Telefon Abonelik ve Kullanım Ücretleri |
+| 6 | 5 | 5 | 3 | Bilgiye Abonelik Giderleri |
+| 6 | 5 | 5 | 4 | Haberleşme Cihazları Ruhsat ve Kullanım Giderleri |
+| 6 | 5 | 5 | 5 | Uydu Haberleşme Giderleri |
+| 6 | 5 | 5 | 6 | Hat Kira Giderleri |
+| 6 | 5 | 5 | 90 | Diğer Haberleşme Giderleri |
+| 6 | 5 | 6 |  | Kira Giderleri |
+| 6 | 5 | 6 | 1 | Dayanıklı Mal ve Malzeme Kiralaması Giderleri |
+| 6 | 5 | 6 | 2 | Taşıt Kiralaması Giderleri |
+| 6 | 5 | 6 | 3 | İş Makinası Kiralaması Giderleri |
+| 6 | 5 | 6 | 4 | Canlı Hayvan Kiralaması Giderleri |
+| 6 | 5 | 6 | 5 | Bina Kiralaması Giderleri |
+| 6 | 5 | 6 | 6 | Arazi Kiralaması Giderleri |
+| 6 | 5 | 6 | 7 | Yüzer Taşıt Kiralaması Giderleri |
+| 6 | 5 | 6 | 8 | Uçak Kiralaması Giderleri |
+| 6 | 5 | 6 | 9 | Bilgisayar ve Bilgisayar Sistemleri Kiralaması Giderleri |
+| 6 | 5 | 6 | 10 | Yüzer Tersane Kiralaması Giderleri |
+| 6 | 5 | 6 | 90 | Diğer Kiralamalar |
+| 6 | 5 | 7 |  | Müteahhitlik Giderleri |
+| 6 | 5 | 7 | 1 | Hizmet Binası |
+| 6 | 5 | 7 | 2 | Hizmet Tesisleri |
+| 6 | 5 | 7 | 3 | Lojmanlar |
+| 6 | 5 | 7 | 4 | Sosyal Tesisler |
+| 6 | 5 | 7 | 5 | Gemiler |
+| 6 | 5 | 7 | 6 | Yüzer Tersaneler |
+| 6 | 5 | 7 | 7 | Yol Yapım Giderleri |
+| 6 | 5 | 7 | 8 | İçme Suyu Tesisi Yapım Giderleri |
+| 6 | 5 | 7 | 9 | Kanalizasyon Tesisi Yapım Giderleri |
+| 6 | 5 | 7 | 90 | Diğerleri |
+| 6 | 5 | 9 |  | Diğer Giderler |
+| 6 | 5 | 9 | 1 | Diğer Giderler |
+| 6 | 6 |  |  | MENKUL MALLARIN BÜYÜK ONARIM GİDERLERİ |
+| 6 | 6 | 1 |  | Müşavir Firma ve Kişilere Ödemeler |
+| 6 | 6 | 1 | 1 | Proje Giderleri |
+| 6 | 6 | 1 | 2 | Müşavirlik Giderleri |
+| 6 | 6 | 1 | 3 | Kontrol Giderleri |
+| 6 | 6 | 1 | 90 | Diğer Giderler |
+| 6 | 6 | 2 |  | Malzeme Giderleri |
+| 6 | 6 | 2 | 1 | Malzeme Giderleri |
+| 6 | 6 | 3 |  | Taşıma Giderleri |
+| 6 | 6 | 3 | 1 | Taşımaya ilişkin Beslenme, Barındırma Giderleri |
+| 6 | 6 | 3 | 2 | Yolcu Taşıma Giderleri |
+| 6 | 6 | 3 | 3 | Yük Taşıma Giderleri |
+| 6 | 6 | 3 | 90 | Diğer Taşıma Giderleri |
+| 6 | 6 | 4 |  | Enerji Giderleri |
+| 6 | 6 | 4 | 1 | Yakacak  Alımları |
+| 6 | 6 | 4 | 2 | Akaryakıt ve Yağ  Alımları |
+| 6 | 6 | 4 | 3 | Elektrik Alımları |
+| 6 | 6 | 4 | 90 | Diğer Enerji Alımları |
+| 6 | 6 | 5 |  | Haberleşme Giderleri |
+| 6 | 6 | 5 | 1 | Posta ve Telgraf Giderleri |
+| 6 | 6 | 5 | 2 | Telefon Abonelik ve Kullanım Ücretleri |
+| 6 | 6 | 5 | 3 | Bilgiye Abonelik Giderleri |
+| 6 | 6 | 5 | 4 | Haberleşme Cihazları Ruhsat ve Kullanım Giderleri |
+| 6 | 6 | 5 | 5 | Uydu Haberleşme Giderleri |
+| 6 | 6 | 5 | 6 | Hat Kira Giderleri |
+| 6 | 6 | 5 | 90 | Diğer Haberleşme Giderleri |
+| 6 | 6 | 6 |  | Kiralar |
+| 6 | 6 | 6 | 1 | Dayanıklı Mal ve Malzeme Kiralaması Giderleri |
+| 6 | 6 | 6 | 2 | Taşıt Kiralaması Giderleri |
+| 6 | 6 | 6 | 3 | İş Makinası Kiralaması Giderleri |
+| 6 | 6 | 6 | 4 | Canlı Hayvan Kiralaması Giderleri |
+| 6 | 6 | 6 | 5 | Bina Kiralaması Giderleri |
+| 6 | 6 | 6 | 6 | Arazi Kiralaması Giderleri |
+| 6 | 6 | 6 | 7 | Yüzer Taşıt Kiralaması Giderleri |
+| 6 | 6 | 6 | 8 | Uçak Kiralaması Giderleri |
+| 6 | 6 | 6 | 9 | Bilgisayar ve Bilgisayar Sistemleri Kiralaması Giderleri |
+| 6 | 6 | 6 | 90 | Diğer Kiralamalar |
+| 6 | 6 | 7 |  | Müteahhitlik Hizmetleri |
+| 6 | 6 | 7 | 1 | Müteahhitlik Hizmetleri |
+| 6 | 6 | 9 |  | Diğer Giderler |
+| 6 | 6 | 9 | 1 | Diğer Giderler |
+| 6 | 7 |  |  | GAYRİMENKUL BÜYÜK ONARIM GİDERLERİ |
+| 6 | 7 | 1 |  | Müşavir Firma ve Kişilere Ödemeler |
+| 6 | 7 | 1 | 1 | Proje Giderleri |
+| 6 | 7 | 1 | 2 | Müşavirlik Giderleri |
+| 6 | 7 | 1 | 3 | Kontrol Giderleri |
+| 6 | 7 | 1 | 90 | Diğer Giderler |
+| 6 | 7 | 2 |  | Malzeme Giderleri |
+| 6 | 7 | 2 | 1 | İnşaat Malzemesi Giderleri |
+| 6 | 7 | 2 | 2 | Elektrik Tesisatı Giderleri |
+| 6 | 7 | 2 | 3 | Sıhhi Tesisat Giderleri |
+| 6 | 7 | 2 | 4 | Özel Tesisat Giderleri |
+| 6 | 7 | 2 | 90 | Diğer Giderler |
+| 6 | 7 | 3 |  | Taşıma Giderleri |
+| 6 | 7 | 3 | 1 | Taşımaya ilişkin Beslenme, Barındırma Giderleri |
+| 6 | 7 | 3 | 2 | Yolcu Taşıma Giderleri |
+| 6 | 7 | 3 | 3 | Yük Taşıma Giderleri |
+| 6 | 7 | 3 | 90 | Diğer Taşıma Giderleri |
+| 6 | 7 | 4 |  | Enerji Giderleri |
+| 6 | 7 | 4 | 1 | Yakacak  Alımları |
+| 6 | 7 | 4 | 2 | Akaryakıt ve Yağ  Alımları |
+| 6 | 7 | 4 | 3 | Elektrik Alımları |
+| 6 | 7 | 4 | 90 | Diğer Enerji Alımları |
+| 6 | 7 | 5 |  | Haberleşme Giderleri |
+| 6 | 7 | 5 | 1 | Posta ve Telgraf Giderleri |
+| 6 | 7 | 5 | 2 | Telefon Abonelik ve Kullanım Ücretleri |
+| 6 | 7 | 5 | 3 | Bilgiye Abonelik Giderleri |
+| 6 | 7 | 5 | 4 | Haberleşme Cihazları Ruhsat ve Kullanım Giderleri |
+| 6 | 7 | 5 | 5 | Uydu Haberleşme Giderleri |
+| 6 | 7 | 5 | 6 | Hat Kira Giderleri |
+| 6 | 7 | 5 | 90 | Diğer Haberleşme Giderleri |
+| 6 | 7 | 6 |  | Kiralar |
+| 6 | 7 | 6 | 1 | Dayanıklı Mal ve Malzeme Kiralaması Giderleri |
+| 6 | 7 | 6 | 2 | Taşıt Kiralaması Giderleri |
+| 6 | 7 | 6 | 3 | İş Makinası Kiralaması Giderleri |
+| 6 | 7 | 6 | 4 | Canlı Hayvan Kiralaması Giderleri |
+| 6 | 7 | 6 | 5 | Bina Kiralaması Giderleri |
+| 6 | 7 | 6 | 6 | Arazi Kiralaması Giderleri |
+| 6 | 7 | 6 | 7 | Yüzer Taşıt Kiralaması Giderleri |
+| 6 | 7 | 6 | 8 | Hava Taşıtı Kiralaması Giderleri |
+| 6 | 7 | 6 | 9 | Bilgisayar, Bilgisayar Sistemleri ve Yazılımları Kiralaması Giderleri |
+| 6 | 7 | 6 | 10 | Tersane Kiralaması Giderleri |
+| 6 | 7 | 6 | 90 | Diğer Kiralamalar |
+| 6 | 7 | 7 |  | Müteahhitlik Giderleri |
+| 6 | 7 | 7 | 1 | Hizmet Binası |
+| 6 | 7 | 7 | 2 | Hizmet Tesisleri |
+| 6 | 7 | 7 | 3 | Lojmanlar |
+| 6 | 7 | 7 | 4 | Sosyal Tesisler |
+| 6 | 7 | 7 | 5 | Gemiler |
+| 6 | 7 | 7 | 6 | Yüzer Tersaneler |
+| 6 | 7 | 7 | 90 | Diğerleri |
+| 6 | 7 | 9 |  | Diğer Giderler |
+| 6 | 7 | 9 | 1 | Diğer Giderler |
+| 6 | 8 |  |  | STOK ALIMLARI |
+| 6 | 8 | 1 |  | Stratejik ve Acil Durum Malzemesi |
+| 6 | 8 | 1 | 1 | Stratejik ve Acil Durum Malzemesi |
+| 6 | 8 | 2 |  | Tarımsal Ürünler |
+| 6 | 8 | 2 | 1 | Buğday Alımları |
+| 6 | 8 | 2 | 90 | Diğer |
+| 6 | 8 | 3 |  | Sanayi Ürünleri Alımları |
+| 6 | 8 | 3 | 1 | Tekstil Ürünleri Alımları |
+| 6 | 8 | 3 | 90 | Diğer Ürünler Alımları |
+| 6 | 8 | 4 |  | Hammadde Alımları |
+| 6 | 8 | 4 | 1 | Hammadde Alımları |
+| 6 | 8 | 9 |  | Diğer Alımlar |
+| 6 | 8 | 9 | 1 | Diğer Alımlar |
+| 6 | 9 |  |  | DİĞER SERMAYE GİDERLERİ |
+| 6 | 9 | 1 |  | Gizli Hizmet Giderleri |
+| 6 | 9 | 1 | 1 | Gizli Hizmet Giderleri |
+| 6 | 9 | 2 |  | Yolluk Giderleri |
+| 6 | 9 | 2 | 1 | Yurtiçi Geçici Görev Yollukları |
+| 6 | 9 | 2 | 3 | Yurtdışı Geçici Görev Yollukları |
+| 6 | 9 | 2 | 5 | Yolluk Tazminatları |
+| 6 | 9 | 2 | 6 | Arazi Tazminatları |
+| 6 | 9 | 9 |  | Diğer Sermaye Giderleri |
+| 6 | 9 | 9 | 1 | Diğer Sermaye Giderleri |
+| 7 |  |  |  | SERMAYE TRANSFERLERİ |
+| 7 | 1 |  |  | YURTİÇİ SERMAYE TRANSFERLERİ |
+| 7 | 1 | 1 |  | Genel Bütçeye Sermaye Transferleri |
+| 7 | 1 | 1 | 1 | Genel Bütçeye Sermaye Transferleri |
+| 7 | 1 | 2 |  | Özel Bütçeli İdarelere Sermaye Transferleri |
+| 7 | 1 | 2 | 1 | Öğrenci Seçme ve Yerleştirme Merkezi'ne |
+| 7 | 1 | 2 | 2 | Atatürk Kültür, Dil Tarih Yüksek Kurumu Başkanlığı'na |
+| 7 | 1 | 2 | 7 | Türkiye ve Ortadoğu Amme İdaresi Enstitüsü'ne |
+| 7 | 1 | 2 | 8 | Türkiye Bilimsel ve Teknik Araştırma Kurumu Başkanlığı'na |
+| 7 | 1 | 2 | 9 | Türkiye Bilimler Akademisi Başkanlığı'na |
+| 7 | 1 | 2 | 10 | Türkiye Adalet Akademisi Başkanlığı'na |
+| 7 | 1 | 2 | 13 | Kredi ve Yurtlar Kurumu Genel Müdürlüğü'ne |
+| 7 | 1 | 2 | 14 | Gençlik ve Spor Genel Müdürlüğü'ne |
+| 7 | 1 | 2 | 15 | Devlet Tiyatroları Genel Müdürlüğü'ne |
+| 7 | 1 | 2 | 16 | Devlet Opera ve Balesi Genel Müdürlüğü'ne |
+| 7 | 1 | 2 | 17 | Orman Genel Müdürlüğü'ne |
+| 7 | 1 | 2 | 18 | Vakıflar Genel Müdürlüğü'ne |
+| 7 | 1 | 2 | 19 | Hudut ve Sahiller Sağlık Genel Müdürlüğü'ne |
+| 7 | 1 | 2 | 21 | Türk Akreditasyon Kurumu'na |
+| 7 | 1 | 2 | 22 | Türk Standartları Enstitüsü'ne |
+| 7 | 1 | 2 | 23 | Milli Prodüktivite Merkezi'ne |
+| 7 | 1 | 2 | 24 | Türk Patent Enstitüsü'ne |
+| 7 | 1 | 2 | 26 | Ulusal Bor Araştırma Enstitüsü'ne |
+| 7 | 1 | 2 | 27 | Türkiye Atom Enerjisi Kurumu'na |
+| 7 | 1 | 2 | 28 | Savunma Sanayi Müsteşarlığı'na |
+| 7 | 1 | 2 | 30 | Küçük ve Orta Ölçekli Sanayi Geliştirme ve Destekleme İdaresi Başkanlığı'na |
+| 7 | 1 | 2 | 31 | İhracatı Geliştirme Etüd Merkezi Başkanlığı'na |
+| 7 | 1 | 2 | 32 | Türk İşbirliği ve Kalkınma İdaresi Başkanlığı'na |
+| 7 | 1 | 2 | 33 | Özel Çevre Koruma Kurumu Başkanlığı'na |
+| 7 | 1 | 2 | 34 | GAP Bölge Kalkınma İdaresi Başkanlığı'na |
+| 7 | 1 | 2 | 35 | Özelleştirme İdaresi Başkanlığı'na |
+| 7 | 1 | 2 | 39 | Elektrik İşleri Etüd İdaresi Genel Müdürlüğü'ne |
+| 7 | 1 | 2 | 40 | Maden Tetkik ve Arama Genel Müdürlüğü'ne |
+| 7 | 1 | 2 | 41 | Ceza ve İnfaz Kurumları ile Tutukevleri İş Yurtları Kurumu'na |
+| 7 | 1 | 2 | 49 | Sivil Havacılık Genel Müdürlüğü'ne |
+| 7 | 1 | 3 |  | Düzenleyici ve Denetleyici Kurumlara Sermaye Transferleri |
+| 7 | 1 | 3 | 1 | Radyo ve Televizyon Üst Kurulu'na |
+| 7 | 1 | 3 | 2 | Telekomünikasyon Kurumu'na |
+| 7 | 1 | 3 | 3 | Sermaye Piyasası Kurulu'na |
+| 7 | 1 | 3 | 4 | Bankacılık Düzenleme ve Denetleme Kurumu'na |
+| 7 | 1 | 3 | 5 | Enerji Piyasası Düzenleme Kurumu'na |
+| 7 | 1 | 3 | 6 | Kamu İhale Kurumu'na |
+| 7 | 1 | 3 | 7 | Rekabet Kurumu'na |
+| 7 | 1 | 3 | 9 | Tütün, Tütün Mamülleri ve Alkollü İçkiler Piyasası Düzenleme Kurumu'na |
+| 7 | 1 | 4 |  | Sosyal Güvenlik Kurumlarına Sermaye Transferleri |
+| 7 | 1 | 4 | 4 | Türkiye İş Kurumu Genel Müdürlüğü'ne |
+| 7 | 1 | 4 | 6 | Sosyal Güvenlik Kurumu'na |
+| 7 | 1 | 4 | 90 | Diğer Sosyal Güvenlik Kurumlarına |
+| 7 | 1 | 5 |  | Mahalli İdarelere Sermaye Transferleri |
+| 7 | 1 | 5 | 1 | İl Özel İdarelerine |
+| 7 | 1 | 5 | 2 | Belediyelere |
+| 7 | 1 | 5 | 3 | Köylere |
+| 7 | 1 | 6 |  | Kamu Teşebbüslerine, Döner Sermayelere, Fonlara ve Mali Kurumlara Sermaye Transferleri |
+| 7 | 1 | 6 | 1 | Gemi Sanayii'ne |
+| 7 | 1 | 6 | 2 | T.C. Devlet Demiryolları'na |
+| 7 | 1 | 6 | 3 | Tarım İşletmeleri'ne |
+| 7 | 1 | 6 | 4 | Toprak Mahsulleri Ofisi'ne |
+| 7 | 1 | 6 | 5 | Tekel'e |
+| 7 | 1 | 6 | 6 | Çay-Kur'a |
+| 7 | 1 | 6 | 7 | TEDAŞ'ne |
+| 7 | 1 | 6 | 8 | ÜAŞ'a |
+| 7 | 1 | 6 | 9 | EİAŞ'a |
+| 7 | 1 | 6 | 10 | TETAŞ'a |
+| 7 | 1 | 6 | 11 | TTK'ya |
+| 7 | 1 | 6 | 12 | Üretici Birliklerine |
+| 7 | 1 | 6 | 13 | Tarım Kredi Kooperatiflerine |
+| 7 | 1 | 6 | 14 | TŞFAŞ'ye |
+| 7 | 1 | 6 | 15 | Sümer Halı AŞ'ye |
+| 7 | 1 | 6 | 16 | MKE'ne |
+| 7 | 1 | 6 | 17 | SEKA'ya |
+| 7 | 1 | 6 | 19 | Et ve Balık Kurumuna |
+| 7 | 1 | 6 | 49 | Diğer Teşebbüslere |
+| 7 | 1 | 6 | 50 | Darphane ve Damga Matbaası Genel Müdürlüğü'ne |
+| 7 | 1 | 6 | 59 | Diğer Döner Sermaye İşletmelerine |
+| 7 | 1 | 6 | 70 | Ziraat Bankası'na |
+| 7 | 1 | 6 | 71 | Kalkınma Bankası'na |
+| 7 | 1 | 6 | 72 | Eximbank'na |
+| 7 | 1 | 6 | 79 | Diğer Mali Kurumlara |
+| 7 | 1 | 6 | 80 | Ulusal Fona |
+| 7 | 1 | 6 | 89 | Diğer Fonlara |
+| 7 | 1 | 7 |  | Yüksek Öğretim Kurumlarına Sermaye Transferleri |
+| 7 | 1 | 7 | 1 | Yüksek Öğretim Kurulu'na |
+| 7 | 1 | 7 | 2 | Ankara Üniversitesi'ne |
+| 7 | 1 | 7 | 3 | Ortadoğu Teknik Üniversitesi'ne |
+| 7 | 1 | 7 | 4 | Hacettepe Üniversitesi'ne |
+| 7 | 1 | 7 | 5 | Gazi Üniversitesi'ne |
+| 7 | 1 | 7 | 6 | İstanbul Üniversitesi'ne |
+| 7 | 1 | 7 | 7 | İstanbul Teknik Üniversitesi'ne |
+| 7 | 1 | 7 | 8 | Boğaziçi Üniversitesi'ne |
+| 7 | 1 | 7 | 9 | Marmara Üniversitesi'ne |
+| 7 | 1 | 7 | 10 | Yıldız Teknik Üniversitesi'ne |
+| 7 | 1 | 7 | 11 | Mimar Sinan Üniversitesi'ne |
+| 7 | 1 | 7 | 12 | Ege Üniversitesi'ne |
+| 7 | 1 | 7 | 13 | Dokuz Eylül Üniversitesi'ne |
+| 7 | 1 | 7 | 14 | Trakya Üniversitesi'ne |
+| 7 | 1 | 7 | 15 | Uludağ Üniversitesi'ne |
+| 7 | 1 | 7 | 16 | Anadolu Üniversitesi'ne |
+| 7 | 1 | 7 | 17 | Selçuk Üniversitesi'ne |
+| 7 | 1 | 7 | 18 | Akdeniz Üniversitesi'ne |
+| 7 | 1 | 7 | 19 | Erciyes Üniversitesi'ne |
+| 7 | 1 | 7 | 20 | Cumhuriyet Üniversitesi'ne |
+| 7 | 1 | 7 | 21 | Çukurova Üniversitesi'ne |
+| 7 | 1 | 7 | 22 | Ondokuz Mayıs Üniversitesi'ne |
+| 7 | 1 | 7 | 23 | Karadeniz Teknik Üniversitesi'ne |
+| 7 | 1 | 7 | 24 | Atatürk Üniversitesi'ne |
+| 7 | 1 | 7 | 25 | İnönü Üniversitesi'ne |
+| 7 | 1 | 7 | 26 | Fırat Üniversitesi'ne |
+| 7 | 1 | 7 | 27 | Dicle Üniversitesi'ne |
+| 7 | 1 | 7 | 28 | Yüzüncüyıl Üniversitesi'ne |
+| 7 | 1 | 7 | 29 | Gaziantep Üniversitesi'ne |
+| 7 | 1 | 7 | 30 | İzmir Yüksek Teknoloji Enstitüsü'ne |
+| 7 | 1 | 7 | 31 | Gebze Yüksek Teknoloji Enstitüsü'ne |
+| 7 | 1 | 7 | 32 | Harran Üniversitesi'ne |
+| 7 | 1 | 7 | 33 | Süleyman Demirel Üniversitesi'ne |
+| 7 | 1 | 7 | 34 | Adnan Menderes Üniversitesi'ne |
+| 7 | 1 | 7 | 35 | Zonguldak Karaelmas Üniversitesi'ne |
+| 7 | 1 | 7 | 36 | Mersin Üniversitesi'ne |
+| 7 | 1 | 7 | 37 | Pamukkale Üniversitesi'ne |
+| 7 | 1 | 7 | 38 | Balıkesir Üniversitesi'ne |
+| 7 | 1 | 7 | 39 | Kocaeli Üniversitesi'ne |
+| 7 | 1 | 7 | 40 | Sakarya Üniversitesi'ne |
+| 7 | 1 | 7 | 41 | Celal Bayar Üniversitesi'ne |
+| 7 | 1 | 7 | 42 | Abant İzzet Baysal Üniversitesi'ne |
+| 7 | 1 | 7 | 43 | Mustafa Kemal Üniversitesi'ne |
+| 7 | 1 | 7 | 44 | Afyon Kocatepe Üniversitesi'ne |
+| 7 | 1 | 7 | 45 | Kafkas Üniversitesi'ne |
+| 7 | 1 | 7 | 46 | Çanakkale 18 Mart Üniversitesi'ne |
+| 7 | 1 | 7 | 47 | Niğde Üniversitesi'ne |
+| 7 | 1 | 7 | 48 | Dumlupınar Üniversitesi'ne |
+| 7 | 1 | 7 | 49 | Gaziosmanpaşa Üniversitesi'ne |
+| 7 | 1 | 7 | 50 | Muğla Üniversitesi'ne |
+| 7 | 1 | 7 | 51 | Kahramanmaraş Sütçü İmam Üniversitesi'ne |
+| 7 | 1 | 7 | 52 | Kırıkkale Üniversitesi'ne |
+| 7 | 1 | 7 | 53 | Eskişehir Osmangazi Üniversitesi'ne |
+| 7 | 1 | 7 | 54 | Galatasaray Üniversitesi'ne |
+| 7 | 1 | 7 | 55 | Ahi Evran Üniversitesi'ne |
+| 7 | 1 | 7 | 56 | Kastamonu Üniversitesi'ne |
+| 7 | 1 | 7 | 57 | Düzce Üniversitesi'ne |
+| 7 | 1 | 7 | 58 | Mehmet Akif Ersoy Üniversitesi'ne |
+| 7 | 1 | 7 | 59 | Uşak Üniversitesi'ne |
+| 7 | 1 | 7 | 60 | Rize Üniversitesi'ne |
+| 7 | 1 | 7 | 61 | Namık Kemal Üniversitesi'ne |
+| 7 | 1 | 7 | 62 | Erzincan Üniversitesi'ne |
+| 7 | 1 | 7 | 63 | Aksaray Üniversitesi'ne |
+| 7 | 1 | 7 | 64 | Giresun Üniversitesi'ne |
+| 7 | 1 | 7 | 65 | Hitit Üniversitesi'ne |
+| 7 | 1 | 7 | 66 | Bozok Üniversitesi'ne |
+| 7 | 1 | 7 | 67 | Adıyaman Üniversitesi'ne |
+| 7 | 1 | 7 | 68 | Ordu Üniversitesi'ne |
+| 7 | 1 | 7 | 69 | Amasya Üniversitesi'ne |
+| 7 | 1 | 7 | 70 | Karamanoğlu Mehmetbey Üniversitesi'ne |
+| 7 | 1 | 7 | 71 | Ağrı Dağı Üniversitesi'ne |
+| 7 | 1 | 7 | 72 | Sinop Üniversitesi'ne |
+| 7 | 1 | 7 | 73 | Siirt Üniversitesi'ne |
+| 7 | 1 | 7 | 74 | Nevşehir Üniversitesi'ne |
+| 7 | 1 | 7 | 75 | Karabük Üniversitesi'ne |
+| 7 | 1 | 7 | 76 | Kilis Yedi Aralık Üniversitesi'ne |
+| 7 | 1 | 7 | 77 | Çankırı Karatekin Üniversitesi'ne |
+| 7 | 1 | 7 | 78 | Artvin Çoruh Üniversitesi'ne |
+| 7 | 1 | 7 | 79 | Bilecik Üniversitesi'ne |
+| 7 | 1 | 7 | 80 | Bitlis Eren Üniversitesi'ne |
+| 7 | 1 | 7 | 81 | Kırklareli Üniversitesi'ne |
+| 7 | 1 | 7 | 82 | Osmaniye Korkut Ata Üniversitesi'ne |
+| 7 | 1 | 7 | 83 | Bingöl Üniversitesi'ne |
+| 7 | 1 | 7 | 84 | Muş Alparslan Üniversitesi'ne |
+| 7 | 1 | 7 | 85 | Mardin Artuklu Üniversitesi'ne |
+| 7 | 1 | 7 | 86 | Batman Üniversitesi'ne |
+| 7 | 1 | 8 |  | Yüksek Öğretim Kurumlarına Hazine Yardımları |
+| 7 | 1 | 8 | 1 | Yüksek Öğretim Kurumlarına Hazine Yardımları |
+| 7 | 1 | 9 |  | Diğer Sermaye Transferleri |
+| 7 | 1 | 9 | 1 | Dernek, Birlik, Kurum, Kuruluş, Sandık Vb. Kuruluşlara |
+| 7 | 1 | 9 | 2 | Vakıf Üniversitelerine |
+| 7 | 1 | 9 | 3 | Diğer Kamu Kurum ve Kuruluşlarına |
+| 7 | 1 | 9 | 4 | Kamu Ortaklıklarına |
+| 7 | 1 | 9 | 5 | Özel teşebbüslere |
+| 7 | 1 | 9 | 6 | Hane Halklarına |
+| 7 | 1 | 9 | 8 | Türk Kültür Varlığının Korunması ve Tanıtımı Giderleri |
+| 7 | 1 | 9 | 9 | Siyasi Tanıtma Giderleri |
+| 7 | 1 | 9 | 90 | Diğer |
+| 7 | 2 |  |  | YURTDIŞI SERMAYE TRANSFERLERİ |
+| 7 | 2 | 1 |  | Dış Ülkelere Yapılan Yardımlar |
+| 7 | 2 | 1 | 1 | Kuzey Kıbrıs Türk Cumhuriyeti'ne |
+| 7 | 2 | 1 | 90 | Diğer Ülkelere |
+| 7 | 2 | 2 |  | Uluslararası Kuruluşlara Yapılan Ödemeler |
+| 7 | 2 | 2 | 1 | Uluslararası Kuruluşlara Katkı Ödemeleri |
+| 7 | 2 | 2 | 2 | Uluslararası Kuruluşlara Yardım Ödemeleri |
+| 7 | 2 | 2 | 90 | Uluslararası Kuruluşlara Diğer Ödemeler |
+| 7 | 2 | 3 |  | Uluslarüstü Kuruluşlara |
+| 7 | 2 | 3 | 1 | Uluslarüstü Kuruluşlara |
+| 7 | 2 | 4 |  | Uluslarüstü Kuruluşlardan Merkezlerine |
+| 7 | 2 | 4 | 1 | Uluslarüstü Kuruluşlardan Merkezlerine |
+| 7 | 2 | 5 |  | Eğitim Kurumlarına |
+| 7 | 2 | 5 | 1 | Hoca Ahmet Yesevi Uluslararası Türk Kazak Üniversitesine |
+| 7 | 2 | 5 | 2 | Kırgızistan-Türkiye Manas Üniversitesine |
+| 7 | 2 | 9 |  | Diğer Sermaye Transferleri |
+| 7 | 2 | 9 | 1 | Diğer Sermaye Transferleri |
+| 7 | 2 | 9 | 8 | Türk Kültür Varlığının Korunması ve Tanıtımı Giderleri |
+| 7 | 2 | 9 | 9 | Siyasi Tanıtma Giderleri |
+| 8 |  |  |  | BORÇ VERME |
+| 8 | 1 |  |  | YURTİÇİ BORÇ VERME |
+| 8 | 1 | 1 |  | Genel Bütçeye Borç Verme |
+| 8 | 1 | 1 | 01 | Genel Bütçeye Borç Verme |
+| 8 | 1 | 2 |  | Özel Bütçeli İdarelere Borç Verme |
+| 8 | 1 | 2 | 1 | Öğrenci Seçme ve Yerleştirme Merkezi'ne |
+| 8 | 1 | 2 | 2 | Atatürk Kültür, Dil Tarih Yüksek Kurumu Başkanlığı'na |
+| 8 | 1 | 2 | 3 | Atatürk Araştırma Merkezi'ne |
+| 8 | 1 | 2 | 4 | Atatürk Kültür Merkezi'ne |
+| 8 | 1 | 2 | 5 | Türk Dil Kurumu Başkanlığı'na |
+| 8 | 1 | 2 | 6 | Türk Tarih Kurumu Başkanlığı'na |
+| 8 | 1 | 2 | 7 | Türkiye ve Ortadoğu Amme İdaresi Enstitüsü'ne |
+| 8 | 1 | 2 | 8 | Türkiye Bilimsel ve Teknik Araştırma Kurumu Başkanlığı'na |
+| 8 | 1 | 2 | 9 | Türkiye Bilimler Akademisi Başkanlığı'na |
+| 8 | 1 | 2 | 10 | Türkiye Adalet Akademisi Başkanlığı'na |
+| 8 | 1 | 2 | 11 | Avrupa Birliği Eğitim ve Gençlik Programları Merkezi Başkanlığı'na |
+| 8 | 1 | 2 | 12 | Çalışma ve Sosyal Güvenlik Eğitim Merkezi Başkanlığı'na |
+| 8 | 1 | 2 | 13 | Kredi ve Yurtlar Kurumu Genel Müdürlüğü'ne |
+| 8 | 1 | 2 | 14 | Gençlik ve Spor Genel Müdürlüğü'ne |
+| 8 | 1 | 2 | 15 | Devlet Tiyatroları Genel Müdürlüğü'ne |
+| 8 | 1 | 2 | 16 | Devlet Opera ve Balesi Genel Müdürlüğü'ne |
+| 8 | 1 | 2 | 17 | Orman Genel Müdürlüğü'ne |
+| 8 | 1 | 2 | 18 | Vakıflar Genel Müdürlüğü'ne |
+| 8 | 1 | 2 | 19 | Hudut ve Sahiller Sağlık Genel Müdürlüğü'ne |
+| 8 | 1 | 2 | 20 | Türkiye Muhasebe Standartları Kuruluna |
+| 8 | 1 | 2 | 21 | Türk Akreditasyon Kurumu'na |
+| 8 | 1 | 2 | 22 | Türk Standartları Enstitüsü'ne |
+| 8 | 1 | 2 | 23 | Milli Prodüktivite Merkezi'ne |
+| 8 | 1 | 2 | 24 | Türk Patent Enstitüsü'ne |
+| 8 | 1 | 2 | 25 | Türkiye Sanayi Sevk ve İdare Entitüsü'ne |
+| 8 | 1 | 2 | 26 | Ulusal Bor Araştırma Enstitüsü'ne |
+| 8 | 1 | 2 | 27 | Türkiye Atom Enerjisi Kurumu'na |
+| 8 | 1 | 2 | 28 | Savunma Sanayi Müsteşarlığı'na |
+| 8 | 1 | 2 | 29 | MSB Akaryakıt İkmal ve NATO POL Tesisleri İşletme Başkanlığı'na |
+| 8 | 1 | 2 | 30 | Küçük ve Orta Ölçekli Sanayi Geliştirme ve Destekleme İdaresi Başkanlığı'na |
+| 8 | 1 | 2 | 31 | İhracatı Geliştirme Etüd Merkezi Başkanlığı'na |
+| 8 | 1 | 2 | 32 | Türk İşbirliği ve Kalkınma İdaresi Başkanlığı'na |
+| 8 | 1 | 2 | 33 | Özel Çevre Koruma Kurumu Başkanlığı'na |
+| 8 | 1 | 2 | 34 | GAP Bölge Kalkınma İdaresi Başkanlığı'na |
+| 8 | 1 | 2 | 35 | Özelleştirme İdaresi Başkanlığı'na |
+| 8 | 1 | 2 | 36 | Toplu Konut İdaresi Başkanlığı'na |
+| 8 | 1 | 2 | 37 | Arsa Ofisi Genel Müdürlüğü'ne |
+| 8 | 1 | 2 | 38 | Doğal Afet Sigortaları Kurumu'na |
+| 8 | 1 | 2 | 39 | Elektrik İşleri Etüd İdaresi Genel Müdürlüğü'ne |
+| 8 | 1 | 2 | 40 | Maden Tetkik ve Arama Genel Müdürlüğü'ne |
+| 8 | 1 | 2 | 41 | Ceza ve İnfaz Kurumları ile Tutukevleri İş Yurtları Kurumu'na |
+| 8 | 1 | 2 | 42 | Adli Tıp Kurumu Başkanlığı'na |
+| 8 | 1 | 2 | 43 | Refik Saydam Hıfzıssıhha Merkezi Başkanlığı'na |
+| 8 | 1 | 2 | 44 | Yüksek İhtisas ve Araştırma Hastanesi 'ne |
+| 8 | 1 | 2 | 45 | Milli Piyango İdaresi Genel Müdürlüğü'ne |
+| 8 | 1 | 2 | 46 | Spor-Toto Genel Müdürlüğü'ne |
+| 8 | 1 | 2 | 49 | Sivil Havacılık Genel Müdürlüğü'ne |
+| 8 | 1 | 3 |  | Düzenleyici ve Denetleyici Kurumlara Borç Verme |
+| 8 | 1 | 3 | 1 | Radyo ve Televizyon Üst Kurulu'na |
+| 8 | 1 | 3 | 2 | Telekomünikasyon Kurumu'na |
+| 8 | 1 | 3 | 3 | Sermaye Piyasası Kurulu'na |
+| 8 | 1 | 3 | 4 | Bankacılık Düzenleme ve Denetleme Kurumu'na |
+| 8 | 1 | 3 | 5 | Enerji Piyasası Düzenleme Kurumu'na |
+| 8 | 1 | 3 | 6 | Kamu İhale Kurumu'na |
+| 8 | 1 | 3 | 7 | Rekabet Kurumu'na |
+| 8 | 1 | 3 | 8 | Şeker Kurumuı'na |
+| 8 | 1 | 3 | 9 | Tütün, Tütün Mamülleri ve Alkollü İçkiler Piyasası Düzenleme Kurumu'na |
+| 8 | 1 | 3 | 10 | Tasarruf  Mevduatı Sigorta Fonu'na |
+| 8 | 1 | 4 |  | Sosyal Güvenlik Kurumlarına Borç Verme |
+| 8 | 1 | 4 | 4 | Türkiye İş Kurumu Genel Müdürlüğü'ne |
+| 8 | 1 | 4 | 5 | Ereğli Kömür Havzası Amele Birliği Biriktirme ve Yardım Sandığı Başkanlığı'na |
+| 8 | 1 | 4 | 6 | Sosyal Güvenlik Kurumu'na |
+| 8 | 1 | 4 | 90 | Diğer Sosyal Güvenlik Kurumlarına |
+| 8 | 1 | 5 |  | Mahalli İdarelere Borç Veme |
+| 8 | 1 | 5 | 1 | İl Özel İdarelerine |
+| 8 | 1 | 5 | 2 | Belediyelere |
+| 8 | 1 | 5 | 3 | Köylere |
+| 8 | 1 | 5 | 4 | Mahalli İdare Birliklerine |
+| 8 | 1 | 5 | 5 | Bağlı İdarelere |
+| 8 | 1 | 6 |  | Kamu Teşebbüslerine, Döner Sermayelere, Fonlara ve Mali Kurumlara Borç Verme |
+| 8 | 1 | 6 | 1 | Gemi Sanayii'ne |
+| 8 | 1 | 6 | 2 | T.C. Devlet Demiryolları'na |
+| 8 | 1 | 6 | 3 | Tarım İşletmeleri'ne |
+| 8 | 1 | 6 | 4 | Toprak Mahsulleri Ofisi'ne |
+| 8 | 1 | 6 | 5 | Tekel'e |
+| 8 | 1 | 6 | 6 | Çay-Kur'a |
+| 8 | 1 | 6 | 7 | TEDAŞ'ne |
+| 8 | 1 | 6 | 8 | ÜAŞ'a |
+| 8 | 1 | 6 | 9 | EİAŞ'a |
+| 8 | 1 | 6 | 10 | TETAŞ'a |
+| 8 | 1 | 6 | 11 | TTK'ya |
+| 8 | 1 | 6 | 12 | Üretici Birliklerine |
+| 8 | 1 | 6 | 13 | Tarım Kredi Kooperatiflerine |
+| 8 | 1 | 6 | 14 | TŞFAŞ'ye |
+| 8 | 1 | 6 | 15 | Sümer Halı AŞ'ye |
+| 8 | 1 | 6 | 16 | MKE'ne |
+| 8 | 1 | 6 | 17 | SEKA'ya |
+| 8 | 1 | 6 | 18 | Türkiye Kömür İşletmeleri Kurumuna |
+| 8 | 1 | 6 | 19 | Et ve Balık Kurumu'na |
+| 8 | 1 | 6 | 49 | Diğer Teşebbüslere |
+| 8 | 1 | 6 | 50 | Darphane ve Damga Matbaası Genel Müdürlüğü'ne |
+| 8 | 1 | 6 | 59 | Diğer Döner Sermaye İşletmelerine |
+| 8 | 1 | 6 | 70 | Ziraat Bankası'na |
+| 8 | 1 | 6 | 71 | Kalkınma Bankası'na |
+| 8 | 1 | 6 | 72 | Eximbank'na |
+| 8 | 1 | 6 | 79 | Diğer Mali Kurumlara |
+| 8 | 1 | 6 | 80 | … Fonuna |
+| 8 | 1 | 6 | 89 | Diğer Fonlara |
+| 8 | 1 | 7 |  | Yüksek Öğretim Kurumlarına Borç Verme |
+| 8 | 1 | 7 | 1 | Yüksek Öğretim Kurulu'na |
+| 8 | 1 | 7 | 2 | Ankara Üniversitesi'ne |
+| 8 | 1 | 7 | 3 | Ortadoğu Teknik Üniversitesi'ne |
+| 8 | 1 | 7 | 4 | Hacettepe Üniversitesi'ne |
+| 8 | 1 | 7 | 5 | Gazi Üniversitesi'ne |
+| 8 | 1 | 7 | 6 | İstanbul Üniversitesi'ne |
+| 8 | 1 | 7 | 7 | İstanbul Teknik Üniversitesi'ne |
+| 8 | 1 | 7 | 8 | Boğaziçi Üniversitesi'ne |
+| 8 | 1 | 7 | 9 | Marmara Üniversitesi'ne |
+| 8 | 1 | 7 | 10 | Yıldız Teknik Üniversitesi'ne |
+| 8 | 1 | 7 | 11 | Mimar Sinan Üniversitesi'ne |
+| 8 | 1 | 7 | 12 | Ege Üniversitesi'ne |
+| 8 | 1 | 7 | 13 | Dokuz Eylül Üniversitesi'ne |
+| 8 | 1 | 7 | 14 | Trakya Üniversitesi'ne |
+| 8 | 1 | 7 | 15 | Uludağ Üniversitesi'ne |
+| 8 | 1 | 7 | 16 | Anadolu Üniversitesi'ne |
+| 8 | 1 | 7 | 17 | Selçuk Üniversitesi'ne |
+| 8 | 1 | 7 | 18 | Akdeniz Üniversitesi'ne |
+| 8 | 1 | 7 | 19 | Erciyes Üniversitesi'ne |
+| 8 | 1 | 7 | 20 | Cumhuriyet Üniversitesi'ne |
+| 8 | 1 | 7 | 21 | Çukurova Üniversitesi'ne |
+| 8 | 1 | 7 | 22 | Ondokuz Mayıs Üniversitesi'ne |
+| 8 | 1 | 7 | 23 | Karadeniz Teknik Üniversitesi'ne |
+| 8 | 1 | 7 | 24 | Atatürk Üniversitesi'ne |
+| 8 | 1 | 7 | 25 | İnönü Üniversitesi'ne |
+| 8 | 1 | 7 | 26 | Fırat Üniversitesi'ne |
+| 8 | 1 | 7 | 27 | Dicle Üniversitesi'ne |
+| 8 | 1 | 7 | 28 | Yüzüncüyıl Üniversitesi'ne |
+| 8 | 1 | 7 | 29 | Gaziantep Üniversitesi'ne |
+| 8 | 1 | 7 | 30 | İzmir Yüksek Teknoloji Enstitüsü'ne |
+| 8 | 1 | 7 | 31 | Gebze Yüksek Teknoloji Enstitüsü'ne |
+| 8 | 1 | 7 | 32 | Harran Üniversitesi'ne |
+| 8 | 1 | 7 | 33 | Süleyman Demirel Üniversitesi'ne |
+| 8 | 1 | 7 | 34 | Adnan Menderes Üniversitesi'ne |
+| 8 | 1 | 7 | 35 | Zonguldak Karaelmas Üniversitesi'ne |
+| 8 | 1 | 7 | 36 | Mersin Üniversitesi'ne |
+| 8 | 1 | 7 | 37 | Pamukkale Üniversitesi'ne |
+| 8 | 1 | 7 | 38 | Balıkesir Üniversitesi'ne |
+| 8 | 1 | 7 | 39 | Kocaeli Üniversitesi'ne |
+| 8 | 1 | 7 | 40 | Sakarya Üniversitesi'ne |
+| 8 | 1 | 7 | 41 | Celal Bayar Üniversitesi'ne |
+| 8 | 1 | 7 | 42 | Abant İzzet Baysal Üniversitesi'ne |
+| 8 | 1 | 7 | 43 | Mustafa Kemal Üniversitesi'ne |
+| 8 | 1 | 7 | 44 | Afyon Kocatepe Üniversitesi'ne |
+| 8 | 1 | 7 | 45 | Kafkas Üniversitesi'ne |
+| 8 | 1 | 7 | 46 | Çanakkale 18 Mart Üniversitesi'ne |
+| 8 | 1 | 7 | 47 | Niğde Üniversitesi'ne |
+| 8 | 1 | 7 | 48 | Dumlupınar Üniversitesi'ne |
+| 8 | 1 | 7 | 49 | Gaziosmanpaşa Üniversitesi'ne |
+| 8 | 1 | 7 | 50 | Muğla Üniversitesi'ne |
+| 8 | 1 | 7 | 51 | Kahramanmaraş Sütçü İmam Üniversitesi'ne |
+| 8 | 1 | 7 | 52 | Kırıkkale Üniversitesi'ne |
+| 8 | 1 | 7 | 53 | Eskişehir Osmangazi Üniversitesi'ne |
+| 8 | 1 | 7 | 54 | Galatasaray Üniversitesi'ne |
+| 8 | 1 | 7 | 55 | Ahi Evran Üniversitesi'ne |
+| 8 | 1 | 7 | 56 | Kastamonu Üniversitesi'ne |
+| 8 | 1 | 7 | 57 | Düzce Üniversitesi'ne |
+| 8 | 1 | 7 | 58 | Mehmet Akif Ersoy Üniversitesi'ne |
+| 8 | 1 | 7 | 59 | Uşak Üniversitesi'ne |
+| 8 | 1 | 7 | 60 | Rize Üniversitesi'ne |
+| 8 | 1 | 7 | 61 | Namık Kemal Üniversitesi'ne |
+| 8 | 1 | 7 | 62 | Erzincan Üniversitesi'ne |
+| 8 | 1 | 7 | 63 | Aksaray Üniversitesi'ne |
+| 8 | 1 | 7 | 64 | Giresun Üniversitesi'ne |
+| 8 | 1 | 7 | 65 | Hitit Üniversitesi'ne |
+| 8 | 1 | 7 | 66 | Bozok Üniversitesi'ne |
+| 8 | 1 | 7 | 67 | Adıyaman Üniversitesi'ne |
+| 8 | 1 | 7 | 68 | Ordu Üniversitesi'ne |
+| 8 | 1 | 7 | 69 | Amasya Üniversitesi'ne |
+| 8 | 1 | 7 | 70 | Karamanoğlu Mehmetbey Üniversitesi'ne |
+| 8 | 1 | 7 | 71 | Ağrı Dağı Üniversitesi'ne |
+| 8 | 1 | 7 | 72 | Sinop Üniversitesi'ne |
+| 8 | 1 | 7 | 73 | Siirt Üniversitesi'ne |
+| 8 | 1 | 7 | 74 | Nevşehir Üniversitesi'ne |
+| 8 | 1 | 7 | 75 | Karabük Üniversitesi'ne |
+| 8 | 1 | 7 | 76 | Kilis Yedi Aralık Üniversitesi'ne |
+| 8 | 1 | 7 | 77 | Çankırı Karatekin Üniversitesi'ne |
+| 8 | 1 | 7 | 78 | Artvin Çoruh Üniversitesi'ne |
+| 8 | 1 | 7 | 79 | Bilecik Üniversitesi'ne |
+| 8 | 1 | 7 | 80 | Bitlis Eren Üniversitesi'ne |
+| 8 | 1 | 7 | 81 | Kırklareli Üniversitesi'ne |
+| 8 | 1 | 7 | 82 | Osmaniye Korkut Ata Üniversitesi'ne |
+| 8 | 1 | 7 | 83 | Bingöl Üniversitesi'ne |
+| 8 | 1 | 7 | 84 | Muş Alparslan Üniversitesi'ne |
+| 8 | 1 | 7 | 85 | Mardin Artuklu Üniversitesi'ne |
+| 8 | 1 | 7 | 86 | Batman Üniversitesi'ne |
+| 8 | 1 | 8 |  | Yüksek Öğretim Kurumlarına Borç Verme |
+| 8 | 1 | 8 | 1 | Yüksek Öğretim Kurumlarına Borç Verme |
+| 8 | 1 | 9 |  | Diğer Yurtiçi Borç Verme |
+| 8 | 1 | 9 | 1 | Dernek, Birlik, Kurum, Kuruluş, Sandık vb. Kuruluşlara |
+| 8 | 1 | 9 | 2 | Vakıf Üniversitelerine |
+| 8 | 1 | 9 | 3 | Diğer Kamu Kurum ve Kuruluşlarına |
+| 8 | 1 | 9 | 4 | Kamu Ortaklıklarına |
+| 8 | 1 | 9 | 5 | Özel Teşebbüslere |
+| 8 | 1 | 9 | 6 | Hane Halklarına |
+| 8 | 1 | 9 | 90 | Diğer |
+| 8 | 2 |  |  | YURTDIŞI BORÇ VERME |
+| 8 | 2 | 1 |  | Dış Ülkelere Yapılan Yardımlar |
+| 8 | 2 | 1 | 1 | Kuzey Kıbrıs Türk Cumhuriyeti'ne |
+| 8 | 2 | 1 | 90 | Diğer Ülkelere |
+| 8 | 2 | 2 |  | Uluslararası Kuruluşlara Yapılan Ödemeler |
+| 8 | 2 | 2 | 1 | Uluslararası Kuruluşlara Yapılan Ödemeler |
+| 8 | 2 | 3 |  | Uluslarüstü Kuruluşlara |
+| 8 | 2 | 3 | 1 | Uluslarüstü Kuruluşlara |
+| 8 | 2 | 9 |  | Diğer Dışarıya Borç Verme |
+| 8 | 2 | 9 | 1 | Diğer Dışarıya Borç Verme |
+| 9 |  |  |  | YEDEK ÖDENEKLER |
+| 9 | 1 |  |  | PERSONEL GİDERLERİNİ KARŞILAMA ÖDENEĞİ |
+| 9 | 1 | 1 |  | Personel Giderlerini Karşılama Ödeneği |
+| 9 | 1 | 1 | 1 | Personel Giderlerini Karşılama Ödeneği |
+| 9 | 2 |  |  | KUR FARKLARINI KARŞILAMA ÖDENEĞİ |
+| 9 | 2 | 1 |  | Kur Farklarını Karşılama Ödeneği |
+| 9 | 2 | 1 | 1 | Kur Farklarını Karşılama Ödeneği |
+| 9 | 3 |  |  | YATIRIMLARI HIZLANDIRMA ÖDENEĞİ |
+| 9 | 3 | 1 |  | Yatırımları Hızlandırma Ödeneği |
+| 9 | 3 | 1 | 1 | Yatırımları Hızlandırma Ödeneği |
+| 9 | 4 |  |  | ÖNGÖRÜLMEYEN GİDERLER ÖDENEĞİ |
+| 9 | 4 | 1 |  | Öngörülmeyen Giderler Ödeneği |
+| 9 | 4 | 1 | 1 | Öngörülmeyen Giderler Ödeneği |
+| 9 | 5 |  |  | DOĞAL AFET GİDERLERİNİ KARŞILAMA ÖDENEĞİ |
+| 9 | 5 | 1 |  | Doğal Afet Giderlerini Karşılama Ödeneği |
+| 9 | 5 | 1 | 1 | Doğal Afet Giderlerini Karşılama Ödeneği |
+| 9 | 6 |  |  | YEDEK ÖDENEK |
+| 9 | 6 | 1 |  | Yedek Ödenek |
+| 9 | 6 | 1 | 1 | Yedek Ödenek |
+| 9 | 7 |  |  | YENİ KURULACAK DAİRE VE İDARELERİN İHTİYAÇLARINI KARŞILAMA ÖDENEĞİ |
+| 9 | 7 | 1 |  | Yeni Kurulacak Daire ve İdarelerin İhtiyaçlarını Karşılama Ödeneği |
+| 9 | 7 | 1 | 1 | Yeni Kurulacak Daire ve İdarelerin İhtiyaçlarını Karşılama Ödeneği |
+| 9 | 8 |  |  | MÜLTECİ VE GÖÇMEN GİDERLERİ ÖDENEĞİ |
+| 9 | 8 | 1 |  | Mülteci ve Göçmen Giderleri Ödeneği |
+| 9 | 8 | 1 | 1 | Mülteci ve Göçmen Giderleri Ödeneği |
+| 9 | 9 |  |  | DİĞER YEDEK ÖDENEKLER |
+| 9 | 9 | 1 |  | Diğer Yedek Ödenekler |
+| 9 | 9 | 1 | 2 | İlama Bağlı Borçları Karşılama Ödeneği |
+| 9 | 9 | 1 | 3 | Özellikli Giderleri Karşılama Ödeneği |

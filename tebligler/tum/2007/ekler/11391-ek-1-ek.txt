@@ -1,0 +1,64 @@
+KAYNAK: https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/9.5.11391-Ek.xls
+ADI: GEMİLERDE BULUNAN GMDSS (KÜRESEL DENİZ TEHLİKE VE GÜVENLİK SİSTEMİ) TEÇHİZATINA KIYIDA BAKIM HİZMETİ VERECEK FİRMALARIN UYMAKLA YÜKÜMLÜ OLDUKLARI HUSUSLARA İLİŞKİN TEBLİĞ — EK: Ek-4 İçin Tıklayınız
+ANA BELGE: tebligler/tum/2007/11391-gemilerde-bulunan-gmdss-kuresel-deniz-tehlike-ve-guvenlik-sistemi-tech.txt
+TÜR: Tebliğ (diğer) eki
+RESMÎ GAZETE: 20.06.2007 / 26558
+ALINMA: 22.12.2026
+DÖNÜŞTÜRME: openpyxl/xlrd (hücre biçimine göre); şekil ve biçim için kaynak dosyaya bakınız
+DOSYA SHA-256: 2bceef5cbce62cc0abdd7b1e83eee48c14770a4fcbb05aba1a4b13f78e1e6b94
+
+## Sayfa: epirb
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 | S11 | S12 | S13 | S14 | S15 | S16 | S17 | S18 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  |  | EPIRB |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | 406 MHz TÜRK TEHLİKE BİKINI KAYIT KARTI |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | 406 MHz Turkish Distress Beacon Registration Card |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 1- BEACON BİLGİLERİ - Beacon Data : |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Bikın Üreticisi - Beacon Manufacturer : |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Bikın Modeli - Beacon Model : |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Bikın Aktivasyon Methodu - Beacon Activation Method : |  |  |  |  |  |  |  |  |  |  | CAT0  (bilgi yok - no data provided) |  |  |  |  |  |  |
+|  | CAT1  (otomatik yada el ile - otomatic or manual) |  |  |  |  |  |  |  |  |  | CAT2  (sadece el ile - manual only) |  |  |  |  |  |  |
+| Bikın Yer Bulma Aygıtı - Beacon Homing Device : |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | 121,5 MHz |  |  |  | S -SART |  |  |  | O - (Diğer - Other) |  |  |  |  | N - (Hiçbiri - None) |  |  |  |
+|  |  | 15 KARAKTERDEN OLUŞAN BİKIN TANINMA KODU (Hexadecimal kod) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | 15 Character Beacon Identification Code (Hexadecimal code) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 |  |
+| 2- KULLANICI BİLGİLERİ (Araç Sahibi veya İşleteni)  - Owner / Operator Information : |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Sahibi - Owner Name : |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Adres - Address : |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Şehir - City : |  |  |  |  |  |  |  |  | Semt - Province: |  |  |  |  |  |  |  |
+|  | Posta kodu - Postal code : |  |  |  |  |  |  |  |  | Ülke - Country : |  |  |  |  |  |  |  |
+| Telefon 1 - Telephone 1 : |  |  |  |  |  |  |  |  |  | Faks 1 - Fax 1 : |  |  |  |  |  |  |  |
+| Telefon 2 - Telephone 2 : |  |  |  |  |  |  |  |  |  | Faks 2 - Fax 2 : |  |  |  |  |  |  |  |
+| E-mail : |  |  |  |  |  |  |  |  |  | Diğer - Other : |  |  |  |  |  |  |  |
+| 3- GEMİ BİLGİLERİ - Vessel Information : |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Tipi - Type : |  |  | Yelkenli - Sail |  |  |  | Motorlu Balıkçı - Power Fishing |  |  |  |  |  |  | Motorlu Römorkör - Power Tug |  |  |  |
+|  | Motorlu Yük Gemisi - Power Cargo |  |  |  |  |  |  | Motorlu Tanker - Power Tanker |  |  |  |  |  |  |  |  |  |
+|  | Motorlu Gezi teknesi - Power Pleasure Craft |  |  |  |  |  |  |  |  | Motorlu Diğer Tipteki Deniz Taşıtları - Power Other |  |  |  |  |  |  |  |
+| Gemi Adı - Vessel Name : |  |  |  |  |  |  |  |  |  |  |  |  | MMSI : |  |  |  |  |
+| Çağrı Adı - Call Sign : |  |  |  |  |  |  |  | Sicil Numarası - Official Reg. Number : |  |  |  |  |  |  |  |  |  |
+| Tam Boy - LOA : |  |  |  |  |  | m |  | Maksimun Kapasite - Max. Capacity : |  |  |  |  |  |  |  |  | kişi |
+| Gemi Borda ve Üst Yapı Renkleri - Color of Vessel : |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Can Kurtarma Aracı Sayısı - Number of Survival Crafts/Equipments : |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Can Kurtarma Botu - Life Boat : |  |  |  |  |  |  |  |  | Can Kurtarma Salı - Life Raft : |  |  |  |  |  |  |  |  |
+| Diğer - Other : |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Sefer Kayıt Cihazı Var mı? - Equipped with Voyage Data Recorder? : |  |  |  |  |  |  |  |  |  |  |  |  | Evet - Yes |  |  | Hayır - No |  |
+| Telsiz/Haberleşme Aygıtı - Radio Equipment : |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | VHF |  |  | HF |  |  | MF |  |  | SSB |  |  | Diğer - Other |  |  |  |  |
+| Inmarsat No : |  |  |  |  |  |  |  | Gemi Telefon No - Cellular Number : |  |  |  |  |  |  |  |  |  |
+| 4- ACİL ERİŞİM BİLGİLERİ - Emergency Contact Information : |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Acil Erişim 1 - Emergency Primary Contact : |  |  |  |  |  |  |  |  |  | Acil Erişim 2 - Emergency Alternate Contact : |  |  |  |  |  |  |  |
+| Adı/Soyadı - Name : |  |  |  |  |  |  |  |  |  | Adı/Soyadı - Name : |  |  |  |  |  |  |  |
+| Telefonlar - Telephones : |  |  |  |  |  |  |  |  |  | Telefonlar - Telephones : |  |  |  |  |  |  |  |
+| Cep  - Mobile : |  |  |  |  |  |  |  |  |  | Cep  - Mobile : |  |  |  |  |  |  |  |
+| İş - Work : |  |  |  |  |  |  |  |  |  | İş - Work : |  |  |  |  |  |  |  |
+| İş harici - Rest hours : |  |  |  |  |  |  |  |  |  | İş harici - Rest hours : |  |  |  |  |  |  |  |
+| Faks - Fax : |  |  |  |  |  |  |  |  |  | Faks - Fax : |  |  |  |  |  |  |  |
+| E-mail : |  |  |  |  |  |  |  |  |  | E-mail : |  |  |  |  |  |  |  |
+| Diğer - Other : |  |  |  |  |  |  |  |  |  | Diğer - Other : |  |  |  |  |  |  |  |
+| Tarih - Date : |  |  | / | / |  |  |  |  | İmza - Signature : |  |  |  |  |  |  |  |  |
+|  | Denizcilik Müsteşarlığı |  |  |  |  |  |  |  |  |  | Tel : | (+90 312) 231 91 05 - 232 47 83 - 231 33 74 |  |  |  |  |  |
+|  | Ana Arama Kurtarma Koordinasyon Merkezi |  |  |  |  |  |  |  |  |  | Faks : | (+90 312) 232 08 23 - 231 29 02 |  |  |  |  |  |
+|  | GMK Bulv. No:128/A 06570 |  |  |  |  |  |  |  |  |  | E-Posta : | trmrcc@denizcilik.gov.tr |  |  |  |  |  |
+|  | Maltepe / ANKARA |  |  |  |  |  |  |  |  |  | Web Adresi : | http://www.denizcilik.gov.tr/aakkm%20web/tescilformlari.htm |  |  |  |  |  |

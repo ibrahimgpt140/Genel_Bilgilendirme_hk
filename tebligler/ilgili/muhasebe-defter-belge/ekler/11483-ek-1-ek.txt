@@ -1,0 +1,79 @@
+KAYNAK: https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/9.5.11483-Ek.xls
+ADI: DERNEKLER TARAFINDAN TUTULAN KARAR, EVRAK KAYIT, DEMİRBAŞ VE İŞLETME HESABI DEFTERLERİNDE BULUNMASI GEREKEN BİLGİLER İLE BU DEFTERLERİN ŞEKLİ HAKKINDA TEBLİĞ (TEBLİĞ NO: 2007/2) — EK: Ekleri için tıklayınız.
+ANA BELGE: tebligler/ilgili/muhasebe-defter-belge/11483-dernekler-tarafindan-tutulan-karar-evrak-kayit-demirbas-ve-isletme-hes.txt
+TÜR: Tebliğ eki
+RESMÎ GAZETE: 02.08.2007 / 26601
+ALINMA: 22.12.2026
+DÖNÜŞTÜRME: openpyxl/xlrd (hücre biçimine göre); şekil ve biçim için kaynak dosyaya bakınız
+DOSYA SHA-256: 0f4f0e63ee4e88fac5dbeba61fe807145b74b69fd85d02ad6401ecde3c91fca3
+
+## Sayfa: Karar Defteri
+
+| S1 | S2 | S3 | S4 |
+|---|---|---|---|
+| EK-1 |  |  |  |
+| Sayfa No: … |  |  |  |
+| KARAR DEFTERİ |  |  |  |
+| Kararın |  |  |  |
+| No'su | Tarihi |  | Konusu |
+| Toplantıya Katılan Üyelerin Adı ve Soyadı |  |  |  |
+| Başkan |  | : |  |
+| Üyeler |  | : |  |
+| Kararın Metni |  |  |  |
+
+## Sayfa: Evrak Gelen
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 |
+|---|---|---|---|---|---|---|
+| EK-2 |  |  |  |  |  |  |
+|  |  |  |  |  | Sayfa No: … |  |
+| EVRAK KAYIT DEFTERİ |  |  |  |  |  |  |
+| GELEN EVRAK |  |  |  |  |  |  |
+| Evrakın |  |  |  |  |  |  |
+| Kayıt Sıra No | Geldiği Kişi veya Kurum | Tarihi | Sayısı | Eki | Konusu | Muhafaza Edildiği  Dosya No |
+
+## Sayfa: Evrak Giden
+
+| S1 | S2 | S3 | S4 | S5 | S6 |
+|---|---|---|---|---|---|
+| EK-3 |  |  |  |  |  |
+| Sayfa No: … |  |  |  |  |  |
+| EVRAK KAYIT DEFTERİ |  |  |  |  |  |
+| GİDEN EVRAK |  |  |  |  |  |
+| Evrakın |  |  |  |  |  |
+| Kayıt Sıra No | Gönderildiği Kişi veya Kurum | Tarihi | Eki | Konusu | Muhafaza Edildiği  Dosya No |
+
+## Sayfa: Demirbaş
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 |
+|---|---|---|---|---|---|---|---|---|
+| EK-4 |  |  |  |  |  |  |  |  |
+| Sayfa No: … |  |  |  |  |  |  |  |  |
+| DEMİRBAŞ DEFTERİ |  |  |  |  |  |  |  |  |
+| Sıra No | Cinsi, Şekli ve Vasıfları | Adedi | Edinme Şekli | Edinme Tarihi | Kullanıldığı Yer | İmha/Satış/Hibe Kararının Tarih ve Sayısı | Verildiği Yer | Açıklama |
+
+## Sayfa: İşletme Gider
+
+| S1 | S2 | S3 | S4 | S5 |
+|---|---|---|---|---|
+| EK-5 |  |  |  |  |
+| Sayfa No: … |  |  |  |  |
+| İŞLETME HESABI DEFTERİ |  |  |  |  |
+| GİDER |  |  |  |  |
+| Sıra No | Alınan Fatura veya Belgenin |  | Açıklama | Miktarı/ Tutarı      (YTL) |
+|  | Tarihi | No'su |  |  |
+|  |  |  | Nakli Toplam |  |
+| Toplam |  |  |  |  |
+
+## Sayfa: İşletme Gelir
+
+| S1 | S2 | S3 | S4 | S5 |
+|---|---|---|---|---|
+| EK-6 |  |  |  |  |
+| Sayfa No: … |  |  |  |  |
+| İŞLETME HESABI DEFTERİ |  |  |  |  |
+| GELİR |  |  |  |  |
+| Sıra No | Alındı Belgesi veya Banka Dekontunun |  | Açıklama | Miktarı/ Tutarı      (YTL) |
+|  | Tarihi | Sıra No |  |  |
+|  |  |  | Nakli Toplam |  |
+| Toplam |  |  |  |  |

@@ -1,0 +1,346 @@
+KAYNAK: https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.39297-Ek.xlsx
+ADI: MERKEZİ YÖNETİM KAPSAMINDAKİ KAMU İDARELERİNİN KESİN HESAPLARININ DÜZENLENMESİNE İLİŞKİN USUL VE ESASLAR HAKKINDA YÖNETMELİK — EK: Ekler için tıklayınız
+ANA BELGE: yonetmelikler/tum/kurum/2022/39297-merkezi-yonetim-kapsamindaki-kamu-idarelerinin-kesin-hesaplarinin-duze.txt
+TÜR: Kurum yönetmeliği (diğer) eki
+RESMÎ GAZETE: 20.01.2022 / 31725
+ALINMA: 22.12.2026
+DÖNÜŞTÜRME: openpyxl/xlrd (hücre biçimine göre); şekil ve biçim için kaynak dosyaya bakınız
+DOSYA SHA-256: 8860d82abb6c1ceea0f3f3cab9e7f6d38f2e1b9a77334a694bede35667b04215
+
+## Sayfa: İçindekiler
+
+| S1 | S2 | S3 |
+|---|---|---|
+| İÇİNDEKİLER |  |  |
+| 1 | BÜTÇE UYGULAMA SONUÇLARI CETVELİ | A-B |
+| 2 | EKONOMİK SINIFLANDIRMAYA GÖRE BÜTÇE GİDERLERİ CETVELİ (BİRİNCİ DÜZEY) | A-1 |
+| 3 | EKONOMİK SINIFLANDIRMAYA GÖRE BÜTÇE GİDERLERİ CETVELİ (İKİNCİ DÜZEY) | A-2 |
+| 4 | PROGRAM BAZINDA BÜTÇE GİDERLERİ CETVELİ | A-3 |
+| 5 | PROGRAM VE EKONOMİK SINIFLANDIRMA DÜZEYİNDE BÜTÇE GİDERLERİ CETVELİ | A-4 |
+| 6 | KURUMSAL SINIFLANDIRMAYA GÖRE BÜTÇE GİDERLERİ CETVELİ | A-5 |
+| 7 | FİNANSMAN TİPİ SINIFLANDIRMAYA GÖRE BÜTÇE GİDERLERİ CETVELİ | A-6 |
+| 8 | BÜTÇE GİDERLERİ KESİN HESAP CETVELİ | A-7 |
+| 9 | PROGRAM VE EKONOMİK SINIFLANDIRMAYA GÖRE ÖDENEK ÜSTÜ BÜTÇE GİDERLERİ CETVELİ | A-8 |
+| 10 | GEÇEN YILDAN DEVREDEN ÖDENEKLER CETVELİ | A-9 |
+| 11 | KARŞILAŞTIRMALI BÜTÇE GİDERLERİ KESİN HESAP CETVELİ | A-10 |
+| 12 | BÜTÇE GİDERLERİ KESİN HESAP CETVELİ AÇIKLAMASI | A-11 |
+| 13 | BÜTÇE GELİRLERİ KESİN HESAP CETVELİ | B-1 |
+| 14 | BÜTÇE GELİRLERİ KESİN HESAP CETVELİ | B-2 |
+| 15 | FİNANSMAN CETVELİ | B-3 |
+| 16 | ŞARTLI BAĞIŞ VE YARDIMLAR İLE ÖZEL GELİRLER CETVELİ | B-4 |
+| 17 | KARŞILAŞTIRMALI BÜTÇE GELİRLERİ KESİN HESAP CETVELİ | B-5 |
+| 18 | BÜTÇE GELİRLERİ KESİN HESAP CETVELİ AÇIKLAMASI | B-6 |
+| 19 | KURUM GEÇİCİ MİZAN | C-1 |
+| 20 | KURUM KESİN MİZAN | C-2 |
+| 21 | YIL İÇİNDE SİLİNEN KAMU ALACAKLARI CETVELİ | C-3 |
+| 22 | KESİNLEŞEN SAYIŞTAY İLAMLARI UYGULAMA SONUÇLARI CETVELİ | C-4 |
+| 23 | KESİNLEŞEN SAYIŞTAY İLAMLARI UYGULAMA SONUÇLARI CETVELİ (YABANCI PARA) | C-4/YP |
+| 24 | BAKANLAR VE ÜST YÖNETİCİLER CETVELİ | C-5 |
+| 25 | İDARE TAŞINIR MAL YÖNETİMİ AYRINTILI HESAP CETVELİ | Örnek No: 16 |
+| 26 | İDARE TAŞINIR MAL YÖNETİM HESABI İCMAL CETVELİ | Örnek No: 17 |
+
+## Sayfa: İmzalı Sayfa
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 |
+|---|---|---|---|---|---|---|
+| BÜTÇE UYGULAMA SONUÇLARI CETVELİ |  |  |  |  |  |  |
+|  |  |  |  |  |  | YILI: |
+| KURUMU: |  |  |  |  |  | (TL) |
+| BÜTÇE GİDERLERİ KESİN HESAP İCMALİ |  |  |  |  |  |  |
+| PROGRAM KODU | PROGRAM ADI | BÜTÇE BAŞLANGIÇ ÖDENEĞİ | TOPLAM ÖDENEK | BÜTÇE GİDERİ | ÖDENEK ÜSTÜ GİDER | KULLANILMAYAN ÖDENEK |
+| GENEL TOPLAM |  |  |  |  |  |  |
+| BÜTÇE GELİRLERİ KESİN HESAP İCMALİ |  |  |  |  |  |  |
+| KODU | ADI | BÜTÇE GELİRİ TAHMİNİ | TAHAKKUK | BÜTÇE GELİRİ | BÜTÇE GELİRLERİNDEN RED VE İADELER | NET BÜTÇE GELİRİ |
+| GENEL TOPLAM |  |  |  |  |  |  |
+| İMZA |  |  |  | İMZA |  |  |
+
+## Sayfa: A1
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 |
+|---|---|---|---|---|---|---|
+| EKONOMİK SINIFLANDIRMAYA GÖRE BÜTÇE GİDERLERİ CETVELİ (BİRİNCİ DÜZEY) |  |  |  |  |  |  |
+|  |  |  |  |  |  | YILI : (TL) |
+| KURUMU: |  |  |  |  |  |  |
+| KODU | ADI | BÜTÇE BAŞLANGIÇ ÖDENEĞİ | TOPLAM ÖDENEK | BÜTÇE GİDERİ | ÖDENEK ÜSTÜ GİDER | KULLANILMAYAN ÖDENEK |
+| TOPLAM |  |  |  |  |  |  |
+|  |  |  |  |  |  | A-1 |
+
+## Sayfa: A2
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 |
+|---|---|---|---|---|---|---|
+| EKONOMİK SINIFLANDIRMAYA GÖRE BÜTÇE GİDERLERİ CETVELİ (İKİNCİ DÜZEY) |  |  |  |  |  |  |
+|  |  |  |  |  |  | YILI :  (TL) |
+| KURUMU: |  |  |  |  |  |  |
+| KODU | ADI | BÜTÇE BAŞLANGIÇ ÖDENEĞİ | TOPLAM ÖDENEK | BÜTÇE GİDERİ | ÖDENEK ÜSTÜ GİDER | KULLANILMAYAN ÖDENEK |
+| GENEL TOPLAM |  |  |  |  |  |  |
+|  |  |  |  |  |  | A-2 |
+
+## Sayfa: A3
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 | S11 | S12 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| PROGRAM BAZINDA BÜTÇE GİDERLERİ CETVELİ |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  | YILI : (TL) |
+| KURUMU: |  |  |  |  |  |  |  |  |  |  |  |
+| KODU | ADI | BÜTÇE BAŞLANGIÇ ÖDENEĞİ | GEÇEN YILDAN DEVREDEN ÖDENEK | KURUM İÇİ AKTARMALARLA EKLENEN / DÜŞÜLEN ÖDENEK | KURUM DIŞI AKTARMALARLA EKLENEN / DÜŞÜLEN ÖDENEK | YEDEK ÖDENEKTEN AKTARMALARLA EKLENEN / DÜŞÜLEN ÖDENEK | YIL İÇİNDE EKLENEN / DÜŞÜLEN ÖDENEK | TOPLAM ÖDENEK | BÜTÇE GİDERİ | ÖDENEK ÜSTÜ GİDER | KULLANILMAYAN ÖDENEK |
+| Toplam Eklenen Ödenek |  |  |  |  |  |  |  |  |  |  |  |
+| Toplam Düşülen Ödenek |  |  |  |  |  |  |  |  |  |  |  |
+| GENEL TOPLAM |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  | A-3 |
+
+## Sayfa: A4
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 | S11 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| PROGRAM VE EKONOMİK SINIFLANDIRMAYA GÖRE BÜTÇE GİDERLERİ CETVELİ |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | YILI : (TL) |
+| KURUMU: |  |  |  |  |  |  |  |  |  |  |
+| KODU | ADI | PERSONEL GİDERLERİ | SOSYAL GÜVENLİK KURUMLARINA DEVLET PRİMİ GİDERLERİ | MAL VE HİZMET ALIM GİDERLERİ | FAİZ GİDERLERİ | CARİ TRANSFERLER | SERMAYE GİDERLERİ | SERMAYE TRANSFERLERİ | BORÇ VERME | TOPLAM |
+| TOPLAM |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | A-4 |
+
+## Sayfa: A5
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 |
+|---|---|---|---|---|---|---|
+| KURUMSAL SINIFLANDIRMAYA GÖRE BÜTÇE GİDERLERİ CETVELİ |  |  |  |  |  |  |
+|  |  |  |  |  |  | YILI : (TL) |
+| KURUMU: |  |  |  |  |  |  |
+| KODU | ADI | BÜTÇE BAŞLANGIÇ ÖDENEĞİ | TOPLAM ÖDENEK | BÜTÇE GİDERİ | ÖDENEK ÜSTÜ GİDER | KULLANILMAYAN ÖDENEK |
+| TOPLAM |  |  |  |  |  |  |
+|  |  |  |  |  |  | A-5 |
+
+## Sayfa: A6
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 | S11 | S12 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| FİNANSMAN TİPİ SINIFLANDIRMAYA GÖRE BÜTÇE GİDERLERİ CETVELİ |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  | YILI : (TL) |
+| KURUMU: |  |  |  |  |  |  |  |  |  |  |  |
+| KODU | ADI | BÜTÇE BAŞLANGIÇ ÖDENEĞİ | GEÇEN YILDAN DEVREDEN ÖDENEK | KURUM İÇİ AKTARMALARLA EKLENEN / DÜŞÜLEN ÖDENEK | KURUM DIŞI AKTARMALARLA EKLENEN / DÜŞÜLEN ÖDENEK | YEDEK ÖDENEKTEN AKTARMALARLA EKLENEN / DÜŞÜLEN ÖDENEK | YIL İÇİNDE EKLENEN / DÜŞÜLEN ÖDENEK | TOPLAM ÖDENEK | BÜTÇE GİDERİ | ÖDENEK ÜSTÜ GİDER | KULLANILMAYAN ÖDENEK |
+| TOPLAM |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  | A-6 |
+
+## Sayfa: A7
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 | S11 | S12 | S13 | S14 | S15 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| BÜTÇE GİDERLERİ KESİN HESAP CETVELİ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  | YILI : (TL) |
+| KURUMU: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| PROGRAM KODU | KURUMSAL KODU | FİNANSMAN KODU | EKONOMİK KODU | ADI | BÜTÇE BAŞLANGIÇ ÖDENEĞİ | GEÇEN YILDAN DEVREDEN ÖDENEK | KURUM İÇİ AKTARMALARLA EKLENEN / DÜŞÜLEN ÖDENEK | KURUM DIŞI AKTARMALARLA EKLENEN / DÜŞÜLEN ÖDENEK | YEDEK ÖDENEKTEN AKTARMALARLA EKLENEN / DÜŞÜLEN ÖDENEK | YIL İÇİNDE EKLENEN/ DÜŞÜLEN ÖDENEK | TOPLAM ÖDENEK | BÜTÇE GİDERİ | ÖDENEK ÜSTÜ GİDER | KULLANILMAYAN ÖDENEK |
+|  |  |  |  | Kurum Adı | Kurum Toplamı | Kurum Toplamı | Kurum Toplamı | Kurum Toplamı | Kurum Toplamı | Kurum Toplamı | Kurum Toplamı | Kurum Toplamı | Kurum Toplamı | Kurum Toplamı |
+| GENEL TOPLAM |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  | A-7 |
+
+## Sayfa: A8
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 | S11 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| PROGRAM  VE  EKONOMİK  SINIFLANDIRMAYA  GÖRE ÖDENEK ÜSTÜ BÜTÇE GİDERLERİ CETVELİ |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | YILI : (TL) |
+| KURUMU: |  |  |  |  |  |  |  |  |  |  |
+| KODU | ADI | PERSONEL GİDERLERİ | SOSYAL GÜVENLİK KURUMLARINA DEVLET PRİMİ GİDERLERİ | MAL VE HİZMET ALIM GİDERLERİ | FAİZ GİDERLERİ | CARİ TRANSFERLER | SERMAYE GİDERLERİ | SERMAYE TRANSFERLERİ | BORÇ VERME | TOPLAM |
+| TOPLAM |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | A-8 |
+
+## Sayfa: A9
+
+| S1 | S2 | S3 | S4 | S5 | S6 |
+|---|---|---|---|---|---|
+| GEÇEN YILDAN DEVREDEN ÖDENEKLER CETVELİ |  |  |  |  |  |
+|  |  |  |  |  | YILI : (TL) |
+| KURUMU: |  |  |  |  |  |
+| EKONOMİK KODU | ADI | ÖZEL ÖDENEK | ŞARTLI BAĞIŞ VE YARDIMLAR | BÜTÇE KANUNU VE İLGİLİ KANUNLARI GEREĞİ DEVREDEN DİĞER ÖDENEKLER | TOPLAM |
+| GENEL TOPLAM |  |  |  |  |  |
+|  |  |  |  |  | A-9 |
+
+## Sayfa: A10
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 | S11 | S12 | S13 | S14 | S15 | S16 | S17 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| KARŞILAŞTIRMALI BÜTÇE GİDERLERİ CETVELİ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | YILI : 1000 TL |
+| KURUMU: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| EKONOMİK KODU | ADI | BÜTÇE BAŞLANGIÇ ÖDENEĞİ |  |  |  |  | TOPLAM ÖDENEK |  |  |  |  | BÜTÇE GİDERİ |  |  |  |  |
+|  |  | (n-2) YILI | (n-1) YILI | DEĞİŞİM (%) | (n) YILI | DEĞİŞİM (%) | (n-2) YILI | (n-1) YILI | DEĞİŞİM (%) | (n) YILI | DEĞİŞİM (%) | (n-2) YILI | (n-1) YILI | DEĞİŞİM (%) | (n) YILI | DEĞİŞİM (%) |
+|  |  | (A) | (B) | B/A | (C) | C/B | (A) | (B) | B/A | (C) | C/B | (A) | (B) | B/A | (C) | C/B |
+| GENEL TOPLAM |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A-10 |
+
+## Sayfa: A11
+
+| S1 | S2 | S3 | S4 | S5 |
+|---|---|---|---|---|
+| BÜTÇE GİDERLERİ KESİN HESAP CETVELİ AÇIKLAMASI |  |  |  |  |
+|  |  |  |  | YILI : (TL) |
+| KURUMU: |  |  |  |  |
+| PROGRAM KODU | KURUMSAL KODU | FİNANSMAN KODU | EKONOMİK KODU | AÇIKLAMA |
+|  |  |  |  | A-11 |
+
+## Sayfa: B1
+
+| S1 | S2 | S3 | S4 |
+|---|---|---|---|
+| BÜTÇE GELİRLERİ KESİN HESAP CETVELİ (I) |  |  |  |
+|  |  |  | YILI : (TL) |
+| KURUMU: |  |  |  |
+| KODU | ADI | BÜTÇE GELİRİ TAHMİNİ | BÜTÇE GELİRİ |
+| BRÜT TOPLAM |  |  |  |
+| BÜTÇE GELİRLERİNDEN RED VE İADELER (-) |  |  |  |
+| NET TOPLAM |  |  |  |
+|  |  |  | B-1 |
+
+## Sayfa: B2
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 |
+|---|---|---|---|---|---|---|---|
+| BÜTÇE GELİRLERİ KESİN HESAP CETVELİ  (II) |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  | YILI : (TL) |
+| KURUMU: |  |  |  |  |  |  |  |
+| KODU | ADI | BÜTÇE GELİRİ  TAHMİNİ | TAHAKKUK | GELİR |  |  | ERTESİ YILA DEVREDİLEN  TAHAKKUK ARTIĞI |
+|  |  |  |  | BÜTÇE GELİRİ | BÜTÇE GELİRLERİNDEN RED VE İADELER | NET BÜTÇE GELİRİ |  |
+| GENEL TOPLAM |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  | B-2 |
+
+## Sayfa: B3
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 |
+|---|---|---|---|---|---|---|---|---|---|
+| FİNANSMAN CETVELİ |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  | YILI : (TL) |
+| KURUMU: |  |  |  |  |  |  |  |  |  |
+| KURUM KODU | ADI | BÜTÇE GİDERİ | GELİRLER |  |  |  |  | NET FİNANSMANDAN KARŞILANAN TUTAR | GELİR FAZLASI |
+|  |  |  | ÖZ GELİR | HAZİNE YARDIMI (CARİ) | HAZİNE YARDIMI               (SERMAYE) | HAZİNE YARDIMI (TOPLAM) | NET BÜTÇE GELİRİ |  |  |
+| TOPLAM |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  | B-3 |
+
+## Sayfa: B4
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 |
+|---|---|---|---|---|---|---|
+| ŞARTLI  BAĞIŞ VE YARDIMLAR İLE ÖZEL GELİRLER CETVELİ |  |  |  |  |  |  |
+|  |  |  |  |  |  | YILI : (TL) |
+| KURUMU: |  |  |  |  |  |  |
+| KODU | ADI | BÜTÇE GELİRİ | BÜTÇE GELİRLERİNDEN RED VE İADELER | NET BÜTÇE GELİRİ | BÜTÇE GİDERİ | ERTESİ YILA DEVREDİLEN ŞARTLI BAĞIŞ VE YARDIMLAR İLE ÖZEL GELİRLER |
+| TOPLAM |  |  |  |  |  |  |
+|  |  |  |  |  |  | B-4 |
+
+## Sayfa: B5
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 | S11 | S12 | S13 | S14 | S15 | S16 | S17 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| KARŞILAŞTIRMALI BÜTÇE GELİRLERİ  CETVELİ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | YILI : 1000 TL |  |
+| KURUMU: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| EKONOMİK KODU | ADI | BÜTÇE GELİRİ TAHMİNİ |  |  |  |  | TAHAKKUK |  |  |  |  | NET BÜTÇE GELİRİ |  |  |  |  |
+|  |  | (n-2) YILI | (n-1) YILI | DEĞİŞİM (%) | (n) YILI | DEĞİŞİM (%) | (n-2) YILI | (n-1) YILI | DEĞİŞİM (%) | (n) YILI | DEĞİŞİM (%) | (n-2) YILI | (n-1) YILI | DEĞİŞİM (%) | (n) YILI | DEĞİŞİM (%) |
+|  |  | (A) | (B) | B/A | (C) | C/B | (A) | (B) | B/A | (C) | C/B | (A) | (B) | B/A | (C) | C/B |
+| GENEL TOPLAM |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | B-5 |
+
+## Sayfa: B6
+
+| S1 | S2 | S3 |
+|---|---|---|
+| BÜTÇE GELİRLERİ KESİN HESAP CETVELİ AÇIKLAMASI |  |  |
+|  |  | YILI : (TL) |
+| KURUMU: |  |  |
+| KODU | ADI | AÇIKLAMA |
+|  |  | B-6 |
+
+## Sayfa: C1
+
+| S1 | S2 | S3 | S4 | S5 | S6 |
+|---|---|---|---|---|---|
+|  | GEÇİCİ MİZAN |  |  |  |  |
+|  |  |  |  |  | YILI : (TL) |
+| KURUMU: |  |  |  |  |  |
+| HESABIN |  | TUTARI |  | KALANI |  |
+| KODU | ADI | BORÇ | ALACAK | BORÇ | ALACAK |
+| GENEL TOPLAM |  |  |  |  |  |
+|  |  |  |  |  | C-1 |
+
+## Sayfa: C2
+
+| S1 | S2 | S3 | S4 | S5 | S6 |
+|---|---|---|---|---|---|
+|  | KESİN MİZAN |  |  |  |  |
+|  |  |  |  |  | YILI : (TL) |
+| KURUMU: |  |  |  |  |  |
+| HESABIN |  | TUTARI |  | KALANI |  |
+| KODU | ADI | BORÇ | ALACAK | BORÇ | ALACAK |
+| GENEL TOPLAM |  |  |  |  |  |
+|  |  |  |  |  | C-2 |
+
+## Sayfa: C3
+
+| S1 | S2 | S3 | S4 | S5 |
+|---|---|---|---|---|
+|  | YIL İÇİNDE SİLİNEN KAMU ALACAKLARI CETVELİ |  |  |  |
+|  |  |  |  | YILI : |
+| KURUMU: |  |  |  | (TL) |
+| KODU | ADI | 5018 S.K UYARINCA ÜST YÖNETİCİ TARAFINDAN SİLİNENLER | BÜTÇE KANUNU HÜKÜMLERİ GEREĞİNCE SİLİNENLER | SİLİNEN TOPLAM KAMU ALACAĞI |
+| TOPLAM |  |  |  |  |
+|  |  |  |  | C-3 |
+
+## Sayfa: C4
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 | S11 | S12 | S13 | S14 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| KESİNLEŞEN SAYIŞTAY İLAMLARI UYGULAMA SONUÇLARI CETVELİ |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | YILI : |  |
+| KURUMU: |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| İLİ | İDARE-KURUM / MUHASEBE BİRİMİ | İLAM YILI | İLAM NO | İLAM KESİNLEŞME YILI | BORÇ TUTARI (1) | PARA BİRİMİ | SİLME - DÜŞME TERKİN TUTARI (2) | SİLME - DÜŞME TERKİNDEN SONRA KALAN BORÇ TUTARI (3) | YILI TAHSİLAT (4) | TOPLAM TAHSİLAT (5) | ERTESİ  YILA DEVREDİLEN BORÇ TUTARI (6) | TAHSİLAT ORANLARI |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | 4/3 % | 5/3 % |
+| GENEL TOPLAM |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  | C-4 |
+
+## Sayfa: C4-YP
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 | S11 | S12 | S13 | S14 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| KESİNLEŞEN SAYIŞTAY İLAMLARI UYGULAMA SONUÇLARI CETVELİ |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  | (YABANCI PARA) |  |  |  |  |  |  | YILI : |  |
+| KURUMU: |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| İLİ | İDARE-KURUM / MUHASEBE BİRİMİ | İLAM YILI | İLAM NO | İLAM KESİNLEŞME YILI | BORÇ TUTARI (1) | PARA BİRİMİ | SİLME - DÜŞME TERKİN TUTARI (2) | SİLME - DÜŞME TERKİNDEN SONRA KALAN BORÇ TUTARI (3) | YILI TAHSİLAT (4) | TOPLAM TAHSİLAT (5) | ERTESİ  YILA DEVREDİLEN BORÇ TUTARI (6) | TAHSİLAT ORANLARI |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | 4/3 % | 5/3 % |
+| GENEL TOPLAM |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  | C-4/YP |
+
+## Sayfa: C5
+
+| S1 | S2 | S3 | S4 | S5 | S6 |
+|---|---|---|---|---|---|
+| BAKANLAR VE ÜST YÖNETİCİLER CETVELİ |  |  |  |  |  |
+| KURUMU: |  |  |  |  | YILI: |
+| BAKANIN |  |  | ÜST YÖNETİCİNİN |  |  |
+| ADI SOYADI | GÖREVE BAŞLAMA TARİHİ | GÖREVDEN AYRILMA TARİHİ | ADI SOYADI | GÖREVE BAŞLAMA TARİHİ | GÖREVDEN AYRILMA TARİHİ |
+|  |  |  |  |  | C-5 |
+
+## Sayfa: C6
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 |
+|---|---|---|---|---|---|---|---|
+| T.C Hazine ve Maliye Bakanlığı |  |  |  |  |  | Muhasaebat Genel Müdürlüğü |  |
+| İDARE TAŞINIR MAL YÖNETİMİ AYRINTILI HESAP CETVELİ |  |  |  |  |  |  |  |
+| KAMU İDARESİNİN KODU |  |  | ADI |  |  | YIL |  |
+| TAŞINIR I. DÜZEY DETAY KODU |  |  | ADI |  |  |  |  |
+| SIRA NO | TAŞINIR II. DÜZEY DETAY KODU | TAŞINIR II. DÜZEY DETAY ADI | GEÇEN YILDAN DEVREDEN | YIL İÇİNDE GİREN | TOPLAM | YIL İÇİNDE ÇIKAN | GELECEK YILA DEVREDEN |
+|  |  |  | TUTARI | TUTARI | TUTARI | TUTARI | TUTARI |
+| İDARE TOPLAMI |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  | Örnek No: 16 |
+
+## Sayfa: C7
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 |
+|---|---|---|---|---|---|---|---|
+| T.C Hazine ve Maliye Bakanlığı |  |  |  |  |  | Muhasaebat Genel Müdürlüğü |  |
+| İDARE TAŞINIR MAL YÖNETİM HESABI İCMAL CETVELİ |  |  |  |  |  |  |  |
+| KAMU İDARESİNİN KODU |  |  | ADI |  |  | YIL |  |
+| TAŞINIR HESAP KODU |  |  | ADI |  |  |  |  |
+| SIRA NO | TAŞINIR I. DÜZEY DETAY KODU | TAŞINIR I. DÜZEY DETAY ADI | GEÇEN YILDAN DEVREDEN | YIL İÇİNDE GİREN | TOPLAM | YIL İÇİNDE ÇIKAN | GELECEK YILA DEVREDEN |
+|  |  |  | TUTARI | TUTARI | TUTARI | TUTARI | TUTARI |
+| İDARE TOPLAMI |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  | Örnek No: 17 |

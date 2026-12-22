@@ -18,14 +18,14 @@ Kullanım
   python3 araclar/mevzuat/ek_tara.py --ocr-dk 30          # OCR için en çok 30 dakika (0: OCR yapma)
   python3 araclar/mevzuat/ek_tara.py --yeniden            # durum dosyasına bakmadan bağlantıları yeniden oku
 Son satır JSON özet. Gereken: requests, beautifulsoup4, markitdown, openpyxl, xlrd, LibreOffice, poppler,
-tesseract (tur, eng); rar arşivleri için unar.
+tesseract (tur, eng); rar ve zip arşivleri için unar; yedek olarak antiword.
 
 Site notları (22.12.2026): bağlantılar sayfada göreli yazılıdır ("9.5.20083-ek.pdf"); gerçek adresleri
 /mevzuatmetin/yonetmelik/ veya /mevzuatmetin/ altındadır. Bulunmayan dosya 404 yerine 200 kodlu
 /Anasayfa/ErrorPage sayfasına yönlenir. İsteklerin yaklaşık altıda biri yanıtsız kalır, yinelenir.
 """
-import argparse, concurrent.futures as cf, datetime, hashlib, heapq, json, multiprocessing, os, pathlib, re, subprocess, sys
-import tempfile, threading, time, urllib.parse, zipfile
+import argparse, concurrent.futures as cf, datetime, hashlib, heapq, json, multiprocessing, os, pathlib, re, shutil, signal
+import subprocess, sys, tempfile, threading, time, urllib.parse, zipfile
 
 import requests
 from bs4 import BeautifulSoup
@@ -192,8 +192,15 @@ def html_coz(veri):
 def soffice(yol, hedef, d):
     """Her çağrı kendi profiliyle çalışır; böylece eş zamanlı dönüştürme yapılabilir."""
     profil = pathlib.Path(tempfile.gettempdir()) / f"ek-lo-{os.getpid()}"
-    subprocess.run(["soffice", f"-env:UserInstallation=file://{profil}", "--headless", "--convert-to", hedef, "--outdir", str(d),
-                    str(yol)], capture_output=True, timeout=300)
+    p = subprocess.Popen(["soffice", f"-env:UserInstallation=file://{profil}", "--headless", "--convert-to", hedef, "--outdir", str(d),
+                          str(yol)], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, start_new_session=True)
+    try:
+        p.wait(120)
+    except subprocess.TimeoutExpired:  # bazı belgelerde LibreOffice sonsuz döngüye giriyor; alt süreçleriyle birlikte kapatılır
+        os.killpg(p.pid, signal.SIGKILL)
+        p.wait()
+        shutil.rmtree(profil, ignore_errors=True)
+        raise RuntimeError("LibreOffice süresi aşıldı")
     out = pathlib.Path(d) / (yol.stem + "." + hedef)
     if not out.exists():
         raise RuntimeError("LibreOffice dönüştüremedi")
@@ -248,8 +255,12 @@ def cevir(veri, url, derinlik=0):
                 return excel_metin(f), "openpyxl/xlrd (hücre biçimine göre)"
             except Exception:
                 return excel_metin(soffice(f, "xlsx", tempfile.mkdtemp(dir=d))), "LibreOffice ve openpyxl"
+        asil = f
         if uz != ".docx":
-            f = soffice(f, "docx", tempfile.mkdtemp(dir=d))
+            try:
+                f = soffice(f, "docx", tempfile.mkdtemp(dir=d))
+            except RuntimeError:
+                return yalin_metin(asil, uz)
         try:
             # MarkItDown büyük belgede çok yavaştır; onlar sayfa düzeninden okunur
             with zipfile.ZipFile(f) as z:
@@ -262,12 +273,26 @@ def cevir(veri, url, derinlik=0):
         dagilmis = "|" not in t and len(satir) > 30 and sum(len(x) <= 25 for x in satir) > 0.6 * len(satir)
         # Metin kutusundaki yazılar ve sekmeyle/çerçeveyle kurulmuş tablolar sayfa düzeninden okunur
         if len(norm(t)) < 40 or dagilmis or bozuk(t) or (resimli and len(norm(t)) < 300):
-            t2 = soffice(f, "pdf", tempfile.mkdtemp(dir=d)).read_bytes()
+            try:
+                t2 = soffice(f, "pdf", tempfile.mkdtemp(dir=d)).read_bytes()
+            except RuntimeError:
+                return yalin_metin(f, ".docx")
             t = pdf_metin(t2)
             if taranmis(t, t2, ofis=True) or (resimli and len(norm(t)) < 300):  # içerik görselde
                 raise OcrGerek(t2)
             return t.replace("\f", "\n"), "LibreOffice PDF çıktısı ve pdftotext"
         return t, "MarkItDown" + ("" if uz == ".docx" else " (LibreOffice ile ön dönüştürme)")
+
+
+def yalin_metin(f, uz):
+    """LibreOffice'in çeviremediği belge için yedek yol"""
+    if uz == ".docx":
+        from office_md import markitdown_metin
+        return sadelestir(markitdown_metin(f)), "MarkItDown"
+    if uz != ".doc":
+        raise RuntimeError("LibreOffice dönüştüremedi")
+    r = subprocess.run(["antiword", "-w", "0", "-m", "UTF-8.txt", str(f)], capture_output=True, timeout=120)
+    return r.stdout.decode("utf-8", "replace"), "antiword"
 
 
 def arsiv(f, d, url, derinlik, ocrla=False):

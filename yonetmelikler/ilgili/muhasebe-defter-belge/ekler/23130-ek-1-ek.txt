@@ -1,0 +1,776 @@
+KAYNAK: https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.23130-Ek.xlsx
+ADI: TÜRKİYE İŞ KURUMU MUHASEBE UYGULAMA YÖNETMELİĞİ — EK: Ekler için tıklayınız
+ANA BELGE: yonetmelikler/ilgili/muhasebe-defter-belge/23130-turkiye-is-kurumu-muhasebe-uygulama-yonetmeligi.txt
+TÜR: Kurum yönetmeliği eki
+RESMÎ GAZETE: 23.12.2016 / 29927 Mükerrer
+ALINMA: 22.12.2026
+DÖNÜŞTÜRME: openpyxl/xlrd (hücre biçimine göre); şekil ve biçim için kaynak dosyaya bakınız
+DOSYA SHA-256: b122210f86cad9a5b952d3f9adf9df379f1f7c691ad48138843a3257a7d13a47
+
+## Sayfa:  Ödeme Emri - 1
+
+| S1 |
+|---|
+| (Değişik:RG-27/12/2025-33120)(Bu değişiklik 1/1/2026 tarihinde yürürlüğe girer.) Örnek:1 |
+
+## Sayfa: MİF-2
+
+| S1 |
+|---|
+| (Değişik:RG-27/12/2025-33120)(Bu değişiklik 1/1/2026 tarihinde yürürlüğe girer.) Örnek 2 |
+
+## Sayfa: Yevmiye Defteri-3
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 | S11 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| YEVMİYE DEFTERİ |  |  |  |  |  |  |  |  |  |  |
+| Muhasebe Biriminin Kodu |  | : |  |  |  |  |  | Başlangıç Tarihi | : |  |
+| Muhasebe Biriminin Adı |  | : |  |  |  |  |  | Bitiş Tarihi | : |  |
+| Yevmiye | Yevmiye | Program Kodu |  | Kurumsal Kod | Finans Kodu | Ekonomik / Y. Hesap Kodu | Hesap Adı |  | Borç | Alacak |
+| Tarihi | Numarası |  |  |  |  |  |  |  |  |  |
+| TOPLAM |  |  |  |  |  |  |  |  |  |  |
+|  |  |  | (Değişik:RG-27/12/2025-33120)(Bu değişiklik 1/1/2026 tarihinde yürürlüğe girer.) Örnek: 3 |  |  |  |  |  |  |  |
+
+## Sayfa: Büyük Defter-4
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 | S11 | S12 | S13 | S14 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| BÜYÜK DEFTER |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| .................................................HESABI  DEFTERİ |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Muhasebe Biriminin Kodu |  | : |  |  |  |  |  |  |  |  | Başlangıç Tarihi | : |  |
+| Muhasebe Biriminin Adı |  | : |  |  |  |  |  |  |  |  | Bitiş Tarihi | : |  |
+| Hesap Kodu |  | : |  |  |  |  |  |  |  |  |  |  |  |
+| Yevmiye | Yevmiye |  | Program Kodu | Kurumsal Kod | Finans Kodu |  | Ekonomik /  Yardımcı Hesap Kodu |  | Açıklama |  |  | Borç | Alacak |
+| Tarihi | Numarası |  |  |  |  |  |  |  |  |  |  |  |  |
+| Kayıt  ve  mevcutlara  uygundur. |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | Düzenleyen |  |  |  |  |  |  |  |  | Muhasebe Yetkilisi |  |  |
+|  |  | Adı Soyadı | : |  |  |  |  | Adı Soyadı |  | : |  |  |  |
+|  |  | Tarih | : |  |  |  |  | Tarih |  | : |  |  |  |
+|  |  | İmza | : |  |  |  |  | İmza |  | : |  |  |  |
+|  |  |  |  |  |  | (Değişik:RG-27/12/2025-33120)(Bu değişiklik 1/1/2026 tarihinde yürürlüğe girer.) Örnek: 4 |  |  |  |  |  |  |  |
+
+## Sayfa: Kasa Defteri-5
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 | S11 | S12 | S13 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| KASA DEFTERİ |  |  |  |  |  |  |  |  |  |  |  |  |
+| Muhasebe Biriminin Kodu |  |  |  | : |  |  |  | Başlangıç Tarihi | : |  |  |  |
+| Muhasebe Biriminin Adı |  |  |  | : |  |  |  | Bitiş Tarihi | : |  |  |  |
+| Hesap Kodu |  |  |  | :  100 |  |  |  |  |  |  |  |  |
+| Yevmiye |  |  | Alındı Belgesi/  Vergi Dairesi Alındısı                     Sıra No |  | İşlem  Yapanın  Adı  Soyadı | AÇIKLAMA |  |  | Borç |  | Alacak |  |
+| Tarihi | Numarası |  |  |  |  | Tahsil Edilen Tutarlara ilişkin | Kime Ödendiği |  | TL | Kr | TL | Kr |
+|  |  |  |  |  |  |  | Günlük Toplam |  |  |  |  |  |
+|  |  |  |  |  |  |  | Genel Toplam |  |  |  |  |  |
+|  | .../.../...... tarihi itibariyle kasa mevcudu  ...................................................................................  olup, kayıtlarımıza uygundur. |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | Düzenleyen |  |  |  |  | Muhasebe Yetkilisi |  |  |  |  |  |
+|  |  | Adı Soyadı |  | : |  |  | Adı Soyadı | : |  |  |  |  |
+|  |  | Tarih |  | : |  |  | Tarih | : |  |  |  |  |
+|  |  | İmza |  | : |  |  | İmza | : |  | Örnek: 5 |  |  |
+
+## Sayfa: Alındı Belgesi-6
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 |
+|---|---|---|---|---|---|---|---|---|---|
+| T.C. |  | ALINDI                                                                                                BELGESİ |  |  |  |  |  |  |  |
+| .............................................. |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  | Alındı No |  | : |
+|  |  |  |  |  |  |  | Seri No |  | : |
+|  | Teslim Edenin Adı ve Soyadı/Unvanı |  | :............................................. |  |  |  | Sıra No |  | : |
+|  | T.C. / Vergi Kimlik No |  | :............................................. |  |  |  |  |  |  |
+|  | Yevmiye Tarih ve No |  | :............................................. |  |  |  |  |  |  |
+|  | Açıklama |  |  | Hesap Kodu / Adı |  |  |  | Tutarı |  |
+|  |  |  |  |  | TOPLAM |  |  |  |  |
+| Yalnız ................................................................................................................................  nakit / değer alınmıştır. |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  | Adı ve soyadı : |  |  |  |
+|  |  |  |  |  |  | İmza : |  |  |  |
+| 1-Mükellef |  |  |  |  |  |  | Örnek No: 6 |  |  |
+| T.C. |  | ALINDI                                                                                                BELGESİ |  |  |  |  |  |  |  |
+| .............................................. |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  | Alındı No |  | : |
+|  |  |  |  |  |  |  | Seri No |  | : |
+|  | Teslim Edenin Adı ve Soyadı/Unvanı |  | :............................................. |  |  |  | Sıra No |  | : |
+|  | T.C. / Vergi Kimlik No |  | :............................................. |  |  |  |  |  |  |
+|  | Yevmiye Tarih ve No |  | :............................................. |  |  |  |  |  |  |
+|  | Açıklama |  |  | Hesap Kodu / Adı |  |  |  | Tutarı |  |
+|  |  |  |  |  | TOPLAM |  |  |  |  |
+| Yalnız ................................................................................................................................  nakit / değer alınmıştır. |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  | Adı ve soyadı : |  |  |  |
+|  |  |  |  |  |  | İmza : |  |  |  |
+| 2-Dipkoçan |  |  |  |  |  |  | Örnek No: 6 |  |  |
+
+## Sayfa: Teslimat Müzekkeresi-7 (1)
+
+| S1 | S2 | S3 | S4 | S5 | S6 |
+|---|---|---|---|---|---|
+| TESLİMAT MÜZEKKERESİ |  |  |  |  |  |
+|  |  | T.C. |  |  | Seri      : |
+|  |  | ................................................. |  |  | Sıra No : |
+|  |  |  |  |  | Özel No: |
+|  | Teslim Edilen Nakit/Çek Tutarı |  |  |  |  |
+|  | Teslim Edilecek Banka |  |  |  |  |
+|  | Kimin Tarafından Teslim Edildiği |  |  |  |  |
+|  | Teslim Edilme Nedeni |  |  |  |  |
+|  | Yukarıda yazılı yalnız ..................................................................................... tutarında nakdi / çeki tahsil ederek .........................................no'lu hesabımıza alacak kaydediniz. |  |  |  |  |
+|  |  | Tahsil ediniz. |  | ..../..../....... |  |
+|  |  | ..../..../...... |  | Muhasebe Yetkilisi |  |
+|  |  | ...................... Bankası |  | Adı-Soyadı |  |
+|  |  |  |  | İmza-Mühür |  |
+| Yetkili İmzalar ve Kaşe |  |  |  | Alındı ..................... sırasına kaydolundu. |  |
+|  |  |  |  |  | ..../..../...... |
+|  |  |  |  |  | Veznedar |
+|  |  |  |  |  | Adı Soyadı |
+|  |  |  |  |  | İmza |
+|  | 1-Banka (Bu nüsha bankada kalacaktır.) |  |  | Örnek No: 7 |  |
+| TESLİMAT MÜZEKKERESİ |  |  |  |  |  |
+|  |  | T.C. |  |  | Seri      : |
+|  |  | ................................................. |  |  | Sıra No : |
+|  |  |  |  |  | Özel No: |
+|  | Teslim Edilen Nakit/Çek Tutarı |  |  |  |  |
+|  | Teslim Edilecek Banka |  |  |  |  |
+|  | Kimin Tarafından Teslim Edildiği |  |  |  |  |
+|  | Teslim Edilme Nedeni |  |  |  |  |
+|  | Yukarıda yazılı yalnız ..................................................................................... tutar, .........................................no'lu hesabınıza alacak kaydedilmek üzere tahsil edilmiştir.. |  |  |  |  |
+|  |  | ..../..../....... |  |  |  |
+|  |  |  | Mühür |  |  |
+|  |  |  | ....... .............................. Bankası |  |  |
+|  |  |  | ........................................Şubesi |  |  |
+|  | 2-Muhasebe birimi (Bu nüsha muhasebe birimine gönderilecektir.) |  |  | Örnek No : 7 |  |
+
+## Sayfa: Teslimat Müzekkeresi-7(2)
+
+| S1 | S2 | S3 | S4 | S5 | S6 |
+|---|---|---|---|---|---|
+| TESLİMAT MÜZEKKERESİ |  |  |  |  |  |
+|  |  | T.C. |  |  | Seri      : |
+|  |  | ................................................. |  |  | Sıra No : |
+|  |  |  |  |  | Özel No: |
+|  | Teslim Edilen Nakit/Çek Tutarı |  |  |  |  |
+|  | Teslim Edilecek Banka |  |  |  |  |
+|  | Kimin Tarafından Teslim Edildiği |  |  |  |  |
+|  | Teslim Edilme Nedeni |  |  |  |  |
+|  | Yukarıda yazılı yalnız ..................................................................................... tutar, .........................................no'lu hesabınıza alacak kaydedilmek üzere tahsil edilmiştir.. |  |  |  |  |
+|  |  | ..../..../....... |  |  |  |
+|  |  |  | Mühür |  |  |
+|  |  |  | ....... .............................. Bankası |  |  |
+|  |  |  | ........................................Şubesi |  |  |
+|  | 3-Alındı |  |  | Örnek No: 7 |  |
+| TESLİMAT MÜZEKKERESİ |  |  |  |  |  |
+|  |  | T.C. |  |  | Seri      : |
+|  |  | ................................................. |  |  | Sıra No : |
+|  |  |  |  |  | Özel No: |
+|  | Teslim Edilen Nakit/Çek Tutarı |  |  |  |  |
+|  | Teslim Edilecek Banka |  |  |  |  |
+|  | Kimin Tarafından Teslim Edildiği |  |  |  |  |
+|  | Teslim Edilme Nedeni |  |  |  |  |
+|  | Yukarıda yazılı yalnız ..................................................................................... tutarında nakdi / çeki tahsil ederek .........................................no'lu hesabımıza alacak kaydediniz. |  |  |  |  |
+|  |  | Tahsil ediniz. |  | ..../..../....... |  |
+|  |  | ..../..../...... |  | Muhasebe Yetkilisi |  |
+|  |  | ...................... Bankası |  | Adı-Soyadı |  |
+|  |  |  |  | İmza-Mühür |  |
+| Yetkili İmzalar ve Kaşe |  |  |  | Alındı ..................... sırasına kaydolundu. |  |
+|  |  |  |  |  | ..../..../..... |
+|  |  |  |  |  | Veznedar |
+|  |  |  |  |  | Adı Soyadı |
+|  |  |  |  |  | İmza |
+|  | 4-Dipkoçan |  |  | Örnek No: 7 |  |
+
+## Sayfa: Tah.-Tahakkuk Bord.- 8
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 | S11 | S12 | S13 | S14 | S15 | S16 | S17 | S18 | S19 | S20 | S21 | S22 | S23 | S24 | S25 | S26 | S27 | S28 | S29 | S30 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  |  |  |  |  |  | TAHSİLAT / TAHAKKUK  BORDROSU |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Muhasebe Biriminin |  | Adı     : |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | AİT OLDUĞU AY |  |  |  |  | SAYFA NO |
+|  |  | Kodu  : |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | BÜTÇE YILI |  |  |  |  |  |
+| Sıra Numarası | Vergi Kimlik No | Tahakkuk Belgesinin / Alındının |  |  |  | GELİR    VE    DİĞER    TAHSİLAT    ÇEŞİTLERİ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Belgenin Verildiği Memur (İmza) |
+|  |  | Tarihi | Numarası | Tutarı |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | TL | Kr | TL | Kr | TL | Kr | TL | Kr | TL | Kr | TL | Kr | TL | Kr | TL | Kr | TL | Kr | TL | Kr | TL | Kr | TL |  | Kr |  |
+| TOPLAM |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Yukarıda gösterilen tahsilata ilişkin ................ adet.................................................. alındısı ile ekleri olan .............. adet ......................................................... teslim alınmıştır. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | .../...../....... |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | .../.../...... |  |  |  |  |  |
+|  | Düzenleyen |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Şef |  |  |  |  |  |
+|  | Adı Soyadı : |  | ......................... |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Adı Soyadı : |  |  | ......................... |  |  |
+|  | İmza : |  | ......................... |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | İmza : |  |  | ......................... |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Örnek No: 8 |  |  |  |
+
+## Sayfa: Gönderme Emri-9
+
+| S1 | S2 | S3 | S4 | S5 | S6 |
+|---|---|---|---|---|---|
+|  |  | GÖNDERME EMRİ |  |  |  |
+|  | T.C. |  |  | Seri | :.................... |
+|  |  |  |  | Sıra No | :.................... |
+|  | ................................ |  |  | Özel No | :.................... |
+|  | Gönderilen Tutar |  |  |  |  |
+|  | Gönderten Muhasebe Biriminin Adı |  |  |  |  |
+|  | Gönderecek Bankanın Adı |  |  |  |  |
+|  | Nereye Gönderildiği veya Aktarıldığı |  | …………………………………......................................... …………………………………......................................... …………………………………......................................... |  |  |
+| Yukarıda yazılı yalnız ……………………………...............   hesabımıza borç yazarak gönderiniz/ aktarınız. |  |  |  |  |  |
+|  |  | ….../.…./...….. |  |  |  |
+|  |  |  |  | Muhasebe Yetkilisi Adı Soyadı İmza-Mühür |  |
+| 1-Banka |  |  |  | Örnek No: 9 |  |
+|  |  | GÖNDERME EMRİ |  |  |  |
+|  | T.C. |  |  | Seri | :.................... |
+|  |  |  |  | Sıra No | :.................... |
+|  | ................................ |  |  | Özel No | :.................... |
+|  | Gönderilen Tutar |  |  |  |  |
+|  | Gönderten Muhasebe Biriminin Adı |  |  |  |  |
+|  | Gönderecek Bankanın Adı |  |  |  |  |
+|  | Nereye Gönderildiği veya Aktarıldığı |  | …………………………………......................................... …………………………………......................................... …………………………………......................................... |  |  |
+| Yukarıda yazılı yalnız ……………………………...............   hesabımıza borç yazarak gönderiniz/ aktarınız. |  |  |  |  |  |
+|  |  | ….../.…./..... |  |  |  |
+|  |  |  |  | Muhasebe Yetkilisi Adı Soyadı İmza-Mühür |  |
+| 2-Muhasebe |  |  |  | Örnek No: 9 |  |
+|  |  | GÖNDERME EMRİ |  |  |  |
+|  | T.C. |  |  | Seri | :.................... |
+|  |  |  |  | Sıra No | :.................... |
+|  | ................................ |  |  | Özel No | :.................... |
+|  | Gönderilen Tutar |  |  |  |  |
+|  | Gönderten Muhasebe Biriminin Adı |  |  |  |  |
+|  | Gönderecek Bankanın Adı |  |  |  |  |
+|  | Nereye Gönderildiği veya Aktarıldığı |  | …………………………………......................................... …………………………………......................................... …………………………………......................................... |  |  |
+| Yukarıda yazılı yalnız ……………………………...............   hesabımıza borç yazarak gönderiniz/ aktarınız. |  |  |  |  |  |
+|  |  | ….../.…./..….. |  |  |  |
+|  |  |  |  | Muhasebe Yetkilisi Adı Soyadı İmza-Mühür |  |
+| 3-Dipkoçan |  |  |  | Örnek No: 9 |  |
+
+## Sayfa: Döviz Gönderme Emri-10
+
+| S1 | S2 | S3 | S4 | S5 | S6 |
+|---|---|---|---|---|---|
+|  | DÖVİZ GÖNDERME EMRİ |  |  |  |  |
+| T.C. ................................ |  |  |  | Seri | :.................... |
+|  |  |  |  | Sıra No | :.................... |
+|  |  |  |  | Özel No | :.................... |
+| Gönderilen Tutar (DÖVİZ) |  |  |  |  |  |
+| Gönderilen Dövizin Cinsi |  |  |  |  |  |
+| Gönderilen Dövizin Karşılığı Ulusal Para Tutarı |  |  |  |  |  |
+| Gönderten Muhasebe Biriminin Adı |  |  |  |  |  |
+| Gönderecek Bankanın Adı |  |  |  |  |  |
+| Nereye Gönderildiği veya Aktarıldığı |  |  | …………………………………................................ …………………………………................................ …………………………………................................ |  |  |
+| Yukarıda yazılı yalnız …………………………….................................................  hesabımıza borç yazarak gönderiniz / aktarınız. |  |  |  |  |  |
+|  |  | ….../.…./..….. |  |  |  |
+|  |  |  |  | Muhasebe Yetkilisi Adı Soyadı İmza-Mühür |  |
+| 1-Banka |  |  |  | Örnek No:10 |  |
+|  | DÖVİZ GÖNDERME EMRİ |  |  |  |  |
+| T.C. ................................. |  |  |  | Seri | :.................... |
+|  |  |  |  | Sıra No | :.................... |
+|  |  |  |  | Özel No | :.................... |
+| Gönderilen Tutar (DÖVİZ) |  |  |  |  |  |
+| Gönderilen Dövizin Cinsi |  |  |  |  |  |
+| Gönderilen Dövizin Karşılığı Ulusal Para Tutarı |  |  |  |  |  |
+| Gönderten Muhasebe Biriminin Adı |  |  |  |  |  |
+| Gönderecek Bankanın Adı |  |  |  |  |  |
+| Nereye Gönderildiği veya Aktarıldığı |  |  | …………………………………................................ …………………………………................................ …………………………………................................ |  |  |
+| Yukarıda yazılı yalnız …………………………….................................................  hesabımıza borç yazarak gönderiniz / aktarınız. |  |  |  |  |  |
+|  |  | ….../.…./..….. |  |  |  |
+|  |  |  |  | Muhasebe Yetkilisi Adı Soyadı İmza-Mühür |  |
+| 2-Muhasebe |  |  |  | Örnek No:10 |  |
+|  | DÖVİZ GÖNDERME EMRİ |  |  |  |  |
+| T.C. ................................ |  |  |  | Seri | :.................... |
+|  |  |  |  | Sıra No | :.................... |
+|  |  |  |  | Özel No | :.................... |
+| Gönderilen Tutar (DÖVİZ) |  |  |  |  |  |
+| Gönderilen Dövizin Cinsi |  |  |  |  |  |
+| Gönderilen Dövizin Karşılığı Ulusal Para Tutarı |  |  |  |  |  |
+| Gönderten Muhasebe Biriminin Adı |  |  |  |  |  |
+| Gönderecek Bankanın Adı |  |  |  |  |  |
+| Nereye Gönderildiği veya Aktarıldığı |  |  | …………………………………................................ …………………………………................................ …………………………………................................ |  |  |
+| Yukarıda yazılı yalnız …………………………….................................................  hesabımıza borç yazarak gönderiniz / aktarınız. |  |  |  |  |  |
+|  |  | ….../.…./..….. |  |  |  |
+|  |  |  |  | Muhasebe Yetkilisi Adı Soyadı İmza-Mühür |  |
+| 3-Dipkoçan |  |  |  | Örnek No:10 |  |
+
+## Sayfa: Gön.-Döv.Gön.Emri.Tes.Tut.-11
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 |
+|---|---|---|---|---|---|---|
+| T.C.                                                        ................................. |  | GÖNDERME EMRİ / DÖVİZ GÖNDERME EMRİ TESLİM TUTANAĞI |  |  |  |  |
+| Sıra No | GÖNDERME EMRİNİN |  |  |  |  |  |
+|  | Nereye Gönderildiği vaya Aktarıldığı |  | Tutarı |  | Tarihi | Numarası |
+|  |  |  | TL | Kr |  |  |
+| Yukarıda yazılı toplam tutarı …………………………….................…………………… TL. olan ……………adet gönderme emri teslim alınmıştır.                                                               ….../…..../20...... |  |  |  |  |  |  |
+| Teslim Alan                                                         Banka Yetkilisinin |  |  |  |  | Muhasebe Yetkilisinin |  |
+| Adı - Soyadı |  |  |  |  | Adı - Soyadı |  |
+| İmza |  |  |  |  | İmza - Mühür |  |
+|  |  |  |  |  |  | Örnek No: 11 |
+
+## Sayfa: Tecil Def.-12
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 | S11 | S12 | S13 | S14 | S15 | S16 | S17 | S18 | S19 | S20 | S21 | S22 | S23 | S24 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| T E C İ L                         D E F T E R İ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | GELİRLERDEN ALACAKLAR HESABININ YARDIMCI HESAP |  |  |  |  |  |  |  | Kodu : .....   .....    .....    ..... |  |  |  |  |  |  |  |  |  | Sayfa No:................. |  |
+|  |  |  | TECİL |  |  |  |  |  |  |  |  | Adı    :..................................... |  |  |  |  |  |  | KALDIRMA |  |  |  |  |
+| Sıra Numarası | TECİL FİŞİNİN |  | MÜKELLEFİN |  | TAKİPSİZ |  | TAKİPLİ |  | İlinti Numarası | Kaldırma Sayfasındaki              Sıra Numarası | AÇIKLAMA | Sıra Numarası | KALDIRMA YAZISININ |  | MÜKELLEFİN |  | TAKİPSİZ |  | TAKİPLİ |  | İlinti Numarası | Tecil Sayfasındaki                   Sıra Numarası | AÇIKLAMA |
+|  |  |  |  |  | Tecil Olunan Alacağın |  | Tecil Olunan Alacağın |  |  |  |  |  |  |  |  |  | Kaldırılan Alacağın |  | Kaldırılan Alacağın |  |  |  |  |
+|  | Tarihi | Numarası | Adı ve Soyadı (Unvanı) | Vergi Kimlik Numarası | Yılı | Tutarı | Yılı | Tutarı |  |  |  |  | Tarihi | Numarası | Adı ve Soyadı (Unvanı) | Vergi Kimlik Numarası | Yılı | Tutarı | Yılı | Tutarı |  |  |  |
+| G E L E N    T O P L A M |  |  |  |  |  |  |  |  |  |  |  | G E L E N    T O P L A M |  |  |  |  |  |  |  |  |  |  |  |
+| T O P L A M |  |  |  |  |  |  |  |  |  |  |  | T O P L A M |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Örnek No: 12 |  |  |  |
+
+## Sayfa: Alacak Bilgi Fişi.-13
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 | S11 | S12 | S13 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| T.C. |  |  |  |  |  |  |  |  |  |  |  |  |
+| .................................. |  |  |  |  |  |  |  |  |  |  |  |  |
+| Sayı:…….. |  |  |  |  |  |  |  |  |  |  |  | ..../..../20.... |
+| ÇALIŞMA VE SOSYAL GÜVENLİK BAKANLIĞI |  |  |  |  |  |  |  |  |  |  |  |  |
+| (Türkiye İş Kurumu Genel Müdürlüğü) |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | .....…………………tarih ve………………………sayılı yazı ile gönderilen……………………......   yılına ait ……………..numaralı Sayıştay ilamı ile borç çıkarılan paralardan…………................…….ayı  içinde tahsil, tenzil, terkin veya kaldırılan miktarlar aşağıda gösterilmiştir. |  |  |  |  |  |  |  |  |  |  |  |
+|  | Arz ederim. |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  | Muhasebe Yetkilisi |  |  |  |  |
+|  |  |  |  |  |  |  |  | Adı Soyadı |  |  |  |  |
+|  |  |  |  |  |  |  |  | İmza |  |  |  |  |
+| A L A C A K  B İ L G İ    F İ Ş İ |  |  |  |  | MUHASEBE BİRİMİNİN |  | ADI     : |  |  |  |  |  |
+|  |  |  |  |  |  |  | KODU : |  |  |  |  |  |
+| Borç Sıra Numarası | Sayıştay İlamının |  |  | Borçlunun  Adı ve Soyadı | Tahsil, Terkin,Tenzil veya Kaldırılan Miktara Ait Belgenin |  |  | Tahsil, Terkin, Tenzil  veya Kaldırılan Miktarın |  |  |  | AÇIKLAMA |
+|  | Yılı | Numarası | Madde Numarası |  | Tarihi | Numarası |  | Aslı |  | Faizi |  |  |
+|  |  |  |  |  |  |  |  | TL | Kr | TL | Kr |  |
+|  |  |  |  |  |  |  |  |  |  | Örnek No: 13 |  |  |
+
+## Sayfa: Kişiler.Alac.Terkin Talep.-14
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 | S11 | S12 | S13 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Muhasebe Biriminin |  | Adı      : |  |  | KİŞİLERDEN ALACAKLAR TERKİN TALEPNAMESİ |  |  |  |  |  |  |  |
+|  |  | Kodu   : | Yılı  : |  |  |  |  |  |  |  |  |  |
+| Alacak Sıra Numarası | Doğuş Tarihi |  | Borçlunun Adı Soyadı                     ve Adresi |  | Terkini İstenilen Alacağın |  |  |  |  |  | Terkin İsteme Nedeni | Bağlı Belge Adedi |
+|  |  |  |  |  | Aslı |  | Tahsil Edilen |  | Terkini İstenilen |  |  |  |
+|  |  |  |  |  | TL | Kr | TL | Kr | TL | Kr |  |  |
+| Kayıtlara Uygundur.           ...…/….../......... |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | Düzenleyen |  | Teklif Eden |  |  |  | Onaylayan* |  |  |  |  |
+|  |  | Adı Soyadı |  | Adı Soyadı |  |  |  | Adı Soyadı |  |  |  |  |
+|  |  | İmza |  | İmza |  |  |  | İmza |  |  |  |  |
+| * İlgili mevzuatı uyarınca terkin etmeye yetkili makam tarafından imzalanacaktır. |  |  |  |  |  |  |  |  |  |  | Örnek No: 14 |  |
+
+## Sayfa: Bütç.Borç.Bild.Listesi-15
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 |
+|---|---|---|---|---|---|---|---|---|---|
+| BÜTÇELEŞTİRİLECEK BORÇLAR BİLDİRİM LİSTESİ |  |  |  |  |  |  |  |  |  |
+| Muhasebe Birimi Kodu |  |  |  |  |  |  |  |  | Genel Sıra No |
+| Muhasebe Biriminin Adı |  |  |  |  |  |  |  |  |  |
+| Düzenleme Tarihi |  |  |  |  |  |  |  |  |  |
+| Yevmiye Tarihi * |  |  |  |  |  |  |  |  |  |
+| Yevmiye Numarası  * |  |  |  |  |  |  |  |  |  |
+| Kurum-Birim Adı |  |  |  |  |  |  |  |  |  |
+| Birim Kodu |  |  |  |  |  |  |  |  |  |
+| 630- GİDERLER HESABI                                  (BORÇ) |  |  |  |  |  |  |  |  |  |
+| Program Kodu |  |  | Kurumsal Kod |  | Finans Kodu | Ekonomik Kodlama |  | Tutar | Harcama Çeşidi |
+| 322- BÜTÇELEŞTİRİLECEK BORÇLAR HESABI                 (ALACAK) |  |  |  |  |  |  |  |  |  |
+| Sıra | Yardımcı Hesap Kodu |  |  | Vergi Kimlik No |  | Alacaklı Kişi/Kurum Adı |  | Tutar | Açıklama |
+| No |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  | Genel Toplam |  |  |  |
+|  |  |  |  |  |  |  | Muhasebeleştirilmiştir |  |  |
+|  |  | ...... /...... /...... |  |  |  |  | ..../..../..... |  |  |
+|  |  | Harcama Yetkilisi |  |  |  |  | Muhasebe Birimi Personeli |  |  |
+|  |  | Adı Soyadı |  |  |  |  | Adı ve Soyadı |  |  |
+|  |  | Görev Ünvanı- İmza |  |  |  |  | Görev Unvanı-İmza |  |  |
+| * Muhasebe Birimi personeli tarafından doldurulacaktır. |  |  |  |  |  |  |  |  |  |
+| Not: Liste yetmediği takdirde ilave liste yapılacaktır. |  |  |  |  |  |  |  |  |  |
+|  | (Değişik:RG-27/12/2025-33120)(Bu değişiklik 1/1/2026 tarihinde yürürlüğe girer.) Örnek: 15 |  |  |  |  |  |  |  |  |
+
+## Sayfa: Düz. ve İade Belgesi-16
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 | S11 | S12 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| T.C. |  |  |  |  |  |  |  |  |  |  |  |
+| ................................. |  |  |  |  |  |  |  |  |  |  |  |
+| .....................Muhasebe Birimi |  |  |  |  |  |  |  |  |  |  |  |
+| D Ü Z E L T M E   V E   İ A D E  B E L G E S İ |  |  |  |  |  |  |  |  | Bütçe Yılı |  |  |
+|  |  |  |  |  |  |  |  |  | Sıra No |  |  |
+| ALACAKLININ |  |  |  |  |  |  |  |  |  |  |  |
+|  | Adı ve Soyadı: |  | ......................................... |  |  |  |  | T.C./Vergi Kimlik No : |  | ................................ |  |
+|  | Adresi : |  | ..................................................................................................................................... |  |  |  |  |  |  |  |  |
+|  |  |  | ..................................................................................................................................... |  |  |  |  |  |  |  |  |
+| DÜZELTME KONUSU TUTARIN |  |  | Yılı |  | Tahsilata Ait Belgenin                   Tarih ve Numarası |  |  |  | Türü |  |  |
+| DÜZELTME TABLOSU |  |  |  |  |  |  |  |  |  |  |  |
+| Tahakkuk Eden |  |  |  | Tahakkuk Etmesi Gereken |  |  | Tahsil Edilen |  |  | İadesi Gereken |  |
+| TL |  |  | Kr | TL |  | Kr | TL |  | Kr | TL | Kr |
+| YAPILAN TAHSİLAT VE DÜZELTME NEDENİ İLE İLGİLİ AÇIKLAMA |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | Düzenleyen |  |  | Uygun Görüşle Sunulur |  |  |  | Uygundur |  |  |
+|  |  | .../.../20.. |  |  | .../.../20.. |  |  |  | .../.../20.. |  |  |
+|  |  |  |  |  | Şef/Muhasebe Yet.Yrd. |  |  |  | Muhasebe Yetkilisi |  |  |
+| Adı Soyadı : |  | ............................. |  |  | ................................ |  |  |  | ................................ |  |  |
+| Unvanı : |  | ............................. |  |  | ................................ |  |  |  | ................................ |  |  |
+| İmzası : |  | ............................. |  |  | ................................ |  |  |  | ................................ |  |  |
+|  |  |  |  |  |  |  |  |  |  | Örnek: 16 |  |
+
+## Sayfa: Ödenek Gönderme Belgesi-17
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 |
+|---|---|---|---|---|---|---|---|
+|  |  |  |  |  |  | Örnek : 17 |  |
+| ÖDENEK GÖNDERME BELGESİ |  |  |  |  |  |  |  |
+| YIL |  | TARİH |  | ÖDENEK GÖNDERME                                       BELGESİ NO |  |  |  |
+| GÖNDEREN KURUM |  |  |  |  |  |  |  |
+| GÖNDERİLEN                     MUHASEBE BİRİMİNİN | ADI |  |  |  |  |  |  |
+|  | KODU |  |  |  |  |  |  |
+| GÖNDERİLEN DAİRE |  |  |  |  |  |  |  |
+| Ne için verildiği: |  |  |  |  |  |  |  |
+| Aşağıda belirtilen tertiplerden karşılarındaki tutarla sınırlı olarak,  toplam ………................................ tutarında harcama yetkisi verilmiştir. |  |  |  |  |  |  |  |
+|  |  | Kontrol edilerek onaylanmıştır./ Muhasebeleştirilmiş ve kayıtlara alınmıştır. |  |  |  |  |  |
+|  |  |  | Mali Hizmetler Birimi Yöneticisi/Muhasebe Yetkilisi |  |  |  |  |
+|  |  |  | Adı, Soyadı |  |  |  |  |
+|  |  |  | Ünvanı |  |  |  |  |
+| B Ü T Ç E    T E R T İ B İ |  |  |  |  |  |  | T U T A R I |
+| PROGRAM KOD |  | KURUMSAL KOD |  | FİNANS KOD | EKONOMİK KOD |  | TL |
+| G  E  N  E  L       T  O  P  L  A  M |  |  |  |  |  |  |  |
+| (Değişik:RG-27/12/2025-33120)(Bu değişiklik 1/1/2026 tarihinde yürürlüğe girer.) Örnek: 17 |  |  |  |  |  |  |  |
+
+## Sayfa: Ödenek Gönderme Bel.İcmal-18
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 | S11 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| ÖDENEK GÖNDERME BELGESİ İCMALİ |  |  |  |  |  |  |  |  |  |  |
+| YIL |  |  |  |  | TARİH |  |  | İCMAL NO |  |  |
+| GÖNDEREN KURUM |  |  |  |  |  |  |  |  |  |  |
+|  | Aşağıda belirtilen tertiplerden ilgili dairelerine, karşılarındaki tutarla sınırlı olarak toplam ..................................................  tutarında harcama yetkisi verilmek üzere düzenlenen ödenek gönderme belgelerinin ilgili muhasebe birimlerine iletilmesini arz/rica ederim. |  |  |  |  |  | Ayrıntılı harcama/finansman programına göre düzenlenmiş olduğu tespit edilen ödenek gönderme belgeleri kayıtlara alınmıştır. |  |  |  |
+|  | Harcama Yetkilisi |  |  |  |  |  | Mali Hizmetler Birimi Yöneticisi |  |  |  |
+|  | Adı, Soyadı |  |  |  |  |  | Adı, Soyadı |  |  |  |
+|  | Ünvanı |  |  |  |  |  | Ünvanı |  |  |  |
+| ÖDENEK GÖN.                           BELGE NO | GÖNDERİLEN |  |  |  | B Ü T Ç E    T E R T İ B İ |  |  |  |  | TUTARI |
+|  | MUHASEBE BİRİMİNİN |  |  | DAİRE | PROGRAM KOD | KURUMSAL KOD |  | FİNANS KOD | EKONOMİK KOD |  |
+|  | KODU | ADI |  |  |  |  |  |  |  | TL |
+|  | BELGE TOPLAMI |  |  |  |  |  |  |  |  |  |
+|  |  | DEVREDEN TOPLAM |  |  |  |  |  |  |  |  |
+|  |  |  |  |  | G E N E L   T O P L A M |  |  |  |  |  |
+|  |  |  | (Değişik :RG-27/12/2025-33120) (Bu değişiklik 1/1/2026 tarihinde yürürlüğe girer.) Örnek : 18 |  |  |  |  |  |  |  |
+
+## Sayfa: Tenkis Belgesi-19
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 |
+|---|---|---|---|---|---|---|---|---|---|
+| TENKİS BELGESİ |  |  |  |  |  |  |  |  |  |
+| YIL |  |  |  | TARİH |  |  | TENKİS NO |  |  |
+| GÖNDEREN KURUM |  |  |  |  |  |  |  |  |  |
+| GÖNDEREN                     MUHASEBE BİRİMİNİN | ADI |  |  |  |  |  |  |  |  |
+|  | KODU |  |  |  |  |  |  |  |  |
+| GÖNDEREN DAİRE |  |  |  |  |  |  |  |  |  |
+| Aşağıda ayrıntısı gösterilen ................................................... tutarında ödenek tenkis edilmiştir. |  |  |  |  |  |  |  |  |  |
+|  |  |  | Kontrol edilerek onaylanmıştır./ Muhasebeleştirilmiş ve kayıtlara alınmıştır. |  |  |  |  |  |  |
+|  |  |  | Mali Hizmetler Birimi Yöneticisi/Muhasebe Yetkilisi |  |  |  |  |  |  |
+|  |  |  | Adı, Soyadı |  |  |  |  |  |  |
+|  |  |  | Ünvanı |  |  |  |  |  |  |
+| B Ü T Ç E    T E R T İ B İ |  |  |  |  |  |  |  | T U T A R I |  |
+| PROGRAM KOD |  | KURUMSAL KOD |  |  | FİNANS KOD | EKONOMİK KOD |  | TL | Kr |
+| G  E  N  E  L       T  O  P  L  A  M |  |  |  |  |  |  |  |  |  |
+| Not:  Yılı içinde alınan ödeneklerden kullanılmayarak arta kalan tutarlar için yıl sonlarında muhasebe birimince          doğrudan tenkis belgesi düzenlenir. |  |  |  |  |  |  |  |  |  |
+| (Değişik :RG-27/12/2025-33120) (Bu değişiklik 1/1/2026 tarihinde yürürlüğe girer.) Örnek: 19 |  |  |  |  |  |  |  |  |  |
+
+## Sayfa: Tenkis Bel.İcmal-20
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 |
+|---|---|---|---|---|---|---|---|---|---|
+| TENKİS BELGESİ İCMALİ |  |  |  |  |  |  |  |  |  |
+| YIL |  |  |  | TARİH |  |  | İCMAL NO |  |  |
+| GÖNDEREN KURUM |  |  |  |  |  |  |  |  |  |
+|  | Aşağıda belirtilen tertiplerden ilgili dairelerin, karşılarında gösterilen tutarda ödeneği tenkis edilmiştir. Düzenlenen tenkis belgelerinin ilgili muhasebe birimine iletilmesini arz/rica ederim. |  |  |  |  | Düzenlenen tenkis belgeleri kontrol edilerek onaylanmış ve kayıtlara alınmıştır. |  |  |  |
+|  | Harcama Yetkilisi |  |  |  |  | Mali Hizmetler Birimi Yöneticisi |  |  |  |
+|  | Adı, Soyadı |  |  |  |  | Adı, Soyadı |  |  |  |
+|  | Ünvanı |  |  |  |  | Ünvanı |  |  |  |
+| TENKİS           BELGESİ  NO | GÖNDEREN/GÖNDERİLEN |  |  | B Ü T Ç E    T E R T İ B İ |  |  |  |  | TUTARI |
+|  | MUHASEBE BİRİMİNİN |  | DAİRE | PROGRAM KOD | KURUMSAL KOD |  | FİNANS KOD | EKONOMİK KOD |  |
+|  | KODU | ADI |  |  |  |  |  |  | TL |
+| BELGE TOPLAMI |  |  |  |  |  |  |  |  |  |
+| DEVREDEN TOPLAM |  |  |  |  |  |  |  |  |  |
+|  |  |  |  | G E N E L   T O P L A M |  |  |  |  |  |
+| (Değişik :RG-27/12/2025-33120) (Bu değişiklik 1/1/2026 tarihinde yürürlüğe girer.) Örnek : 20 |  |  |  |  |  |  |  |  |  |
+
+## Sayfa: Taahhüt Kartı-21 (ön)
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 | S11 | S12 | S13 | S14 | S15 | S16 | S17 | S18 | S19 | S20 | S21 | S22 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| T A A H H Ü T   K A R T I |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Muhasebe Birimi Kodu |  | : |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Muhasebe Biriminin Adı |  | : |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Kart No : |  |  |  |
+| GİRİŞİLEN TAAHHÜTLER |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 1- TAAHHÜTE AİT BİLGİLER |  |  |  |  |  |  |  | 2 - T A A H H Ü T L E R  ( %..........KDV Hariç ) |  |  |  |  |  |  |  |  |  |  |  | TOPLAM |  |
+| Proje Sıra No |  | : |  |  |  |  |  | AÇIKLAMA |  | İÇİNDE  BULUNULAN YIL TAAHHÜT  TUTARI                                (% …K.D.V. Hariç) |  | GELECEK YIL VEYA YILLARA AİT  TAAHHÜTLER  (KDV Hariç) |  |  |  |  |  |  |  |  |  |
+| D.P.T Onaylı Proje S.No |  | : |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Kurum Kodu: |  | : |  | Kurum Adı | : |  |  |  |  |  |  | ........  Yılı |  | ........  Yılı |  | ........  Yılı |  | ........  Yılı |  |  |  |
+| Müteahhidin T.C/Vergi Kimlik No |  | : |  | Adı, Soyadı/Unv. | : |  |  | İlk Taahhüt Tutarı |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Müteahhidin Adresi |  | : |  |  |  |  |  | Fiyat Farkları |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Taahhütün Konusu |  | : |  |  |  |  |  | İlave Taahhütler |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Keşif Bedeli |  | : |  |  |  |  |  | Diğer Taahhütler |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| İndirim Oranı |  | : |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| İhale Bedeli |  | : |  | Gerçekleşen Taah.(KDV Dahil) |  | : |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| İhale Kararına |  | :   Tarihi                 Numarası                  Tutarı |  |  |  |  |  | TOPLAM |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Ait D.V.Alındısının |  | : |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Sözleşme Tarihi |  | :   .............................................. |  |  |  |  |  | AÇIKLAMA |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| İşe Başlama Tarihi |  | :   .............................................. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Geçici Kabul Tarihi |  | :   .............................................. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| İşi Bitirme Tarihi |  | :   .............................................. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Süre Uzatımı | 1. Süre Uzatımı |  | 2. Süre Uzatımı |  |  | 3. Süre Uzatımı |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Taahhüt İşine ait Ödeneğin | PROGRAM KODU |  | KURUMSAL KODU |  |  | FİNANS  KODU | EKONOMİK KODU | Edinilen Maddi Duran Varlığın/ Geçici Kabulden Sonra Edinilen Maddi Duran Varlığın |  |  |  |  | HESAP KODU |  | PROGRAM KODU |  | KURUMSAL KODU |  |  | FİNANS KODU | EKONOMİK / Y.HESAP KODU |
+| 3-ALINAN TEMİNATLAR |  |  |  |  |  |  |  |  | 4-VERİLEN AVANSLAR VE MAHSUPLAR |  |  |  |  | 5-BORÇLAR VE TEMLİKLER |  |  |  |  |  |  |  |
+| TEMİNAT KARŞILIĞI VERİLEN ALINDI BELGESİNİN |  | AÇIKLAMA |  |  |  | TUTARI |  |  | YEVMİYE |  | VERİLEN AVANSIN | MAHSUP EDİLEN AVANS |  | Sıra Numarası | ALACAKLI |  |  | Dosya Numarası | Alacak Miktarı |  | Kesilen Tutar |
+| Tarihi | Numarası |  |  |  |  |  |  |  | Tarihi | Numarası | Tutarı | Tutarı |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  | (Değişik:RG-27/12/2025-33120)(Bu değişiklik 1/1/2026 tarihinde yürürlüğe girer.)  Örnek: 21( Ön Yüz) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+
+## Sayfa: Taahhüt Kartı-21 (arka)
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 | S11 | S12 | S13 | S14 | S15 | S16 | S17 | S18 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Ö D E M E L E R    V E     K E S İ N T İ L E R |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Yevmiye |  | Açıklama | Hakediş Tutarı               (% .....KDV Hariç) | K E S İ N T İ L E R |  |  |  |  |  |  |  |  |  |  |  | KESİNTİLER TOPLAMI | YAPILAN ÖDEME |
+| Tarihi | Numarası |  |  | Damga Vergisi | Gelir Vergisi | Fon        Payı | Para Cezaları | Mahsup Edilen Avans | İcra Kesintisi | Teminat Kesintisi | S.S.K. Primi ve Gecikme Zammı | Vergi   Borcu | KDV Tevkifatı | Temlik | Bütçe Emaneti |  |  |
+| (Değişik:RG-27/12/2025-33120) (Bu değişiklik 1/1/2026 tarihinde yürürlüğe girer.) Örnek: 21 (Arka Yüz) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+
+## Sayfa: Borçlular Defteri-22
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 | S11 | S12 | S13 | S14 | S15 | S16 | S17 | S18 | S19 | S20 | S21 | S22 | S23 | S24 | S25 | S26 | S27 | S28 | S29 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| B O R Ç L U L A R              D E F T E R İ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Muhasebe Biriminin |  | Adı |  |  |  |  |  |  | Borçlunun Adı Soyadı |  |  |  |  |  |  | Borçlunun Adresi |  |  |  | Borçlunun Ünvanı |  |  | Borçlunun Dairesi |  |  |  | Sayfa No |  |
+|  |  | Kodu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Gelen Haciz Kararı veya Yazının |  |  |  |  | Alacaklı Kişi veya Kurum |  |  |  | Toplam Borç Miktarı |  |  | Her Ay Kesilecek Miktar |  | Tahsilat Toplamı |  | Haczin Kaldırıldığına İlişkin Gelen Yazının |  |  |  |  |  |  |  | AÇIKLAMA |  |  |  |  |
+| Tarihi | Numarası | Geldiği yer |  |  |  |  |  |  | TL |  | Kr | TL | Kr | TL | Kr | Tarihi |  | Numarası |  | Geldiği Yer |  |  |  |  |  |  |  |  |
+| TAHSİLAT VE ÖDEMELER |  |  |  |  |  | Yılı | TAHSİLAT VE ÖDEMELER |  |  |  |  |  |  | Yılı |  | TAHSİLAT VE ÖDEMELER |  |  |  |  | Yılı | TAHSİLAT VE ÖDEMELER |  |  |  |  |  | Yılı |
+| Aylar | Kesilen Miktar |  | Ödeme Tarihi | Ödeme Karşılığında Alınan Alındı Belgesinin |  |  | Aylar | Kesilen Miktar |  | Ödeme Tarihi |  | Ödeme Karşılığında Alınan Alındı Belgesinin |  |  |  | Aylar | Kesilen Miktar |  | Ödeme Tarihi | Ödeme Karşılığında Alınan Alındı Belgesinin |  | Aylar | Kesilen Miktar |  | Ödeme Tarihi | Ödeme Karşılığında Alınan Alındı Belgesinin |  |  |
+|  | TL | Kr |  | Tarihi |  | Numarası |  | TL | Kr |  |  | Tarihi |  | Numarası |  |  | TL | Kr |  | Tarihi | Numarası |  | TL | Kr |  | Tarihi |  | Numarası |
+| TOPLAM |  |  |  |  |  |  | TOPLAM |  |  |  |  |  |  |  |  | TOPLAM |  |  |  |  |  | TOPLAM |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Örnek No: 22 |  |  |  |
+
+## Sayfa: Alındı Kaydı Defteri-23
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 | S11 | S12 | S13 | S14 | S15 | S16 | S17 | S18 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| A L I N D I      K A Y I T                                D E F T E R İ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Çeşidi :.................................... |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| GELEN VEYA TESLİM ALINAN |  |  |  |  |  |  |  |  |  | VERİLEN VEYA GÖNDERİLEN |  |  |  |  |  |  |  |
+| Sıra Numarası | Geldiği Tarih | Gelen Yazının |  | Nereden Geldiği veya Kim Tarafından Teslim Edildiği | Cilt | Yaprak | Numaralar |  | Açıklama | Verildiği veya Gönderildiği Tarih | Kime Verildiği veya Nereye Gönderildiği | Alanın İmzası veya Gönderme Yazısının veya Posta Makbuzunun |  | Geri Alınan |  |  | Açıklama |
+|  |  | Tarihi | Numarası |  |  |  | Başlangıç | Bitiş |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | Tarihi | Numarası / İmzası | Alınma Tarihi | Kullanılmış Yaprakları | Kullanılmamış Yaprakları |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Örnek No: 23 |  |  |
+
+## Sayfa: Arşiv Defteri-24
+
+| S1 | S2 | S3 | S4 | S5 |
+|---|---|---|---|---|
+| MUHASEBE BİRİMİ ARŞİV DEFTERİ |  |  |  |  |
+| Sıra Numarası | Kaldırılan Belgenin Çeşidi ve Numarası | Dipkoçanlı Belgenin |  | Açıklama |
+|  |  | Cilt Adedi | Numaraları |  |
+|  |  |  |  | Örnek No: 24 |
+
+## Sayfa: Kasa Sayım Tutanağı-25.A
+
+| S1 | S2 | S3 | S4 | S5 |
+|---|---|---|---|---|
+| K A S A    S A Y I M     T U T A N A Ğ I |  |  |  |  |
+| Muhasebe  Biriminin  veya Mutemetliğin |  | Adı    : |  | Günü |
+|  |  |  |  | Ayı |
+|  |  | Kodu  : |  | Yılı |
+| Kasa  Defteri Borç Sayfası Genel Toplamı |  |  | : |  |
+| Kasa Defteri Alacak Sayfası Genel Toplamı |  |  | : |  |
+| Kayıtlara Göre Kasada Bulunması Gereken Miktar |  |  | : |  |
+|  | …../…../....... tarihinde  ……………………………………………………muhasebe biriminin kasasında yapılan sayımda toplam …………………………….... bulunduğu, sayım sonunda bulunan miktarın kayıtlara göre tamam/  ………………………… noksa/fazla olduğu görülmüştür. |  |  |  |
+|  | Durumu gösteren bu tutanak üç nüsha olarak düzenlenmiştir. |  |  |  |
+|  | Başkan                                        Üye                                             Üye |  |  |  |
+|  | Adı Soyadı-İmza                         Adı Soyadı-İmza                             Adı Soyadı-İmza |  |  |  |
+|  |  |  |  | Örnek No: 25/A |
+
+## Sayfa: Banka Mevcudu Tespit Tut.-25.B
+
+| S1 | S2 | S3 | S4 | S5 |
+|---|---|---|---|---|
+| B A N K A      M E V C U D U     T  E S P İ T     T U T A N A Ğ I |  |  |  |  |
+| Muhasebe Biriminin veya Mutemetliğin |  | Adı    : |  | Günü |
+|  |  |  |  | Ayı |
+|  |  | Kodu  : |  | Yılı |
+| Banka Hesabı  Defteri Borç Sayfası Genel Toplamı |  |  | : |  |
+| Banka Hesabı Defteri Alacak Sayfası Genel Toplamı |  |  | : |  |
+| Kayıtlara Göre Bankada Bulunması Gereken Miktar |  |  | : |  |
+|  | Muhasebe Biriminin  …../…../...... tarihi itibarıyla kayıtlara  göre banka hesabının   ……………………………………………….. borç/alacak artığının ekli banka mutabakat  yazısına uygun, ………………….......………………………….. noksan/fazla olduğu tespit edilmiştir. |  |  |  |
+|  | Durumu gösteren bu tutanak üç nüsha olarak düzenlenmiştir. |  |  |  |
+|  | Başkan                                   Üye                                           Üye |  |  |  |
+|  | Adı Soyadı-İmza                     Adı Soyadı-İmza                        Adı Soyadı-İmza |  |  |  |
+| _______________________________________________________________ |  |  |  |  |
+| Eki  :……..Adet Banka Mutabakat Yazısı |  |  |  |  |
+|  |  |  |  | Örnek No: 25/B |
+
+## Sayfa:  Alınan Çek.Say.Tut.-25.C
+
+| S1 | S2 | S3 | S4 | S5 |
+|---|---|---|---|---|
+| A L I N A N   Ç E K L E R   S A Y I M   T U T A N A Ğ I |  |  |  |  |
+| Muhasebe Biriminin veya Mutemetliğin |  | Adı    : |  | Günü |
+|  |  |  |  | Ayı |
+|  |  | Kodu  : |  | Yılı |
+| Alınan Çekler Hesabı Defteri Borç Sayfası Genel Toplamı |  |  | : |  |
+| Alınan Çekler Hesabı Defteri Alacak Sayfası Genel Toplamı |  |  | : |  |
+| Kayıtlara Göre Muhasebe Biriminde Bulunması Gereken Çek Miktarı |  |  | : |  |
+|  | …../…../..….. tarihinde  ……………………………………………………muhasebe biriminin veznesinde yapılan sayımda toplam …………………………….. tutarında çek bulunduğu, sayım sonunda bulunan miktarın kayıtlara göre tamam /     ………………………… noksan/fazla olduğu görülmüştür. |  |  |  |
+|  | Durumu gösteren bu tutanak üç nüsha olarak düzenlenmiştir. |  |  |  |
+|  | Başkan                                        Üye                                             Üye |  |  |  |
+|  | Adı Soyadı-İmza                        Adı Soyadı-İmza                          Adı Soyadı-İmza |  |  |  |
+|  |  |  |  | Örnek No: 25/C |
+
+## Sayfa: Menkul Kıymet Sayım Tut.-25.Ç
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 | S11 | S12 | S13 | S14 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| MENKUL KIYMET VE VARLIKLAR / TEMİNAT MEKTUPLARI |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| S A Y I M     T U T A N A Ğ I |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Muhasebe Biriminin veya Mutemetliğin | Adı    : |  |  |  |  |  |  |  | Günü |  |  |  |  |
+|  |  |  |  |  |  |  |  |  | Ayı |  |  |  |  |
+|  | Kodu  : |  |  |  |  |  |  |  | Yılı |  |  |  |  |
+| SAYIM SONUCUNDA BULUNAN DEĞERLERİN |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Kime Ait Olduğu | Cinsi | Adedi | Tutarı |  | Sayımda Bulunan Miktarı |  |  | Noksanı |  |  | Fazlası |  |  |
+|  |  |  |  |  | Adet | Tutar |  | Adet | Tutar |  | Adet | Tutar |  |
+|  |  |  | TL | Kr |  | TL | Kr |  | TL | Kr |  | TL | Kr |
+| T O P L A M |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | …./…./...…. tarihinde ………………………………Muhasebe Biriminin  veznesinde yapılan sayımda yukarıda  dökümü gösterilen ……………………… tutarında değerlerin kayıtlara göre tamam /   ……......…… noksan/fazla olduğu görülmüştür. |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Durumu gösteren bu tutanak üç nüsha olarak düzenlenmiştir. |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Başkan                                   Üye                                             Üye |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Adı Soyadı-İmza                     Adı Soyadı-İmza                        Adı Soyadı-İmza |  |  |  |  |  |  |  |  |  |  |  |  |
+| _______________________________________________________________ |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| NOT: Bu tutanak Menkul Kıymetler ve Teminat Mektupları için ayrı ayrı düzenlenir. |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | Örnek No: 25/Ç |  |  |  |
+
+## Sayfa: Devir Cetveli-26
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 |
+|---|---|---|---|---|---|---|
+| D E V İ R     C E T V E L İ |  |  |  |  |  |  |
+| MUHASEBE BİRİMİNİN |  |  | Adı     : |  | DEVİR TARİHİ | Günü |
+|  |  |  | Kodu  : |  |  | Ayı |
+|  |  |  |  |  |  | Yılı |
+| DEVİR VEREN                            MUHASEBE YETKİLİSİNİN |  | Adı Soyadı |  |  |  |  |
+|  |  | Gittiği Yer |  |  |  |  |
+|  |  | Ayrılış Tarihi |  |  |  |  |
+|  |  | Adresi |  | ............................................................................ |  |  |
+|  |  |  |  | ............................................................................ |  |  |
+|  |  |  |  | ............................................................................ |  |  |
+| DEVİR ALAN                              MUHASEBE YETKİLİSİNİN |  | Adı Soyadı |  |  |  |  |
+|  |  | Geldiği Yer |  |  |  |  |
+|  |  | Başlayış Tarihi |  |  |  |  |
+|  |  | Adresi |  | ............................................................................ |  |  |
+|  |  |  |  | ............................................................................ |  |  |
+|  |  |  |  | ............................................................................ |  |  |
+|  | Bu cetvel, 5018 sayılı Kanunun 62 inci maddesine göre çıkarılan Muhasebe Yetkililerinin Eğitimi, Sertifika Verilmesi İle Çalışma Usul ve Esasları Hakkında Yönetmelik hükümleri gereğince devir veren ve devir alan muhasebe yetkilileri arasında (3) nüsha olarak düzenlenir. Birer nüshası devir veren ve devir alan muhasebe yetkililerinde kalır,bir nüshası da muhasebe biriminde saklanır. |  |  |  |  |  |
+|  |  |  |  |  | Örnek No: 26 |  |
+
+## Sayfa: Devir Cetveli-26 (Tablo-1,2)
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 | S11 | S12 | S13 | S14 | S15 | S16 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| ............................. GÜNÜ İTİBARIYLA DÜZENLENEN MİZAN CETVELİ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Hesap Kodu |  | Hesabın Adı | ( T A B L O : 1 ) |  |  |  |  |  |  |  | ( T A B L O : 2 ) |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  | Devir Tarihine Kadar Teslim Edilen |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  | Belgelerden Noksan Çıkanlar |  |  |  |  |
+|  |  |  | BORÇ |  | ALACAK |  | BORÇ |  | ALACAK |  | Tarihi | Yevmiye Numarası | Belgenin | Tutarı |  |
+|  |  |  |  |  |  |  | ARTIĞI |  | ARTIĞI |  |  |  |  |  |  |
+|  |  |  | TL | Kr | TL | Kr | TL | Kr | TL | Kr |  |  | Cinsi | TL | Kr |
+| TOPLAM |  |  |  |  |  |  |  |  |  |  | TOPLAM |  |  |  |  |
+|  | Muhasebe biriminin ........... yılı  ............ ayının  .......... günü sonu itibarıyla yevmiye kayıtlarına göre açılmış olan hesapların borç ve alacak toplamları ile artıkları yukarıda gösterilmiş; kasa, vezne ve ambarlarda bulunan değerlerin (para, alınan çek, menkul kıymet ve varlıklar,  değerli kağıt ve teminat mektubu gibi) sayım sonuçları ekli tutanaklarda belirtilmiştir. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | İçinde bulunulan aya ait harcama belgeleri yevmiye kayıtları ile karşılaştırılarak (Tablo: 2) de belirtilenlerin dışındakiler teslim edilmiş ve alınmıştır.    ....../...../......... |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Devir Veren Muhasebe Yetkilisi                                      Devir Alan Muhasebe Yetkilisi |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Adı Soyadı - İmza                                                             Adı Soyadı - İmza |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | Örnek No: 26 (1, 2) |  |  |  |
+
+## Sayfa: Devir Cetveli-26 (Tablo-3)
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 | S11 | S12 | S13 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| AVANS VE KREDİLER               (TABLO : 3) |  |  |  |  |  |  |  |  |  |  |  |  |
+| Hesap Kodu |  | Hesabın Adı | Geçen Yıldan Devir |  | Yılı İçinde Verilen |  | TOPLAM |  | Yılı İçinde Mahsup Edilen veya Geri Alınan |  | Borç                                Artığı |  |
+|  |  |  | TL | Kr | TL | Kr | TL | Kr | TL | Kr | TL | Kr |
+|  | Yukarıda belirtilen hesapların yardımcı kayıtları incelenerek her hesabın borç artığının yevmiye kayıtlarına uygun olduğu anlaşılmış ve süresi içerisinde mahsup edilmeyenlerin ayrıntısı (TABLO: 4) de gösterilmiştir.    ....../...../........ |  |  |  |  |  |  |  |  |  |  |  |
+| Devir Veren Muhasebe Yetkilisi                                   Devir Alan Muhasebe Yetkilisi |  |  |  |  |  |  |  |  |  |  |  |  |
+| Adı Soyadı - İmza                                                          Adı Soyadı - İmza |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  | Örnek No: 26 (3) |  |  |  |
+
+## Sayfa: Devir Cetveli-26 (Tablo-4)
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 |
+|---|---|---|---|---|---|---|
+| SÜRESİNDE MAHSUP EDİLMEYEN AVANS VE KREDİ ARTIKLARI (TABLO: 4) |  |  |  |  |  |  |
+| Mutemedin                                Adı Soyadı |  | Dairesi | Verildiği Tarih | Tutarı |  | Mahsup Edilmeme ve Geri Alınmama Nedeni |
+|  |  |  |  | TL | Kr |  |
+| T O P L A M |  |  |  |  |  |  |
+|  | (TABLO: 3) de Avans ve Kredi artığı olarak görünen miktarlardan süresi içerisinde mahsup edilmeyenlerin ayrıntısı yukarıda gösterildiği üzere ....................................................... dır. ....../...../........ |  |  |  |  |  |
+| Devir Veren Muhasebe Yetkilisinin |  |  |  | Devir Alan Muhasebe Yetkilisinin |  |  |
+| Adı Soyadı - İmza |  |  |  | Adı Soyadı - İmza |  |  |
+|  |  |  |  |  | Örnek No: 26 (4) |  |
+
+## Sayfa: Devir Cetveli-26 (Tablo-5)
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 | S11 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| KİŞİLERDEN  ALACAKLAR   (TABLO:5) |  |  |  |  |  |  |  |  |  |  |
+| Geçen Yıldan Devir |  |  | Yılı İçinde Kaydedilen |  | TOPLAM |  | Tahsil, Terkin, Nakil ve Mahsup Olunan |  | Alacak                             Artığı |  |
+| TL |  | Kr | TL | Kr | TL | Kr | TL | Kr | TL | Kr |
+|  | Kişilerden alacaklar hesabının yardımcı hesap kayıtları incelenerek borç artığının yevmiye kayıtlarına uygun olduğu anlaşılmış ve tahsil edilen, takip edilmeyen veya zamanaşımına uğrayanların ayrıntısı  (TABLO: 6) da gösterilerek (..............) adet takip dosyası teslim edilmiş ve alınmıştır. |  |  |  |  |  |  |  |  |  |
+| Devir Veren Muhasebe Yetkilisinin |  |  |  |  |  | Devir Alan Muhasebe Yetkilisinin |  |  |  |  |
+| Adı Soyadı-İmza |  |  |  |  |  | Adı Soyadı-Imza |  |  |  |  |
+|  |  |  |  |  |  |  | Örnek No: 26 (5) |  |  |  |
+
+## Sayfa: Devir Cetveli-26 (Tablo-6)
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 |
+|---|---|---|---|---|---|---|
+| ZAMANAŞIMINA UĞRAMIŞ OLAN KİŞİLERDEN ALACAKLARIN AYRINTISI  (TABLO : 6) |  |  |  |  |  |  |
+| Alacak Sıra Numarası |  | Borçlunun Adı Soyadı | Tahakkuk Tarihi | Tutarı |  | Zamanaşımına Uğratılma Nedeni |
+|  |  |  |  | TL | Kr |  |
+| T O P L A M |  |  |  |  |  |  |
+|  | Kişilerden alacaklar hesabı ile bu hesabın faiz bölümünde kayıtlı tutarlardan yukarıda ayrıntısı gösterilen toplam    ................. ..............................     tutarın zamanaşımına uğradığı tespit edilmiştir. |  |  |  |  |  |
+| Devir Veren Muhasebe Yetkilisinin |  |  |  | Devir Alan Muhasebe Yetkilisinin |  |  |
+| Adı Soyadı-İmza |  |  |  | Adı Soyadı-İmza |  |  |
+|  |  |  |  |  |  | Örnek No: 26 (6) |
+
+## Sayfa: Devir Cetveli-26 (Tablo-7)
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 |
+|---|---|---|---|---|---|---|---|
+| BÜTÇE GELİRLERİ         (TABLO : 7) |  |  |  |  |  |  |  |
+| Tahakkuk Toplamı |  |  | Tahsilat Toplamı |  | Tahakkuk Artığı |  | AÇIKLAMA |
+| TL |  | Kr | TL | Kr | TL | Kr |  |
+|  | Bütçe gelirleri tahakkuk artığı olarak gösterilen .................. nın yardımcı defter kayıtlarına uygun olduğu ve takipsizlik yüzünden zamanaşımına uğramış herhangi bir tutarın olmadığı onaylanır. |  |  |  |  |  |  |
+| Devir Veren Muhasebe Yetkilisinin                             Devir Alan Muhasebe Yetkilisinin |  |  |  |  |  |  |  |
+| Adı Soyadı-İmza                                                         Adı Soyadı-İmza |  |  |  |  |  |  |  |
+| Not: Zamanaşımına uğramış tutarların ayrıca ayrıntılı bir listesi yapılıp taraflarca imzalanarak bu tabloya bağlanır. |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  | Örnek No: 26 (7) |
+
+## Sayfa: Devir Cetveli-26 (Tablo-8)
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 |
+|---|---|---|---|---|---|---|
+| ALINDI VE BENZERİ BELGELER   (TABLO : 8) |  |  |  |  |  |  |
+| Belgenin Cinsi |  | Cilt Adedi | Yaprak Adedi | Numaraları |  | Açıklama |
+|  |  |  |  | Başlangıcı | Bitimi |  |
+| KULLANILMAMIŞ | Teslimat Müzekkeresi |  |  |  |  |  |
+|  | Trafik Para Cezası Muhasebe Yetkilisi Mutemedi Alndısı |  |  |  |  |  |
+|  | Yurtdışı Muhasebe Yetkilisi Mutemedi Alındısı |  |  |  |  |  |
+|  | Tahsildar Alındısı |  |  |  |  |  |
+|  | Muhasebe Yetkilisi Mutemedi Alındısı |  |  |  |  |  |
+|  | Gönderme Emri |  |  |  |  |  |
+|  | Döviz Gönderme Emri |  |  |  |  |  |
+| KULLANILMIŞ | Teslimat Müzekkeresi |  |  |  |  |  |
+|  | Trafik Para Cezası Muhasebe Yetkilisi Mutemedi Alndısı |  |  |  |  |  |
+|  | Yurtdışı Muhasebe Yetkilisi Mutemedi Alındısı |  |  |  |  |  |
+|  | Tahsildar Alındısı |  |  |  |  |  |
+|  | Muhasebe Yetkilisi Mutemedi Alındısı |  |  |  |  |  |
+|  | Gönderme Emri |  |  |  |  |  |
+|  | Döviz Gönderme Emri |  |  |  |  |  |
+|  | Yukarıda cins ve miktarları belirtilen kullanılmış ve kullanılmamış alındı ve benzeri belgelerin kayıtlara uygun olduğu anlaşılarak teslim edilmiş ve alınmıştır. |  |  |  |  |  |
+| Devir Veren Muhasebe Yetkilisinin |  |  |  |  | Devir Alan Muhasebe Yetkilisinin |  |
+| Adı Soyadı-İmza |  |  |  |  | Adı Soyadı-İmza |  |
+|  |  |  |  |  |  | Örnek No: 26 (8) |
+
+## Sayfa: Devir Cetveli-26 (Tablo-9)
+
+| S1 | S2 | S3 | S4 | S5 |
+|---|---|---|---|---|
+|  | ................................................... den dolayı görevinden ayrılan  .......................................... .....................  ile Vekaleten / Asaleten tayin olunan  ......................................  arasında yapılan hesap ve değerlerin devrine ilişkin işlemler, yukarıda numaralı tablolarda hesap ve ekli  ..................  adet tutanaklarda gösterilmiştir. Beş nüsha olarak düzenlenip imzalanan bu cetvel ve eklerinin birer nüshası taraflarca alınmıştır.    ....../....../.......... |  |  |  |
+| Asaleten |  |  |  |  |
+|  | EKLER: |  |  |  |
+|  |  | 1- Kasa Sayım Tutanağı, |  |  |
+|  |  | 2- Banka  Mevcudu Tespit Tutanağı, |  |  |
+|  |  | 3- Muhasebe Birimindeki Çekler Sayım Tutanağı, |  |  |
+|  |  | 4- Menkul Kıymet ve Varlıklar Sayım Tutanağı, |  |  |
+|  |  | 5- Teminat Mektupları Sayım Tutanağı, |  |  |
+|  | Devir Veren Muhasebe Yetkilisi |  | Devir Alan Muhasebe Yetkilisi |  |
+|  | Adı Soyadı - İmza |  | Adı Soyadı - İmza ve Mühür |  |
+|  |  |  |  | Örnek No: 26 (9) |

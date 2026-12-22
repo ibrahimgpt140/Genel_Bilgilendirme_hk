@@ -1,0 +1,123 @@
+KAYNAK: https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.39261-EK.doc
+ADI: ELEKTRONİK HABERLEŞME SEKTÖRÜNDE BAŞVURU SAHİBİNİN KİMLİĞİNİN DOĞRULANMA SÜRECİ HAKKINDA YÖNETMELİK — EK: Ekleri için tıklayınız
+ANA BELGE: yonetmelikler/tum/kurum/2021/39261-elektronik-haberlesme-sektorunde-basvuru-sahibinin-kimliginin-dogrulan.txt
+TÜR: Kurum yönetmeliği (diğer) eki
+RESMÎ GAZETE: 26.06.2021 / 31523
+ALINMA: 22.12.2026
+DÖNÜŞTÜRME: MarkItDown (LibreOffice ile ön dönüştürme); şekil ve biçim için kaynak dosyaya bakınız
+DOSYA SHA-256: 576e7304c0ab4033ba486914ed899c7b251b6fc6ee1fe1e5c1fcd5a0b9c73e8d
+
+**Ek-1**
+
+**(Değişik:RG-11/6/2026-33277)**(Bu değişiklik 25/6/2026 tarihinde yürürlüğe girer.)
+
+**Yakın Alan İletişimi**
+
+Başvuru sahibinin YAKB’sindeki fotoğraf da dâhil olmak üzere kimlik bilgileri, aşağıda tanımlanan yakın alan iletişimi yöntemiyle alınır. Buna göre işletmeci/hizmet sağlayıcı;
+
+**1.** ICAO’nun 9303 numaralı standartlarına uygun olarak belirlenmiş veri yapılarını temassız bir şekilde YAKB ile yakın alan iletişimi marifetiyle alır.
+
+**2.** Bu iletişimde pasif kimlik doğrulama sonrasında aktif kimlik doğrulama (Active Authentication) veya çip kimlik doğrulama (Chip Authentication) kullanılır. Aktif kimlik doğrulamada yongaya gönderilecek değer (nonce) olarak;
+
+1) Başvuru tarihi (YYYY- MM- DDTHH:mm:ss.SSSZ),
+
+2) İşlem türü,
+
+3) Hizmet numarası,
+
+4) Asgari 1024 baytlık rassal veri,
+
+5) Başvuru sahibinin;
+
+1. Türkiye Cumhuriyeti kimlik numarası,
+
+2. Türkiye Cumhuriyeti kimlik numarası bulunmayanlar için yabancı kimlik numarası,
+
+3. Yabancı kimlik numarası da bulunmayanlar için Kurum tarafından elektronik haberleşme hizmeti sunan işletmecilere sağlanan pasaport bilgi teyidi için oluşturulan numara,
+
+6) Başvuru sahibinin adı,
+
+7) Başvuru sahibinin soyadı,
+
+toplamının özet değerinin ilk 64 bitini kullanır.
+
+**3.** Elde edilen verinin pasif iletişimden elde edilen verilerle uyumlu olduğunu kontrol eder.
+
+**4.** Elde edilen veri grubunun YAKB’yi düzenleyen makamın kök anahtarınca üretildiğini;
+
+1) Yabancı ülke belgeleri için ICAO açık anahtar rehberinde (public key repository);
+
+a) Yer alan ülke kök sertifikasından ya da,
+
+b) Yer almamakla birlikte ilgili ülke tarafından ülkemiz resmî makamlarına bildirimi yapılmış olan ülke kök sertifikasından olduğunun teyidi için pasaport bilgi teyit servisinden,
+
+2) Ülkemiz belgeleri için İçişleri Bakanlığının ya da YAKB’ye resmî belge statüsü kazandıran kanunla belge düzenleme yetkisini haiz makamın kök sertifikasından,
+
+kontrol eder. İşleme konu verilerle tutarlı olduğunu teyit eder.
+
+**5.** Doğrulanmış olan veri yapılarını kayıtlarına alır ve gerekli kontrolleri bu verileri esas alarak yapar.
+
+**Ek-2**
+
+**Yapay Zekâ ile Doğrulama**
+
+Bu Yönetmeliğin 7 nci maddesinin yedinci fıkrası uyarınca yapay zekâ yöntemi ile görüntülü kimlik doğrulama sırasında işletmeci/hizmet sağlayıcı hazırda bulunan başvuru sahibinin alınan görüntüsündeki yüzü ile kimlik belgesi baskısı ve çipinde yer alan fotoğrafın karşılaştırmasını aşağıda yer alan kriterlere uygun olarak yapar. İşletmeci/hizmet sağlayıcı tarafından bu karşılaştırmanın aşağıda yer alan teknik şartlara uygun olması sağlanır:
+
+1. İşletmeci/hizmet sağlayıcı kimlik belgesi yongasından elde ettiği fotoğraf ile canlı olarak hazırda bulunan başvuru sahibinin yüz görüntüsünü karşılaştırırken kullanacağı yapay zekâ algoritmasının;
+2. Vize fotoğraflarında yanlış onay vakasının onmilyonda birin altında olduğunu,
+3. Vesikalık fotoğraflarda yanlış onay vakasının milyonda birin altında olduğunu,
+4. Sınır vizesi fotoğraflarında yanlış onay vakasının onmilyonda birin altında olduğunu,
+5. Sınır geçiş fotoğraflarında yanlış onay vakasının onmilyonda birin altında olduğunu,
+6. Doğal şartlar altındaki fotoğraflarda yanlış onay vakasının milyonda birin altında olduğunu,
+
+gösteren Ulusal Teknoloji ve Standartlar Enstitüsü Yüz Tanıma Üretici Testi 1:1 [(National Institute of Standards and Technology](https://www.nist.gov/) Face Recognition Vendor Test 1:1 (NIST FRVT1:1)) raporunu veya Türk Standartları Enstitüsü raporunu ya da Avrupa Telekomünikasyon Standartları Enstitüsü (European Telecommunications Standards Institute) raporunu Kuruma ibraz eder. İşletmeci/hizmet sağlayıcı, bu teknik şartlara uygun olarak başvuru sahibinin gerçek bir kişi olduğuna ilişkin kontrolleri yapar ve ibraz edilen kimlikteki fotoğraf ile görüntüleri karşılaştırarak başvuru sahibinin ibraz edilen kimliğin sahibi olduğunu doğrular.
+
+**Ek-3**
+
+**Yetkili Marifetiyle Doğrulama**
+
+Bu Yönetmeliğin 7 nci maddesinin yedinci fıkrası uyarınca işletmeci/hizmet sağlayıcı tarafından, başvuru sahibinin alınan canlı görüntüsündeki yüzü ile kimlik belgesinde yer alan fotoğrafının karşılaştırmasının, yetkilisi marifetiyle aşağıda yer alan kriterlere uygun olarak yapılması sağlanır:
+
+* + - 1. Süreç başlatılmadan önce işletmeci /hizmet sağlayıcı aşağıdaki işlemleri yapar:
+
+1. İşlem, yetkili tarafından tek başına başlatılması, onaylanması ve tamamlanmasına imkân vermeyecek şekilde tasarlanır ve işletilir. Sürecin, başvuru sahibi tarafından başlatılması, yetkili tarafından yapılacak onaylama ve ek kontroller ile tamamlanması sağlanır. Yetkili tarafından yapılan kontrollerde işlemin riskli bulunması halinde işlem ikinci bir onaya gönderilir veya sonlandırılır.
+2. Doğrulama sırasında kullanılacak belgelere, bu belgelerde var olan doğrulanabilir özelliklere ve doğrulamanın yapılması sırasında kullanılacak kriterlere ilişkin detaylı dokümanlar oluşturulur.
+3. İşletmecinin/hizmet sağlayıcının belirlediği doğrulama sürecinin uygulanmasından önce, süreç dokümanları oluşturulur ve sürecin etkinliği test edilerek sonuçları yazılı hale getirilir.
+   * + 1. İşletmeci/hizmet sağlayıcı doğrulamayapacak yetkili ve çalışma ortamını, aşağıdaki kriterleri esas alarak sağlar:
+4. Doğrulama, bu konuda eğitim almış yetkili tarafından gerçekleştirilir.
+5. Yetkilinin, doğrulama sürecine ilişkin yılda en az bir defa ve her bir güncelleme sonrasında kişisel verilerin korunması mevzuatı da dâhil olmak üzere eğitim alması sağlanır.
+6. Yetkilinin, başvuru sahibinin bu Yönetmelikte belirlenen işlemleri kendi iradesiyle talep ettiğine dair karar verebilmesi konusunda eğitim alması sağlanır.
+7. Doğrulama sürecinde yetkilinin, yaşanılabilecek güvenlik zafiyetlerinin ya da suistimallerin engellenmesine yönelik gerekli tedbirlerin alındığı, erişimi sınırlandırılmış ayrı alanlarda çalışması sağlanır.
+8. Başvuru sahibine güven vermesi açısından yetkilinin işletmeci / hizmet sağlayıcı adına çalıştığını yansıtacak şekilde uygun bir ortam oluşturulması veya yöntemler kullanılması sağlanır.
+9. Engelli kişilere hizmet verebilmek amacıyla en az bir yetkiliye gerekli eğitimlerin verilmesi sağlanır.
+   * + 1. Doğrulama süreci başlatılması aşamasında işletmeci/hizmet sağlayıcı aşağıdaki işlemleri yapar:
+10. Yetkiliye doğrulama işlemleri atanırken belirli bir başvuru sahibinin belirli bir yetkiliye atanması gibi önceden tahmin edilebilir durumlardan kaynaklı suistimal olasılığını azaltmak için gerekli mekanizmalar tesis edilir.
+11. Başvuru sahibi ile yapılacak görüntülü görüşmeden önce yetkilinin soracağı asgari sorular belirlenir ve sorulan soruların sırası ve/veya türünün değişkenlik arz etmesi sağlanır.
+12. Doğrulamadaki görüntü ve ses kalitesinin, şüpheye yer bırakmayacak ve kimlik tespitinde herhangi bir kısıtlamaya neden vermeyecek şekilde tüm görüşme esnasında yeterli seviyede olması sağlanır.
+    * + 1. Bu ek çerçevesindeki süreçler ile yapılan doğrulama işlemleri, Ek-2’deki Yapay Zekâ ile Doğrulama kapsamında da kontrol edilir. Bu kontrolde de doğrulama yapılamaması halinde bu ek kapsamındaki işlem geçersiz kabul edilir.
+
+**Ek-4**
+
+**(Değişik:RG-11/6/2026-33277)**(Bu değişiklik 25/6/2026 tarihinde yürürlüğe girer.)
+
+**TEKB ile Kimlik Doğrulama**
+
+İşletmeci/hizmet sağlayıcı, kendi temsilcisinin/ başvuru sahibinin TEKB’si ile üzerinde tuş takımı (PINpad) olan standart kart okuyucusu veya parmak izi özeti okuyucusu olan Türk Standardları Enstitüsü tarafından yayımlanan TS 13678 Elektronik Kimlik Doğrulama Sistemi standardında yer alan Kart Erişim Cihazı üzerinden işlem belgesi bütünlüğünü temin ederek kimlik doğrulamayı aşağıda yer alan kriterlere uygun olarak sağlar:
+
+**1.** Temsilcinin/başvuru sahibinin TEKB sertifikasının doğrulanması amacıyla kart okuyucusundan temsilciye/başvuru sahibine ait kimlik sertifikası okunur ve çevrimiçi sertifika durum protokolü ile;
+
+1) İçişleri Bakanlığı tarafından üretildiği,
+
+2) Güvenli sertifika zincirine ait olduğu,
+
+3) Çevrimiçi durum protokolü kullanılarak geçerli olduğu,
+
+doğrulanır. PDF’te yer alan temsilci/ başvuru sahibi bilgileri ile sertifikanın tutarlı olduğu teyit edilir.
+
+**2.** PDF’in özet değeri TEKB’ye gönderilir. TEKB ve PIN’i veya parmak izi özeti ile; PDF özetinin TEKB sertifikası ile açık anahtar altyapısı sistemine göre işlem görmesi sağlanır.
+
+**3.** TEKB’den dönen veri zaman damgası ile damgalanır.
+
+**4.** PAdES içerisine; TEKB sertifikası ve çevrimiçi sertifika durum protokolü doğrulaması, TEKB sertifikası kökü ve alt kökü, temsilci/ başvuru sahibi ad, soyad ve KN’si veya Kart Erişim Cihazı kullanılması halinde, doğrulama sırasında oluşan kimlik doğrulama bilgisi ile birlikte ilgili sertifika bilgisi, temsilci/ başvuru sahibi ad, soyad bilgisi yerleştirilir.
+
+**5.** PDF’in PAdES- LTV formatına dönüştürülmesi sağlanır.

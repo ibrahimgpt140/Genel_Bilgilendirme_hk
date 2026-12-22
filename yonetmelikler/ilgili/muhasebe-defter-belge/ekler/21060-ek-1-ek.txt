@@ -1,0 +1,481 @@
+KAYNAK: https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.21060-EK.xls
+ADI: EREĞLİ KÖMÜR HAVZASI AMELEBİRLİĞİ BİRİKTİRME VE YARDIMLAŞMA SANDIĞI BÜTÇE VE MUHASEBE YÖNETMELİĞİ — EK: Ekleri için tıklayınız.
+ANA BELGE: yonetmelikler/ilgili/muhasebe-defter-belge/21060-eregli-komur-havzasi-amelebirligi-biriktirme-ve-yardimlasma-sandigi-bu.txt
+TÜR: Kurum yönetmeliği eki
+RESMÎ GAZETE: 19.08.2015 / 29450
+ALINMA: 22.12.2026
+DÖNÜŞTÜRME: openpyxl/xlrd (hücre biçimine göre); şekil ve biçim için kaynak dosyaya bakınız
+DOSYA SHA-256: 83d9993ab1656c0a7115f9984595cae3be8d882287417e72e54ec4b76f3699bb
+
+## Sayfa: TF.ÖR.1
+
+| S1 | S2 | S3 | S4 | S5 | S6 |
+|---|---|---|---|---|---|
+| KURUM ADI            : | EKH.AMELEBİRLİĞİ BAŞKANLIĞI |  |  | TARİH |  |
+| FİŞ NO                   : | ………………………. |  |  | SAYFA NO |  |
+| FİŞ TÜRÜ               : | TAHSİL |  |  |  |  |
+| HESAP KODU | HESAP ADI | AÇIKLAMA |  | BORÇ | ALACAK |
+|  |  | TOPLAM |  |  |  |
+| YALNIZ ………………………………………TL…………..KRŞ. |  |  |  |  |  |
+| FİŞ AÇIKLAMASI |  |  |  |  |  |
+| DÜZENLEYEN | MUHASEBE YETKİLİSİ |  | VEZNEDAR |  |  |
+| Ad Soyad ve İmza | Ad Soyad ve İmza |  | Tahsil Edilmiştir. |  |  |
+|  |  |  | Adı Soyadı ve İmza |  |  |
+|  |  |  |  | A.B.B.M.Y.Örnek No:1 |  |
+
+## Sayfa: TEDF.ÖR.2
+
+| S1 | S2 | S3 | S4 | S5 | S6 |
+|---|---|---|---|---|---|
+| KURUM ADI            : | EKH.AMELEBİRLİĞİ BAŞKANLIĞI |  |  | TARİH |  |
+| FİŞ NO                   : | ………………………. |  |  | SAYFA NO |  |
+| FİŞ TÜRÜ               : | TEDİYE |  |  |  |  |
+| HESAP KODU | HESAP ADI | AÇIKLAMA |  | BORÇ | ALACAK |
+|  |  | TOPLAM |  |  |  |
+| YALNIZ ………………………………………TL…………..KRŞ. |  |  |  |  |  |
+| FİŞ AÇIKLAMASI |  |  |  |  |  |
+| DÜZENLEYEN | MUHASEBE YETKİLİSİ | VEZNEDAR | HARCAMA YETKİLİSİ |  |  |
+| Ad Soyad ve İmza | Ad Soyad ve İmza | Ödenmiştir. | Ad Soyad ve İmza |  |  |
+|  |  | Ad Soyad ve İmza |  |  |  |
+|  |  |  |  | A.B.B.M.Y.Örnek No:2 |  |
+
+## Sayfa: MAHF.ÖR.3
+
+| S1 | S2 | S3 | S4 | S5 | S6 |
+|---|---|---|---|---|---|
+| KURUM ADI            : | EKH.AMELEBİRLİĞİ BAŞKANLIĞI |  |  | TARİH |  |
+| FİŞ NO                   : | ………………………. |  |  | SAYFA NO |  |
+| FİŞ TÜRÜ               : | MAHSUP |  |  |  |  |
+| HESAP KODU | HESAP ADI | AÇIKLAMA |  | BORÇ | ALACAK |
+|  |  | TOPLAM |  |  |  |
+| YALNIZ ………………………………………TL…………..KRŞ. |  |  |  |  |  |
+| FİŞ AÇIKLAMASI |  |  |  |  |  |
+| DÜZENLEYEN | MUHASEBE YETKİLİSİ | YETKİLİ İMZALAR |  |  |  |
+| Ad Soyad ve İmza | Ad Soyad ve İmza | Ad Soyad ve İmza | Ad Soyad ve İmza |  |  |
+|  |  |  |  | A.B.B.M.Y.Örnek No:3 |  |
+
+## Sayfa: MİZAN .ÖR.4
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 | S11 | S12 | S13 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| ……………………………..MİZANI |  |  |  |  |  |  |  |  |  |  |  |  |
+| Kurumun Adı                       : |  |  |  |  |  |  |  |  | Yılı                           : |  |  |  |
+| Muhasebe Biriminin Adı        : |  |  |  |  |  |  |  |  | Ayı                           : |  |  |  |
+| Hesap | Yardımcı Hesap | Hesabın Adı | Borç Tutarı |  | Alacak Tutarı |  | Borç Kalanı |  | Alacak Kalanı |  | Bakiye |  |
+| Kodu | Kodu |  | TL | Krş | TL | Krş | TL | Krş | TL | Krş | TL | Krş |
+| Düzenleyen |  |  |  |  | Muhasebe Yetkilisi |  |  |  |  |  |  |  |
+| Adı Soyadı                          : |  |  |  |  | Adı Soyadı                                   : |  |  |  |  |  |  |  |
+| Tarih                                   : |  |  |  |  | Tarih                                            : |  |  |  |  |  |  |  |
+| İmza                                    : |  |  |  |  | İmza                                            : |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | A.B.B.M.Y.Örnek No:4 |  |  |
+
+## Sayfa: BİLANÇO.ÖR.5
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 | S11 | S12 | S13 | S14 | S15 | S16 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| ........................................................................................................BİLANÇOSU |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | N-2 Yılı |  | N-1 Yılı |  | Cari Yıl (N) |  |  |  | N-2 Yılı |  | N-1 Yılı |  | Cari Yıl (N) |  |
+|  |  | YTL | YKr | YTL | YKr | YTL | YKr |  |  | YTL | YKr | YTL | YKr | YTL | YKr |
+|  | AKTİF |  |  |  |  |  |  |  | PASİF |  |  |  |  |  |  |
+| I | DÖNEN VARLIKLAR |  |  |  |  |  |  | III | KISA VADELİ YABANCI KAYNAKLAR |  |  |  |  |  |  |
+| A | Hazır Değerler |  |  |  |  |  |  | A | Kısa Vadeli İç Mali Borçlar |  |  |  |  |  |  |
+| 1 | ..... |  |  |  |  |  |  | 1 | ..... |  |  |  |  |  |  |
+| ... | ..... |  |  |  |  |  |  | ... | ..... |  |  |  |  |  |  |
+| B | Menkul Kıymet ve Varlıklar |  |  |  |  |  |  | B | Kısa Vadeli Dış Mali Borçlar |  |  |  |  |  |  |
+| 1 | ..... |  |  |  |  |  |  | 1 | ..... |  |  |  |  |  |  |
+| ... | ..... |  |  |  |  |  |  | ... | ..... |  |  |  |  |  |  |
+| C | Faaliyet Alacakları |  |  |  |  |  |  | C | Faaliyet Borçları |  |  |  |  |  |  |
+| 1 | ..... |  |  |  |  |  |  | 1 | ..... |  |  |  |  |  |  |
+| ... | ..... |  |  |  |  |  |  | ... | ..... |  |  |  |  |  |  |
+| D | Kurum Alacakları |  |  |  |  |  |  | D | Emanet Yabancı Kaynaklar |  |  |  |  |  |  |
+| 1 | ..... |  |  |  |  |  |  | 1 | ..... |  |  |  |  |  |  |
+| ... | ..... |  |  |  |  |  |  | ... | ..... |  |  |  |  |  |  |
+| E | Diğer Alacaklar |  |  |  |  |  |  | E | Alınan Avanslar |  |  |  |  |  |  |
+| 1 | ..... |  |  |  |  |  |  | 1 | ..... |  |  |  |  |  |  |
+| ... | ..... |  |  |  |  |  |  | ... | ..... |  |  |  |  |  |  |
+| F | Stoklar |  |  |  |  |  |  | F | Yıllara Yaygın İnşaat ve Onarım Hakedişleri |  |  |  |  |  |  |
+| 1 | ..... |  |  |  |  |  |  | 1 | ..... |  |  |  |  |  |  |
+| ... | ..... |  |  |  |  |  |  | ... | ..... |  |  |  |  |  |  |
+| G | Ön Ödemeler |  |  |  |  |  |  | G | Ödenecek Diğer Yükümlülükler |  |  |  |  |  |  |
+| 1 | ..... |  |  |  |  |  |  | 1 | ..... |  |  |  |  |  |  |
+| ... | ..... |  |  |  |  |  |  | ... | ..... |  |  |  |  |  |  |
+| H | Yıllara Yaygın İnşaat ve Onarım Maliyetleri |  |  |  |  |  |  | H | Borç ve Gider Karşılıkları |  |  |  |  |  |  |
+| 1 | ..... |  |  |  |  |  |  | 1 | ..... |  |  |  |  |  |  |
+| ... | ..... |  |  |  |  |  |  | ... | ..... |  |  |  |  |  |  |
+| I | Gelecek Aylara Ait Giderler ve Gelir Tahakkukları |  |  |  |  |  |  | I | Gelecek Aylara Ait Gelirler ve Gider Tahakkukları |  |  |  |  |  |  |
+| 1 | ..... |  |  |  |  |  |  | 1 | ..... |  |  |  |  |  |  |
+| ... | ..... |  |  |  |  |  |  | ... | ..... |  |  |  |  |  |  |
+| J | Diğer Dönen Varlıklar |  |  |  |  |  |  | J | Diğer Kısa Vadeli Yabancı Kaynaklar |  |  |  |  |  |  |
+| 1 | ..... |  |  |  |  |  |  | 1 | ..... |  |  |  |  |  |  |
+| ... | ..... |  |  |  |  |  |  | ... | ..... |  |  |  |  |  |  |
+| II | DURAN VARLIKLAR |  |  |  |  |  |  | IV | UZUN VADELİ YABANCI KAYNAKLAR |  |  |  |  |  |  |
+| A | Menkul  Kıymet ve Varlıklar |  |  |  |  |  |  | A | Uzun Vadeli İç Mali Borçlar |  |  |  |  |  |  |
+| 1 | ..... |  |  |  |  |  |  | 1 | ..... |  |  |  |  |  |  |
+| ... | ..... |  |  |  |  |  |  | ... | ..... |  |  |  |  |  |  |
+| B | Faaliyet Alacakları |  |  |  |  |  |  | B | Uzun Vadeli Dış Mali Borçlar |  |  |  |  |  |  |
+| 1 | ..... |  |  |  |  |  |  | 1 | ..... |  |  |  |  |  |  |
+| ... | ..... |  |  |  |  |  |  | ... | ..... |  |  |  |  |  |  |
+| C | Kurum Alacakları |  |  |  |  |  |  | C | Faaliyet Borçları |  |  |  |  |  |  |
+| 1 | ..... |  |  |  |  |  |  | 1 | ..... |  |  |  |  |  |  |
+| ... | ..... |  |  |  |  |  |  | ... | ..... |  |  |  |  |  |  |
+| D | Mali Duran Varlıklar |  |  |  |  |  |  | D | Diğer Borçlar |  |  |  |  |  |  |
+| 1 | ..... |  |  |  |  |  |  | 1 | ..... |  |  |  |  |  |  |
+| ... | ..... |  |  |  |  |  |  | ... | ..... |  |  |  |  |  |  |
+| E | Maddi Duran Varlıklar |  |  |  |  |  |  | E | Alınan Avanslar |  |  |  |  |  |  |
+| 1 | ..... |  |  |  |  |  |  | 1 | ..... |  |  |  |  |  |  |
+| ... | ..... |  |  |  |  |  |  | ... | ..... |  |  |  |  |  |  |
+| F | Maddi Olmayan Duran Varlıklar |  |  |  |  |  |  | G | Borç ve Gider Karşılıkları |  |  |  |  |  |  |
+| 1 | ..... |  |  |  |  |  |  | 1 | ..... |  |  |  |  |  |  |
+| ... | ..... |  |  |  |  |  |  | ... | ..... |  |  |  |  |  |  |
+| G | Özel Tükenmeye Tabi Varlıklar |  |  |  |  |  |  | H | Gelecek Yıllara Ait Gelirler ve Gider Tahakkukları |  |  |  |  |  |  |
+| 1 | ..... |  |  |  |  |  |  | 1 | ..... |  |  |  |  |  |  |
+| ... | ..... |  |  |  |  |  |  | ... | ..... |  |  |  |  |  |  |
+| H | Gelecek Yıllara Ait Giderler ve Gelir Tahakkukları |  |  |  |  |  |  | I | Diğer Uzun Vadeli Yabancı Kaynaklar |  |  |  |  |  |  |
+| 1 | ..... |  |  |  |  |  |  | 1 | ..... |  |  |  |  |  |  |
+| ... | ..... |  |  |  |  |  |  | ... | ..... |  |  |  |  |  |  |
+| I | Diğer Duran Varlıklar |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 1 | ..... |  |  |  |  |  |  | V | ÖZ KAYNAKLAR |  |  |  |  |  |  |
+| ... | ..... |  |  |  |  |  |  | A | Net Değer |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  | 1 | ..... |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  | ... | ..... |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  | B | Değer Hareketleri |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  | 1 | ..... |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  | ... | ..... |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  | C | Yeniden Değerleme Farkları |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  | 1 | ..... |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  | ... | ..... |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  | D | Yedekler |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  | 1 | ..... |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  | ... | ..... |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  | E | Geçmiş Yıllar Olumlu Faaliyet Sonuçları |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  | 1 | ..... |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  | ... | ..... |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  | G | Geçmiş Yıllar Olumsuz Faaliyet Sonuçları |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  | 1 | ..... |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  | ... | ..... |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  | H | Dönem Faaliyet Sonuçları |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  | 1 | ..... |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  | ... | ..... |  |  |  |  |  |  |
+|  | AKTİF TOPLAMI |  |  |  |  |  |  |  | PASİF TOPLAMI |  |  |  |  |  |  |
+| Bilanço Dipnotları: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| ... | ...................................................... |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| ... | ...................................................... |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| ... | ...................................................... |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  | A.B.B.M.Y. Örnek:5 |  |
+
+## Sayfa: F.S.T.ÖR. 6
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 | S11 | S12 | S13 | S14 | S15 | S16 | S17 | S18 | S19 | S20 | S21 | S22 | S23 | S24 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| .............................................................................................         FAALİYET SONUÇLARI TABLOSU |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Hesap Kodu | Yardımcı Hesap |  |  |  | GİDERİN TÜRÜ | N-2 Yılı |  | N-1 Yılı |  | Cari Yıl (N) |  | Hesap Kodu | Yardımcı Hes. |  |  |  | GELİRİN TÜRÜ | N-2 Yılı |  | N-1 Yılı |  | Cari Yıl (N) |  |
+|  | Kod.1 | Kod.2 | Kod.3 | Kod.4 |  | TL | Kr | TL | Kr | TL | Kr |  | Kod.1 | Kod.2 | Kod.3 | Kod.4 |  | YTL | Kr | TL | Kr | TL | Kr |
+| ... | .. |  |  |  | ................. |  |  |  |  |  |  | ... | .. |  |  |  | ................. |  |  |  |  |  |  |
+| ... | .. | .. |  |  | ................. |  |  |  |  |  |  | ... | .. | .. |  |  | ................. |  |  |  |  |  |  |
+| ... | .. | .. | .. |  | ................. |  |  |  |  |  |  | ... | .. | .. | .. |  | ................. |  |  |  |  |  |  |
+| ... | .. | .. | .. | .. | ................. |  |  |  |  |  |  | ... | .. | .. | .. | .. | ................. |  |  |  |  |  |  |
+| ... | .. |  |  |  | ................. |  |  |  |  |  |  | ... | .. |  |  |  | ................. |  |  |  |  |  |  |
+| ... | .. | .. |  |  | ................. |  |  |  |  |  |  | ... | .. | .. |  |  | ................. |  |  |  |  |  |  |
+| ... | .. | .. | .. |  | ................. |  |  |  |  |  |  | ... | .. | .. | .. |  | ................. |  |  |  |  |  |  |
+| ... | .. | .. | .. | .. | ................. |  |  |  |  |  |  | ... | .. | .. | .. | .. | ................. |  |  |  |  |  |  |
+| ... | .. |  |  |  | ................. |  |  |  |  |  |  | ... | .. |  |  |  | ................. |  |  |  |  |  |  |
+| ... | .. | .. |  |  | ................. |  |  |  |  |  |  | ... | .. | .. |  |  | ................. |  |  |  |  |  |  |
+| ... | .. | .. | .. |  | ................. |  |  |  |  |  |  | ... | .. | .. | .. |  | ................. |  |  |  |  |  |  |
+| ... | .. | .. | .. | .. | ................. |  |  |  |  |  |  | ... | .. | .. | .. | .. | ................. |  |  |  |  |  |  |
+| ... | .. |  |  |  | ................. |  |  |  |  |  |  | ... | .. |  |  |  | ................. |  |  |  |  |  |  |
+| ... | .. | .. |  |  | ................. |  |  |  |  |  |  | ... | .. | .. |  |  | ................. |  |  |  |  |  |  |
+| ... | .. | .. | .. |  | ................. |  |  |  |  |  |  | ... | .. | .. | .. |  | ................. |  |  |  |  |  |  |
+| ... | .. | .. | .. | .. | ................. |  |  |  |  |  |  | ... | .. | .. | .. | .. | ................. |  |  |  |  |  |  |
+| ... | .. |  |  |  | ................. |  |  |  |  |  |  | GELİRLER TOPLAMI (B) |  |  |  |  |  |  |  |  |  |  |  |
+| ... | .. | .. |  |  | ................. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| ... | .. | .. | .. |  | ................. |  |  |  |  |  |  | İNDİRİM, İADE VE İSKONTONUN TÜRÜ |  |  |  |  |  |  |  |  |  |  |  |
+| ... | .. | .. | .. | .. | ................. |  |  |  |  |  |  | ... | .. |  |  |  | ................. |  |  |  |  |  |  |
+| ... | .. |  |  |  | ................. |  |  |  |  |  |  | ... | .. | .. |  |  | ................. |  |  |  |  |  |  |
+| ... | .. | .. |  |  | ................. |  |  |  |  |  |  | ... | .. | .. | .. |  | ................. |  |  |  |  |  |  |
+| ... | .. | .. | .. |  | ................. |  |  |  |  |  |  | ... | .. | .. | .. | .. | ................. |  |  |  |  |  |  |
+| ... | .. | .. | .. | .. | ................. |  |  |  |  |  |  | ... | .. |  |  |  | ................. |  |  |  |  |  |  |
+| ... | .. |  |  |  | ................. |  |  |  |  |  |  | İNDİRİM, İADE VE İSKONTO TOPLAMI (C) |  |  |  |  |  |  |  |  |  |  |  |
+| ... | .. | .. |  |  | ................. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| ... | .. | .. | .. |  | ................. |  |  |  |  |  |  | NET GELİR (D=B-C) |  |  |  |  |  |  |  |  |  |  |  |
+| ... | .. | .. | .. | .. | ................. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| GİDERLER TOPLAMI (A) |  |  |  |  |  |  |  |  |  |  |  | FAALİYET SONUCU (A-D) (+ / -) |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A.B.B.M.Y. Örnek:6 |  |  |  |
+
+## Sayfa: Y.D.ÖR.7
+
+| S1 | S2 | S3 | S4 | S5 | S6 |
+|---|---|---|---|---|---|
+| YEVMİYE DEFTERİ |  |  |  |  |  |
+| Muhasebe Biriminin Kodu |  |  |  | Başlangıç Tarihi | : |
+| Muhasebe Biriminin Adı |  |  |  | Bitiş Tarihi | : |
+| Yevmiye | Yevmiye Numarası | Hesabın Kodu | Hesabın Adı | Borç | Alacak |
+| Tarihi |  |  |  |  |  |
+| TOPLAM |  |  |  |  |  |
+|  |  |  |  | A.B.B.M.Y Örnek No: 7 |  |
+
+## Sayfa: B.D.ÖR.8
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 | S11 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| BÜYÜK DEFTER |  |  |  |  |  |  |  |  |  |  |
+| .................................................HESABI  DEFTERİ |  |  |  |  |  |  |  |  |  |  |
+| Muhasebe Biriminin Kodu |  | : |  |  |  |  | Başlangıç Tarihi |  | : |  |
+| Muhasebe Biriminin Adı |  | : |  |  |  |  | Bitiş Tarihi |  | : |  |
+| Hesap Kodu |  | : |  |  |  |  |  |  |  |  |
+| Yevmiye | Yevmiye |  | Açıklama |  |  |  |  | Borç |  | Alacak |
+| Tarihi | Numarası |  |  |  |  |  |  |  |  |  |
+| Kayıt  ve  mevcutlara  uygundur. |  |  |  |  |  |  |  |  |  |  |
+|  |  | Düzenleyen |  |  |  | Muhasebe Yetkilisi |  |  |  |  |
+|  | Adı Soyadı |  | : | Adı Soyadı | : |  |  |  |  |  |
+|  | Tarih |  | : | Tarih | : |  |  |  |  |  |
+|  | İmza |  | : | İmza | : |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  | A.B.B.M.Y Örnek No: 8 |  |
+
+## Sayfa: K.D.ÖR.9
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 | S11 | S12 | S13 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| KASA DEFTERİ |  |  |  |  |  |  |  |  |  |  |  |  |
+| Muhasebe Biriminin Kodu |  |  |  | : |  |  |  | Başlangıç Tarihi | : |  |  |  |
+| Muhasebe Biriminin Adı |  |  |  | : |  |  |  | Bitiş Tarihi | : |  |  |  |
+| Hesap Kodu |  |  |  | : 100 |  |  |  |  |  |  |  |  |
+| Yevmiye |  |  | Alındı Belgesi                     Sıra No |  | İşlem  Yapanın  Adı  Soyadı | AÇIKLAMA |  |  | Borç |  | Alacak |  |
+| Tarihi | Numarası |  |  |  |  | Tahsil Edilen Tutarlara İlişkin | Kime Ödendiği |  | TL | Kr | YTL | Kr |
+|  |  |  |  |  |  |  | Günlük Toplam |  |  |  |  |  |
+|  |  |  |  |  |  |  | Genel Toplam |  |  |  |  |  |
+|  | .../.../20.... tarihi itibariyle Kasa mevcudu  ...................................................................................  olup, kayıtlarımıza uygundur. |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | Düzenleyen |  |  |  |  | Muhasebe Yetkilisi |  |  |  |  |  |
+|  |  | Adı Soyadı |  | : |  |  | Adı Soyadı | : |  |  |  |  |
+|  |  | Tarih |  | : |  |  | Tarih | : |  |  |  |  |
+|  |  | İmza |  | : |  |  | İmza | : |  | A.B.B.M.Y.  Örnek No :9 |  |  |
+
+## Sayfa: AL.BEL.ÖR.10
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 |
+|---|---|---|---|---|---|---|---|---|---|
+| T.C. |  | ALINDI                                                                                                BELGESİ |  |  |  |  |  | Seri      : |  |
+| Amelebirliği Başkanlığı |  |  |  |  |  |  |  | Sıra No : |  |
+|  |  |  |  |  |  |  |  | Özel No: |  |
+|  | Teslim Edenin/Kart Sahibinin Adı ve Soyadı/Unvanı |  | :............................................. |  |  |  |  |  |  |
+|  | Adına Tahsilat Yapılanın Adı Soyadı |  | :........................................ |  |  |  |  |  |  |
+|  | T.C. / Vergi Kimlik No |  | :............................................. |  |  |  |  |  |  |
+|  | Yevmiye Tarih ve No |  | :............................................. |  |  |  |  |  |  |
+|  | Açıklama |  |  | Hesap Kodu / Adı |  |  |  |  | Tutarı |
+|  |  |  |  |  | TOPLAM |  |  |  |  |
+| Yalnız ................................................................................................................................  nakit / değer  alınmıştır. |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  | Adı ve soyadı : |  |  |  |
+|  |  |  |  |  |  | İmza : |  |  |  |
+|  |  |  |  |  |  |  | A.B.B.Muh.Yön. Örnek No:10 |  |  |
+| 1-Mükellef |  |  |  |  |  |  |  |  |  |
+| T.C. |  | ALINDI                                                                                                BELGESİ |  |  |  |  |  | Seri      : |  |
+| Amelebirliği Başkanlığı |  |  |  |  |  |  |  | Sıra No : |  |
+|  | ………………………… |  |  |  |  |  |  | Özel No: |  |
+|  | Teslim Edenin/Kart Sahibinin Adı ve Soyadı/Unvanı |  | :............................................. |  |  |  |  |  |  |
+|  | Adına Tahsilat Yapılanın Adı Soyadı |  | :........................................ |  |  |  |  |  |  |
+|  | T.C. / Vergi Kimlik No |  | :............................................. |  |  |  |  |  |  |
+|  | Yevmiye Tarih ve No |  | :............................................. |  |  |  |  |  |  |
+|  | Açıklama |  |  | Hesap Kodu / Adı |  |  |  |  | Tutarı |
+|  |  |  |  |  | TOPLAM |  |  |  |  |
+| Yalnız ................................................................................................................................  nakit / değer alınmıştır. |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  | Adı ve soyadı : |  |  |  |
+|  |  |  |  |  |  | İmza : |  |  |  |
+| 2-Dipkoçan |  |  |  |  |  |  | A.B.B.Muh.Yön. Örnek No:10 |  |  |
+
+## Sayfa: MDV.S.T.ÖR.11
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 | S11 |
+|---|---|---|---|---|---|---|---|---|---|---|
+|  |  |  |  |  |  |  |  | Hesabın Adı :.............................. |  |  |
+| MADDİ DURAN VARLIKLAR SAYIM TUTANAĞI VE AMORTİSMAN DÖKÜM CETVELİ |  |  |  |  |  |  |  |  |  |  |
+| MADDİ DURAN VARLIK DÖKÜM CETVELİ |  |  |  |  |  | AMORTİSMAN DÖKÜM CETVELİ |  |  |  | KALAN DEĞER |
+| KAYIT NO | Cinsi | Alınış  Tarihi | Miktarı | Fiyatı | Toplam Tutar | Amotisman Oranı % | Birikmiş Amortisman | ............. Yılı Amortismanı | Amortisman Toplamı | Kalan Değeri |
+| TOPLAM |  |  |  |  |  |  |  |  |  |  |
+| Yukarıda cins ve miktarı yazılı maddi duran varlıkların sayımı yapılmış ..../..../....tarihinde  bu tutanak düzenlenmiştir. |  |  |  |  |  |  |  |  |  |  |
+|  | BAŞKAN |  |  | ÜYE |  |  | ÜYE |  |  |  |
+|  | Adı Soyadı |  |  | Adı Soyadı |  |  | Adı Soyadı |  |  |  |
+|  | Mühür-İmza |  |  | Mühür-İmza |  |  | Mühür-İmza |  |  |  |
+|  |  |  |  |  |  |  |  | A.B.B.M.Y. Örnek No:11 |  |  |
+
+## Sayfa: ÖTTT.ÖR.12
+
+| S1 | S2 | S3 | S4 | S5 | S6 |
+|---|---|---|---|---|---|
+| ÖDEME TALİMATI TESLİM TUTANAĞI |  |  |  |  |  |
+| AMELEBİRLİĞİ |  |  |  |  |  |
+| BAŞKANLIĞI |  |  |  |  |  |
+| Sıra No | ÖDEME TALİMATININ |  |  |  |  |
+|  | Nereye Gönderildiği veya Aktarıldığı | Tutarı |  | Tarihi | Numarası |
+|  |  | TL | Kr |  |  |
+| Yukarıda yazılı toplam tutarı …..................…………… TL. olan ……………adet ödeme talimatı teslim alınmıştır. |  |  |  |  |  |
+| Teslim Alan |  |  |  | Muhasebe Yetkilisinin |  |
+| Adı - Soyadı |  |  |  | Adı - Soyadı |  |
+| İmza |  |  |  | İmza - Mühür |  |
+|  |  |  |  | A.B.B.M.Y.Örnek  No:12 |  |
+
+## Sayfa: STOK.S.T.ÖR.14
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 | S11 | S12 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| STOK SAYIM TUTANAĞI |  |  |  |  |  |  |  |  |  |  |  |
+| Defter Numarası | MADDE VE MALZEMENİN CİNSİ | ..................... KAYITLARINDAKİ |  |  |  |  | SAYIM SIRASINDAKİ | Fiyatı |  | Tutarı |  |
+|  |  | Miktar | Birim Fiyatı |  | Toplam Tutar |  | Miktar | Birim Fiyatı |  | Toplam Tutar |  |
+|  |  |  | TL | Kr | TL | Kkr |  | TL | Kr | TL | Kr |
+|  | TOPLAM |  |  |  |  |  |  |  |  |  |  |
+| Amelebirliği Başkanlığına ait olup yukarıda cins ve miktarı yazılı madde ve malzemelerin ..../..../....tarihinde yapılan sayım sonucunda mevcut bulunduğu görülerek bu tutanak düzenlenmiştir. |  |  |  |  |  |  |  |  |  |  |  |
+|  | BAŞKAN |  | ÜYE |  |  |  |  | ÜYE |  |  |  |
+|  | Adı Soyadı |  | Adı Soyadı |  |  |  |  | Adı Soyadı |  |  |  |
+|  | Unvanı-İmza |  | Unvanı-İmza |  |  |  |  | Unvanı-İmza |  |  |  |
+|  |  |  |  |  |  |  |  | A.B.B.M.Y. Örnek No:14 |  |  |  |
+
+## Sayfa: BO.AL.D.C.ÖR.15
+
+| S1 | S2 | S3 | S4 | S5 | S6 |
+|---|---|---|---|---|---|
+| BORÇLAR/ALACAKLAR DÖKÜM CETVELİ |  |  |  |  |  |
+| Yevmiye No: | Alacağın Doğuş Tarihi | Borçlunun Adı Soyadı veya Ünvanı | Alacağın/Borcun Niteliği | Alacak/Borcun Tutarı | Açıklamalar |
+|  |  | TOPLAM |  |  |  |
+| Kayıtlara uygunluğu tasdik olunur.  ..../..../.... |  |  |  |  |  |
+| Yetkilinin |  |  | Muhasebe Yetkilisinin |  |  |
+| Adı Soyadı |  |  | Adı Soyadı |  |  |
+| Mühür-İmza |  |  | Mühür-İmza |  |  |
+|  |  |  |  |  | A.B.B.M.Y.Örnek No:15 |
+
+## Sayfa: MK.TM.SAY.T.ÖR.16
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 | S11 | S12 | S13 | S14 | S15 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| MENKUL KIYMETLER / TEMİNAT MEKTUPLARI |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| S A Y I M     T U T A N A Ğ I |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Muhasebe Biriminin             veya            Mutemetliğin |  | Adı    : |  |  |  |  |  |  |  | Günü |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  | Ayı |  |  |  |  |
+|  |  | Kodu  : |  |  |  |  |  |  |  | Yılı |  |  |  |  |
+| SAYIM SONUCUNDA BULUNAN DEĞERLERİN |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Kime Ait Olduğu |  | Cinsi | Adedi | Tutarı |  | Sayımda Bulunan Miktarı |  |  | Noksanı |  |  | Fazlası |  |  |
+|  |  |  |  |  |  | Adet | Tutar |  | Adet | Tutar |  | Adet | Tutar |  |
+|  |  |  |  | TL | Kr |  | TL | Kr |  | TL | Kr |  | TL | Kr |
+| T O P L A M |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | …./…./20…. tarihinde ……………………Muhasebe Biriminin  veznesinde yapılan sayımda yukarıda  dökümü gösterilen …....…....…… tutarında değerlerin kayıtlara göre tamam /   ……......…… noksan/fazla olduğu görülmüştür. |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | Durumu gösteren bu tutanak üç nüsha olarak düzenlenmiştir. |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | Başkan                                   Üye                                             Üye |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | Adı Soyadı-İmza                     Adı Soyadı-İmza                        Adı Soyadı-İmza |  |  |  |  |  |  |  |  |  |  |  |  |
+| _______________________________________________________________ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| NOT: Bu tutanak Menkul Kıymetler ve Teminat Mektupları için ayrı ayrı düzenlenir. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  | A.B.B.M.Y. Örnek No:16 |  |  |  |
+
+## Sayfa: KST.ÖR.17
+
+| S1 | S2 | S3 | S4 | S5 |
+|---|---|---|---|---|
+| K A S A    S A Y I M     T U T A N A Ğ I |  |  |  |  |
+| Muhasebe Biriminin                                      veya Mutemetliğin |  | Adı    : |  | Günü |
+|  |  |  |  | Ayı |
+|  |  | Kodu  : |  | Yılı |
+| Kasa  Defteri Borç Sayfası Genel Toplamı |  |  | : |  |
+| Kasa Defteri Alacak Sayfası Genel Toplamı |  |  | : |  |
+| Kayıtlara Göre Kasada Bulunması Gereken Miktar |  |  | : |  |
+|  | ..../…../20.... tarihinde  ….....………………………………………muhasebe biriminin kasasında yapılan sayımda toplam ………………….... bulunduğu, sayım sonunda bulunan miktarın kayıtlara göre tamam/  ………………………… noksa/fazla olduğu görülmüştür. |  |  |  |
+|  | Durumu gösteren bu tutanak üç nüsha olarak düzenlenmiştir. |  |  |  |
+|  | Başkan                                        Üye                                             Üye |  |  |  |
+|  | Adı Soyadı-İmza                         Adı Soyadı-İmza                             Adı Soyadı-İmza |  |  |  |
+|  |  |  |  | A.B.B.M.Y. Örnek No:17 |
+
+## Sayfa: BMST.ÖR.18
+
+| S1 | S2 | S3 | S4 | S5 |
+|---|---|---|---|---|
+| B A N K A      M E V C U D U     T  E S P İ T     T U T A N A Ğ I |  |  |  |  |
+| Muhasebe Biriminin                            veya                 Mutemetliğin |  | Adı    : |  | Günü |
+|  |  |  |  | Ayı |
+|  |  | Kodu  : |  | Yılı |
+| Banka Hesabı  Defteri Borç Sayfası Genel Toplamı |  |  | : |  |
+| Banka Hesabı Defteri Alacak Sayfası Genel Toplamı |  |  | : |  |
+| Kayıtlara Göre Bankada Bulunması Gereken Miktar |  |  | : |  |
+|  | Muhasebe Biriminin  …../…../20.... tarihi itibarıyla kayıtlara  göre banka hesabının   ……………………………………………….. borç/alacak artığının ekli banka mutabakat  yazısına uygun, ………………….......………………………….. noksan/fazla olduğu tespit edilmiştir. |  |  |  |
+|  | Durumu gösteren bu tutanak üç nüsha olarak düzenlenmiştir. |  |  |  |
+|  | Başkan                                   Üye                                           Üye |  |  |  |
+|  | Adı Soyadı-İmza                     Adı Soyadı-İmza                        Adı Soyadı-İmza |  |  |  |
+| _______________________________________________________________ |  |  |  |  |
+| Eki  :……..Adet Banka Mutabakat Yazısı |  |  |  |  |
+|  |  |  |  | A.B.B.M.Y. Örnek No:18 |
+
+## Sayfa: NAT.ÖRNEK 20
+
+| S1 | S2 | S3 |
+|---|---|---|
+| NAKİT AKIM TABLOSU |  |  |
+|  | ÖNCEKİ DÖNEM | CARİ DÖNEM |
+| A- DÖNEM BAŞI NAKİT MEVCUDU |  |  |
+| B- DÖNEM İÇİ NAKİT GİRİŞLERİ |  |  |
+| 1) Üye Aidatlarından tahsilatlar |  |  |
+| a) İşçi Üye Aidatları |  |  |
+| b) İşveren Aidat Tahsilatı |  |  |
+| c) İsteğe Bağlı Üye Aidat Tahsilatı |  |  |
+| 2) Bankalardan Mevduat Karşılığı Alınan Faizler |  |  |
+| 3) Kiracılardan Yapılan Kira Tahsilatları |  |  |
+| 4) Sosyal Tesisten Sağlanan Yatak Ücretleri |  |  |
+| 5) Alacaklardan Yapılan Tahsilatlar |  |  |
+| 6) Diğer Nakit Girişleri |  |  |
+| C- DÖNEM İÇİ NAKİT ÇIKIŞLARI |  |  |
+| 1)  Genel Yönetim Giderleri |  |  |
+| 2) Sosyal Yardım Ödemeleri İle ilgili Nakit Çıkışlarıİ |  |  |
+| 3) İşkazaları Sosyal Yardımları ile ilgili nakıt çıkışları |  |  |
+| 4) Kredi ödemeleri ile ilgili nakit çıkışları |  |  |
+| 5) Duran Varlık Yatırımlarına İlişkin Nakit Çıkışları |  |  |
+| 6) Kısa Vadeli Yabancı Kaynak Ödemeleri (Alımlarla İlgili Olmayan) |  |  |
+| 7) Uzun Vadeli Yabancı Kaynak Ödemeleri (Alımlarla İlgili Olmayan) |  |  |
+| 8) Ödenen Vergi ve Benzerleri |  |  |
+| 9) Diğer Nakit Çıkışları |  |  |
+| D- DÖNEM SONU NAKİT MEVCUDU  (A+B-C) |  |  |
+| E- NAKİT ARTIŞ VEYA AZALIŞI  (B-C) |  |  |
+| Muhasebe Yetkilisi |  |  |
+| Adı Soyadı |  |  |
+| İmza | A.B.B.M.Y. Örnek No:20 |  |
+
+## Sayfa: Gİ.DÖK.CET.ÖR.21
+
+| S1 | S2 | S3 | S4 | S5 |
+|---|---|---|---|---|
+| GİDERLER DÖKÜM CETVELİ |  |  |  |  |
+|  | GİDERİN ÇEŞİDİ |  | TOPLAM |  |
+|  | 1-FAALİYET GİDERLERİ |  | TL | Kr |
+|  | a) 632 GİDERLER |  |  |  |
+|  | b) ………………………….. |  |  |  |
+|  | c) ……………………………….. |  |  |  |
+|  | 2-DİĞER FAALİYETLERDEN OLAĞAN GİDER VE ZARARLAR |  |  |  |
+|  | a) 659 SOSYAL TESİS GİDERLERİ |  |  |  |
+|  | b) ……………………………. |  |  |  |
+|  | c) ....................................... |  |  |  |
+|  | 3-OLAĞANDIŞI GİDER VE ZARARLAR |  |  |  |
+|  | a) 689 İŞKAZALARI SOSYAL YARDIMLARI |  |  |  |
+|  | b) ……………………………. |  |  |  |
+|  | c)…..………………………… |  |  |  |
+|  | GENEL TOPLAM |  |  |  |
+|  |  |  | A.B.B.M.Y. Örnek No:21 |  |
+|  |  | Kayıtlara uygunluğu tastik olunur. ..../..../...... |  |  |
+|  |  | MUHASEBE YETKİLİSİ |  |  |
+|  |  | Adı Soyadı |  |  |
+|  |  | Mühür-İmza |  |  |
+
+## Sayfa: GE.DÖ.CET.ÖR.22
+
+| S1 | S2 | S3 | S4 | S5 |
+|---|---|---|---|---|
+| GELİRLER DÖKÜM CETVELİ |  |  |  |  |
+| GELİRİN ÇEŞİDİ |  | TOPLAM |  |  |
+|  |  | TL | YKr | Kr |
+| 1- Faaliyet Gelirleri |  |  |  |  |
+| a) 600- GELİRLER |  |  |  |  |
+| 2- Diğer Faaliyetlerden Olağan Gelir ve Karlar |  |  |  |  |
+| 649- Sosyal Tesis Yatak Gelirleri |  |  |  |  |
+| 3- Olağan Dışı Gelir ve Karlar |  |  |  |  |
+| 679- İŞKAZALARI YARDIM FONU GELİRLERİ |  |  |  |  |
+| BRÜT GELİRLER TOPLAMI |  |  |  |  |
+| 4- İndirim, İade ve İskontolar(-) |  |  |  |  |
+| 610- İndirim, İade ve İskontolar (-) |  |  |  |  |
+| BRÜT GELİRLERDEN İNDİRİLECEK TUTARLAR TOPLAMI |  |  |  |  |
+| KALAN TOPLAM TUTAR |  |  |  |  |
+|  |  | A.B.B.M.Y. Örnek No:22 |  |  |
+| Kayıtlara uygunluğu tastik olunur. ..../..../...... |  |  |  |  |
+|  | MUHASEBE YETKİLİSİ |  |  |  |
+|  | Adı Soyadı |  |  |  |
+|  | Mühür-İmza |  |  |  |

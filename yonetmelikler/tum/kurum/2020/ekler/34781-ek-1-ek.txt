@@ -1,0 +1,2002 @@
+KAYNAK: https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.34781-EK.doc
+ADI: ÖDEME HİZMETLERİNDE TR KAREKODUN ÜRETİLMESİ VE KULLANILMASI HAKKINDA YÖNETMELİK — EK: Ekleri için tıklayınız.
+ANA BELGE: yonetmelikler/tum/kurum/2020/34781-odeme-hizmetlerinde-tr-karekodun-uretilmesi-ve-kullanilmasi-hakkinda-y.txt
+TÜR: Kurum yönetmeliği (diğer) eki
+RESMÎ GAZETE: 21.08.2020 / 31220
+ALINMA: 22.12.2026
+DÖNÜŞTÜRME: LibreOffice PDF çıktısı ve pdftotext; şekil ve biçim için kaynak dosyaya bakınız
+DOSYA SHA-256: ae8de88f9d79b2c482a0a58bce3c0ffc4b4f7eea21836ec02f637093121e55e5
+
+Ek: TR Karekod
+İlke ve Kuralları
+Ağustos 2020
+Sürüm 1.0
+
+                                       TR Karekod İlke ve Kuralları
+
+
+
+
+Sürüm ve Değişiklik Tarihçesi
+
+Değişiklik     Değişiklik Açıklaması       Sürüm
+Tarihi
+
+Ağustos 2020   İlk Sürüm                   1.0
+
+
+
+
+                Hizmete
+
+
+
+                                                             2
+
+                                                                   TR Karekod İlke ve Kuralları
+
+
+
+
+1.         AMAÇ ve KAPSAM
+Ulusal karekod (TR Karekod) ilke ve kurallarının belirlenmesi kapsamında hazırlanan
+bu belge ile ödemeler alanı için standart bir karekod yapısı ve ortak kurallar ile dil
+oluşturarak ekosistem içerisinde yer alan aktörler arasında birlikte çalışabilirliği
+sağlamak, yenilikçi girişimleri desteklemek ve bu sayede ödeme hizmetlerinde
+karekod kullanımının yaygınlaştırılmasına katkı sunmak amaçlanmaktadır.
+Bu belge ile başta karekod üreticileri, kabulcüleri, ödeme hizmeti sağlayıcılar, teknik
+hizmet sağlayıcılar ve ödeme hizmeti kullanıcıları olmak üzere konu ile ilgili tüm
+paydaşlara karekod ile ödemelerin kabulünde en iyi uygulamanın sunulması için ortak
+bir altyapı oluşturulması hedeflenmektedir.
+TR Karekod ile Türkiye’de nakitsiz ödemeleri her seviyede artırarak perakende
+ödemeler için karekod standardizasyonunu sağlamak ve bu şekilde daha az nakit
+kullanımı hedefinin desteklenmesi amaçlanmaktadır. Ortak karekod kurallarıyla
+birlikte, farklı ödeme hizmeti sağlayıcılarının kullanıcılarına karekod ile ödeme yapma
+imkânı tanınacak, farklı ödeme planları, sayısal cüzdanlar ve ödeme hizmeti
+sağlayıcıları arasındaki ödemeler kolaylaşacak ve küçük ölçekli işletmeler de dâhil
+olmak üzere işyerlerinde de karekodun, ödeme yöntemi olarak benimsenmesi teşvik
+edilecektir.
+20/6/2013 tarihli ve 6493 sayılı Ödeme ve Menkul Kıymet Mutabakat Sistemleri,
+Ödeme Hizmetleri ve Elektronik Para Kuruluşları Hakkında Kanun (Kanun)
+çerçevesinde ödeme hizmeti kapsamına giren ve karekod kullanılarak yapılan her
+türlü işlemde bu belgede yer alan usul ve esaslara uyum sağlanması zorunludur.
+Bu belge kapsamında belirlenecek karekod ile gerçekleşecek ödeme işleminin
+muhtemel tarafları aşağıdaki gibidir:
+          Ödemeler için kullanılacak karekodun üreticileri,
+          Üretilmiş karekodların kabulünü yapacak işyerleri ve müşteriler - ödeme hizmeti
+           kullanıcıları,
+          Kabulcü ödeme hizmeti sağlayıcıları,
+          Karekod kullanarak yapılan ödemelerin gerçekleştirilebilmesi için ödeme hizmeti
+           sağlayıcılarının arasında fon transferi yapan ödeme sistemleri,
+          Karekod temelli ödeme kabul uygulamalarını/sistemlerini kuran üçüncü taraf
+           hizmet sağlayıcıları.
+TR Karekod, “QR Code”1 olarak bilinen veri kodlama teknolojisinin ödemeler alanı için
+kullanımına olanak sağlayan belirtimlerini (ing. specification) içermektedir.
+Karekod, bir ödeme işleminde taraflardan birinin kimlik, hesap ve kart bilgileri gibi
+ödeme işleminin gerçekleşmesi için gerekli bilgileri sağlama ana işlevine sahiptir.
+Ödeme işleminin gerçekleşmesi sırasında karekod, işlemin taraflarından biri tarafından
+gösterilir ve diğeri tarafından taranır.
+Bu belgede yer alan ilke ve kurallar kapsamında, karekod teknolojisinin özellikleri, veri
+nesnelerinin kodlanması, veri tipleri ve biçimleri, kullanılan iş modeline göre karekod
+veri organizasyonu ve veri nesnelerinin özellikleri tanımlanmaktadır.
+
+1
+    QR Code is a registered trademark of Denso Wave.
+
+
+
+                                                                                         3
+
+                                                                    TR Karekod İlke ve Kuralları
+
+
+TR Karekod, Kanun kapsamında karekod kullanılarak gerçekleştirilecek bütün
+ödemeler için kullanılacaktır. Bu kapsamda, işyerleri tarafından sunulan (ing.
+merchant-presented), müşteri tarafından sunulan (ing. consumer-presented), kişiden
+kişiye (ing. person-to-person) ödemelerde sunulan ve karekod içerisinde sınırlı
+miktarda bilgiye yer veren işyeri tarafından sunulan kısa karekod belirtimleri bu belge
+kapsamında belirlenmektedir.
+Tanımlanan belirtimler, kodun her zaman aynı bilgileri içerdiği ve birden fazla işlemde
+kullanılabilen statik karekod ile her işlem için tekil bir referans bilgisine sahip olan ve
+tek bir işleme özel üretilen dinamik karekodları desteklemektedir.
+
+2. TANIM ve KISALTMALAR
+2.1. Tanımlar
+Bu belge kapsamında;
+Alıcı: Ödeme işlemine konu fonun ulaşması istenen gerçek veya tüzel kişiyi,
+BKM: Bankalararası Kart Merkezi Anonim Şirketini,
+BKM KKF: Bankalararası Kart Merkezi Kısa Karekod Formatını,
+BKM UKF: Bankalararası Kart Merkezi EMVCo Uyumlu Uzun Karekod Formatını,
+Dinamik karekod: Kullanılacak ödeme işlemine özel olarak üretilen ve tek kullanımlık
+olan karekodu,
+EMVCo: American Express, Discover, JCB, Mastercard, UnionPay ve Visa’dan oluşan
+birliği,
+Elektronik haberleşme işletmecisi: 5/11/2008 tarihli ve 5809 sayılı Elektronik
+Haberleşme Kanunu çerçevesinde tanımlanan işletmeciyi,
+FAST: TCMB tarafından işletilen Fonların Anlık ve Sürekli Transferi Sistemini,
+Gönderen: Kendi ödeme hesabından veya ödeme hesabı bulunmaksızın ödeme emri
+veren gerçek veya tüzel kişiyi,
+İşyeri: Bir mal veya hizmet bedeline ilişkin ödemenin bu belge kapsamında üretilmiş
+karekodlar kullanılarak yapılmasını alıcı taraf olarak kabul eden gerçek veya tüzel
+kişiyi,
+İşyeri tarafından sunulan karekod: Müşterilerin, işyeri tarafından sunulan karekodu,
+kullandıkları uygulama aracılığı ile taraması ve ödeme işlemini başlatması esasına
+dayanan karekod modelini,
+Kanun: 20/6/2013 tarihli ve 6493 sayılı Ödeme ve Menkul Kıymet Mutabakat
+Sistemleri, Ödeme Hizmetleri ve Elektronik Para Kuruluşları Hakkında Kanunu,
+Karekod: Tarama usulü ile ödeme işlemlerinde kullanılmak üzere oluşturulan; alfa
+nümerik verileri, karakterleri ve simgeleri depolayan, bakana göre sol alt köşede, sol
+üst köşede ve sağ üst köşede üç kare desen işaretleyiciden oluşan ve kare siyah-
+beyaz noktalar ya da pikseller şeklinde siyah ve beyaz modüllere sahip iki boyutlu
+kodu,
+Karekod üretici kodu: TR Karekod üretebilmek için gerekli kodu,
+KYS: Karekod Yönlendirme Sistemini,
+
+
+
+                                                                                          4
+
+                                                                                         TR Karekod İlke ve Kuralları
+
+
+Karekod Yönlendirme Sistemi: Karekodların ve içeriğinde yer alan bilgilerin ödeme
+hizmeti sağlayıcıları arasında transfer edilmesini sağlayan altyapıyı,
+Kısa Karekod: Ödeme işlemi için gerekli tüm verinin depolanamadığı veya karekodu
+gösterene ait bilgilerin karekod içerisinde açıkça yer almasının tercih edilmediği
+durumlarda kullanılan sınırlı veri içeriğine sahip karekodu,
+Kullanıcı: Karekod kullanarak ödeme yapan gerçek veya tüzel kişileri,
+Mobil ödeme: Kanunun 12 nci maddesinin birinci fıkrasının (d) bendinde belirtilen
+ödeme hizmetini,
+Ödeme hizmeti: Kanunun 12 nci maddesinde belirtilen hizmetleri,
+Ödeme hizmeti sağlayıcısı: Kanun’un 13 üncü maddesinde belirtilen kuruluşları,
+Ödeme işlemi: Gönderen veya alıcının talimatı üzerine gerçekleştirilen fon yatırma,
+aktarma veya çekme faaliyetini,
+Ödeme sistemi: Üç veya daha fazla katılımcı arasındaki transfer emirlerinden
+kaynaklanan fon aktarımlarının gerçekleştirilmesini sağlamak amacıyla yapılan takas
+ve mutabakat işlemleri için gerekli altyapıyı sunan ve ortak kuralları olan yapıyı,
+Ödeme sistemi işleticisi: Ödeme sisteminin günlük işleyişinden sorumlu olan ve sistem
+işletimi için gerekli olan faaliyet iznine sahip tüzel kişiyi,
+Statik karekod: İçeriği sabit olan ve birden fazla ödeme işleminde kullanılabilen
+karekodu,
+TCMB: Türkiye Cumhuriyet Merkez Bankası Anonim Şirketini,
+TR Karekod: Bu belgede yer alan usul ve esaslara göre oluşturulan ve Kanun
+kapsamındaki ödemelerde kullanılabilecek olan karekodu,
+Ulusal İşyeri Kayıt Sistemi: TR Karekod ile yapılan ödeme işlemlerine ilişkin süreçlerin
+kolaylaştırılması ve ödemeler alanında dolandırıcılık ve kötü niyetli kullanım
+faaliyetlerinin önlenmesi amacıyla, BKM nezdinde elektronik ödeme kabul eden
+işyerleri ile ilgili bilgilerin tutulduğu sistemi,
+ifade eder.
+
+
+
+3. GENEL İLKELER
+Ödemeler için TR Karekod kurallarının belirlenmesinde aşağıdaki genel ilkeler dikkate
+alınmıştır.
+         Bu belgedeki işyeri tarafından sunulan uzun karekod belirtimi EMVCo standardı 2 ile
+          uyumludur.
+         Bu belgedeki kurallar ile oluşturulan karekodlar, kullanıma bağlı olarak statik veya
+          dinamik olarak kullanılabilir ve mobil ödemeler, fatura ödemeleri, çevrimiçi
+          ödemeler ve satış noktasından yapılan ödemeler gibi çeşitli ödeme biçimlerini
+          destekler.
+         Kanun kapsamında karekod kullanılarak gerçekleştirilecek tüm ödeme hizmetleri
+          bu belgede yer alan kurallara uygun olarak oluşturulan karekodlar ile yapılır.
+
+2
+    EMV® QR Code Specification for Payment Systems Merchant-Presented Mode, Version 1.0, July 2017
+
+
+
+
+                                                                                                               5
+
+                                                              TR Karekod İlke ve Kuralları
+
+
+   Kullanıcılarına karekod kullanarak ödeme yapma imkânı sunmak isteyen ödeme
+    hizmeti sağlayıcıları, karekod üretmek ve kabul etmek için altyapılarında gerekli
+    geliştirmeleri yapar.
+   Karekod üreticileri, hizmet sundukları işyerlerinin veya kullanıcıların talepleri
+    doğrultusunda bu belgede yer alan kurallara uygun bir şekilde karekod üretilmesini
+    sağlar.
+   Bu belgedeki kurallar çerçevesinde üretilecek karekodlar, ISO/IEC 18004 standardı
+    ile uyumlu şekilde oluşturulur.
+   Karekod üreticisi herhangi bir karekodu oluşturduğunda veya oluşturulmuş bir
+    karekoda başka bir veri eklediğinde, içerdiği tüm verilerin eksiksiz ve doğru
+    olmasından ve karekodların, yürürlükteki TR Karekod’a ilişkin teknik belge ve
+    gereksinimlere tam olarak uymasından sorumludur.
+   Karekod ile gerçekleştirilen ödemelerde başta ödeme hizmeti sağlayıcıları olmak
+    üzere tüm taraflar, Kanun ve ilgili diğer mevzuattan kaynaklanan ve bu belgede
+    ayrıca belirtilmeyen diğer yükümlülüklerini yerine getirmekle yükümlü olmaya
+    devam eder.
+
+
+
+
+                                                                                    6
+
+                                                                    TR Karekod İlke ve Kuralları
+
+
+
+
+4. ÖDEMELER İÇİN KAREKOD KULLANIM
+MODELLERİ
+Bu bölümde, ödemeler alanında karekodun kullanım modelleri sunulmaktadır. İlk
+olarak, karekod sınıfları tekrar kullanılabilirliğine göre ele alınmakta, sonrasında
+kullanım modellerine göre incelenmektedir.
+
+4.1. Tekrar Kullanılabilirliğine Göre
+E-ticaret, mağaza içi fiziksel ödemeler, kurum/fatura ödemeleri gibi çok çeşitli ödeme
+hizmetlerini destekleyen karekodlar, içerik değişkenliği ve tekrar kullanılabilirliklerine
+göre statik karekod ve dinamik karekod olarak iki sınıfa ayrılmaktadır.
+Bu belgede yer alan karekod kuralları her iki sınıfı da (statik ve dinamik karekod)
+desteklemektedir.
+
+4.1.1.       Statik Karekod
+Statik karekodların içeriği sabit olup birden fazla işlemde kullanılabilmektedir.
+Genelde küçük işletme ve satıcılar (simitçi, çiçekçi, büfe, vb.) tarafından kullanımı
+tercih edilen statik karekodlar, işyeri tarafından bir karekod üreticisinden temin
+edilmekte ve içeriğinde temel olarak işyerinin hesap bilgileri yer almaktadır. Müşteri,
+alışverişlerinde bu karekodu mobil uygulamaları aracılığı ile tarar, karekod içerisinde
+yer alan işleme ait bilgileri görüntüler ve ödeme işlemini başlatır.
+
+4.1.2.       Dinamik Karekod
+Dinamik karekodlar ise, kullanılacak işleme özel olarak üretilmekte ve tek kullanımlık
+olmaktadır.
+Bu amaçla, dinamik karekodlar kendisine özel bir tekil referans bilgisi içermekte olup
+tercihen statik karekodda yer alan işyeri bilgilerine ek olarak ödemeye özel bilgiler
+(tutar, fatura numarası, vb.) de dinamik karekod içerisinde yer alabilmektedir.
+
+4.2. Kullanım Yöntemine Göre
+4.2.1.       İşyeri Tarafından Sunulan Karekod
+4.2.1.1      İşyeri Tarafından Sunulan Uzun Karekod
+İşyeri tarafından sunulan karekod kullanım modeli, işyerinde oluşturulan karekodu
+müşterinin uygulaması (ödeme hizmeti sağlayıcısının uygulaması veya üçüncü taraf
+uygulama) aracılığı ile taraması ve ödeme işlemini başlatması esasına dayanmaktadır.
+Şekil 1’de, işyeri tarafından sunulan uzun karekod kullanımına ilişkin örnek genel iş
+akışı gösterilmektedir.
+
+
+
+
+                                                                                          7
+
+                                                                            TR Karekod İlke ve Kuralları
+
+
+
+
+                 Şekil 1: İşyeri Tarafından Sunulan Uzun Karekod Örnek İş Akışı
+
+
+1. İşyeri, satın alma işlemi ile ilgili tutar bilgisini girerek karekod oluşturma işlemini başlatır.
+2. İşyeri, işyeri hesap bilgileri ve ödeme detaylarını içeren karekodu oluşturur.
+   2a. Dinamik karekod kullanılması durumunda, işyerinin tercihi ve oluşturduğu iş modeli
+       çerçevesinde, karekodun işyeri ödeme hizmeti sağlayıcısı tarafından oluşturularak
+       işyerinin cihazına çevrimiçi olarak iletilmesi ve işyerinin ödeme cihazının ekranında
+       gösterilmesi mümkündür.
+3. Müşteri, kullandığı uygulama aracılığı ile ekrandan karekodu tarar. Statik karekod
+  kullanılması durumunda müşteri, tutar bilgisi ve varsa ödemeye ilişkin ek bilgilerin
+  (örneğin, fatura numarası, ödeme referans bilgisi) girişini uygulama üzerinden yapar.
+4. Müşteri, ödeme bilgilerini kontrol eder ve işlemi onaylayarak ödeme hizmeti
+  sağlayıcısına yönlendirir.
+5. Müşterinin ödeme hizmeti sağlayıcısı, ödeme talebini ve müşterisinin bakiyesini kontrol
+  eder, ödeme mesajını oluşturur ve ödeme sistemine iletir.
+6. Ödeme sistemi, ödemenin ödeme hizmeti sağlayıcıları arasındaki doğrulamasını ve
+  ödeme yönteminin gerektirmesi durumunda mutabakatını gerçekleştirir.
+7. Ödeme sonuç bildirimi:
+    7a. Ödeme sistemi, ödemenin sonucunu ilgili ödeme hizmeti sağlayıcılarına iletir.
+    7b. İşyeri ödeme hizmeti sağlayıcısı, işyerine, müşterinin ödeme hizmeti sağlayıcısı da
+      müşterisine ödeme işleminin tamamlandığına ilişkin bilgilendirme mesajları iletirler.
+Kullanılacak yönteme         göre    yukarıda    örneği    verilen    iş   akışlarının     değişmesi
+mümkündür.
+
+
+
+                                                                                                  8
+
+                                                                            TR Karekod İlke ve Kuralları
+
+
+4.2.1.2        İşyeri Tarafından Sunulan Kısa Karekod
+Kısa karekod (KK), ödeme işlemi için gerekli tüm verinin depolanamadığı veya
+karekodu gösterene ait bilgilerin güvenlik endişesi gibi çeşitli nedenlerle karekod
+içerisinde açıkça yer almasının tercih edilmediği durumlarda kullanılan sınırlı veri
+içeriğine sahip karekoddur.
+İşyeri tarafından sunulan KK iş akışında, üretilen karekod içerisinde ödeme işlemine ait
+bilgiler yerine karekod üreticisi (işyerinin ödeme hizmeti sağlayıcısı) tarafından
+oluşturulan tekil bir referans numarası (ve isteğe bağlı olarak eklenebilecek özet bilgi)
+bulunmaktadır. KK’yi uygulaması ile tarayan müşteri, ödeme hizmeti sağlayıcısı
+aracılığı ile işyerinin ödeme hizmeti sağlayıcısından bu referans numarasını kullanarak
+ödemeye esas bilgileri elde etmekte ve bu aşamadan sonra asıl ödeme işlemini
+başlatmaktadır.
+Şekil 2’de, işyeri tarafından sunulan KK kullanımına ilişkin örnek genel iş akışı
+gösterilmektedir.
+
+
+
+
+                 Şekil 2: İşyeri Tarafından Sunulan Kısa Karekod Örnek İş Akışı
+1. İşyeri, satın alma işlemi ile ilgili tutar bilgisini girerek KK oluşturma işlemini başlatır.
+2. İşyerinin ödeme hizmeti sağlayıcısı KK’yi üretir ve işyerine iletir:
+  2a. İşyeri, ödemeye ilişkin bilgileri içeren KK oluşturma isteğini işyerinin ödeme hizmeti
+      sağlayıcısına iletir.
+  2b. İşyerinin ödeme hizmeti sağlayıcısı, işleme özel referans bilgisinin bulunduğu KK’yi
+     üreterek işyerine çevrimiçi olarak iletir.
+3. Müşteri, kullandığı uygulama aracılığı ile işyerinin ekranından KK’yi tarar.
+4. Müşteri, kullandığı uygulama aracılığı ile KK’de yer alan işleme özel referans bilgisini
+  kendisinin ödeme hizmeti sağlayıcısına iletir.
+
+
+
+
+                                                                                                  9
+
+                                                                           TR Karekod İlke ve Kuralları
+
+
+ 5. Müşterinin ödeme hizmeti sağlayıcısı, KK’yi karekod yönlendirme servisi aracılığı ile
+   işyerinin ödeme hizmeti sağlayıcısına iletir.
+ 6. İşyerinin ödeme hizmeti sağlayıcısı, işleme özel referans bilgisi başta olmak üzere
+   KK’de yer alan bilgileri doğrular, ödeme ve işyeri bilgilerini oluşturur.
+ 7. Ödemeye ilişkin asıl bilgiler müşteriye iletilir:
+   7a. İşyerinin ödeme hizmeti sağlayıcısı ödeme ve işyeri bilgilerini karekod yönlendirme
+      servisi aracılığı ile müşterinin ödeme hizmeti sağlayıcısına iletir.
+   7.b. Müşterinin ödeme hizmeti sağlayıcısı, ödeme ve işyeri bilgilerini müşterisine iletir.
+ 8. Müşteri, uygulamasında ödeme ve işyeri bilgilerini kontrol eder ve asıl ödeme işlemini
+   başlatır.
+ 9. Müşteri, ödeme talebini kendisinin ödeme hizmeti sağlayıcısına iletir.
+10. Müşterinin ödeme hizmeti sağlayıcısı, ödeme talebini ve müşterisinin bakiyesini kontrol
+    eder, ödeme mesajını oluşturur ve ödeme sistemine iletir.
+11. Ödeme sistemi, ödemenin ödeme hizmeti sağlayıcıları arasındaki doğrulamasını ve
+    ödeme yönteminin gerektirmesi durumunda takas ve mutabakatını gerçekleştirir.
+12. Ödeme sonuç bildirimi:
+   12a. Ödeme sistemi, ödemenin sonucunu ilgili ödeme hizmeti sağlayıcılarına iletir.
+   12b. İşyerinin ödeme hizmeti sağlayıcısı işyerine, müşterinin ödeme hizmeti sağlayıcısı
+       da müşterisine ödeme işleminin tamamlandığına ilişkin bilgilendirme mesajlarını
+       iletir.
+ Kullanılacak yönteme         göre   yukarıda     örneği   verilen   iş   akışlarının     değişmesi
+ mümkündür.
+
+
+
+
+                                                                                                 10
+
+                                                                       TR Karekod İlke ve Kuralları
+
+
+
+
+4.2.2.        Müşteri Tarafından Sunulan Karekod
+Müşteri tarafından sunulan karekod kullanım modelinde, ödemeyi yapacak olan
+müşterinin, uygulamasında bulunan karekod oluşturma seçeneği ile karekodu
+göstermesi ve bu karekodun işyerinin karekod okuyucusu tarafından taranması ile
+ödeme süreci başlamaktadır. Oluşturulan karekod, müşterinin seçtiği hesap veya
+karta ait bilgileri (veya bu bilgileri adresleyecek göstergeleri) içermektedir.
+Karekod aracılığı ile veri transferi, müşterinin cihazından işyerinin cihazına doğru
+olduğundan, karekod içerisinde işyerine ait herhangi bir bilgi bulunmamaktadır.
+Şekil 3’te, müşteri tarafından sunulan karekod kullanımına ilişkin örnek genel iş akışı
+gösterilmektedir.
+
+
+
+
+                 Şekil 3: Müşteri Tarafından Sunulan Karekod Örnek İş Akışı
+1. Müşteri, uygulamasında ödeme için kullanacağı hesabı veya kartı seçerek seçimine
+  uygun bir karekod oluştur.
+2. İşyeri, karekod okuyucusu ile müşterinin ekranındaki karekodu tarar.
+3. İşyerinin uygulaması, karekod bilgileri ile oluşturduğu ödeme isteğini işyerinin ödeme
+  hizmeti sağlayıcısına iletir.
+4. İşyerinin ödeme hizmeti sağlayıcısı, ödeme istek talebini karekod yönlendirme servisi
+  aracılığı ile müşterinin ödeme hizmeti sağlayıcısına iletir.
+5. Müşteri bilgilendirmesi ve onayı:
+  5a. Müşterinin ödeme hizmeti sağlayıcısı, uygulama veya SMS gibi araçlarla içerisinde
+      tutar, alıcı bilgisi, vb. olan ödeme isteğine ilişkin onay mesajını müşterisine gönderir.
+  5b. Müşteri, mesaj içeriğini kontrol ederek onay verir.
+6. Onayı alan müşterinin ödeme hizmeti sağlayıcısı, ödeme mesajını oluşturarak ödeme
+  sistemine iletir.
+
+
+                                                                                             11
+
+                                                                       TR Karekod İlke ve Kuralları
+
+
+7. Ödeme sistemi, ödemenin ödeme hizmeti sağlayıcıları arasındaki doğrulamasını ve
+  ödeme yönteminin gerektirmesi durumunda takas ve mutabakatını gerçekleştirir.
+8. Ödeme sonuç bildirimi:
+  8a. Ödeme sistemi, ödemenin sonucunu ilgili ödeme hizmeti sağlayıcılarına iletir.
+  8b. İşyerinin ödeme hizmeti sağlayıcısı işyerine, müşterinin ödeme hizmeti sağlayıcısı
+    da müşterisine ödeme işleminin tamamlandığına ilişkin bilgilendirme mesajlarını iletir.
+Kullanılacak yönteme        göre   yukarıda   örneği   verilen   iş   akışlarının     değişmesi
+mümkündür.
+
+
+4.2.3.       Kişiden Kişiye Ödemelerde Sunulan Karekod
+Kişiden kişiye ödeme işlemlerinde, ödemenin alıcısına ait hesap bilgilerinin ödemenin
+göndericisine aktarılması amacıyla ödemenin alıcısı tarafından sunulan bir karekod
+modelidir. Ödemeyi alacak olan tarafın, uygulamasında bulunan karekod oluşturma
+seçeneği ile ödemenin yapılacağı hesabına ilişkin bilgileri içeren karekodu oluşturarak
+göstermesi ve bu karekodun gönderici tarafından taranması ile ödeme süreci
+başlamaktadır. Oluşturulan karekod, ödemenin alıcısının seçtiği karta ait bilgileri,
+hesap bilgileri veya hesap bilgisini adresleyecek göstergeleri içermektedir.
+Karekod aracılığı ile veri transferi, ödemenin alıcısının cihazından ödemenin
+göndericisinin cihazına doğru olduğundan, karekod içerisinde ödemenin göndericisine
+ait herhangi bir bilgi bulunmamaktadır.
+Şekil 4’te, kişiden kişiye ödemelerde sunulan karekod kullanımına ilişkin örnek genel
+iş akışı gösterilmektedir.
+
+
+
+
+                                                                                             12
+
+                                                                        TR Karekod İlke ve Kuralları
+
+
+
+
+            Şekil 4: Kişiden Kişiye Ödemelerde Sunulan Karekod Örnek İş Akışı
+
+
+1. Ödemenin alıcısı, uygulamasında ödemenin yapılmasını istediği hedef hesabı veya kartı
+   seçerek seçimine uygun bir karekod oluştur.
+2. Ödemenin göndericisi, uygulaması aracılığı ile ödemenin alıcısının gösterdiği karekodu
+  tarar ve ödemenin alıcısının bilgilerini kontrol eder.
+3. Ödemenin göndericisi, karekodda yer alan alıcı hesap bilgileri ile oluşturduğu ödeme
+  isteğini ödeme hizmeti sağlayıcısına iletir.
+4. Ödemenin göndericisinin ödeme hizmeti sağlayıcısı, ödeme talebini ve müşterisinin
+  (ödemenin göndericisinin) bakiyesini kontrol eder, ödeme mesajını oluşturur ve ödeme
+  sistemine iletir.
+5. Ödeme sistemi, ödemenin ödeme hizmeti sağlayıcıları arasındaki doğrulamasını ve
+  ödeme yönteminin gerektirmesi durumunda takas ve mutabakatını gerçekleştirir.
+6. Ödeme sonuç bildirimi:
+   6a. Ödemenin sonucu ilgili ödeme hizmeti sağlayıcılarına iletilir.
+   6b. Ödemenin göndericisinin ödeme hizmeti sağlayıcısı göndericiye, ödemenin
+      alıcısının ödeme hizmeti sağlayıcısı da alıcıya ödeme işleminin tamamlandığına
+      ilişkin bilgilendirme mesajlarını iletir.
+Kullanılacak yönteme        göre   yukarıda   örneği   verilen   iş   akışlarının      değişmesi
+mümkündür.
+
+
+
+
+                                                                                              13
+
+                                                                                              TR Karekod İlke ve Kuralları
+
+
+
+
+5. ÖDEMELER İÇİN KAREKOD BELİRTİMLERİ
+5.1. Karekod Veri Organizasyonu ve Adlandırma
+    Kuralları
+Bir karekod içerisindeki veriler, nesneler halinde bir ağaç yapısında ve bu yapının kök 3
+kısmının altında düzenlenmiş olup basit veri nesneleri ve veri şablonu nesneleri olmak
+üzere temel olarak iki sınıfa ayrılmaktadır. Basit veri nesneleri; tarih, tutar, referans
+numarası gibi tek bir bilgiyi saklayabilirken veri şablonu nesneleri bir veya daha fazla
+basit veri nesnesi ve başka veri şablonu nesnelerini içerebilmektedir (Şekil 5).
+
+
+
+
+                                 Şekil 5: Karekod Veri Yapısı Organizasyonu
+Karekod içerisindeki her bir nesne, üç bölümden oluşan bir veri yapısına sahiptir4:
+       Alan kodu: “00” ile “99” arasında, iki rakamdan oluşmakta ve nesnenin kimliğini
+        belirtmektedir. Bir karekod içerisinde tüm alan adları kök seviyesinde veya yer
+        aldığı veri şablonu içerisinde tekil bir değere sahiptir. Örneğin, kök altındaki “01”
+        alan koduyla belirtilen nesne ile “62” alan koduna sahip bir veri şablonu altındaki
+        “01” alan kodu ile belirtilen nesne birbirinden farklı verileri işaret etmektedir.
+       Uzunluk: Nesneye ait veri değerinin karakter cinsinden uzunluğunu belirten ve
+        “01” ile “99” arasında bir değere sahip iki basamaklı sayıdır.
+       Veri değeri: En az bir karakter ve en çok 99 karakter
+        uzunluğundaki verinin değeridir.
+
+
+Örnek:
+Alan kodu “02”, uzunluğu “08” ve veri değeri “20200530” olan bir
+nesne, “020820200530” biçiminde gösterilir.
+
+
+
+
+3
+ Herhangi bir veri şablonunun altında yer almayan nesne.
+4
+ Sınırlı veri kapasitesi nedeniyle işyeri tarafından sunulan kısa karekod içeriğindeki nesnelerde alan adı ve uzunluk bölümü
+yer almamaktadır.
+
+
+
+                                                                                                                      14
+
+                                                                                          TR Karekod İlke ve Kuralları
+
+
+Karekod içerisinde yer alan nesnelerin veri değeri aşağıdaki veri tiplerini
+desteklemektedir:
+        Karakter Dizgisi (K): UTF-85 karakter kodlamasına uygun olarak oluşturulmuş
+         karakterleri içeren veri tipidir.
+        Özel Alfa Nümerik (ÖAN): ‘0’-‘9’ arasındaki rakamları, alfabedeki harfleri ve
+         noktalama işaretlerini içeren veri tipidir. Karakter Dizgisi veri tipinin bir alt
+         kümesidir.
+        Nümerik (N): ‘0’-‘9’ arasındaki rakamları içeren veri tipidir. Özel Alfa Nümerik veri
+         tipinin bir alt kümesidir.
+Karekod veri organizasyonu içerisinde nesnelerin bulunma durumları için aşağıda
+belirtilen gösterim kullanılmaktadır:
+        Zorunlu (Z): İlgili veri nesnesi karekodda her zaman bulunmalıdır.
+        İsteğe Bağlı (İ): İlgili veri nesnesinin karekodda bulunması isteğe bağlıdır.
+        Koşullu (K): İlgili veri nesnesinin karekodda bulunması birtakım koşullara bağlıdır.
+         Örneğin, iki veri nesnesinden sadece birisinin karekodda yer alması isteniyorsa bu
+         nesnelerin bulunma durumları koşullu olarak belirtilmektedir. Gerekli koşul bilgisi
+         ilgili nesnelerin açıklamalarında yer almaktadır.
+Karekodun ilk veri nesnesi olan Karekod Biçim Göstergesi, karekodun kullanım
+modeline yönelik türünü ve bu doğrultuda geri kalan verinin yapısını, gösterimini ve
+sürümünü belirtmektedir. Uygulamalar, karekodda ilk olarak bu nesneyi okuyarak tüm
+veriyi ayrıştırırlar.
+Karekod biçim göstergesinden sonraki içerik, bu göstergeye uygun olarak karekodun
+veri kısmını oluşturmaktadır. Bu bölümde, “İşyeri Tarafından Sunulan Uzun Karekod”,
+“İşyeri Tarafından Sunulan Kısa Karekod”, “Müşteri Tarafından Sunulan Karekod” ve
+“Kişiden Kişiye Ödemelerde Sunulan Karekod” belirtimleri için veri organizasyon
+tanımları sunulmaktadır (Tablo 1).
+Tablo 1: Karekod Türlerine Göre Biçim Göstergeleri
+
+Karekod
+                     Karekod
+Biçim                                      Açıklama
+                     Türü
+Göstergesi
+                                           “00”: Alan kodu
+
+                     İşyeri                “02”: Alan uzunluğu
+                     Tarafından            “01”: Karekod veri organizasyonunun uyumlu olduğu
+“000201”
+                     Sunulan Uzun               EMVCo standardının sürüm numarasıdır. Bu
+                     Karekod                    belgede yer alan veri organizasyonu için sabit “01”
+                                                değeridir6.
+
+                     İşyeri                “9”: Alan kodu göstergesi
+                     Tarafından
+“9u”                                       u: Uygulama göstergesi (Bknz. Tablo 7 Karekod Biçim
+                     Sunulan Kısa
+                                           Göstergesi)
+                     Karekod
+5
+  UTF-8 (8-bit Unicode Transformation Format), evrensel olarak mevcut tüm karakterlerin 1’den 4’e kadar değişken adette
+bayt kullanarak gösterimini sağlayan genel standardın adıdır.
+6
+  TR Karekod sürüm numarası, uyumlu EMVCo standardının sürüm numarasından farklı olup “51” alan kodlu “Karekod Kimlik
+Bilgileri Şablonunun” “00” kodlu “Sürüm Numarası” alt alanında yer almaktadır.
+
+
+
+                                                                                                                15
+
+                                                                        TR Karekod İlke ve Kuralları
+
+
+                                   “85”: Alan kodu
+                  Müşteri          “02”: Alan uzunluğu
+                  Tarafından
+“8502ss”                             ss: TR Karekod Sürüm numarasıdır. Bu belgede
+                  Sunulan
+                  Karekod               (sürüm 1.0) yer alan veri organizasyonu için sabit
+                                        “10” değerini içermektedir.
+                                   “75”: Alan kodu
+                  Kişiden Kişiye   “02”: Alan uzunluğu
+                  Ödemelerde
+“7502ss”                             ss: TR Karekod Sürüm numarasıdır. Bu belgede
+                  Sunulan
+                  Karekod              (sürüm 1.0) yer alan veri organizasyonu için sabit
+                                       “10” değerini içermektedir.
+
+5.2. İşyeri Tarafından Sunulan Karekod Yapıları
+5.2.1.         İşyeri Tarafından Sunulan Uzun Karekod Yapısı
+Bölüm 4.2.1.1’de örnek iş akışı verilen, işyeri tarafından sunulan uzun karekodun
+içeriği şu bilgileri içerir:
+       Karekod Biçim Göstergesi: Kullanım modelini, buna ilişkin karekodun veri yapısını
+        ve TR Karekodun uyumlu olduğu EMVCo standardının sürüm numarasını gösterir.
+       Karekod Türü: Karekodun statik veya dinamik sınıflandırmasını belirtir.
+       İşyeri Hesap Bilgileri: Ödeme sistemine özel olarak biçim ve içeriği belirlenen bu
+        alanda işyerinin hesap bilgileri yer almaktadır. Her ödeme sistemi için ayrı bir veri
+        nesnesi kullanılır.
+       Karekod Kimlik Bilgileri: Karekodun tanımlanmasını sağlayan kimlik bilgileri
+        (örneğin; TR Karekod sürüm numarası, karekod üreticisi, tekil referans numarası,
+        oluşturulma zamanı, vb.).
+       İşyerine özel ek bilgileri (örneğin; konum, işyeri kodu, işyeri adı, ülke, şehir, vb.).
+       İş yerlerinin ödeme ile ilgili olan ve karekodun tanımlanmış alanlarında yer almayan
+        ek bilgileri (örneğin, ürün bilgisi, adisyon, vb.).
+       Ödeme işlemine ait bilgileri (tutar, para birimi, diğer tutar veya bahşiş, vb.).
+       Çeşitli ödeme senaryolarına göre ödeme işlemine özel ek bilgileri (örneğin, fatura
+        numarası, müşteri telefon numarası, ödeme amacı, vb.).
+       Tüm karekodun bütünlük doğrulaması amacıyla hesaplanmış özet bilgiyi saklayan
+        bilgi (ing. Cyclic Redundancy Check, “CRC”).
+      Karekodun son alanı olan CRC, ISO/IEC 13239 standardına göre ‘1021’ (hex)
+      polinomu ve ‘FFFF’ (hex) başlangıç değeri kullanılarak hesaplanır. Hesaplamada,
+      karekodun içerisindeki tüm veri (alan adı, uzunluk bilgisi ve değerleri) aynı
+      sıralama ile dâhil edilir (CRC alan adı ve uzunluğu da hesaplamaya dâhil edilir
+      ancak CRC değeri dâhil edilmez). Hesaplanan 2 baytlık değerin her bir ‘hex’
+      basamağı özel alfa nümerik karaktere çevrilerek CRC değeri olarak ilgili alana
+      eklenir. Örneğin, ‘097B’ (hex) olarak hesaplanmış CRC, karekod içerisinde
+      “6304097B” olarak yer alır.
+
+
+
+
+                                                                                              16
+
+                                                                 TR Karekod İlke ve Kuralları
+
+
+Tablo 2’de işyeri tarafından sunulan karekod veri organizasyonu gösterilmektedir.
+Tablodaki veri şablonu nesnelerine (“26”- “46”, “51”, “62” ve “64”) ait alt alanlar ise
+takip eden tablolarda gösterilmiştir.
+
+
+
+
+                                                                                       17
+
+                                                                              TR Karekod İlke ve Kuralları
+
+
+
+
+Tablo 2: İşyeri Tarafından Sunulan Karekod Veri Organizasyonu
+                                      Bulunm
+                Alan Veri      Uzunlu    a
+  Alan Adı                                             Örnek Veri                 Açıklama
+                Kodu Tipi        k    Durum
+                                         u
+                                                                      İşyeri tarafından sunulan
+                                                                      karekod veri organizasyonu
+                                                                      için kullanılan değerdir. Son iki
+Karekod                                                               hane (veri değeri), karekod veri
+Biçim            00      N      02         Z         000201           organizasyonunun uyumlu
+Göstergesi                                                            olduğu EMVCo standardının
+                                                                      sürüm numarasını göstermekte
+                                                                      olup sabit “01” değerine
+                                                                      sahiptir.
+                                                                      Statik ve Dinamik Karekod
+                                                                      ayrımı için kullanılır. Veri değeri:
+                                                     Statik karekod
+                                                                        “11”: Aynı karekodun birden
+                                                     için: 010211
+Karekod                                                                       fazla işlem için kullanıldığı
+                  01     N      02         Z         Dinamik
+Türü                                                 karekod için:
+                                                                              Statik Karekod.
+                                                                        “12”: Her işlem için farklı bir
+                                                     010212
+                                                                              karekodun kullanıldığı
+                                                                              Dinamik Karekod.
+İşyeri Hesap                                                          İşyeri hesap bilgileri,
+Bilgileri                                                             kullanılacak ödeme sistemine
+                                                                      ait alan kodu altında ve söz
+                                                                      konusu ödeme sisteminin
+                                                                      karekod veri şablonuna uyumlu
+                                99’a                                  olacak şekilde oluşturmalıdır
+                 02-    ÖA     kadar                 FAST için:       (bknz. Tablo 3). “26-27”, “30-
+                                           Z
+                 46     N      değişk                30uuVD           31” ve “32” alanlarından en az
+                                 en                                   bir tanesinin kullanımı
+                                                                      zorunludur.
+                                                                      VD:Şablonun veri değeri.
+                                                                      uu: Şablonun veri değerinin
+                                                                          (VD) karakter olarak toplam
+                                                                          uzunluğu.
+                 02-    VISA için ayrılmıştır.
+                 03
+                 04-    Mastercard için ayrılmıştır.
+                 05
+                 06-    EMVCo için ayrılmıştır.
+                 08
+                 09-    Discover için ayrılmıştır.
+                                                                      EMVCo tarafından EMV üyeleri
+                  10
+                                                                      için ayrılmış alanlardır.
+                11-12   Amex için ayrılmıştır.
+                 13-    JCB için ayrılmıştır.
+                  14
+                 15-    UnionPay için ayrılmıştır.
+                  16
+                 17-    EMVCo için ayrılmıştır.
+                 25
+                 26-    BKM tarafından kullanılmaktadır.              Alt alanlar için bknz. “BKM - TR
+                 27                                                   Karekod Teknik İlke ve Kuralları
+
+
+
+                                                                                                    18
+
+                                                                       TR Karekod İlke ve Kuralları
+
+
+                                 Bulunm
+              Alan Veri   Uzunlu    a
+  Alan Adı                                     Örnek Veri                   Açıklama
+              Kodu Tipi     k    Durum
+                                    u
+                                                               Rehberi“
+              28-   BKM için ayrılmıştır.
+              29
+                                                               Alt Alanlar için bknz. “FAST- TR
+              30-
+                    FAST tarafından kullanılmaktadır.          Karekod Teknik İlke ve Kuralları
+               31                                              Rehberi”
+                                                               Alt Alanlar için bknz. “Mobil
+              32    Mobil ödemeler için kullanılmaktadır.      Ödemeler - TR Karekod Teknik
+                                                               İlke ve Kuralları Rehberi”
+              33-   TCMB için ayrılmıştır
+              40
+                                                               Bu alan kodlarını kullanmak
+              41-   Türkiye’deki diğer ödeme sistemleri için   isteyen ödeme sistemi
+              46    ayrılmıştır.                               işleticilerinin TCMB’ye
+                                                               başvurması gerekmektedir.
+                                                               İşyerleri, ödeme ile ilgili olan ve
+                                                               tablonun diğer alanlarında
+                                                               tanımlanmamış ek bilgileri
+                                                               (örneğin, ürün bilgisi, adisyon,
+                            99’a                               vb.) karekod içerisinde taşımak
+İşyeri
+              47-   ÖA     kadar            47uuVD             amacıyla bu alanları basit veri
+Serbest                                İ
+              48    N     değişke           48uuVD             ve/veya veri şablonu şeklinde
+Şablonları                   n                                 serbest olarak kullanabilir.
+                                                               VD:İlgili şablonun veri değeri.
+                                                               uu: İlgili şablonun veri değerinin
+                                                                   (VD) karakter olarak toplam
+                                                                   uzunluğu.
+                                                               İşyerinin Ulusal İşyeri Kayıt
+                                                               Sisteminde tekil referans
+                                            491000234156       numarasıdır.
+İşyeri Kodu   49     N       10        İ
+                                            72                 10 haneden kısa değerlerin sol
+                                                               tarafı ’0’ karakteri ile
+                                                               tamamlanacaktır.
+                                                               Karekod ile ödeme işlemi için
+                                                               kullanılabilecek ve Decimal
+                                                               Degrees (DD) formatına göre
+                                                               oluşturulmuş konum bilgisidir.
+                                            Enlemi             Konum değeri eşit uzunlukta ve
+                                            39.939423 ve       ilki enlem ikincisi boylam olmak
+                          16-34             boylamı            iki bölümden oluşur.
+                           arası            32.851791 için     Enlem: EE.eeeeee ve Boylam:
+Konum          50    N                 İ
+                          değişk            konum değeri:      BB.bbbbbb için konum değeri
+                            en                                 EEeeeeeeBBbbbbbb şeklinde
+                                            501639939423       belirtilir ve içerisinde ‘.’, ‘,’, vb.
+                                            32851791           bir ayraç kullanılmaz. ‘e’ ve ‘b’
+                                                               hanelerinin sayısı eşit olup,
+                                                               kullanılacak hassasiyet
+                                                               derecesine göre en az 6 ve en
+                                                               fazla 15 olabilir.
+Karekod        51   ÖA     99’a       Z     51uuVD             Karekod üreticisi tarafından
+Kimlik              N     kadar                                üretilen karekod kimlik
+Bilgileri                 değişk                               şablonudur. Kimlik bilgilerine ait
+                            en                                 alt alanlar Tablo 4’te
+
+
+                                                                                             19
+
+                                                                     TR Karekod İlke ve Kuralları
+
+
+                                    Bulunm
+                 Alan Veri   Uzunlu    a
+  Alan Adı                                     Örnek Veri                Açıklama
+                 Kodu Tipi     k    Durum
+                                       u
+                                                             gösterilmiştir.
+                                                             VD:Şablonun veri değeri.
+Şablonu                                                      uu: Şablonun veri değerinin (VD)
+                                                                 karakter olarak toplam
+                                                                 uzunluğu.
+                                                             İşlemin, ISO 18245:2003
+                                                             uyumlu İşyeri Kategori Kodudur
+                                                             (Merchant Category Code,
+İşyeri                                                       MCC). 4 haneli olan söz konusu
+Kategori          52   N      04     Z       52045499        kodlara örnek olarak “5661”
+Kodu                                                         (ayakkabı satıcısı) veya “5499”
+                                                             (marketler) verilebilir. Bu alan
+                                                             kullanılmıyorsa “0000” değeri
+                                                             yazılmalıdır.
+                                                             İşlemin ISO 4217 uyumlu para
+                                                             birimi kodudur:
+Para Birimi       53   N      03     Z       5303949
+                                                              TRY: “949”, USD: “840”, EUR:
+                                                             “978”, vb.
+                                                             Ödeme işlemin tutarını belirtir.
+                                                             “55” kodlu alandaki bahşiş
+                                                             veya diğer tutar dâhil değildir.
+                                                             Son iki hane ondalık kısmı
+                                                             (kuruş, vb.) gösterir. Tutarı 12
+                                                             haneye tamamlamak için sol
+                                                             tarafa “0” eklenir. Bu alandaki
+                                             1,23 için
+                                                             tutar değeri mevcut değil ise,
+Tutar            54    N      12     İ       541200000000
+                                                             ödeme tutarının müşteri
+                                             0123
+                                                             tarafından uygulamaya girişinin
+                                                             yapılması gerekmektedir. Ek
+                                                             olarak, işyeri hesap bilgilerinde
+                                                             ilgili ödeme sistemi şablonundaki
+                                                             bir gösterge ile ödemenin
+                                                             müşteri tarafından uygulamaya
+                                                             girişi kontrol edilebilir.
+                                                             Bahşiş veya diğer tutar
+                                                             kullanımı için göstergedir:
+                                                             “01”: Müşterinin uygulaması,
+                                                                     müşterinin bahşiş veya
+                                                                     diğer tutarı girmesi için
+                                                                     istemde bulunur.
+Bahşiş veya                                                  “02”: Müşteriden “56” kodlu
+Diğer Tutar       55   N      02     İ       550201                  alanda belirtilen tutarın
+Göstergesi                                                           sabit diğer tutar veya diğer
+                                                                     tutar olarak alınacağını
+                                                                     gösterir.
+                                                             “03”: Müşteriden “57” kodlu
+                                                                     alanda belirtilen yüzde
+                                                                     kadar bahşiş veya diğer
+                                                                     tutar alınacağını gösterir.
+Bahşiş veya       56   N      12      K      2,50 için       Sabit bahşiş veya diğer tutar
+Diğer Tutar                                  5612000000000   miktarını belirtir.
+Değeri (Sabit)                               250             “55” kodlu alan değeri “02” ise
+                                                             bu alan dolu olmalıdır.
+
+
+
+                                                                                           20
+
+                                                                       TR Karekod İlke ve Kuralları
+
+
+                                     Bulunm
+                  Alan Veri   Uzunlu    a
+  Alan Adı                                        Örnek Veri               Açıklama
+                  Kodu Tipi     k    Durum
+                                        u
+                                                               Son iki hane ondalık kısmı
+                                                               (kuruş, sent, vb.) gösterir. Tutarı
+                                                               12 haneye tamamlamak için sol
+                                                               tarafa “0” eklenir.
+                                                               Yüzdesel bahşiş veya diğer tutar
+                                                               miktarını belirtir.
+                                                               “55” kodlu alan değeri “03” ise
+Bahşiş veya                                                    bu alan dolu olmalıdır.
+                                                               Son iki hane ondalık kısmı verir.
+Diğer Tutar                                    %3,25 değeri
+                   57   N      05       K                      “54” kodlu alanda belirtilen
+Değeri                                        için 570500325
+                                                               tutarın bu alanda verilen yüzde
+(Yüzde)                                                        değeri diğer tutar miktarını
+                                                               oluşturur. Oranı beş haneye
+                                                               tamamlamak için sol tarafa “0”
+                                                               eklenir.
+                                                               ISO 3166-1 alpha 2’de belirtildiği
+                        ÖA
+Ülke Kodu          58          02       Z     5802TR           şekilde işyerinin 2 haneli ülke
+                        N
+                                                               kodu. Türkiye için “TR”.
+                                25’e
+                                                               İşyerinin hesap adı. İşlem
+                        ÖA     kadar
+İşyeri Adı         59                   Z     5907ABCKAFE      esnasında müşterinin cihazının
+                        N     değişke
+                                                               ekranında gösterilebilir.
+                                 n
+                                15’e
+                        ÖA     kadar
+İşyeri Şehri      60                    Z     6008İSTANBUL     İşyerinin şehir adı.
+                        N     değişke
+                                 n
+                                10’a
+                        ÖA     kadar
+Posta Kodu         61                   İ     610534100        İşyerinin posta kodu
+                        N     değişke
+                                 n
+                                                               Kullanılan ödeme sistemi için
+                                                               işyeri tarafından ihtiyaç duyulan
+                                99’a                           ek verileri içerir. Şablona ait alt
+Ek Veri
+                               kadar                           alanlar Tablo 5’te gösterilmiştir.
+Alanları           62   K               İ     62uuVD
+                              değişke                           VD: Şablonun veri değeri.
+Şablonu                          n                              uu: Şablonun veri değerinin
+                                                                   (VD) karakter olarak toplam
+                                                                   uzunluğu.
+                                                               Bu veri şablonu mevcut ise,
+                                                               içeriğinde işyerine ait bilgiler
+                                99’a                           alternatif bir lisanda belirtilir. Alt
+İşyeri Lisan                   kadar                           alanlar Tablo 6’da gösterilmiştir.
+                  64    K               İ     64uuVD
+Bilgisi Şablonu               değişke                          VD: Şablonun veri değeri.
+                                 n                             uu: Şablonun veri değerinin (VD)
+                                                                    karakter olarak toplam
+                                                                    uzunluğu.
+                                99’a
+EMVCo
+                  65-          kadar                           EMVCo. tarafından gelecekte
+Ayrılmış                K               İ     -
+                  79          değişke                          kullanım için ayrılmıştır.
+Alanları                         n
+Serbest           80-   K       99’a    İ     -                TR Karekod kapsamında
+Şablonlar         99           kadar                           gelecekte kullanım için ayrılan
+                              değişke                          alanlardır. Kullanım için TCMB’ye
+
+
+
+                                                                                             21
+
+                                                                         TR Karekod İlke ve Kuralları
+
+
+                                       Bulunm
+                   Alan Veri    Uzunlu    a
+  Alan Adı                                           Örnek Veri              Açıklama
+                   Kodu Tipi      k    Durum
+                                          u
+                                  n                               başvurulması gerekmektedir.
+                                                                  Karekodun tümü (Bu alandaki
+                                                                  CRC değeri hariç) üzerinde
+                           ÖA
+CRC                 63            04       Z     63040D9E         hesaplanmış bütünlük kontrol
+                           N
+                                                                  değeridir. Karekodun son
+                                                                  alanıdır.
+
+ Tablo 2’de yer alan “26”-“27” ve “30”-“31” kodlu işyeri hesap bilgisi alanları BKM ve
+ FAST sistemi tarafından, “32” kodlu alan ise mobil ödemeler için kullanılmaktadır. İlgili
+ alanların içerisinde yer alan alt alanlara ve iş akışlarına ilişkin hususlar söz konusu
+ sistemlerin teknik ilke ve kurallar rehberleri ile belirlenmektedir.
+ İşyeri hesap bilgileri şablonunda işyerinin kimliği ve hesap bilgilerine ilişkin veriler yer
+ almaktadır. Ödeme sistemi işleticileri, kendileri için ayrılan alanda işyeri hesap
+ bilgilerinin yine kendilerine özel olarak veri yapılarını tanımlayabilirler. Aynı karekod
+ içerisinde her birisi farklı bir ödeme sistemine ait olacak şekilde bir veya daha fazla
+ işyeri hesap bilgileri şablonu yer alabilir. Bu durumda müşteri, karekodu tarayan
+ uygulaması aracılığı ile kullanmak istediği ödeme sistemini (Kredi kartı, FAST, mobil
+ ödeme) seçme olanağı bulacaktır.
+ EMVCo üyeleri için ayrılan “02”-“25” alanların dışında kalan ve EMVCo tarafından
+ ülkelerin ödeme sistemlerinin kullanımı için ayrılan “26”-“51” kodlu alanların Türkiye’de
+ kullanımı şu şekilde olacaktır:
+ 26-27:          BKM-TR karekod için kullanılmaktadır.
+ 28-29:          BKM’nin gelecekte kullanımı için ayrılmıştır
+ 30-31:          FAST-TR karekod için kullanılmaktadır.
+ 32        : Mobil ödemeler için kullanılmaktadır.
+ 33-40: TCMB’nin gelecekte kullanımı için ayrılmıştır
+ 41-46: Türkiye’deki diğer ödeme sistemleri için ayrılmıştır. Bu alan kodlarını kullanmak
+       isteyen ödeme sistemi işleticilerinin TCMB’ye başvurması gerekmektedir.
+ 47-48: Ödeme ile ilgili olan ve tablonun diğer alanlarında tanımlanmamış ek bilgileri
+      (örneğin, ürün bilgisi, adisyon, vb.) karekod içerisinde taşımak amacıyla basit veri
+      ve/veya veri şablonu olarak kullanmak üzere iş yerleri için ayrılmış alanlardır.
+ 49:       İşyerlerinin Ulusal İşyeri Kayıt Sistemindeki tekil referans numarası için
+           kullanılmaktadır.
+ 50:        İşyerinin konum bilgisi için ayrılmıştır.
+ 51:   Üretilen karekodun kimlik bilgilerini taşıyan “Karekod Kimlik Bilgileri Şablonu”
+       olarak kullanılmaktadır (bknz. Tablo 4).
+
+
+Tablo 3: İşyeri Hesap Bilgileri Şablonu (Alan Kodu: “26”-“46”)
+                                    Bulunm
+               Alt
+Alt Alan           Veri Uzunlu         a       Örnek Veri
+              Alan                                                       Açıklama
+  Adı              Tipi   k         Durum        Değeri
+              Kodu
+                                       u
+
+
+
+                                                                                               22
+
+                                                                TR Karekod İlke ve Kuralları
+
+
+                                                  Aşağıdakilerden birisi olabilir:
+                                                                         Ödeme
+                                                                          Sistemin
+                                                                          in
+                                                                          Uygula
+                                                                          ma
+                                                                          Numara
+                                                                          sı
+                                                                         Ödeme
+                                                                          sistemin
+                                                                          in
+                                                                          Internet
+                                                                          Enginee
+                                                                          ring
+Evrensel                32’e                                              Task
+                 ÖA    kadar        0016TR.GOV.                           Force
+Tekil      00                   İ
+                 N    değişke       TCMB.FAST
+Kimlik                                                                    (IETF)
+                         n
+                                                                          RFC
+                                                                          4122’de
+                                                                          tanımlan
+                                                                          mış
+                                                                          evrensel
+                                                                          tekil
+                                                                          kimlik
+                                                                          numara
+                                                                          sı
+                                                                          (UUID)
+                                                                         Ödeme
+                                                                          sistemin
+                                                                          in ters
+                                                                          alan adı
+Ödeme                   99’a
+                                                  Ödeme sistemine özel olarak işyerinin
+Sistemin   01-   ÖA    kadar
+                                Z   -             hesap bilgilerini içeren alanları
+e Özel     99    N    değişke
+                                                  oluşturmaktadır.
+Alanlar                  n
+
+
+
+
+                                                                                      23
+
+                                                                                TR Karekod İlke ve Kuralları
+
+
+
+
+ Oluşturulan karekoda ilişkin kimlik bilgileri “51” kodlu alana sahip şablonda belirtilir
+(Tablo 4).
+ Tablo 4: Karekod Kimlik Bilgileri Şablonu (Alan Kodu: “51”)
+                 Alt
+                     Ver         Bulunm
+ Alt Alan       Alan      Uzunlu        Örnek Veri
+                      i          a                                Açıklama
+ Adı            Kod       k             Değeri
+                     Tipi        Durumu
+                  u
+                                        Bu belgedeki
+                                                                  TR Karekod sürüm numarasıdır.
+                                        (sürüm 1.0) veri
+ Sürüm                                                            Sürüm numarası “S.s” için veri değeri,
+                 00   N     02     Z    organizasyonu
+ Numarası                               için:
+                                                                  noktalama işareti kullanılmadan “Ss”
+                                                                  şeklinde oluşturulur.
+                                        000210
+                                                                  Karekod üreticisinin kodu.
+                                                                  Ödeme Hizmeti Sağlayıcıları ve TCMB
+                                                                  tarafından uygun görülen ödeme
+                                                                  sistemi işleticisi TR Karekod
+ Karekod                                                          üretebilmek için BKM’ye kayıt
+ Üretici        02     N       04       Z     02040064            başvurusu yaparak karekod üretici
+ Kodu                                                             kodu alabileceklerdir. Bankalar EFT
+                                                                  kodlarını kullanılacak olup ayrıca kayıt
+                                                                  yaptırmalarına gerek bulunmamaktadır.
+                                                                  4 haneden kısa değerlerin sol tarafı ’0’
+                                                                  karakteri ile tamamlanacaktır.
+                                                                  Karekod için oluşturulan tekil referans
+                                                                  numarasıdır.
+                                                                  İşyeri uygulaması veya karekod
+                                                                  üreticisi tarafından sağlanır ve uçtan
+                             12’ye                                uca doğrulama, işlem kaydı veya fiş
+ Karekod
+                       ÖA    kadar                                oluşturmada gibi işlemlerde kullanılır.
+ Referans       03                      K     030823451017
+                       N    değişke                               İşyeri tarafından karekod içerisinde
+ Numarası                      n                                  belirtilebilir veya tüketiciye kullandığı
+                                                                  mobil uygulamasına referans bilgisini
+                                                                  girmesi için bir işaret olabilir.
+                                                                  Dinamik karekodlar için zorunlu, statik
+                                                                  karekodlar için isteğe bağlıdır.
+                                                                  Karekodun üretildiği cihaz tipi.
+                                                                  Tanımlanmış değerler:
+                                                                  “01”:Statik karekod
+                                                                  “02”:POS/mPOS/ÖKC/Kiosk vb.
+                                                                       ödeme kabul yazılım ve
+ Terminal                                     POS cihazı için:
+                04     N       02       İ                              donanımları
+ Tipi                                         040202
+                                                                  “03”: ATM
+                                                                  “04”: İşyeri uygulaması
+                                                                  “05”: Web
+                                                                  “06”: Ödeme hizmeti sağlayıcısının
+                                                                       işyeri uygulaması
+                              23’e                                Karekod üretici cihaza veya terminale
+ Terminal
+                       ÖA    kadar            05231234567890 ait ayırt edici değer (örneğin, terminal
+ Cihaz Seri     05                      İ
+                       N    değişke           1234567890ABC numarası ve/veya terminalin seri
+ Numarası                      n                                  numarası).
+ Oluşturulm     06     N      12        Z     29 Mayıs 2020       Karekodun üretildiği zaman bilgisidir.
+ a Zamanı                                     saat 14.01:59 için: YYAAGGSSDDss
+
+
+
+                                                                                                      24
+
+                                                                                       TR Karekod İlke ve Kuralları
+
+
+                Alt
+                    Ver         Bulunm
+Alt Alan       Alan      Uzunlu        Örnek Veri
+                     i          a                                        Açıklama
+Adı            Kod       k             Değeri
+                    Tipi        Durumu
+                 u
+                                                                        YY: Yıl, AA: Ay, GG: Gün,
+                                                    06122005291401
+                                                                        SS: Saat (24 saat), DD: dakika, ss:
+                                                    59
+                                                                        Saniye
+                                                                        Karekodun geçerli olduğu son zaman
+                                                                        bilgisidir.
+                                                    29 Mayıs 2020       YYAAGGSSDDss
+Son
+                                                    saat 15.01:59 için: YY: Yıl, AA: Ay, GG: Gün,
+Geçerlilik        07        N      12         K
+                                                    07122005291501 SS: Saat (24 saat), DD: dakika, ss:
+Zamanı                                              59                  Saniye
+                                                                        Statik karekodlar için isteğe bağlı,
+                                                                        dinamik karekodlar için zorunludur.
+
+Ödemeye ilişkin ek bilgiler “62” alan kodlu “Ek Veri Alanları” şablonunda yer almakta olup
+şablonun alt alanları Tablo 5’te verilmiştir.
+Bu şablona ait alanın toplam uzunluğunun azami 99 karakter olması nedeniyle, bulunma
+durumu “isteğe bağlı” olan alt alanların bu limiti aşmayacak şekilde belirlenmesi ve buna
+göre karekodun oluşturulması gerekmektedir.
+Tablo 5: Ek Veri Alanları Şablonu (Alan Kodu: “62”)
+                               Bulun
+              Alt Ver                Örnek
+Alt Alan                       ma
+             Alan  i   Uzunluk       Veri                      Açıklama
+Adı                            Durum
+             Kodu Tipi               Değeri
+                               u
+                                                            Fatura numarası.
+                                  25’e
+                                                            Fatura ödemelerinde işyeri tarafından karekod
+Fatura                 ÖA        kadar            0108546
+             01                           İ                 içerisinde belirtilebilir veya tüketiciye kullandığı
+Numarası               N        değişke           0980A
+                                                            uygulamasına fatura numarasını girmesi için bir
+                                   n
+                                                            işaret olabilir.
+                                  15’e                      Müşterinin telefon numarası.
+Müşterini                                         0212903
+                       ÖA        kadar                      İşyeri tarafından karekod içerisinde belirtilebilir
+n Telefon    02                           İ       1250750
+                       N        değişke                     veya tüketiciye kullandığı uygulamasına telefon
+Numarası                                          00
+                                   n                        numarasını girmesi için bir işaret olabilir.
+                                                            Belirli bir mağazayı diğerlerinden ayırmak için
+                                                            kullanılabilecek bir etiket bilgisi.
+                                  25’e
+                                                            İşyeri tarafından karekod içerisinde belirtilebilir
+Mağaza                 ÖA        kadar            0306AVMS
+             03                           İ                 veya tüketiciye kullandığı uygulamasına mağaza
+Etiketi                N        değişke           TR
+                                                            etiketini girmesi için bir işaret olabilir. Tüketicinin
+                                   n
+                                                            karekodu okuyan uygulaması mağazanın bu
+                                                            bilgisini ekranda gösterebilir.
+                                  25’e                      Müşterinin sadakat kart numarası.
+Müşterini
+                       ÖA        kadar            041023156 İşyeri tarafından karekod içerisinde belirtilebilir
+n Sadakat 04                              İ
+                       N        değişke           34123     veya tüketiciye kullandığı uygulamasına sadakat
+Numarası                           n                        numarasını girmesi için bir işaret olabilir.
+                                                            Müşteriye özel olarak kullanılan ve uçtan uca
+                                  25’e                      iletilen etiket (abone numarası) değeri. Örneğin,
+Müşteri                ÖA        kadar            061005188 bir üyelik için müşterinin üye numarası olabilir.
+             06                           İ
+Numarası               N        değişke           94111     İşyeri tarafından karekod içerisinde belirtilebilir
+                                   n                        veya müşterinin kullandığı uygulamasına etiket
+                                                            numarasını girmesi için bir işaret olabilir.
+Ödeme        08        ÖA         5’e     İ       080206    Ödeme işleminin amacını gösteren kod.
+Amacı                  N         kadar                      İşyeri tarafından karekod içerisinde belirtilebilir
+                                değişke                     veya müşteriye kullandığı uygulamasına ödeme
+
+
+
+                                                                                                             25
+
+                                                                                    TR Karekod İlke ve Kuralları
+
+
+                                                            amacı bilgisini girmesi için bir işaret olabilir.
+                                n                           Kullanılan ödeme sisteminin rehberlerindeki
+                                                            tanımlara göre uygun değerler kullanılmalıdır.
+                                                            Ödeme işleminin tamamlanabilmesi için müşteri
+                                                            mobil uygulamasının sağlaması beklenen ek
+                                                            veriler için göstergeler içerir. Bu veriler,
+                                                            uygulama tarafından müşteri onayına gerek
+                                                            kalmaksızın sağlanır. Aşağıdaki karakterlerin bir
+                             3’e
+Ek                                                          ya da daha fazlası (aynı karakter
+                      ÖA    kadar
+Tüketici      09                           İ    0901M       tekrarlanmayacak şekilde) alanda yer alabilir:
+                      N    değişke
+Verileri                                                    “A” : Müşterinin adresi,
+                              n
+                                                            “M”: Müşterinin mobil telefon numarası,
+                                                            “E” : Müşterinin e-posta adresi.
+                                                            Birden fazla karakterin kullanılması durumunda,
+                                                            ödeme işleminin başlatılabilmesi için ilgili her bir
+                                                            veriye gerek duyulur.
+              10-
+                     EMVCo tarafından ayrılmıştır.
+              49
+              51-
+                     Ödeme sistemine özel serbest alanlardır.
+              99
+
+
+  İşyerinin, ticari adını ve bulunduğu şehri “59” ve “60” kodlu alanlarda kullandığından
+  farklı bir dilde karekod içerisinde taşımak ve müşteriye göstermek istemesi durumunda,
+  Tablo 6’da alt alanları verilen “İşyeri Alternatif Lisan” şablonunu (“64”) kullanabilecektir.
+
+
+ Tablo 6: İşyeri Alternatif Lisan Şablonu (Alan Kodu: “64”)
+                     Alt                       Bulunm
+ Alt Alan                Veri Uzunlu                  Örnek Veri
+                    Alan                          a                      Açıklama
+ Adı                     Tipi k                       Değeri
+                    Kodu                       Durumu
+                                                                         ISO 639-1 uyumlu iki karakterli
+                                                                         lisan kodu.
+                                                                         “TR”: Türkçe
+                                                                         “EN”: İngilizce
+                                                                         Bu şablonun “01” ve “02” kodlu alt
+ Tercih                    ÖA
+                    00                02         Z      0002TR           alanlarında kodlanmış işyerinin
+ Edilen Lisan              N
+                                                                         adını ve bulunduğu şehir bilgisini
+                                                                         çözmek için kullanılan (genelde
+                                                                         yerel) dilin kodudur. Şablonun
+                                                                         kullanımı durumunda zorunlu bir
+                                                                         alandır.
+                                      50’e
+ İşyeri
+                                     kadar              0108AĞAÇA        İşyerinin “00” alanında belirtilen
+ Alternatif          01    K                     Z
+                                    değişke             .Ş.              lisan ile kodlanmış adı.
+ Lisan ile Adı                         n
+ İşyeri                               25’e
+                                                                         İşyerinin “01” alanında belirtilen
+ Alternatif                          kadar              0208İSTAN
+                     02    K                     İ                       lisanda kodlanmış şekilde
+ Lisan ile                          değişke             BUL
+                                                                         bulunduğu şehrin adı.
+ Şehir Adı                             n
+ EMVCo                                99’a
+ tarafından         03-              kadar                               EMVCo tarafından gelecekte
+                           K                     -      -
+ ayrılmış           99              değişke                              kullanım için ayrılmıştır.
+ alanlar                               n
+
+
+
+
+                                                                                                          26
+
+TR Karekod İlke ve Kuralları
+
+
+
+
+                      27
+
+                                                                                               TR Karekod İlke ve Kuralları
+
+
+
+  5.2.2.            İşyeri Tarafından Sunulan Kısa Karekod Yapısı
+  Kısa karekodlar (KK), ödeme bilgilerinin karekod gösteren cihazın kapasite yetersizliği
+  nedeniyle karekod içine alınamadığı veya güvenlik endişesi gibi çeşitli nedenlerle
+  doğrudan karekod içerisinde taşınmasının tercih edilmediği durumlarda karekod
+  içerisinde iletilen bir referans numarası kullanılarak ödeme hizmeti sağlayıcıları arasında
+  bir çevrimiçi bağlantı vasıtası ile elde edilmesi amacıyla kullanılmaktadır (bknz. Bölüm
+  4.2.1.2.).
+  Tablo 7’de veri organizasyonu verilen KK’yle ilgili aşağıdaki hususlar not edilmelidir:
+          KK veri organizasyonunda, sınırlı veri kapasitesi nedeniyle veri nesnelerinin
+           içerisinde alan adı ve uzunlukları yer almamaktadır.
+          Veri nesnelerinin uzunlukları (karekodun kalan verisi olan son nesne olan “Diğer
+           Veri” alanı hariç) tabloda gösterilen değerlerle sabitlenmiştir. Bir nesneye (son
+           nesne olan “Diğer Veri” hariç) ait olan değerin uzunluğu tabloda gösterilen
+           uzunluktan kısa ise, veri değeri sola yanaşık şekilde ve ayrılan uzunluğu
+           tamamlayacak şekilde boşluk karakteri eklenerek belirlenir. Karekodun son veri
+           nesnesi olan “Diğer Veri” alanı, isteğe bağlı olarak değişken uzunlukta kullanılabilir.
+          Uzun karekodda olduğu gibi KK’nin CRC hesaplanmasında da, ISO/IEC 13239
+           standardına göre ‘1021’ (hex) polinomu ve ‘FFFF’ (hex) başlangıç değeri kullanılır.
+           Hesaplamada, CRC’nin hesaplanacak değeri hariç karekodun tüm veri nesneleri
+           (değerleri), varsa “Diğer Veri” alanı da dâhil olmak üzere, sıraları korunarak dâhil
+           edilir. Hesaplanan 2 baytlık değerin her bir ‘hex’ basamağı özel alfa nümerik
+           karaktere çevrilerek CRC değeri olarak ilgili alana eklenir. Örneğin, ‘097B’ (hex)
+           olarak hesaplanmış CRC değeri, karekod içerisinde “097B” olarak yer alır.
+Tablo 7: Kısa Karekod Veri Organizasyonu
+         Ver         Bulunm
+Alan          Uzunlu a      Örnek Veri
+          i                            Açıklama
+Adı           k      Durumu Değeri
+         Tipi
+                                       KK veri organizasyonu için kullanılan değerdir. Kullanım
+                                       durumları:
+Karekod                                “99”: BKM KK
+Biçim                       FAST KK “98”: ATM Karekod
+          N     02     Z
+Gösterge                    için: 97   “97”: FAST KK
+si                                     “96”7: FAST KK ve BKM KK
+                                       94-95: TCMB ve BKM için ayrılmıştır.
+                                       90-93: Diğer KK
+                                       KK üreticinin kodu. BKM tarafından verilecek ve
+Karekod                                kaydedilecektir. Bankalar için bankanın EFT kodu
+Üretici   N     04     Z    0064       kullanılacaktır.
+Kodu                                   4 haneden kısa değerlerin sol tarafı “0” karakteri ile
+                                       doldurulacaktır.
+                                       Birbirini takip etmeyecek şekilde oluşturulmuş işyeri
+Karekod                                ödeme hizmeti sağlayıcısı bazında tekil işlem referans
+         ÖA                 AB34567
+Referans        12     K               numarasıdır.
+          N                 89012
+Numarası                               “98: ATM Karekod” için isteğe bağlı, diğerleri için
+                                       zorunludur.
+Özet     ÖA     32     İ    702324A    Karekod üreticisi tarafından üretilen karekoda özel
+Güvenlik  N                 B900DD3    hesaplanan güvenlik özet (hash) değeri. Karekod üreticisi,
+                            4EF7FB67 karekod verisinin kendi ürettiği karekod olduğunu kontrol
+  7
+   Her iki ödeme sisteminin de işyeri ve işyeri bankası tarafından desteklendiği, müşterinin bu ödeme sistemleri arasında seçim
+  yapabileceği kısa karekod biçim göstergesidir.
+
+
+
+                                                                                                                      28
+
+                                                                             TR Karekod İlke ve Kuralları
+
+
+             Ver         Bulunm
+Alan              Uzunlu a      Örnek Veri
+              i                            Açıklama
+Adı               k      Durumu Değeri
+             Tipi
+Değeri                          723AE4C
+                                           etmek için bu alanı kullanabilir.
+(Hash)                          0FC
+             ÖA                            Bu alan hariç karekodun tüm alanları üzerinde
+CRC                 04     İ    7D41
+              N                            hesaplanmış bütünlük kontrol değeridir.
+                   214’e
+Diğer        ÖA kadar
+                           İ    -          KK üretici, kendi standartlarında oluşturabilir.
+Veri          N   değişk
+                     en
+
+  5.3. Müşteri Tarafından Sunulan Karekod Yapısı
+  Bölüm 4.2.2’de örnek iş akışı verilen müşteri tarafından sunulan karekodun içeriği şu
+  bilgileri içerir:
+           Karekod Biçim Göstergesi: Kullanım modelini, buna ilişkin karekodun veri yapısını
+            ve TR Karekod sürüm numarasını gösterir. Müşteri tarafından sunulan karekod
+            modelini belirten ”85” kodlu alan karekodun ilk veri nesnesini oluşturur.
+           Oluşturulan karekoda özel bilgileri:
+                o Karekodun statik veya dinamik sınıflandırmasını belirten Karekod Türü.
+                o Karekod Üretici Kodu.
+                o Dinamik karekod kullanılması durumunda karekoda özel tekil Referans
+                  Numarası.
+                o Ödemenin ticari işlem olup olmadığını gösteren Ticari İşlem Göstergesi.
+                o Karekodun Oluşturulma Zamanı ve Son Geçerlilik Zamanı.
+                o Özet Güvenlik Bilgisi (Hash).
+           Mobil Ödeme Şablonu (“32” kodlu alan): Gönderen tarafından ödeme işleminin
+            yapılmasına ilişkin onayın bir bilişim veya elektronik haberleşme cihazı aracılığıyla
+            verildiği ve ödemenin kullanıcı ile mal veya hizmet sağlayan arasında sadece aracı
+            olarak faaliyet gösteren bir bilişim veya elektronik haberleşme işletmecisine
+            yapıldığı ödeme işlemlerinde kullanılabilecek alandır. Bu alanın kullanılması
+            durumunda “61” kodlu uygulama şablonunun kullanımı zorunlu değildir.
+           Uygulama Şablonu (“61” kodlu alan): Müşteriye ait bilgiler ile müşterinin kullandığı
+            uygulamaya özel verileri içerir. Bir uygulama şablonu içerisinde, “01” kodlu hesap
+            bilgisi (IBAN), “02” kodlu kart numarası ve “04” kodlu kolay adres tipi alt
+            alanlarından en fazla bir tanesi kullanılabilir.
+            Bu şablona ait alanın toplam uzunluğunun azami 99 karakter olması nedeniyle,
+            bulunma durumu “isteğe bağlı” olan alt alanların bu limiti aşmayacak şekilde
+            belirlenmesi ve buna göre karekodun oluşturulması gerekmektedir.
+            Mobil Ödeme Şablonu (“32” kodlu alan) kullanılması durumunda bir veya daha
+            fazla uygulama şablonu kullanımı isteğe bağlı olarak oluşturulabilirken, Mobil
+            Ödeme Şablonunun kullanılmaması durumunda en az bir tanesi zorunlu olmak
+            üzere aynı karekod içerisinde birden fazla uygulama şablonu yer alabilir.
+           Tüm karekodun bütünlük doğrulaması amacıyla hesaplanmış özet bilgiyi saklayan
+            CRC.
+
+
+
+                                                                                                   29
+
+                                                               TR Karekod İlke ve Kuralları
+
+
+      Karekodun son alanı olan CRC, ISO/IEC 13239 standardına göre ‘1021’ (hex)
+      polinomu ve ‘FFFF’ (hex) başlangıç değeri kullanılarak hesaplanır. Hesaplamada,
+      karekodun içerisindeki tüm veri (alan adı, uzunluk bilgisi ve değerleri) aynı
+      sıralama ile dâhil edilir (CRC alan adı ve uzunluğu da hesaplamaya dâhil edilir
+      ancak CRC değeri dâhil edilmez). Hesaplanan 2 baytlık değerin her bir ‘hex’
+      basamağı özel alfa nümerik karaktere çevrilerek CRC değeri olarak ilgili alana
+      eklenir. Örneğin, ‘097B’ (hex) olarak hesaplanmış CRC, karekod içerisinde
+      “6304097B” olarak yer alır
+Müşteri tarafından sunulan karekod veri organizasyonu Tablo 8’de gösterilmektedir.
+
+
+
+
+                                                                                     30
+
+                                                                        TR Karekod İlke ve Kuralları
+
+
+
+
+Tablo 8: Müşteri Tarafından Sunulan Karekod Veri Organizasyonu
+
+             Ala   Alt Alan             Bulunma
+             n     Kodu:Adı Veri Uzunlu Durumu Örnek Veri
+Alan Adı                                                          Açıklama
+             Kod            Tipi k             Değeri
+             u
+                                                                  Müşteri tarafından sunulan
+                                                                  karekod veri organizasyonu
+                                                  Bu              için kullanılan değerdir.
+                                                  belgedeki       Son iki hane (veri değeri) TR
+Karekod                                           (sürüm 1.0)     Karekod veri
+Biçim        85       -      N      02      Z     veri            organizasyonunun sürüm
+Göstergesi                                        organizasyo     numarasını gösterir.
+                                                  nu için:        Sürüm numarası “S.s” için veri
+                                                  850210          değeri, noktalama işareti
+                                                                  kullanılmadan “Ss” şeklinde
+                                                                  oluşturulur.
+                                                                  Statik ve Dinamik Karekod
+                                                                  ayrımı için kullanılır. Veri
+                                                  Statik          değeri:
+                                                  karekod için:   “11”: Aynı karekodun birden
+Karekod                                           010211                fazla işlem için
+             01       -      N      02      Z
+Türü                                              Dinamik               kullanıldığı Statik
+                                                  karekod               Karekod.
+                                                  için: 010212    “12”: Her işlem için farklı bir
+                                                                        karekodun kullanıldığı
+                                                                        Dinamik Karekod.
+                                                                  Karekod üreticisinin kodu.
+                                                                  Ödeme Hizmeti Sağlayıcıları
+                                                                  ve TCMB tarafından uygun
+                                                                  görülen ödeme sistemi
+                                                                  işleticileri TR Karekod
+                                                                  üretebilmek için BKM’ye kayıt
+Karekod                                                           başvurusu yaparak karekod
+Üretici      02       -      N      04      Z     02040064        üretici kodu alabileceklerdir.
+Kodu                                                              Bankalar EFT kodlarını
+                                                                  kullanılacak olup ayrıca kayıt
+                                                                  yaptırmalarına gerek
+                                                                  bulunmamaktadır.
+                                                                  4 haneden kısa değerlerin sol
+                                                                  tarafı ‘0’ karakteri ile
+                                                                  doldurulacaktır
+                                                                  Karekoda özel oluşturulan
+                                   12’ye                          tekil referans numarasıdır.
+Karekod
+                             ÖA    kadar          0308234510      Dinamik karekod olarak
+Referans     03                             K
+                             N    değişke         17              oluşturulması durumunda
+Numarası                             n                            zorunlu, statik karekodlar için
+                                                                  isteğe bağlıdır.
+                                                                  Karekod kullanımı ile yapılan
+Ticari                                            Ticari bir      ödemenin ticari işlem olup
+İşlem        04              N      01       İ    işlem için:     olmadığını gösterir:
+Göstergesi                                        04011            “0”: Ticari işlem değil
+                                                                   “1”: Ticari işlem
+Oluşturulm   06              N      12       İ    29 Mayıs        Karekodun üretildiği zaman
+a Zamanı                                          2020 saat       bilgisidir.
+
+
+
+                                                                                              31
+
+                                                                      TR Karekod İlke ve Kuralları
+
+
+             Ala   Alt Alan             Bulunma
+             n     Kodu:Adı Veri Uzunlu Durumu Örnek Veri
+Alan Adı                                                        Açıklama
+             Kod            Tipi k             Değeri
+             u
+                                                                YYAAGGSSDDss
+                                                 14.01:59 için:
+                                                                YY: Yıl, AA: Ay, GG: Gün, SS:
+                                                 0612200529
+                                                                Saat (24 saat), DD: dakika, ss:
+                                                 140159
+                                                                Saniye
+                                                                Karekodun geçerli olduğu son
+                                                 29 Mayıs
+                                                                zaman bilgisidir.
+Son                                              2020 saat
+                                                                YYAAGGSSDDss
+Geçerlilik   07               N      12      İ   15.01:59 için:
+                                                                YY: Yıl, AA: Ay, GG: Gün, SS:
+Zamanı                                           0712200529
+                                                                Saat (24 saat), DD: dakika, ss:
+                                                 150159
+                                                                Saniye
+                                                                Müşterinin mobil ödeme
+                                                                gerçekleştirebilmesi için
+                                                                kullanılabilecek veri
+                                                                şablonudur.
+                                     99’a                       Alt alanlar için bknz. “Mobil
+Mobil
+                              ÖA    kadar                       Ödemeler - TR Karekod
+Ödeme        32                              İ   32uuVD
+                              N    değişke                      Teknik İlke ve Kuralları
+Şablonu                               n                         Rehberi”
+                                                                VD: Şablonun veri değeri.
+                                                                uu: Şablonun veri değerinin
+                                                                   (VD) karakter olarak toplam
+                                                                   uzunluğu.
+Uygulam      61                                                 Müşteri hesap bilgilerini veya
+a                                                               hesap bilgisi göstergesini
+Şablonu                                                         içeren şablon.
+                                                                Mobil ödeme şablonu
+                                                                kullanılmış ise isteğe bağlı
+                                                                olarak bir veya daha fazla
+                                                                uygulama şablonu
+                                     99’a                       kullanılabilir.
+                              ÖA    kadar                       Mobil ödeme şablonu
+                                             K   61uuVD
+                              N    değişke                      kullanılmamış ise en az bir
+                                      n                         tane zorunlu olmak üzere
+                                                                birden fazla uygulama
+                                                                şablonu kullanılabilir.
+                                                                VD: Şablonun veri değeri.
+                                                                uu: Şablonun veri değerinin
+                                                                   (VD)
+                                                                    karakter olarak toplam
+                                                                   uzunluğu
+                                                                Müşterinin ödeme yapmak
+                       01:                                      için kullanacağı hesap
+                                                 0126TR123
+                                                                numarası (IBAN).
+                    Hesap     ÖA                 456789012
+                                     26      K                  Bu alan, “02” kodlu kart
+                   Numaras    N                  345678901
+                                                                numarası alanı ve “04” kodlu
+                   ı (IBAN)                      234
+                                                                kolay adres tipi alanından en
+                                                                fazla bir tanesi dolu olabilir.
+                     02:      ÖA    16’ya    K   0216510112     Müşterinin ödeme yapacağı
+                     Kart     N     kadar        345678901      kart numarası.
+                   Numaras         değişke       2              Arada boşluk bırakılmadan
+                      ı               n                         oluşturulur.
+                                                                Bu alan, “01” kodlu hesap
+                                                                numarası (IBAN) alanı ve “04”
+
+
+
+                                                                                            32
+
+                                                                  TR Karekod İlke ve Kuralları
+
+
+           Ala   Alt Alan             Bulunma
+           n     Kodu:Adı Veri Uzunlu Durumu Örnek Veri
+Alan Adı                                                    Açıklama
+           Kod            Tipi k             Değeri
+           u
+                                                            kodlu kolay adres tipi
+                                                            alanından en fazla bir tanesi
+                                                            dolu olabilir.
+                                                            “02” kodlu alanın (kart
+                   03:                                      numarası) kullanılması
+                  Kartın                       Temmuz       durumunda kartın YYAA
+                   Son      N      04      K   2021 için:   formatında son kullanma
+                 Kullanm                       03042107     tarihini belirtir:
+                 a Tarihi                                     YY: yıl
+                                                              AA: ay
+                                                            Kolay adres kullanılması
+                                                            durumunda hangi tip kolay
+                                                            adresin kullanılacağını belirtir.
+                                                            Aşağıdaki tanımlı değerlere
+                                                            göre ilgili kolay adresin “05”
+                                                            kodlu alanda bulunması
+                                                            gerekmektedir (Güncel
+                                                            değerler için “FAST Kolay
+                   04:                         Telefon      Adresleme Servisi Referans
+                                               numarası     Dokümanı” belgesine
+                  Kolay
+                            K     01       K   kullanımı    başvurulması gerekmektedir):
+                  Adres                        için:         “T”:Telefon numarası
+                   Tipi                        0401T         “K”:TCKN
+                                                             “V”:VKN
+                                                             “Y”:YKN
+                                                             “E”:E-posta
+                                                            Bu alan, “01” kodlu hesap
+                                                            numarası (IBAN) alanı ve “02”
+                                                            kodlu kart numarası alanından
+                                                            en fazla bir tanesi dolu
+                                                            olabilir.
+                   05:                         Telefon      “04” kodlu kolay adres tipi
+                                   50’e
+                                               numarası     alanında geçerli bir değer
+                  Kolay     ÖA    kadar
+                                           K   için:        olması durumunda buna
+                  Adres     N    değişke
+                                               051290312    uygun kolay adres değerini
+                  Değeri            n
+                                               1234567      içermektedir.
+                   06:             25’e                     Uçtan uca müşterinin
+                 Müşteri    ÖA    kadar        0605A245     tanınması için kullanılabilecek
+                                           İ
+                 Numaras    N    değişke       1            etiket (abone numarası, üyelik
+                    ı               n                       numarası, vb.).
+                                                          Müşterinin uygulama
+                   07:            2-26                    içerisindeki adı ve soyadı.
+                 Müşterini ÖA     arası        0711HASA   “01” nolu alan (IBAN)
+                                           K
+                 n Adı ve N      değişke       NYILDIZ    seçilmesi durumunda zorunlu
+                  Soyadı            n                     diğer durumlarda isteğe
+                                                          bağlıdır.
+                                   25’e                   Karekodun diğer alanlarında
+                            ÖA    kadar                   tanımlanmamış bilgiler için
+                  10-20                    İ        -
+                            N    değişke                  kullanılabilecek serbest
+                                    n                     alanlardır.
+Özet       20               ÖA    32’ye    İ   2032A23ED3 Karekodu üreten uygulama
+Güvenlik                    N     kadar        4AEAE0F712 tarafından hesaplanan özet
+                                 değişke       AEFCB9054E güvenlik (hash) değeri.
+
+
+                                                                                        33
+
+                                                                  TR Karekod İlke ve Kuralları
+
+
+           Ala   Alt Alan             Bulunma
+           n     Kodu:Adı Veri Uzunlu Durumu Örnek Veri
+Alan Adı                                                   Açıklama
+           Kod            Tipi k             Değeri
+           u
+                                                           Kullanılan uygulama,
+Değeri
+                                  n           D180EC       karekodu doğrulamak
+(Hash)                                                     amacıyla bu alanı kullanabilir.
+                                                           Karekod ile ödeme işlemi için
+                                                           kullanılabilecek ve Decimal
+                                                           Degrees (DD) formatına göre
+                                                           oluşturulmuş konum bilgisidir.
+                                              Enlem:       Konum değeri eşit uzunlukta
+                                              39.939423    ve ilki enlem ikincisi boylam
+                                 16-34        Boylam:      olmak iki bölümden oluşur.
+                                  arası       32.851791    Enlem: EE.eeeeee ve Boylam:
+Konum      50              N              İ
+                                değişke       için:        BB.bbbbbb için konum değeri
+                                    n         501639939    EEeeeeeeBBbbbbbb şeklinde
+                                              4233285179   belirtilir ve içerisinde ‘.’, ‘,’, vb.
+                                              1            bir ayraç kullanılmaz. ‘e’ ve ‘b’
+                                                           hanelerinin sayısı eşit olup,
+                                                           kullanılacak hassasiyet
+                                                           derecesine göre en az 6 ve
+                                                           en fazla 15 olabilir.
+                                                           Karekodun tümü (CRC değeri
+                           ÖA                              hariç) üzerinde hesaplanmış
+CRC        63       -            04       Z   63040D9E
+                           N                               bütünlük kontrol değeridir.
+                                                           Karekod verisinin son alanıdır.
+
+
+
+
+                                                                                         34
+
+                                                                 TR Karekod İlke ve Kuralları
+
+
+
+
+5.4. Kişiden Kişiye Ödemelerde Sunulan Karekod
+Bölüm 4.2.3’te örnek iş akışı verilen, kişiden kişiye ödemelerde ödemenin alıcısı
+tarafından gösterilen karekod şu bilgileri içerir:
+     Karekod Biçim Göstergesi: Kullanım modelini, buna ilişkin karekodun veri yapısını
+      ve TR Karekod sürüm numarasını gösterir. Kişiden kişiye ödemelerde sunulan
+      karekod modelini belirten “75” kodlu alan karekodun ilk veri nesnesini oluşturur.
+     Karekoda özel bilgileri:
+          o Karekodun statik veya dinamik sınıflandırmasını belirten Karekod Türü.
+          o Karekod Üretici Kodu.
+          o Dinamik karekod kullanılması durumunda karekoda özel tekil Referans
+            Numarası.
+          o Karekodun Oluşturulma Zamanı ve Son Geçerlilik Zamanı.
+          o Ödeme işlemine ait Tutar.
+          o Özet Güvenlik Bilgisi (Hash).
+     Uygulama Şablonu (‘61’ kodlu alan): Kişiden kişiye ödemelerde, alıcıya ait bilgiler
+      ile alıcının kullandığı uygulamaya özel verileri içerir. Bir uygulama şablonu
+      içerisinde, “01” kodlu hesap bilgisi (IBAN), “02” kodlu kart numarası ve “04” kodlu
+      kolay adres tipi alt alanlarından en fazla bir tanesi kullanılabilir.
+      Bu şablona ait alanın toplam uzunluğunun azami 99 karakter olması nedeniyle,
+      bulunma durumu “isteğe bağlı” olan alt alanların bu limiti aşmayacak şekilde
+      belirlenmesi ve buna göre karekodun oluşturulması gerekmektedir.
+      En az bir tanesi zorunlu olmak üzere aynı karekod içerisinde birden fazla
+      uygulama şablonu yer alabilir.
+     Tüm karekodun bütünlük doğrulaması amacıyla hesaplanmış özet bilgiyi saklayan
+      CRC.
+      Karekodun son alanı olan CRC, ISO/IEC 13239 standardına göre ‘1021’ (hex)
+      polinomu ve ‘FFFF’ (hex) başlangıç değeri kullanılarak hesaplanır. Hesaplamada,
+      karekodun içerisindeki tüm veri (alan adı, uzunluk bilgisi ve değerleri) aynı
+      sıralama ile dâhil edilir (CRC alan adı ve uzunluğu da hesaplamaya dâhil edilir
+      ancak CRC değeri dâhil edilmez). Hesaplanan 2 baytlık değerin her bir ‘hex’
+      basamağı özel alfa nümerik karaktere çevrilerek CRC değeri olarak ilgili alana
+      eklenir.
+      Örneğin, ‘097B’ (hex) olarak hesaplanmış CRC, karekod içerisinde “6304097B”
+      olarak yer alır
+Kişiden kişiye ödemelerde sunulan karekod veri organizasyonu Tablo 9’da
+gösterilmektedir.
+
+
+
+
+                                                                                       35
+
+                                                                           TR Karekod İlke ve Kuralları
+
+
+
+
+Tablo 9: Kişiden Kişiye Ödemelerde Sunulan Karekod Veri Organizasyonu
+
+                  Alt Alan               Bulunm
+             Alan
+                  Kodu:Adı   Veri Uzunlu a      Örnek Veri
+Alan Adı     Kod                                                   Açıklama
+                             Tipi k      Durum Değeri
+             u
+                                         u
+                                                                   Kişiden kişiye ödemelerde
+                                                                   sunulan karekod veri
+                                                                   organizasyonu için kullanılan
+                                                  Bu belgedeki
+Karekod                                                            değerdir.
+                                                  (sürüm 1.0)
+                                                                   Son iki hane (veri değeri) TR
+Biçim                                             veri
+             75               N     02      Z                      Karekod veri organizasyonunun
+Gösterges                                         organizasyon
+                                                                   sürüm numarasını gösterir.
+i                                                 u için:
+                                                                   Sürüm numarası “S.s” için veri
+                                                  750210
+                                                                   değeri, noktalama işareti
+                                                                   kullanılmadan “Ss” şeklinde
+                                                                   oluşturulur.
+                                                                   Statik ve Dinamik Karekod
+                                                  Statik           ayrımı için kullanılır. Veri değeri:
+                                                  karekod için:     “11”: Aynı karekodun birden
+Karekod                                           010211                  fazla işlem için kullanıldığı
+             01               N     02      Z
+Türü                                              Dinamik                 Statik Karekod.
+                                                  karekod için:     “12”: Her işlem için farklı bir
+                                                  010212                  karekodun kullanıldığı
+                                                                          Dinamik Karekod.
+                                                                   Karekod üreticisinin kodu.
+                                                                   Ödeme Hizmeti Sağlayıcıları ve
+                                                                   TCMB tarafından uygun
+                                                                   görülen ödeme sistemi
+                                                                   işleticileri TR Karekod
+                                                                   üretebilmek için BKM’ye kayıt
+Karekod                                                            başvurusu yaparak karekod
+Üretici      02               N     04      Z     02040067         üretici kodu alabileceklerdir.
+Kodu                                                               Bankalar EFT kodlarını
+                                                                   kullanılacak olup ayrıca kayıt
+                                                                   yaptırmalarına gerek
+                                                                   bulunmamaktadır.
+                                                                   4 haneden kısa değerlerin sol
+                                                                   tarafı ‘0’ karakteri ile
+                                                                   doldurulacaktır.
+                                                                   Karekoda özel oluşturulan tekil
+                                   12’ye                           referans numarası.
+Karekod
+                             ÖA    kadar          03082345101      Dinamik karekod olarak
+Referans     03                             K
+                             N    değişke         7                oluşturulması durumunda
+Numarası                             n                             zorunlu, statik karekodlar için
+                                                                   isteğe bağlıdır.
+                                                                   Karekodun üretildiği zaman
+                                                  29 Mayıs
+                                                                   bilgisi.
+Oluşturul                                         2020 saat
+                                                                   YYAAGGSSDDss
+ma           06               N     12      İ     14.01:59 için:
+                                                                   YY: Yıl, AA: Ay, GG: Gün, SS:
+Zamanı                                            06122005291
+                                                                   Saat (24 saat), DD: dakika, ss:
+                                                  40159
+                                                                   Saniye
+Son          07               N     12      İ     29 Mayıs         Karekodun geçerli olduğu son
+Geçerlilik                                        2020 saat        zaman bilgisi.
+Zamanı                                            15.01:59 için:   YYAAGGSSDDss
+
+
+
+                                                                                                 36
+
+                                                                   TR Karekod İlke ve Kuralları
+
+
+                Alt Alan               Bulunm
+           Alan
+                Kodu:Adı   Veri Uzunlu a      Örnek Veri
+Alan Adı   Kod                                              Açıklama
+                           Tipi k      Durum Değeri
+           u
+                                       u
+                                                            YY: Yıl, AA: Ay, GG: Gün, SS:
+                                              07122005291
+                                                            Saat (24 saat), DD: dakika, ss:
+                                              50159
+                                                            Saniye
+                                                            Ödemenin tutarını belirtir.
+                                              1,23 için     Son iki hane ondalık kısmı
+Tutar      54               N     12      İ   5412000000    (kuruş, vb.) gösterir.
+                                              000123        Tutarı 12 haneye tamamlamak
+                                                            için sol tarafa “0” eklenir.
+Uygulama   61                                               En az bir tanesi zorunlu olmak
+Şablonu                                                     üzere birden fazla uygulama
+                                  99’a                      şablonu kullanılabilir.
+                           ÖA    kadar                       VD: Şablonun veri değeri.
+                                          Z   61uuVD
+                           N    değişke                      uu: Şablonun veri değerinin
+                                   n                            (VD)
+                                                                 karakter olarak toplam
+                                                                uzunluğu
+                                                            Ödemenin alıcısının ödemeyi
+                   01:                                      almak için kullanmak istediği
+                                              0126TR1234    hesap (IBAN) numarası.
+                 Hesap ÖA
+                                  26      K   5678901234    Bu alan, “02” kodlu kart
+                Numarası N                    5678901234    numarası ve “04” kodlu kolay
+                 (IBAN)                                     adres tipi alanlarından en fazla
+                                                            bir tanesi dolu olabilir.
+                                                            Ödemenin alıcısının ödemeyi
+                                                            almak için kullanmak istediği kart
+                  02:                                       numarası.
+                                                            Arada boşluk bırakılmadan
+                  Kart                        02165101567
+                            N     16      K                 oluşturulur.
+                Numaras                       832141234
+                                                            Bu alan, “01” kodlu hesap
+                   ı                                        numarası (IBAN) alanı ve “04”
+                                                            kodlu kolay adres tipi alanından
+                                                            en fazla bir tanesi dolu olabilir.
+                  04:       K     01      K   Telefon       Ödemenin alıcısının kolay adres
+                 Kolay                        numarası      kullanarak ödeme yapmak
+                 Adres                        kullanımı     istemesi durumunda hangi tip
+                  Tipi                        için:         kolay adresin kullanılacağını
+                                              0401T         belirtir. Aşağıdaki tanımlı
+                                                            değerlere göre ilgili kolay
+                                                            adresin “05” kodlu alanda
+                                                            bulunması gerekmektedir
+                                                            (Güncel değerler için “FAST
+                                                            Kolay Adresleme Servisi
+                                                            Referans Dokümanı” belgesine
+                                                            başvurulması gerekmektedir):
+                                                             “T”:Telefon numarası
+                                                             “K”:TCKN
+                                                             “V”:VKN
+                                                             “Y”:YKN
+                                                             “E”:E-posta
+                                                            Bu alan, “01” kodlu hesap
+                                                            numarası (IBAN) ve “02” kodlu
+                                                            kart numarası alanlarından en
+                                                            fazla bir tanesi dolu olabilir.
+
+
+
+                                                                                         37
+
+                                                                        TR Karekod İlke ve Kuralları
+
+
+                 Alt Alan                   Bulunm
+            Alan
+                 Kodu:Adı      Veri Uzunlu a       Örnek Veri
+Alan Adı    Kod                                                 Açıklama
+                               Tipi k       Durum Değeri
+            u
+                                            u
+                    05:                            Telefon      “04” kodlu kolay adres tipi
+                                      50’ye
+                                                   numarası     alanında geçerli bir değer
+                   Kolay       ÖA     kadar
+                                              K    için:        olması durumunda buna uygun
+                   Adres        N   değişke
+                                                   0512905301   kolay adres değerini
+                   Değeri               n
+                                                   234567       içermektedir.
+                     07:                                        Ödeme alıcısının adı ve soyadı.
+                                     2-26                       “01” kodlu alan (IBAN)
+                   Ödeme
+                               ÖA    arası        0711HASAN     seçilmesi durumunda zorunlu
+                  Alıcısının                  K
+                               N    değişke       YILDIZ        diğer durumlarda isteğe
+                   Adı ve              n                        bağlıdır.
+                   Soyadı
+                                      25’e                      Karekodun diğer alanlarında
+                               ÖA    kadar                      tanımlanmamış bilgiler için
+                   10-20                      İ        -
+                               N    değişke                     kullanılabilecek serbest
+                                       n                        alanlardır.
+                                                                Karekodu üreten uygulama
+Özet                                 32’ye        2032A23ED3    tarafından hesaplanan özet
+Güvenlik     20                ÖA    kadar        4AEAE0F712    güvenlik (hash) değeri.
+                                              İ
+Değeri                         N    değişke       AEFCB9054E    Kullanılan uygulama, karekodu
+(Hash)                                 n          D180EC        doğrulamak amacıyla bu alanı
+                                                                kullanabilir.
+                                                                Karekod ile ödeme işlemi için
+                                                                kullanılabilecek ve Decimal
+                                                                Degrees (DD) formatına göre
+                                                                oluşturulmuş konum bilgisidir.
+                                                                Konum değeri eşit uzunlukta ve
+                                                  Enlem:
+                                                                ilki enlem ikincisi boylam olmak
+                                                  39.939423
+                                     16-34                      iki bölümden oluşur.
+                                                  Boylam:
+                                      arası                     Enlem: EE.eeeeee ve Boylam:
+Konum        50                 N             İ   32.851791
+                                    değişke                     BB.bbbbbb için konum değeri
+                                                  için:
+                                        n                       EEeeeeeeBBbbbbbb şeklinde
+                                                  50163993942
+                                                                belirtilir ve içerisinde ‘.’, ‘,’, vb.
+                                                  332851791
+                                                                bir ayraç kullanılmaz. ‘e’ ve ‘b’
+                                                                hanelerinin sayısı eşit olup,
+                                                                kullanılacak hassasiyet
+                                                                derecesine göre en az 6 ve en
+                                                                fazla 15 olabilir.
+                                                                Karekodun tümü (Bu alandaki
+                                                                CRC değeri hariç) üzerinde
+                               ÖA
+CRC          63       -              04       Z   63040D9E      hesaplanmış bütünlük kontrol
+                               N
+                                                                değeridir. Karekodun verisinin
+                                                                son alanıdır.
+
+
+
+    6. Referanslar
+
+           ISO 3166-1 alpha 2: Codes for the representation of names of countries and their
+            subdivisions Part 1: Country codes, using two-letter country codes
+           ISO 4217: Codes for the representation of currencies and funds
+           ISO 18245:2003: Retail financial services — Merchant category codes
+
+
+                                                                                              38
+
+                                                             TR Karekod İlke ve Kuralları
+
+
+   ISO/IEC 13239: Information technology—Telecommunications and information
+    exchange between systems—High-level data link control (HDLC) procedures
+   ISO 639-1: Codes for the representation of names of languages—Part 1: Alpha - 2
+    Code
+   ISO/IEC 18004: Information technology—Automatic identification and data
+    capture techniques - QR Code bar code symbology specification
+   Unicode: Unicode Standard, specifically the UTF-8 encoding form
+   IETF RFC 4122: The Internet Engineering Task Force (IETF) RFC 4122
+   EMVCo QR Code Specification for Payment Systems, Merchant Presented Mode,
+    Version 1.0, July 2017
+   BKM – TR Karekod Teknik İlke ve Kuralları Rehberi
+   FAST – TR Karekod Teknik İlke ve Kuralları Rehberi
+   Mobil Ödemeler - TR Karekod Teknik İlke ve Kuralları Rehberi
+   FAST Kolay Adresleme Servisi Referans Dokümanı
+
+
+
+
+                                                                                   39

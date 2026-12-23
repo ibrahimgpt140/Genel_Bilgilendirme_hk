@@ -4,6 +4,7 @@
 Neden: rg_cek.py dosyası olan günü yeniden okumaz; sabah alınan günün akşam çıkan mükerreri bu yüzden kaçar.
 --duzelt: eksik günü rg_cek.py --yeniden ile yazar, günün önceki metinlerini (OCR ve düzeltmeler dâhil) aynen korur.
 Kullanım (depo kökünde): python3 araclar/rg/mukerrer_kontrol.py --gun 10 [--duzelt] [--ocr 20]
+Sonunda her günün canlı fihristi depodaki dosyayla madde madde karşılaştırılır ("dogrulama", "tam_mi").
 Son satır JSON özettir."""
 import argparse, concurrent.futures as cf, datetime as dt, json, os, pathlib, re, subprocess, sys, threading, time
 
@@ -37,6 +38,37 @@ def bak(g):
     return {"gun": g.isoformat(), "eksik": eksik}
 
 
+def sayfa(ad, g):
+    for t in range(8):
+        r = subprocess.run(["curl", "-sL", "-m", "8" if t < 4 else "30", "-A", UA, "-w", "\n%{http_code}",
+                            f"https://www.resmigazete.gov.tr/eskiler/{g:%Y/%m}/{ad}.htm"], capture_output=True).stdout.decode("utf-8", "replace")
+        if r[-3:] in ("200", "404"):
+            return r[-3:], r
+        time.sleep(1 + t)
+    return "", ""
+
+
+def dogrula(g):
+    """Canlı fihristteki her madde bağlantısı depodaki günde var mı?"""
+    ad, p, eksik, n = f"{g:%Y%m%d}", dosya(g), [], 0
+    kod, h = sayfa(ad, g)
+    if not kod:
+        return {"gun": g.isoformat(), "sonuc": "SİTE YANITSIZ"}
+    if kod == "404" or not re.search(rf"{ad}-\d", h):
+        return {"gun": g.isoformat(), "sonuc": "YAYIN YOK" if not p.exists() else "YAYIN SAYFASI BOŞ, DEPODA DOSYA VAR"}
+    if not p.exists():
+        return {"gun": g.isoformat(), "sonuc": "GÜN DEPODA YOK"}
+    s = p.read_text(encoding="utf-8")
+    for x in [ad] + sorted(set(re.findall(rf"{ad}M\d+(?=\.htm)", s))):
+        kod, h = (kod, h) if x == ad else sayfa(x, g)
+        if kod != "200":
+            return {"gun": g.isoformat(), "sonuc": f"SİTE YANITSIZ ({x})"}
+        b = set(re.findall(rf"{x}-\d+(?:-\d+)*\.(?:htm|pdf)", h)); n += len(b)
+        eksik += sorted(k for k in b if k not in s)
+    return {"gun": g.isoformat(), "sonuc": "EKSİK MADDE" if eksik else "TAM", "madde": n, **({"eksik": eksik} if eksik else {}),
+            **({"ocr_bekleyen": s.count(BEKLER)} if BEKLER in s else {})}
+
+
 def bolumler(s):
     """Kaynak adresi -> bölümün metni ('### ' başlıklı maddeler)."""
     c = {}
@@ -48,14 +80,16 @@ def bolumler(s):
 
 
 def duzelt(gun):
-    p = dosya(dt.date.fromisoformat(gun)); eski = p.read_text(encoding="utf-8")
+    p = dosya(dt.date.fromisoformat(gun)); eski = p.read_text(encoding="utf-8") if p.exists() else ""
     r = subprocess.run([sys.executable, str(KOK / "araclar/rg/rg_cek.py"), "--bas", gun, "--bit", gun, "--yeniden"], capture_output=True, text=True, cwd=KOK)
     try:
         o = json.loads(r.stdout.strip().splitlines()[-1])
     except (IndexError, ValueError):
         o = {"hata": r.stderr[-200:] or "çıktı yok"}
     if o.get("hata") or not o.get("yazildi"):
-        p.write_text(eski, encoding="utf-8"); return {"gun": gun, "hata": o.get("hata") or "yazılmadı"}
+        if eski:
+            p.write_text(eski, encoding="utf-8")
+        return {"gun": gun, "hata": o.get("hata") or "yazılmadı"}
     yeni = p.read_text(encoding="utf-8"); e, y, geri = bolumler(eski), bolumler(yeni), 0
     for u, b in y.items():
         if u in e and b.strip() != e[u].strip() and not (BEKLER in e[u] and BEKLER not in b):  # eski metin (OCR, elle düzeltme) korunur
@@ -114,6 +148,19 @@ def main():
         o["duzeltilen"] = [duzelt(x["gun"]) for x in ek]
     if a.ocr:
         o["ocr"] = ocr_tamamla([x["gun"] for x in s if not x.get("hata")], a.ocr)
+    gunler = [b - dt.timedelta(days=i) for i in range(max(1, min(a.gun, 30)))]
+
+    def hepsi():
+        with cf.ThreadPoolExecutor(4) as ex:
+            return list(ex.map(dogrula, gunler))
+    o["dogrulama"] = hepsi()
+    onar = [x["gun"] for x in o["dogrulama"] if x["sonuc"] in ("EKSİK MADDE", "GÜN DEPODA YOK")]
+    if a.duzelt and onar:
+        o["onarilan"] = [duzelt(g) for g in onar]
+        if a.ocr:
+            o["ocr_onarim"] = ocr_tamamla([g for g in onar if dosya(dt.date.fromisoformat(g)).exists()], a.ocr)
+        o["dogrulama"] = hepsi()
+    o["tam_mi"] = not o["hata"] and all(x["sonuc"] in ("TAM", "YAYIN YOK") for x in o["dogrulama"])
     print(json.dumps(o, ensure_ascii=False))
 
 

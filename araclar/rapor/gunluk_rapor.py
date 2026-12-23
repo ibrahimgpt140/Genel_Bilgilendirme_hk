@@ -13,6 +13,7 @@ Girdi JSON (örnek: araclar/rapor/ornek.json):
   ],
   "diger": [{"baslik": "...", "dayanak": "...", "baglanti": "..."}],
   "depo": ["GİB: 12 yeni özelge", "mevzuat.gov.tr: 3 değişen tebliğ"],
+  "uyarilar": ["Tamamlanamayan iş (kırmızı yazılır; yoksa alan boş bırakılır)"],
   "notlar": ["OCR ile okunan metinlerde rakamlar kaynak PDF'ten teyit edilmiştir."]
 }
 Kullanım: python3 araclar/rapor/gunluk_rapor.py girdi.json cikti.docx
@@ -27,6 +28,7 @@ from docx.shared import Cm, Pt, RGBColor
 
 FONT = "Times New Roman"
 LACIVERT = RGBColor(0x0B, 0x3A, 0x63)
+KIRMIZI = RGBColor(0xC0, 0x00, 0x00)
 
 
 def yazi_tipi(run, boyut=12, kalin=False, renk=None, italik=False):
@@ -84,6 +86,9 @@ def main(girdi, cikti):
     paragraf(doc, v["tarih"], 12, False, WD_ALIGN_PARAGRAPH.CENTER, sonra=4)
     if v.get("taranan"):
         paragraf(doc, "Taranan: " + v["taranan"], 10, False, WD_ALIGN_PARAGRAPH.CENTER, italik=True, sonra=12)
+
+    for u in v.get("uyarilar") or []:
+        paragraf(doc, "DİKKAT: " + u, 12, True, renk=KIRMIZI)
 
     paragraf(doc, "1. Öne Çıkan Gelişmeler", 13, True, renk=LACIVERT, once=6)
     oc = v.get("one_cikanlar") or []

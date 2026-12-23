@@ -7,7 +7,7 @@ sayi: "E-38418978-125[10-2021/5(İ)]-448746"
 kanun: "5520 KURUMLAR VERGİSİ KANUNU"
 kaynak: https://gib.gov.tr/mevzuat/kanun/435/ozelge/28248
 gib_guncelleme: 2025-03-24T19:50:03
-bes_yil: gecerli
+bes_yil: ASILDI
 alindi: 2026-11-23
 ---
 

@@ -7,7 +7,7 @@ sayi: "E-95462982-105[VUK.ÖZLG-21-84]-232494"
 kanun: "213 VERGİ USUL KANUNU"
 kaynak: https://gib.gov.tr/mevzuat/kanun/434/ozelge/27254
 gib_guncelleme: 2025-03-24T19:45:49
-bes_yil: gecerli
+bes_yil: ASILDI
 alindi: 2026-11-23
 ---
 

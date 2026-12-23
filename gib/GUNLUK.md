@@ -1,5 +1,14 @@
 # GİB mevzuat değişiklik günlüğü
 
+## 2026-12-23 taraması (0 yeni/güncellenen)
+
+
+**5 yılı dolan belgeler (3):**
+
+- ⚠ Özelge 2021-12-22 — 27255-insa-isleri-ile-devamli-olarak-ugrasan-adi-ortakligin-bu-amacla-aktifi.md
+- ⚠ Özelge 2021-12-22 — 28248-turk-silahli-kuvvetlerini-guclendirme-vakfina-yapilan-bagisin-indirim.md
+- ⚠ Özelge 2021-12-22 — 27254-gecmiste-sat-kirala-geri-al-islemine-konu-edilen-ve-2016-yilinda-mulki.md
+
 ## 2026-12-22 taraması (5 yeni/güncellenen)
 
 - **Tebliğ** 2026-11-24 — [599 SIRA NOLU VERGİ USUL KANUNU GENEL TEBLİĞİ](tebligler/11921-599-sira-nolu-vergi-usul-kanunu-genel-tebligi.md)

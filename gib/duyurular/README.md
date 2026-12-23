@@ -1,4 +1,4 @@
-# Gelir İdaresi Başkanlığı (GİB) duyuruları (3685 kayıt)
+# Gelir İdaresi Başkanlığı (GİB) duyuruları (3686 kayıt)
 
 Bu dizini `araclar/gib/duyuru_tara.py` üretir; elle değiştirmeyiniz. En yeni üsttedir.
 
@@ -6,7 +6,7 @@ Kişi veya mükellef bilgisi içerebilecek 0 satış, ihale ve ilanen tebliğ du
 
 | Yıl | Kayıt |
 |---|---|
-| [2026](#2026) | 404 |
+| [2026](#2026) | 405 |
 | [2025](#2025) | 589 |
 | [2024](#2024) | 319 |
 | [2023](#2023) | 313 |
@@ -32,6 +32,7 @@ Kişi veya mükellef bilgisi içerebilecek 0 satış, ihale ve ilanen tebliğ du
 
 | Tarih | Başlık |
 |---|---|
+| 2026-12-23 | [YEMİNLİ MALİ MÜŞAVİRLİK TASDİK RAPORLARINA EKLENECEK KARŞIT İNCELEME TUTANAKLARININ ELEKTRONİK ORTAMDA GÖNDERİLMESİ HAKKINDA DUYURU](2026/2026-12-23-yeminli-mali-musavirlik-tasdik-raporlarina-eklenecek-karsit.md) |
 | 2026-12-21 | [Vergi Usul Kanunu Genel Tebliğ Taslağı Hakkında Duyuru](2026/2026-12-21-vergi-usul-kanunu-genel-teblig-taslagi-hakkinda-duyuru.md) |
 | 2026-12-21 | [Başkanlığımızca Vergi Usul Kanunu Genel Tebliğinde Değişiklik Yapılmasına Dair Tebliğ(Sıra No:507) Taslağı Hazırlanmıştır](2026/2026-12-21-baskanligimizca-vergi-usul-kanunu-genel-tebliginde-degisikli.md) |
 | 2026-12-18 | [Taksi Mali Cihaz Onaylı Listenin Güncellenmesi Hakkında Duyuru](2026/2026-12-18-taksi-mali-cihaz-onayli-listenin-guncellenmesi-hakkinda-duyu.md) |

@@ -7,7 +7,7 @@ değişikliğin izi (etiket) metinde görülene kadar bekler.
 Kullanım (depo kökünde):
   python3 araclar/mevzuat/metin_yenile.py ekle 9.19543 "RG-16/12/2026-33462"   # <MevzuatTur>.<MevzuatNo> ve etiket
   python3 araclar/mevzuat/metin_yenile.py calistir
-  python3 araclar/mevzuat/metin_yenile.py temel    # 12 vergi kanunu ve KDVGUT: her çalışmada resmî metinle karşılaştırılır
+  python3 araclar/mevzuat/metin_yenile.py temel    # 12 vergi kanunu, KDVGUT ve Anayasa: her çalışmada resmî metinle karşılaştırılır
 Etiket: tebliğ ve yönetmelikte "RG-g/a/yyyy-sayı"; kanunda değiştiren kanunun numarası ve eğik çizgi ("7524/").
 Son satır JSON özettir."""
 import datetime as dt, json, pathlib, re, sys
@@ -16,7 +16,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import mevzuat_tara as m
 
 TEMEL = {"1.213": "VUK", "1.6183": "AATUHK", "1.193": "GVK", "1.5520": "KVK", "1.3065": "KDVK", "1.4760": "ÖTVK", "1.6802": "Gider Vergileri",
-         "1.1319": "Emlak Vergisi", "1.197": "MTVK", "1.7338": "VİVK", "1.488": "Damga Vergisi", "1.492": "Harçlar", "9.19631": "KDVGUT"}
+         "1.1319": "Emlak Vergisi", "1.197": "MTVK", "1.7338": "VİVK", "1.488": "Damga Vergisi", "1.492": "Harçlar", "9.19631": "KDVGUT", "1.2709": "Anayasa"}
 LISTE = m.KOK / "durum/bekleyen-metinler.json"
 
 

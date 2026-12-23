@@ -18,6 +18,7 @@ dosyanın geçmişinden (History) görülebilir.
 | `yonetmelikler/` | YMM tasdik, çalışma usul ve esasları, vergi incelemesi, ticaret sicili, belge basım, gümrük yönetmelikleri |
 | `tebligler/` | Genel tebliğler, sirküler ve özelgeler |
 | `kararlar/danistay/` | Danıştay vergi daireleri ve VDDK kararları (künye + özet + tam metin), karar dizini (`dizin/`), İçtihatları Birleştirme Kurulu kararları (`ibk/`, 98 karar) ve VDDK karar bültenleri ile bültenlerdeki 644 Kurul kararı (`vddk-bultenleri/`) |
+| `kararlar/adli-yargi/` | Vergiyle ilgili Yargıtay (çoğu 11. Ceza Dairesi, VUK 359), kanun yararına bozma, ilk derece ve istinaf hukuk kararları ile dizini (mevzuat.adalet.gov.tr) |
 | `cumhurbaskanligi/` | mevzuat.gov.tr'deki Cumhurbaşkanlığı Kararnameleri (işlenmiş güncel metin), Cumhurbaşkanı Kararları ve Cumhurbaşkanlığı Genelgeleri (PDF'ten çıkarılan metin); dizin: `cumhurbaskanligi/README.md` |
 | `sgk/` | SGK mevzuatı: mevzuat.gov.tr'den 19 tebliğ ve 41 yönetmelik (günlük güncellenir) ve `sgk/kaysis/` altında KAYSİS'ten 1.001 SGK düzenlemesi (401 genelge, 347 genel yazı, tebliğ, yönetmelik, usul ve esas…); çift kontrollü. SGK kanunları `kanunlar/tum/` altında |
 | `resmi-gazete/` | Günlük Resmî Gazete taramasının özetleri |

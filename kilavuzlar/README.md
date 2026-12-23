@@ -1,6 +1,6 @@
 # kilavuzlar
 
-Gelir İdaresi Başkanlığının yayımladığı rehber, broşür ve kılavuzlar. Kaynakları gov.tr'dir; yalnızca `ivd-iade-dilekceleri/` kullanıcı yüklemesidir ve ayrıca işaretlenmiştir.
+Gelir İdaresi Başkanlığının yayımladığı rehber, broşür ve kılavuzlar. Kaynakları gov.tr'dir; yalnızca `ivd-iade-dilekceleri/` ve `resmi-yazisma/` kullanıcı yüklemesidir ve ayrıca işaretlenmiştir.
 
 | Klasör | İçerik | Kaynak |
 |---|---|---|
@@ -11,6 +11,7 @@ Gelir İdaresi Başkanlığının yayımladığı rehber, broşür ve kılavuzla
 | `kdv-iade-rehberleri/` | GİB "KDV İade Rehberleri": iade türüne göre (tam/kısmi istisna, indirimli oran, tevkifat) nakden/mahsuben 149 Word rehberi ve metinleri; dizin `kdv-iade-rehberleri/README.md` | gib.gov.tr › KDV İadeleri Rehberi |
 | `gib-site/` | GİB sitesindeki A grubu belgeler (16.12.2026): 555 açıklayıcı bilgi notu ve mevzuat eki, 211 oran/had tablosu (yararlı bilgiler), 164 duyuru eki, 65 rehber, 48 infografik, 47 beyanname formu, 30 İVD/e-Beyanname kılavuzu; ayrıca Defter-Beyan, e-Belge, e-Defter ve Yeni Nesil ÖKC sitelerindeki kılavuz, duyuru ve özelgeler; dizin `gib-site/README.md` | gib.gov.tr, cdn.gib.gov.tr, GİB alt alanları, defterbeyan.gov.tr, edefter.gov.tr |
 | `diger-kurumlar/` | GİB dışı gov.tr kurumları: Ticaret Bakanlığı (DİR, ihracat, VRHİ), Yatırıma Destek özetleri, KGK (BOBİ FRS, KÜMİ FRS, TMS 29, hesap planı); dizin `diger-kurumlar/README.md` | ticaret.gov.tr, yatirimadestek.gov.tr, kgk.gov.tr |
+| `resmi-yazisma/` | Resmî Yazışma Yönetmeliği Kılavuzu (2025) ve Gizlilik Dereceli Belgeler Yönetmeliği Kılavuzu (2025), metin. **Kullanıcı yüklemesi; tccb.gov.tr adresiyle doğrulanmadı** | Kullanıcı (20.12.2026) |
 | `ivd-iade-dilekceleri/` | İnternet Vergi Dairesi iade talep dilekçeleri kılavuzları (1A-7), mahsup listesi, hata mesajları, SSS, liste formatları. **Kullanıcı yüklemesi; GİB adresiyle doğrulanmadı** | Kullanıcı (16.12.2026) |
 | `gib-kdv-iade-listeleri-2022-03/` | KDV iade listeleri kılavuzu (Mart 2022) ve analizi | gib.gov.tr |
 

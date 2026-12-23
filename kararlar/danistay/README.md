@@ -19,16 +19,16 @@ nereden alındığı dosyanın `kaynak` alanında yazar.
 | `vddk-bultenleri/` | **VDDK gündem karar bültenleri** (49 bülten, 2019–2026) ve bültenlerde bağlantısı verilen **644 Kurul kararının** tam metni (`vddk-bultenleri/kararlar/`; 2019–2020 kararları dahil). Kaynak: danistay.gov.tr → Yayınlar → Kararlar Bülteni |
 | `../../araclar/danistay/` | Tarama betikleri: `sayim.js` (daire × yıl sayımı), `dizin_tara.js` (künye dizini), `metin_cek.js` (tam metin), `depoya_yaz.py` (depoya yazma), `guncelle.py` (haftalık güncelleme), `ibk_bulten_cek.py` (İBK ve VDDK bültenleri) |
 
-## Kapsam (22.12.2026 itibarıyla, UYAP aktarımı dâhil)
+## Kapsam (23.12.2026 itibarıyla, UYAP aktarımı dâhil)
 
 | Daire | Dizinde (2023 ve öncesi) | Dizinde (2024–2026) | Dizinde toplam | Tam metni olan |
 |---|---|---|---|---|
 | Vergi Dava Daireleri Kurulu | 2.525 | 2.068 | 4.593 | 4.593 |
-| 3. Daire | 12.013 | 11.735 | 23.748 | 21.133 |
+| 3. Daire | 12.013 | 11.756 | 23.769 | 21.154 |
 | 4. Daire | 13.312 | 182 | 13.494 | 13.494 |
-| 7. Daire | 5.129 | 7.572 | 12.701 | 7.638 |
-| 9. Daire | 8.793 | 12.656 | 21.449 | 15.785 |
-| **Toplam** | **41.772** | **34.213** | **75.985** | **62.643** |
+| 7. Daire | 5.129 | 7.627 | 12.756 | 7.693 |
+| 9. Daire | 8.793 | 12.686 | 21.479 | 15.815 |
+| **Toplam** | **41.772** | **34.319** | **76.091** | **62.749** |
 
 - **Tam metin kuralı:** Bu beş daire ve kurulun, UYAP aramasında "Vergi Usul Kanunu" veya KDV Kanunu geçen tüm yıllardaki 57.800 kararının tamamının metni alındı. Sitedeki ve depodaki sayılar daire bazında karşılaştırıldı.
 - **2023 ve öncesi dizinleri** o yılların tüm kararlarını değil, yalnızca bu kapsamdaki kararları içerir. Dizinde bulunmayan eski bir karar "yok" sayılmaz; resmî siteden aranır.

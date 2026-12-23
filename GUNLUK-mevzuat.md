@@ -2,6 +2,17 @@
 
 `araclar/mevzuat/mevzuat_tara.py` her çalıştığında değişen ve yeni eklenen kayıtları buraya yazar (en yeni üstte).
 
+## 23.12.2026 (metin yenileme)
+
+**Değişen (6)**
+
+- `tebligler/tum/2015/20752-karayollari-motorlu-araclar-zorunlu-mali-sorumluluk-sigortasi-genel-sa.txt` (Metin, +137 karakter)
+- `tebligler/genel-tebligler/vergi-usul-kanunu/19543-vergi-usul-kanunu-genel-tebligi-sira-no-435.txt` (Metin, -81 karakter)
+- `yonetmelikler/tum/kurum/2019/34023-ulusal-gida-referans-laboratuvar-mudurlugunun-gorev-yetki-ve-sorumlulu.txt` (Metin, -196 karakter)
+- `yonetmelikler/tum/kurum/2018/24356-araclarin-satis-devir-ve-tescil-hizmetlerinin-yurutulmesi-hakkinda-yon.txt` (Metin, +1037 karakter)
+- `yonetmelikler/tum/kurum/2012/16154-milli-egitim-bakanligi-ozel-egitim-kurumlari-yonetmeligi.txt` (Metin, +3043 karakter)
+- `yonetmelikler/tum/kurum/2007/11444-karayollari-motorlu-araclar-zorunlu-mali-sorumluluk-sigortasinda-tarif.txt` (Metin, +364 karakter)
+
 ## 23.12.2026 (guncelle)
 
 **Yeni (8)**

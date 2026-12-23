@@ -1,5 +1,9 @@
 # GİB mevzuat değişiklik günlüğü
 
+## 2026-12-23 tam karşılaştırması (1 güncellenen)
+
+- **Özelge** 2015-08-11 — [Rödovans sözleşmesinin hangi oran üzerinden damga vergisine tabi tutulacağı hk.](ozelgeler/34593-rodovans-sozlesmesinin-hangi-oran-uzerinden-damga-vergisine-tabi-tutul.md) — eksik olan sonuç paragrafı eklendi (GİB güncellemesi: 2026-12-22)
+
 ## 2026-12-23 taraması (0 yeni/güncellenen)
 
 

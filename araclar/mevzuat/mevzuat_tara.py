@@ -13,6 +13,8 @@ Kapsam
     tebliğler, Cumhurbaşkanlığı kararnameleri, Cumhurbaşkanı kararları ve Cumhurbaşkanlığı genelgeleri.
   - SGK tebliğ/yönetmelikleri ve meslekle ilgili diğer tebliğ/yönetmelikler (Ticaret Bakanlığı, KGK, 3568,
     teşvik, gümrük/ihracat rejimi, tahsilat) başlığa göre seçilip tebligler/ilgili ve yonetmelikler/ilgili altına eklenir.
+  - Kalan bütün tebliğ, kurum ve CB/BK yönetmeliği, KHK ve mülga kanunlar konu süzgeci olmadan tebligler/tum,
+    yonetmelikler/tum, kanunlar/khk ve kanunlar/mulga altına eklenir (22.12.2026). Üniversite yönetmelikleri alınmaz.
   - Listeden çıkan (mülga olabilecek) kayıtlar silinmez, raporlanır.
 
 Kullanım
@@ -23,6 +25,7 @@ Kullanım
       görevler 4 günden eskiyi taramaz.
   python3 araclar/mevzuat/mevzuat_tara.py haftalik   # guncelle + CB kararlarının değişiklik kontrolü
   python3 araclar/mevzuat/mevzuat_tara.py ilgili     # yalnızca meslekle ilgili diğer tebliğ ve yönetmelikler
+  python3 araclar/mevzuat/mevzuat_tara.py tumu       # yalnızca konu süzgeci olmayan bölüm
 Çıktı: son satırda JSON özet; değişiklikler GUNLUK-mevzuat.md dosyasına eklenir.
 """
 import argparse, concurrent.futures as cf, datetime, hashlib, json, os, pathlib, re, subprocess, sys, threading, time, unicodedata
@@ -105,6 +108,16 @@ ILGILI_ETIKET = {"Teblig": "Tebliğ", "KurumVeKurulusYonetmeligi": "Kurum yönet
                  "CumhurbaskanligiVeBakanlarKuruluYonetmelik": "CB / BK yönetmeliği"}
 
 
+# Konu süzgeci olmadan alınan kalan kayıtlar: liste adı -> (klasör, yıla göre ayrılsın mı, TÜR satırı)
+TUMU_TURLER = {
+    "Teblig": ("tebligler/tum", True, "Tebliğ (diğer)"),
+    "KurumVeKurulusYonetmeligi": ("yonetmelikler/tum/kurum", True, "Kurum yönetmeliği (diğer)"),
+    "CumhurbaskanligiVeBakanlarKuruluYonetmelik": ("yonetmelikler/tum/cb-bk", True, "CB / BK yönetmeliği (diğer)"),
+    "KHK": ("kanunlar/khk", False, "Kanun Hükmünde Kararname"),
+    "MulgaKanun": ("kanunlar/mulga", False, "MÜLGA KANUN (YÜRÜRLÜKTE DEĞİL; yalnızca geçmiş dönemler için)"),
+}
+
+
 def ilgili_ek():
     try:
         return json.loads((KOK / "araclar" / "mevzuat" / "ilgili_ek.json").read_text(encoding="utf-8"))
@@ -160,18 +173,33 @@ def getir(url, ikili=False, deneme=3):
     for i in range(deneme):
         try:
             r = oturum().get(url, timeout=90)
+            if "ErrorPage" in r.url:  # site bulunamayan belgede 404 yerine 200 kodlu hata sayfasına yönlendiriyor
+                raise FileNotFoundError("belge sitede yok (ErrorPage)")
             if r.status_code == 200:
                 return r.content if ikili else r.content.decode("utf-8", "replace")
             son = f"HTTP {r.status_code}"
             if r.status_code == 404:
                 break
+        except FileNotFoundError as e:
+            son = str(e)
+            break
         except Exception as e:  # ağ hatası
             son = str(e)[:200]
         time.sleep(2 * (i + 1))
     raise RuntimeError(f"{url}: {son}")
 
 
+_liste_onbellek = {}
+
+
 def liste(tur_ad):
+    """Bir türün tüm kayıtları; aynı çalıştırmada ikinci kez istenirse siteye yeniden gidilmez."""
+    if tur_ad not in _liste_onbellek:
+        _liste_onbellek[tur_ad] = _liste_cek(tur_ad)
+    return _liste_onbellek[tur_ad]
+
+
+def _liste_cek(tur_ad):
     """Liste servisinden bir türün tüm kayıtları (100'lük sayfalar)."""
     out, bas, toplam = [], 0, None
     while True:
@@ -289,7 +317,20 @@ def ayir(metin):
 def html_kontrol(k, kuru):
     eski = k["yol"].read_text(encoding="utf-8", errors="replace")
     bas, govde = ayir(eski)
-    yeni = html_metin(getir(iframe_url(k["tur"], k["no"], k["tertip"])))
+    rg = any(l.startswith(RG_NOT) for l in bas)
+    try:
+        yeni = html_metin(getir(iframe_url(k["tur"], k["no"], k["tertip"])))
+    except Exception:
+        if rg:  # sitede hâlâ açılmıyor; Resmî Gazete metni kalır
+            return None
+        raise
+    # Sitede yalnızca künye veya "tıklayınız" satırı bulunan, metni başka resmî dosyadan işlenmiş belge: metin korunur
+    if any(l.startswith("METİN KAYNAĞI:") for l in bas) and norm(yeni) in norm(govde):
+        return None
+    if rg:
+        if len(norm(yeni)) < 100:
+            return None
+        bas = [l for l in bas if not l.startswith(RG_NOT)]
     if norm(yeni) == norm(govde):
         return None
     if len(norm(yeni)) < 100:
@@ -400,12 +441,48 @@ def yeni_pdf_metin(kayit, hedef, tur_ad):
     url = kayit.get("url") or ""
     if not url.startswith("http"):
         url = f"{SITE}/MevzuatMetin/{kayit['mevzuatTur']}.{kayit['mevzuatTertip']}.{kayit['mevzuatNo']}.pdf"
-    veri = getir(url, ikili=True)
-    metin, not_ = pdf_metin_ocr(veri, url)
+    try:
+        veri = getir(url, ikili=True)
+        metin, not_ = pdf_metin_ocr(veri, url)
+    except Exception:
+        yol = rg_yedek(kayit, hedef, tur_ad, url)
+        if yol:
+            return yol, False
+        raise
     hedef.parent.mkdir(parents=True, exist_ok=True)
     hedef.write_text(baslik_satirlari(kayit, tur_ad, url) + f"PDF SHA-256: {hashlib.sha256(veri).hexdigest()}\n\n" + not_ + metin,
                      encoding="utf-8")
     return hedef.relative_to(KOK).as_posix(), "METİN ÇIKARILAMADI" in not_
+
+
+RG_NOT = "METİN KAYNAĞI: Resmî Gazete"
+
+
+def rg_yedek(kayit, hedef, tur_ad, kaynak):
+    """Belge mevzuat.gov.tr'de açılmıyorsa metni depodaki Resmî Gazete arşivinden alır (kullanıcı talimatı, 22.12.2026:
+    hata verince durma, başka yol bul). Bulunamazsa None. Resmî Gazete metni sonraki değişiklikleri içermez."""
+    t = rg_tarihi(kayit)
+    if not t:
+        return None
+    d = KOK / "resmi-gazete" / f"{t:%Y}" / f"{t:%m}" / f"{t:%Y%m%d}.md"
+    if not d.exists():
+        return None
+    ad, no = slug(kayit["mevAdi"].strip(), 2000), str(kayit["mevzuatNo"])
+    for b in re.split(r"(?m)^### (?=.+\n\n_)", d.read_text(encoding="utf-8"))[1:]:
+        baslik, _, govde = b.partition("\n")
+        cb = tur_ad.startswith("Cumhurbaşkanı Kararı") and re.search(rf"Karar Sayısı: {re.escape(no)}\)", baslik)
+        if not (cb or slug(baslik, 2000) == ad):
+            continue
+        m = re.match(r"\s*_.*?Kaynak: (\S+?)_\s*\n", govde)
+        metin = govde[m.end():].strip() if m else govde.strip()
+        if len(norm(metin)) < 100:
+            return None
+        hedef.parent.mkdir(parents=True, exist_ok=True)
+        hedef.write_text(baslik_satirlari(kayit, tur_ad, kaynak).replace(" (mevzuat.gov.tr güncel metni)", "").rstrip("\n")
+                         + f"\n{RG_NOT} ({m.group(1) if m else d.name}); mevzuat.gov.tr'de belge açılmadığı için yayım metni alındı, "
+                         "sonraki değişiklikler işlenmemiş olabilir\n\n" + metin + "\n", encoding="utf-8")
+        return hedef.relative_to(KOK).as_posix()
+    return None
 
 
 def yeni_kanun(kayit):
@@ -575,6 +652,11 @@ def calistir(kip, kuru, sinir):
         if not kuru:
             gunluk(rapor)
         return rapor
+    if kip == "tumu":  # yalnızca konu süzgeci olmayan bölüm
+        tumu_tara(rapor, kuru, sinir)
+        if not kuru:
+            gunluk(rapor)
+        return rapor
     htmls, pdfler = envanter()
     print(f"envanter: {len(htmls)} metin dosyası, {len(pdfler)} PDF kaynaklı kanun", file=sys.stderr, flush=True)
 
@@ -678,6 +760,9 @@ def calistir(kip, kuru, sinir):
     # 2c) meslekle ilgili diğer tebliğ ve yönetmelikler (Ticaret, KGK, 3568, teşvik, gümrük, tahsilat)
     ilgili_tara(rapor, listeler, kuru, sinir)
 
+    # 2d) konu süzgeci olmadan kalan bütün tebliğ, yönetmelik, KHK ve mülga kanunlar (üniversite yönetmelikleri hariç)
+    tumu_tara(rapor, kuru, sinir)
+
     # 3) haftalık: CB kararlarının değişiklik kontrolü (PDF metni)
     if kip == "haftalik" and "cbkarar" in listeler and not GUN_SINIRI:
         env = pdf_kayit_envanteri("kararlar")
@@ -686,8 +771,16 @@ def calistir(kip, kuru, sinir):
             p = env.get(k.get("url") or "")
             if not p:
                 return None
-            veri = getir(k["url"], ikili=True)
             eski_metin = p.read_text(encoding="utf-8", errors="replace")
+            if RG_NOT in eski_metin[:4000]:  # sitede açılmadığı için RG'den alınmıştı; açıldıysa siteden yenilenir
+                try:
+                    pdf_metin(getir(k["url"], ikili=True))
+                except Exception:
+                    return None
+                if not kuru:
+                    yeni_pdf_metin(k, p, "Cumhurbaşkanı Kararı")
+                return {"yol": p.relative_to(KOK).as_posix(), "fark": 0}
+            veri = getir(k["url"], ikili=True)
             if f"PDF SHA-256: {hashlib.sha256(veri).hexdigest()}" in eski_metin:
                 return None  # PDF değişmemiş (OCR'lı metinler pdftotext çıktısıyla karşılaştırılmaz)
             yeni = pdf_metin(veri)
@@ -763,6 +856,61 @@ def ilgili_tara(rapor, listeler, kuru, sinir):
         rapor["hata"] += [{"yol": f"yeni:{etiket}:{kg[0]['mevzuatNo']}", "hata": e} for kg, e in hata]
 
 
+def tumu_tara(rapor, kuru, sinir):
+    """Konu süzgeci olmadan, yukarıdaki bölümlerin almadığı bütün kayıtlar (kullanıcı talimatı, 22.12.2026):
+    tebliğler, kurum ve CB/BK yönetmelikleri, KHK'ler ve mülga kanunlar. Üniversite yönetmelikleri alınmaz."""
+    var = {(k["tur"], str(k["no"]), str(k["tertip"])) for k in envanter()[0]}
+    for tur_ad, (klasor, yilli, etiket) in TUMU_TURLER.items():
+        try:
+            lst = liste(tur_ad)
+        except Exception as e:
+            rapor["hata"].append({"yol": f"liste:{tur_ad}", "hata": str(e)[:300]})
+            continue
+        yeniler, gorulen = [], set()
+        for k in lst:
+            a = (int(k["mevzuatTur"]), str(k["mevzuatNo"]), str(k["mevzuatTertip"]))
+            if a not in var and a not in gorulen:
+                gorulen.add(a)
+                yeniler.append(k)
+        yeniler = gun_suz(yeniler, rapor)
+        if sinir:
+            yeniler = yeniler[:sinir]
+        print(f"Tümü {tur_ad}: listede {len(lst)}, yeni {len(yeniler)}", file=sys.stderr, flush=True)
+        if kuru:
+            rapor["yeni"] += [{"tur": etiket, "no": k["mevzuatNo"], "ad": re.sub(r"\s+", " ", k["mevAdi"]).strip(),
+                               "rg": k.get("resmiGazeteTarihi"), "yol": "(kuru çalıştırma)"} for k in yeniler]
+            continue
+
+        def ekle_tumu(k, klasor=klasor, yilli=yilli, etiket=etiket):
+            no, tur, tertip = k["mevzuatNo"], k["mevzuatTur"], str(k["mevzuatTertip"])
+            d = KOK / klasor / yil(k) if yilli else KOK / klasor
+            ek = "" if tertip == "5" else f"-tertip{tertip}"
+            hedef = d / f"{slug(str(no), 20)}{ek}-{slug(k['mevAdi'].strip(), 70)}.txt"
+            try:
+                return yeni_html(k, hedef, etiket), False
+            except Exception:  # HTML metni olmayan kayıtlar: PDF'ten metin
+                url = f"{SITE}/MevzuatMetin/{tur}.{tertip}.{no}.pdf"
+                try:
+                    veri = getir(url, ikili=True)
+                    metin, not_ = pdf_metin_ocr(veri, url)
+                except Exception:
+                    yol = rg_yedek(k, hedef, etiket, kaynak_url(tur, no, tertip))
+                    if yol:
+                        return yol, False
+                    raise
+                hedef.parent.mkdir(parents=True, exist_ok=True)
+                hedef.write_text(baslik_satirlari(k, etiket, kaynak_url(tur, no, tertip))
+                                 + f"PDF: {url}\nPDF SHA-256: {hashlib.sha256(veri).hexdigest()}\n\n" + not_ + metin, encoding="utf-8")
+                return hedef.relative_to(KOK).as_posix(), "METİN ÇIKARILAMADI" in not_
+        ok, hata = paralel(ekle_tumu, yeniler)
+        for k, (yol, metinsiz) in ok:
+            rapor["yeni"].append({"tur": etiket, "no": k["mevzuatNo"], "ad": re.sub(r"\s+", " ", k["mevAdi"]).strip(),
+                                  "rg": k.get("resmiGazeteTarihi"), "yol": yol})
+            if metinsiz:
+                rapor["metinsiz"].append(yol)
+        rapor["hata"] += [{"yol": f"yeni:{etiket}:{k['mevzuatNo']}", "hata": e} for k, e in hata]
+
+
 def gunluk(rapor):
     if not (rapor["degisen"] or rapor["yeni"]):  # yalnızca "listede_yok" varsa her gün tekrar yazılmaz
         return
@@ -789,7 +937,7 @@ def gunluk(rapor):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("kip", choices=["guncelle", "haftalik", "ilgili"])
+    ap.add_argument("kip", choices=["guncelle", "haftalik", "ilgili", "tumu"])
     ap.add_argument("--kuru", action="store_true", help="hiçbir dosyaya yazma, yalnızca raporla")
     ap.add_argument("--sinir", type=int, default=0, help="tür başına en çok N yeni kayıt (deneme için)")
     ap.add_argument("--gun", type=int, default=0, help="RG tarihi son N gün içinde olan ve siteye geç eklenen yeni kayıtlar; değişiklik kontrolü yok")

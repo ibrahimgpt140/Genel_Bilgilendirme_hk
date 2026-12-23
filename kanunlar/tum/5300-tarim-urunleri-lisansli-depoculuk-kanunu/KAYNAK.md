@@ -6,9 +6,9 @@
 | Kaynak | https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5300&MevzuatTur=1&MevzuatTertip=5 |
 | Resmî Gazete | 17.02.2005 / 25730 |
 | Kabul | 10.02.2005 |
-| Alınma | 18.11.2026 (mevzuat.gov.tr güncel metni) |
+| Alınma | 22.12.2026 (mevzuat.gov.tr güncel metni) |
 | PDF | `kaynak-dosyalar/kanun-pdf/1.5.5300.pdf` |
-| SHA-256 | `ea669d1a343f61edf88fb5e0389ee848b862f7e57d33e753af4a3983aa7e0733` |
+| SHA-256 | `354db7b0e2d58d98cd1d965d08c853016ebbccfb1aac51b94767d9542fabe95c` |
 | Madde bölme | bölündü |
 
 Bölme betiği çıktısı:

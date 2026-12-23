@@ -1,0 +1,2096 @@
+KAYNAK: https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/9.5.23563-Ek.docx
+ADI: YAPI MALZEMELERİ YÖNETMELİĞİ (305/2011/AB) KAPSAMINDA, YAPI MALZEMELERİNİN YANGINA TEPKİ SINIFLARINA, YAPI ELEMANLARININ YANGINA DAYANIKLILIĞINA, ÇATI VE ÇATI KAPLAMALARININ DIŞ YANGIN PERFORMANSINA DAİR TEBLİĞ (MHG/2017-13) — EK: Ekleri için tıklayınız.
+ANA BELGE: tebligler/tum/2017/23563-yapi-malzemeleri-yonetmeligi-305-2011-ab-kapsaminda-yapi-malzemelerini.txt
+TÜR: Tebliğ (diğer) eki
+RESMÎ GAZETE: 05.05.2017 / 30057
+ALINMA: 22.12.2026
+DÖNÜŞTÜRME: LibreOffice PDF çıktısı ve pdftotext; şekil ve biçim için kaynak dosyaya bakınız
+DOSYA SHA-256: d6e2eda4ca472d127fe7ebfe401bea4b2088f18fc7875d7eac182ca126a99a96
+
+EK-1
+Yapı Malzemelerinin Yangına Tepki Performans Sınıflandırmaları
+Yapı malzemelerinin yangına tepki performans sınıflandırmalarına ilişkin 15/03/2016 tarihli Avrupa
+Resmi Gazetesi’nde yayımlanan (AB)364/2016 sayılı Komisyon Tüzüğü’nde ortaya konan sınıflar
+aşağıda belirtilmiştir.
+
+Semboller*
+Tablo 1, Tablo 2, Tablo 3 ve Tablo 4’te belirtilen semboller:
+(1) ‘ΔΤ’— Sıcaklık artışı;
+(2) ‘Δm’— Kütle kaybı;
+(3) ‘tf’— Alevlenme süresi;
+(4) ‘PCS’— Brüt kalori değeri;
+(5) ‘LFS’— Yanal alev yayılımı;
+(6) ‘SMOGRA’— Duman büyüme oranı.
+
+Tablo 1, Tablo 2 ve Tablo 3’te belirtilen semboller:
+(1) ‘FIGRA’— Yangın büyüme oranı;
+(2) ‘THR’— Açığa çıkan toplam ısı;
+(3) ‘TSP’— Toplam duman oluşumu;
+(4) ‘Fs’— Alev yayılımı.
+
+Tablo 4’te belirtilen semboller ve deney parametreleri kullanılır:
+(1) ‘HRRsm30, kW’— ortalama açığa çıkan ısı oranı; 30 saniye süreli hareketli ortalama düzleştirmesi,
+(2) ‘SPRsm60, m2/s’— ortalama duman oluşumu oranı; 60 saniye süreli hareketli ortalama düzleştirmesi,
+(3) ‘HRR tepe değeri, kW’—maksimum HRR sm30; testin başlangıcından sonuna kadar, tutuşturma
+kaynağı katkısı hariç,
+(4) ‘SPR tepe değeri, m2/s’—maksimum SPRsm60; testin başlangıcından sonuna kadar,
+(5) ‘THR1200, MJ’— Açığa çıkan toplam ısı (HRRsm30); testin başlangıcından sonuna kadar, tutuşturma
+kaynağı katkısı hariç,
+(6) ‘TSP1200, m2’— Toplam duman oluşumu (HRRsm60); testin başlangıcından sonuna kadar,
+(7) ‘FIGRA, W/s’— yangın büyüme hızı indisi; tutuşturma kaynağı katkısı ve süre hariç, HRR sm30’un
+tanımlandığı aralıktaki en yüksek değeri. Eşik değerler: HRRsm30 = 3 kW ve THR = 0,4 MJ,
+(8) ‘FS’— Alev yayılımı (hasarlı uzunluk);
+(9) ‘H’— Alev yayılımı.
+
+Tanımlar
+Malzeme: Tek bir ana madde veya düzgün olarak dağılmış madde karışımı.
+Homojen malzeme: Malzemenin tamamında aynı özgül ağırlık ve kompozisyon halinde bulunan, tek bir
+materyalden oluşan malzeme.
+Homojen olmayan malzeme (Kompozit): Homojen malzeme tanımına uymayan; ana ve/veya tali bileşen
+olarak bir veya birden fazla bileşenden oluşan malzeme.
+Ana bileşen: Homojen olmayan bir malzemenin önemli kısmını oluşturan malzeme. Kütlesi birim alan
+başına ≥ 1,0 kg/m2 ve kalınlığı ≥ 1,0 mm olan bir katman, ana bileşen olarak kabul edilir.
+Tali bileşen: Homojen olmayan bir malzemenin önemli kısmını oluşturmayan malzeme. Kütlesi birim
+alan başına < 1,0 kg/m2 ve kalınlığı < 1,0 mm olan bir katman tali bileşen olarak kabul edilir.
+İç tali bileşen: Her iki kenarından en az bir ana bileşen ile kaplı olan tali bileşen.
+Dış tali bileşen: Bir kenarından herhangi bir ana bileşen ile kaplı olmayan bileşen.
+
+Birbirlerine bitişik iki veya daha fazla tali katman, aralarında hiçbir ana bileşen bulunmadığı takdirde,
+tek bir tali bileşen olarak kabul edilir.
+
+
+
+
+*
+    Karakteristikleri uygun test metoduna göre tanımlanmıştır.
+                                                                 1
+
+                                                      Tablo 1
+      Döşemeler, Boru İzolasyon Malzemeleri ve Elektrik Kabloları Dışındaki Yapı Malzemeleri İçin Yangına
+                                            Tepki Performans Sınıfları
+      Sınıf Test Yöntemi/Yöntemleri              Sınıflandırma Kriteri               Ek sınıflandırma
+       A1   TS EN ISO 1182(1)        T ≤ 30oC ve                                            -
+            ve                       m ≤ %50 ve
+                                     tf = 0 (devamlı alev olmayacak)
+
+             TS 1913 EN ISO 1716             PCS ≤ 2,0 MJ.kg-1 (1) ve                                                  -
+                                             PCS ≤ 2,0 MJ.kg-1 (2)(2a) ve
+                                             PCS ≤ 1,4 MJ.m-2 (3) ve
+                                             PCS ≤ 2,0 MJ.kg-1 (4)
+
+       A2    TS EN ISO 1182(1) veya          T ≤ 50oC ve m ≤ %50 ve tf ≤ 20s                                         -
+
+             TS 1913 EN ISO 1716             PCS ≤ 3,0 MJ.kg-1 (1) ve                                                  -
+             ve                              PCS ≤ 4,0 MJ.m-2 (2) ve
+                                             PCS ≤ 4,0 MJ.m-2 (3)
+                                             PCS ≤ 3,0 MJ.kg-1 (4)
+             TS EN 13823 (SBI)               FIGRA ≤ 120 W.s-1 ve                                  Duman oluşumu(5) ve yanma
+                                             LFS < numune kenarı ve                                damlaları/tanecikleri(6)
+                                             THR600s ≤ 7,5 MJ
+       B     TS EN 13823 (SBI)               FIGRA ≤ 120 W.s-1 ve                                  Duman oluşumu(5) ve yanma
+             ve                              LFS < numune kenarı ve                                damlaları/tanecikleri(6)
+                                             THR600s ≤ 7,5 MJ
+             TS EN ISO 11925-2 (8)           60s içerisinde Fs ≤ 150mm
+             Maruz kalma süresi= 30s
+       C     TS EN 13823 (SBI) ve            FIGRA ≤ 250 W.s-1 ve                                  Duman oluşumu(5) ve yanma
+                                             LFS < numune kenarı ve                                damlaları/tanecikleri(6)
+                                             THR600s ≤ 15 MJ
+             TS EN ISO 11925-2(8)    60s içerisinde Fs ≤ 150mm
+             Maruz kalma süresi= 30s
+       D     TS EN 13823 (SBI) ve            FIGRA ≤ 750 W.s-1                                     Duman oluşumu(5) ve yanma
+                                                                                                   damlaları/tanecikleri(6)
+             TS EN ISO 11925-2(8)    60s içerisinde Fs ≤ 150mm
+             Maruz kalma = 30s
+       E     TS EN ISO 11925-2(8)    20s içerisinde Fs ≤ 150mm                                     Yanma damlaları/tanecikleri(7)
+             Maruz kalma süresi= 15s
+       F     TS EN ISO 11925-2(8) 20s içerisinde Fs > 150 mm
+             Maruz kalma süresi= 15s
+(1)
+    Homojen malzemeler için ve homojen olmayan malzemelerin ana bileşenleri için
+(2)
+    Homojen olmayan malzemelerin herhangi bir dış tali bileşeni için
+(2a)
+     Seçenek olarak, herhangi bir dış tali bileşeni PCS’si ≤ 2,0 MJ.m-2 olan bir malzeme. Bu durumda malzeme TS EN 13823 (SBI) standardında
+verilen şu kriterleri sağlamalıdır: FIGRA ≤ 20 W.s-1; ve LFS < numune kenarı, ve THR600s ≤ 4.0 MJ ve s1 ve d0.
+(3)
+    Homojen olmayan malzemelerin herhangi bir iç tali bileşeni için
+(4)
+    Malzemenin tamamı için
+(5)
+    s1 = SMOGRA ≤ 30m2.s-2 ve STP600s≤ 50 m2; s2 = SMOGRA ≤ 180m2.s-2 ve TSP600s≤ 200 m2; s3 = s1 veya s2 olmayan
+(6)
+    TS EN 13823 (SBI)’e göre, 600s içerisinde d0 = Yanma damlaları/tanecikleri yok; TS EN 13823 (SBI)’e göre, 600s içerisinde d1 = 10s’den
+daha uzun süren yanma damlaları/tanecikleri yok; d2 = d0 ve d1 olmayan; TS EN ISO 11925-2’ye göre kâğıdın tutuşması d2 sınıflandırmasına
+karşılık gelir.
+(7)
+    Kâğıt tutuşması yok = ek sınıflandırma yok; kâğıt tutuşması var = d2 sınıfı.
+(8
+   )Yüzeyden aleve maruz bırakma ve mamulün son kullanım uygulaması için uygunsa, kenardan da aleve maruz bırakma şartları altında.
+
+
+
+
+                                                                Tablo 2
+
+                                                                    2
+
+                                 Döşemeler için Yangına Tepki Performans Sınıfları
+      Sınıf        Test Yöntemi/Yöntemleri            Sınıflandırma Kriteri        Ek sınıflandırma
+      A1FL     TS EN ISO 1182(1)                T ≤ 30oC ve                               -
+               ve                               m ≤ %50 ve
+                                                tf = 0 (devamlı alev yok)
+               TS 1913 EN ISO 1716              PCS ≤ 2,0 MJ.kg-1“1” ve                    -
+                                                PCS ≤ 2,0 MJ.kg-1“2” ve
+                                                PCS ≤ 1,4 MJ.m-2“2” ve
+                                                PCS ≤ 2,0 MJ.kg-1“4”
+      A2FL     TS EN ISO 1182   “1”
+                                                T ≤ 50oC ve                               -
+               ya da                            m ≤ %50 ve
+                                                tf ≤ 20s
+               TS 1913 EN ISO 1716              PCS ≤ 3,0 MJ.kg-1“1” ve                    -
+               ve                               PCS ≤ 4,0 MJ.m-2“2” ve
+                                                PCS ≤ 4,0 MJ.m-2“3” ve
+                                                PCS ≤ 3,0 MJ.kg-1“4”
+               TS EN ISO 9239-1   “5”
+                                                Kritik akı“6” ≥ 8,0 kW.m-2  Duman oluşumu “7”
+      BFL      TS EN ISO 9239-1“5”              Kritik akı“6” ≥ 8,0 kW.m-2  Duman oluşumu “7”
+               ve
+               TS EN ISO 11925-2“8”             20s içerisinde Fs ≤ 150mm
+               Maruz kalma süresi = 15s
+      CFL      TS EN ISO 9239-1“5”              Kritik akı“6” ≥ 4,5 kW.m-2  Duman oluşumu “7”
+               ve
+
+               TS EN ISO 11925-2“8”                        20s içerisinde Fs ≤ 150mm
+               Maruz kalma süresi= 15s
+      DFL      TS EN ISO 9239-1“5”                         Kritik akı “6” ≥ 3,0 kW.m-2               Duman oluşumu “7”
+               ve
+               TS EN ISO 11925-2“8”                        20s içerisinde Fs ≤ 150mm
+               Maruz kalma süresi = 15s
+      EFL      TS EN ISO 11925-2“8”                        20s içerisinde Fs ≤ 150mm
+               Maruz kalma süresi= 15s
+      FFL      TS EN ISO 11925-2“8”                        20s içerisinde Fs > 150 mm
+               Maruz kalma süresi= 15s
+"1"
+    Homojen malzemeler için ve homojen olmayan malzemelerin ana bileşenleri için
+"2"
+    Homojen olmayan malzemelerin herhangi bir dış tali bileşeni için
+"3"
+    Homojen olmayan malzemelerin herhangi bir iç tali bileşeni için
+"4"
+    Malzemenin tamamı için
+"5"
+    Deney süresi = 30 dakika
+"6"
+    Kritik akı; alevin söndüğü andaki veya 30 dakikalık bir deney süresinden sonraki ısı akısı (hangisi daha düşük ise) (başka bir deyişle,
+alevin 30 dakika içerisinde yayıldığı en uzak mesafeyi karşılayan akı)
+"7"
+    s1 = Duman ≤ %750 x dak; s2 = s1 olmayan
+“8”
+    Yüzeyden aleve maruz bırakma ve mamulün son kullanım uygulaması için uygunsa, kenardan da aleve maruz bırakma şartları altında.
+
+
+
+
+                                                    Tablo 3
+                    Doğrusal Boru Yalıtım Malzemeleri İçin Yangına Tepki Performans Sınıfları
+                                                                       3
+
+ Sınıf    Test Yöntemi/Yöntemleri                        Sınıflandırma Kriteri                            Ek sınıflandırma
+A1L       TS EN ISO 1182 (1)               ∆T ≤ 30°C; ve                                                          -
+          ve                               ∆m ≤ 50 %; ve
+                                           tf = 0 (devamlı alev yok )
+
+
+          TS 1913 EN ISO 1716              PCS ≤ 2,0 MJ.kg-1 (1) ve                                                -
+                                           PCS ≤ 2,0 MJ.kg-1 (2) ve
+                                           PCS ≤ 1,4 MJ.m-2 (3) ve
+                                           PCS ≤ 2,0 MJ.kg-1 (4)
+A2L       TS EN ISO 1182 (1)               ∆T ≤ 50°C; ve                                          Duman oluşumu(5) ve yanma
+          veya                             ∆m ≤ 50 %; ve tf ≤ 20s                                 damlaları/tanecikleri(6)
+
+          TS 1913 EN ISO 1716              PCS ≤ 3,0 MJ.kg-1 (1) ve
+          ve                               PCS ≤ 4,0 MJ.m-2 (2) ve
+                                           PCS ≤ 4,0 MJ.m-2 (3) ve
+                                           PCS ≤ 3,0 MJ.kg-1 (4)
+          TS EN 13823 (SBI)                FIGRA ≤ 270 W.s-1 ve
+                                           LFS < numune kenarı ve
+                                           THR600s ≤ 7,5 MJ
+BL        TS EN 13823 (SBI);               FIGRA ≤ 270 W.s-1 ve                                   Duman oluşumu(5) ve yanma
+          ve                               LFS < numune kenarı ve THR600s ≤ 7,5 MJ                damlaları/tanecikleri(6)
+
+          TS EN ISO 11925-2(8):            60s içerisinde Fs ≤ 150mm
+          Maruz kalma süresi = 30s
+
+CL        TS EN 13823 (SBI)                FIGRA ≤ 460 W.s-1 ve                                   Duman oluşumu(5) ve yanma
+          ve                               LFS < numune kenarı ve                                 damlaları/tanecikleri(6)
+                                           THR600s ≤ 15 MJ
+
+
+          TS EN ISO 11925-2(8):            60s içerisinde Fs ≤ 150mm
+          Maruz kalma süresi=30s
+DL        TS EN 13823 (SBI)                FIGRA ≤ 2100 W.s-1;                                    Duman oluşumu(5) ve yanma
+          ve                               THR600s ≤ 100 MJ                                       damlaları/tanecikleri(6)
+          TS EN ISO 11925-2(8):            60s içerisinde Fs ≤ 150mm
+          Maruz kalma süresi=30s
+EL        TS EN ISO 11925-2(8):            20s içerisinde Fs ≤ 150mm                              Yanma damlaları/tanecikleri(7)
+          Maruz kalma süresi=15s
+FL        TS EN ISO 11925-2(8)             20s içerisinde Fs > 150mm
+          Maruz kalma süresi = 15s
+(1)
+    Homojen malzemeler için ve homojen olmayan malzemelerin ana bileşenleri için
+(2)
+   Homojen olmayan malzemelerin herhangi bir dış tali bileşeni için
+(3)
+   Homojen olmayan malzemelerin herhangi bir iç tali bileşeni için
+(4)
+    Malzemenin tamamı için
+(5)
+   s1 = SMOGRA ≤ 105 m2.s-2 ve TSP600s ≤ 250 m2;
+    s2 = SMOGRA ≤ 580 m2.s-2 ve TSP600s ≤ 1600 m2;
+    s3 = s1 ve s2 olmayan.
+(6)
+   d0 = 600 saniye içinde yanma damlaları/tanecikleri oluşmuyor (TS EN13823 (SBI)’e göre);
+    d1 = 600 saniye içinde, 10 saniyeden daha uzun süren yanma damlaları/tanecikleri oluşmuyor (TS EN13823 (SBI)’e göre);
+    d2 = d0 veya d1olmayan; TS EN ISO 11925-2’ye göre kâğıt tutuşması, d2 sınıflandırmasına karşılık gelir.
+(7)
+   Kâğıt tutuşması yok = ek sınıflandırma yok; kâğıt tutuşması var = d2 sınıfı.
+(8)
+    Yüzeyden aleve maruz bırakma ve mamulün son kullanım uygulaması için uygunsa, kenardan da aleve maruz bırakma şartları altında.
+
+
+
+
+                                                                   4
+
+                                                    Tablo 4
+                         Elektrik Kabloları İçin Yangına Tepki Performans Sınıfları
+Sınıf      Test Metodu/Metotları       Sınıflandırma Kriteri        Ek sınıflandırma
+Aca        TS 1913 EN ISO 1716         PCS ≤ 2,0 MJ/kg(1)           -
+B1ca                                   FS ≤ 1,75 m; ve
+           TS EN 50399 (30 kW alev     THR1 200s≤ 10 MJ; ve         Duman oluşumu(2) (5) ve yanma
+           kaynağı)                    Tepe HRR ≤ 20 kW; ve         damlaları/tanecikleri(3) ve asitlik (pH ve
+                                                         –1
+           ve                          FIGRA ≤ 120 Ws               iletim)(4)
+           TS EN 60332-1-2             H ≤ 425 mm
+B2ca       TS EN 50399 (20,5 kW alev FS ≤ 1,5 m; ve
+           kaynağı)                    THR1 200s ≤ 15 MJ; ve        Duman oluşumu(2)(6) ve yanma
+           ve                          Tepe HRR ≤ 30 kW; ve         damlaları/tanecikleri(3) ve asitlik (pH ve
+                                       FIGRA ≤ 150 Ws– 1            iletim)(4)
+           TS EN 60332-1-2             H ≤ 425 mm
+Cca        TS EN 50399 (20,5 kW alev            THR1 200s≤ 70 MJ; ve
+           kaynağı)                             Tepe HRR ≤ 400 kW; ve                 Duman oluşumu(2)(6) ve yanma
+           ve                                   FIGRA ≤ 1300 Ws– 1                    damlaları/tanecikleri(3) ve asitlik (pH ve
+                                                                                      iletim)(4)
+           TS EN 60332-1-2                      H ≤ 425 mm
+Dca        TS EN 50399 (20,5 kW alev            THR1 200s ≤ 70 MJ ve
+           kaynağı)                             Tepe HRR ≤ 400 kW ve                  Duman oluşumu(2)(6) ve yanma
+           ve                                   FIGRA ≤ 1300 Ws– 1                    damlaları/tanecikleri(3) ve asitlik (pH ve
+           TS EN 60332-1-2                      H ≤ 425 mm                            iletim)(4)
+Eca        TS EN 60332-1-2                      H ≤ 425 mm
+Fca        TS EN 60332-1-2                      H > 425 mm
+(1)
+    Metalik malzemeler hariç ürünün tamamı için ve ürünün herhangi bir dış bileşeni için (Örneğin kılıfı için)
+(2)
+   s1 = TSP1200 ≤ 50 m2 ve Tepe SPR ≤ 0,25 m2/s
+    s1a = s1 ve EN 61034-2 göre geçirgenlik ≥ 80 %
+    s1b = s1 ve EN 61034-2 göre, 60 % ≤ geçirgenlik < 80 %
+    s2 = TSP1200 ≤ 400 m2 ve Tepe SPR ≤ 1,5 m2/s
+    s3 = s1veya s2 olmayan.
+(3)
+   d0 = 1200 saniye içinde yanma damlaları/tanecikleri yok; d1 = 1200 saniyede 10 saniyeden uzun devam eden yanma damlaları/tanecikleri
+yok; d2 = d0 veya d1 olmayan.
+(4)
+   EN 60754-2: a1 = iletim < 2,5 μS/mm ve pH > 4,3; a2 = iletim < 10 μS/mm ve pH > 4,3; a3 = a1 veya a2 olmayan.
+(5)
+   B1ca sınıfı kablo için duman sınıfı TS EN 50399 (30 kW alev kaynağı) standardına göre beyan edilmelidir.
+(6)
+   B2ca, Cca, Dca sınıfı kablolar duman sınıfı TS EN 50399 (20,5 kW alev kaynağı) standardına göre beyan edilmelidir.
+
+
+
+
+                                                                  5
+
+                                                                                              EK-2
+Yapı Elemanlarının Yangına Dayanım Performans Sınıflandırmaları
+Yapı elemanlarının yangına dayanım performans sınıflandırılmasına ilişkin 2011/232/AT ve
+2003/629/AT sayılı Komisyon Kararları ile değişik 2000/367/AT sayılı Avrupa Komisyonu Kararı ve
+bu karara ek 16/07/2014 tarihli ve (AB) 1291/2014 sayılı Komisyon Tüzüğü eklerinde ortaya konan
+sınıflara ait tanımlar, testler ve performans kriterleri aşağıda gösterilmiştir.
+İlgili tanımlar, testler ve performans kriterleri, bu Ek’te atıfta bulunulan Avrupa Standartlarında
+tamamen tarif edilmiş veya referans alınmıştır.
+
+Semboller:
+R          Yük taşıma kapasitesi
+E          Bütünlük
+I          Yalıtım
+W          Işınım yayma
+M          Mekanik dayanım
+C          Kendiliğinden kapanma
+S          Duman sızıntısı
+P veya     Gücün sürekliliği veya sinyal verilmesi
+PH         (alarm)
+G          İsli yangın direnci
+K          Yangın karşı koruma yeteneği
+D          Sabit sıcaklık altında dayanıklılık süresi
+           Standart zaman-sıcaklık eğrisi altında
+DH
+           dayanıklılık süresi
+           Güçlendirilmiş duman ve ısı
+F
+           havalandırıcılarının işlerliği
+           Doğal, duman ve ısı havalandırıcılarının
+B
+           işlerliği
+
+Notlar
+1. Aşağıdaki sınıflandırmalar aksi belirtilmedikçe dakika cinsinden ifade edilmiştir.
+2. Bu kararda atıfta bulunulan Avrupa Standartları TS EN 13501-2, TS EN 13501-3, TS EN 13501-4
+sınıflandırma) ve TS EN 1992-1.2, TS EN 1993-1.2, TS EN 1994-1.2, TS EN 1995-1.2, TS EN 1996-
+1.2, TS EN 1999-1.2 (Eurocode’lar); 89/106/EEC Direktifinin 5-(1) maddesinde tarif edilen koruma
+işlemlerinin aynısına tabi olacaktır.
+
+
+
+
+                                                   6
+
+Sınıflandırmalar:
+1. Yangın ayırıcı fonksiyonu olmayan taşıyıcı elemanlar
+Uygulama alanı                Duvarlar, döşemeler, çatılar, kirişler, kolonlar, balkonlar, merdivenler, sahanlıklar
+Standart(lar)                 TS EN 13501-2; TS EN 1365-1, 2, 3, 4, 5, 6; TS EN 1992-1.2; TS EN 1993-1.2; TS EN
+                              1994-1.2; TS EN 1995-1.2; TS EN 1996-1.2; TS EN 1999-1.2
+Sınıflandırma:
+R                                 15         20          30         45          60          90         120         180         240         360
+Notlar                        -
+
+2. Yangın ayırıcı fonksiyonu olan taşıyıcı elemanlar (yangın bariyerleri)
+Uygulama alanı                Duvarlar
+Standart(lar)                 TS EN 13501-2; TS EN 1365-1; TS EN 1992-1.2; TS EN 1993-1.2; TS EN 1994-1.2; TS
+                              EN 1995-1.2; TS EN 1996-1.2; TS EN 1999-1.2
+Sınıflandırma:
+RE                                           20          30                     60          90         120         180         240         360
+REI                               15         20          30         45          60          90         120         180         240         360
+REI-M                                                    30                     60          90         120         180         240         360
+REW                                          20          30                     60          90         120         180         240         360
+Notlar                        -
+
+Uygulama alanları             Döşemeler ve çatılar
+Standart(lar)                 TS EN 13501-2; TS EN 1365-2; TS EN 1992-1.2; TS EN 1993-1.2; TS EN 1994-1.2; TS
+                              EN 1995-1.2; TS EN 1999-1.2
+Sınıflandırma:
+R                                                        30
+RE                                           20          30                     60          90         120         180         240          360
+REI                               15         20          30         45          60          90         120         180         240          360
+Notlar                        -
+
+3. Taşıyıcı elemanları yangından korumak için malzeme veya sistemler
+Uygulama alanları             Yangın direnci olmayan bağımsız tavanlar (asma tavanlar)
+
+Standart(lar)                 TS EN 13501-2; TS EN 13381-1
+Sınıflandırma: Korunan yük taşıyıcı eleman için kullanılan terimlerin aynılarıyla ifade edilir
+Notlar               “yarı-doğal” yangınla ilgili gerekleri de karşılıyorsa, “yd” sembolü sınıflandırmaya
+                     eklenir
+
+Uygulama alanları    Yangın koruyucu kaplamalar, giydirmeler, levhalar, sıvalar ve siperler
+Standart(lar)        TS EN 13501-2; EN 13381-2’den 8’e kadar
+Sınıflandırma: Korunan yük taşıyıcı eleman için kullanılan terimlerin aynılarıyla ifade edilir
+Notlar               -
+
+4. Taşıyıcı olmayan elemanlarla ilgili malzemeler
+Uygulama alanları             Bölme duvarlar (bunların birleştirici yalıtımsız parçaları ve boşluksuz bariyerler dahil)
+Standart(lar)                 TS EN 13501-2; TS EN 1364-1; TS EN 1992-1.2; TS EN 1993-1.2; TS EN 1994-1.2; TS
+                              EN 1995-1.2; TS EN 1996-1.2; TS EN 1999-1.2
+Sınıflandırma:
+E                                            20          30                     60          90         120
+EI                                15         20          30         45          60          90         120         180         240
+EI-M                                                     30                     60          90         120         180         240
+EW                                           20          30                     60          90         120
+Notlar                        -
+
+
+
+
+
+ 1 no’lu sınıflandırmada döşeme ve çatılar için verilen kriterler geçerlidir.
+
+ Yarı-doğal yangın: standart sıcaklık / zaman eğrisi kullanan fırın testlerinde gerçekleştirilmeyen yüksek bir ısı transferi özelliği olan ve direk
+alev çarpması şeklinde gelişen bir yangındır.
+
+ 2 no’lu sınıflandırmada duvarlar için verilen kriterler geçerlidir.
+                                                                         7
+
+Uygulama alanları         Yangın direnci olan bağımsız tavanlar (asma tavanlar)
+Standart(lar)             TS EN 13501-2; TS EN 1364-2
+Sınıflandırma:
+EI                           15                30       45        60      90      120      180      240
+Notlar                    Elemanın test edilip edilmediği ve sadece yukarıdan veya aşağıdan mı yoksa her iki
+                          taraftan mı gerekleri karşılayıp karşılamadığını göstermek için, sınıflandırma ‘(ya)’,
+                          ‘(ay)’ veya ‘(a y)’ ile tamamlanır.
+Uygulama alanları         Dış cepheler ve dış duvarlar (camlı elemanlar dahil)
+Standart(lar)             TS EN 13501-2; TS EN 1364-3, 4, 5, 6; TS EN 1992-1.2; TS EN 1993-1.2; TS EN 1994-
+                          1.2; TS EN 1995-1.2; TS EN 1996-1.2; TS EN 1999-1.2
+Sınıflandırma:
+E                             15              30                 60      90      120
+EI                            15              30                 60      90      120
+EW                                   20       30                 60
+Notlar                    Elemanın test edilip edilmediği ve sadece içerden veya dışarıdan mı yoksa her iki
+                          taraftan mı gerekleri karşılayıp karşılamadığını göstermek için, sınıflandırma ‘(id)’,
+                          ‘(di)’ veya ‘(i d)’ ile tamamlanır.
+                          Gerektiğinde, Mekanik dayanım, E ya da E1 sınıflandırmalarına ait süre boyunca
+                          yaralanmaya yol açabilecek parça düşmesi olmayacağı anlamına gelir.
+
+Uygulama alanları         Yükseltilmiş döşemeler
+Standart(lar)             TS EN 13501-2; TS EN 1366-6
+Sınıflandırma:
+R                              15                 30
+RE                                                30
+REI                                               30
+Notlar                    Tam yangın dayanımını göstermek için “ty” ibaresinin veya sadece azaltılmış sabit
+                          sıcaklığa maruz kaldığını göstermek için “as”  ibaresinin ilavesiyle sınıflandırma
+                          tamamlanır.
+
+Uygulama alanları         Sızdırmazlık ve dolgu malzemeleri
+Standart(lar)             TS EN 13501-2; TS EN 1366-3, 4
+Sınıflandırma:
+E                             15                  30        45        60      90       120       180       240
+EI                            15       20         30        45        60      90       120       180       240
+Notlar                    -
+
+Uygulama alanları         Yangın kapıları ve kepenkler (cam ve donanım içerenler de dahil) ve bunların kapatma
+                          cihazları
+Standart(lar)             TS EN 13501-2; TS EN 1634-1
+Sınıflandırma:
+E                         15        20      30       45       60        90         120     180    240
+EI                        15        20      30       45       60        90         120     180    240
+EW                                  20      30                60
+Notlar                    Hangi yalıtım tanımının kullanıldığını göstermek için “1” veya “2” ibaresinin ilavesiyle I
+                          sınıflandırılması tamamlanır. “C” sembolünün ilavesi malzemenin “kendiliğinden
+                          kapanma” kriterini de sağladığını gösterir (geçti/kaldı testi) 
+
+
+
+
+Uygulama alanları         Duman kontrol kapıları
+
+
+ y: yukarı, a: aşağı ifadesini simgelemektedir.
+
+ i: iç, d: dış ifadesini simgelemektedir.
+
+ ty: tam yangın, as: azaltılmış sıcaklık ifadesini simgelemektedir.
+
+
+ “C” sınıflandırması, kullanım kategorisine göre 0’dan 5’e kadar rakamlarla da tamamlanabilir. Detaylar ilgili malzeme teknik
+şartnamesinde de verilecektir.
+                                                                 8
+
+Standart(lar)        TS EN 13501-2; TS EN 1634-3
+Sınıflandırma: Gerçekleştirilen test koşullarına bağlı olarak S200 veya Sa
+Notlar               “C” sembolünün ilavesi malzemenin “kendiliğinden kapanma” kriterini de sağladığını
+                     gösterir (geçti/kaldı testi)
+
+Uygulama alanları      Konveyör ve trackbound (Bantlı ve raylı) nakil sistemleri için muhafazalar
+Standart(lar)          TS EN 13501-2; TS EN 1366-7
+Sınıflandırma:
+E                        15                 30        45        60       90       120       180      240
+EI                       15        20       30        45        60       90       120       180      240
+EW                                 20       30                  60
+Notlar                 Hangi yalıtım tanımının kullanıldığını göstermek için “1” veya “2” ibaresinin ilavesiyle I
+                       sınıflandırılması tamamlanır. I sınıflandırması, test numunesinin konveyör sistemin
+                       muhafazası olarak değerlendirilmeyen boru veya kanal biçiminde, olması halinde
+                       yapılacaktır.“C” sembolünün ilavesi malzemenin “kendiliğinden kapanma” kriterini de
+                       sağladığını gösterir (geçti/kaldı testi)
+
+Uygulama alanları     Servis kanalları ve şaftları (boruları)
+Standart(lar)         TS EN 13501-2; TS EN 1366-5
+Sınıflandırma:
+E                       15       20        30      45       60       90      120      180     240
+EI                      15       20        30      45       60       90      120      180     240
+Notlar                Elemanın test edilip edilmediğini ve sadece içerden veya dışarıdan mı yoksa iki taraftan
+                      mı gerekleri karşılayıp karşılamadığını göstermek için, sınıflandırma ‘(id)’, ‘(di)’
+                      veya ‘(i d)’ ile tamamlanır. Ayrıca, “y a” ve/veya “di” sembolleri yatay veya dikey
+                      kullanım için uygunluğu gösterir.
+
+Uygulama alanı       Bacalar
+Standart(lar)        TS EN 13501-2; TS EN 13216
+Sınıflandırma: G + mesafe [mm olarak ifade edilir (örneğin: G 50)].
+Notlar               Bina içinde kullanılan malzemeler için mesafenin belirtilmesi gerekmez.
+
+Uygulama alanı       Duvar ve tavan kaplamaları
+Standart(lar)        TS EN 13501-2; TS EN 14135
+Sınıflandırma:
+K1                      10
+K2                      10                    30                60
+Notlar               “1” ve “2” ibareleri hangi alt tabakaların (yangın davranış kriterleri ve ışınım genleşme
+                     kurallarının) bu sınıflandırmada kullanıldığını gösterir
+
+
+
+
+         Test edilmelerine gerek duyulmadan, binalarda kullanılan ahşap esaslı levhalar ve iç-dış masif ahşap
+                                      kaplamaların yangına dayanım sınıfları
+
+
+
+
+
+
+
+                                                           9
+
+                                                                                  En az ortalama     En az kalınlık
+      Ürün(1)            Ürün Standardı             Ürün Detayı(2)                                                        K sınıfı(3)
+                                                                                 yoğunluk (kg/m3)        (mm)
+                                                 Lamba zıvanalı olan
+     Sert levha           TS EN 13986                                                  800                 9               K2 10(4)
+                                                  ya da olmayan(5)
+ Yönlendirilmiş lif
+                                                 Lamba zıvanalı olan
+  levhalar – YLL          TS EN 13986                                                  600                10               K2 10(4)
+                                                  ya da olmayan(6)
+      (OSB)
+   Yonga levha            TS EN 13986           Lamba zıvanalı olan(7)                 600                10               K2 10(4)
+                                                 Lamba zıvanalı olan
+   Yonga levha            TS EN 13986                                                  600                12               K2 10(4)
+                                                  ya da olmayan(6)
+                                                 Lamba zıvanalı olan
+    Kontrplak             TS EN 13986                                                  450                12               K2 10(4)
+                                                  ya da olmayan(6)
+                                                 Lamba zıvanalı olan
+ Masif ahşap levha        TS EN 13986                                                  450                12               K2 10(4)
+                                                  ya da olmayan(6)
+   Yonga levha            TS EN 13986           Lamba zıvanalı olan(8)                 600                25                K2 30
+                                                                      (8)
+         YLL              TS EN 13986           Lamba zıvanalı olan                    600                30                K2 30
+    Kontrplak             TS EN 13986           Lamba zıvanalı olan(8)                 450                26                K2 30
+ Masif ahşap levha        TS EN 13986           Lamba zıvanalı olan(8)                 450                26                K2 30
+                                                                      (9)
+ Masif ahşap levha        TS EN 13986           Lamba zıvanalı olan                    450                53                K2 60
+ İç-dış masif ahşap                                Lamba zıvanalı
+                          TS EN 14915                                                  450                15               K2 10(4)
+     kaplamalar                                       olan(10)
+ İç-dış masif ahşap                                Lamba zıvanalı
+                          TS EN 14915                                                  450                27                K2 30
+     kaplamalar                                       olan(10)
+ İç-dış masif ahşap                                Lamba zıvanalı
+                          TS EN 14915                                                  450             2 x 27(12)           K2 60
+     kaplamalar                                       olan(11)
+ *2000/367/AT sayılı Avrupa Komisyonu Kararına ek, 16/07/2014 tarihli ve (AB) 1291/2014 sayılı Komisyon Tüzüğü.
+ (1) Hava boşluğu kalmaksızın doğrudan herhangi bir alt tabakaya monte edilir.
+ (2) Kare kenarlı bağlantılar veya zıvana ve yiv profil ve ürünle aynı kalınlıkta ve boşluksuz.
+ (3) Komisyon kararı 2000/367/AT sayılı Avrupa Komisyonu Kararındaki sınıflar.
+ (4) Alt tabaka kalınlığı ≥ 300 kg/m3 olan için K1 10
+ (5) Çivi boyu en az 40 mm ve boşluk en fazla 100 mm.
+ (6) Vida boyu en az 30 mm ve boşluk en fazla 200 mm.
+ (7) Vida boyu en az 30 mm ve boşluk en fazla 150 mm.
+ (8) Vida boyu en az 50 mm ve boşluk en fazla 200 mm.
+ (9) Vida boyu en az 75 mm ve boşluk en fazla 200 mm.
+ (10) Çivi boyu en az 60 mm ve boşluk en fazla 600 mm.
+ (11) Çivi boyu (her tabakada) en az 50 mm ve boşluk 600 mm.
+ (12) İki tabaka, tabakaların boylamasına birbirlerine dik şekilde monte edilir.
+
+
+5.Havalandırma sistemlerinde kullanılan malzemeler (duman ve ısı egzoz (boşaltım)
+havalandırması hariç)
+Uygulama alanları         Havalandırma kanalları
+Standartlar               TS EN 13501-2; TS EN 1366-1
+Sınıflandırma:
+EI                           15        20     30      45        60      90      120       180      240
+E                                             30                60
+                          Elemanın test edilip edilmediğini ve sınıflandırma performans kriterlerinin iç taraftan
+                          gelen yangın halinde mi, yoksa dış taraftan gelen yangın halinde mi ya da her iki
+                          durumda mı karşılanıp karşılamadığını göstermek için, sınıflandırma ‘(id)’, ‘(di)’
+Notlar
+                          veya ‘(i d)’ ile tamamlanır. Ayrıca, “y a” ve/veya “di” sembolleri yatay veya dikey
+                          kullanım için uygunluğu gösterir. “S” sembolünün ilavesi; daha az bir duman sızıntısının
+                          olduğunu gösterir.
+
+
+
+
+Uygulama alanları         Yangın damperleri
+Standart(lar)             TS EN 13501-2; TS EN 1366-2
+Sınıflandırma:
+EI                           15        20         30        45              60         90      120     180          240
+                                                                 10
+
+E                                           30               60       90      120
+                       Elemanın test edilip edilmediğini ve sadece içerden veya dışarıdan mı ya da iki taraftan
+                       mı gerekleri karşılayıp karşılamadığını göstermek için, sınıflandırma ‘(id)’, ‘(di)’
+Notlar                 veya ‘(i d)’ ile tamamlanır. Ayrıca, “y a” ve/veya “di” sembolleri yatay veya dikey
+                       kullanım için uygunluğu gösterir. “S” sembolünün ilavesi; daha az bir duman sızıntısı
+                       olduğunu gösterir.
+
+6.Servisler içinde kullanılacak malzemeler
+Uygulama alanları      Elektrik, fiber optik kabloları ve aksesuarları; borular ve kablolar için yangın koruyucu
+                       sistemler
+Standart(lar)          TS EN 13501-3
+Sınıflandırma:
+P                          15               30       60        90      120
+Notlar                 -
+
+Uygulama alanları      Küçük çaplı güç veya sinyal kabloları ya da sistemleri (< 20 mm çap ve iletken kesit
+                       alanı ≤ 2,5 mm² olanlar)
+Standart(lar)          TS EN 13501-3; TS EN 50200
+Sınıflandırma:
+PH                         15               30                 60       90      120
+Notlar
+
+7.Duman ve ısı kontrol sistemlerinde kullanılacak malzemeler.
+Bu bölümde bahsedilen standartlar hazırlık aşamasında olup, revizyon veya güncellemeye tabi tutulabilirler.
+
+Uygulama alanları      Tek odacıklı duman kontrol kanalları
+Standart(lar)          TS EN 13501-4; TS EN 1363-1, 2, 3; TS EN 1366-9; TS EN 12101-7
+Sınıflandırma:
+E300                                       30                60       90      120
+E600                                       30                60       90      120
+Notlar                 Sadece tek odacık kullanımı için uygunluğu göstermek için sınıflandırma “tek” son
+                       ekiyle tamamlanır. Ayrıca, “ya” ve/veya “di” sembolleri yatay veya dikey kullanım için
+                       uygunluğunu gösterir. “S”, 5 m ³/hr/m²’den daha az bir sızıntı olduğunu gösterir.(“S”
+                       sınıflandırması olmayan tüm kanallar 10 m ³/hr/m²’den daha az bir sızıntı miktarına sahip
+                       olmalıdırlar.)
+                       “500”, “1000”, “1500” çevrede ölçülen bu basınç değerlerine kadar olan kullanım için
+                       uygunluğu ifade eder.
+
+Uygulama alanları      Çok odacıklı, yangına dirençli duman kontrol kanalları
+Standart(lar)          TS EN 13501-4; TS EN 1363-1, 2, 3; TS EN 1366-8; TS EN 12101-7
+Sınıflandırma:
+EI                                          30                60      90        120
+Notlar                 Çok odacıklı kullanım için uygunluğu göstermek için sınıflandırma “çok” son ekiyle
+                       tamamlanır. Ayrıca, “ya” ve/veya “di” sembolleri yatay veya dikey kullanım için
+                       uygunluğu gösterir. “S”, 5 m ³/hr/m²’den daha az bir sızıntı olduğunu gösterir.(“S”
+                       sınıflandırması olmayan tüm kanallar, 10 m ³/hr/m²’den daha az bir sızıntı miktarına
+                       sahip olmalıdırlar.)
+                       “500”, “1000”, “1500” çevrede ölçülen bu basınç değerlerine kadar olan kullanım için
+                       uygunluğu ifade eder.
+
+
+
+
+Uygulama alanları      Tek odacıklı, duman kontrol damperleri
+Standart(lar)          TS EN 13501-4; TS EN 1363-1; TS EN 1366-9, 10; TS EN 12101-8
+Sınıflandırma:
+E300                                        30                 60       90      120
+                                                          11
+
+E600                                        30                 60       90      120
+Notlar              Sadece tek odacık kullanımı için uygunluğu göstermek amacıyla sınıflandırma “tek” son
+                    ekiyle tamamlanır.
+                    “YÇS 400/30” (yüksek çalışma sıcaklığı) damperin 400°C’ ye kadar olan sıcaklık şartları
+                    altında 30 dakikalık bir süre boyunca kapanma yada açılma kabiliyeti olduğunu gösterir
+                    (sadece E600 sınıflandırması ile birlikte kullanılacaktır).
+                    “dik”, “did”, “dikd” ve/veya “yak”, “yad”, “yakd” hem dikey ve/veya yatay kullanım için, hem
+                    de bir kanal veya bir duvarda veya her ikisinde de kullanım için uygunluğu ifade eder.
+                      “S”, 200 m ³/hr/m²’den daha az bir sızıntı miktarını gösterir. .“S” sınıflandırması
+                    olmayan tüm damperler 360 m ³/hr/m²’den daha az bir sızıntı miktarına sahip
+                    olmalıdırlar. 200 m ³/hr/m²’den daha az olan tüm damperler bu değeri alır, 200 m ³/hr/m²
+                    ile 360 m ³/hr/m² arasındaki tüm damperler 360 m ³/hr/m² değerini alırlar. Sızıntı
+                    miktarları hem çevrede hem de yükseltilmiş sıcaklıklardadır.
+                    “500”, “1000”, “1500” çevrede ölçülen bu basınç değerlerine kadar olan kullanım için
+                    uygunluğu gösterir.
+                    “OA” veya “MA” otomatik aktivasyon veya manuel aktivasyonu ifade eder.
+                    ‘(id)’, ‘(di)’ veya ‘(i d)’ performans kriterlerinin içerden dışarıya, dışardan içeriye
+                    veya her ikisinde sağlandığını ifade eder.
+                    “C300”, “C10000”, “Cmod”, damperin sadece duman kontrol sistemlerinde, birleşik duman
+                    kontrol ve çevre sistemlerinde veya birleşik duman kontrol ve çevre sistemlerinde
+                    kullanılan düzenleyici damperlerin kullanımının uygunluğunu ifade eder.
+
+Uygulama alanları   Çok odacıklı yangına dirençli duman kontrol damperleri
+Standart(lar)       TS EN 13501-4; TS EN 1363-1, 2, 3; TS EN 1366-2, 8, 10; TS EN 12101-8
+Sınıflandırma:
+EI                                           30                   60        90      120
+E                                            30                   60        90      120
+Notlar              Çok odacıklı kullanıma uygunluğu göstermek için sınıflandırma “çok” son ekiyle tamamlanır.
+                    “YÇI 400/30” (yüksek çalışma sıcaklığı) damperin 400°C’ ye kadar olan sıcaklık şartları
+                    altında 30 dakikalık bir süre boyunca kapanma ya da açılma kabiliyeti olduğunu gösterir.
+                    (Sadece E600 sınıflandırması ile birlikte kullanılacaktır.
+                    “dik”, “did”, “dikd” ve/veya “yak”, “yad”, “yakd” hem dikey ve/veya yatay kullanım için, hem de
+                    bir kanal veya bir duvarda veya her ikisinde de kullanım için uygunluğu gösterir.
+                     “S”, 200 m ³/hr/m²’den daha az bir sızıntı oranını gösterir. .“S” sınıflandırması olmayan tüm
+                    damperler 360 m ³/hr/m²’den daha az bir sızıntı miktarına sahip olmalıdırlar. 200 m
+                    ³/hr/m²’den daha az olan tüm damperler bu değeri alır, 200 m ³/hr/m² ile 360 m ³/hr/m²
+                    arasındaki tüm damperler 360 m ³/hr/m² değerini alırlar. Sızıntı miktarları hem çevrede hem
+                    de yükseltilmiş sıcaklıklardadır.
+                    “500”, “1000”, “1500” çevrede ölçülen bu basınç değerlerine kadar olan kullanım için
+                    uygunluğu gösterir.
+                    “OA” veya “MA” otomatik aktivasyon veya manuel aktivasyonu gösterir.
+                    ‘(id)’, ‘(di)’ veya ‘(i d)’ performans kriterlerinin içerden dışarıya, dışardan içeriye veya
+                    her ikisinde de sağlandığını gösterir.
+                    “C300”, “C10000”, “Cmod” damperin sadece duman kontrol sistemlerinde, birleşik duman kontrol
+                    ve çevre sistemlerinde veya birleşik duman kontrol ve çevre sistemlerinde kullanılan
+                    düzenleyici damperlerin kullanımının uygunluğunu gösterir.
+
+Uygulama alanları   Duman perdeleri
+Standart(lar)       TS EN 13501-4; TS EN 1363-1, 2; TS EN 12101-1
+Sınıflandırma: D
+D600                                   30                60        90         120                          A
+DH                                     30                60        90         120                          A
+Notlar              “A” 120 dakikanın üstü herhangi bir süre olabilir.
+
+
+
+
+Uygulama alanları   Güçlendirilmiş duman ve ısı egzoz (boşaltım) fanları, birleşim derzleri
+Standart(lar)       TS EN 13501-4; TS EN 1363-1; TS EN 12101-3; ISO 834-1
+Sınıflandırma: F
+F200                                                                            120
+
+                                                     12
+
+F300                                                        60
+F400                                                                   90   120
+F600                                                        60
+F842                                     30
+Notlar              -
+
+Uygulama alanları   Doğal duman ve ısı egzoz (boşaltım) fanları
+Standart(lar)       TS EN 13501-4; TS EN 1363-1; TS EN 12101-2
+Sınıflandırma:B
+B300                                    30
+B600                                    30
+B                                      30
+Notlar               ısıya maruz kalma koşullarını gösterdiği yerde
+
+
+
+
+                                                    13
+
+                                                                                                 EK–3
+Çatı ve Çatı Kaplamalarının Dış Yangın Performans Sınıflandırmaları
+Çatı ve çatı kaplamalarının dış yangın performanslarının sınıflandırmalarına ilişkin 2005/823/AT sayılı
+AB Komisyonu Kararı ile değişik, 2001/671/AT sayılı Avrupa Komisyonu Kararı’nda ortaya konan
+sınıflar aşağıdaki tabloda gösterilmiştir. Bu tabloda verilen sınıflandırma için TS ENV 1187:2002’nin
+içerdiği standart esas alınmıştır. Bu standart çeşitli yangın tehlike senaryolarını karşılayan dört farklı
+test metodunu içermektedir. Test metotları arasında doğrudan bir ilişki olmadığından dolayı bunlar
+arasındaki sınıflandırmada genel kabul edilebilir bir hiyerarşi yoktur.
+TSE ENV 1187:2002 ve daha sonrasındaki geliştirilmiş versiyonları uygulanacaktır. Geliştirilmiş
+versiyonları olarak bu standardın TS EN veya TS ENV versiyonlarının yeni revizyon/tadilleri de
+dahildir.
+Semboller
+Sınıflandırma, aşağıda yer alan dört test metoduna göre belirlenmiştir.
+- TS ENV 1187:2002 test 1: XROOF (t1),
+                         (t1) = tek başına yanan parçacık olduğu zaman (Burning brand alone),
+- TS ENV 1187:2002 test 2: XROOF (t2),
+                         (t2) = yanan parçacık + rüzgâr olduğu zaman (Burning brand + wind),
+- TS ENV 1187:2002 test 3: XROOF (t3),
+                         (t3) = yanan parçacık + rüzgâr + ışıma olduğu zaman (Burningbrand + wind +
+                         radiation),
+- TS ENV 1187:2002 test 4: XROOF (t4),
+                         (t4) = yanan parçacık + rüzgâr + tamamlayıcı ısı kaynağı olduğu zaman
+                         (Burningbrand + wind + suplemantary radiant heat).
+TE: Dış yangın yayılma kritik zamanı (critical external fire spread time)
+TP: Yangının nüfuzu için kritik zaman (critical time to fire penetration)
+
+                Tablo 1. Çatılar/Çatı Kaplamaları İçin Dış Yangın Performans Sınıfları(*)
+Test Metodu        Sınıf         Sınıflandırma Kriteri
+TS ENV             BROOF (t1)    Aşağıdaki tüm şartlar sağlanmalıdır.
+1187:2002                        — yukarıya doğru iç ve dış yangın yayılması < 0,700 m,
+Test 1                           —aşağıya doğru iç ve dış yangın yayılması < 0,600 m,
+                                 — iç ve dış en fazla yanma boyu < 0,800 m,
+                                 — yangına maruz kalan bölgeden düşen yanan malzemeler(parçalar veya
+                                 döküntüler) olmadığında,
+                                 — çatı strüktürüne nüfuz eden yanan/kızgın parçacıklar olmadığında,
+                                 — çatı içinden geçen 2,5 × 10–5 m2 ‘den büyük tek açıklık olmadığında,
+                                 — çatı içinden geçen tüm açıklıkların toplamı < 4,5 × 10–3 m2,
+                                 — yanal yangın yayılımı ölçüm alanının kenarlarına ulaşmadığında,
+                                 — içten tutuşma olmadığında,
+                                 — çatıda, yatayda, iç ve dış, yangın yayılımının maksimum çapı < 0,200 m.
+                   FROOF (t1)    Belirlenen bir performans değeri yoktur
+TS ENV             BROOF (t2)    2 m/s ve 4 m/s rüzgar hızında her iki test serisi için:
+1187:2002                        — çatı ve alt katmanlarının ortalama hasar boyu ≤ 0,550 m,
+Test 2                           — çatı ve alt katmanlarının en fazla hasar boyu ≤ 0,800 m,
+                   FROOF (t2)    Belirlenen bir performans değeri yoktur
+TS ENV             BROOF (t3)    TE ≥ 30 dakika ve TP ≥ 30 dakika
+1187:2002          CROOF (t3)    TE ≥ 10 dakika ve TP ≥ 15 dakika
+Test 3             DROOF (t3)    TP > 5 dakika
+                   FROOF (t3)    Belirlenen bir performans değeri yoktur
+TS ENV             BROOF (t4)    Aşağıdaki tüm şartlar sağlanmalıdır.
+1187:2002                         - 1 saat süresinde çatı sistemine nüfuz edilemez
+Test 4                            - Ön testte, test alevinin geri çekilmesinden sonra, numunenin yanması < 5
+                                     dakika
+                                  - Ön testte, yanma bölgesinden itibaren alev yayılımı < 0,38 m
+                   CROOF (t4)    Aşağıdaki tüm şartlar sağlanmalıdır.
+                                  - 30 dakika süresinde çatı sistemine nüfuz edilemez
+                                  - Ön testte, test alevinin geri çekilmesinden sonra, numunenin yanması < 5
+                                    dakika
+                                  - Ön testte, testinde, yanma bölgesinden itibaren alev yayılımı < 0,38 m
+
+                                                    14
+
+                       DROOF (t4)      Aşağıdaki tüm şartlar sağlanmalıdır.
+                                        - 30 dakika süresinde çatı sistemine nüfuz edilir ama ön yangın testinde
+                                           nüfuz edemez.
+                                        - Ön testte, test alevinin geri çekilmesinden sonra, numunenin yanması < 5
+                                           dakika
+                                        - Ön testte, yanma bölgesinden itibaren alev yayılımı < 0,38 m
+                       EROOF (t4)      Aşağıdaki tüm şartlar sağlanmalıdır.
+                                        - 30 dakika zarfında çatı sistemine nüfuz edilir ama ön alev testinde nüfuz
+                                           edemez.
+                                        - Alev yayılımı kontrolsüzdür.
+                       FROOF (t4)      Belirlenen bir performans değeri yoktur
+(*)
+  Numunenin alt yüzeyinden damlamaya dikkat edilmelidir, herhangi bir mekanik arızada ve oyuklarda herhangi bir gelişmede,
+“x” son eki eklenerek test esnasında bunlardan bir veya daha fazlasının oluşmuş olduğu bildirilir. İlave olarak, test sırasında
+ürünün eğimine bağlı olarak, EXT.F harfleri “yassı veya düz” olduğunu ve EXT.S ise “eğimli” olduğunu belirtmesi için
+eklenecektir.
+
+
+
+
+                                                             15
+
+                                                                  (Değişik:RG-29/4/2022-31824) EK-4
+
+Yangına katkı sağlamayan A1 sınıfı malzemelere ait listeyi ortaya koyan 2003/424/AT ve
+2000/605/AT sayılı Avrupa Komisyonu Kararları ile değişik 96/603/AT sayılı Avrupa
+Komisyonu Kararında ortaya konan yapı malzemeleri aşağıdaki tabloda gösterilmiştir. Bu
+malzemeler için test edilmeye gerek olmadan yangına tepki performans sınıfları A1 ve A1 fl
+olarak değerlendirilmektedir.
+
+Malzeme                                   Notlar
+ Genleşmiş kil
+ Genleşmiş perlit
+ Genleşmiş vermikulit
+ Mineral yün
+ Selüler cam
+                                            Hazır karıştırılmış beton ve prekast betonarme öngerilmeli ve ön
+ Beton
+                                            sıkıştırmalı malzemeler
+ Beton (integral ısı izolasyonlu olan
+                                            Katkı maddeleri ve ilaveler (örneğin: PFA), pigmetler ve diğer
+ agregalar hariç yoğun ve hafif mineral
+                                            malzemeleri içerebilir. Prekast birimleri de kapsar.
+ agregalar)
+
+                                            Çimento ve/veya kireç gibi su bazlı bağlayıcıların ince maddeler
+                                            (silisli maddeler, PFA, uçucu fırın cürufu) ve gözenek üreten
+ Gaz (gözenekli) beton üniteler
+                                            maddeler ile birleşmesiyle üretilen birimler. Prekast birimleri de
+                                            kapsar.
+ Elyaflı(telcikli) çimento
+ Çimento
+ Kireç
+ Yüksek fırın cürufu/toz uçucu kül(PFA)
+ Mineral agregalar
+ Demir, çelik ve paslanmaz çelik*           Tamamen ayrı bir formda olmamak üzere (Şekilsiz)
+ Bakır ve bakır alaşımları*                 Tamamen ayrı bir formda olmamak üzere (Şekilsiz)
+ Çinko ve çinko alaşımları*                 Tamamen ayrı bir formda olmamak üzere (Şekilsiz)
+ Alüminyum ve alüminyum alaşımları*         Tamamen ayrı bir formda olmamak üzere (Şekilsiz)
+ Kurşun*                                    Tamamen ayrı bir formda olmamak üzere (Şekilsiz)
+                                            Katkı maddeleri (geciktiriciler, dolgu maddeleri, lifler, pigmentler,
+                                            hidrate olmuş kireç, hava ve su tutucular ve plastikleştiriciler),
+ Alçı ve alçı bazlı sıvalar
+                                            yoğun agrega (örneğin: doğal veya kırma kum) veya hafif agregalar
+                                            (örneğin: perlit veya vermikulit) içerebilir.
+
+                                            Düzeltme/sıvama harçları, bir veya birden fazla inorganik
+ İnorganik bağlayıcı elemanları olan
+                                            bağlayıcıya dayanan şaplar ve duvarcılık harçları, örneğin: çimento,
+ harçlar
+                                            kireç, duvar çimentosu ve alçı.
+
+                                            Kilden ve kum, yakıt veya diğer katkı maddeleri içeren veya
+                                            içermeyen diğer killi maddelerden yapılmış birimleri, tuğlaları,
+ Killi malzemeler
+                                            karoları, döşeme karoları ve şömine birimlerini (örneğin: baca
+                                            tuğlaları) kapsar.
+
+                                            Kireç ve doğal silisli maddelerden (kum, silisli çakıl veya kaya ya
+ Kalsiyum silikat birimler                  da bunlardan yapılmış karışımlar) yapılmış birimler, renklendirici
+                                            pigmentler içerebilir.
+                                            Doğal taşlardan (magmatik, tortul veya metamorfik kayalar) veya
+ Doğaltaş ve arduvaz birimler
+                                            arduvazlardan elde edilmiş işlenmiş ya da işlenmemiş elemanlar.
+
+
+
+
+                                                     16
+
+                                                  Agregalar, doldurucular, lifler ve diğer katkı maddeleriyle birleşen
+    Alçı birimler                                 ve pigmentlerle renklendirilebilen kalsiyum sülfat ve sudan oluşan
+                                                  birimleri ve blokları kapsar.
+
+    Çimento mozaik                                Karo mozaikleri ve yerinde dökme yer döşemelerini kapsar.
+
+                                                  Isı ile güçlendirilmiş, kimyasal olarak katılaştırılmış, lamine ve telli
+    Cam
+                                                  cam.
+    Cam seramik                                   Billur ve artık cam içeren cam seramikler.
+    Seramik                                       Toz preslenmiş ve kalıptan çıkarılmış malzemeleri kapsar,
+                                                  sırlanmış veya sırlanmamış.
+*
+ İnce toz halinde öğütülmemiş olması koşulu ile
+
+
+
+
+                                                           17
+
+                                                                  (Değişik:RG-29/4/2022-31824) EK-5
+
+                    Belirli Yapı Malzemelerinin Yangına Tepki Performans Sınıfları
+2007/348/AT sayılı Avrupa Komisyonu Kararı ile değişik 2003/43/AT Sayılı Ahşap Esaslı Paneller Hakkında
+             Belirli Yapı Malzemelerinin Yangına Tepki Performans Sınıflarını ortaya koyan
+                                     Avrupa Komisyonu Kararı Eki
+
+                                                     Tablo 1
+                        Ahşap Esaslı panellerin yangına tepki performans sınıflandırması
+                                                                                    Sınıf(7)
+                                             Nihai            En az     En az                     Sınıf(8)
+                                                                                    (Döşeme
+Ürün                   Ürün Standardı        Kullanım         yoğunluk kalınlık                   (Döşeme
+                                                       (6)          3               malzemeleri
+                                             Koşulları        (kg/m )   (mm)                      malzemeleri)
+                                                                                    hariç)
+                                             Panelin
+Çimentolu
+                                             arkasında bir
+Yonga                  TS EN 634-2                            1000      10          B-s1, d0      BFL-s1
+                                             hava boşluğu
+Levhalar(1)
+                                             olmaksızın
+                                             Ahşap esaslı
+                                             panelin
+Lif levhalar,
+                       TS 64-2 EN 622-2      arkasında bir    900       6           D-s2, d0      DFL-s1
+sert(1)
+                                             hava boşluğu
+                                             olmaksızın
+                                             Ahşap esaslı
+                                             panelin
+                                             arkasında 22
+Lif levhalar,                                mm’den fazla
+                       TS 64-2 EN 622-2                       900       6           D-s2, d2      -
+sert(3)                                      olmayan
+                                             kapalı hava
+                                             boşluğu
+                                             bulunduğunda
+Yonga
+                       TS EN 312
+levhalar(1),(2),(5)
+                                            Ahşap esaslı
+Lif levhalar, sert
+                       TS 64-2 EN 622-2     panelin
+ve orta sert(1),(2),
+(5)                    TS 64-3 EN 622-3     arkasında bir   600         9          D-s2, d0       DFL-s1
+                                            hava boşluğu
+MDF(1),(2),(5)         TS EN 622-5          olmaksızın
+      (1),(2),(5)
+MDF                    TS EN 300
+Kontrplak(1),(2),(5)   TS 4645 EN 636                                   9
+Masif ahşap                                 -“-             400                    D-s2, d0       DFL-s1
+                       TS EN 13353                                      12
+levhalar (1),(2),(5)
+Ahşap Esaslı
+Levhalar-keten         TS EN 15197          -“-             450         15         D-s2, d0       DFL-s1
+lifli(1),(2),(5)
+Yonga                                       Ahşap esaslı
+                       TS EN 312
+levhalar(3),(5)                             panelin
+Lif levhalar, sert     TS 64-2 EN 622-2     arkasında 22
+ve orta sert(3),(5)    TS 64-3 EN 622-3     mm’den fazla
+                                                            600         9          D-s2, d2       -
+      (3),(5)
+                                            olmayan
+MDF                    TS EN 622-5          kapalı hava
+                                            boşluğu
+OSB(3),(5)             TS EN 300            bulunduğunda
+Kontrplak(3),(5)       TS 4645 EN 636                                   9
+Masif ahşap                                 -“-             400                    D-s2, d2       -
+                       TS EN 13353                                      12
+levhalar (3),(5)
+Yonga                                       Ahşap esaslı
+                       TS EN 312
+levhalar(4),(5)                             panelin
+Lif levhalar,                               arkasında bir   600         15         D-s2, d0       DFL-s1
+                       TS 64-3 EN 622-3
+orta sert(4),(5)                            hava boşluğu
+MDF(4),(5)             TS EN 622-5          olmaksızın
+
+
+                                                      18
+
+OSB(4),(5)                  TS EN 300
+Kontrplak(4),(5)            TS 4645 EN 636                                                                      D-s2, d1
+Masif ahşap                                                -“-                  400             15                                  DFL-s1
+                            TS EN 13353                                                                         D-s2, d0
+levhalar(4),(5)
+Ahşap Esaslı
+Levhalar-keten              TS EN 15197                    -“-                  450             15              D-s2, d0            DFL-s1
+lifli(4),(5)
+Yonga
+                            TS EN 312
+levhalar(4),(5)                                            Ahşap
+Lif levhalar,                                              levhalar
+                            TS 64-3 EN 622-3
+orta(4),(5)                                                arkasında bir        600             18              D-s2, d0            DFL-s1
+MDF(4),(5)                  TS EN 622-5                    açık hava
+                                                           boşluğu olan
+OSB(4),(5)                  TS EN 300
+Kontrplak(4),(5)            TS 4645 EN 636
+Masif ahşap                                                -“-                  400             18              D-s2, d0            DFL-s1
+levhalar (SWP)              TS EN 13353
+(4),(5)
+
+Ahşap Esaslı
+Levhalar-keten              TS EN 15197                    -“-                  450             18              D-s2, d0            DFL-s1
+lifli(4),(5)
+Yonga
+                            TS EN 312
+levhalar(5)                                                Herhangi bir         600             3               E                   EFL
+OSB(5)                      TS EN 300
+                                                                                400             3               E                   EFL
+MDF(5)                      TS EN 622-5                    -“-
+                                                                                250             9               E                   EFL
+Kontrplak        (5)
+                            TS 4645 EN 636                 -“-                  400             3               E                   EFL
+Lif levhalar,                                              -“-
+                            TS 64-2 EN 622-2                                    900             3               E                   EFL
+sert(5)
+Lif levhalar,                                              -“-
+                            TS 64-3 EN 622-3                                    400             9               E                   EFL
+orta(5)
+Lif levhalar,
+yumuşak
+                            TS 64-4 EN 622-4               -“-                  250             9               E                   EFL
+(1)       Bir hava boşluğu olmaksızın doğrudan en az 10 kg/m3 yoğunlukta A1 veya A2s1,d0 üzerine veya en az 400 kg/m3 yoğunluğa sahip en az
+          Ds2,d0 sınıfı ürüne karşı monte edilir.
+ 2
+()        Eğer doğrudan ahşap esaslı panele montaj yapılacaksa, en az E sınıfında selüloz yalıtım malzemeli bir alt yüzey, ama döşemeler için geçerli
+          değildir.
+(3)       Arkada bir hava boşluğu ile montaj. Boşluğun diğer yüzü en az 10 kg/m3 en az A2-s1d0 sınıfında
+(4)       Arkada bir hava boşluğu ile montaj. Boşluğun diğer yüzü en az 400 kg/m3 en az D-s2d2 sınıfında
+(5)       Döşemeler haricinde, kaplamalı, fenol ve melamin yüzlü paneller içeren sınıflar.
+(6)       0.4 mm kalınlığa ve 200 g/m2 kütleye kadar duman kesiciler, ahşap panelle alt yüzey arasına eğer aralarında bir hava boşluğu yoksa monte
+          edilebilirler.
+(7)       15/03/2016 tarihli Avrupa Resmi Gazetesi’nde yayımlanan (AB)364/2016 sayılı Komisyon Tüzüğü ekinde Tablo 1’de (Bu Tebliğ Ek-1,
+          Tablo 1) verilen sınıflar
+(8)       15/03/2016 tarihli Avrupa Resmi Gazetesi’nde yayımlanan (AB)364/2016 sayılı Komisyon Tüzüğü ekinde Tablo 2’de (Bu Tebliğ Ek-1,
+          Tablo 2) verilen sınıflar
+
+
+      2006/673/AT sayılı Avrupa Komisyonu Kararı ile değişik 2003/43/AT sayılı Belirli Yapı Malzemelerinin
+               Yangına Tepki Performans Sınıflarını Ortaya Koyan Avrupa Komisyonu Kararı Eki
+
+                                                        Tablo 2
+                          Alçı Panel Levha Malzemelerin Yangına Tepki Performans Sınıfları(1)
+                                                Alçı Tabaka                                                                       Sınıf(2)
+                                                                       Kâğıt
+      Alçı panel        Nominal panel                                              Alt bileşen                                   (Döşeme
+                                         Yoğunlu Yangına tepki       gramajı(1)
+        levha           kalınlığı (mm)                                     2       (Alt yüzey)                                  Malzemeleri
+                                                 3
+                                         k (kg/m )       sınıfı        (g/m )
+                                                                                                                                 Dışında)
+
+                           ≥ 6,5 < 9,5             ≥ 800                A1                  ≤ 220                                 A2-s1, d0
+
+
+
+
+                                                                        19
+
+                                                                                     ≥ 400 kg/m3
+                                                                                     yoğunluklu
+                                                                                     ahşap esaslı
+                                                                                     herhangi ürün
+                                                                     > 220 ≤ 320                        B-s1,d0
+                                                                                     veya en az
+                                                                                     A2-s1, d0
+                                                                                     herhangi bir
+                                                                                     ürün
+   TS EN                                                                             ≥ 400 kg/m3
+   520'ye                                                                            yoğunluklu
+   uygun                                                                ≤ 220        ahşap esaslı      A2-s1, d0
+   (delikli                                                                          herhangi
+   panel                                                                             ürün veya en
+   levhalar                                                                          az A2-s1, d0
+   hariç)                                                                            herhangi bir
+                      ≥ 9,5           ≥ 600                                          ürün veya 1
+                                                                                     no’lu
+                                                                     > 220 ≤ 320     metoda göre        B-s1,d0
+                                                                                     montajı
+                                                                                     yapılmış en
+                                                                                     az E-d2
+                                                                                     sınıfı yalıtım
+                                                                                     malzemesi
+ (1)
+  TS 5932 EN ISO 536’e göre belirlenmiş ve %5 den fazla organik katkı maddesi içermeyen
+ (2)
+   15/03/2016 tarihli Avrupa Resmi Gazetesi’nde yayımlanan (AB)364/2016 sayılı Komisyon Tüzüğü Eki Tablo 1’de (Bu
+ Tebliğ Ek-1, Tablo 1) belirtilen sınıflar
+
+
+Not: Montaj ve Bağlantı
+Alçı panel levhalar (aşağıda – alçı levhalar) aşağıdaki üç yöntemden birisi kullanılarak sabitlenmeli ya da
+takılmalıdır.
+Yöntem 1 - Destekleyici alt strüktüre mekanik sabitleme
+Alçı levhalar veya (çok katmanlı sistem olması halinde) en azından levhaların en dış tabakası, (TS EN 14195 de
+detaylandırılmış bileşenlerden imal edilmiş) bir metal alt strüktüre veya (TS EN 336 ve TS EN 1995-1-1’e uygun)
+bir ahşap alt strüktüre mekanik olarak sabitlenmelidir.
+Alt strüktür, destekleyici elemanları sadece bir yönde sağladığı zaman, destekleyici elemanlar arasındaki en fazla
+uzaklık panellerin kalınlığının 50 katı bir mesafeyi aşmamalıdır.
+Alt strüktür iki yönde destekleyici elemanlar içerdiği zaman, her iki yöndeki destekleyici elemanlar arasındaki en
+fazla uzaklık panellerin kalınlığının 100 katı bir mesafeyi aşmamalıdır.
+Mekanik sabitleyiciler vida veya çivi olmalıdır; bunlar, merkezleri her destekleyici elemanın uzunluğu boyunca
+300 mm mesafeyi geçmeyecek şekilde panel kalınlığı boyunca alt strüktürün içine sabitlenmelidir.
+Alçı panellerin arkasında bir hava boşluğu veya bir yalıtım malzemesi olabilir. Alt bileşen;
+(a) Alçı panellerin ≥ 6,5 ve < 9,5 nominal kalınlık ve ≥ 800 kg/m 3 tabaka yoğunluğu olması durumunda ≥ 400
+kg/m3 yoğunluklu ahşap esaslı herhangi ürün veya en az A2-s1, d0 herhangi bir ürün, veya
+(b) Alçı panellerin ≥ 9,5 nominal kalınlık ve ≥ 600 kg/m 3 tabaka yoğunluğu olması durumunda ≥ 400 kg/m 3
+yoğunluklu ahşap esaslı herhangi ürün veya en az A2-s1, d0 herhangi bir ürün, veya
+(c) Alçı panellerin ≥ 9,5 nominal kalınlık ve ≥ 600 kg/m 3 tabaka yoğunluğu olması durumunda en az E-d2 sınıfı
+yalıtım malzemesi.
+Bitişik alçı paneller arasındaki her birleşim, ≤ 4 mm. genişliğinde bir boşluğa sahip olacaktır. Bu hüküm, birleşim
+doğrudan destekleyici bir alt strüktür eleman tarafından desteklenmiş olup olmadığı ve bu birleşimin derz
+malzemesi ile doldurulmuş olup olmadığı dikkate alınmadan tüm birleşimler için uygulanacaktır (Diğer
+birleşimler boş kalabilir).
+Destekleyici alt strüktür bir eleman tarafından desteklenmeyen ve >1mm. Genişliğinde bir boşluğa sahip olan,
+bitişik alçı paneller arasındaki her birleşimin (a) ve (b) durumunda, TS EN 13963 de belirlenmiş derz dolgu
+macunları ile tamamen doldurulmalıdır.
+(c) durumunda bitişik alçı paneller arasındaki tüm derzler, TS EN 13963 de belirlenmiş derz dolgu macunları ile
+tamamen doldurulmalıdır.
+Yöntem 2 - Destekleyici katı ahşap esaslı alt yüzeye mekanik sabitleme
+Alçı paneller, ≥ 400 kg/m3 yoğunluğunda destekleyici katı ahşap esaslı alt strüktüre mekanik olarak
+sabitlenmelidir.
+Alçı panel ile alt yüzey arasında boşluk bulunmamalıdır.
+Mekanik sabitleme vida, zımba ve çivi ile olmalıdır. Mekanik sabitleyiciler arasındaki mesafe, yukarıda 1. metotta
+verilmiş kurallara uygun olmalıdır.
+Bitişik alçı paneller arasındaki her birleşim ≤ 4 mm genişliğinde hava boşluğuna sahip olmalıdır. Bunun yanı sıra
+dolgusuz kalabilir.
+                                                       20
+
+Yöntem 3 – Katı bir alt yüzeye mekanik sabitleme veya yapıştırma (kuru kaplama sistemi)
+Alçı paneller, yangına tepki sınıflandırılmasında sınıfı en az A2-s1,d0 olan sert bir alt yüzeye doğrudan
+sabitlenmelidir.
+Alçı paneller vida veya çivi kullanılarak alçı panelin kalınlığı boyunca katı alt yüzeyin içine sabitlenebilir veya TS
+EN 14496 da belirlenmiş alçı bazlı yapıştırıcı harç kullanılarak alt katmana yapıştırılabilir.
+Vida veya çivi ile sabitleme veya yapıştırıcı harç kullanımının her iki durumunda da konumlandırılmaları yatay ve
+düşey merkezlerde en fazla 600 mm olmalıdır.
+Bitişik alçı paneller arasındaki her birleşim dolgusuz kalabilir.
+
+
+
+
+      2003/593/AT sayılı Avrupa Komisyonu Kararı ile değişik 2003/43/AT sayılı Belirli Yapı Malzemelerinin
+               Yangına Tepki Performans Sınıflarını Ortaya Koyan Avrupa Komisyonu Kararı Eki
+
+                                                     Tablo 3
+    Yüksek Basınçta Sıkıştırılmış Olan Dekoratif Lamine Levhaların (HPL) Yangına Tepki Performans
+                                                    Sınıfları
+   Yüksek basınçta                                                                           Sınıf(2)
+   sıkıştırılmış olan                                     En az yoğunluk   En az toplam     (Döşeme
+                                Ürün detayı
+   dekoratif lamine                                           (kg/m3)      kalınlık (mm)   malzemeleri
+       levhalar(1)                                                                          dışında)
+                         TS EN 438-4 tip CGS
+Kompakt dekoratif
+                         (Sıkı genel amaçlı
+lamine levhalar (Yangın
+                         standart)’yi karşılayan               1350               6         D-s2, d0
+geciktirici olmayan), iç
+                         Kompakt HPL (Dekoratif
+tabaka
+                         Lamine Levhalar)
+                         TS EN 438-3 gereklerini
+                         karşılayan, tabakaları
+                         yangın geciktirici
+                                                        Ahşap esaslı
+                         olmayan kompozit
+                                                        katmanın en az
+Ahşap esaslı alt         dekoratif lamine levhalar,
+        (3)                                             yoğunluğu;       12 mm ahşap
+tabakalı kompozit        TS EN 13986’e uygun en
+                                                        600              esaslı tabaka ile
+dekoratif lamine         az kalınlığı 12 mm,
+                                                                         birlikte HPL ≥     D-s2, d0
+levhalar (Yangın         yangın geciktirici
+                                                                         0,5 mm her iki
+geciktirici olmayan), iç olmayan ahşap esaslı
+                                                        Dekoratif Lamine tarafa        da
+tabaka                   katmanın her iki
+                                                        Levhaların(HPL)  yapıştırılmış
+                         yüzeyine, uygulama
+                                                        en az yoğunluğu;
+                         oranı 60 - 120 g/m2
+                                                        1350
+                         PVAc veya termoset
+                         yapıştırıcılar kullanılarak
+                         yapıştırılmıştır.
+(1)
+   Yangına tepkisi A2-s1,d0 veya daha iyi ve yoğunluğu en az 600 kg/m3 olan bir malzemeye sabitlenir ya da havalandırmasız (örneğin,
+     sadece tepe açıklığı) en az 30 mm hava boşluklu, boşluğun diğer yüzü A2-s1,d0 veya daha iyi yangına tepki sınıflamasına sahip şekilde
+     ahşap veya metal taşıyıcı çerçeve konstrüksiyonu üzerine monte edilir.
+(2)
+   15/03/2016 tarihli Avrupa Resmi Gazetesi’nde yayımlanan (AB)364/2016 sayılı Komisyon Tüzüğü Eki Tablo 1’de (Bu Tebliğ Ek-1, Tablo
+1) belirtilen sınıflar
+(3)
+    TS EN 438-7 e uygun.
+
+
+                                                       Tablo 4
+                      Strüktürel Ahşap Malzemelerinin Yangına Tepki Performans Sınıfları(1)
+                                                                               En az          Sınıf(2)
+                                                               En az ortalama
+                                                                              toplam         (Döşeme
+                                   Ürün detayı                  yoğunluk(3)
+                                                                         3    kalınlık      malzemeleri
+                                                                  (kg/m )
+                                                                               (mm)          dışında)
+Strüktürel ahşap        Görsel ve makine ile tasnif edilmiş,        350         22           D-s2, d0
+                        yuvarlak kesitli veya biçilerek,
+
+                                                                    21
+
+                       rendelenerek veya diğer yöntemlerle
+                       şekillendirilmiş dikdörtgen kesitli
+                       taşıyıcı ahşap
+(1)
+   Üretim standartlarının kapsadığı tüm türlere uygulanır.
+(2)
+   15/03/2016 tarihli Avrupa Resmi Gazetesi’nde yayımlanan (AB)364/2016 sayılı Komisyon Tüzüğü Eki Tablo 1’de (Bu Tebliğ Ek-1,
+Tablo 1)belirtilen sınıflar
+(3)
+   TS EN 13238’e göre koşullandırıldığında.
+
+
+  (AB) 2017/1227 sayılı Komisyon Tüzüğü ile değişik 2005/610/AT sayılı Belirli Yapı Malzemelerinin Yangına
+                     Tepki Performans Sınıflarını Ortaya Koyan Avrupa Komisyonu Kararı Eki
+                                                     Tablo 5
+   Tutkallı Lamine Kereste Ve Tutkallı Masif Ahşap Malzemelerinin Yangına Tepki Performans Sınıfları
+                                                          En az ortalama       En az toplam
+      Malzeme                    Ürün detayı                                                      Sınıf(3)
+                                                         yoğunluk(2) (kg/m3)   kalınlık (mm)
+    TS EN 14080
+      standardı
+    kapsamındaki
+   Tutkallı lamine
+                         TS EN 14080’e uygun
+  kereste ve TS EN
+                         olarak yapıştırılmış lamine            380                  22          D-s2, d0
+   15497 standardı
+                         ahşap malzemeler
+    kapsamındaki
+   Tutkallı lamine
+  kereste ve tutkallı
+     masif ahşap
+(1)
+   Ürün standardının kapsadığı tüm türleri ve yapıştırıcıları kapsar.
+(2)
+   TS EN 13238 e göre koşullandığında
+(3)
+   15/03/2016 tarihli Avrupa Resmi Gazetesi’nde yayımlanan (AB)364/2016 sayılı Komisyon Tüzüğü Eki Tablo 1’de (Bu
+Tebliğ Ek-1, Tablo 1) belirtilen sınıflar
+
+                                                     Tablo 6
+                  Laminant Yer Kaplama Malzemelerinin Yangına Tepki Performans Sınıfları(1)
+                                                                                       Sınıf(2)
+      Yer Döşemesi                                    En az yoğunluk En az toplam
+                               Ürün detayı                                            (Döşeme
+          Tipi(1)                                         (kg/m3)    kalınlık (mm)
+                                                                                    malzemeleri)
+                       TS EN 13329:2000’e uygun
+      Laminant Yer
+                       olarak üretilmiş laminant yer        800            6,5            EFL
+       Kaplamaları
+                       kaplamaları
+(1)
+   Yer döşemesi herhangi bir ahşap esaslı alt tabaka  D-s2,d0, veya herhangi bir A2-s1,d0 sınıfı alt tabaka üzerine
+    serilmiştir.
+(2)
+   15/03/2016 tarihli Avrupa Resmi Gazetesi’nde yayımlanan (AB)364/2016 sayılı Komisyon Tüzüğü Eki Tablo 2’de
+    (Bu Tebliğ Ek-1, Tablo 2) belirtilen sınıflar
+
+
+
+
+                                                  Tablo 7
+                        Elastik Yer Döşemelerinin Yangına Tepki Performans Sınıfları
+                                                                                 En az
+                                                                                                                  Sınıf(2)
+                                                 En az kütle  En  fazla kütle   toplam
+   Yer Döşemesi Tipi(1)        Ürün Standardı                                                                    (Döşeme
+                                                   (g/m2)          (g/m2)      kalınlık
+                                                                                                                malzemeleri)
+                                                                                 (mm)
+ Düz ve Dekorlu
+                                  TS EN 548         2300            4900           2                                  EFL
+ Muşambalar
+ Poli (vinil klorür)den                                                                                               EFL
+ (PVC)-Homojen ve              TS 624-1 EN 649      2 300          3 900          1,5
+ Heterojen
+ Poli (vinil klorür)den                                                                                               EFL
+                                  TS EN 651         1 700          5 400           2
+ (PVC)-Köpük Altlıklı
+ Poli (vinil klorür)den                                                                                               EFL
+                                  TS EN 652         3 400          3 700          3,2
+ (PVC)-Mantar Altlıklı
+ Poli (vinil klorür)den                                                                                               EFL
+                                  TS EN 653         1 000          2 800          1,1
+ (PVC)-Genleştirilmiş
+ Poli (vinil klorür)den                                                                                               EFL
+                               TS 624-2 EN 654      4 200          5 000           2
+ (PVC)-Yarı Esnek Karolar
+
+                                                              22
+
+ Mantar Altlıklı Düz ve                                                                                                              EFL
+                                          TS EN 687                  2 900                 5 300                 2,5
+ Dekoratif Muşambalar
+ Homojen ve Heterojen                                                                                                                EFL
+ Düz Yüzeyli- Köpük
+                                          TS EN 1816                 3 400                 4 300                  4
+ Sırtlı, Lastik Yer
+ Döşemeleri
+ Homojen ve Heterojen                                                                                                                EFL
+                                        TS 4857-1 EN
+ Düz Yüzeyli Lastik Yer                                              3 000                 6 000                 1,8
+                                            1817
+ Döşemeleri
+ Homojen ve Heterojen,                                                                                                               EFL
+                                        TS 4857-2 EN
+ Rölyefli Lastik Yer                                                 4 600                 6 700                 2,5
+                                           12199
+ Döşemeleri
+ (1)
+      Yer döşemesi, herhangi bir ahşap esaslı alt tabaka  D-s2,d0 veya herhangi bir A2-s1,d0 sınıfı alt tabaka üzerine serilmiştir.
+ (2)
+      15/03/2016 tarihli Avrupa Resmi Gazetesi’nde yayımlanan (AB)364/2016 sayılı Komisyon Tüzüğü Eki Tablo 2’de (Bu Tebliğ Ek-1, Tablo
+      2) belirtilen sınıflar
+
+
+
+
+                                                          Tablo 8
+                               Tekstil Yer Döşemelerinin Yangına Tepki Performans Sınıfları
+                                                                                                                      Sınıf(2) (Döşeme
+                       Yer Döşemesi Tipi(1)                                      Ürün Standardı
+                                                                                                                       Malzemeleri)
+Duvardan duvara havlı, makine halıları ve havlı halı
+                                                                                    TS EN 1307                              EFL
+karolar(3) (Yangın geciktirici olmayan)
+Havlı olmayan, iğnelenmiş yer döşemeleri(3) (Yangın
+                                                                                    TS EN 1470                              EFL
+geciktirici olmayan)
+İğnelenmiş, havlı yer döşemeleri(3) (Yangın geciktirici
+                                                                                   TS EN 13297                              EFL
+olmayan)
+(1)
+    Yer döşemeleriA2-s1,d0 sınıfı bir alt tabaka üzerine serilmiş ya da yapıştırılmıştır.
+(2)
+    15/03/2016 tarihli Avrupa Resmi Gazetesi’nde yayımlanan (AB)364/2016 sayılı Komisyon Tüzüğü Eki Tablo 2’de (Bu Tebliğ Ek-1,
+Tablo 2) belirtilen sınıflar
+(3)
+    Tekstil yer döşemelerinin en fazla 4800 g/m2 toplam kütleye, en az 1,8 mm hav kalınlığına (ISO 1766) sahip olması ve;
+       - %100 yün bir yüzey,
+       - %80 veya daha fazla yün - %20 veya daha az polyamit bir yüzey
+       - %80 veya daha fazla yün - %20 veya daha az polyamit/polyester bir yüzey
+       - %100 polyamit bir yüzey
+       - %100 polipropilen bir yüzey ve eğer SBR-köpük altlık ile beraberse, toplam kütle > 780 g/m 2. Diğer köpük altlıklar ile birlikte
+     tüm polipropilen halılar hariç tutulmuştur.
+
+
+          2006/213/AT sayılı Belirli Yapı Malzemelerinin Yangına Tepki Performans Sınıflarını Ortaya Koyan
+                                            Avrupa Komisyonu Kararı Eki
+
+                                                         Tablo 9
+                                Ahşap Yer Döşemelerin Yangına Tepki Performans Sınıfları
+                                             En az ortalama       En az
+                                                                            Nihai kullanım                                Döşemeler için
+ Malzeme(1),(7)        Ürün Özellikleri(4)    yoğunluk(5)        kalınlık
+                                                       3                       koşulları                                      sınıf(3)
+                                                (kg/m )           (mm)
+                       Yüzeyi kaplanmış,
+                                               Kayın: 680                     Alt yüzeye
+                        meşe veya kayın                             8
+                                               Meşe: 650                     yapıştırma(6)
+                       masif yer döşemesi
+                       Yüzeyi kaplanmış                                                                                         Cfl – s1
+                                               Kayın: 680                      Altı hava
+                        meşe, kayın veya
+                                               Meşe: 650           20       boşluklu ya da
+   Ahşap Yer             ladin masif yer
+                                               Ladin: 450                     boşluksuz
+  Döşemesi ve               döşemesi
+     Parke                  Yukarıda                                           Altı hava
+                                                                    8
+                          belirtilenlerin                                     boşluksuz
+                        dışında kalan ve
+                                                  390                                                                           Dfl – s1
+                       yüzeyi kaplanmış                                        Altı hava
+                                                                   20
+                        masif ahşap yer                                       boşluksuz
+                            döşemesi
+                       Üst tabakası en az 5               650                                        Alt yüzeye
+  Ahşap parke                                                                       10                                          Cfl – s1
+                        mm meşe olan ve               (üst tabaka)                                  yapıştırma(6)
+
+
+                                                                      23
+
+                                                                                                  Altı hava
+                     yüzeyi kaplanmış
+                                                                                 14(2)         boşluklu ya da
+                     çok tabakalı parke
+                                                                                                 boşluksuz
+                                                                                                Alt yüzeye
+                                                                                  8
+                          Yukarıda                                                               yapıştırma
+                       belirtilenlerin                                                            Altı hava
+                      dışında kalan ve                   500                      10                                        Dfl – s1
+                                                                                                 boşluksuz
+                     yüzeyi kaplanmış                                                             Altı hava
+                     çok tabakalı parke                                          14(2)         boşluklu ya da
+                                                                                                 boşluksuz
+   Ahşap             Yüzeyi Kaplanmış
+                                                                                                  Altı hava
+ Kaplama Yer          Ahşap Kaplama                      800                     6(2)                                       Dfl – s1
+                                                                                                  boşluksuz
+  Döşemesi            Yer Döşemesi
+(1)
+    TS EN ISO 9239-1’e göre, en az yoğunluğu 400 kg/m3 ve en az D-s2, d0 sınıfı bir yüzey üstüne veya altında bir hava boşluğu olacak
+şekilde monte edilir,
+(2)
+    Ahşap kaplamalı yer döşemeleri ve 14 mm ve daha fazla kalınlıkta parke ürünler için, hava boşluksuz uygulamalarda en az E sınıfı ve en
+fazla 3 mm kalınlığında dış tabaka uygulanabilir,
+(3)
+    15/03/2016 tarihli Avrupa Resmi Gazetesi’nde yayımlanan (AB)364/2016 sayılı Komisyon Tüzüğü Eki Tablo 2’de (Bu Tebliğ Ek-1, Tablo
+2) sağlanan sınıflar olarak
+(4)
+    Yüzey kaplaması tip ve miktar olarak, 50-100 g/m2 akrilik, poliüretan veya sabun ve 20-60 g/m2 yağ içerir.
+(5)
+    TS EN 13238’e uygun şartlarda (%50 RH, 230C),
+(6)
+    Alt yüzey en az A2-s1, d0,
+(7)
+    Ayrıca merdiven basamaklarına uygulanır.
+
+
+                                                    Tablo 10
+                      Masif Ahşap Panel ve Kaplamaların Yangına Tepki Performans Sınıfları
+                                        En az ortalama En az kalınlık,
+                             Ürün                                        Nihai kullanım
+      Malzeme(11)                   (5)   yoğunluk(6)    toplam/En az(7)                                                    Sınıf(3)
+                        Özellikleri                                         koşulları(4)
+                                            (kg/m3)           (mm)
+                        Profilli yüzey                                   Arkasında kapalı
+                          olsun veya                            9/6      hava boşluğu ile                                  D-s2,d2
+                        olmaksızın ve                                       veya hava
+       Panel ve
+                        lamba zıvana          390                            boşluğu
+      Kaplama(1)
+                          olsun veya                                        olmaksızın
+                                                               12/8                                                        D-s2,d0
+                      olmaksızın ahşap
+                            parçası
+                                                                            Arkasında
+                        Profilli yüzey
+                                                                9/6        ≤20mm açık
+                          olsun veya
+                                                                         hava boşluğu ile
+                        olmaksızın ve
+       Panel ve                                                           Arkasında açık
+                        lamba zıvana          390                                                                          D-s2,d0
+      Kaplama(2)                                                          hava boşluğu
+                          olsun veya
+                                                               18/2      olsun veya hava
+                      olmaksızın ahşap
+                                                                             boşluğu
+                            parçası
+                                                                            olmaksızın
+                                                                               Tüm
+                       Bir destekleyici
+      Ahşap şerit                                                         kenarlarından
+                       çerçeve üzerine        390               18                                                         D-s2,d0
+      elemanlar(8)                                                         açık hava ile
+                       monte edilmiş(9)
+                                                                             çevrili(10)
+(1) Mekanik olarak ahşap çubuklardan destek çerçevesi üzerine, arkası kapalı boşluklu veya buhar kesici olsun yada olmasın, en az E sınıfı
+selülozik yalıtım malzemeli bir bileşen veya en az 10 kg/m3 yoğunluğunda, A2-s1d0 bir bileşenle doldurulmuş şekilde monte edilir,
+(2) Mekanik olarak ahşap çubuklardan destek çerçevesi üzerine monte edilen, arkasında açık hava boşluğu olsun ya da olmasın. Ahşap ürün
+açık derzler olmaksızın montajı yapılacak şekilde tasarlanmalıdır.
+(3) 15/03/2016 tarihli Avrupa Resmi Gazetesi’nde yayımlanan (AB)364/2016 sayılı Komisyon Tüzüğü Eki Tablo –1 de (Bu tebliğ Ek-1,
+Tablo-1) sağlanan sınıflar.
+(4) Ürünün arkasındaki açık hava boşluğu, havalandırma olasılığını içerebilir (kapalı bir hava boşluğunun benzeri bir havalandırmayı
+içermemesi gibi). Hava boşluğunun arkasındaki bileşen sınıfı en az A2-s1d0 ve yoğunluğu en az 10 kg/m 3 olmalıdır. En fazla 20 mm kapalı
+hava boşluğu arkasında ve düşey ahşap parçalı alt bileşenin sınıfı en az D-s2do olabilir.
+(5) Birleşimler, her tip birleşimi içerir, örneğin düz birleşme, lamba-zıvana ve oluklu,
+(6) TS EN 13238’e uygun şartlarda,
+(7) Aşağıda şekil a da gösterildiği gibi, panelin maruz kalan yüzey profilinin alanı, düzlem alanının %20 sinden fazla olmamalı veya eğer
+maruz kalan ve kalmayan yüzeyleri ölçülmüşse %25 den fazla olmamalıdır. Düz birleşme de (uç uca birleşme) derz ara yüzlerinde geniş
+kalınlık uygulanır.
+(8) Dikdörtgen ahşap parçaların, yuvarlatılmış köşeli olsun ya da olmasın, bir destek çerçeve üzerine yatay veya düşey montajı yapılmış ve
+her kenarından hava ile çevrelenmiş, esas olarak, iç ve dış uygulamaların her ikisinde de, diğer yapı elemanlarına yakın kullanılan,
+(9) Maruz kalan en büyük alan (dikdörtgen ahşap parçaları ve destekleyici çerçevenin tüm yüzeyleri) toplam düzlem alanının %110’undan
+fazla olamaz, bkz. Şekil b.
+(10) Ahşap şerit elemana (destekleyici çerçevesi hariç) 100 mm’den daha yakın olan diğer yapı elemanları, en az A2-s1d0 sınıfı, 100-300 mm
+mesafede en az B-s1 d0 sınıfı ve 300 mm den daha fazla mesafede en az D-s2d0 sınıfıdır,
+(11) Ayrıca merdiven basamaklarına uygulanır.
+
+                                                                    24
+
+  15/03/2016 tarihli Avrupa Resmi Gazetesi’nde yayımlanan (AB) 364/2016 sayılı Komisyon Tüzüğü ve
+   05/12/2014 tarihli Avrupa Resmi Gazetesi’nde yayımlanan (AB) 1292/2014 sayılı Komisyon Tüzüğü
+                                                 Tablo 11
+ TS EN 14342 Standardı Kapsamındaki Kaplamasız Belirli Ahşap Yer Döşemelerinin Yangına Tepki
+                                           Performans Sınıfları
+                                                             En az
+                                       En az ortalama                Nihai kullanım Döşemeler için
+Malzeme(1), (7) Ürün Özellikleri(4)                         kalınlık
+                                     yoğunluk(5) (kg/m3)                koşulları          sınıf(3)
+                                                             (mm)
+ Ahşap Yer        Çam veya ladin          Çam: 480                       Altı hava
+                                                               14                          DFL – s1
+ Döşemesi       masif yer döşemesi       Ladin: 400                     boşluksuz
+                                         Kayın: 700
+                 Kayın, meşe, çam                                        Altı hava
+ Ahşap Yer                               Meşe: 700
+                  veya ladin masif                             20     boşluklu ya da       DFL – s1
+ Döşemesi                                 Çam: 430
+                    yer döşemesi                                        boşluksuz
+                                         Ladin: 400
+                Ceviz, tek tabakalı                                     Alt yüzeye
+Ahşap parke                                 650                 8                          DFL – s1
+                 masif ahşap parke                                    yapıştırma (6)
+                  Ceviz, akçaağaç
+                                     Dişbudak ağacı: 650
+                   veya dişbudak                                        Alt yüzeye
+Ahşap parke                            Akçaağaç: 650            8                          DFL – s1
+                 ağacı, tek tabakalı                                   yapıştırma(6)
+                                         Meşe: 720
+                 masif ahşap parke
+                 Üst tabakası en az
+                3,5mm kalınlığında                                       Altı hava
+Ahşap parke                                 550               15(2)                        DFL – s1
+                   meşe olan çok                                        boşluksuz
+                   tabakalı parke
+                      Yukarıda
+ Ahşap Yer      belirtilmemiş masif
+Döşemesi ve           ahşap yer             400                 6         Hepsi              EFL
+   Parke           döşemeleri ve
+                       parkeler
+
+
+
+
+                                                25
+
+(1)     TS EN ISO 9239-1’e göre, en az yoğunluğu 400 kg/m3 ve en az D-s2, d0 sınıfı bir yüzey üstüne veya altında bir hava boşluğu (en az
+        30 mm) olacak şekilde monte edilir,
+(2)     Yangına tepki sınıfı en az Efl, kalınlığı en fazla 3 mm ve yoğunluğu da 280 kg/m3 olan bir ara tabaka eklenebilir.
+(3)     15/03/2016 tarihli Avrupa Resmi Gazetesi’nde yayımlanan (AB)364/2016 sayılı Komisyon Tüzüğü Eki Tablo 2’de sağlanan sınıflar
+        olarak.
+(4)     Yüzey kaplaması olmadan.
+(5)     TS EN 13238 e uygun şartlarda (%50 RH, 230C),
+(6)     Alt yüzey en az D-s2, d0.
+(7)     Merdiven basamaklarına da uygulanır.
+
+
+
+
+2010/81/AT Sayılı Seramik Karolar İçin Yapıştırıcılar Hakkında Belirli Yapı Malzemelerinin Yangına Tepki
+                     Performans Sınıflarını Ortaya Koyan Avrupa Komisyonu Kararı Eki
+                                                  Tablo 12
+                     Seramik karo yapıştırıcılarının yangına tepki performans sınıfları
+                                       Organik İçerik         En yüksek tabaka
+            Ürün(1)                                                                     Sınıf(2)
+                                         (Kütlece %)            kalınlığı (mm)
+TS    EN     12004’e      uygun
+                                             < 20                     20
+çimentolu yapıştırıcılar
+TS     EN     12004’e       uygun
+                                                          < 40                              5                         E
+dispersiyonlu yapıştırıcılar
+TS     EN     12004’e       uygun
+                                                          < 50                              5
+reaksiyon reçineli yapıştırıcılar
+(1)                                                  3
+  En az D-s2,d0 sınıfında ve yoğunluğu ≥ 680 kg/m olan herhangi bir alt yüzey üstüne uygulanan.
+(2)
+  15/03/2016 tarihli Avrupa Resmi Gazetesi’nde yayımlanan (AB)364/2016 sayılı Komisyon Tüzüğü ekinde yer alan Tablo 1’de
+(Bu Tebliğ Ek-1, Tablo 1) belirtilen sınıflar.
+
+
+         2010/82/AT Sayılı Rulo ve Panel Şeklindeki Dekoratif Duvar Kâğıtlarının Hakkında Belirli Yapı
+        Malzemelerinin Yangına Tepki Performans Sınıflarını Ortaya Koyan Avrupa Komisyonu Kararı Eki
+                                                   Tablo 13
+            Rulo ve panel şeklindeki dekoratif duvar kâğıtlarının yangına tepki performans sınıfları
+                                                      Birim alan başına en        En fazla
+                        Ürün(1)                                                                   Sınıf(2)
+                                                       fazla kütle (g/m2)      kalınlık (mm)
+                Selülozik lif esaslı duvar kâğıtları                           190                          0,9
+             Selülozik lif esaslı ve polimer kaplı veya
+                                                                               470                          0,7
+                      boyalı duvar kâğıtları
+       Selülozik ve polyester lif karışımı esaslı duvar
+                                                                               160                          0,3
+                         kâğıtları
+            Selülozik ve polyester lif karışımı esaslı ve                                                                   D-s3,d2
+                                                                               410                          0,5
+             polimer kaplı veya boyalı duvar kâğıtları
+            Polimer kaplı kumaş esaslı duvar kâğıtları                         510                          0,7
+        Selülozik lif veya selüloz ve polyester liften
+                                                                               450                          0,8
+       oluşan destekli örme tekstilden duvar kâğıtları
+        Selülozik lif veya selüloz ve polyester liften
+                                                                               310                          1,8
+           oluşan köpük PVC’den duvar kâğıtları
+      (1)
+         En fazla 200 g/m 2 yoğunluğunda uygulanan nişasta veya nişasta/PVA veya selüloz/PVA yapıştırıcı kullanılarak en az 800 kg/m 3
+      yoğunluğunda ve en az 12 mm kalınlığında en az A2-s1,d0 sınıfında alt yüzeye monte edilen TS EN 15102:2007+A1’e uygun ürün.
+      (2)
+         15/03/2016 tarihli Avrupa Resmi Gazetesi’nde yayımlanan (AB)364/2016 sayılı Komisyon Tüzüğü ekinde yer alan Tablo 1’de
+      (Bu Tebliğ Ek-1, Tablo 1) belirtilen sınıflar.
+
+
+
+
+                                                                     26
+
+2010/83/AT Sayılı Havayla Kuruyan Derz Bileşenleri Hakkında Belirli Yapı Malzemelerinin Yangına Tepki
+                   Performans Sınıflarını Ortaya Koyan Avrupa Komisyonu Kararı Eki
+                                                Tablo 14
+                 Havayla kuruyan derz bileşenlerinin yangına tepki performans sınıfları
+                                                                      En fazla organik
+                                          Derz sistemi için ürün
+                Ürün(1)                                                içerik (Ağırlığın   Sınıf(2)
+                                               açıklaması
+                                                                             %’si)
+  Kâğıt derz bantları birlikte
+  kullanılan alçı panel levhalar için
+  havayla kuruyan derz bileşenleri. TS EN 13963’e uygun
+  En az 700 kg/m3 yoğunluğunda ve havayla kuruyan derz bileşen                            A2-s1,d0
+                                                                              7,0
+  en az 6 mm kalınlığında herhangi tipleri (tip 1A, 2A ve 3A) ve
+  bir yüzey üstüne, hazır karışım ve kâğıt derz bantları(3)
+  suyla          karışan         toz,
+  (Döşemeler hariç)
+       (1)
+          Derz bileşenlerinin ıslak yoğunluğu en az 1,1 kg/litre (1100 kg/m3)
+       (2)
+          15/03/2016 tarihli Avrupa Resmi Gazetesi’nde yayımlanan (AB)364/2016 sayılı Komisyon Tüzüğü ekinde yer alan Tablo 1’de
+       (Bu Tebliğ Ek-1, Tablo 1) belirtilen sınıflar.
+       (3)
+          Kâğıt derz bandının en fazla genişliği 55 mm; kâğıt derz bandının en fazla kütlesi birim alan başına: 135 g/m 2
+
+
+ 2010/85/AT Sayılı Sentetik Reçineli Zemin Şapları, Kalsiyum Sülfat Şaplar ve Çimentolu Şaplar Hakkında
+Belirli Yapı Malzemelerinin Yangına Tepki Performans Sınıflarını Ortaya Koyan Avrupa Komisyonu Kararı
+                                                    Eki
+                                                Tablo 15
+             Çimentolu şaplar ve kalsiyum sülfat şapların yangına tepki performans sınıfları
+                                          En yüksek tabaka        Organik içerik (Ağırlığın
+                 Ürün(1)                                                                         Sınıf(2)
+                                            kalınlığı (mm)                   %’si)
+ TS EN 13813’e uygun çimentolu şap
+                                                   30                        < 20                  E
+ TS EN 13813’e uygun kalsiyum sülfat
+ şap
+(1)
+ En az D-s2,d0 sınıfında, en az 12 mm kalınlığında ve yoğunluğu ≥ 680 kg/m 3 olan bir alt yüzey üstüne uygulanan.
+(2)
+ Şap alt yüzey olarak uygulandığı zaman 15/03/2016 tarihli Avrupa Resmi Gazetesi’nde yayımlanan (AB)364/2016 sayılı Komisyon
+Tüzüğü ekinde yer alan Tablo 1’de (Bu Tebliğ Ek-1, Tablo 1) belirtilen sınıflar
+
+
+                                                      Tablo 16
+                    Sentetik reçineli zemin şaplarının yangına tepki performans sınıfları
+                                                        En yüksek tabaka      Organik içerik
+                       Ürün(1)                                                                                             Sınıf(2)
+                                                          kalınlığı (mm)     (Ağırlığın %’si)
+ TS EN 13813’e uygun olarak, vinylester reçine
+ veya polimetilakrilat reçine veya poliüretan
+ reçine veya epoksi reçineden yapılmış                           4                 100
+ bağlayıcılı sentetik reçineli zemin şapları
+ (fillersiz)
+ TS EN 13813’e uygun olarak, mineral
+ agreglarla dolgulu ve vinylester reçine veya
+ polimetilakrilat reçine veya poliüretan reçine                 10                 < 75                                  E veya EFL
+ veya epoksi reçineden yapılmış bağlayıcılı
+ sentetik reçineli zemin şapları (fillerli)
+ TS EN 13813’e uygun olarak, mineral
+ agregalarla dolgulu ve vinylester reçine veya
+ polimetilakrilat reçine veya poliüretan reçine                 10                 < 75
+ veya epoksi reçineden bağlayıcılı, silisli kumla
+ dağıtılan sentetik reçineli zemin şapları (fillerli)
+ (1)
+   En az A2-s1,d0 sınıfında, en az 6 mm kalınlığında ve yoğunluğu ≥ 1800 kg/m 3 olan bir alt yüzey üstüne uygulanan.
+ (2)
+   Şap alt yüzey olarak uygulandığı zaman 15/03/2016 tarihli Avrupa Resmi Gazetesi’nde yayımlanan (AB)364/2016 sayılı Komisyon
+ Tüzüğü ekinde yer alan Tablo 1’de belirtilen (Bu Tebliğ Ek-1, Tablo 1) E sınıfını sağlamalı veya şap kaplama yüzeyi olarak uygulandığı
+ zaman 15/03/2016 tarihli Avrupa Resmi Gazetesi’nde yayımlanan (AB)364/2016 sayılı Komisyon Tüzüğü ekinde yer alan Tablo 2’de
+ belirtilen (Bu Tebliğ Ek-1, Tablo 2) Efl sınıfını sağlamalı.
+
+
+
+
+                                                                 27
+
+2010/737/AT Sayılı Polyester ve Plastisol Kaplı Çelik Levhalar Hakkında Belirli Yapı Malzemelerinin Yangına
+                   Tepki Performans Sınıflarını Ortaya Koyan Avrupa Komisyonu Kararı Eki
+                                                     Tablo 17
+   Tek Tabaka Olarak (Arkasında Yalıtım Olmayan) Kullanılan Polyester Kaplamalı Çelik Levhaların
+                                      Yangına Tepki Performans Sınıfları
+                                                              Metalik kaplamalı çelik
+                           Ürün                                levhaların nominal         Profil     Sınıf(1)
+                                                                   kalınlığı “t”
+ Profilli veya yassı, metalik kaplamalı çelik levha,
+ nominal kalınlığı t(mm) ve yangına maruz kalan yüzeyi
+ TS EN 14782 ve TS EN 10169’un ilgili bölümlerine göre
+ kütlesi 70 g/m2den ve PCS’si 10 MJ/m2’den fazla
+                                                                                       Yassı veya
+ olmayan, en fazla 25 μm nominal kalınlığında polyester           0,40 ≤ t ≤ 1,50                      A1
+                                                                                        profilli(2)
+ kaplama ile kaplanmış.
+ Yangına maruz kalmayan çelik levha yüzeyleri, kalınlığı
+ 15 μm ve PCS’si 0,7 MJ/m2den fazla olmayan
+ özelliklerde organik kaplama ile kaplanmış olabilir.
+(1)
+   15/03/2016 tarihli Avrupa Resmi Gazetesi’nde yayımlanan (AB)364/2016 sayılı Komisyon Tüzüğü Eki Tablo 1’de (Bu Tebliğ Ek-1,
+Tablo 1) belirtilen sınıflar
+(2)
+   Oluklu profilin yüzeyi, ürünün kapladığı toplam yüzeyin iki katından fazla olmamalıdır. PCS: Brüt kalori değeri
+
+
+
+                                                      Tablo 18
+                     Plastisol Kaplı Çelik Levhalarının Yangına Tepki Performans Sınıfları
+                                      Metalik kaplamalı
+                      (1)              çelik levhaların
+                 Ürün                                                  Kurulum detayı                                   Sınıf(2)
+                                      nominal kalınlığı
+                                           “t” (mm)
+                                                             Tek tabakalı olarak kullanılan
+      Profilli veya yassı, metalik                           (arkasında yalıtım bulunmayan)
+      kaplamalı     çelik     levha,                         veya kurulumun bir parçası olarak
+      nominal kalınlığı t (mm) ve                            mineral yün ile desteklenen (çift
+      yangına maruz kalan yüzeyi                             tabakalı olabilir) yassı ya da profilli
+      en fazla 200 μm nominal                                ürün. Eğer ürün profilli ise (oluklu)
+      kalınlığında kütlesi ≤ 300                             profil yüzeyi, ürünün kapladığı
+      g/m2 ve PCS ≤ 7,0 MJ/m2                                toplam yüzeyin iki katından fazla
+      olan plastisol kaplama ile        0,55 ≤ t ≤ 1,00      olmamalıdır. Mineral yün en az A2                         C-s3,d0
+      kaplanmış.                                             s1d0 sınıfı olmalıdır. Eğer mineral
+      Yangına maruz kalmayan                                 yünün hemen arkasında malzeme
+      çelik levha yüzeyi organik                             yoksa, mineral yün en az 100 mm
+      kaplamalı     olabilir,    bu                          kalınlığında olmalı –herhangi bir
+      kaplamanın kalınlığı 15 μm                             buhar bariyeri dahil- ve en az
+      ve PCS’si 0,7 MJ/m2den                                 A2s1do olmalıdır. Destekleyici
+      fazla olmamalıdır.                                     strüktür en az A2s1d0 sınıfı
+                                                             olmalıdır.
+      (1)
+        Nominal kalınlıklardaki toleranslar, TS EN 14782 ve TS EN 14783’de referans verilen ilgili standartlara uygun olmalıdır.
+      (2)
+        15/03/2016 tarihli Avrupa Resmi Gazetesi’nde yayımlanan (AB)364/2016 sayılı Komisyon Tüzüğü Eki Tablo 1’de (Bu Tebliğ Ek-
+      1, Tablo 1) belirtilen sınıflar.
+
+
+  2010/738/AT Sayılı Lifle Güçlendirilmiş Ön Yapımlı Alçı Mamuller Hakkında Belirli Yapı Malzemelerinin
+             Yangına Tepki Performans Sınıflarını Ortaya Koyan Avrupa Komisyonu Kararı Eki
+                                                      Tablo 19
+  Jüt veya Sisal Liflerle Güçlendirilmiş Ön Yapımlı Alçı Mamullerin Yangına Tepki Performans Sınıfları
+                                                                       En az yoğunluk
+           Ürün                            Ürün özellikleri                                  Sınıf(1)
+                                                                           (kg/m3)
+                           TS EN 13815’e uygun ürün, suyla
+    Lifle güçlendirilmiş karıştırılmış         alçı     harcın kalıpla
+    ön yapımlı alçı şekillendirilmesi, kütlece %2,5’dan fazla               1000               A1
+    mamuller               olmayacak oranda, düzgün dağılmış jüt veya
+                           sisal liflerle güçlendirilmiş.
+       (1)
+         15/03/2016 tarihli Avrupa Resmi Gazetesi’nde yayımlanan (AB)364/2016 sayılı Komisyon Tüzüğü Eki Tablo 1’de (Bu Tebliğ Ek-
+       1, Tablo 1) belirtilen sınıflar.
+
+
+
+
+                                                                  28
+
+      15/03/2016 tarihli Avrupa Resmi Gazetesi’nde yayımlanan (AB)364/2016 sayılı Komisyon Tüzüğü ve
+       05/12/2014 tarihli Avrupa Resmi Gazetesi’nde yayımlanan (AB) 1293/2014 Sayılı Komisyon Tüzüğü
+                                                          Tablo 20
+   İç Sıva İçin Sıva Taşıyıcılar ve Sıva Profilleri, Dış Sıva İçin Sıva Taşıyıcılar Ve Sıva Profilleri ve Metal
+                      Yataklar ve Bağlantı Profillerinin Yangına Tepki Performans Sınıfları
+                             Ürünün Tabi Olacağı Standart                               Ürün Özellikleri  Sınıf(1)
+  İç sıva için sıva taşıyıcılar ve sıva profilleri - TS EN 13658-1: Sıva taşıyıcılar ve
+  sıva profilleri - Metal - Tarifler, gerekler ve deney yöntemleri - Bölüm 1: İç sıva
+  için                                                                                   Organik madde
+  Dış sıva için sıva taşıyıcılar ve sıva profilleri - TS EN 13658-2: Sıva taşıyıcılar     içeren çıplak
+  ve sıva profilleri - Metal - Tarifler, gerekler ve deney yöntemleri - Bölüm 2: Dış     yüzeylere sahip    E
+  sıva için                                                                                 olmaları
+  Metal yataklar ve bağlantı profilleri - TS EN 14353+A1: Metal yataklar ve                durumunda
+  bağlantı profilleri - Alçı levhalarla birlikte kullanılan - Tarifler, gerekler ve
+  deney yöntemleri
+  (1)
+   15/03/2016 tarihli Avrupa Resmi Gazetesi’nde yayımlanan (AB)364/2016 sayılı Komisyon Tüzüğü Eki Tablo 1’de (Bu Tebliğ Ek-1,
+  Tablo 1) belirtilen sınıflar.
+
+
+        (AB) 2017/1228 sayılı Belirli Yapı Malzemelerinin Yangına Tepki Performans Sınıflarını Ortaya Koyan
+                                                Komisyon Tüzüğü Eki
+
+                                                   Tablo 21
+  Organik Bağlayıcılı Dış Cephe Ve İç Cephe Sıvaları İle Kaba Ve İnce Sıva Harç Malzemelerinin Yangına
+                                        Tepki Performans Sınıfları
+                                      En Çok Organik        En Çok Birim Alan
+                Malzeme(1)                                                              Sınıf(4)
+                                    İçerik(2) (% Kütlece)     Kütle(3) (kg/m2)
+TS EN 15824 kapsamındaki
+organik bağlayıcılı dış cephe ve iç          ≤ 9,0                 ≤ 4,0              B – s2, d0
+cephe sıvaları
+TS EN 15824 kapsamındaki                     ≤ 2,5                 ≤ 6,0
+organik bağlayıcılı dış cephe ve iç
+cephe sıvaları                               ≤ 4,0                 ≤ 4,0
+                                                                                      A2 – s1, d0
+ve
+TS EN 998-1 kapsamındaki kaba ve             ≤ 5,0                 ≤ 2,0
+ince sıva harçları
+(1)Macun ya da toz halde teslim edilen ve duvarların, kolonların, bölmelerin ve tavanların iç ve dış kaplamalarında kullanılan ürünler. Alt
+yüzeyin yangın performansı en az A2 – s1, d0 olacak ve yoğunluğu 525 kg/m3’ten daha küçük olmayacak.
+(2)Katı miktarına bağlı olarak ( alt yüzeye uygulanmış, tamamen kurumuş alçı/sıva ile karşılaştırıldığında)
+(3)Sulu ürüne bağlı olarak (kullanıma hazır halde)
+(4)15/03/2016 tarihli Avrupa Resmi Gazetesi’nde yayımlanan (AB) 364/2016 sayılı Komisyon Tüzüğü ekinde yer alan Tablo 1’de (Bu
+Tebliğ Ek-1, Tablo 1) belirtilen sınıflar.
+
+
+
+
+        (AB) 2017/2293 sayılı Belirli Yapı Malzemelerinin Yangına Tepki Performans Sınıflarını Ortaya Koyan
+                                                Komisyon Tüzüğü Eki
+
+                                             Tablo 22
+ Duvar ve Tavanlarda Kullanılan Çapraz Tabakalanmış Ahşap Levha ve Soyma Tabakalı Yapısal Lamine
+                     Kereste Malzemelerinin Yangına Tepki Performans Sınıfları
+
+
+
+
+                                                                      29
+
+                                                                              En az
+                                                                                                   En az
+                              (1)                                           ortalama
+                   Malzeme                      Ürün Ayrıntıları                                  kalınlık          Sınıf(3)
+                                                                           yoğunluk(2)
+                                                                                                   (mm)
+                                                                             (kg/m3)
+      TS EN 16351 kapsamındaki
+                                        Tabaka kalınlığı en
+      Çapraz tabakalanmış ahşap                                                350                  54            D-s2, d0(4)
+                                            az 18 mm
+      levhalar (Cross laminated timber)
+      TS EN 14374 kapsamındaki
+      soyma tabakalı yapısal lamine     Kaplama kalınlığı
+                                                                               400                  18            D-s2, d0(4)
+      keresteler (Structural laminated     en az 3 mm
+      veneer lumber )
+      (1)
+         Ürün standartlarının kapsadığı tüm tür ve yapıştırıcılara uygulanır.
+      (2)
+         TS EN 13238 standardına göre koşullandırılır.
+      (3)
+         15/03/2016 tarihli Avrupa Resmi Gazetesi’nde yayımlanan (AB) 364/2016 sayılı Komisyon Tüzüğü ekinde yer alan Tablo 1’de
+      (Bu Tebliğ Ek-1, Tablo 1) belirtilen sınıflar.
+      (4)
+         Herhangi bir alt tabaka veya arkada kalan hava boşluğu için geçerli sınıftır.
+
+
+
+                                                     Tablo 23
+ Döşemelerde Kullanılan Çapraz Tabakalanmış Ahşap Levha ve Soyma Tabakalı Yapısal Lamine Kereste
+                              Malzemelerinin Yangına Tepki Performans Sınıfları
+                                                            En az
+                      (1)                                 ortalama   En az kalınlık Döşeme
+            Malzeme                 Ürün Ayrıntıları
+                                                         yoğunluk(2)     (mm)       Sınıfı(3)
+                                                                 3
+                                                           (kg/m )
+                                   Tabaka kalınlığı en
+TS EN 16351 kapsamındaki           az 18 mm ve yüzey
+Çapraz tabakalanmış ahşap                tabakası            430          54        DFL-s1(4)
+levhalar (Cross laminated timber)      sarıçamdan
+                                         yapılmış
+                                   Tabaka kalınlığı en
+TS EN 16351 kapsamındaki
+                                   az 18 mm ve yüzey
+Çapraz tabakalanmış ahşap                                    400          54        DFL-s1(4)
+                                    tabakası ladinden
+levhalar (Cross laminated timber)
+                                         yapılmış
+                                    Kaplama kalınlığı
+TS EN 14374 kapsamındaki
+                                      en az 3 mm ve
+soyma tabakalı yapısal lamine
+                                      yüzey tabakası         480          15        DFL-s1(4)
+keresteler (Structural laminated
+                                       sarıçamdan
+veneer lumber )
+                                         yapılmış
+                                          Kaplama kalınlığı
+TS EN 14374 kapsamındaki
+                                           en az 3 mm ve
+soyma tabakalı yapısal lamine
+                                           yüzey tabakası               430                  20              DFL-s1(4)
+keresteler (Structural laminated
+                                            sarıçamdan
+veneer lumber )
+                                              yapılmış
+
+TS EN 14374 kapsamındaki                  Kaplama kalınlığı
+soyma tabakalı yapısal lamine               en az 3 mm ve
+                                                                        400                  15              DFL-s1(4)
+keresteler (Structural laminated            yüzey tabakası
+veneer lumber )                           ladinden yapılmış
+(1)
+   Merdivenlerin basamaklarına da uygulanır
+(2)
+   TS EN 13238 standardına göre koşullandırılır.
+(3)
+   15/03/2016 tarihli Avrupa Resmi Gazetesi’nde yayımlanan (AB) 364/2016 sayılı Komisyon Tüzüğü ekinde yer alan Tablo 1’de
+(Bu Tebliğ Ek-1, Tablo 1) belirtilen sınıflar.
+(4)
+   Herhangi bir alt tabaka veya arkada kalan hava boşluğu için de geçerlidir.
+
+
+
+
+                                                                 30
+
+                                                                                                   EK–6
+Yangına Katkı Sağlamayan BROOF Sınıfı Çatı Örtüsü Malzeme veya Çatılar
+Yangına katkı sağlamayan BROOF sınıfı malzemelere ait ürünlerin listesini ortaya koyan 2001/671/AT
+sayılı Avrupa Komisyonu Kararı ile değişik 2000/553/AT sayılı Avrupa Komisyonu Kararında ortaya
+konan sınıflar aşağıda gösterilmiştir.
+Genel Durumlar
+Çatı kaplaması terimi, çatı teşkilinde en üst tabakayı oluşturan ürünü tanımlamak için kullanılır.
+Düzenlemeler, dışarıdan bir yangına maruz kalan çatı kaplamasının performansı ile ilgilidir
+(Çoğunlukla “dış yangın performansı” olarak adlandırılır).
+Tasarım ve uygulamanın eksiksiz yapılmasında, test edilmesine gerek olmadan “dış yangın
+performansı” özelliklerinin tüm gereksinimlerini karşılayan çatı örtüsü malzemeleri veya çatılar
+aşağıdaki listede verilmiştir. Bu gibi malzeme/ürünler, test edilmelerine gerek kalmadan Ek-3 Tablo
+1’de yer alan BROOF sınıfını karşıladığı kabul edilir.
+Semboller
+PCS: Brüt kalori değeri
+
+                                                 Tablo 1
+ Test edilmesine gerek olmadan “Dış yangın performansı” performans özelliklerinin tüm gereksinimlerini
+                            karşılayan BROOF çatı örtüsü malzeme veya çatılar
+
+               Çatı Örtüsü Malzemesi                                         Özel şartlar
+                                                         96/603/AT sayılı Avrupa            Komisyonu   Kararı
+Arduvazlar: Doğal arduvazlar, suni arduvazlar
+                                                         sınırlamalarına uygun
+                                                     96/603/AT Avrupa Komisyonu Kararı sınırlamalarına
+                                                     uygun.
+Kiremitler: Taş, beton, kil, seramik veya çelik çatı
+                                                     Herhangi dış kaplamasının inorganik olması veya PCS
+kiremitleri
+                                                     (Brüt Kalori Değeri) ≤ 4 MJ/m2 veya kütlesinin ≤ 200
+                                                     g/m² olması
+Çimento esaslı elyaflı levhalar:                         96/603/AT Avrupa Komisyonu Kararı sınırlamalarına
+Düz ve profilli tabakalar,                               uygun veya PCS (Brüt Kalori Değeri) ≤ 4 MJ/m 2
+Arduvazlar                                               olması
+
+Profilli metal tabakalar: alüminyum, alüminyum
+                                                     Kalınlık ≥ 0,4 mm, Herhangi bir dış kaplamasının
+alaşım, bakır, bakır alaşım, çinko, çinko alaşım,
+                                                     inorganik olması veya PCS (Brüt Kalori Değeri) ≤ 4
+kaplanmamış çelik, paslanmaz çelik, galvanize çelik,
+                                                     MJ/m2 veya kütlesinin ≤ 200 g/m² olması
+halka sac kaplanmış çelik, vitrifiye emaye çelik
+Yassı metal tabakalar: alüminyum, alüminyum alaşım,      Kalınlık ≥ 0,4 mm,
+bakır, bakır alaşım, çinko, çinko alaşım, kaplanmamış    Herhangi dış kaplamasının inorganik olması veya PCS
+çelik, paslanmaz çelik, galvanize çelik, halka sac       (Brüt Kalori Değeri) ≤ 4,0 MJ/m² veya kütlesinin ≤ 200
+kaplanmış çelik, vitrifiye emaye çelik                   g/m² olması gerekir.)
+
+                                                  En az 50 mm kalınlığında veya ≥80 kg/m2 kütlede
+                                                  gevşek serimli çakıl (agrega büyüklüğü en az 4 mm en
+Normal kullanımda yan sütunda listelen inorganik
+                                                  fazla 32 mm),
+örtülerle tamamen kaplanması amaçlanan malzemeler
+                                                  En az 30 mm. kalınlığında kum/çimento şap, En az 40
+                                                  mm. kalınlığında dökme suni taş veya mineral tabanlar
+
+
+
+
+                                                        31
+
+                                                                                                                                    EK–7
+         Çatı ve Çatı Kaplamalarına ait Belirli Ürünlerin Dış Yangın Performans Sınıflarını
+2005/403/AT sayılı ve 2006/600/AT sayılı Avrupa Komisyonu Kararında dış yangın performans
+sınıfları ortaya konan çatı ve çatı kaplamalarına ait belirli ürünler aşağıdaki tabloda gösterilmiştir.
+
+                                                         Tablo 1
+                        Plastisol kaplı çelik çatı levhalarının dış yangın performans sınıfları
+                                      Ürün                                         Sınıf(1)
+            Plastisol kaplı çelik çatı levhaları
+                                                                                  BROOF(t1)
+            Aşağıda verilen şartlarda ve tek bir katmana veya
+                                                                                  BROOF(t2)
+            aşağıda detayı verildiği şekliyle yapıya bütünleşik bir
+                                                                                  BROOF(t3)
+            çatı sistemine dahil olduğu takdirde
+            (1)
+              2001/671/AT Avrupa Komisyonu Kararı eki tabloda sağlanan sınıflar (Bu Tebliğ Ek 3, Tablo 1).
+
+Çatı levhaları
+TS EN 14782 ve TS EN 14783’e göre, profil çelik levhalar, düz çelik levhalar veya boyalı galvanize veya kurşun-
+alüminyum alaşımı kaplı çelik panellerden oluşan, metal kalınlığı ≥ 0,40mm olup dış (yüzü) organik kaplamalı ve
+tercihen ters (iç) yüzü de organik kaplamalı. Dış kaplama, nominal kuru film kalınlığı en fazla 0,200 mm, PCS’si
+(brüt kalori değeri) 8,0 MJ/m2’den büyük olmayan ve kuru kütlesi en fazla 330 gr/m2 olan, sıvı uygulanan plastisol
+boyadır. Ters yüz organik kaplaması (varsa) PCS’si 4,0 MJ/ m 2’den büyük olmayacak ve maksimum kuru kütlesi
+200 gr/m2 olacaktır.
+Tek-katman çatı sistemleri, yangına tepki sınıfı A2-s1,d0 veya daha iyi olan (sürekli veya hassas destek raylı) bir
+destek yapısının üzerindeki yalıtılmamış tek bir tabakadan oluşur.
+Yapıyla bütünleşik çatı sistemi, Plastisol kaplı çelik çatı levhaları, destek yapısı yangına tepki sınıfı A2-s1, d0
+veya daha iyi olan ve levhanın hemen altında yangına tepki sınıfı A2-s1, d0 veya daha iyi olan bir tecrit bulunan
+yapıyla bütünleşik takımın dış katmanını oluşturur. Bu yalıtım TS 901-1 EN 13162’ye uygun çıplak mineral yün
+olacak ve cam elyaf şiltenin minimum özgül ağırlığı 10 kg/m 3 (nominal reçine muhtevası ağırlık olarak en fazla
+%5) ve kalınlığı ≥ 80mm veya özgül ağırlığı en az 25 kg/m 3 (nominal reçine muhtevası ağırlık olarak en fazla
+%3,5) ve kalınlığı ≥ 80mm olan taş yünü olacaktır.
+Üst levhanın birleşimleri olması halinde bunlar aşağıdaki gibi olacaktır:
+- Trapezoidal profil levha – kenar hatları en az bir bini yeri üst üste getirilmeli ve uç hatları en az 100mm;
+- Sinüzoidal oluklu levha – kenar hatları en az bir buçuk had ve üst üste getirilmeli ve uç hatları en az 100mm;
+- Düz levha / panel – kenar hatları ve uç hatları en az 100mm;
+- Dişli dikişli (kenet) sistemler – kenar hat birleşimleri üst üste getirilen dişlerin veya kepli düşey dikişleri,
+     levhalar arasında sürekli yakın teması temin etmeye yeterli ve su geçirmez bir birleşim temin etmeli ve uygun
+     olduğu hallerde kenar birleşimleri en az 100mm üst üste gelmelidir.
+Derz dolguları, nominal özgül ağırlığı 1500 - 1700 kg/m 3 olan, kesintisiz bir şekilde üst üste birleştirilmiş bölgeye
+45 gr/m oranıyla uygulanan bütil-mastik veya benzeridir.
+Sabitleyiciler, çatı levhalarının destek yapısına yeterli metal mekanik sabitleyiciler ile çatı yapısının yapısal
+stabilitesini temin amacıyla sabitlenmesi ve ek mekanik sabitleyiciler kullanmak suretiyle levhalar arasında
+sürekli yakın temas ve su geçirmez birleşimler temin etmek amacıyla kullanılır.
+
+                                                      Tablo 2
+                  Çift kabuklu metal yüzlü sandviç çatı panellerinin dış yangın performans sınıfları
+          Malzeme (1)          Ürün Özellikleri              En az yoğunlukta çekirdek malzeme                          Sınıf (2)
+                                                                       PUR 35 kg/m3
+     Çatılar için çelik,                                                                                              B ROOF (t1)
+                                                                            veya
+     paslanmaz çelik
+                               TS EN 14509(1)’a                    MW (lamel) 80 kg/m3
+     veya alüminyum                                                                                                   B ROOF (t2)
+                                uygun olarak                                veya
+     yüzlü sandviç
+                                                                MW (levha genişliğinin tamamı)
+     paneller                                                                                                         B ROOF (t3)
+                                                                         110 kg/m3
+    (1)  Profilli bir dış metal yüzeyli panelin bileşiminde;
+         - Çelik ve paslanmaz çelik yüzeyler için en az 0,4 mm kalınlık,
+         - Alüminyum yüzeyler için en az 0,9 mm kalınlık,
+         - İki panel arasındaki her boyuna birleşiminde, dış metal yüzeyin bindirmesi tepe (başlık) boyunca uzatılır ve başlığın karşı
+            yüzünün en az 15 mm ve ya tepede asılı metal bir bağlantı derzi boyunca,
+         - İki panel arasındaki her enine (çapraz) birleşimde, dış metal yüzlerin bindirmesi en az 75 mm,
+         - Nem koruyucu kaplama, ortalama kuru film tabakası kalınlığı 0,200 mm, PCS değeri 8,0 MJ/m 2 den büyük olmayan ve kuru
+            kütlesi en fazla 300 g/m2 olan sıvı uygulanan PVC boyadan meydana gelir.
+         - TS EN 13501-1’e göre, kenar koruyucusu olmaksızın, yangına tepki sınıflandırılması en az D-s3d0
+    (2) 2001/671/AT sayılı Avrupa Komisyonu Kararı eki tabloda sağlanan sınıflar olarak (Bu Tebliğ Ek 3, Tablo 1).
+    Kullanılan Semboller, PUR=poliüretan, MW=mineral yün, PVC= polivinilklorür, PCS= Brüt kalori değeri
+
+
+
+
+                                                                   32

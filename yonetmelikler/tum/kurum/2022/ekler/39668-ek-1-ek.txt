@@ -1,0 +1,56 @@
+KAYNAK: https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.39668-EK.xlsx
+ADI: SULAMA BİRLİKLERİNE BAŞKAN OLARAK GÖREVLENDİRİLECEK KAMU PERSONELİNİN BELİRLENMESİNE İLİŞKİN YÖNETMELİK — EK: Eki için tıklayınız.
+ANA BELGE: yonetmelikler/tum/kurum/2022/39668-sulama-birliklerine-baskan-olarak-gorevlendirilecek-kamu-personelinin.txt
+TÜR: Kurum yönetmeliği (diğer) eki
+RESMÎ GAZETE: 13.08.2022 / 31922
+ALINMA: 22.12.2026
+DÖNÜŞTÜRME: openpyxl/xlrd (hücre biçimine göre); şekil ve biçim için kaynak dosyaya bakınız
+DOSYA SHA-256: 9f5e4fc0e27f33ad75025de3bcb3b48e1a34e1b780c116411d8d12816e90a20c
+
+## Sayfa: Puanlama kriterleri
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 |
+|---|---|---|---|---|---|---|
+| EK-1 |  |  |  |  |  |  |
+| Birlik Başkanı Olarak Görevlendirilebilecek Kamu Personeli                                                                                                                                                 Değerlendirme Cetveli |  |  |  |  |  |  |
+| Teklif Edilen Birlik Başkanın Adı ve Soyadı: |  |  |  |  |  |  |
+| Mevcut Durumdaki Görevi ve Pozisyonu : |  |  |  |  |  |  |
+| Değerlendirme Kriterleri |  |  |  |  | Teklif Edilen Adayın |  |
+| Sıra No | Temel Kriter | Kriter Detayları | Puan Skalası | Kriterden Alınacak En Yüksek Puan | Değerlendirmesi | Teklif Edilen Adayın Puanı |
+| 1 | Mesleki Pozisyon | Ziraat veya Biyosistem Mühendisi | 15 | 15 | Teklif edilen adaayın mesleki posizyonu           Ziraat Mühendisi                                                                     Makina Mühendisi    Elektrik Teknisyeni   Ziraat Teknikeri gibi belirtilecek | 0 |
+|  |  | Diğer Mühendisler | 10 |  |  |  |
+|  |  | Tekniker | 5 |  |  |  |
+|  |  | Teknisyen | 4 |  |  |  |
+|  |  | Diğer Memurlar | 2 |  |  |  |
+| 2 | Öğretim Düzeyi | Doktora | 12 | 12 | Teklif edilen adayın durumu yandaki tercihlerden hangisine uyuyorsa o yazılacak | 0 |
+|  |  | Yüksek Lisans | 10 |  |  |  |
+|  |  | Lisans | 9 |  |  |  |
+|  |  | Ön Lisans | 4 |  |  |  |
+|  |  | Lise | 2 |  |  |  |
+|  |  | İlköğretim | 0 |  |  |  |
+| 3 | Kamuda Çalışma Süresi | 0 - 1 yıl | 0 | 8 | Teklif edilen adayın Kamuda çalışma süresi yıl olarak yazılacak ( 3 , 5 …vb) | 0 |
+|  |  | 2 -10 yıl | 4 |  |  |  |
+|  |  | 11-20 yıl | 6 |  |  |  |
+|  |  | 20 yıldan fazla | 8 |  |  |  |
+| 4 | DSİ'de çalışma süresi | 0 - 1 yıl | 0 | 15 | Teklif edilen aday DSİ de çalışmamışsa 0 , çalışmışsa  çalışma süresi yıl olarak yazılacak ( 3 , 5 …vb) | 0 |
+|  |  | 2 - 10 yıl | 8 |  |  |  |
+|  |  | 11 - 20 yıl | 12 |  |  |  |
+|  |  | 20 yıldan fazla | 15 |  |  |  |
+| 5 | Sulama Tesislerinin İşletme ve Bakım Hizmetlerinde Çalışma süresi | 0 - 1 yıl | 0 | 15 | Teklif edilen aday DSİ' de sulama tesisilerinin işletme ve bakım hizmetlerinde çalışmamışsa 0 , çalışmışsa  çalışma süresi yıl olarak yazılacak ( 3 , 5 …vb) | 0 |
+|  |  | 2 - 10 yıl | 5 |  |  |  |
+|  |  | 11 - 20 yıl | 10 |  |  |  |
+|  |  | 20 yıldan fazla | 15 |  |  |  |
+| 6 | Görevlendirileceği Birlik Sahası İli ile İkametgah İlinin Mukayesesi | Aynı | 5 | 5 | Teklif edilen adayın durumu yandaki tercihlerden hangisine uyuyorsa o yazılacak | 0 |
+|  |  | Farklı | 0 |  |  |  |
+| 7 | Görevlendirileceği Birlik Sahası İlçesi ile İkametgah İlçesinin Mukayesesi | Aynı | 5 | 5 | Teklif edilen adayın durumu yandaki tercihlerden hangisine uyuyorsa o yazılacak | 0 |
+|  |  | Farklı | 0 |  |  |  |
+| 8 | Geçmişte alınan Uyarma ve Kınama Cezası | Yok | 5 | 5 | Teklif edilen adayın durumu yandaki tercihlerden hangisine uyuyorsa o yazılacak | 0 |
+|  |  | Var | 0 |  |  |  |
+| 9 | Personel Yönetim Tecrübesi | Var | 5 | 5 | Teklif edilen adayın durumu yandaki tercihlerden hangisine uyuyorsa o yazılacak | 0 |
+|  |  | Yok | 0 |  |  |  |
+| 10 | Daha evvel Birlik Başkanlığı tecrübesi | Var | 15 | 15 | Teklif edilen adayın durumu yandaki tercihlerden hangisine uyuyorsa o yazılacak | 0 |
+|  |  | Yok | 0 |  |  |  |
+| TOPLAM |  |  |  | 100 |  | 0 |
+| DSİ …. Bölge Müdürlüğü |  | DSİ ….. Bölge Müdürlüğü |  |  | DSİ… Bölge Müdürlüğü |  |
+| İşl. ve Bak.Şubesi Müdürü |  | Bölge Müdür Yardımcısı |  |  | Bölge Müdürü |  |
+| (İmza) |  | (İmza) |  |  | (İmza) |  |

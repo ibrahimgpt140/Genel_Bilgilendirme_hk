@@ -3,11 +3,11 @@
 | | |
 |---|---|
 | Kaynak | https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4760.pdf |
-| İndirme tarihi | 01.12.2026 |
-| PDF'in mevzuat.gov.tr'deki oluşturulma tarihi | Tue Dec  1 10:09:57 2026 +03 |
+| İndirme tarihi | 22.12.2026 |
+| PDF'in mevzuat.gov.tr'deki oluşturulma tarihi | Wed Dec 16 12:24:14 2026 UTC |
 | Sayfa sayısı | 66 |
 | PDF dosyası | `kaynak-dosyalar/OTVK-4760.pdf` |
-| SHA-256 | `2545112a559a6ad3d92df68141e1c2cc8d73fa67973558222519ca7c34451416` |
+| SHA-256 | `328d4fb27d41344f1ff2292460c5a4c1199844ea11fefb85b23bb3c56c77885f` |
 
 ## İçerik
 

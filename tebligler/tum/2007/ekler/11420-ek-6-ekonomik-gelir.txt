@@ -1,0 +1,1288 @@
+KAYNAK: https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/9.5.11420-ekonomik-gelir.xls
+ADI: 2008-2010 DÖNEMİ BÜTÇE ÇAĞRISI — EK: Ekonomik Sınıflandırma (Gelir)
+ANA BELGE: tebligler/tum/2007/11420-2008-2010-donemi-butce-cagrisi.txt
+TÜR: Tebliğ (diğer) eki
+RESMÎ GAZETE: 03.07.2007 / 26571
+ALINMA: 22.12.2026
+DÖNÜŞTÜRME: openpyxl/xlrd (hücre biçimine göre); şekil ve biçim için kaynak dosyaya bakınız
+DOSYA SHA-256: b82d23891101a18ee9c3efac91d6b5b7c6a4fe3bced5ceec90d6ea10f547344d
+
+## Sayfa: ES-5A
+
+| S1 | S2 |
+|---|---|
+|  | ES-5/A |
+| ANALİTİK BÜTÇE SINIFLANDIRMASI BİRİNCİ DÜZEY GELİR KODLARI |  |
+| I | GELİRİN EKONOMİK KODLAMASI |
+| 01 | Vergi Gelirleri |
+| 02 | Sosyal Güvenlik Gelirleri |
+| 03 | Teşebbüs ve Mülkiyet Gelirleri |
+| 04 | Alınan Bağış ve Yardımlar ile Özel Gelirler |
+| 05 | Diğer Gelirler |
+| 6 | Sermaye Gelirleri |
+| 8 | Alacaklardan Tahsilat |
+| 09 | Red ve İadeler (-) |
+
+## Sayfa: ES 5B
+
+| S1 | S2 | S3 |
+|---|---|---|
+|  |  | ES-5/B |
+| ANALİTİK BÜTÇE SINIFLANDIRMASI İKİNCİ DÜZEY GELİR KODLARI |  |  |
+| I | II | GELİRİN EKONOMİK SINIFLANDIRMASI |
+| 01 |  | Vergi Gelirleri |
+| 01 | 1 | Gelir ve  Kazanç Üzerinden Alınan Vergiler |
+| 01 | 2 | Mülkiyet Üzerinden Alınan Vergiler |
+| 01 | 3 | Dahilde Alınan Mal ve Hizmet Vergileri |
+| 01 | 4 | Uluslararası Ticaret ve Muamelelerden Alınan Vergiler |
+| 01 | 5 | Damga Vergisi |
+| 01 | 6 | Harçlar |
+| 01 | 9 | Başka Yerde Sınıflandırılmayan Vergiler |
+| 02 |  | Sosyal Güvenlik Gelirleri |
+| 02 | 1 | Genel Bütçeli İdarelerden |
+| 02 | 2 | Özel Bütçeli İdarelerden |
+| 02 | 3 | Düzenleyici ve Denetleyici Kurumlardan |
+| 02 | 4 | Sosyal Güvenlik Kurumlarından |
+| 02 | 5 | Mahalli İdarelerden |
+| 02 | 6 | Diğer İşverenlerden |
+| 02 | 7 | Çalışanlardan |
+| 02 | 8 | Kendi işine sahip olanlardan veya çalışmayanlardan |
+| 02 | 9 | Ayırımı yapılamayan diğer sosyal güvenlik payları |
+| 03 |  | Teşebbüs ve Mülkiyet Gelirleri |
+| 03 | 1 | Mal ve Hizmet Satış Gelirleri |
+| 03 | 2 | Malların kullanma veya faaliyette bulunma izni  gelirleri |
+| 03 | 3 | KİT ve Kamu Bankaları Gelirleri |
+| 03 | 4 | Kurumlar Hasılatı |
+| 03 | 5 | Kurumlar Karları |
+| 03 | 6 | Kira Gelirleri |
+| 03 | 9 | Diğer Teşebbüs ve Mülkiyet Gelirleri |
+| 04 |  | Alınan Bağış ve Yardımlar ile Özel Gelirler |
+| 04 | 1 | Yurt Dışından Alınan Bağış ve Yardımlar |
+| 04 | 2 | Merkezi Yönetim Bütçesine Dahil İdarelerden Alınan Bağış ve Yardımlar |
+| 04 | 3 | Diğer İdarelerden Alınan Bağış ve Yardımlar |
+| 04 | 4 | Kurumlardan ve Kişilerden Alınan Yardım ve Bağışlar |
+| 04 | 5 | Proje Yardımları |
+| 04 | 6 | Özel Gelirler |
+| 05 |  | Diğer Gelirler |
+| 05 | 1 | Faiz Gelirleri |
+| 05 | 2 | Kişi ve Kurumlardan Alınan Paylar |
+| 05 | 3 | Para Cezaları |
+| 05 | 9 | Diğer Çeşitli Gelirler |
+| 6 |  | Sermaye Gelirleri |
+| 6 | 1 | Taşınmaz Satış Gelirleri |
+| 6 | 2 | Taşınır Satış Gelirleri |
+| 6 | 3 | Menkul Kıymet ve Varlık Satış Gelirleri |
+| 6 | 9 | Diğer Sermaye Satış Gelirleri |
+| 8 |  | Alacaklardan Tahsilat |
+| 8 | 1 | Yurtiçi Alacaklardan Tahsilat |
+| 8 | 2 | Yurtdışı Alacaklardan Tahsilat |
+| 09 |  | Red ve İadeler (-) |
+| 09 | 1 | Vergi Gelirleri |
+| 09 | 2 | Sosyal Güvenlik Gelirleri |
+| 09 | 3 | Teşebbüs ve Mülkiyet Gelirleri |
+| 09 | 4 | Alınan Bağış ve Yardımlar ile Özel Gelirler |
+| 09 | 5 | Diğer Gelirler |
+| 09 | 6 | Sermaye Gelirleri |
+
+## Sayfa: ES 5C
+
+| S1 | S2 | S3 | S4 |
+|---|---|---|---|
+|  |  |  | ES-5/C |
+| ANALİTİK BÜTÇE SINIFLANDIRMASI ÜÇÜNCÜ DÜZEY GELİR KODLARI |  |  |  |
+| I | II | III | GELİRİN EKONOMİK KODLAMASI |
+| 01 |  |  | Vergi Gelirleri |
+| 01 | 1 |  | Gelir ve  Kazanç Üzerinden Alınan Vergiler |
+| 01 | 1 | 1 | Gelir Vergisi |
+| 01 | 1 | 2 | Kurumlar Vergisi |
+| 01 | 2 |  | Mülkiyet Üzerinden Alınan Vergiler |
+| 01 | 2 | 1 | Veraset ve İntikal Vergisi |
+| 01 | 2 | 2 | Motorlu Taşıtlar Vergisi |
+| 01 | 2 | 9 | Mülkiyet Üzerinden Alınan Diğer Vergiler |
+| 01 | 3 |  | Dahilde Alınan Mal ve Hizmet Vergileri |
+| 01 | 3 | 1 | Dahilde Alınan Katma Değer Vergisi |
+| 01 | 3 | 2 | Özel Tüketim Vergisi |
+| 01 | 3 | 3 | Banka ve Sigorta Muameleleri Vergisi |
+| 01 | 3 | 4 | Şans Oyunları Vergisi |
+| 01 | 3 | 5 | Özel İletişim Vergisi |
+| 01 | 3 | 9 | Dahilde Alınan Diğer Mal ve Hizmet Vergileri |
+| 01 | 4 |  | Uluslararası Ticaret ve Muamelelerden Alınan Vergiler |
+| 01 | 4 | 1 | Gümrük Vergileri |
+| 01 | 4 | 2 | İthalde Alınan Katma Değer Vergisi |
+| 01 | 4 | 3 | Diğer Dış Ticaret Gelirleri |
+| 01 | 5 |  | Damga Vergisi |
+| 01 | 5 | 1 | Damga Vergisi |
+| 01 | 5 | 2 | Eğitime Katkı Payı Ayrılması Gereken Damga Vergileri |
+| 01 | 6 |  | Harçlar |
+| 01 | 6 | 1 | Yargı Harçları |
+| 01 | 6 | 2 | Noter Harçları |
+| 01 | 6 | 3 | Vergi Yargısı Harçları |
+| 01 | 6 | 4 | Tapu Harçları |
+| 01 | 6 | 5 | Pasaport ve Konsolosluk Harçları |
+| 01 | 6 | 6 | Gemi ve Liman Harçları |
+| 01 | 6 | 7 | İmtiyazname, Ruhsatname ve Diploma Harçları |
+| 01 | 6 | 8 | Trafik Harçları |
+| 1 | 6 | 9 | Diğer Harçlar |
+| 01 | 9 |  | Başka Yerde Sınıflandırılmayan Vergiler |
+| 01 | 9 | 1 | Kaldırılan Vergi Artıkları |
+| 01 | 9 | 9 | Başka Yerde Sınıflandırılmayan Diğer Vergiler |
+| 02 |  |  | Sosyal Güvenlik Gelirleri |
+| 02 | 1 |  | Genel Bütçeli İdarelerden |
+| 02 | 1 | 1 | Emekli Keseneği Karşılığı |
+| 02 | 1 | 4 | Fiili ve İtibari Hizmet Zammı |
+| 02 | 1 | 6 | Ek Karşılık |
+| 02 | 2 |  | Özel Bütçeli İdarelerden |
+| 02 | 2 | 1 | Emekli Keseneği Karşılığı |
+| 02 | 2 | 4 | Fiili ve İtibari Hizmet Zammı |
+| 02 | 2 | 6 | Ek Karşılık |
+| 02 | 3 |  | Düzenleyici ve Denetleyici Kurumlardan |
+| 02 | 3 | 1 | Emekli Keseneği Karşılığı |
+| 02 | 3 | 4 | Fiili ve İtibari Hizmet Zammı |
+| 02 | 3 | 6 | Ek Karşılık |
+| 02 | 4 |  | Sosyal Güvenlik Kurumlarından |
+| 02 | 4 | 1 | Emekli Keseneği Karşılığı |
+| 02 | 4 | 4 | Fiili ve İtibari Hizmet Zammı |
+| 02 | 4 | 6 | Ek Karşılık |
+| 02 | 5 |  | Mahalli İdarelerden |
+| 02 | 5 | 1 | Emekli Keseneği Karşılığı |
+| 02 | 5 | 4 | Fiili ve İtibari Hizmet Zammı |
+| 02 | 5 | 6 | Ek Karşılık |
+| 02 | 6 |  | Diğer İşverenlerden |
+| 02 | 6 | 1 | Emekli Keseneği Karşılığı |
+| 02 | 6 | 4 | Fiili ve İtibari Hizmet Zammı |
+| 02 | 6 | 6 | Ek Karşılık |
+| 02 | 6 | 9 | Diğer |
+| 02 | 7 |  | Çalışanlardan |
+| 02 | 7 | 1 | Emekli Kesenekleri |
+| 02 | 7 | 2 | Hizmet Borçlanması Gelirleri |
+| 02 | 8 |  | Kendi işine sahip olanlardan veya çalışmayanlardan |
+| 02 | 8 | 1 | Kendi işine sahip olanlardan veya çalışmayanlardan |
+| 02 | 9 |  | Ayırımı yapılamayan diğer sosyal güvenlik payları |
+| 02 | 9 | 1 | Ayırımı yapılamayan diğer sosyal güvenlik payları |
+| 03 |  |  | Teşebbüs ve Mülkiyet Gelirleri |
+| 03 | 1 |  | Mal ve Hizmet Satış Gelirleri |
+| 03 | 1 | 1 | Mal Satış Gelirleri |
+| 03 | 1 | 2 | Hizmet Gelirleri |
+| 03 | 2 |  | Malların kullanma veya faaliyette bulunma izni  gelirleri |
+| 03 | 2 | 1 | Malların kullanma veya faaliyette bulunma izni  gelirleri |
+| 03 | 3 |  | KİT ve Kamu Bankaları Gelirleri |
+| 03 | 3 | 1 | Hazine Portföyü ve İştirak Gelirleri |
+| 03 | 3 | 2 | KİT ve İDT'lerden Sağlanan Gelirler |
+| 03 | 4 |  | Kurumlar Hasılatı |
+| 03 | 4 | 1 | Genel Bütçeli İdareler Kurumlar Hasılatı |
+| 03 | 4 | 5 | Mahalli İdareler Kurumlar Hasılatı |
+| 03 | 4 | 9 | Diğer Kurumlar Hasılatı |
+| 03 | 5 |  | Kurumlar Karları |
+| 03 | 5 | 1 | Döner Sermayeler |
+| 03 | 5 | 5 | Mahalli İdareler |
+| 03 | 5 | 9 | Diğer kurumlar karları |
+| 03 | 6 |  | Kira Gelirleri |
+| 03 | 6 | 1 | Taşınmaz Kiraları |
+| 03 | 6 | 2 | Taşınır Kiraları |
+| 03 | 9 |  | Diğer Teşebbüs ve Mülkiyet Gelirleri |
+| 03 | 9 | 9 | Diğer Gelirler |
+| 04 |  |  | Alınan Bağış ve Yardımlar ile Özel Gelirler |
+| 04 | 1 |  | Yurt Dışından Alınan Bağış ve Yardımlar |
+| 04 | 1 | 1 | Cari |
+| 04 | 1 | 2 | Sermaye |
+| 04 | 2 |  | Merkezi Yönetim Bütçesine Dahil İdarelerden Alınan Bağış ve Yardımlar |
+| 04 | 2 | 1 | Cari |
+| 04 | 2 | 2 | Sermaye |
+| 04 | 3 |  | Diğer İdarelerden Alınan Bağış ve Yardımlar |
+| 04 | 3 | 1 | Cari |
+| 04 | 3 | 2 | Sermaye |
+| 04 | 4 |  | Kurumlardan ve Kişilerden Alınan Yardım ve Bağışlar |
+| 04 | 4 | 1 | Cari |
+| 04 | 4 | 2 | Sermaye |
+| 04 | 5 |  | Proje Yardımları |
+| 04 | 5 | 1 | Cari |
+| 04 | 5 | 2 | Sermaye |
+| 04 | 6 |  | Özel Gelirler |
+| 04 | 6 | 1 | Genel Bütçeli İdarelere Ait Özel Gelirler |
+| 05 |  |  | Diğer Gelirler |
+| 05 | 1 |  | Faiz Gelirleri |
+| 05 | 1 | 1 | Dış Borcun İkrazından Doğan Alacaklar Faizleri |
+| 05 | 1 | 2 | Para Piyasası Nakit İşlemleri Alacakları Faizleri |
+| 05 | 1 | 3 | Kurumca Verilen Borçlardan Alacakların Faizleri |
+| 05 | 1 | 4 | Takipteki Kurum Alacakları Faizleri |
+| 05 | 1 | 5 | Menkul Kıymet ve Gecikmiş Ödemeler Faizleri |
+| 05 | 1 | 6 | Borçlanma Senedi Geçmiş Gün Faizleri |
+| 05 | 1 | 7 | Borçlanma Senedi Primli Satış Geliri |
+| 05 | 1 | 8 | Vergi, Resim ve Harç Gecikme Faizleri |
+| 05 | 1 | 9 | Diğer Faizler |
+| 05 | 2 |  | Kişi ve Kurumlardan Alınan Paylar |
+| 05 | 2 | 1 | Devlet Payları |
+| 05 | 2 | 2 | Vergi ve Harç Gelirlerinden Alınan Paylar |
+| 05 | 2 | 3 | Yönetim Giderlerine Katılma Payları |
+| 05 | 2 | 4 | Kamu Harcamalarına Katılma Payları |
+| 05 | 2 | 5 | Genel Bütçeli İdarelere Ait Paylar |
+| 05 | 2 | 6 | Özel Bütçeli İdarelere Ait Paylar |
+| 05 | 2 | 7 | Düzenleyici ve Denetleyici Kurullara Ait Paylar |
+| 05 | 2 | 8 | Mahalli İdarelere Ait Paylar |
+| 05 | 2 | 9 | Diğer Paylar |
+| 05 | 3 |  | Para Cezaları |
+| 05 | 3 | 1 | Yargı Para Cezaları |
+| 05 | 3 | 2 | İdari Para Cezaları |
+| 05 | 3 | 3 | Pay Ayrılan İdari Para Cezaları |
+| 05 | 3 | 4 | Vergi Cezaları |
+| 05 | 3 | 9 | Diğer Para Cezaları |
+| 05 | 9 |  | Diğer Çeşitli Gelirler |
+| 05 | 9 | 1 | Diğer Çeşitli Gelirler |
+| 6 |  |  | Sermaye Gelirleri |
+| 6 | 1 |  | Taşınmaz Satış Gelirleri |
+| 6 | 1 | 1 | Lojman Satış Gelirleri |
+| 6 | 1 | 2 | Sosyal Tesis Satış Gelirleri |
+| 6 | 1 | 3 | Diğer Bina Satış Gelirleri |
+| 6 | 1 | 4 | Arazi Satışı |
+| 6 | 1 | 5 | Arsa Satışı |
+| 6 | 1 | 9 | Diğer Taşınmaz Satış Gelirleri |
+| 6 | 2 |  | Taşınır Satış Gelirleri |
+| 6 | 2 | 1 | Taşınır Satış Gelirleri |
+| 6 | 2 | 2 | Taşıt Satış Gelirleri |
+| 6 | 2 | 3 | Stok Satış Gelirleri |
+| 6 | 2 | 9 | Diğer Taşınır Satış Gelirleri |
+| 6 | 3 |  | Menkul Kıymet ve Varlık Satış Gelirleri |
+| 6 | 3 | 1 | Tahvil Senet ve Bonolar |
+| 6 | 3 | 2 | Altın |
+| 6 | 3 | 3 | Altın Dışındaki Kıymetli Madenler |
+| 6 | 3 | 4 | Konvertibl Olmayan Yabancı Paralar |
+| 6 | 3 | 9 | Diğer Çeşitli Menkul Varlıklar |
+| 6 | 9 |  | Diğer Sermaye Satış Gelirleri |
+| 6 | 9 | 1 | Enerji Dağıtım ve Santralları Devri Geliri |
+| 6 | 9 | 2 | Telekom Hisse Satış Geliri |
+| 6 | 9 | 9 | Diğer Sermaye Satış Gelirleri |
+| 8 |  |  | Alacaklardan Tahsilat |
+| 8 | 1 |  | Yurtiçi Alacaklardan Tahsilat |
+| 8 | 1 | 1 | Genel Bütçeli İdarelerden |
+| 8 | 1 | 2 | Özel Bütçeli İdarelerden |
+| 8 | 1 | 3 | Düzenleyici ve Denetleyici Kurumlardan |
+| 8 | 1 | 4 | Sosyal Güvenlik Kurumlarından |
+| 8 | 1 | 5 | Mahalli İdarelerden |
+| 8 | 1 | 6 | Kamu Teşebbüslerinden, Döner Sermayelerden, Fonlardan ve Mali Kurumlardan |
+| 8 | 1 | 7 | Yüksek Öğretim Kurumlarından |
+| 8 | 1 | 9 | Diğer Yurtiçi Alacaklardan Tahsilat |
+| 8 | 2 |  | Yurtdışı Alacaklardan Tahsilat |
+| 8 | 2 | 1 | Dış Ülkelere Yapılan Yardımlardan Tahsilat |
+| 8 | 2 | 2 | Uluslararası Kuruluşlara Yapılacak Ödemelerden Tahsilat |
+| 8 | 2 | 3 | Uluslarüstü Kuruluşlardan Tahsilat |
+| 8 | 2 | 4 | Dışarıya Verilen Diğer Borçlardan Tahsilat |
+| 09 |  |  | Red ve İadeler (-) |
+| 09 | 1 |  | Vergi Gelirleri |
+| 09 | 1 | 1 | Gelir ve  Kazanç Üzerinden Alınan Vergiler |
+| 09 | 1 | 2 | Mülkiyet Üzerinden Alınan Vergiler |
+| 09 | 1 | 3 | Dahilde Alınan Mal ve Hizmet Vergileri |
+| 09 | 1 | 4 | Uluslararası Ticaret ve Muamelelerden Alınan Vergiler |
+| 09 | 1 | 5 | Damga Vergisi |
+| 09 | 1 | 6 | Harçlar |
+| 09 | 1 | 9 | Başka Yerde Sınıflandırılmayan Vergiler |
+| 09 | 2 |  | Sosyal Güvenlik Gelirleri |
+| 09 | 2 | 1 | Genel Bütçeli İdarelerden |
+| 09 | 2 | 2 | Özel Bütçeli İdarelerden |
+| 09 | 2 | 3 | Düzenleyici ve Denetleyici Kurumlardan |
+| 09 | 2 | 4 | Sosyal Güvenlik Kurumlarından |
+| 09 | 2 | 5 | Mahalli İdarelerden |
+| 09 | 2 | 6 | Diğer İşverenlerden |
+| 09 | 2 | 7 | Çalışanlardan |
+| 09 | 2 | 8 | Kendi işine sahip olanlardan veya çalışmayanlardan |
+| 09 | 2 | 9 | Ayırımı yapılamayan diğer sosyal güvenlik payları |
+| 09 | 3 |  | Teşebbüs ve Mülkiyet Gelirleri |
+| 09 | 3 | 1 | Mal ve Hizmet Satış Gelirleri |
+| 09 | 3 | 2 | Malların kullanma veya faaliyette bulunma izni gelirleri |
+| 09 | 3 | 3 | KİT ve Kamu Bankaları Gelirleri |
+| 09 | 3 | 4 | Kurumlar Hasılatı |
+| 09 | 3 | 5 | Kurumlar Karları |
+| 09 | 3 | 6 | Kira Gelirleri |
+| 09 | 3 | 9 | Diğer Teşebbüs ve Mülkiyet Gelirleri |
+| 09 | 4 |  | Alınan Bağış ve Yardımlar ile Özel Gelirler |
+| 09 | 4 | 1 | Yurt Dışından Alınan Bağış ve Yardımlar |
+| 09 | 4 | 2 | Merkezi Yönetim Bütçesine Dahil İdarelerden Alınan Bağış ve Yardımlar |
+| 09 | 4 | 3 | Diğer İdarelerden Alınan Bağış ve Yardımlar |
+| 09 | 4 | 4 | Kurumlardan ve Kişilerden Alınan Yardım ve Bağışlar |
+| 09 | 4 | 5 | Proje Yardımları |
+| 09 | 4 | 6 | Özel Gelirler |
+| 09 | 5 |  | Diğer Gelirler |
+| 09 | 5 | 1 | Faiz Gelirleri |
+| 09 | 5 | 2 | Kişi ve Kurumlardan Alınan Paylar |
+| 09 | 5 | 3 | Para Cezaları |
+| 09 | 5 | 9 | Diğer Çeşitli Gelirler |
+| 09 | 6 |  | Sermaye Gelirleri |
+| 09 | 6 | 1 | Taşınmaz Satış Gelirleri |
+| 09 | 6 | 2 | Taşınır Satış Gelirleri |
+| 09 | 6 | 3 | Menkul Kıymet ve Varlık Satış Gelirleri |
+| 09 | 6 | 9 | Diğer Sermaye Satış Gelirleri |
+
+## Sayfa: ES 5D
+
+| S1 | S2 | S3 | S4 | S5 |
+|---|---|---|---|---|
+|  |  |  |  | ES-5/D |
+| ANALİTİK BÜTÇE SINIFLANDIRMASI DÖRDÜNCÜ DÜZEY GELİR KODLARI |  |  |  |  |
+| I | II | III | IV | GELİRİN EKONOMİK KODLAMASI |
+| 01 |  |  |  | Vergi Gelirleri |
+| 01 | 1 |  |  | Gelir ve  Kazanç Üzerinden Alınan Vergiler |
+| 01 | 1 | 1 |  | Gelir Vergisi |
+| 01 | 1 | 1 | 01 | Beyana Dayanan Gelir Vergisi |
+| 01 | 1 | 1 | 02 | Basit Usulde Gelir Vergisi |
+| 01 | 1 | 1 | 03 | Gelir Vergisi Tevkifatı |
+| 01 | 1 | 1 | 04 | Gelir Geçici Vergisi |
+| 01 | 1 | 2 |  | Kurumlar Vergisi |
+| 01 | 1 | 2 | 01 | Beyana Dayanan Kurumlar Vergisi |
+| 01 | 1 | 2 | 02 | Kurumlar Vergisi Tevkifatı |
+| 01 | 1 | 2 | 03 | Kurumlar Geçici Vergisi |
+| 01 | 2 |  |  | Mülkiyet Üzerinden Alınan Vergiler |
+| 01 | 2 | 1 |  | Veraset ve İntikal Vergisi |
+| 01 | 2 | 1 | 01 | Veraset ve İntikal Vergisi |
+| 01 | 2 | 2 |  | Motorlu Taşıtlar Vergisi |
+| 01 | 2 | 2 | 01 | Motorlu Taşıtlar Vergisi |
+| 01 | 2 | 9 |  | Mülkiyet Üzerinden Alınan Diğer Vergiler |
+| 01 | 2 | 9 | 51 | Bina Vergisi |
+| 01 | 2 | 9 | 52 | Arsa Vergisi |
+| 01 | 2 | 9 | 53 | Arazi Vergisi |
+| 01 | 2 | 9 | 54 | Çevre Temizlik Vergisi |
+| 01 | 3 |  |  | Dahilde Alınan Mal ve Hizmet Vergileri |
+| 01 | 3 | 1 |  | Dahilde Alınan Katma Değer Vergisi |
+| 01 | 3 | 1 | 01 | Beyana Dayanan KDV |
+| 01 | 3 | 1 | 02 | Tevkif  Suretiyle Kesilen KDV |
+| 01 | 3 | 2 |  | Özel Tüketim Vergisi |
+| 01 | 3 | 2 | 01 | Petrol ve Doğalgaz Ürünleri |
+| 01 | 3 | 2 | 02 | Motorlu Taşıt Araçları |
+| 01 | 3 | 2 | 03 | Alkollü İçkiler |
+| 01 | 3 | 2 | 04 | Tütün Mamülleri |
+| 01 | 3 | 2 | 05 | Kolalı Gazozlar |
+| 01 | 3 | 2 | 06 | Dayanıklı Tüketim ve Diğer Mallar |
+| 01 | 3 | 2 | 51 | Haberleşme Vergisi |
+| 01 | 3 | 2 | 52 | Elektrik ve Havagazı Tüketim Vergisi |
+| 01 | 3 | 3 |  | Banka ve Sigorta Muameleleri Vergisi |
+| 01 | 3 | 3 | 01 | Banka ve Sigorta Muameleleri Vergisi |
+| 01 | 3 | 4 |  | Şans Oyunları Vergisi |
+| 01 | 3 | 4 | 01 | Şans Oyunları Vergisi |
+| 01 | 3 | 5 |  | Özel İletişim Vergisi |
+| 01 | 3 | 5 | 01 | Özel İletişim Vergisi |
+| 01 | 3 | 9 |  | Dahilde Alınan Diğer Mal ve Hizmet Vergileri |
+| 01 | 3 | 9 | 51 | Eğlence Vergisi |
+| 01 | 3 | 9 | 52 | Yangın Sigortası Vergisi |
+| 01 | 3 | 9 | 53 | İlan ve Reklam Vergisi |
+| 01 | 4 |  |  | Uluslararası Ticaret ve Muamelelerden Alınan Vergiler |
+| 01 | 4 | 1 |  | Gümrük Vergileri |
+| 01 | 4 | 1 | 01 | Gümrük Vergileri |
+| 01 | 4 | 1 | 02 | Ek Mali Yükümlülük |
+| 01 | 4 | 2 |  | İthalde Alınan Katma Değer Vergisi |
+| 01 | 4 | 2 | 01 | İthalde Alınan Katma Değer Vergisi |
+| 01 | 4 | 3 |  | Diğer Dış Ticaret Gelirleri |
+| 01 | 4 | 3 | 01 | Diğer Dış Ticaret Gelirleri |
+| 01 | 5 |  |  | Damga Vergisi |
+| 01 | 5 | 1 |  | Damga Vergisi |
+| 01 | 5 | 1 | 01 | Damga Vergisi |
+| 01 | 5 | 2 |  | Eğitime Katkı Payı Ayrılması Gereken Damga Vergileri |
+| 01 | 5 | 2 | 01 | Eğitime Katkı Payı Ayrılması Gereken Damga Vergileri |
+| 01 | 6 |  |  | Harçlar |
+| 01 | 6 | 1 |  | Yargı Harçları |
+| 01 | 6 | 1 | 01 | Ticaret Sicil Harçları |
+| 01 | 6 | 1 | 02 | Esnaf  Sicil Harçları |
+| 01 | 6 | 1 | 99 | Diğer Yargı Harçları |
+| 01 | 6 | 2 |  | Noter Harçları |
+| 01 | 6 | 2 | 01 | Noter Harçları |
+| 01 | 6 | 3 |  | Vergi Yargısı Harçları |
+| 01 | 6 | 3 | 01 | Vergi Yargısı Harçları |
+| 01 | 6 | 4 |  | Tapu Harçları |
+| 01 | 6 | 4 | 01 | Tapu Harçları |
+| 01 | 6 | 5 |  | Pasaport ve Konsolosluk Harçları |
+| 01 | 6 | 5 | 01 | Pasaport ve Konsolosluk Harçları |
+| 01 | 6 | 6 |  | Gemi ve Liman Harçları |
+| 01 | 6 | 6 | 01 | Gemi ve Liman Harçları |
+| 01 | 6 | 7 |  | İmtiyazname, Ruhsatname ve Diploma Harçları |
+| 01 | 6 | 7 | 01 | Avcılık Belgesi Harçları |
+| 01 | 6 | 7 | 99 | Diğer İmtiyazname, Ruhsatname ve Diploma Harçları |
+| 01 | 6 | 8 |  | Trafik Harçları |
+| 01 | 6 | 8 | 01 | Trafik Harçları |
+| 1 | 6 | 9 |  | Diğer Harçlar |
+| 01 | 6 | 9 | 01 | Yurtdışı Çıkış Harcı |
+| 01 | 6 | 9 | 02 | Eğitime Katkı Payı  Ayrılması Gereken Harçlar |
+| 01 | 6 | 9 | 03 | Özel Güvenlik Harçları |
+| 01 | 6 | 9 | 49 | Gemi Sağlık Resmi |
+| 01 | 6 | 9 | 51 | Bina İnşaat Harcı |
+| 01 | 6 | 9 | 52 | Hayvan Kesimi Muayene ve Denetleme Harcı |
+| 01 | 6 | 9 | 53 | İşgal Harcı |
+| 01 | 6 | 9 | 54 | İşyeri Açma İzni Harcı |
+| 01 | 6 | 9 | 55 | Kaynak Suları Harcı |
+| 01 | 6 | 9 | 56 | Ölçü ve Tartı Aletleri Muayene Harcı |
+| 01 | 6 | 9 | 57 | Tatil Günlerinde Çalışma Ruhsatı Harcı |
+| 01 | 6 | 9 | 58 | Tellallık Harcı |
+| 01 | 6 | 9 | 59 | Toptancı Hali Resmi |
+| 01 | 6 | 9 | 60 | Yapı Kullanma İzni Harcı |
+| 01 | 6 | 9 | 99 | Diğer Harçlar |
+| 01 | 9 |  |  | Başka Yerde Sınıflandırılmayan Vergiler |
+| 01 | 9 | 1 |  | Kaldırılan Vergi Artıkları |
+| 1 | 9 | 1 | 01 | Kaldırılan Vergi Artıkları |
+| 01 | 9 | 9 |  | Başka Yerde Sınıflandırılmayan Diğer Vergiler |
+| 01 | 9 | 9 | 99 | Başka Yerde Sınıflandırılmayan Diğer Vergiler |
+| 02 |  |  |  | Sosyal Güvenlik Gelirleri |
+| 02 | 1 |  |  | Genel Bütçeli İdarelerden |
+| 02 | 1 | 1 |  | Emekli Keseneği Karşılığı |
+| 02 | 1 | 1 | 01 | Emekli Keseneği Karşılığı |
+| 02 | 1 | 4 |  | Fiili ve İtibari Hizmet Zammı |
+| 02 | 1 | 4 | 01 | Fiili ve İtibari Hizmet Zammı |
+| 02 | 1 | 6 |  | Ek Karşılık |
+| 02 | 1 | 6 | 01 | Ek Karşılık |
+| 02 | 2 |  |  | Özel Bütçeli İdarelerden |
+| 02 | 2 | 1 |  | Emekli Keseneği Karşılığı |
+| 02 | 2 | 1 | 01 | Emekli Keseneği Karşılığı |
+| 02 | 2 | 4 |  | Fiili ve İtibari Hizmet Zammı |
+| 02 | 2 | 4 | 01 | Fiili ve İtibari Hizmet Zammı |
+| 02 | 2 | 6 |  | Ek Karşılık |
+| 02 | 2 | 6 | 01 | Ek Karşılık |
+| 02 | 3 |  |  | Düzenleyici ve Denetleyici Kurumlardan |
+| 02 | 3 | 1 |  | Emekli Keseneği Karşılığı |
+| 02 | 3 | 1 | 01 | Emekli Keseneği Karşılığı |
+| 02 | 3 | 4 |  | Fiili ve İtibari Hizmet Zammı |
+| 02 | 3 | 4 | 01 | Fiili ve İtibari Hizmet Zammı |
+| 02 | 3 | 6 |  | Ek Karşılık |
+| 02 | 3 | 6 | 01 | Ek Karşılık |
+| 02 | 4 |  |  | Sosyal Güvenlik Kurumlarından |
+| 02 | 4 | 1 |  | Emekli Keseneği Karşılığı |
+| 02 | 4 | 1 | 01 | Emekli Keseneği Karşılığı |
+| 02 | 4 | 4 |  | Fiili ve İtibari Hizmet Zammı |
+| 02 | 4 | 4 | 01 | Fiili ve İtibari Hizmet Zammı |
+| 02 | 4 | 6 |  | Ek Karşılık |
+| 02 | 4 | 6 | 01 | Ek Karşılık |
+| 02 | 5 |  |  | Mahalli İdarelerden |
+| 02 | 5 | 1 |  | Emekli Keseneği Karşılığı |
+| 02 | 5 | 1 | 01 | Emekli Keseneği Karşılığı |
+| 02 | 5 | 4 |  | Fiili ve İtibari Hizmet Zammı |
+| 02 | 5 | 4 | 01 | Fiili ve İtibari Hizmet Zammı |
+| 02 | 5 | 6 |  | Ek Karşılık |
+| 02 | 5 | 6 | 01 | Ek Karşılık |
+| 02 | 6 |  |  | Diğer İşverenlerden |
+| 02 | 6 | 1 |  | Emekli Keseneği Karşılığı |
+| 02 | 6 | 1 | 01 | Emekli Keseneği Karşılığı |
+| 02 | 6 | 4 |  | Fiili ve İtibari Hizmet Zammı |
+| 02 | 6 | 4 | 01 | Fiili ve İtibari Hizmet Zammı |
+| 02 | 6 | 6 |  | Ek Karşılık |
+| 02 | 6 | 6 | 01 | Ek Karşılık |
+| 02 | 6 | 9 |  | Diğer |
+| 02 | 6 | 9 | 99 | Diğer |
+| 02 | 7 |  |  | Çalışanlardan |
+| 02 | 7 | 1 |  | Emekli Kesenekleri |
+| 02 | 7 | 1 | 01 | Emekli Kesenekleri |
+| 02 | 7 | 2 |  | Hizmet Borçlanması Gelirleri |
+| 02 | 7 | 2 | 01 | Hizmet Borçlanması Gelirleri |
+| 02 | 8 |  |  | Kendi işine sahip olanlardan veya çalışmayanlardan |
+| 02 | 8 | 1 |  | Kendi işine sahip olanlardan veya çalışmayanlardan |
+| 02 | 8 | 1 | 01 | Kendi işine sahip olanlardan veya çalışmayanlardan |
+| 02 | 9 |  |  | Ayırımı yapılamayan diğer sosyal güvenlik payları |
+| 02 | 9 | 1 |  | Ayırımı yapılamayan diğer sosyal güvenlik payları |
+| 02 | 9 | 1 | 26 | İş Kazası ve Meslek Hastalıkları Prim Gelirleri |
+| 02 | 9 | 1 | 27 | Hastalık Prim Gelirleri |
+| 02 | 9 | 1 | 28 | Analık Prim Gelirleri |
+| 02 | 9 | 1 | 29 | Malüllük, Yaşlılık ve Emeklilik Prim Gelirleri |
+| 02 | 9 | 1 | 30 | Sosyal Güvenlik Destek Prim Geliri |
+| 02 | 9 | 1 | 31 | Topluluk Sigortası |
+| 02 | 9 | 1 | 32 | İsteğe Bağlı Sigorta |
+| 02 | 9 | 1 | 33 | Tarım Sigortası |
+| 02 | 9 | 1 | 34 | Gelir ve Aylık Alanların Hastalık Sigortası Primleri |
+| 02 | 9 | 1 | 35 | İsviçre Prim Gelirleri |
+| 02 | 9 | 1 | 36 | Borçlanma Karşılığı Prim gelirleri |
+| 02 | 9 | 1 | 37 | Toptan Alınan Prim Tahsilatı |
+| 02 | 9 | 1 | 38 | Döviz Karşılığı Prim Gelirleri |
+| 02 | 9 | 1 | 39 | Hazinece Tamamlanan Prim Tahsilatı |
+| 02 | 9 | 1 | 99 | Ayırımı yapılamayan diğer sosyal güvenlik payları |
+| 03 |  |  |  | Teşebbüs ve Mülkiyet Gelirleri |
+| 03 | 1 |  |  | Mal ve Hizmet Satış Gelirleri |
+| 03 | 1 | 1 |  | Mal Satış Gelirleri |
+| 03 | 1 | 1 | 01 | Şartname, Basılı Evrak, Form Satış Gelirleri |
+| 03 | 1 | 1 | 02 | Kitap,Yayın vb. Satış Gelirleri |
+| 03 | 1 | 1 | 03 | Banka Çekleri Değerli Kağıt Bedelleri |
+| 03 | 1 | 1 | 04 | Diğer Değerli Kağıt Bedelleri |
+| 03 | 1 | 1 | 05 | Gemi Sağlık Cüzdanı Bedelleri |
+| 03 | 1 | 1 | 06 | Sağlık Karnesi Satışı |
+| 03 | 1 | 1 | 07 | İhale Bülteni Abone Geliri |
+| 03 | 1 | 1 | 99 | Diğer Mal Satış Gelirleri |
+| 03 | 1 | 2 |  | Hizmet Gelirleri |
+| 03 | 1 | 2 | 01 | Teftiş  ve denetleme ücret ve payları |
+| 03 | 1 | 2 | 02 | Muayene, denetim ve kontrol ücretleri |
+| 03 | 1 | 2 | 03 | Avukatlık Vekalet Ücreti Gelirleri |
+| 03 | 1 | 2 | 04 | Kurs, Toplantı, Seminer, Eğitim vb. Faaliyet Gelirleri |
+| 03 | 1 | 2 | 05 | Danışmanlık / Bilgilendirme Gelirleri |
+| 03 | 1 | 2 | 06 | Laboratuvar Deney ve Analiz Gelirleri |
+| 03 | 1 | 2 | 07 | Kalite Kontrol Hizmet Gelirleri |
+| 03 | 1 | 2 | 08 | Yol, Köprü ve Tünel Ücret Gelirleri |
+| 03 | 1 | 2 | 09 | İhaleye İlişkin Şikayetler İçin Alınan Bedeller |
+| 03 | 1 | 2 | 10 | Sportif faaliyet gelirleri |
+| 03 | 1 | 2 | 11 | İlan ve Reklam Gelirleri |
+| 03 | 1 | 2 | 12 | Gişe Gelirleri |
+| 03 | 1 | 2 | 13 | Ölçü ve Ayar Hizmet Gelirleri |
+| 03 | 1 | 2 | 14 | Çevre Kirliliğini Önleme Gelirleri |
+| 03 | 1 | 2 | 15 | Sivil Savunma Gelirleri |
+| 03 | 1 | 2 | 16 | Elektirik Enerjisi Gelirleri |
+| 03 | 1 | 2 | 17 | Serbest Bölge Gelirleri |
+| 03 | 1 | 2 | 18 | Kooperatifçiliği Tanıtım ve Eğitim Gelirleri |
+| 03 | 1 | 2 | 19 | Etüt ve Proje Gelirleri |
+| 03 | 1 | 2 | 20 | Patent Gelirleri |
+| 03 | 1 | 2 | 21 | Marka Gelirleri |
+| 03 | 1 | 2 | 22 | Faydalı Model Gelirleri |
+| 03 | 1 | 2 | 23 | Coğrafi İşaret Gelirleri |
+| 03 | 1 | 2 | 24 | Endüstriyel Tasarım Gelirleri |
+| 03 | 1 | 2 | 25 | Entegre Devre Topografya Gelirleri |
+| 03 | 1 | 2 | 26 | Radyoaktivite, Radyasyon Ölçüm ve Denetim Hizmetleri |
+| 03 | 1 | 2 | 27 | Akreditasyon Hizmeti Gelirleri |
+| 03 | 1 | 2 | 28 | Sergi ve Fuar Gelirleri |
+| 03 | 1 | 2 | 29 | Örgün ve Yaygın Öğretimden Elde Edilen Gelirler |
+| 03 | 1 | 2 | 30 | Sınav, Kayıt ve Bunlara İlişkin Diğer Hizmet Gelirleri |
+| 03 | 1 | 2 | 31 | İkinci Öğretimden Elde Edilen Gelirler |
+| 03 | 1 | 2 | 32 | Yaz Okulu Gelirleri |
+| 03 | 1 | 2 | 33 | Tezsiz Yüksek Lisans Gelirleri |
+| 03 | 1 | 2 | 34 | Tezli Yüksek Lisans Gelirleri |
+| 03 | 1 | 2 | 35 | Doktora Gelirleri |
+| 03 | 1 | 2 | 36 | Sosyal Tesis İşletme Gelirleri |
+| 03 | 1 | 2 | 37 | Kantin Kafeterya İşletme Gelirleri |
+| 03 | 1 | 2 | 38 | Yurt Yatak Ücreti Gelirleri |
+| 03 | 1 | 2 | 39 | İhale İlan Yayın Geliri |
+| 03 | 1 | 2 | 40 | Otopark İşletmesi Gelirleri |
+| 03 | 1 | 2 | 51 | Çevre ve Esenlik Hizmetlerine İlişkin Gelirler |
+| 03 | 1 | 2 | 52 | Doğalgaz Hizmetlerine İlişkin Gelirler |
+| 03 | 1 | 2 | 53 | Eğitim Hizmetlerine İlişkin Gelirler |
+| 03 | 1 | 2 | 54 | Ekonomik Hizmetlere İlişkin Gelirler |
+| 03 | 1 | 2 | 55 | Kültürel Hizmetlere İlişkin Gelirler |
+| 03 | 1 | 2 | 56 | Sağlık Hizmetlerine İlişkin Gelirler |
+| 03 | 1 | 2 | 57 | Sosyal Hizmetlere İlişkin Gelirler |
+| 03 | 1 | 2 | 58 | Su Hizmetlerine İlişkin Gelirler |
+| 03 | 1 | 2 | 59 | Ulaştırma Hizmetlerine İlişkin Gelirler |
+| 03 | 1 | 2 | 60 | Tarımsal Hizmetlere İlişkin Gelirler |
+| 03 | 1 | 2 | 99 | Diğer hizmet gelirleri |
+| 03 | 2 |  |  | Malların kullanma veya faaliyette bulunma izni  gelirleri |
+| 03 | 2 | 1 |  | Malların kullanma veya faaliyette bulunma izni  gelirleri |
+| 03 | 2 | 1 | 01 | RTÜK lisans ücreti |
+| 03 | 2 | 1 | 02 | RTÜK yayın izni ücreti |
+| 03 | 2 | 1 | 03 | Sağlık Malzeme Hizmetleri Ruhsat Bedeli |
+| 03 | 2 | 1 | 04 | Yatırımları Teşvik Gelirleri |
+| 03 | 2 | 1 | 05 | Radyasyon kaynakları İle İlgili İzin Gelirleri |
+| 03 | 2 | 1 | 06 | Atom Enerjisi Lisans Gelirleri |
+| 03 | 2 | 1 | 07 | İletişim Araçları Ruhsatname ve Sertifika Ücretleri |
+| 03 | 2 | 1 | 08 | İletişim Araçları Kullanım Ücretleri |
+| 03 | 2 | 1 | 09 | Sermaye Piyasası Araçları Kayıt Ücretleri |
+| 03 | 2 | 1 | 10 | Elektrik Piyasası Lisans Gelirleri |
+| 03 | 2 | 1 | 11 | Doğalgaz Piyasası Lisans ve Sertifika Gelirleri |
+| 03 | 2 | 1 | 12 | Petrol Piyasası Lisans Gelirleri |
+| 03 | 2 | 1 | 13 | LPG Piyasası Lisans Gelirleri |
+| 03 | 2 | 1 | 14 | TV Yıllık Kanal Tahsis Bedeli |
+| 03 | 2 | 1 | 15 | Radyo Yıllık Frekans Tahsis Bedeli |
+| 03 | 2 | 1 | 16 | Tütün Piyasası İzin vb. Gelirleri |
+| 03 | 2 | 1 | 17 | Tütün Mamülleri Piyasası İzin vb. Gelirleri |
+| 03 | 2 | 1 | 18 | Alkollü İçkiler Piyasası İzin vb. Gelirleri |
+| 03 | 2 | 1 | 99 | Malların kullanma veya faaliyette bulunma iznine ilişkin diğer gelirler |
+| 03 | 3 |  |  | KİT ve Kamu Bankaları Gelirleri |
+| 03 | 3 | 1 |  | Hazine Portföyü ve İştirak Gelirleri |
+| 03 | 3 | 1 | 01 | KİT'den Elde Edilen Gelirler |
+| 03 | 3 | 1 | 02 | İştirak Gelirleri |
+| 03 | 3 | 1 | 03 | Yeniden Değerlendirme Farkları |
+| 03 | 3 | 1 | 04 | 2.Tip Telekomünikasyon Ruhsatı ve Genel İzin Gelirleri |
+| 03 | 3 | 1 | 05 | Kamu Bankalarından Elde Edilen Temettü Gelirleri |
+| 03 | 3 | 1 | 99 | Diğer Hazine Portföyü ve İştirak Gelirleri |
+| 03 | 3 | 2 |  | KİT ve İDT'lerden Sağlanan Gelirler |
+| 03 | 3 | 2 | 01 | Devlet Hava Mey. İşl. Genel Müdürlüğü'nden |
+| 03 | 3 | 2 | 02 | Devlet Malzeme Ofisi Genel Müdürlüğünden |
+| 03 | 3 | 2 | 03 | Kıyı Emniyeti ve Gemi Kurtarma İşletmeleri Genel Müdürlüğü'nden |
+| 03 | 3 | 2 | 04 | Türkiye Petrolleri Anonim Ortaklığı'ndan |
+| 03 | 3 | 2 | 99 | Diğer KİT ve İDT'lerden Sağlanan Gelirler |
+| 03 | 4 |  |  | Kurumlar Hasılatı |
+| 03 | 4 | 1 |  | Genel Bütçeli İdareler Kurumlar Hasılatı |
+| 03 | 4 | 1 | 01 | Resmi Basımevleri, Okullar Kurumlar Hasılatı |
+| 03 | 4 | 1 | 99 | Diğer |
+| 03 | 4 | 5 |  | Mahalli İdareler Kurumlar Hasılatı |
+| 03 | 4 | 5 | 51 | Çevre ve Esenlik Hizmetlerine İlişkin Kurumlar Hasılatı |
+| 03 | 4 | 5 | 52 | Doğalgaz Hizmetlerine İlişkin Kurumlar Hasılatı |
+| 03 | 4 | 5 | 53 | Eğitim Hizmetlerine İlişkin Kurumlar Hasılatı |
+| 03 | 4 | 5 | 54 | Ekonomik Hizmetlere İlişkin Kurumlar Hasılatı |
+| 03 | 4 | 5 | 55 | Kültürel Hizmetlere İlişkin Kurumlar Hasılatı |
+| 03 | 4 | 5 | 56 | Sağlık Hizmetlerine İlişkin Kurumlar Hasılatı |
+| 03 | 4 | 5 | 57 | Sosyal Hizmetlere İlişkin Kurumlar Hasılatı |
+| 03 | 4 | 5 | 58 | Su Hizmetlerine İlişkin Kurumlar Hasılatı |
+| 03 | 4 | 5 | 59 | Ulaştırma Hizmetlerine İlişkin Kurumlar Hasılatı |
+| 03 | 4 | 5 | 60 | Tarımsal Hizmetlere İlişkin Kurumlar Hasılatı |
+| 03 | 4 | 9 |  | Diğer Kurumlar Hasılatı |
+| 03 | 4 | 9 | 99 | Diğer Kurumlar Hasılatı |
+| 03 | 5 |  |  | Kurumlar Karları |
+| 03 | 5 | 1 |  | Döner Sermayeler |
+| 03 | 5 | 1 | 01 | Döner Sermayelerin Aylık Gayrisafi Hasılatından Aktarmalar |
+| 03 | 5 | 1 | 02 | Döner Sermayelerin Yılsonu Karlarından Aktarmalar |
+| 03 | 5 | 5 |  | Mahalli İdareler |
+| 03 | 5 | 5 | 51 | Çevre ve Esenlik Hizmetlerine İlişkin Kurumların Karları |
+| 03 | 5 | 5 | 52 | Doğalgaz Hizmetlerine İlişkin Kurumların Karları |
+| 03 | 5 | 5 | 53 | Eğitim Hizmetlerine İlişkin Kurumların Karları |
+| 03 | 5 | 5 | 54 | Ekonomik Hizmetlere İlişkin Kurumların Karları |
+| 03 | 5 | 5 | 55 | Kültürel Hizmetlere İlişkin Kurumların Karları |
+| 03 | 5 | 5 | 56 | Sağlık Hizmetlerine İlişkin Kurumların Karları |
+| 03 | 5 | 5 | 57 | Sosyal Hizmetlere İlişkin Kurumların Karları |
+| 03 | 5 | 5 | 58 | Su Hizmetlerine İlişkin Kurumların Karları |
+| 03 | 5 | 5 | 59 | Ulaştırma Hizmetlerine İlişkin Kurumların Karları |
+| 03 | 5 | 5 | 60 | Tarımsal Hizmetlere İlişkin Kurumların Karları |
+| 03 | 5 | 9 |  | Diğer kurumlar karları |
+| 03 | 5 | 9 | 99 | Diğer kurumlar karları |
+| 03 | 6 |  |  | Kira Gelirleri |
+| 03 | 6 | 1 |  | Taşınmaz Kiraları |
+| 03 | 6 | 1 | 01 | Lojman Kira Gelirleri |
+| 03 | 6 | 1 | 02 | Ecrimisil Gelirleri |
+| 03 | 6 | 1 | 03 | Sosyal Tesis Kira Gelirleri |
+| 03 | 6 | 1 | 04 | Spor Tesisi Kira Gelirleri |
+| 03 | 6 | 1 | 05 | Kültür Amaçlı Tesis Kira Gelirleri |
+| 03 | 6 | 1 | 99 | Diğer Taşınmaz Kira Gelirleri |
+| 03 | 6 | 2 |  | Taşınır Kiraları |
+| 03 | 6 | 2 | 01 | Taşınır Kira Gelirleri |
+| 03 | 9 |  |  | Diğer Teşebbüs ve Mülkiyet Gelirleri |
+| 03 | 9 | 9 |  | Diğer Gelirler |
+| 03 | 9 | 9 | 01 | Para Basımı Gelirleri |
+| 03 | 9 | 9 | 02 | İşletme Mükelleflerinden Tahsil Olunan Amortisman Ücretleri |
+| 03 | 9 | 9 | 03 | Masraf Karşılıkları |
+| 03 | 9 | 9 | 04 | Yurt Dışı Dövizli Askerlik Gelirleri |
+| 03 | 9 | 9 | 05 | Tarımsal Amaçlı Kooperatif Kredi Dönüş Gelirleri |
+| 03 | 9 | 9 | 99 | Diğer Çeşitli Teşebbüs ve Mülkiyet Gelirleri |
+| 04 |  |  |  | Alınan Bağış ve Yardımlar ile Özel Gelirler |
+| 04 | 1 |  |  | Yurt Dışından Alınan Bağış ve Yardımlar |
+| 04 | 1 | 1 |  | Cari |
+| 04 | 1 | 1 | 01 | AB' den Alınan Bağış ve Yardımlar |
+| 04 | 1 | 1 | 02 | Dünya Bankasından Alınan Bağış ve Yardımlar |
+| 04 | 1 | 1 | 03 | Merkez Bankasındaki 34 No'lu NATO hesabından Hazineye devrolunacak miktar |
+| 04 | 1 | 1 | 99 | Yurtdışından Alınan Diğer Bağış ve Yardımlar |
+| 04 | 1 | 2 |  | Sermaye |
+| 04 | 1 | 2 | 01 | AB' den Alınan Bağış ve Yardımlar |
+| 04 | 1 | 2 | 02 | Dünya Bankasından Alınan Bağış ve Yardımlar |
+| 04 | 1 | 2 | 03 | Merkez Bankasındaki 34 No'lu NATO hesabından Hazineye devrolunacak miktar |
+| 04 | 1 | 2 | 99 | Yurtdışından Alınan Diğer Bağış ve Yardımlar |
+| 04 | 2 |  |  | Merkezi Yönetim Bütçesine Dahil İdarelerden Alınan Bağış ve Yardımlar |
+| 04 | 2 | 1 |  | Cari |
+| 04 | 2 | 1 | 01 | Hazine yardımı |
+| 04 | 2 | 1 | 51 | Muhtar ödenekleri için genel bütçeden alınan |
+| 04 | 2 | 1 | 99 | Cari nitelikli diğer işler için genel bütçeden alınan |
+| 04 | 2 | 2 |  | Sermaye |
+| 04 | 2 | 2 | 01 | Hazine yardımı |
+| 04 | 2 | 2 | 51 | Alt yapı hizmetleri için genel bütçeden alınan |
+| 04 | 2 | 2 | 52 | Eğitim hizmetleri için genel bütçeden alınan |
+| 04 | 2 | 2 | 99 | Sermaye nitelikli diğer işler için genel bütçeden alınan |
+| 04 | 3 |  |  | Diğer İdarelerden Alınan Bağış ve Yardımlar |
+| 04 | 3 | 1 |  | Cari |
+| 04 | 3 | 1 | 01 | Sosyal Güvenlik Kurumlarından Alınan Bağış ve Yardımlar |
+| 04 | 3 | 1 | 02 | Mahalli İdarelerden Alınan Bağış ve Yardımlar |
+| 04 | 3 | 1 | 03 | Diğerlerinden Alınan Bağış ve Yardımlar |
+| 04 | 3 | 2 |  | Sermaye |
+| 04 | 3 | 2 | 01 | Sosyal Güvenlik Kurumlarından Alınan Bağış ve Yardımlar |
+| 04 | 3 | 2 | 02 | Mahalli İdarelerden Alınan Bağış ve Yardımlar |
+| 04 | 3 | 2 | 03 | Diğerlerinden Alınan Bağış ve Yardımlar |
+| 04 | 4 |  |  | Kurumlardan ve Kişilerden Alınan Yardım ve Bağışlar |
+| 04 | 4 | 1 |  | Cari |
+| 04 | 4 | 1 | 01 | Kurumlardan alınan Bağış ve Yadımlar |
+| 04 | 4 | 1 | 02 | Kişilerden alınan Bağış ve Yadımlar |
+| 04 | 4 | 2 |  | Sermaye |
+| 04 | 4 | 2 | 01 | Kurumlardan alınan Bağış ve Yadımlar |
+| 04 | 4 | 2 | 02 | Kişilerden alınan Bağış ve Yadımlar |
+| 04 | 5 |  |  | Proje Yardımları |
+| 04 | 5 | 1 |  | Cari |
+| 04 | 5 | 1 | 01 | Genel Bütçeli İdarelerden Alınan Proje Yardımları |
+| 04 | 5 | 1 | 02 | Özel Bütçeli İdarelerden Alınan Proje Yardımları |
+| 04 | 5 | 1 | 03 | Düzenleyici ve Denetleyici Kurumlardan Alınan Proje Yardımları |
+| 04 | 5 | 1 | 04 | Sosyal Güvenlik Kurumlarından Alınan Proje Yardımları |
+| 04 | 5 | 1 | 05 | Mahalli İdarelerden Alınan Proje Yardımları |
+| 04 | 5 | 1 | 09 | Diğerlerinden Alınan Proje Yardımları |
+| 04 | 5 | 2 |  | Sermaye |
+| 04 | 5 | 2 | 01 | Genel Bütçeli İdarelerden Alınan Proje Yardımları |
+| 04 | 5 | 2 | 02 | Özel Bütçeli İdarelerden Alınan Proje Yardımları |
+| 04 | 5 | 2 | 03 | Düzenleyici ve Denetleyici Kurumlardan Alınan Proje Yardımları |
+| 04 | 5 | 2 | 04 | Sosyal Güvenlik Kurumlarından Alınan Proje Yardımları |
+| 04 | 5 | 2 | 05 | Mahalli İdarelerden Alınan Proje Yardımları |
+| 04 | 5 | 2 | 09 | Diğerlerinden Alınan Proje Yardımları |
+| 04 | 6 |  |  | Özel Gelirler |
+| 04 | 6 | 1 |  | Genel Bütçeli İdarelere Ait Özel Gelirler |
+| 04 | 6 | 1 | 01 | İç ve Dış Tanıtım Gelirleri |
+| 04 | 6 | 1 | 02 | Harita ve Kadastro Bedeli |
+| 04 | 6 | 1 | 03 | Saray Köşk ve Kasır Gelirler |
+| 04 | 6 | 1 | 04 | Basılı Kağıt ve Plaka Satış Gelirleri |
+| 04 | 6 | 1 | 05 | Nato Anlaşma Karşılıkları |
+| 04 | 6 | 1 | 06 | Çıraklık, Mesleki ve Teknik Eğitim Gelirleri |
+| 04 | 6 | 1 | 07 | TSK Mal ve Hizmet Satış Geliri |
+| 04 | 6 | 1 | 08 | Kara, Deniz ve Hava Taşıt Kira Gelirleri |
+| 04 | 6 | 1 | 09 | Organize Sanayi Bölge Gelirleri |
+| 04 | 6 | 1 | 10 | Gıda Maddesi Üretim İzin Gelirleri |
+| 04 | 6 | 1 | 11 | İletişim Lisans ve Ruhsat Bedeli |
+| 04 | 6 | 1 | 12 | Döner Sermaye Karlarından Sermayeye Eklenen Gelirler |
+| 04 | 6 | 1 | 13 | Konvertibl Olmayan Konsolosluk Gelirleri |
+| 04 | 6 | 1 | 14 | Deprem Nedeniyle Yapılan Bağış,Hibe ve Yardımlar |
+| 04 | 6 | 1 | 15 | Yol ve Tünel Geçiş Ücreti |
+| 04 | 6 | 1 | 16 | Ücretle Yapılacak İş ve Hizmet Karşılıkları |
+| 04 | 6 | 1 | 17 | Köprü Geçiş Ücretleri |
+| 04 | 6 | 1 | 18 | Gayrimenkul Satış ve Kira Gelirleri |
+| 04 | 6 | 1 | 20 | Hurda Gemi Satış Geliri |
+| 04 | 6 | 1 | 21 | Yabancı Uyruklu Öğrenci Eğitim Karşılığı |
+| 04 | 6 | 1 | 22 | Kamu Bankalarından Nakledilen Personel Ücreti |
+| 04 | 6 | 1 | 99 | Diğer Özel Gelirler |
+| 05 |  |  |  | Diğer Gelirler |
+| 05 | 1 |  |  | Faiz Gelirleri |
+| 05 | 1 | 1 |  | Dış Borcun İkrazından Doğan Alacaklar Faizleri |
+| 05 | 1 | 1 | 01 | Dış Borcun İkrazından Doğan Alacaklar Faizleri |
+| 05 | 1 | 2 |  | Para Piyasası Nakit İşlemleri Alacakları Faizleri |
+| 05 | 1 | 2 | 01 | Para Piyasası Nakit İşlemleri Alacakları Faizleri |
+| 05 | 1 | 3 |  | Kurumca Verilen Borçlardan Alacakların Faizleri |
+| 05 | 1 | 3 | 01 | Kurumca Verilen Borçlardan Alacakların Faizleri |
+| 05 | 1 | 4 |  | Takipteki Kurum Alacakları Faizleri |
+| 05 | 1 | 4 | 01 | Takipteki Kurum Alacakları Faizleri |
+| 05 | 1 | 5 |  | Menkul Kıymet ve Gecikmiş Ödemeler Faizleri |
+| 05 | 1 | 5 | 01 | Menkul Kıymet ve Gecikmiş Ödemeler Faizleri |
+| 05 | 1 | 6 |  | Borçlanma Senedi Geçmiş Gün Faizleri |
+| 05 | 1 | 6 | 01 | Borçlanma Senedi Geçmiş Gün Faizleri |
+| 05 | 1 | 7 |  | Borçlanma Senedi Primli Satış Geliri |
+| 05 | 1 | 7 | 01 | Borçlanma Senedi Primli Satış Geliri |
+| 05 | 1 | 8 |  | Vergi, Resim ve Harç Gecikme Faizleri |
+| 05 | 1 | 8 | 01 | Vergi, Resim ve Harç Gecikme Faizleri |
+| 05 | 1 | 9 |  | Diğer Faizler |
+| 05 | 1 | 9 | 01 | Kişilerden Alacaklar Faizleri |
+| 05 | 1 | 9 | 02 | Hazine Alacağına Dönüşen Tohumluk Kredilerinin Faizleri |
+| 05 | 1 | 9 | 03 | Mevduat Faizleri |
+| 05 | 1 | 9 | 04 | Çevre Kredi Faizleri |
+| 05 | 1 | 9 | 05 | İkrazlardan Geri Alınanlar |
+| 05 | 1 | 9 | 99 | Diğer Faizler |
+| 05 | 2 |  |  | Kişi ve Kurumlardan Alınan Paylar |
+| 05 | 2 | 1 |  | Devlet Payları |
+| 05 | 2 | 1 | 01 | Mükerrer Sigorta Şirketlerden Alınan |
+| 05 | 2 | 1 | 02 | Petrolden Devlet Hakkı |
+| 05 | 2 | 1 | 03 | Madenlerden  Devlet Hakkı |
+| 05 | 2 | 1 | 04 | Oyun Kağıtları Gelirleri |
+| 05 | 2 | 1 | 05 | Petrolden Devlet Hissesi |
+| 05 | 2 | 2 |  | Vergi ve Harç Gelirlerinden Alınan Paylar |
+| 05 | 2 | 2 | 01 | Yargı Harçlarından Alınan Paylar |
+| 05 | 2 | 2 | 02 | Noter Harçlarından Alınan Paylar |
+| 05 | 2 | 2 | 03 | Ticaret Sicil Harçlarından Alınan Paylar |
+| 05 | 2 | 2 | 04 | Savunma Sanayi Destekleme Fonu Payları |
+| 05 | 2 | 2 | 51 | Merkezi idare Vergi Gelirlerinden Alınan Paylar |
+| 05 | 2 | 2 | 52 | Çevre Temizlik Vergisinden Alınan Paylar |
+| 05 | 2 | 3 |  | Yönetim Giderlerine Katılma Payları |
+| 05 | 2 | 3 | 01 | Genel Bütçeli İdarelerden Alınan Yönetim Giderlerine Katılma Payları |
+| 05 | 2 | 3 | 02 | Özel Bütçeli İdarelerden Alınan Yönetim Giderlerine Katılma Payları |
+| 05 | 2 | 3 | 03 | Düzenleyici ve Denetleyici Kurumlardan Alınan Yönetim Giderlerine Katılma Payları |
+| 05 | 2 | 3 | 04 | Sosyal Güvenlik Kurumlarından Alınan Yönetim Giderlerine Katılma Payları |
+| 05 | 2 | 3 | 05 | Mahalli İdarelerden Alınan Yönetim Giderlerine Katılma Payları |
+| 05 | 2 | 3 | 06 | KİT'lerden Alınan Yönetim Giderlerine Katılma Payları |
+| 05 | 2 | 3 | 07 | Fonlardan Alınan Yönetim Giderlerine Katılma Payları |
+| 05 | 2 | 3 | 99 | Diğerlerinden Alınan Yönetim Giderlerine Katılma Payları |
+| 05 | 2 | 4 |  | Kamu Harcamalarına Katılma Payları |
+| 05 | 2 | 4 | 51 | Kanalizasyon Harcamalarına Katılma Payı |
+| 05 | 2 | 4 | 52 | Su Tesisleri Harcamalarına Katılma Payı |
+| 05 | 2 | 4 | 53 | Yol Harcamalarına Katılma Payı |
+| 05 | 2 | 4 | 99 | Diğer Harcamalara Katılma Payları |
+| 05 | 2 | 5 |  | Genel Bütçeli İdarelere Ait Paylar |
+| 05 | 2 | 5 | 01 | Özel Bütçeli İdarelerden Alınan Paylar |
+| 05 | 2 | 5 | 02 | Düzenleyici ve Denetleyici Kurumlardan Alınan Paylar |
+| 05 | 2 | 5 | 03 | Mahalli İdarelerden Alınan Paylar |
+| 05 | 2 | 5 | 04 | Eğitim Özel Geliri (4306 S.K.) |
+| 05 | 2 | 5 | 05 | Fonlardan Aktarmalar |
+| 05 | 2 | 5 | 06 | Tasfiye Edilen Fon Gelirleri |
+| 05 | 2 | 5 | 07 | RTÜK'den Elde Edilen Eğitime Katkı Payı |
+| 05 | 2 | 5 | 08 | GSM İşletmelerinden Alınan Hazine Payları |
+| 05 | 2 | 5 | 09 | Evrensel Hizmet Gelirleri |
+| 05 | 2 | 5 | 10 | 3308 SK. Mülga 32/2-C maddesi Uyarınca Alınan Fon Payı |
+| 05 | 2 | 5 | 11 | İthalatta Kaynak Kullanımı Destekleme Fonu Kesintisi |
+| 05 | 2 | 5 | 12 | Kaynak Kullanımı Destekleme Fonu Kesintisi |
+| 05 | 2 | 5 | 13 | Müşterek bahis hasılatından elde edilen gelirler |
+| 05 | 2 | 5 | 14 | Bandrol, Kayıt, Tescil Ücret ve Payları |
+| 05 | 2 | 5 | 15 | Bağıtlanan Sözleşmelerden Alınan Kurum Payı |
+| 05 | 2 | 5 | 16 | Araştırma Projeleri Gelirleri Payı |
+| 05 | 2 | 5 | 17 | Trafik Sigorta Payları |
+| 05 | 2 | 5 | 18 | İthalden Yüzde Bir ve Binde Beş Oranında Alınan Çevre Katkı Payı |
+| 05 | 2 | 5 | 19 | Belediyelerden Alınan Yüzde Bir Oranında Çevre Katkı Payı |
+| 05 | 2 | 5 | 20 | İMKB'den Alınan Paylar |
+| 05 | 2 | 5 | 21 | Şans Oyuınları Hasılatından Ayrılan Kamu Payları |
+| 05 | 2 | 5 | 99 | Diğerlerinden Alınan Paylar |
+| 05 | 2 | 6 |  | Özel Bütçeli İdarelere Ait Paylar |
+| 05 | 2 | 6 | 01 | Eti Maden İşletmelerinden Alınan Pay |
+| 05 | 2 | 6 | 02 | Bor Madeni Payı |
+| 05 | 2 | 6 | 03 | Gençlik Faaliyetlerine Katılım Payı |
+| 05 | 2 | 6 | 04 | Gençlik Kamplarına Katılım Payı |
+| 05 | 2 | 6 | 05 | Federasyon Faaliyetlerine Katılım Payı |
+| 05 | 2 | 6 | 06 | Spor Toto-Loto Payları |
+| 05 | 2 | 6 | 07 | At Yarışları  Payı |
+| 05 | 2 | 6 | 08 | Aidat Gelirleri |
+| 05 | 2 | 6 | 09 | Buluculuk ve Katkı Payları |
+| 05 | 2 | 6 | 10 | MKE'den Alınan İthal Silah ve Fişek Satış Payları |
+| 05 | 2 | 6 | 11 | İhracatçı Birlikleri Katkı Payı |
+| 05 | 2 | 6 | 16 | Araştırma Projeleri Gelirleri Payı |
+| 05 | 2 | 6 | 99 | Özel Bütçeli İdarelere Ait Diğer Paylar |
+| 05 | 2 | 7 |  | Düzenleyici ve Denetleyici Kurumlara Ait Paylar |
+| 05 | 2 | 7 | 01 | Bankalar Katılım Payı |
+| 05 | 2 | 7 | 02 | Özel Finans Kurumları Katılım Payı |
+| 05 | 2 | 7 | 03 | Şirket Kuruluş ve Sermaye Arttırımlarından Alınan Pay |
+| 05 | 2 | 7 | 04 | TV Reklam Gelirlerinden Alınan Paylar |
+| 05 | 2 | 7 | 05 | Radyo Reklam Gelirlerinden Alınan Paylar |
+| 05 | 2 | 7 | 99 | Düzenleyici ve Denetleyici Kurumlara Ait Diğer Paylar |
+| 05 | 2 | 8 |  | Mahalli İdarelere Ait Paylar |
+| 05 | 2 | 8 | 51 | Maden İşletmelerinden Alınan Paylar |
+| 05 | 2 | 8 | 52 | Müze Giriş Ücretlerinden Alınan Paylar |
+| 05 | 2 | 8 | 53 | Ortak Altyapı Hizmetleri İçin Diğer Kurumlar Tarafından Paylar |
+| 05 | 2 | 8 | 54 | Otopark Gelirlerinden İlçe ve İlk Kademe Belediyeleri Payları |
+| 05 | 2 | 8 | 99 | Mahalli İdarelere Ait Diğer Paylar |
+| 05 | 2 | 9 |  | Diğer Paylar |
+| 05 | 2 | 9 | 99 | Diğer Paylar |
+| 05 | 3 |  |  | Para Cezaları |
+| 05 | 3 | 1 |  | Yargı Para Cezaları |
+| 05 | 3 | 1 | 01 | Yargı Para Cezaları |
+| 05 | 3 | 2 |  | İdari Para Cezaları |
+| 05 | 3 | 2 | 01 | Trafik Para Cezaları |
+| 05 | 3 | 2 | 02 | Karayolu Taşıma Kanununa Göre Alınan İdari Para Cezaları |
+| 05 | 3 | 2 | 03 | Karayolu Geçiş Ücretleri İdari Para Cezaları |
+| 05 | 3 | 2 | 04 | Çevre İdari Para Cezaları |
+| 05 | 3 | 2 | 05 | Doğalgaz Piyasası Kanunu Uyarınca Alınan İdari Para Cezaları |
+| 05 | 3 | 2 | 06 | Petrol Piyasası Kanunu Uyarınca Alınan İdari Para Cezaları |
+| 05 | 3 | 2 | 07 | Sıvılaştırılmış Petrol Gazları Piyasası Kanunu Uyarınca Alınan İdari Para Cezaları |
+| 05 | 3 | 2 | 08 | Suç Gelirlerinin Aklanmasının Önlenmesi Hakkında Kanun Uyarınca Alınan İdari Para Cezaları |
+| 05 | 3 | 2 | 99 | Diğer İdari Para Cezaları |
+| 05 | 3 | 3 |  | Pay Ayrılan İdari Para Cezaları |
+| 05 | 3 | 3 | 01 | Trafik Para Cezaları |
+| 05 | 3 | 3 | 02 | Şeker Kanununa Göre Alınan İdari Para Cezaları |
+| 05 | 3 | 3 | 03 | Elektrik Piyasası Kanunu Uyarınca Alınan İdari Para Cezaları |
+| 05 | 3 | 3 | 99 | Pay Ayrılan Diğer İdari Para Cezaları |
+| 05 | 3 | 4 |  | Vergi Cezaları |
+| 05 | 3 | 4 | 01 | Vergi ve Diğer Amme Alacakları Gecikme Zamları |
+| 05 | 3 | 4 | 02 | Vergi Barışı TEFE Tutarı |
+| 05 | 3 | 4 | 03 | Vergi Barışı Geç Ödeme Zammı |
+| 05 | 3 | 4 | 04 | Vergi Barışı Kıymetli Maden ve Ziynet Eşyası Beyanı |
+| 05 | 3 | 4 | 99 | Diğer Vergi Cezaları |
+| 05 | 3 | 9 |  | Diğer Para Cezaları |
+| 05 | 3 | 9 | 01 | Düşük Olan Değerleme Tutarları |
+| 05 | 3 | 9 | 02 | Zamanında Ödenmeyen Ücret Gelirlerinden Alınacak Gecikme Zamları |
+| 05 | 3 | 9 | 03 | Cezai Faiz (Kaynak Kullanımı Des.Fonu Kesintileri) |
+| 05 | 3 | 9 | 04 | Hazine Alacağına Dönüşen Tohumluk Kredilerinin Gecikme Zamları |
+| 05 | 3 | 9 | 05 | Tahkim Kurulu İtiraz ve Ceza Gelirleri |
+| 05 | 3 | 9 | 06 | Öğrenim Kredisi Gecikme Zammı |
+| 05 | 3 | 9 | 07 | Katkı Kredisi Gecikme Zammı |
+| 05 | 3 | 9 | 99 | Yukarıda Tanımlanmayan Diğer Para Cezaları |
+| 05 | 9 |  |  | Diğer Çeşitli Gelirler |
+| 05 | 9 | 1 |  | Diğer Çeşitli Gelirler |
+| 05 | 9 | 1 | 01 | İrat Kaydedilecek Nakdi Teminatlar |
+| 05 | 9 | 1 | 02 | İrat Kaydedilecek Hisse Senedi ve Tahviller |
+| 05 | 9 | 1 | 03 | İrat Kaydedilecek Teminat Mektupları |
+| 05 | 9 | 1 | 04 | Hazine Alacağına Dönüşen Tohumluk Kredi Gelirleri |
+| 05 | 9 | 1 | 05 | Para Farkları |
+| 05 | 9 | 1 | 06 | Kişilerden Alacaklar |
+| 05 | 9 | 1 | 07 | Afetlerde Kullanılacak Gelirler |
+| 05 | 9 | 1 | 08 | Orman Köylülerini Kalkındırma Gelirleri |
+| 05 | 9 | 1 | 09 | Ağaçlandırma ve Erozyon Kontrol Gelirleri |
+| 05 | 9 | 1 | 10 | Milli Parkları Koruma ve Geliştirme Gelirleri |
+| 05 | 9 | 1 | 11 | Mera Gelirleri |
+| 05 | 9 | 1 | 12 | Çevre Kredi Ana Parası |
+| 05 | 9 | 1 | 51 | Otopark Yönetmeliği Uyarınca Alınan Otopark Bedeli |
+| 05 | 9 | 1 | 91 | Pay Ayrılmayan Kaldırılan Fon Artıkları |
+| 05 | 9 | 1 | 99 | Yukarıda Tanımlanmayan Diğer Çeşitli Gelirler |
+| 6 |  |  |  | Sermaye Gelirleri |
+| 6 | 1 |  |  | Taşınmaz Satış Gelirleri |
+| 6 | 1 | 1 |  | Lojman Satış Gelirleri |
+| 6 | 1 | 1 | 01 | Lojman Satış Gelirleri |
+| 6 | 1 | 2 |  | Sosyal Tesis Satış Gelirleri |
+| 6 | 1 | 2 | 01 | Sosyal Tesis Satış Gelirleri |
+| 6 | 1 | 3 |  | Diğer Bina Satış Gelirleri |
+| 6 | 1 | 3 | 01 | Diğer Bina Satış Gelirleri |
+| 6 | 1 | 4 |  | Arazi Satışı |
+| 6 | 1 | 4 | 01 | Arazi Satışı |
+| 6 | 1 | 5 |  | Arsa Satışı |
+| 6 | 1 | 5 | 01 | Arsa Satışı |
+| 6 | 1 | 9 |  | Diğer Taşınmaz Satış Gelirleri |
+| 6 | 1 | 9 | 99 | Diğer Çeşitli Taşınmaz Satış Gelirleri |
+| 6 | 2 |  |  | Taşınır Satış Gelirleri |
+| 6 | 2 | 1 |  | Taşınır Satış Gelirleri |
+| 6 | 2 | 1 | 01 | Taşınır Satış Gelirleri |
+| 6 | 2 | 2 |  | Taşıt Satış Gelirleri |
+| 6 | 2 | 2 | 01 | Taşıt Satış Gelirleri |
+| 6 | 2 | 3 |  | Stok Satış Gelirleri |
+| 6 | 2 | 3 | 01 | Stok Satış Gelirleri |
+| 6 | 2 | 9 |  | Diğer Taşınır Satış Gelirleri |
+| 6 | 2 | 9 | 99 | Diğer Çeşitli Taşınır Satış Gelirleri |
+| 6 | 3 |  |  | Menkul Kıymet ve Varlık Satış Gelirleri |
+| 6 | 3 | 1 |  | Tahvil Senet ve Bonolar |
+| 6 | 3 | 1 | 01 | Tahvil Senet ve Bonolar |
+| 6 | 3 | 2 |  | Altın |
+| 6 | 3 | 2 | 01 | Altın |
+| 6 | 3 | 3 |  | Altın Dışındaki Kıymetli Madenler |
+| 6 | 3 | 3 | 01 | Altın Dışındaki Kıymetli Madenler |
+| 6 | 3 | 4 |  | Konvertibl Olmayan Yabancı Paralar |
+| 6 | 3 | 4 | 01 | Konvertibl Olmayan Yabancı Paralar |
+| 6 | 3 | 9 |  | Diğer Çeşitli Menkul Varlıklar |
+| 6 | 3 | 9 | 99 | Diğer Çeşitli Menkul Varlıklar |
+| 6 | 9 |  |  | Diğer Sermaye Satış Gelirleri |
+| 6 | 9 | 1 |  | Enerji Dağıtım ve Santralları Devri Geliri |
+| 6 | 9 | 1 | 01 | Enerji Dağıtım ve Santralları Devri Geliri |
+| 6 | 9 | 2 |  | Telekom Hisse Satış Geliri |
+| 6 | 9 | 2 | 01 | Telekom Hisse Satış Geliri |
+| 6 | 9 | 9 |  | Diğer Sermaye Satış Gelirleri |
+| 6 | 9 | 9 | 99 | Diğer Çeşitli Sermaye Satış Gelirleri |
+| 8 |  |  |  | Alacaklardan Tahsilat |
+| 8 | 1 |  |  | Yurtiçi Alacaklardan Tahsilat |
+| 8 | 1 | 1 |  | Genel Bütçeli İdarelerden |
+| 8 | 1 | 1 | 01 | Genel Bütçeli İdarelerden |
+| 8 | 1 | 2 |  | Özel Bütçeli İdarelerden |
+| 8 | 1 | 2 | 01 | Öğrenci Seçme ve Yerleştirme Merkezi'nden |
+| 8 | 1 | 2 | 02 | Atatürk Kültür, Dil Tarih Yüksek Kurumu Başkanlığı'ndan |
+| 8 | 1 | 2 | 03 | Türkiye ve Ortadoğu Amme İdaresi Enstitüsü'nden |
+| 8 | 1 | 2 | 04 | Türkiye Bilimsel ve Teknik Araştırma Kurumu Başkanlığı'ndan |
+| 8 | 1 | 2 | 05 | Türkiye Bilimler Akademisi Başkanlığı'ndan |
+| 8 | 1 | 2 | 06 | Türkiye Adalet Akademisi Başkanlığı'ndan |
+| 8 | 1 | 2 | 07 | Kredi ve Yurtlar Kurumu Genel Müdürlüğü'nden |
+| 8 | 1 | 2 | 08 | Gençlik ve Spor Genel Müdürlüğü'nden |
+| 8 | 1 | 2 | 09 | Devlet Tiyatroları Genel Müdürlüğü'nden |
+| 8 | 1 | 2 | 10 | Devlet Opera ve Balesi Genel Müdürlüğü'nden |
+| 8 | 1 | 2 | 11 | Vakıflar Genel Müdürlüğü'nden |
+| 8 | 1 | 2 | 12 | Hudut ve Sahiller Sağlık Genel Müdürlüğü'nden |
+| 8 | 1 | 2 | 13 | Türk Akreditasyon Kurumu'ndan |
+| 8 | 1 | 2 | 14 | Türk Standartları Enstitüsü'nden |
+| 8 | 1 | 2 | 15 | Milli Prodüktivite Merkezi'nden |
+| 8 | 1 | 2 | 16 | Türk Patent Enstitüsü'nden |
+| 8 | 1 | 2 | 17 | Ulusal Bor Araştırma Enstitüsü'nden |
+| 8 | 1 | 2 | 18 | Türkiye Atom Enerjisi Kurumu'ndan |
+| 8 | 1 | 2 | 19 | Savunma Sanayi Müsteşarlığı'ndan |
+| 8 | 1 | 2 | 20 | Küçük ve Orta Ölçekli Sanayi Geliştirme ve Destekleme İdaresi Başkanlığı'ndan |
+| 8 | 1 | 2 | 21 | İhracatı Geliştirme Etüd Merkezi Başkanlığı'ndan |
+| 8 | 1 | 2 | 22 | Türk İşbirliği ve Kalkınma Ajansı Başkanlığı'ndan |
+| 8 | 1 | 2 | 23 | Özel Çevre Koruma Kurumu Başkanlığı'ndan |
+| 8 | 1 | 2 | 24 | GAP Bölge Kalkınma İdaresi Başkanlığı'ndan |
+| 8 | 1 | 2 | 25 | Özelleştirme İdaresi Başkanlığı'ndan |
+| 8 | 1 | 2 | 26 | Elektrik İşleri Etüd İdaresi Genel Müdürlüğü'ndan |
+| 8 | 1 | 2 | 27 | Maden Tetkik ve Arama Genel Müdürlüğü'nden |
+| 8 | 1 | 2 | 28 | Ceza ve İnfaz Kurumları ile Tutukevleri İş Yurtları Kurumu'ndan |
+| 8 | 1 | 2 | 29 | Sivil Havacılık Genel Müdürlüğü'nden |
+| 8 | 1 | 3 |  | Düzenleyici ve Denetleyici Kurumlardan |
+| 8 | 1 | 3 | 01 | Radyo ve Televizyon Üst Kurulu'ndan |
+| 8 | 1 | 3 | 02 | Telekomünikasyon Kurumu'ndan |
+| 8 | 1 | 3 | 03 | Sermaye Piyasası Kurulu'ndan |
+| 8 | 1 | 3 | 04 | Bankacılık Düzenleme ve Denetleme Kurumu'ndan |
+| 8 | 1 | 3 | 05 | Enerji Piyasası Düzenleme Kurulu'ndan |
+| 8 | 1 | 3 | 06 | Kamu İhale Kurumu'ndan |
+| 8 | 1 | 3 | 07 | Rekabet Kurumu'ndan |
+| 8 | 1 | 3 | 08 | Tütün, Tütün Mamülleri ve Alkollü İçkiler Piyasası Düzenleme Kurumu'ndan |
+| 8 | 1 | 4 |  | Sosyal Güvenlik Kurumlarından |
+| 8 | 1 | 4 | 04 | Türkiye İş Kurumu Genel Müdürlüğü'nden |
+| 8 | 1 | 4 | 06 | Sosyal Güvenlik Kurumu'ndan |
+| 8 | 1 | 4 | 99 | Diğer Sosyal Güvenlik Kurumlarından |
+| 8 | 1 | 5 |  | Mahalli İdarelerden |
+| 8 | 1 | 5 | 01 | İl Özel İdarelerden |
+| 8 | 1 | 5 | 02 | Belediyelerden |
+| 8 | 1 | 5 | 03 | Köylerden |
+| 8 | 1 | 5 | 04 | Mahalli İdare Birliklerinden |
+| 8 | 1 | 5 | 05 | Bağlı İdarelerden |
+| 8 | 1 | 6 |  | Kamu Teşebbüslerinden, Döner Sermayelerden, Fonlardan ve Mali Kurumlardan |
+| 8 | 1 | 6 | 01 | Gemi Sanayii'nden |
+| 8 | 1 | 6 | 02 | T.C. Devlet Demiryolları'ndan |
+| 8 | 1 | 6 | 03 | Tarım İşletmeleri'nden |
+| 8 | 1 | 6 | 04 | Toprak Mahsulleri Ofisi'nden |
+| 8 | 1 | 6 | 05 | Tekel'den |
+| 8 | 1 | 6 | 06 | Çay-Kur'dan |
+| 8 | 1 | 6 | 07 | TEDAŞ'nden |
+| 8 | 1 | 6 | 08 | ÜAŞ'dan |
+| 8 | 1 | 6 | 09 | EİAŞ'dan |
+| 8 | 1 | 6 | 10 | TETAŞ'dan |
+| 8 | 1 | 6 | 11 | TTK'den |
+| 8 | 1 | 6 | 12 | Üretici Birliklerinden |
+| 8 | 1 | 6 | 13 | Tarım Kredi Kooperatiflerinden |
+| 8 | 1 | 6 | 14 | TŞFAŞ'den |
+| 8 | 1 | 6 | 15 | Sümer Halı AŞ'den |
+| 8 | 1 | 6 | 16 | MKE'den |
+| 8 | 1 | 6 | 17 | SEKA'dan |
+| 8 | 1 | 6 | 18 | Türkiye Kömür İşletmeleri Kurumu'dan |
+| 8 | 1 | 6 | 19 | Et ve Balık Kurumu'ndan |
+| 8 | 1 | 6 | 49 | Diğer Teşebbüslerden |
+| 8 | 1 | 6 | 50 | Darphane ve Damga Matbaası Döner Sermaye İşletmesi'nden |
+| 8 | 1 | 6 | 59 | Diğer Döner Sermaye İşletmeleri'nden |
+| 8 | 1 | 6 | 70 | Ziraat Bankası'ndan |
+| 8 | 1 | 6 | 71 | Kalkınma Bankası'ndan |
+| 8 | 1 | 6 | 72 | Eximbank'ndan |
+| 8 | 1 | 6 | 79 | Diğer Mali Kurumlardan |
+| 8 | 1 | 6 | 80 | Sosyal Yardımlaşma ve Dayanışmayı Teşvik Fonundan |
+| 8 | 1 | 6 | 89 | Diğer Fonlardan |
+| 8 | 1 | 7 |  | Yüksek Öğretim Kurumlarından |
+| 8 | 1 | 7 | 01 | Yüksek Öğretim Kurulu'ndan |
+| 8 | 1 | 7 | 02 | Ankara Üniversitesi'nden |
+| 8 | 1 | 7 | 03 | Ortadoğu Teknik Üniversitesi'nden |
+| 8 | 1 | 7 | 04 | Hacettepe Üniversitesi'nden |
+| 8 | 1 | 7 | 05 | Gazi Üniversitesi'nden |
+| 8 | 1 | 7 | 06 | İstanbul Üniversitesi'nden |
+| 8 | 1 | 7 | 07 | İstanbul Teknik Üniversitesi'nden |
+| 8 | 1 | 7 | 08 | Boğaziçi Üniversitesi'nden |
+| 8 | 1 | 7 | 09 | Marmara Üniversitesi'nden |
+| 8 | 1 | 7 | 10 | Yıldız Teknik Üniversitesi'nden |
+| 8 | 1 | 7 | 11 | Mimar Sinan Üniversitesi'nden |
+| 8 | 1 | 7 | 12 | Ege Üniversitesi'nden |
+| 8 | 1 | 7 | 13 | Dokuz Eylül Üniversitesi'nden |
+| 8 | 1 | 7 | 14 | Trakya Üniversitesi'nden |
+| 8 | 1 | 7 | 15 | Uludağ Üniversitesi'nden |
+| 8 | 1 | 7 | 16 | Anadolu Üniversitesi'nden |
+| 8 | 1 | 7 | 17 | Selçuk Üniversitesi'nden |
+| 8 | 1 | 7 | 18 | Akdeniz Üniversitesi'nden |
+| 8 | 1 | 7 | 19 | Erciyes Üniversitesi'nden |
+| 8 | 1 | 7 | 20 | Cumhuriyet Üniversitesi'nden |
+| 8 | 1 | 7 | 21 | Çukurova Üniversitesi'nden |
+| 8 | 1 | 7 | 22 | Ondokuz Mayıs Üniversitesi'nden |
+| 8 | 1 | 7 | 23 | Karadeniz Teknik Üniversitesi'nden |
+| 8 | 1 | 7 | 24 | Atatürk Üniversitesi'nden |
+| 8 | 1 | 7 | 25 | İnönü Üniversitesi'nden |
+| 8 | 1 | 7 | 26 | Fırat Üniversitesi'nden |
+| 8 | 1 | 7 | 27 | Dicle Üniversitesi'nden |
+| 8 | 1 | 7 | 28 | Yüzüncüyıl Üniversitesi'nden |
+| 8 | 1 | 7 | 29 | Gaziantep Üniversitesi'nden |
+| 8 | 1 | 7 | 30 | İzmir Yüksek Teknoloji Enstitüsü'nden |
+| 8 | 1 | 7 | 31 | Gebze Yüksek Teknoloji Enstitüsü'nden |
+| 8 | 1 | 7 | 32 | Harran Üniversitesi'nden |
+| 8 | 1 | 7 | 33 | Süleyman Demirel Üniversitesi'nden |
+| 8 | 1 | 7 | 34 | Adnan Menderes Üniversitesi'nden |
+| 8 | 1 | 7 | 35 | Zonguldak Karaelmas Üniversitesi'nden |
+| 8 | 1 | 7 | 36 | Mersin Üniversitesi'nden |
+| 8 | 1 | 7 | 37 | Pamukkale Üniversitesi'nden |
+| 8 | 1 | 7 | 38 | Balıkesir Üniversitesi'nden |
+| 8 | 1 | 7 | 39 | Kocaeli Üniversitesi'nden |
+| 8 | 1 | 7 | 40 | Sakarya Üniversitesi'nden |
+| 8 | 1 | 7 | 41 | Celal Bayar Üniversitesi'nden |
+| 8 | 1 | 7 | 42 | Abant İzzet Baysal Üniversitesi'nden |
+| 8 | 1 | 7 | 43 | Mustafa Kemal Üniversitesi^nden |
+| 8 | 1 | 7 | 44 | Afyon Kocatepe Üniversitesi'nden |
+| 8 | 1 | 7 | 45 | Kafkas Üniversitesi'nden |
+| 8 | 1 | 7 | 46 | Çanakkale 18 Mart Üniversitesi'nden |
+| 8 | 1 | 7 | 47 | Niğde Üniversitesi'nden |
+| 8 | 1 | 7 | 48 | Dumlupınar Üniversitesi'nden |
+| 8 | 1 | 7 | 49 | Gaziosmanpaşa Üniversitesi'nden |
+| 8 | 1 | 7 | 50 | Muğla Üniversitesi'nden |
+| 8 | 1 | 7 | 51 | Kahramanmaraş Sütçü İmam Üniversitesi'nden |
+| 8 | 1 | 7 | 52 | Kırıkkale Üniversitesi'nden |
+| 8 | 1 | 7 | 53 | Eskişehir Osmangazi Üniversitesi'nden |
+| 8 | 1 | 7 | 54 | Galatasaray Üniversitesi'nden |
+| 8 | 1 | 7 | 55 | Ahi Evran Üniversitesi'nden |
+| 8 | 1 | 7 | 56 | Kastamonu Üniversitesi'nden |
+| 8 | 1 | 7 | 57 | Düzce Üniversitesi'nden |
+| 8 | 1 | 7 | 58 | Mehmet Akif Ersoy Üniversitesi'nden |
+| 8 | 1 | 7 | 59 | Uşak Üniversitesi'nden |
+| 8 | 1 | 7 | 60 | Rize Üniversitesi'nden |
+| 8 | 1 | 7 | 61 | Namık Kemal Üniversitesi'nden |
+| 8 | 1 | 7 | 62 | Erzincan Üniversitesi'nden |
+| 8 | 1 | 7 | 63 | Aksaray Üniversitesi'nden |
+| 8 | 1 | 7 | 64 | Giresun Üniversitesi'nden |
+| 8 | 1 | 7 | 65 | Hitit Üniversitesi'nden |
+| 8 | 1 | 7 | 66 | Bozok Üniversitesi'nden |
+| 8 | 1 | 7 | 67 | Adıyaman Üniversitesi'nden |
+| 8 | 1 | 7 | 68 | Ordu Üniversitesi'nden |
+| 8 | 1 | 7 | 69 | Amasya Üniversitesi'nden |
+| 8 | 1 | 7 | 70 | Karamanoğlu Mehmetbey Üniversitesi'nden |
+| 8 | 1 | 7 | 71 | Ağrı Dağı Üniversitesi'nden |
+| 8 | 1 | 7 | 72 | Sinop Üniversitesi'nden |
+| 8 | 1 | 7 | 73 | Siirt Üniversitesi'nden |
+| 8 | 1 | 7 | 74 | Nevşehir Üniversitesi'nden |
+| 8 | 1 | 7 | 75 | Karabük Üniversitesi'nden |
+| 8 | 1 | 7 | 76 | Kilis Yedi Aralık Üniversitesi'nden |
+| 8 | 1 | 7 | 77 | Çankırı Karatekin Üniversitesi'nden |
+| 8 | 1 | 7 | 78 | Artvin Çoruh Üniversitesi'nden |
+| 8 | 1 | 7 | 79 | Bilecik Üniversitesi'nden |
+| 8 | 1 | 7 | 80 | Bitlis Eren Üniversitesi'nden |
+| 8 | 1 | 7 | 81 | Kırklareli Üniversitesi'nden |
+| 8 | 1 | 7 | 82 | Osmaniye Korkut Ata Üniversitesi'nden |
+| 8 | 1 | 7 | 83 | Bingöl Üniversitesi'nden |
+| 8 | 1 | 7 | 84 | Muş Alparslan Üniversitesi'nden |
+| 8 | 1 | 7 | 85 | Mardin Artuklu Üniversitesi'nden |
+| 8 | 1 | 7 | 86 | Batman Üniversitesi'nden |
+| 8 | 1 | 9 |  | Diğer Yurtiçi Alacaklardan Tahsilat |
+| 8 | 1 | 9 | 01 | Dernek, Birlik, Kurum, Kuruluş, Sandık vb. Kuruluşlardan |
+| 8 | 1 | 9 | 02 | Vakıf üniversitelerinden |
+| 8 | 1 | 9 | 03 | Diğer kamu kurum ve kuruluşlarından |
+| 8 | 1 | 9 | 04 | Kamu Ortaklıklarından |
+| 8 | 1 | 9 | 05 | Özel Teşebbüslerden |
+| 8 | 1 | 9 | 06 | Hane Halklarından |
+| 8 | 1 | 9 | 99 | Diğerlerinden |
+| 8 | 2 |  |  | Yurtdışı Alacaklardan Tahsilat |
+| 8 | 2 | 1 |  | Dış Ülkelere Yapılan Yardımlardan Tahsilat |
+| 8 | 2 | 1 | 01 | Kuzey Kıbrıs Türk Cumhuriyetinden |
+| 8 | 2 | 1 | 99 | Diğer ülkelerden |
+| 8 | 2 | 2 |  | Uluslararası Kuruluşlara Yapılacak Ödemelerden Tahsilat |
+| 8 | 2 | 2 | 01 | Uluslararası kuruluşlara yapılan ödemelerden tahsilat |
+| 8 | 2 | 3 |  | Uluslarüstü Kuruluşlardan Tahsilat |
+| 8 | 2 | 3 | 01 | Uluslarüstü kuruluşlardan tahsilat |
+| 8 | 2 | 4 |  | Dışarıya Verilen Diğer Borçlardan Tahsilat |
+| 8 | 2 | 4 | 99 | Dışarıya verilen diğer borçlardan tahsilat |
+| 09 |  |  |  | Red ve İadeler (-) |
+| 09 | 1 |  |  | Vergi Gelirleri |
+| 09 | 1 | 1 |  | Gelir ve  Kazanç Üzerinden Alınan Vergiler |
+| 09 | 1 | 1 | 01 | Gelir Vergisi |
+| 09 | 1 | 1 | 02 | Kurumlar Vergisi |
+| 09 | 1 | 2 |  | Mülkiyet Üzerinden Alınan Vergiler |
+| 09 | 1 | 2 | 01 | Veraset ve İntikal Vergisi |
+| 09 | 1 | 2 | 02 | Motorlu Taşıtlar Vergisi |
+| 09 | 1 | 2 | 09 | Mülkiyet Üzerinden Alınan Diğer Vergiler |
+| 09 | 1 | 3 |  | Dahilde Alınan Mal ve Hizmet Vergileri |
+| 09 | 1 | 3 | 01 | Dahilde Alınan Katma Değer Vergisi |
+| 09 | 1 | 3 | 02 | Özel Tüketim Vergisi |
+| 09 | 1 | 3 | 03 | Banka ve Sigorta Muameleleri Vergisi |
+| 09 | 1 | 3 | 04 | Şans Oyunları Vergisi |
+| 09 | 1 | 3 | 05 | Özel İletişim Vergisi |
+| 09 | 1 | 3 | 09 | Dahilde Alınan Diğer Mal ve Hizmet Vergileri |
+| 09 | 1 | 4 |  | Uluslararası Ticaret ve Muamelelerden Alınan Vergiler |
+| 09 | 1 | 4 | 01 | Gümrük Vergileri |
+| 09 | 1 | 4 | 02 | İthalde Alınan Katma Değer Vergisi |
+| 09 | 1 | 4 | 03 | Diğer Dış Ticaret Gelirleri |
+| 09 | 1 | 5 |  | Damga Vergisi |
+| 09 | 1 | 5 | 01 | Damga Vergisi |
+| 09 | 1 | 5 | 02 | Eğitime Katkı Payı Ayrılması Gereken Damga Vergileri |
+| 09 | 1 | 6 |  | Harçlar |
+| 09 | 1 | 6 | 01 | Yargı Harçları |
+| 09 | 1 | 6 | 02 | Noter Harçları |
+| 09 | 1 | 6 | 03 | Vergi Yargısı Harçları |
+| 09 | 1 | 6 | 04 | Tapu Harçları |
+| 09 | 1 | 6 | 05 | Pasaport ve Konsolosluk Harçları |
+| 09 | 1 | 6 | 06 | Gemi ve Liman Harçları |
+| 09 | 1 | 6 | 07 | İmtiyazname, Ruhsatname ve Diploma Harçları |
+| 09 | 1 | 6 | 08 | Trafik Harçları |
+| 09 | 1 | 6 | 09 | Diğer Harçlar |
+| 09 | 1 | 9 |  | Başka Yerde Sınıflandırılmayan Vergiler |
+| 09 | 1 | 9 | 01 | Kaldırılan Vergi Artıkları |
+| 09 | 1 | 9 | 09 | Başka Yerde Sınıflandırılmayan Diğer Vergiler |
+| 09 | 2 |  |  | Sosyal Güvenlik Gelirleri |
+| 09 | 2 | 1 |  | Genel Bütçeli İdarelerden |
+| 09 | 2 | 1 | 01 | Emekli Keseneği Karşılığı |
+| 09 | 2 | 1 | 04 | Fiili ve İtibari Hizmet Zammı |
+| 09 | 2 | 1 | 06 | Ek Karşılık |
+| 09 | 2 | 2 |  | Özel Bütçeli İdarelerden |
+| 09 | 2 | 2 | 01 | Emekli Keseneği Karşılığı |
+| 09 | 2 | 2 | 04 | Fiili ve İtibari Hizmet Zammı |
+| 09 | 2 | 2 | 06 | Ek Karşılık |
+| 09 | 2 | 3 |  | Düzenleyici ve Denetleyici Kurumlardan |
+| 09 | 2 | 3 | 01 | Emekli Keseneği Karşılığı |
+| 09 | 2 | 3 | 04 | Fiili ve İtibari Hizmet Zammı |
+| 09 | 2 | 3 | 06 | Ek Karşılık |
+| 09 | 2 | 4 |  | Sosyal Güvenlik Kurumlarından |
+| 09 | 2 | 4 | 01 | Emekli Keseneği Karşılığı |
+| 09 | 2 | 4 | 04 | Fiili ve İtibari Hizmet Zammı |
+| 09 | 2 | 4 | 06 | Ek Karşılık |
+| 09 | 2 | 5 |  | Mahalli İdarelerden |
+| 09 | 2 | 5 | 01 | Emekli Keseneği Karşılığı |
+| 09 | 2 | 5 | 04 | Fiili ve İtibari Hizmet Zammı |
+| 09 | 2 | 5 | 06 | Ek Karşılık |
+| 09 | 2 | 6 |  | Diğer İşverenlerden |
+| 09 | 2 | 6 | 01 | Emekli Keseneği Karşılığı |
+| 09 | 2 | 6 | 04 | Fiili ve İtibari Hizmet Zammı |
+| 09 | 2 | 6 | 06 | Ek Karşılık |
+| 09 | 2 | 6 | 09 | Diğer |
+| 09 | 2 | 7 |  | Çalışanlardan |
+| 09 | 2 | 7 | 01 | Emekli Kesenekleri |
+| 09 | 2 | 7 | 02 | Hizmet Borçlanması Gelirleri |
+| 09 | 2 | 8 |  | Kendi işine sahip olanlardan veya çalışmayanlardan |
+| 09 | 2 | 8 | 01 | Kendi işine sahip olanlardan veya çalışmayanlardan |
+| 09 | 2 | 9 |  | Ayırımı yapılamayan diğer sosyal güvenlik payları |
+| 09 | 2 | 9 | 01 | Ayırımı yapılamayan diğer sosyal güvenlik payları |
+| 09 | 3 |  |  | Teşebbüs ve Mülkiyet Gelirleri |
+| 09 | 3 | 1 |  | Mal ve Hizmet Satış Gelirleri |
+| 09 | 3 | 1 | 01 | Mal Satış Gelirleri |
+| 09 | 3 | 1 | 02 | Hizmet Gelirleri |
+| 09 | 3 | 2 |  | Malların kullanma veya faaliyette bulunma izni gelirleri |
+| 09 | 3 | 2 | 01 | RTÜK lisans ücreti |
+| 09 | 3 | 2 | 02 | RTÜK yayın izni ücreti |
+| 09 | 3 | 2 | 03 | Sağlık Malzeme Hizmetleri Ruhsat Bedeli |
+| 09 | 3 | 2 | 04 | Yatırımları Teşvik Gelirleri |
+| 09 | 3 | 2 | 05 | Radyasyon kaynakları İle İlgili İzin Gelirleri |
+| 09 | 3 | 2 | 06 | Atom Enerjisi Lisans Gelirleri |
+| 09 | 3 | 2 | 07 | İletişim Araçları Ruhsatname ve Sertifika Ücretleri |
+| 09 | 3 | 2 | 08 | İletişim Araçları Kullanım Ücretleri |
+| 09 | 3 | 2 | 09 | Sermaye Piyasası Araçları Kayıt Ücretleri |
+| 09 | 3 | 2 | 10 | Elektrik Piyasası Lisans Gelirleri |
+| 09 | 3 | 2 | 11 | Doğalgaz Piyasası Lisans ve Sertifika Gelirleri |
+| 09 | 3 | 2 | 12 | Petrol Piyasası Lisans Gelirleri |
+| 09 | 3 | 2 | 13 | LPG Piyasası Lisans Gelirleri |
+| 09 | 3 | 2 | 14 | TV Yıllık Kanal Tahsis Bedeli |
+| 09 | 3 | 2 | 15 | Radyo Yıllık Frekans Tahsis Bedeli |
+| 09 | 3 | 2 | 16 | Tütün Piyasası İzin vb. Gelirleri |
+| 09 | 3 | 2 | 17 | Tütün Mamülleri Piyasası İzin vb. Gelirleri |
+| 09 | 3 | 2 | 18 | Alkollü İçkiler Piyasası İzin vb. Gelirleri |
+| 09 | 3 | 2 | 99 | Malların kullanma veya faaliyette bulunma iznine ilişkin diğer gelirler |
+| 09 | 3 | 3 |  | KİT ve Kamu Bankaları Gelirleri |
+| 09 | 3 | 3 | 01 | Hazine Portföyü ve İştirak Gelirleri |
+| 09 | 3 | 3 | 02 | KİT ve İDT'lerden Sağlanan Gelirler |
+| 09 | 3 | 4 |  | Kurumlar Hasılatı |
+| 09 | 3 | 4 | 01 | Genel Bütçeli İdareler Kurumlar Hasılatı |
+| 09 | 3 | 4 | 05 | Mahalli İdareler Kurumlar Hasılatı |
+| 09 | 3 | 4 | 09 | Diğer Kurumlar Hasılatı |
+| 09 | 3 | 5 |  | Kurumlar Karları |
+| 09 | 3 | 5 | 01 | Döner Sermayeler |
+| 09 | 3 | 5 | 05 | Mahalli İdareler |
+| 09 | 3 | 5 | 09 | Diğer kurumlar karları |
+| 09 | 3 | 6 |  | Kira Gelirleri |
+| 09 | 3 | 6 | 01 | Taşınmaz Kiraları |
+| 09 | 3 | 6 | 02 | Taşınır Kiraları |
+| 09 | 3 | 9 |  | Diğer Teşebbüs ve Mülkiyet Gelirleri |
+| 09 | 3 | 9 | 09 | Diğer Gelirler |
+| 09 | 4 |  |  | Alınan Bağış ve Yardımlar ile Özel Gelirler |
+| 09 | 4 | 1 |  | Yurt Dışından Alınan Bağış ve Yardımlar |
+| 09 | 4 | 1 | 01 | Cari |
+| 09 | 4 | 1 | 02 | Sermaye |
+| 09 | 4 | 2 |  | Merkezi Yönetim Bütçesine Dahil İdarelerden Alınan Bağış ve Yardımlar |
+| 09 | 4 | 2 | 01 | Cari |
+| 09 | 4 | 2 | 02 | Sermaye |
+| 09 | 4 | 3 |  | Diğer İdarelerden Alınan Bağış ve Yardımlar |
+| 09 | 4 | 3 | 01 | Cari |
+| 09 | 4 | 3 | 02 | Sermaye |
+| 09 | 4 | 4 |  | Kurumlardan ve Kişilerden Alınan Yardım ve Bağışlar |
+| 09 | 4 | 4 | 01 | Cari |
+| 09 | 4 | 4 | 02 | Sermaye |
+| 09 | 4 | 5 |  | Proje Yardımları |
+| 09 | 4 | 5 | 01 | Cari |
+| 09 | 4 | 5 | 02 | Sermaye |
+| 09 | 4 | 6 |  | Özel Gelirler |
+| 09 | 4 | 6 | 01 | Genel Bütçeli İdarelere Ait Özel Gelirler |
+| 09 | 5 |  |  | Diğer Gelirler |
+| 09 | 5 | 1 |  | Faiz Gelirleri |
+| 09 | 5 | 1 | 01 | Dış Borcun İkrazından Doğan Alacaklar Faizleri |
+| 09 | 5 | 1 | 02 | Para Piyasası Nakit İşlemleri Alacakları Faizleri |
+| 09 | 5 | 1 | 03 | Kurumca Verilen Borçlardan Alacakların Faizleri |
+| 09 | 5 | 1 | 04 | Takipteki Kurum Alacakları Faizleri |
+| 09 | 5 | 1 | 05 | Menkul Kıymet ve Gecikmiş Ödemeler Faizleri |
+| 09 | 5 | 1 | 06 | Borçlanma Senedi Geçmiş Gün Faizleri |
+| 09 | 5 | 1 | 07 | Borçlanma Senedi Primli Satış Geliri |
+| 09 | 5 | 1 | 08 | Vergi, Resim ve Harç Gecikme Faizleri |
+| 09 | 5 | 1 | 09 | Diğer Faizler |
+| 09 | 5 | 2 |  | Kişi ve Kurumlardan Alınan Paylar |
+| 09 | 5 | 2 | 01 | Devlet Payları |
+| 09 | 5 | 2 | 02 | Vergi ve Harç Gelirlerinden Alınan Paylar |
+| 09 | 5 | 2 | 03 | Yönetim Giderlerine Katılma Payları |
+| 09 | 5 | 2 | 04 | Kamu Harcamalarına Katılma Payları |
+| 09 | 5 | 2 | 05 | Genel Bütçeli İdarelere Ait Paylar |
+| 09 | 5 | 2 | 06 | Özel Bütçeli İdarelere Ait Paylar |
+| 09 | 5 | 2 | 07 | Düzenleyici ve Denetleyici Kurumlara Ait Paylar |
+| 09 | 5 | 2 | 08 | Mahalli İdarelere Ait Paylar |
+| 09 | 5 | 2 | 09 | Diğer Paylar |
+| 09 | 5 | 3 |  | Para Cezaları |
+| 09 | 5 | 3 | 01 | Yargı Para Cezaları |
+| 09 | 5 | 3 | 02 | İdari Para Cezaları |
+| 09 | 5 | 3 | 03 | Pay Ayrılan İdari Para Cezaları |
+| 09 | 5 | 3 | 04 | Vergi Cezaları |
+| 09 | 5 | 3 | 09 | Diğer Para Cezaları |
+| 09 | 5 | 9 |  | Diğer Çeşitli Gelirler |
+| 09 | 5 | 9 | 01 | İrat Kaydedilecek Nakdi Teminatlar |
+| 09 | 5 | 9 | 02 | İrat Kaydedilecek Hisse Senedi ve Tahviller |
+| 09 | 5 | 9 | 03 | İrat Kaydedilecek Teminat Mektupları |
+| 09 | 5 | 9 | 04 | Hazine Alacağına Dönüşen Tohumluk Kredi Gelirleri |
+| 09 | 5 | 9 | 05 | Para Farkları |
+| 09 | 5 | 9 | 06 | Kişilerden Alacaklar |
+| 09 | 5 | 9 | 07 | Afetlerde Kullanılacak Gelirler |
+| 09 | 5 | 9 | 08 | Orman Köylülerini Kalkındırma Gelirleri |
+| 09 | 5 | 9 | 09 | Ağaçlandırma ve Erozyon Kontrol Gelirleri |
+| 09 | 5 | 9 | 10 | Milli Parkları Koruma ve Geliştirme Gelirleri |
+| 09 | 5 | 9 | 11 | Mera Gelirleri |
+| 09 | 5 | 9 | 99 | Yukarıda Tanımlanmayan Diğer Çeşitli Gelirler |
+| 09 | 6 |  |  | Sermaye Gelirleri |
+| 09 | 6 | 1 |  | Taşınmaz Satış Gelirleri |
+| 09 | 6 | 1 | 01 | Lojman Satış Gelirleri |
+| 09 | 6 | 1 | 02 | Sosyal Tesis Satış Gelirleri |
+| 09 | 6 | 1 | 03 | Diğer Bina Satış Gelirleri |
+| 09 | 6 | 1 | 04 | Arazi Satışı |
+| 09 | 6 | 1 | 05 | Arsa Şatışı |
+| 09 | 6 | 1 | 09 | Diğer Taşınmaz Satış Gelirleri |
+| 09 | 6 | 2 |  | Taşınır Satış Gelirleri |
+| 09 | 6 | 2 | 01 | Taşınır Satış Gelirleri |
+| 09 | 6 | 2 | 02 | Taşıt Satış Gelirleri |
+| 09 | 6 | 2 | 03 | Stok Satış Gelirleri |
+| 09 | 6 | 2 | 09 | Diğer Taşınır Satış Gelirleri |
+| 09 | 6 | 3 |  | Menkul Kıymet ve Varlık Satış Gelirleri |
+| 09 | 6 | 3 | 01 | Tahvil Senet ve Bonolar |
+| 09 | 6 | 3 | 02 | Altın |
+| 09 | 6 | 3 | 03 | Altın Dışındaki Kıymetli Madenler |
+| 09 | 6 | 3 | 04 | Konvertibl Olmayan Yabancı Paralar |
+| 09 | 6 | 3 | 09 | Diğer Çeşitli Menkul Varlıklar |
+| 09 | 6 | 9 |  | Diğer Sermaye Satış Gelirleri |
+| 09 | 6 | 9 | 01 | Enerji Dağıtım ve Santralları Devri Geliri |
+| 09 | 6 | 9 | 02 | Telekom Hisse Satış Geliri |
+| 09 | 6 | 9 | 09 | Diğer Sermaye Satış Gelirleri |

@@ -1,0 +1,558 @@
+KAYNAK: https://www.resmigazete.gov.tr/eskiler/2025/10/20251026-2-11.pdf
+ADI: ULUSAL MESLEK STANDARTLARINA DAİR TEBLİĞ (TEBLİĞ NO: 2025/5) — EK: Ek-11 Ses Elemanı (Seviye 4) Ulusal Meslek Standardı
+ANA BELGE: tebligler/tum/2025/42674-ulusal-meslek-standartlarina-dair-teblig-teblig-no-2025-5.txt
+TÜR: Tebliğ (diğer) eki
+RESMÎ GAZETE: 26.10.2025 / 33059
+ALINMA: 22.12.2026
+DÖNÜŞTÜRME: OCR; şekil ve biçim için kaynak dosyaya bakınız
+DOSYA SHA-256: b49e424e8f531a2e260f32811950f73c712c2927f446d1774ebe4847b6d54e42
+
+OCR İLE ÇEVRİLDİ (Tesseract, Türkçe; 12 sayfa; 22.12.2026). Rakam ve tarihleri kaynak PDF'ten teyit ediniz.
+
+[Sayfa 1]
+Ek-11
+
+SES ELEMANI (SEVIYE 4) ULUSAL MESLEK STANDARDI
+
+Meslek: Ses Elemanı
+
+Seviye: 4
+
+Referans Kodu: 25UMS0845-4
+
+Standardı Hazırlayan Kurulus(lar: Tüm Etkinlik Teknolojileri Sektörü Derneği
+
+(TETSED)
+Standardı Doğrulayan Sektör MYK Medya, İletişim ve Yayıncılık Sektör
+Komitesi: Komitesi
+
+MYK Yönetim Kurulu Onay Tarih/ 14/4/2025 Tarihli ve 2025/33 Sayılı Karar
+
+Sayı:
+Resmi Gazete Tarih/Sayı: 26/10/2025 - 33059
+Revizyon No: 00
+
+* Mesleğin yeterlilik seviyesi, 8 seviyeli Türkiye Yeterlilikler Çerçevesine göre seviye 4 olarak
+belirlenmiştir.
+
+© Mesleki Yeterlilik Kurumu, 2025
+
+Yönetmelik Adı — 1
+
+[Sayfa 2]
+Ses Elemanı (Seviye 4) 25UMS0845-4 / 16.4.2025 / 00
+Ulusal Meslek Standardı Referans Kodu / Onay Tarihi / Rev. No
+
+TERİMLER, SİMGELER VE KISALTMALAR
+
+ACİL DURUM: İş yerinin tamamında veya bir kısımında meydana gelebilecek veya iş yerini
+dışarıdan etkileyebilecek yangın, patlama, tehlikeli kimyasal maddelerden kaynaklanan yayılım,
+zehirlenme, salgın hastalık, radyoaktif sızıntı, sabotaj ve doğal afet gibi ivedilikle müdahale
+gerektiren olayları,
+
+ACİL DURUM PLANI: İş yerlerinde meydana gelebilecek acil durumlarda yapılacak iş ve
+işlemler dâhil bilgilerin ve uygulamaya yönelik eylemlerin yer aldığı planı,
+
+ÇEVRESEL AYGIT: Kurulan ses sisteminin birer unsuru olan DJ sistemini, Dİ kutusunu, ses
+efekt cihazlarını, ses dağıtma ve yönlendirme cihazlarını, ağ cihazlarını, sinyal çeviricilerini ve
+benzerlerini,
+
+DANTE: Katman 3 IP paketlerini kullanarak standart bir ethernet ağı üzerinden sıkıştırılmamış;
+çok kanallı, düşük gecikmeli dijital ses sağlayan yazılım, donanım ve ağ protokollerinin bir
+kombinasyonunu,
+
+DI-BOX: Müzik aletlerinin sinyallerini ses masasına bağlamak için kullanılan cihazı,
+ETKİNLİK: Belirli bir amaç doğrultusunda düzenlenen, planlı ve organize edilmiş faaliyeti,
+ETKİNLİK ALANI: Etkinliğin gerçekleştiği yeri,
+
+ISCO: Uluslararası Standart Meslek Sınıflamasını,
+İSG: İş Sağlığı ve Güvenliğini,
+
+KİŞİSEL KORUYUCU DONANIM (KKD): Çalışanı, yürütülen işten kaynaklanan, sağlık ve
+güvenliği etkileyen bir veya birden fazla riske karşı koruyan, çalışan tarafından giyilen, takılan
+veya tutulan, bu amaca uygun olarak tasarımı yapılmış tüm alet, araç, gereç ve cihazları,
+
+LINE-ARRAY: Genellikle konserlerde ve büyük etkinliklerde kullanılan, dikey sıralanmış bir
+dizi hoparlör içeren ses sistemini, i
+
+MADI (Multichannel Audio Digital Interface / Çok Kanallı Sayısal Ses Arabirimi) : Birden
+fazla sayısal ses kanalı taşıyan ve cihazlar arasında sayısal ses aktarımı yapan aygıtı ve protokolü,
+
+MILAN: Medya için standartlara dayalı deterministik ağ protokolünü,
+
+RAMAK KALA OLAY: İş yerinde meydana gelen, çalışan, iş yeri ya da ekipmanı zarara uğratma
+potansiyeli olduğu halde zarara uğratmayan olayı,
+
+RİSK: Tehlikeden kaynaklanacak kayıp, yaralanma ya da başka zararlı sonuç meydana gelme
+ihtimalini,
+
+© Mesleki Yeterlilik Kurumu, 2025
+
+Yönetmelik Adı — 2
+
+[Sayfa 3]
+Ses Elemanı (Seviye 4) 25UMS0845-4 / 16.4.2025 / 00
+Ulusal Meslek Standardı Referans Kodu / Onay Tarihi / Rev. No
+
+RİSK DEĞERLENDİRMESİ: İş yeri veya iş yeri dışında meydana gelebilecek tehlikelerin
+belirlenmesi, bu tehlikelerin riske dönüşmesine yol açan faktörlerin teşhis edilmesi, risklerin analiz
+edilerek derecelendirilmesi ve kontrol tedbirlerinin alınması amacıyla yapılması gereken
+çalışmaları,
+
+SES KONTROL MASASI: Ses kayıt ve ses güçlendirme sistemlerinde yer alan, ses sinyallerini
+karıştırmak için kullanılan elektronik cihazı,
+
+STAGE BOX: Sahnede bulunan ses kaynaklarının sinyallerini toplayarak ana mikser veya ses
+sistemine ileten ses ekipmanını,
+
+TEHLİKE: İş yerinde var olan ya da dışarıdan gelebilecek, çalışanı veya iş yerini etkileyebilecek
+zarar veya hasar verme potansiyelini,
+
+TIME CODE: Bir zamanlama eşgüdüm sistemi tarafından düzenli aralıklarla oluşturulan sayısal
+kod dizisini,
+
+ifade eder.
+
+© Mesleki Yeterlilik Kurumu, 2025
+
+Yönetmelik Adı — 3
+
+[Sayfa 4]
+Ses Elemanı (Seviye 4) 25UMS0845-4 / 16.4.2025 / 00
+Ulusal Meslek Standardı Referans Kodu / Onay Tarihi / Rev. No
+
+1. GİRİŞ
+
+Ses Elemanı (Seviye 4) Ulusal Meslek Standardı 19/10/2015 tarihli ve 29507 sayılı Resmi
+Gazete'de yayımlanan Ulusal Meslek Standartlarının ve Ulusal Yeterliliklerin Hazırlanması
+Hakkında Yönetmelik ve 27/11/2007 tarihli ve 26713 sayılı Resmi Gazete'de yayımlanan Mesleki
+Yeterlilik Kurumu Sektör Komitelerinin Kuruluş, Görev, Çalışma Usul ve Esasları Hakkında
+Yönetmelik hükümlerine göre MYK'nın görevlendirdiği Tüm Etkinlik Teknolojileri Sektörü
+Derneği (TETSED) tarafından hazırlanmış, sektördeki ilgili kurum ve kuruluşların görüşleri
+alınarak değerlendirilmiş ve MYK Medya, İletişim ve Yayıncılık Sektör Komitesi tarafından
+incelendikten sonra MYK Yönetim Kurulunca onaylanmıştır.
+
+İL LL LL 11 iz
+© Mesleki Yeterlilik Kurumu, 2025
+
+Yönetmelik Adı — 4
+
+[Sayfa 5]
+Ses Elemanı (Seviye 4) 25UMS0845-4 / 16.4.2025 / 00
+Ulusal Meslek Standardı Referans Kodu / Onay Tarihi / Rev. No
+
+2. MESLEK TANITIMI
+
+2.1. Meslek Tanımı
+
+Ses Elemanı (Seviye 4), iş sağlığı ve güvenliği ile çevre koruma önlemlerini uygulayarak, kalite
+gereklilikleri çerçevesinde; basit ses sistemlerini kurmak için malzeme ve ekipmanları hazırlayan,
+bu malzemeleri, yapılan planlamaya göre, etkinlik alanında kuran; kurulan bu sistemleri çalışır
+hale getiren, etkinlik sırasında, kurulu sistemi kullanan, etkinlik sonunda, kurulu sistemi
+toplayarak malzemeyi depoya naklettiren, depoda malzemelerin periyodik bakımlarını yapan,
+mesleki gelişim faaliyetlerine katılan, nitelikli kişidir.
+
+2.2. Mesleğin Meslek Sınıflandırma Sistemlerindeki Yeri
+ISCO 08: 3521 (Yayın ve ses-görüntü teknisyenleri)
+
+2.3. Mesleğe Yönelik Özel Düzenlemeler
+
+2872 sayılı Çevre Kanunu ve yürürlükteki alt mevzuatı.
+
+5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu ve yürürlükteki alt mevzuatı.
+6102 sayılı Türk Ticaret Kanunu ve yürürlükteki alt mevzuatı.
+
+6331 sayılı İş Sağlığı ve Güvenliği Kanunu ve yürürlükteki alt mevzuatı.
+
+6502 sayılı Tüketicinin Korunması Hakkında Kanun ve yürürlükteki alt mevzuatı.
+
+6698 sayılı Kişisel Verilerin Korunması Kanunu ve yürürlükteki alt mevzuatı.
+
+*Mesleğin icrasına yönelik İSG, çevre ve diğer konulardaki mevzuata uyulması esastır.
+2.4. Çalışma Ortamı ve Koşulları
+
+Ses Elemanı (Seviye 4), İSG kurallarına uyarak, uzun süre ayakta çalışır. İç ve dış mekânlarda
+gerçekleştirilen her türlü etkinlikte ses elemanı olarak görev yapabilir. Teknik ekipmanın
+muhafaza edildiği depo ve benzeri kapalı alanlarda, etkinliğin içeriğine bağlı olarak açık, yarı açık
+ya da kapalı alanlarda çalışır. Çalışma ortamı aydınlık ve havalandırılmış olmalıdır. Müşterilerle
+iletişim halinde olmakla birlikte çalışma ortamına bağlı olarak meslektaşları ve diğer çalışanlar ile
+iş birliği halinde çalışma söz konusudur. Esnek mesai saatlerine uyum sağlaması, uzun süre ayakta
+kalması ve sık seyahat etmesi gerekebilir.
+
+Mesleğin icrası esnasında iş sağlığı ve güvenliği önlemlerinin alınmasını gerektiren elektrik
+çarpması, yüksekten düşme, yaralanma gibi risklere maruz kalma durumu vardır. İşveren
+tarafından mesleğe yönelik olarak ortaya çıkabilecek risklerle kaynağında mücadele edilir ve
+gerekli iş sağlığı ve güvenliği tedbirlerine uyularak bu riskler bertaraf edilebilir. Risklerin
+tamamen ortadan kaldırılamadığı durumlara yönelik işveren tarafından sağlanan uygun kişisel
+koruyucu donanımı (KKD) kullanarak çalışır.
+
+—>>>—————E EEE
+
+© Mesleki Yeterlilik Kurumu, 2025
+
+Yönetmelik Adı — 5
+
+[Sayfa 6]
+9 — IPV Yıpaujyuox
+
+Ses Elemanı (Seviye 4)
+Ulusal Meslek Standardı
+
+3. MESLEK PROFİLİ
+
+3.1.Görevler, İşlemler, Başarım Ölçütleri, Mesleki Bilgiler ve Uygulama Becerileri
+
+25UMS0845-4 / 16.04.2025 / 00
+
+Referans Kodu / Onay Tarihi / Rev. No
+
+Görev | A. İş sağlığı ve güvenliği, çevre koruma ve kalite gerekliliklerini uygulamak
+
+| İşlemler Başarım Ölçütleri aa a
+Kod Açıklama Kod | Açıklama Mesleki Bilgiler ve Uygulama Becerileri
+Talimatlar doğrultusunda, İSG ile ilgili önlemleri göz önünde|i. İSG mevzualı ve iş süreçlerine
+A.I.I | bulundurarak, kendisini ve çevresindekileri riske atmayacak şekilde uygulanması
+çalışır. 2. Acil durum planı
+; , , . 3. Makine, araç, gereç ve ekipmanın sağlık
+AZ İş yerindeki makine, araç ve gereçlerini bunların güvenlik donanımlarını ve güvenlik işaretleri
+“© | sağlık ve güvenlik işaretlerine ve talimatlara uygun şekilde kullanır. 4. Uyarı ve işaret levhaları
+- - - 5. KKD kullanımı
+A13 Çalışma ortamında iş süreçlerine göre KKD’leri talimatlarma uygun | 6. Çalışma ortamındaki risk ve tehlikeler
+olarak kullanır. 7. Tehlike ve risklere karşı yapılacak
+. a Ni Lo. Ni . . islemler,
+; 7 ALA Kendisini ve çevresini etkileyeceğini gözlemlediği tehlike, risk ve ramak |8. iş yerinde meydana gelebilecek kazalar,
+A.1 (İSG önlemlerini uygulamak kala olayları yazılı ve/veya sözlü olarak ilgililer ile paylaşır. 9. Acil durum türleri ve önlemleri
+AAS Risk degerlendirmesi çalışmalarında gözlem ve görüşlerini risk We Calaha yori ve ekipmanların düzenli
+değerlendirmesi ekibine iletir. tutulması
+Al, | Asil durum planında belirtilen hususlar dâhilinde alınan önleyici ve | 12. Çevre koruma talimatlarının iş
+“© İ sınırlandırıcı tedbirlere uyar. süreçlerinde uygulanması
+— 7 = —— ~ ~ —~7| 13. İş süreçlerinde ortaya çıkan atıkların,
+ALI İş yerinde sağlık ve güvenlik ile ilgili karşılaştığı acil durumları ilgili tasnifi ve bertaraf edilmesi,
+kişilere iletir. 14. İş süreçlerindeki kalite gereklilikleri ve
+ALS Kas iskelet sistemini zorlamadan ergonomik duruş ve hareket uygulanması ,
+“© İ pozisyonlarına uygun olarak çalışır. 15. Kas iskelet sistemi rahatsızlıkları ve
+ergonomi
+ii. A.2.1 | İş süreçlerinde ortaya çıkan atıkların tasnifini talimatlara göre yapar.
+AQ Çevre koruma önlemlerini
+i uygulamak A22 Doğal kaynakların ve işletime kaynaklarının daha az kullanımı için tespit
+“| ve planlama çalışmalarına katılır.
+A.3 İKalite gerekliliklerini A.3.I | Yürütülen işlerde belirlenmiş kalite gerekliliklerine uygun olarak çalışır.
+uygulamak A.3.2 | İş süreçlerinin iyileştirilmesine yönelik görüş ve önerilerde bulunur.
+
+© Mesleki Yeterlilik Kurumu, 2025
+
+[Sayfa 7]
+L—Ipy ApUNOUŞk
+
+Ses Elemanı (Seviye 4)
+Ulusal Meslek Standardı
+
+25UMS0845-4 / 16.04.2025 /00
+Referans Kodu / Onay Tarihi / Rev. No
+
+Görev | B. Basit seviye ses sistemlerini kurmak (devamı var)
+
+İşlemler Başarım Ölçütleri
+Mesleki Bilgiler ve Uygulama Becerileri
+Kod Açıklama Kod | Açıklama
+Kendisine verilen ses projesi çerçevesinde gerekli ses malzemesini | 1. Çalışma mevzuat
+Mal ki B.LI depoda hazırlar. 2. Mesleki terminoloji
+B.1 alzeme ve ekipmanı 3. İş yeri kural ve talimatları
+hazırlamak . . Ni 4.7 | elektrik
+B.1.2 | Hazırlanan malzemelerin etkinlik alanma nakledilmesini sağlar. - Temel elektri
+5. Elektrik yük dağılım planlaması
+Noktasal hoparlör sistemlerini yapılan planlamaya göre istenilen şekilde | 6 o Noktasal hoparlörlerin teknik özellikleri
+B.2.1 Kurar, ve kurulumu
+- Mikrofon tiplerinin teknik özellikleri ve
+B.22 Ses sistemi projesine göre kablolu, kablosuz ve konferans mikrofon kurulumu
+sistemlerini yapılan planlamaya görc kurar. 8. Analog ve giriş seviyesi dijital ses
+. ; 7 , masalarının teknik özellikleri
+oo, B.2.3 | Analog ve giriş seviyesi dijital ses masasını projeye göre kurar. 9. DJ sistemi, stage box, Di-box, ses kayıt
+B.2 Malzemeleri etkinlik alanında cihazları, ses dağıtıcılar gibi ses çevre
+B.2.4 | Projede yer alan çevresel aygıtları kurar. birimlerinin teknik özellikleri ve
+kurulumu,
+; _ . . 10. Temel ses fizigi
+B.2.5 | Kurulan cihazların çalışması için gerekli enerji altyapısını kurar. 11. Temel akustik
+—— - - 12. Temel IT ve kablolu ya da kablosuz basit
+B.2.6 Kapsamlı projelerde, kurulum için diğer ekip arkadaşları ile ortak çalışma ağların kurulumu
+| yürütür.
+B.3.1 | Etkinlik mekânının elektrikgisi ile temasa geçerek kurulu sistemi ana
+enerjiye bağlatır.
+B.3.2 Sistemi besleyecek ana panoyu açmadan önce gelen enerjinin voltajını ve
+© | fazlarını kontrol eder.
+B.3 Kurulan sistemi çalışır hale B.3.3 | Önce ana panoyu sonra tüm aktif cihazları açar.
+getirmek
+B.3.4 Analog ses masalarının ve giriş seviyesi dijital ses masalarının, giriş/çıkış
+““ | ve kanal ayarlarını yapar.
+B.3.5 | Mikrofonların tonlamalarını yapar.
+
+© Mesleki Yeterlilik Kurumu, 2025
+
+[Sayfa 8]
+8 — IPV Yılsunouox
+
+Ses Elemanı (Seviye 4)
+Ulusal Meslek Standardı
+
+25UMS0845-4 / 16.04.2025 / 00
+Referans Kodu / Onay Tarihi / Rev. No
+
+Görev | B. Basit seviye ses sistemlerini kurmak
+
+İşlemler
+
+Başarım Ölçütleri
+
+Kod
+
+Açıklama
+
+Kod
+
+Açıklama
+
+Mesleki Bilgiler ve Uygulama Becerileri
+
+B.4
+
+Etkinlik sırasında kurulu sistemi
+yönetmek
+
+B.4.1
+
+Küçük ölçekli toplantı ve benzeri etkinliklerde, akış planına göre sorumlu
+olduğu giriş seviyesi ses masalarını kullanır.
+
+B.4.2
+
+Etkinliğin akışına göre mikrofonları yönetir.
+
+B.4.3
+
+Etkinlik sırasında sunum bilgisayarı, görüntü oynatıcı sistemler, DJ
+sistemi gibi çevre birimlerden gelen sesleri yönetir.
+
+B.4.4
+
+Sorumlu olduğu alandaki kişilerle gerekli koordinasyonu yapar.
+
+© Mesleki Yeterlilik Kurumu, 2025
+
+[Sayfa 9]
+6 — IPV Mıpauıpauox
+
+Ses Elemanı (Seviye 4)
+Ulusal Meslek Standardı
+
+25UMS0845-4 / 16.04.2025 / 00
+Referans Kodu / Onay Tarihi / Rev. No
+
+Görev | C. Kurulu sistemi sökmek
+işlemler Başarım Ölçütleri
+Mesleki Bilgiler ve Uygulama Becerileri
+Kod Açıklama Kod Açıklama
+cia | Ekinlik mekânının elektrikgisi ile temasa geçerek kurulu sistemin ana | | Kurulu cihazları söküme hazır hale
+ei enerjiyle bağlantısını keser. getirme prosedürü
+2. Kurulu cihazları sökme
+Cc. | Kurulu malzemeyi toplamak C12 Kullanılan her cihazı ilgili aparat ve kabloları ile birlikte kendi ekipman | 3. Malzemeyi doğru şekilde paketleme
+taşıma çantasına eksiksiz olarak yerleştirir. 4. Malzemeyi nakliye için hazırlama
+5. Malzemeyi araca yerleştirme
+C.1.3 | Tüm kabloları toplayarak kablo taşıma çantasına koyar. 6. Yükleme güvenlik önlemleri
+C21 Söküm işlemi bittikten sonra depo çıkış listesine göre malzemenin
+eni eksiksiz toplandığını kontrol eder.
+C.2 | Malzemeyi nakletmek
+C.2.2 | Taşınmaya hazır olan ekipmanların depoya nakledilmesini sağlar.
+
+© Mesleki Yeterlilik Kurumu, 2025
+
+[Sayfa 10]
+OT —IPV Yıpunğauoz
+
+Ses Elemanı (Seviye 4)
+Utusal Meslek Standardı
+
+25UMS0845-4 / 16.04.2025 / 00
+
+Referans Kodu / Onay Tarihi / Rev. No
+
+Görev | D. Malzemenin bakım ve onarımını yapmak
+İşlemler Başarım Ölçütleri
+Mesleki Bilgiler ve Uygulama Becerileri
+Kod Açıklama Kod | Açıklama
+, . 1. Ses cihazlarını periyodik bakım ve
+D.1.1 | Ses cihazlarını planlamaya göre periyodik olarak temizler. temizleme
+2. Akıllı cihazların işletim sistemterini
+. alm al wee güncelleme
+D.1.2 | Akıllı cihazların yazılımlarını ve işletim sistemlerini günceller. 3. Ses kablolarının testi ve tamiri
+7777 ~ - Ni 4. On arıza tespiti ve raporlaması
+D.1 | Periyodik bakım yapmak D.1.3 Ses kablolarının özellikle konnektör uçlarını kontrol ederek herhangi bir
+temas sorunu olup olmadığına bakar.
+D.1.4 | Fiber optik kabloların sağlamlığını kontrol eder.
+Cihazların genel durumunu gösterecek testleri yaparak cihazları
+D.1.5 nn
+kullanıma hazır hale getirir.
+D.2.1 | Arızalı cihazların ön arıza tespitini yapar.
+D.2 | Arızalı cihazları belirlemek
+D.2.2 | Arızalı cihazları ayırarak bağlı olduğu yetkili kişiye haber verir.
+
+© Mesleki Yeterlilik Kurumu, 2025
+
+[Sayfa 11]
+TT — IPV Yrpujouo,
+
+Ses Elemanı (Seviye 4)
+Ulusal Meslek Standardı
+
+25UMS0845-4 / 16.04.2025 / 00
+Referans Kodu / Onay Tarihi / Rev. No
+
+Görev E. Mesleki gelişim faaliyetlerini yürütmek
+
+İşlemler Başarım Ölçütleri
+
+Kod Açıklama Kod Açıklama
+
+Mesleki Bilgiler ve Uygulama Becerileri
+
+E.1.1 | Mesleki gelişim ihtiyaçlarını rehberlik eşliğinde belirler.
+
+Mesleki gelişim ihtiyaçlarını karşılayacak eğitimlere ve faaliyetlere
+Mesleki gelişimi konusunda E.1.2 es eKi ge işim itiyaplarını Karşılar & y
+E.1 katılım sağlar.
+çalışmalar yapmak
+E.13 Meslek ve sektördeki yeni alet, araç, gereç, yeni yöntem, yeni sistem
+“© i gibi teknolojik gelişmeleri çeşitli kaynaklardan takip eder.
+E.2.1 | Sorumluluğunda çalışan kişilerin mesleki gelişim ihtiyaçlarını belirler.
+Sorumluluğunda çalışan £.2.2 | Sorumluluğunda çalışan kişilerin mesleki gelişimleri konusunda sınırlı
+E? kişilerin mesleki gelişimi 2 | rehberlik yapar.
+konusunda sınırlı rehberlik
+yapmak
+
+Bilgi ve deneyimlerini iş süreçleri dâhilinde birlikte çalıştığı kişilere
+
+E2.3 aktarır.
+
+Il. Mesleki gelişim ihtiyacını belirleme ve
+giderme
+
+2. Kariyer gelişim süreçleri
+
+3. Mesleki eğitim veren kurum ve
+kuruluşlar
+
+4. İşbaşı eğitim yöntemleri
+
+5. Meslekle ilgili gelişmeleri takip etme
+
+6. Mesleki gelişim ihtiyacını belirleme
+
+konusunda başkalarına sınırlı rehberlik
+etme
+7. Mesleki bilgi ve deneyimlerini aktarma
+
+© Mesleki Yeterlilik Kurumu, 2025
+
+[Sayfa 12]
+Ses Elemanı (Seviye 4) 25UMS0845-4 /16.4.20257/00
+Ulusal Meslek Standardı Referans Kodu / Onay Tarihi / Rev. No
+
+3.2.
+
+e SAŞU PPP
+
+-— —
+ma OD
+
+—
+N
+
+PAŞUPERE Ww
+
+WN NNN — mm mmm m m ma NE
+BUNU eS TU WAH PWN >
+
+25.
+26.
+
+a
+
+Kullanılan Araç, Gereç ve Ekipmanlar
+
+Cihaz ve ses ekipmanları (BT ağ cihazları, ses kontrol masası ve yan donanımları ve benzeri)
+Kişisel koruyucu donanım (eldiven, ayakkabı, baret, emniyet kemeri ve benzeri)
+
+Yardımcı araç ve gereçler (tornavida, pense, yan keski ve benzeri)
+
+Montaj malzemeleri (vida, somun, kelepçe, kablo bağı ve benzeri)
+
+Ölçüm ve test cihazları
+
+Bilgisayar
+
+İşe özel bantlar
+
+Hareketli platform
+
+Merdiven
+
+. İskele
+. Yangın söndürme cihazı
+. İlk yardım çantası
+
+Tutum ve Davranışlar
+
+Acil ve stresli durumlarda soğukkanlı ve sakin olmak
+
+Amirlerine doğru ve zamanında bilgi aktarmak
+
+Beraber çalıştığı kişilerle işe göre hareket koordinasyonu kurmak ve eş zamanlı hareket etmek
+Çalışma zamanını iş emrine uygun şekilde etkili ve verimli kullanmak
+
+Çevre korumaya karşı duyarlı olmak
+
+Çevre, kalite ve İSG kurallarını benimsemek ve kurallara uygur davranmak
+
+Değişime karşı açık olmak ve değişen koşullara uyum sağlamak
+
+Ekip içinde uyumlu çalışmak
+
+Göreviyle ilgili yenilikleri güncel olarak takip etmek ve uygulamak
+
+. İnsan ilişkilerine özen göstermek
+
+. İş disiplinine sahip olmak
+
+. İşyeri çalışma prensiplerine uymak
+
+. İşyerine ait araç, gereç ve ekipmanın kullanımına özen göstermek
+
+. Malzemelerinin tasarruflu kullanılmasına özen göstermek
+
+. Kalite gerekliliklerine önem vermek ve gereklilikler doğrultusunda işlemleri yürütmek
+. Kendini geliştirme konusunda istekli olmak
+
+. Kendinin ve diğer kişilerin güvenliğini gözetmek
+
+. Meslek ahlakına sahip olmak
+
+. Planlı ve organize olmak
+
+. Risk ve tehlike faktörleri konusunda duyarlı davranmak
+
+. Sorumluluklarını zamanında yerine getirmek
+
+. Talimat ve kılavuzlara titizlikle uymak
+
+. Tedbirli olmak
+
+24, Tehlikeli durumlarda kendi hareket alanında etkin şekilde, hızlı ve doğru tepki verebilmek ve
+
+ilgilileri zamanında bilgilendirmek
+Temizlik, düzen ve iş yeri tertibine özen göstermek
+Vardiya değişimlerinde etkili, açık ve doğru şekilde bilgi paylaşmak
+
+. Yetkisinde olmayan kusurlar hakkında ilgilileri zamanında bilgilendirmek
+
+© Mesleki Yeterlilik Kurumu, 2025
+
+Yönetmelik Adı — 12

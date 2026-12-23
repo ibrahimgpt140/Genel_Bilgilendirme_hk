@@ -6,9 +6,9 @@
 | Kaynak | https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=7381&MevzuatTur=1&MevzuatTertip=5 |
 | Resmî Gazete | 08.03.2022 / 31772 |
 | Kabul | 05.03.2022 |
-| Alınma | 18.11.2026 (mevzuat.gov.tr güncel metni) |
+| Alınma | 22.12.2026 (mevzuat.gov.tr güncel metni) |
 | PDF | `kaynak-dosyalar/kanun-pdf/1.5.7381.pdf` |
-| SHA-256 | `c0820ad182acf15530c9be584470e55eb48034077d5165eaab967809c231dd6e` |
+| SHA-256 | `673da93ddbeb951855d28408b3df06e513555503e1a8c4842df3f105fbe4a2fa` |
 | Madde bölme | bölündü |
 
 Bölme betiği çıktısı:

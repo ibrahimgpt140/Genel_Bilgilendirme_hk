@@ -1,0 +1,917 @@
+KAYNAK: https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/9.5.45060-Ek.docx
+ADI: ULUSAL MESLEK STANDARTLARINA DAİR TEBLİĞ (TEBLİĞ NO: 2026/1) — EK: Eki için tıklayınız
+ANA BELGE: tebligler/tum/2026/45060-ulusal-meslek-standartlarina-dair-teblig-teblig-no-2026-1.txt
+TÜR: Tebliğ (diğer) eki
+RESMÎ GAZETE: 08.03.2026 / 33190
+ALINMA: 22.12.2026
+DÖNÜŞTÜRME: LibreOffice PDF çıktısı ve pdftotext; şekil ve biçim için kaynak dosyaya bakınız
+DOSYA SHA-256: e5549aaed07be9888bc9948a9950b1e689cbc42b94180ef282f9bbc51f56aa6d
+
+Ek-1
+
+
+
+       MOBİL YAZILIM GELİŞTİRİCİ (SEVİYE 5) ULUSAL MESLEK STANDARDI
+
+
+
+    Meslek:                                Mobil Yazılım Geliştirici
+
+
+
+
+    Seviye:                                51
+
+
+
+
+    Referans Kodu:                         25UMS0856-5
+
+
+
+                                           T.C. Sanayi ve Teknoloji Bakanlığı Millî
+                                           Teknoloji ve Yapay Zekâ Genel Müdürlüğü
+    Standardı Hazırlayan Kuruluş(lar):
+                                           Türkiye Odalar ve Borsalar Birliği
+
+
+
+    Standardı Doğrulayan Sektör
+                                           MYK Bilişim Teknolojileri Sektör Komitesi
+    Komitesi:
+
+
+
+
+    MYK Yönetim Kurulu Onay Tarih/
+                                           19/12/2025 Tarihli ve 2025/133 Sayılı Karar
+    Sayı:
+
+
+
+
+    Resmî Gazete Tarih/Sayı:               8/3/2026 - 33190
+
+
+
+
+    Revizyon No:                           00
+
+
+
+
+1
+ Mesleğin yeterlilik seviyesi, 8 seviyeli Türkiye Yeterlilikler Çerçevesine göre seviye 5 olarak
+belirlenmiştir.
+
+© Meslekî Yeterlilik Kurumu, 2026                                                    Sayfa 1
+
+Mobil Yazılım Geliştirici (Seviye 5)                               25UMS0856-5 / 19.12.2025 / 00
+Ulusal Meslek Standardı                                          Referans Kodu / Onay Tarihi /Rev.No
+
+
+                             TERİMLER, SİMGELER VE KISALTMALAR
+
+ACİL DURUM: İş yerinin tamamında veya bir kısmında meydana gelebilecek yangın, patlama,
+tehlikeli kimyasal maddelerden kaynaklanan yayılım, doğal afet gibi acil müdahale, mücadele, ilk
+yardım veya tahliye gerektiren olayları,
+
+ACİL DURUM PLANI: İş yerlerinde meydana gelebilecek acil durumlarda yapılacak iş ve
+işlemler dahil bilgilerin ve uygulamaya yönelik eylemlerin yer aldığı planı,
+
+ARA YÜZ: Bir sistemi tasarlarken tasarımın, sistemin dışarıdan belli bakış açılarından nasıl
+görünüp nasıl işlediğini belirleyen kısımlarını, yazılım ile kullanıcının etkileşimini sağlamak üzere
+düzenlenmiş ekran görüntüsünü,
+
+BİRİM TESTİ: Yazılım içinde belirli işlevleri yerine getirmek üzere hazırlanan fonksiyonlar,
+metotlar, kod modülleri gibi yazılım birimlerinin sadece kendi işlevleri ile ilgili olarak parça parça
+test edilmesini,
+
+BT: Bilgi teknolojilerini,
+
+CANLI ORTAM: Yazılımın tüm testleri tamamlandıktan sonra fiili olarak gerçek kullanıcılar
+tarafından kullanılmak üzere kurulacağı kurumdaki sunucu, ağ, işletim sistemi, yardımcı sistem
+programları ve uç bilgisayarların tümünü kapsayan sistemi,
+
+DOKÜMANTE ETMEK: Kalite standartlarına ulaşmak amacıyla toplanan verilerin kayıtlarının
+tutulmasını,
+
+DONANIM: Ağ, bilgisayar veya çevre birimlerinin elektronik, elektromekanik ve mekanik
+aksamını,
+
+DÜZELTME DOKÜMANI: Yazılımın test süreçlerinde tespit edilen hataların listesini,
+
+EMÜLATÖR: Herhangi bir bilgisayar ortamında başka bir bilgisayar ortamını donanımsal veya
+yazılımsal olarak taklit eden yazılımı,
+
+GELİŞTİRME ORTAMI: Bir yazılım projesinde programlama dili, veri tabanı, modelleme ve
+tasarım araçları ve benzeri tüm yazılım geliştirme faaliyetleri için kullanılan araçları,
+
+GÖRSEL ÖĞE: Yazılımın kullanıcı tarafından kullanımı sırasında ekranda karşısına çıkan sabit
+yazı, resim, video, görsel gibi bileşenleri,
+
+GÜNCELLEME İŞLEMLERİ: Daha önce geliştirilmiş yazılımın yeni isterlere, teknik
+koşullara, iş analizine veya benzeri değişikliklere uygun yeniden düzenleme işlemlerini,
+
+ISCO: Uluslararası Standart Meslek Sınıflandırmasını,
+
+İSG: İş Sağlığı ve Güvenliğini,
+
+İŞ ANALİZİ: Belirli bir işin en küçük parçalarıyla ayrıntılı olarak tanımlanıp incelenme sürecini,
+
+
+
+© Meslekî Yeterlilik Kurumu, 2026                                                          Sayfa 2
+
+Mobil Yazılım Geliştirici (Seviye 5)                             25UMS0856-5 / 19.12.2025 / 00
+Ulusal Meslek Standardı                                        Referans Kodu / Onay Tarihi /Rev.No
+
+İŞ KURALI: İş süreçlerinde bir işin doğru olarak tamamlanabilmesi için uyulması gereken
+tanımlamaları ve kısıtlamaları,
+
+İŞ SAHİPLERİ VE SÜREÇ SORUMLULARI: Proje sürecinde ya da sonucunda doğrudan
+veya dolaylı olarak etkilenen ve proje sürecine etki edebilen kişiler, gruplar, kurum ve kuruluşları
+
+KİŞİSEL KORUYUCU DONANIM (KKD): Çalışanı, yürütülen işten kaynaklanan, sağlık ve
+güvenliği etkileyen bir veya birden fazla riske karşı koruyan, çalışan tarafından giyilen, takılan
+veya tutulan tüm alet, araç, gereç ve cihazları,
+
+KİŞİSEL VERİLERİN KORUNMASI KANUNU (KVKK): Türkiye'de kişisel verilerin
+korunmasını sağlamak ve gözetmek için kurulmuş olan düzenleyici ve denetleyici bir kurum ve bu
+kurum için hazırlanmış 24/3/2016 tarihli ve 6698 sayılı Kişisel Verilerin Korunması Kanununu,
+
+KOD: Yazılımda herhangi bir programlama dili kullanılarak oluşturulmuş, insanlar tarafından
+okunabilir bilgisayar talimatlarını,
+
+KULLANICI KABUL TESTİ: Yazılım uygulamasının canlı sisteme geçirilmeden önce
+uygulamayı kullanacak kişilerin yaptığı ve başlangıç isterlerinin eksiksiz olarak karşılandığının
+onayının verildiği testi,
+
+KÜTÜPHANE BİLEŞENİ: Bir yazılım geliştirme ortamında yazılım geliştiricilerin
+etkinliklerini ve verimliliklerini artırmak amacı ile yaygın ve sıkça yaptıkları benzer geliştirme
+çalışmalarını gruplayarak oluşturulan hazır kullanıma ve/veya otomatik kod oluşturmaya yönelik
+yazılım bileşenlerini,
+
+RAMAK KALA OLAY: İş yerinde meydana gelen; çalışan, iş yeri ya da iş ekipmanını zarara
+uğratma potansiyeli olduğu hâlde zarara uğratmayan olayı,
+
+RİSK: Tehlikeden kaynaklanacak kayıp, yaralanma ya da başka zararlı sonuç meydana gelme
+ihtimalini,
+
+RİSK DEĞERLENDİRMESİ: İş yerinde var olan ya da dışarıdan gelebilecek tehlikelerin
+belirlenmesi, bu tehlikelerin riske dönüşmesine yol açan faktörler ile tehlikelerden kaynaklanan
+risklerin analiz edilerek derecelendirilmesi ve kontrol tedbirlerinin kararlaştırılması amacıyla
+yapılması gereken çalışmaları,
+
+TEHLİKE: İş yerinde var olan ya da dışarıdan gelebilecek, çalışanı veya iş yerini etkileyebilecek
+zarar veya hasar verme potansiyelini,
+
+VERİ TABANI: Genellikle bir bilgisayar sisteminde elektronik olarak depolanan yapılandırılmış
+bilgi veya veriden oluşan düzenli bir koleksiyonu,
+
+YAZILIM: Bilgisayar sistemini oluşturan harici ve dâhili donanım birimlerinin yönetimini ve
+kullanıcıların işlerini yapmak için gerekli olan programları,
+
+ifade eder.
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2026                                                        Sayfa 3
+
+Mobil Yazılım Geliştirici (Seviye 5)                           25UMS0856-5 / 19.12.2025 / 00
+Ulusal Meslek Standardı                                      Referans Kodu / Onay Tarihi /Rev.No
+
+
+
+
+1. GİRİŞ
+
+Mobil Yazılım Geliştirici (Seviye 5) Ulusal Meslek Standardı 19/10/2015 tarihli ve 29507 sayılı
+Resmî Gazete’de yayımlanan Ulusal Meslek Standartlarının ve Ulusal Yeterliliklerin
+Hazırlanması Hakkında Yönetmelik ve 27/11/2007 tarihli ve 26713 sayılı Resmî Gazete’de
+yayımlanan Mesleki Yeterlilik Kurumu Sektör Komitelerinin Kuruluş, Görev, Çalışma Usul ve
+Esasları Hakkında Yönetmelik hükümlerine göre MYK’nın görevlendirdiği T.C. Sanayi ve
+Teknoloji Bakanlığı Millî Teknoloji ve Yapay Zekâ Genel Müdürlüğü tarafından Türkiye Odalar
+ve Borsalar Birliği iş birliği ile hazırlanmış, sektördeki ilgili kurum ve kuruluşların görüşleri
+alınarak değerlendirilmiş ve MYK Bilişim Teknolojileri Sektör Komitesi tarafından incelendikten
+sonra MYK Yönetim Kurulunca onaylanmıştır.
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2026                                                     Sayfa 4
+
+Mobil Yazılım Geliştirici (Seviye 5)                                25UMS0856-5 / 19.12.2025 / 00
+Ulusal Meslek Standardı                                           Referans Kodu / Onay Tarihi /Rev.No
+
+2. MESLEK TANITIMI
+
+2.1. Meslek Tanımı
+
+Mobil Yazılım Geliştirici (Seviye 5); iş sağlığı ve güvenliği ve çevre ile ilgili önlemleri
+uygulayarak, kalite gereklilikleri ve sürdürülebilirlik ilkeleri çerçevesinde, mesleği ile ilgili iş
+organizasyonu yapan, iş planlamasına göre ekipler/personel arasında iş dağılımı yapan, mobil
+yazılım projesi öncesi hazırlık faaliyetleri kapsamında yazılım tasarım dokümanlarını ve veri
+tabanı tasarım dokümanını hazırlama, tasarım dokümanı üzerinde mutabakat sağlama ile tasarıma
+uygun kütüphane ve harici yazılım bileşenlerini araştırma çalışmalarını yürüten, mobil yazılım
+geliştiren, mobil yazılımın uygulama ortamına uygunluğunu ve çalışırlığını test eden, mobil
+yazılım dokümantasyonunu hazırlayan, mobil yazılım için iyileştirme çalışmaları yapan ve
+mesleki gelişim faaliyetlerine katılan nitelikli kişidir.
+
+2.2. Mesleğin Meslek Sınıflandırma Sistemlerindeki Yeri
+
+ISCO 08: 2512 (Yazılım Geliştiricileri)
+
+2.3. Mesleğe Yönelik Özel Düzenlemeler
+
+2872 sayılı Çevre Kanunu ve yürürlükteki alt mevzuatı.
+4857 sayılı İş Kanunu ve yürürlükteki alt mevzuatı.
+5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu ve yürürlükteki alt mevzuatı.
+6331 sayılı İş Sağlığı ve Güvenliği Kanunu ve yürürlükteki alt mevzuatı.
+6698 sayılı Kişisel Verilerin Korunması Kanunu ve yürürlükteki alt mevzuatı.
+7545 sayılı Siber Güvenlik Kanunu ve yürürlükteki alt mevzuatı.
+
+*Mesleğin icrasına yönelik İSG, çevre ve diğer konulardaki mevzuata uyulması esastır.
+
+2.3.1. Çalışma Ortamı ve Koşulları
+
+Mobil Yazılım Geliştirici (Seviye 5) genellikle ofis ortamında veya uygun olması hâlinde uzaktan
+çalışma mevzuatı uyarınca çalışır. Çalışma ortamının havalandırma-ısıtma-soğutma sistemlerini
+içeren, yeterli aydınlatma sistemine sahip, ergonomik ofis araç ve gereçleri ile donatılmış, gerekli
+iletişim imkânlarını sunan alt yapıya sahip ve ilgili kurumlarca duyurulan sağlık ve hijyen
+koşullarına uygun özellikte olması gerekir. Ofis dışında uzaktan erişim ile yapılan çalışmalarda,
+gerekli internet altyapısının bulunması, kullanılan bilgisayarda virüs ya da saldırılara karşı gerekli
+programların aktif olarak çalışması ve bilgisayarın içinde bulunan proje ile ilgili dosyaların şifre ile
+korunması gerekir.
+
+Görevlerini yaparken bilgi teknolojileri bölümündeki diğer çalışanların yanı sıra iş analizi
+kapsamında, proje yönetim ofisi, üretim, satış, hukuk, muhasebe, bütçe, finans, kalite, iş sağlığı ve
+güvenliği, iş yeri hekimi gibi diğer birim çalışanları ile koordineli olarak çalışır. Görevi ve projeleri
+dolayısıyla veya çalışanlarla etkin iletişim kurmak amacıyla zaman zaman kuruluşun diğer
+bölümlerinde (fabrika, atölye, mağaza ve benzeri) bulunması ve farklı yerleşim yerlerinde bulunan
+birimlerde alacağı görevler amacıyla seyahat etmesi gerekebilir. Çalışmalarını daha çok takım
+hâlinde yürütür.
+
+
+© Meslekî Yeterlilik Kurumu, 2026                                                            Sayfa 5
+
+Mobil Yazılım Geliştirici (Seviye 5)                           25UMS0856-5 / 19.12.2025 / 00
+Ulusal Meslek Standardı                                      Referans Kodu / Onay Tarihi /Rev.No
+
+Genellikle ofis ortamında görev yaptığı için mesleki hastalık, kaza ve yaralanma riski az olmakla
+beraber kuruluşun farklı bölüm ve birimlerinde çalışması gerektiğinde veya seyahat
+gerçekleştirdiğinde, çalıştığı mekânın riskleriyle karşı karşıya kalabilir. Bu risklerin tamamen
+bertaraf edilmesi ve önlenebilmesi için işveren tarafından gerekli önlemler alınır. Risklerin
+tamamen ortadan kaldırılamadığı durumlarda işveren tarafından sağlanan uygun kişisel koruyucu
+donanımı kullanarak çalışır.
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2026                                                     Sayfa 6
+
+Mobil Yazılım Geliştirici (Seviye 5)                                                                                                        25UMS0856-5 / 19.12.2025 / 00
+Ulusal Meslek Standardı                                                                                                                   Referans Kodu / Onay Tarihi / Rev. No
+
+3. MESLEK PROFİLİ
+
+3.1. Görevler, İşlemler, Başarım Ölçütleri, Mesleki Bilgiler ve Uygulama Becerileri
+
+ Görev      A. İSG, çevre koruma ve kalite önlemlerini uygulamak (devamı var)
+
+ İşlemler                              Başarım Ölçütleri
+                                                                                                                                Mesleki Bilgiler ve Uygulama Becerileri
+ Kod        Açıklama                   Kod      Açıklama
+                                                                                                                                  1.  Acil durum talimatları
+                                                Çalışma ortamında, İSG talimatlarına göre, kendisini ve çevresindekileri          2.  Acil durum talimatlarının iş süreçlerinde
+                                       A.1.1
+                                                riske atmayacak şekilde çalışır.                                                      uygulanması
+                                                                                                                                  3. Atık oluşumunu azaltma stratejilerini iş
+                                                Çalışma ortamındaki makine, araç, gereç ve diğer çalışma araçları ile                 süreçlerine entegre etme
+                                       A.1.2    bunların güvenlik donanımlarını sağlık ve güvenlik işaretlerine ve                4. Atık türlerini ve geri dönüştürülebilir
+                                                talimatlara uygun şekilde kullanır.                                                   materyalleri tanımlama
+                                                                                                                                  5. Atıklar ve geri dönüştürülebilir materyallere
+                                                Çalışma ortamında, iş süreçlerine göre KKD’leri talimatlarına uygun
+            İş ortamında İSG           A.1.3                                                                                          yönelik işlemler ve işlemleri uygulama
+ A.1                                            olarak kullanır.
+            önlemlerini uygulamak                                                                                                 6. Çevre koruma talimatlarını tanımlama ve
+                                                Kendisini ve çevresini etkileyeceğini gözlemlediği tehlike, risk ve ramak             talimatları iş süreçlerinde uygulama
+                                       A.1.4                                                                                      7. Çevresel tehlike ve risklere karşı belirlenmiş
+                                                kala olayları yazılı ve/veya sözlü olarak ilgililer ile paylaşır.
+                                                                                                                                      önlemleri uygulama
+                                                Risk değerlendirmesi çalışmalarında gözlem ve görüşlerini risk                    8. Çevreye yönelik tehlike ve riskleri tanımlama
+                                       A.1.5                                                                                      9. Enerji ve doğal kaynakların etkin ve verimli
+                                                değerlendirmesi ekibine iletir.
+                                                                                                                                      kullanımı
+                                       A.1.6    Risk arz eden çalışmalarda, talimata uygun çalışma yapar.                         10. Geri dönüşümü olan atıkların teslim
+                                                                                                                                      işlemlerine yönelik talimatları tanımlama
+                                                                                                                                  11. İSG talimatları
+                                                Acil durum planında belirtilen hususlar dâhilinde alınan önleyici ve
+                                       A.2.1                                                                                      12. İSG talimatlarının iş süreçlerinde uygulanması
+                                                sınırlandırıcı tedbirlere uyar.
+            Acil durum önlemlerini                                                                                                13. İş süreçlerinde ortaya çıkan atık türleri, tasnifi
+ A.2
+            uygulamak                                                                                                                 ve atıklara yeni işlev kazandırma yöntemleri
+                                                İş yerinde sağlık ve güvenlik hususlarında karşılaştığı acil durumları ilgili     14. İş süreçlerinde ortaya çıkan uygunsuzluklar ve
+                                       A.2.2
+                                                kişilere iletir.                                                                      bu uygunsuzlukların giderilme yöntemleri
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2026                                                                                                                                      Sayfa 7
+
+Mobil Yazılım Geliştirici (Seviye 5)                                                                                                      25UMS0856-5 / 19.12.2025 / 00
+Ulusal Meslek Standardı                                                                                                                 Referans Kodu / Onay Tarihi / Rev. No
+
+
+ Görev      A. İSG, çevre koruma ve kalite önlemlerini uygulamak (devamı var)
+
+ İşlemler                                 Başarım Ölçütleri
+                                                                                                                                    Mesleki Bilgiler ve Uygulama Becerileri
+ Kod        Açıklama                      Kod     Açıklama
+
+                                                  Olası çevresel tehlike ve risklere karşı alınması gereken önlemleri           15. İş süreçlerinde uygulanması gereken kalite
+                                          A.3.1                                                                                     şartları/gereklilikleri
+                                                  talimatlara uygun biçimde uygular.
+                                                                                                                                16. İş süreçlerinin kalite şartları/gerekliliklerine
+                                                                                                                                    göre gerçekleştirilmesi
+                                          A.3.2   İş süreçlerinde ortaya çıkan atıkların tasnifini talimatlara göre yapar.
+            İş süreçlerinde çevre                                                                                               17. İşlemlerin yasal düzenlemelere ve
+ A.3        koruma önlemlerini                                                                                                      prosedürlere uygun yürütülmesi
+            uygulamak                             Çalıştığı ortamdaki geri dönüştürülebilir materyallerin/malzemelerin          18. Kişisel koruyucu donanımlar (KKD) ve
+                                          A.3.3
+                                                  muhafazasına ilişkin belirlenen önlemleri uygular/uygulanmasını sağlar.           kullanım talimatları
+                                                                                                                                19. Kurumsal sürdürülebilirlik hedeflerine katkı
+                                                                                                                                    sağlama becerisi
+                                          A.3.4   Geri dönüşümü olan atıkları atık türüne göre tasnif eder.
+                                                                                                                                20. KVKK mevzuatı ve uygulamaları
+                                                                                                                                21. Mesleğe ilişkin yasal düzenlemeler ve iş
+                                                  İş süreçlerindeki hataların kök nedenlerini belirler/belirlenmesine katkıda
+                                          A.4.1                                                                                     süreçlerinde kullanılan prosedürler
+            Kalite ve verimlilik                  bulunur.
+ A.4                                                                                                                            22. Risk ve tehlike kavramları
+            çalışmalarına katılmak
+                                          A.4.2   İş süreçlerindeki kalite çalışmalarına kendi görev alanı dâhilinde katılır.   23. Risk ve tehlikelere karşı yapılacak işlemler ve
+                                                                                                                                    işlemlerin uygulanması
+                                                  İş süreçlerinde kişisel verilerin korunmasına ilişkin önlemlerin              24. Siber güvenlik mevzuatı ve uygulamaları
+                                          A.5.1                                                                                 25. Su, enerji ve malzeme tüketimini azaltmaya
+            Kişisel verilerin korunması           belirlenmesine katkıda bulunur.
+            mevzuatı ve gizlilik                                                                                                    yönelik temel tasarruf uygulamaları
+ A.5                                      A.5.2   İş süreçlerinde edindiği bilgileri KVKK uyarınca muhafaza eder.               26. Sürdürülebilirlik ilke, strateji ve politikalarını
+            sözleşmelerine ilişkin
+            önlemleri uygulamak                                                                                                     tanıma bilgisi
+                                                  İş süreçlerinde edindiği tüm bilgileri ilgili gizlilik sözleşmesi uyarınca
+                                          A.5.3                                                                                 27. Sürdürülebilir iş yapış biçimlerine uygun
+                                                  muhafaza eder.
+                                                                                                                                    uygulamaları iş süreçlerine entegre etme
+                                                  Kurumun sürdürülebilirlik stratejileri doğrultusunda belirlenen ilkelerine
+                                          A.6.1                                                                                 28. Verimlilik
+            Sürdürülebilirlik                     uygun şekilde görevlerini yerine getirir.
+                                                                                                                                29. Yapılan işlemlerin çevresel etkilerini
+            uygulamalarını iş                                                                                                       tanımlama
+ A.6                                              Çalışma sürecinde kullanılan su, enerji, sarf malzemesi ve benzeri            30. Yenilenebilir enerji kaynaklarını tanıma ve iş
+            süreçlerine entegre etmek
+            (devamı var)                  A.6.2   kaynakların etkin, tasarruflu ve verimli bir şekilde kullanılmasına yönelik       süreçlerinde değerlendirme
+                                                  önlemleri alır/alınmasını sağlar.
+
+
+
+© Meslekî Yeterlilik Kurumu, 2026                                                                                                                                    Sayfa 8
+
+Mobil Yazılım Geliştirici (Seviye 5)                                                                                                    25UMS0856-5 / 19.12.2025 / 00
+Ulusal Meslek Standardı                                                                                                               Referans Kodu / Onay Tarihi / Rev. No
+
+
+ Görev      A. İSG, çevre koruma ve kalite önlemlerini uygulamak
+
+ İşlemler                               Başarım Ölçütleri
+                                                                                                                             Mesleki Bilgiler ve Uygulama Becerileri
+ Kod        Açıklama                    Kod     Açıklama
+
+                                                Çalışma sürecindeki tüm faaliyetleri doğaya ve doğal kaynaklara zarar
+            Sürdürülebilirlik           A.6.3
+                                                vermeden yürütür.
+ A.6        uygulamalarını iş
+                                                Sürdürülebilirlik yaklaşımının geliştirilmesi amacıyla yapılan çalışmalara
+            süreçlerine entegre etmek   A.6.4
+                                                görev tanımı kapsamında destek verir.
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2026                                                                                                                              Sayfa 9
+
+Mobil Yazılım Geliştirici (Seviye 5)                                                                                                         25UMS0856-5 / 19.12.2025 / 00
+Ulusal Meslek Standardı                                                                                                                    Referans Kodu / Onay Tarihi / Rev. No
+
+
+ Görev      B. İş organizasyonu yapmak (devamı var)
+
+ İşlemler                               Başarım Ölçütleri
+                                                                                                                                 Mesleki Bilgiler ve Uygulama Becerileri
+ Kod        Açıklama                    Kod     Açıklama
+                                                İş emrine konu olan bilgisayar donanımlarının, yazılımlarının ve bilişim         1.   Dijital arşivleme
+                                                sistemlerinin özelliklerine ve ortam koşullarına göre, uygun çalışma             2.   Görev dağılımı yapma
+                                        B.1.1
+                                                alanının (donanımların bulunduğu alan veya özel atölye) neresi olduğuna          3.   İş planlaması yapma
+                                                karar verir.                                                                     4.   İşlemlerde kullanılacak araç, gereç
+                                                                                                                                      ve ekipmanların belirlenmesi
+                                                Yaptığı sıralama ve belirlediği tahmini işlem sürelerini esas alarak eldeki iş
+                                                                                                                                 5.   İşlemlerde kullanılacak araç, gereç ve
+ B.1        İş planlaması yapmak        B.1.2   gücü ve zaman kapasitesine göre işletme formatına uygun şekilde iş planını
+                                                                                                                                      ekipmanların kullanım özellikleri ve
+                                                yaparak amirine onaylatır.
+                                                                                                                                      kullanıma uygun hâle getirilmesi
+                                        B.1.3   Proje ekibinin bulunduğu hâllerde, ekibin görev dağılımını yapar.                6.   İşlemlerin gerçekleştirileceği çalışma
+                                                                                                                                      ortamının karşılaması gereken özellikler
+
+                                        B.1.4   İş programına ve iş emirlerine göre yöneticinin bilgisi dâhilinde ilgili
+                                                personele bilgi vererek işlemlerin gerçekleştirilmesini sağlar.
+
+                                                İş süreçlerinde kullanacağı ekipman ve yazılımların ön kontrollerinin
+            Faaliyetler için yazılım,   B.2.1
+                                                yapılmasını sağlar.
+ B.2        donanım ve ekipman
+            temin etmek                         Çalışma için gerekli yazılım, donanım ve ekipmanları çalışmaya hazır hâle
+                                        B.2.2
+                                                getirir.
+
+                                                İş emri, süreç, fire/hata, ölçüm gibi formları işletme formatlarına uygun
+                                        B.3.1
+                                                olarak doldurur.
+
+                                        B.3.2   Kendisiyle ilişkili ekiplerin doldurduğu formları kontrol eder.
+            Yapılan işlerin kaydını
+ B.3
+            tutmak                              Doldurulan iş emri ve diğer formları varsa ilgili dijital sisteme girerek
+                                        B.3.3
+                                                amirlerin kontrol ve onayına sunar.
+
+                                        B.3.4   Amirin kontrol ve onayı sonrasında, formları varsa ilgili birimlere iletir.
+
+ Görev      B. İş organizasyonu yapmak
+
+
+© Meslekî Yeterlilik Kurumu, 2026                                                                                                                                     Sayfa 10
+
+Mobil Yazılım Geliştirici (Seviye 5)                                                                                                 25UMS0856-5 / 19.12.2025 / 00
+Ulusal Meslek Standardı                                                                                                            Referans Kodu / Onay Tarihi / Rev. No
+
+
+ İşlemler                              Başarım Ölçütleri
+                                                                                                                          Mesleki Bilgiler ve Uygulama Becerileri
+ Kod        Açıklama                   Kod     Açıklama
+
+                                               İş süreçlerinde kullanılacak yazılımların güvenli ve güncel olarak
+                                       B.4.1
+                                               bulundurulmasını sağlar.
+ B.4        Dijital arşivleme yapmak           İş süreçleri sonunda oluşan rapor, form ve benzeri kaynak materyallerin
+                                       B.4.2   sonraki düzeylerde teknik aktarım amacıyla işletme kural ve yöntemlerine
+                                               uygun olarak arşivlenmesini sağlar.
+                                               Dijital arşivin güvenlik ve koruma önlemlerini işletme kural ve
+                                       B.4.3
+                                               yöntemlerine göre uygular.
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2026                                                                                                                           Sayfa 11
+
+Mobil Yazılım Geliştirici (Seviye 5)                                                                                                      25UMS0856-5 / 19.12.2025 / 00
+Ulusal Meslek Standardı                                                                                                                 Referans Kodu / Onay Tarihi / Rev. No
+
+
+ Görev      C. Mobil yazılım projesi öncesi hazırlık yapmak (devamı var)
+
+ İşlemler                               Başarım Ölçütleri
+                                                                                                                              Mesleki Bilgiler ve Uygulama Becerileri
+ Kod        Açıklama                    Kod      Açıklama
+
+                                                                                                                              1. Analitik düşünme
+                                        C.1.1    Kullanıcı onayına dönük, mobil yazılımın iş kurallarını içeren dokümanı      2. API uygulamaları
+                                                 standart dokümantasyon kurallarına uygun olarak hazırlar.
+                                                                                                                              3. Birleşik modelleme dili
+                                                                                                                              4. Dış eklentiler ve kullanımı
+            Mobil yazılım tasarım                Mobil yazılım geliştirme çalışmalarına baz olacak teknik mobil yazılım
+ C.1                                                                                                                          5. Diyagram okuma
+                                        C.1.2    tasarım dokümanını, standart dokümantasyon kurallarına uygun olarak
+            dokümanlarını hazırlamak                                                                                          6. Framework kurulumu
+                                                 hazırlar.
+                                                                                                                              7. Güvenli yazılım geliştirme standartları
+                                        C.1.3    Mobil yazılım mimarisini araştırarak önerir.                                 8. Hata raporlama araçları
+                                                                                                                              9. HTTP protokolleri
+                                        C.1.4    Güvenli yazılım geliştirme prensiplerini uygular.
+                                                                                                                              10. Mobil yazılım geliştirme ortamlarını kurma
+                                        C.2.1    Mobil yazılım tasarımına uygun veri tabanı türünü araştırır.                 11. Mobil yazılım görsel öğeleri ve arayüzleri
+            Veri tabanı gerektiren                                                                                            12. Mobil yazılım modelleme ve tasarımı
+            mobil yazılımlarda veri     C.2.2    Kullanılacak veri tabanının oluşturulması için gerekli veri tabanı yönetim   13. Mobil yazılım nesneleri, bileşenleri ve
+ C.2                                             sistemini araştırır.
+            tabanı tasarım dokümanını                                                                                             fonksiyonları
+            hazırlamak                           Veri tabanı tasarım standartlarına uygun olarak, tasarım şemasını            14. Mobil yazılım süreçleri ve yaşam döngüsü
+                                        C.2.3
+                                                 dokümante eder.                                                              15. Mobil yazılımda kullanılacak harici bileşenler
+                                                 Veri gizliliği kurallarına uyarak veri kaynaklarını araştırıp kullanılacak       ve kütüphaneler
+            Diğer sistemlerden veri     C.3.1
+                                                 yapıya karar verir.                                                          16. Sahiplenme, telif ve kullanım hakları
+            çekilmesi durumunda veri
+ C.3                                                                                                                          17. Standart dokümantasyon kuralları
+            tabanı tasarım dokümanını            Veri tabanı tasarım standartlarına uygun olarak, tasarım şemasını
+                                        C.3.2                                                                                 18. Tasarım dokümanı üzerinde mutabakat işlemleri
+            hazırlamak                           dokümante eder.
+                                                                                                                              19. Veri güvenliği ve siber güvenlik
+                                                                                                                              20. Veri tabanı iletişim arayüzleri (API ve benzeri)
+                                        C.4.1    Proje kapsamındaki kullanıcı isterleri, iş analizi ve sistem analizi
+                                                                                                                              21. Veri tabanı tasarım standartları
+                                                 dokümanlarının bütünlüğü için gerekli düzeltmeleri yapar.
+            Tasarım dokümanı                                                                                                  22. Veri tabanı tasarımı
+ C.4        üzerinde mutabakat                   İş sahipleri ve proje sorumluları ile görüşmeler yaparak ortaya çıkan        23. Veri tabanı türleri
+                                        C.4.2
+            sağlamak                             tasarım hakkında sunum yapar.                                                24. Veri tabanı yönetim sistemleri
+
+                                        C.4.3    Tasarım çalışmalarında ortaya çıkan sonuçlara göre iş sahipleri ile
+                                                 yapılması gereken değişiklikler konusunda tartışarak mutabakata varır.
+
+
+© Meslekî Yeterlilik Kurumu, 2026                                                                                                                                 Sayfa 12
+
+Mobil Yazılım Geliştirici (Seviye 5)                                                                                                       25UMS0856-5 / 19.12.2025 / 00
+Ulusal Meslek Standardı                                                                                                                  Referans Kodu / Onay Tarihi / Rev. No
+
+ Görev      C. Mobil yazılım projesi öncesi hazırlık yapmak
+
+ İşlemler                                  Başarım Ölçütleri
+                                                                                                                                Mesleki Bilgiler ve Uygulama Becerileri
+ Kod        Açıklama                       Kod      Açıklama
+
+                                           C.5.1    Mobil yazılımda kullanılabilecek geliştirme ortamını, kütüphane ve harici
+                                                    yazılım bileşenlerini araştırarak belirler.
+                                           C.5.2    Sahiplenme ve kullanım ile ilgili hakları (kullanım hakkı, telif hakları,
+                                                    fikri haklar ve diğer hukuki haklar) araştırarak belirler.
+            Tasarıma uygun kütüphane                Araştırma sonuçlarını raporlayarak kullanım için süreç sorumlularından
+                                           C.5.3
+ C.5        ve harici yazılım                       onay alır.
+            bileşenlerini araştırmak                Mobil yazılımda kullanılabilecek görsel ve diğer öğeleri, açık
+                                           C.5.4    kaynaklardan veya tasarımcıların kullandığı merkezi sistemlerden temin
+                                                    eder.
+                                           C.5.5    Mobil yazılımda kullanılabilecek harici kod (framework) parçalarını
+                                                    belirler.
+
+                                           C.6.1    Uygulamanın yapısında yer alabilecek dış eklentileri ve hata raporlama
+            Kullanılabilecek dış eklenti
+                                                    araçlarını kullanım amaçlarına göre araştırır.
+ C.6        ve hata raporlama
+            araçlarını belirlemek          C.6.2    Kullanılabilecek dış eklentilerin ve hata raporlama araçlarının platform
+                                                    uyumu ve lisans koşulları belirlenir.
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2026                                                                                                                                 Sayfa 13
+
+Mobil Yazılım Geliştirici (Seviye 5)                                                                                                        25UMS0856-5 / 19.12.2025 / 00
+Ulusal Meslek Standardı                                                                                                                   Referans Kodu / Onay Tarihi / Rev. No
+
+
+ Görev      D. Mobil yazılım geliştirmek (devamı var)
+
+ İşlemler                                Başarım Ölçütleri
+                                                                                                                                Mesleki Bilgiler ve Uygulama Becerileri
+ Kod        Açıklama                     Kod      Açıklama
+                                                  Yazılım tasarım dokümanında belirtilen yazılım tasarımına uygun olan          1.  Arayüz geliştirme ve entegrasyon
+                                         D.1.1
+                                                  geliştirme ortamının kurulumunu sağlar.                                       2.  Bellek sızıntısı ve alınabilecek tedbirler
+                                                  Geliştirme sürecinde gerekli olan sürüm kontrol ve kaynak kod yönetim         3.  Bilgisayar işletim sistemleri kurulum,
+                                         D.1.2
+            Geliştirme ortamlarını                sistemini kullanır. (Git ve benzeri).                                             yapılandırma ve kullanımı
+ D.1
+            hazırlamak                            Süreç yönetim sistemlerinin işletilmesine katkı/destek sağlar. (Devops        4. Dış eklentiler ve kullanımı
+                                         D.1.3
+                                                  Server ve benzeri)                                                            5. Diğer veri tabanı sistemlerinden veri çekilmesi
+                                                  Geliştirilen mobil yazılımlar için gerekli emülatörün kurulumu ve             6. Framework ve kütüphaneler
+                                         D.1.4                                                                                  7. Geliştirme ortamları ve hazırlığı
+                                                  yapılandırmasını sağlar.
+                                                                                                                                8. Hata raporlama araçları
+            Veri tabanı olan mobil       D.2.1    Kullanılacak olan veri tabanı yönetim sisteminin kurulumunu sağlar.           9. Kod yazma ve programlama dilleri
+ D.2        yazılımlarda veri tabanı                                                                                            10. Kullanıcı arayüzü oluşturma
+                                                  Tasarım dokümanında belirtilen veri tabanı türünü kullanarak gerekli veri
+            unsurlarını oluşturmak       D.2.2                                                                                  11. Mobil yazılım geliştirme metodolojileri
+                                                  tabanı unsurlarını oluşturur.
+                                                                                                                                12. Mobil yazılım katmanları ve mimarisi
+            Diğer sistemlerden veri               Veri çekilecek ve bu işleme uygun olarak kullanılacak olan veri tabanı
+                                         D.3.1                                                                                  13. Performans optimizasyonu
+            çekilmesi durumunda veri              yönetim sisteminin kurulumunu sağlar.
+ D.3                                                                                                                            14. Sistem ve uygulama yazılımları
+            tabanı unsurlarını                    Tasarım dokümanında belirtilen veri tabanı türünü kullanarak gerekli veri     15. Sürüm kontrol yönetimi
+            oluşturmak                   D.3.2
+                                                  tabanı unsurlarını oluşturur.                                                 16. Veri güvenliği ve siber güvenlik
+                                         D.4.1    Mimariye uygun katmanları oluşturur.                                          17. Veri tabanı iletişim arayüzleri (API ve benzeri)
+                                                                                                                                18. Veri tabanı tasarım standartları
+ D.4        Mobil yazılım mimarisine     D.4.2    Katmanların birbiriyle iletişimi için gerekli konfigürasyonları yapar.        19. Veri tabanı tasarımı
+            uygun altyapıyı oluşturmak                                                                                          20. Veri tabanı türleri
+                                                                                                                                21. Veri tabanı yönetim sistemleri
+                                         D.4.3    Bellek sızıntısı/performans optimizasyonunu uygun şekilde gerçekleştirir.
+                                                                                                                                22. Veri toplama, kayıt tutma ve raporlama
+                                                  Arayüzde kullanılacak görsel ve diğer öğelerin içeriğe uygunluğunu ölçü,      23. Yapı doğrulamaları (validations) ve iş
+                                         D.5.1
+            Kullanıcı arayüzünü                   renk, okunabilirlik açısından kontrol ederek gerekli iyileştirmeleri yapar.       kurallarını kodlama
+ D.5
+            oluşturmak                                                                                                          24. Yazılım mimarisine uygun altyapıyı oluşturma
+                                                  Mobil yazılım projesinin ihtiyaçlarına yönelik arayüzleri yazılım tasarım
+                                         D.5.2
+                                                  dokümanının rehberliğinde bütünlüğü sağlayacak şekilde geliştirir.
+
+
+
+© Meslekî Yeterlilik Kurumu, 2026                                                                                                                                    Sayfa 14
+
+Mobil Yazılım Geliştirici (Seviye 5)                                                                                                       25UMS0856-5 / 19.12.2025 / 00
+Ulusal Meslek Standardı                                                                                                                  Referans Kodu / Onay Tarihi / Rev. No
+
+
+ Görev      D. Mobil yazılım geliştirmek
+
+ İşlemler                                  Başarım Ölçütleri
+                                                                                                                                Mesleki Bilgiler ve Uygulama Becerileri
+ Kod        Açıklama                       Kod      Açıklama
+
+                                                    Mobil yazılım tasarım dokümanına uygun kullanılacak değişken ve
+                                           D.6.1
+                                                    sabitleri tanımlar.
+                                                    Mobil yazılım tasarım dokümanına uygun yazılım içinde kullanılacak
+                                           D.6.2
+                                                    nesne yapılarını, fonksiyon ve metotları oluşturur.
+                                           D.6.3    Kod blokları için açıklama satırı yazar.
+            Yapı doğrulamaları ve iş                Arayüz, veri tabanı ve iş katmanı seviyesinde belirlenmiş doğrulama
+ D.6                                       D.6.4
+            kurallarını kodlamak                    (validations) ve iş kurallarını kodlar.
+
+                                           D.6.5    Yazılan kodların derlemesini yapar.
+
+                                                    Geliştirilen yazılım bileşenleri için birim performans testlerini yaparak
+                                           D.6.6
+                                                    sonuçları dokümante eder.
+
+                                           D.6.7    Mobil yazılımı ve varsa veri tabanı bileşenlerini kurarak test eder.
+
+                                           D.7.1    Dış eklenti ve hata raporlama aracını projeye ekler.
+            Dış eklenti ve hata
+ D.7        raporlama aracını projeye      D.7.2    Yapılandırma ve ayar dosyalarını uygun şekilde yapılandırır.
+            dahil etmek
+                                           D.7.3    Eklentiyi başlatarak entegrasyonunu talimatlara göre tamamlar.
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2026                                                                                                                                 Sayfa 15
+
+Mobil Yazılım Geliştirici (Seviye 5)                                                                                                         25UMS0856-5 / 19.12.2025 / 00
+Ulusal Meslek Standardı                                                                                                                    Referans Kodu / Onay Tarihi / Rev. No
+
+
+ Görev      E. Yazılımın uygulama ortamına uygunluğunu ve çalışırlığını test etmek
+
+ İşlemler                                Başarım Ölçütleri
+                                                                                                                                 Mesleki Bilgiler ve Uygulama Becerileri
+ Kod        Açıklama                     Kod      Açıklama
+                                                  Yazılımın çalışması için tanımlanmış donanım ve altyapı, sistem yazılımı,      1.  Birim, güvenlik, hız ve yoğunluk performans
+            Çalışma ortamlarının         E.1.1    yardımcı yazılım ve harici bileşen isterlerinin tespit edilmesine yardımcı         testleri
+ E.1        kurulması için teknik                 olur.                                                                          2. Ekip yönetimi
+            elemanlara bilgi ve destek
+                                                  Mobil yazılım geliştirme ile ilgili tüm isterler hakkında teknik               3. Kabul testi
+            sağlamak                     E.1.2
+                                                  elemanlarca sorulacak sorulara cevap vererek destek sağlar.                    4. Mobil yazılım güvenliği
+                                                  Çalışma ortamına göre paketi (veri tabanı veya diğer verileri) oluşturarak     5. Mobil yazılım ile veri tabanı ilişkisini kurma
+                                         E.2.1                                                                                   6. Mobil yazılım işlevselliği testi
+                                                  teslim eder.
+ E.2        Test paketini oluşturmak                                                                                             7. Mobil yazılım test ve düzeltme dokümanı
+                                                  Uygulama yayınlama alanlarına gidecek mobil yazılımlarda yayıncının
+                                         E.2.2                                                                                   8. Muhakeme ve karar verme
+                                                  isterlerine göre takip edilmesi gereken süreçleri tamamlar.
+                                                                                                                                 9. Problem çözme
+                                                  Mobil yazılımın tasarım ve test dokümanlarında belirtilen senaryolara
+                                         E.3.1                                                                                   10. Sistem yazılımları
+                                                  uygun örnek test verilerinin oluşturulmasını sağlar.
+                                                                                                                                 11. Temel çalışma testleri
+                                                  Güvenlik, hız ve yoğunluk performans testlerinin yapılarak sonuçlarının
+                                         E.3.2                                                                                   12. Test ortamında gerekli testleri yapma
+                                                  dokümante edilmesini sağlar.
+                                                                                                                                 13. Test ortamları ve canlı çalışma ortamlarının
+                                                  Yazılımın tasarım ve test dokümanlarında belirtilen şekilde işlevsellik
+                                         E.3.3                                                                                       kurulması için teknik elemanlara bilgi ve destek
+                                                  testlerinin yapılmasını sağlayarak sonuçların dokümante edilmesini sağlar.
+                                                                                                                                     sağlama
+            Test ortamında gerekli                Testlerde ortaya çıkan veya kullanıcılar/test uzmanları tarafından kullanıcı
+                                         E.3.4                                                                                   14. Test ortamları ve canlı ortamlara test edilmek
+            testlerin                             kabul testlerinde bildirilen yazılım hatalarını inceleyerek düzeltir.
+ E.3                                                                                                                                 üzere yazılım kurma
+            gerçekleştirilmesini                  Mobil yazılım iyileştirmesi çalışmalarında kullanılacak düzeltme               15. Test verilerini düzenleme
+                                         E.3.5
+            sağlamak                              dokümanının oluşturulmasına katkı sağlar.                                      16. Veri güvenliği ve siber güvenlik
+                                                                                                                                 17. Veri tabanı iletişim arayüzleri (API ve benzeri)
+                                                                                                                                 18. Veri tabanı tasarım standartları
+                                                  Testlerin otomatikleştirilmesi amacıyla entegrasyon testleri ve kullanıcı      19. Veri tabanı tasarımı
+                                         E.3.6
+                                                  senaryolarına dayalı test betikleri yazarak çalıştırır.                        20. Veri tabanı türleri
+                                                                                                                                 21. Veri tabanı yönetim sistemleri
+                                                                                                                                 22. Yazılı ve sözlü iletişim
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2026                                                                                                                                    Sayfa 16
+
+Mobil Yazılım Geliştirici (Seviye 5)                                                                                                    25UMS0856-5 / 19.12.2025 / 00
+Ulusal Meslek Standardı                                                                                                               Referans Kodu / Onay Tarihi / Rev. No
+
+
+ Görev      F. Mobil yazılım dokümantasyonunun hazırlanmasını sağlamak
+
+ İşlemler                              Başarım Ölçütleri
+                                                                                                                            Mesleki Bilgiler ve Uygulama Becerileri
+ Kod        Açıklama                   Kod      Açıklama
+                                                Mobil yazılımın genel kullanım altyapısı ve prensipleri dokümanının (veri   1. Etkileşim şeması
+            Kullanıcı                  F.1.1
+                                                tabanı veya diğer veriler) oluşturulmasını sağlar.                          2. Kullanıcı dokümantasyonu oluşturma
+ F.1        dokümantasyonunun
+                                                Mobil yazılımın temel iş süreçleri bazında sürece dayalı kullanım           3. Ofis programları
+            oluşturulmasını sağlamak   F.1.2
+                                                kılavuzunun oluşturulmasını sağlar.                                         4. Teknik dokümanları hazırlama
+                                                Gerçekleştirilmiş tasarım çalışmaları ile ilgili dokümanların proje         5. Teknik dokümanları okuma ve anlama
+                                       F.2.1                                                                                6. Teknik dokümantasyon oluşturma
+                                                kurallarına göre düzenlenerek proje dokümanına eklenmesini sağlar.
+                                                Mobil yazılım içinde kullanılan kod birimleri (fonksiyon/metot ve           7. Veri tabanı bağlantıları
+                                       F.2.2    servisler ile veri tabanı veya diğer veriler) ve bu birimlerin açıklama     8. Veri güvenliği ve siber güvenlik
+            Teknik dokümantasyon                satırlarının dokümante edilmesini sağlar.                                   9. Veri tabanı iletişim arayüzleri (API ve benzeri)
+ F.2
+            oluşturulmasını sağlamak                                                                                        10. Veri tabanı tasarım standartları
+                                                Mobil yazılım mimarisini ve yazılım katmanlarına ait etkileşim şemasının
+                                       F.2.3                                                                                11. Veri tabanı tasarımı
+                                                dokümante edilmesini sağlar.
+                                                                                                                            12. Veri tabanı türleri
+                                                Mobil yazılımın veri tabanı yapısını ve tablo bağlantılarının dokümante     13. Veri tabanı yönetim sistemleri
+                                       F.2.4
+                                                edilmesini sağlar.                                                          14. Yazılım prensipleri
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2026                                                                                                                               Sayfa 17
+
+Mobil Yazılım Geliştirici (Seviye 5)                                                                                                      25UMS0856-5 / 19.12.2025 / 00
+Ulusal Meslek Standardı                                                                                                                 Referans Kodu / Onay Tarihi / Rev. No
+
+
+ Görev      G. Yazılım iyileştirme çalışmalarının yapılmasını sağlamak
+
+ İşlemler                               Başarım Ölçütleri
+                                                                                                                              Mesleki Bilgiler ve Uygulama Becerileri
+ Kod        Açıklama                    Kod      Açıklama
+                                                 Değişim dokümanına uygun yazılım iyileştirme/düzenleme çalışmalarının        1.   Değişim yönetimi
+            Dokümante edilen            G.1.1
+                                                 yapılmasını sağlar.                                                          2.   Doküman hazırlama ve sunum
+ G.1        düzenlenmelerin
+                                                 Değişim dokümanına uygun veri tabanı veya diğer verilerin üzerinde           3.   Mobil yazılım test ortamında deneme
+            uygulanmasını sağlamak      G.1.2
+                                                 iyileştirme/düzenleme çalışmalarının yapılmasını sağlar.                     4.   Zaman yönetimi
+                                                 Mobil yazılım tasarımında sonradan yapılan güncelleme ve değişimleri,
+                                        G.2.1    açıklama satırları ile birlikte mobil yazılım tasarım dokümanına
+                                                 yansıtılmasını sağlar.
+                                                 Veri tabanı veya diğer sistemlerden çekilen verilerin tasarımında sonradan
+                                        G.2.2    yapılan güncelleme ve değişimlerin, veri düzenleme ihtiyaçları
+            Test, doküman güncelleme,
+                                                 açıklamaları ile birlikte tasarım dokümanına yansıtılmasını sağlar.
+            duyurma ve uygulamaya
+ G.2
+            alma çalışmalarının         G.2.3    Güncellenmiş yazılımı test ortamına yükleyerek test edilmesini sağlar.
+            yapılmasını sağlamak
+                                                 Test sonuçları ve başta belirlenen mobil yazılım değişimlerinin
+                                        G.2.4    gerçekleşmesi ile ilgili iş sahipleri ve süreç sorumluları ile yazılı
+                                                 mutabakat sağlar.
+                                                 Mobil yazılımın canlı uygulamaya alınması sırasında takibini yaparak ilk
+                                        G.2.5
+                                                 aşama acil kullanıcı desteği verilmesini sağlar.
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2026                                                                                                                                Sayfa 18
+
+Mobil Yazılım Geliştirici (Seviye 5)                                                                                                       25UMS0856-5 / 19.12.2025 / 00
+Ulusal Meslek Standardı                                                                                                                  Referans Kodu / Onay Tarihi / Rev. No
+
+
+ Görev      H. Mesleki gelişim faaliyetlerine katılmak
+
+ İşlemler                                Başarım Ölçütleri
+                                                                                                                               Mesleki Bilgi ve Uygulama Becerileri
+ Kod        Açıklama                     Kod     Açıklama
+                                                                                                                               1.   Kariyer gelişim süreçleri
+                                         H.1.1   İşveren tarafından düzenlenen eğitimlere katılır.                             2.   Mesleğe ilişkin yasal düzenlemeler ve iş
+            Bireysel mesleki gelişimi
+ H.1        konusunda çalışmalar                 Meslek ve sektördeki yeni alet, araç, gereç, yeni yöntem, yeni sistem gibi         süreçlerinde kullanılan prosedürler
+            yapmak                       H.1.2   teknolojik gelişmeleri süreli yayınlar, internet, dergi ve benzeri yollarla   3.   Mesleki kaynaklar
+                                                 takip eder.                                                                   4.   Mesleki portföy oluşturma, değerlendirme ve
+                                                                                                                                    güncelleme
+                                         H.2.1   Bilgi ve deneyimlerini birlikte çalıştığı kişilere aktarır.                   5.   Temel hizmet içi eğitim programı hazırlama ve
+            Diğer çalışanların mesleki                                                                                              sunma
+ H.2                                             Yeni kurulan sistemlerin kurulum ve test çalışmalarını, görevleri
+            gelişimlerini desteklemek                                                                                          6.   Yetişkin eğitimi yöntemlerini uygulama
+                                         H.2.2   kapsamındaki işlemler açısından gözlemleyerek birlikte çalıştığı kişilere
+                                                 aktarır.
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2026                                                                                                                                  Sayfa 19
+
+Mobil Yazılım Geliştirici (Seviye 5)                           25UMS0856-5 / 19.12.2025 / 00
+Ulusal Meslek Standardı                                     Referans Kodu / Onay Tarihi / Rev. No
+
+3.2. Kullanılan Araç, Gereç ve Ekipmanlar
+
+  1. Bilgisayar çevre birimleri (yazıcı, barkod okuyucu, tarayıcı)
+  2. Dijital görüntüleme donanımları (webcam, fotoğraf makinesi, kamera)
+  3. Diyagram oluşturma programları
+  4. Gerçek cihaz test araçları
+  5. Güvenlik yazılımları
+  6. Harici elektrik kabloları (güç kabloları, uzatma ve çoklayıcılar)
+  7. Harici ve bulut sistemli depolama birimleri (flash bellek, HDD)
+  8. Harici veri kabloları (USB, VGA, DVI, HDMI, IEEE 1394)
+  9. İnternet bağlantılı bilgisayar ve mobil cihazlar
+  10. İşletim sistemleri ve ofis yazılımları
+  11. Kablolu ve kablosuz iletişim araçları (telefon, cep telefonu, telsiz)
+  12. Kesintisiz güç kaynağı (UPS)
+  13. Mocking ve stubbing araçları (Mockito, MockK, WireMock ve benzeri)
+  14. Mobil cihaz emülatörleri
+  15. Mobil teknolojiler (Jetpack Compose, SwiftUI, Flutter ve benzeri)
+  16. Ofis ve kırtasiye malzemeleri
+  17. Otomasyon senaryoları oluşturma araçları (Selenium, XCUITest, TestNG, Cucumber ve
+      benzeri)
+  18. Paket yöneticileri (npm, CocoaPods, Gradle ve benzeri)
+  19. Projeksiyon cihazı
+  20. Ses donanımları (ses kartı, hoparlör, mikrofon)
+  21. Şifreleme araçları
+  22. Temel girdi çıktı birimleri (klavye, fare, pointer)
+  23. Test kapsamı analiz araçları (JaCoCo, SonarQube ve benzeri)
+  24. Test otomasyonu çerçeveleri (Appium, Espresso ve benzeri)
+  25. Veri tabanı yazılımları
+  26. Versiyon kontrol sistemleri
+  27. Yazılım geliştirme çerçeveleri
+  28. Yazılım geliştirme ortamları
+
+3.3. Tutum ve Davranışlar
+
+  1.   Acil ve stresli durumlarda soğukkanlı ve sakin olmak
+  2.   Amirlerine doğru ve zamanında bilgi aktarmak
+  3.   Araç, gereç ve ekipmanların kullanımına özen göstermek
+  4.   Beraber çalıştığı kişilerle işe göre koordinasyon sağlamak ve uyumlu hareket etmek
+  5.   Bilgi akışında bilinmesi gerekenler prensibine göre hareket etmek
+  6.   Bilgi, tecrübe ve yetkisi dâhilinde karar vermek
+  7.   Çalışma zamanını iş emrine uygun şekilde etkili ve verimli kullanmak
+  8.   Çevre, kalite ve İSG mevzuatında yer alan düzenlemeleri benimsemek
+
+© Meslekî Yeterlilik Kurumu, 2026
+
+
+
+                                                                                     Sayfa 20
+
+Mobil Yazılım Geliştirici (Seviye 5)                            25UMS0856-5 / 19.12.2025 / 00
+Ulusal Meslek Standardı                                      Referans Kodu / Onay Tarihi / Rev. No
+
+  9. Çevreyi korumaya karşı duyarlı olmak
+  10. Deneyimlerini iş arkadaşlarına aktarmak
+  11. Görev gereği edinilen kişisel veya hassas verilerin gizliliğine riayet etmek
+  12. Güvenli yazılım geliştirme kurallarına uymak
+  13. İklim değişikliği ve çevresel sürdürülebilirlik konularında farkındalık sahibi olmak
+  14. İletişim kurduğu kişilere karşı güler yüzlü, nazik ve hoşgörülü davranmak
+  15. İş süreçlerinde karbon ayak izini azaltacak tercihler yapmaya istekli olmak
+  16. İş yerinde sürdürülebilirlik uygulamalarının geliştirilmesine katkı sağlamaya istekli olmak
+  17. İşletme kaynaklarının kullanımı ve geri kazanım konusunda duyarlı olmak
+  18. İş yeri çalışma prensiplerine uymak
+  19. İş yeri hiyerarşi ilişkisine uygun hareket etmek
+  20. İş yeri prosedür ve talimatlarına uygun davranmak
+  21. Kendisinin ve diğer kişilerin güvenliğini gözetmek
+  22. Kişisel bakım ve hijyenine dikkat etmek
+  23. Meslek etiği ve yasal düzenlemelere uygun davranmak
+  24. Mesleki gelişim için araştırmaya istekli olmak
+  25. Programlı ve düzenli çalışmak
+  26. Risk değerlendirmesinde belirtilen hususlar ile İSG kurallarına riayet etmek
+  27. Risk faktörleri konusunda duyarlı olmak
+  28. Sorumluluklarını zamanında yerine getirmek
+  29. Sürdürülebilir üretim ve tüketim anlayışını iş süreçlerine yansıtmak
+  30. Sürdürülebilirlik politikalarına ve uygulamalarına gönüllü katılım göstermek
+  31. Süreç kalitesine özen göstermek
+  32. Talimat ve kılavuzlara uymak
+  33. Tehlike ve risk durumları konusunda duyarlı olmak ve ilgilileri bilgilendirmek
+  34. Temizlik, düzen ve iş yeri tertibine özen göstermek
+  35. Veri güvenliği ve siber güvenlik konularında mevzuata uymak
+  36. Yeniliklere açık olmak ve değişen koşullara uyum sağlamak
+  37. Yetkisinde olmayan işlemler hakkında ilgilileri bilgilendirmek
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2026                                                        Sayfa 21

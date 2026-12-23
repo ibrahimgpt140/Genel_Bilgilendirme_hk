@@ -1,0 +1,1598 @@
+KAYNAK: https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/9.5.26910-Ek.docx
+ADI: VERİ DEPOLAMA KURULUŞUNA YAPILACAK RAPORLAMALARA İLİŞKİN ESASLAR HAKKINDA TEBLİĞ (IV-87.1) — EK: Ekleri için tıklayınız
+ANA BELGE: tebligler/tum/2018/26910-veri-depolama-kurulusuna-yapilacak-raporlamalara-iliskin-esaslar-hakki.txt
+TÜR: Tebliğ (diğer) eki
+RESMÎ GAZETE: 27.10.2018 / 30578
+ALINMA: 22.12.2026
+DÖNÜŞTÜRME: LibreOffice PDF çıktısı ve pdftotext; şekil ve biçim için kaynak dosyaya bakınız
+DOSYA SHA-256: bce052938d8cc454f48bf2f1e4b312db57ea82e9c2677fe7c2504472238544ee
+
+EK/1
+      VERİ DEPOLAMA KURULUŞLARINA RAPORLANACAK BİLGİLER
+                             Taraflara İlişkin Bilgiler Tablosu
+
+
+    Alan              Format                                               Raporlanacak
+                                                                           Ayrıntılar
+    Sözleşmenin
+    tarafları
+1   Raporlama         ISO 8601 tarih formatı ve UTC zaman formatı.         VDK'ya yapılan
+    zaman             YYYY-MM-DDThh:mm:ssZ                                 raporlamanın
+    damgası                                                                tarih ve zamanı
+                                                                           belirtilir.
+2   Mesajı            Alfanumerik 255 karaktere kadar.                     VDK'ya yapılan
+    gönderen                                                               raporlamanın
+    üyenin mesaja                                                          mesaj        nosu
+    verdiği tekil                                                          belirtilir.
+    referans
+3   Sözleşme          ISO 17442 Tüzel Kişi Kimlik Kodu için “LEI”,         Sözleşme
+    tarafının         MKK Sicil Numarası için “MKK”,                       tarafının kimlik
+    kimlik kodu       Vergi Kimlik Numarası için “VKN”,                    kodu        türü
+    türü              İş Kimlik Kodu için “BIC”,                           belirtilir.
+                      T.C. Kimlik Numarası için “TCKN”
+                      Yabancı Kimlik Numarası için “YKN”
+                      Müşteri Numarası için “CLC”
+
+4   Sözleşme          Tüzel kişiler için:                                Sözleşme tarafını
+    tarafının         ISO 17442 Tüzel Kişi Kimlik Kodu (LEI-20           tanımlayan özgün
+    kimlik kodu       alfanümerik karakter kodu),                        kod belirtilir.
+                      LEI kodu atanıncaya kadar aşağıdaki kodlamalar da
+                      sırasıyla kullanılabilir:
+                      MKK Sicil Numarası
+                      Vergi Kimlik Numarası,
+                      İş Kimlik Kodu (BIC-11 alfanümerik rakam),
+                      Müşteri Numarası (50 alfanümerik karaktere kadar).
+
+                      Gerçek kişiler için sırasıyla aşağıdaki kodlamalar
+                      kullanılabilir:
+                      MKK Sicil Numarası,
+                      T.C. Kimlik Numarası ya da yabancı kimlik
+                      numarası,
+                      Müşteri Numarası (50 alfanümerik karaktere kadar).
+
+5   Sözleşmenin       ISO 17442 Tüzel Kişi Kimlik Kodu için “LEI”,         Sözleşmenin
+    karşı tarafının   MKK Sicil Numarası için “MKK”,                       karşı       tarafını
+    kimlik            Vergi Kimlik Numarası için “VKN”                     tanımlamak için
+    kodunun türü      İş Kimlik Kodu için “BIC”,                           kullanılan kimlik
+                      T.C. Kimlik Numarası için “TCKN”                     kodunun         türü
+                      Yabancı Kimlik Numarası için “YKN”                   belirtilir.
+                      Müşteri Numarası için “CLC”
+
+
+                                              1
+
+6   Sözleşmenin Tüzel kişiler için:                                       Sözleşmenin
+    karşı tarafının ISO 17442 Tüzel Kişi Kimlik Kodu (LEI-20              karşı       tarafını
+    kimlik kodu     alfanümerik karakter kodu),                           tanımlayan özgün
+                    LEI kodu atanıncaya kadar aşağıdaki kodlamalar da     kod belirtilir.
+                    sırasıyla kullanılabilir:
+                    MKK Sicil Numarası
+                    Vergi Kimlik Numarası,
+                    İş Kimlik Kodu (BIC-11 alfanümerik rakam),
+                    Müşteri Numarası (50 alfanümerik karaktere kadar).
+
+                     Gerçek kişiler için sırasıyla aşağıdaki kodlamalar
+                     kullanılabilir:
+                     MKK Sicil Numarası,
+                     T.C. Kimlik Numarası ya da yabancı kimlik
+                     numarası,
+                     Müşteri Numarası (50 alfanümerik karaktere kadar).
+
+7   Sözleşme         100 alfanümerik karakter / Tüzel Kişi Kimlik         Sözleşme
+    tarafının        Kodu'nun (LEI) bu bilgiyi içermesi durumunda boş     tarafının ticaret
+    ticaret unvanı   bırakılır.                                           unvanı.
+    ya da adı                                                             Sözleşme
+                                                                          tarafının kimlik
+                                                                          kodu türünün LEI
+                                                                          olması
+                                                                          durumunda boş
+                                                                          bırakılabilir.
+
+8   Sözleşmenin ISO 3166 2 karakterli ülke kodu.                          Sözleşmenin
+    karşı tarafının                                                       karşı       tarafının
+    yerleşik                                                              tüzel kişi olması
+    bulunduğu                                                             durumunda
+    ülke                                                                  merkez şubesinin
+                                                                          bulunduğu,
+                                                                          gerçek kişi olması
+                                                                          durumunda          ise
+                                                                          ikamet          ettiği
+                                                                          ülkenin          kodu
+                                                                          belirtilir.
+9   Sözleşme         F: Finansal taraf,                                   Sözleşme
+    tarafının türü   N: Finansal olmayan taraf,                           tarafının MKT,
+                     C: Merkezi karşı taraf,                              finansal ya da
+                     O: Diğer.                                            finansal olmayan
+                                                                          taraf veya farklı
+                                                                          bir tür taraf olup
+                                                                          olmadığı
+                                                                          belirtilir.
+10 Sözleşme          Finansal taraflar için sınıflandırma :               Sözleşme
+   tarafının         AK= 6362 sayılı SPKn uyarınca yetkilendirilen        tarafının faaliyet
+   sektörü           aracı kurumlar;                                      gösterdiği alan.
+                     PY= 6362 sayılı SPKn uyarınca yetkilendirilen        Sözleşme
+                     portföy yönetim şirketleri                           tarafının finansal
+                     BD=6362 sayılı SPKn uyarınca yetkilendirilen         taraf          olması
+                     sermaye piyasasında faaliyette bulunacak bağımsız    durumunda, bu
+                     denetim kuruluşları,                                 alan         finansal
+                                                                          taraflar          için
+
+                                             2
+
+DE= 6362 sayılı SPKn uyarınca yetkilendirilen         sınıflandırmada
+sermaye piyasasında faaliyette bulunacak değerleme    öngörülen       tüm
+kuruluşları,                                          gerekli     kodları
+DR= 6362 sayılı SPKn uyarınca yetkilendirilen         içerir.
+sermaye piyasasında faaliyette bulunacak              Sözleşme
+derecelendirme kuruluşları,                           tarafının finansal
+KY: 6362 sayılı SPKn uyarınca yetkilendirilen         olmayan        taraf
+kolektif yatırım kuruluşları,                         olması
+İF= 6362 sayılı SPKn uyarınca yetkilendirilen         durumunda, bu
+ipotek finansman kuruluşları,                         alan       finansal
+VK= 6362 sayılı SPKn uyarınca yetkilendirilen         olmayan taraflar
+varlık kiralama şirketleri,                           için
+KF=6362 sayılı SPKn uyarınca yetkilendirilen          sınıflandırmada
+konut finansmanı fonları,                             öngörülen       tüm
+VF= 6362 sayılı SPKn uyarınca yetkilendirilen         gerekli     kodları
+varlık finansmanı fonları,                            içerir.
+MT= 6362 sayılı SPKn uyarınca yetkilendirilen         Birden        fazla
+merkezi takas kuruluşları,                            faaliyet
+MS =6362 sayılı SPKn uyarınca yetkilendirilen         raporlanıyorsa,
+merkezi saklama kuruluşları,                          kodlar göreceli
+DK =6362 sayılı SPKn uyarınca yetkilendirilen         önemine        göre
+diğer kuruluşlar,                                     toplanır ve çizgi
+                                                      işareti ile “-“
+MB= 5411 sayılı Bankacılık Kanunu uyarınca            ayrılır.
+yetkilendirilen mevduat bankaları,                    8 nolu alanın
+KB=5411 sayılı Bankacılık Kanunu uyarınca             MKT          olarak
+yetkilendirilen katılım bankaları,                    doldurulması
+YB=5411 sayılı Bankacılık Kanunu uyarınca             durumunda         bu
+yetkilendirilen kalkınma ve yatırım bankalarını,      alan boş bırakılır.
+FH = 5411 sayılı Bankacılık Kanunu uyarınca
+yetkilendirilen finansal holding şirketleri,
+VY: 5411 sayılı Bankacılık Kanunu uyarınca
+yetkilendirilen varlık yönetim şirketleri,
+DB= 5411 sayılı Bankacılık Kanunu uyarınca
+yetkilendirilen diğer kuruluşlar
+
+
+SŞ= 5684 sayılı Sigortacılık Kanunu uyarınca ruhsat
+verilen sigorta şirketleri,
+RŞ=5684 sayılı Sigortacılık Kanunu uyarınca ruhsat
+verilen reasürans şirketleri,
+DŞ=5684 sayılı Sigortacılık Kanunu uyarınca
+faaliyet gösteren aracılar, aktüerler ve sigorta
+eksperleri,
+
+BE= 4632 sayılı Bireysel Emeklilik Tasarruf ve
+Yatırım Sistemi Kanunu uyarınca kurulan ve ruhsat
+verilen emeklilik şirketleri,
+
+FK: 6361 sayılı Finansal Kiralama, Faktoring ve
+Finansman Şirketleri Kanunu uyarınca
+yetkilendirilen finansal kiralama şirketleri,
+FA= 6361 sayılı Finansal Kiralama, Faktoring ve
+Finansman Şirketleri Kanunu uyarınca
+yetkilendirilen faktoring şirketleri,
+
+                         3
+
+                 FŞ= 6361 sayılı Finansal Kiralama, Faktoring ve
+                 Finansman Şirketleri Kanunu uyarınca
+                 yetkilendirilen finansman şirketleri,
+
+                 Finansal olmayan taraflar için NACE
+                 sınıflandırması kullanılır.
+
+                 1 = Tarım, ormancılık, balıkçılık
+                 2 = Madencilik ve taş ocakçılığı
+                 3 = Tekstil
+                 4 = Elektrik, gaz, buhar ve havalandırma
+                 tedarikçiliği
+                 5 = Su tedarikçiliği, kanalizasyon ve atık
+                 işletmeciliği ve iyileştirme faaliyetleri
+                 6 = İnşaat sektörü
+                 7 = Toptan ve perakende satış, motorlu araç ve
+                 motosiklet tamirciliği
+                 8 = Taşımacılık ve depolama
+                 9 = Konaklama ve yeme içme hizmetleri
+                 10 = Bilgi ve iletişim
+                 11 = Finansal ve sigortacılık hizmetleri
+                 12 = Emlakçılık faaliyetleri
+                 13 = Profesyonel, bilimsel ve teknik faaliyetler
+                 14 = İdari ve destek hizmet faaliyetleri
+                 15 = Kamu yönetimi ve savunma; zorunlu sosyal
+                 güvenlik
+                 16 = Eğitim
+                 17 = İnsan sağlığı ve sosyal aktiviteler
+                 18 = Sanat, eğlence ve dinlenme
+                 19 = Diğer hizmet faaliyetleri
+                 20 = Ev içi çalışan personelin işverenleri olarak
+                 hane halklarının hizmetleri, hane halkları tarafından
+                 kendi kullanımlarına yönelik olarak üretilen ayrım
+                 yapılmamış mallar ve hizmetler
+                 21 = Uluslararası örgütler ve temsilciliklerinin
+                 faaliyetleri (Yabancı Ülke Elçilikleri, Milletlerarası
+                 İşbirliği Örgütleri, vb. Dahil)
+
+
+11 Aracılık      ISO 17442 Tüzel Kişi Kimlik Kodu (LEI-20                 Yatırım
+   edenin        alfanümerik karakter),                                   kuruluşunun
+   kimlik kodu                                                            sözleşmeye taraf
+                                                                          olmaksızın
+                                                                          yalnızca aracılık
+                                                                          faaliyeti yapması
+                                                                          durumunda
+                                                                          yatırım
+                                                                          kuruluşunun
+                                                                          kimlik       kodu
+                                                                          belirtilir.
+
+
+
+
+                                           4
+
+12 Raporlayan       ISO 17442 Tüzel Kişi Kimlik Kodu (LEI-20            Raporlama
+   kurumun          alfanümerik karakter ),                             yükümlülüğünü
+   kimlik kodu                                                          devralarak
+                                                                        bildirimde
+                                                                        bulunan kurumun
+                                                                        kimlik kodu.
+                                                                        Eğer böyle bir
+                                                                        kurum yok ise bu
+                                                                        alan boş bırakılır.
+13 Takas            ISO 17442 Tüzel Kişi Kimlik Kodu (LEI-20            Raporlama yapan
+   üyesinin         alfanümerik karakter),                              sözleşme
+   kimlik kodu                                                          tarafının    takas
+                                                                        üyesi olmaması
+                                                                        durumunda, takas
+                                                                        üyesi bu alanda
+                                                                        özgün bir kod ile
+                                                                        tanımlanır.
+14 Nihai            ISO 17442 Tüzel Kişi Kimlik Kodu için “LEI”,        Nihai
+   faydalanıcının   MKK Sicil Numarası için “MKK”,                      faydalanıcıyı
+   kimlik           Vergi Kimlik Numarası için “VKN”                    tanımlamak için
+   kodunun türü     İş Kimlik Kodu için “BIC”,                          kullanılan kodun
+                    T.C. Kimlik Numarası için “TCKN”                    türü belirtilir.
+                    Yabancı Kimlik Numarası için “YKN”
+                    Müşteri Numarası için “CLC”
+
+15 Nihai          Tüzel kişiler için:                                  Nihai faydalanıcı,
+   faydalanıcının ISO 17442 Tüzel Kişi Kimlik Kodu (LEI-20             sözleşmeden
+   kimlik kodu    alfanümerik karakter kodu),                          kaynaklanan hak
+                  LEI kodu atanıncaya kadar aşağıdaki kodlamalar da    ve
+                  sırasıyla kullanılabilir:                            yükümlülüklere
+                  MKK Sicil Numarası,                                  tabi olan taraftır.
+                  Vergi Kimlik Numarası,                               Eğer     sözleşme
+                  İş Kimlik Kodu (BIC-11 alfanümerik rakam),           birden        fazla
+                  Müşteri Numarası (50 alfanümerik karaktere kadar).   faydalanıcıyı
+                                                                       temsil eden tröst
+                    Gerçek kişiler için sırasıyla aşağıdaki kodlamalar ya da fon gibi bir
+                    kullanılabilir:                                    yapı aracılığıyla
+                    MKK Sicil Numarası,                                kuruluyorsa nihai
+                    T.C. Kimlik Numarası ya da yabancı kimlik          faydalanıcı      bu
+                    numarası,                                          yapı         olarak
+                    Müşteri Numarası (50 alfanümerik karaktere kadar). tanımlanmalıdır.
+
+                                                                        Nihai
+                                                                        faydalanıcının
+                                                                        sözleşmenin
+                                                                        tarafı olmaması
+                                                                        halinde raporlama
+                                                                        yapan taraf, bu
+                                                                        faydalanıcıyı
+                                                                        özgün bir kod ile
+                                                                        tanımlar.
+
+
+
+
+                                            5
+
+16 Sözleşmeyi     Yurt içi genel merkezi= YİG                   Sözleşmenin
+   gerçekleştiren Yurt içi şubesi= YİS                          hangi         birim
+   birim          Yurt dışı şube= YDS                           tarafından
+                                                                gerçekleştirildiği
+                                                                bilgisine       yer
+                                                                verilir.
+
+17 Banka şubeler Y=Evet                                         Bankalar
+   arası işlem   N=Hayır                                        tarafından
+                                                                doldurulacaktır.
+                                                                Bankanın genel
+                                                                merkez/yurtiçi
+                                                                şubesi ile yurtdışı
+                                                                şubeleri arasında
+                                                                yaptığı bir işlem
+                                                                olup        olmadığı
+                                                                belirtilir.
+18 Sözleşmenin       A= Müşteri namına ve hesabına,             Raporlama yapan
+   yapılış türü      T= Kendi namına ve müşteri hesabına        tarafın       yatırım
+                     P= Kendi namına ve hesabına                kuruluşu olması
+                                                                durumunda
+                                                                sözleşmeyi
+                                                                müşteri namına
+                                                                ve hesabına veya
+                                                                kendi namına ve
+                                                                müşteri hesabına
+                                                                mı
+                                                                gerçekleştirdiğini
+                                                                yoksa sözleşmeyi
+                                                                kendi namına ve
+                                                                hesabına           mı
+                                                                gerçekleştirdiği
+                                                                belirtir.
+                                                                Raporlama yapan
+                                                                tarafın       yatırım
+                                                                kuruluşu dışında
+                                                                tüzel kişi olması
+                                                                durumunda            P
+                                                                kodu işaretlenir.
+19 Müşteri limiti    xxxx,yyyyy formatında 20 basamağa kadar.   Müşteri           için
+                                                                tahsis edilen türev
+                                                                sözleşme        limit
+                                                                bilgilerine        yer
+                                                                verilecektir.
+20 Sözleşme          B= Alıcı,                                  Sözleşme
+   tarafının alıcı   S= Satıcı.                                 tarafının alıcı ya
+   veya satıcı                                                  da satıcı olduğu
+   olma durumu                                                  belirtilir.
+
+
+21 Yurt dışında      Y= Evet,                                   Sözleşmenin
+   ikamet eden       N= Hayır                                   karşı   tarafının
+   bir karşı                                                    yurt      dışında
+
+
+
+                                            6
+
+    tarafla işlem                                                          ikamet        edip
+    yapılması                                                              etmediği belirtilir.
+
+
+
+22 Yurt dışında     Y= Evet,                                            Sözleşmenin
+   ikamet eden      N= Hayır                                            karşı       tarafının
+   karşı tarafın                                                        yurtdışında
+   off-shore                                                            yerleşik olduğu
+   olması                                                               ülke             veya
+   durumu                                                               bölgenin          off-
+                                                                        shore            olup
+                                                                        olmadığı
+                                                                        belirtilir.
+23 Sektör ve off-   OBA= Off-shore’da faaliyet gösteren bankalar,       Sözleşmenin
+   shore Kodu       OBD= Off-shore’da faaliyet gösteren banka dışı      karşı       tarafının
+                    mali kesim,                                         yurt dışı veya off-
+                    OGK= Off-shore’da faaliyet gösteren gerçek kişiler, shore         olması
+                    ODT= Off-shore’da faaliyet gösteren diğer tüzel     durumunda
+                    kişiler,                                            belirtilir.
+                    SBA= Off-shore dışındaki yerlerde faaliyet gösteren
+                    bankalar,
+                    SBD= Off-shore dışındaki yerlerde faaliyet gösteren
+                    banka dışı mali kesim,
+                    SGK= Off-shore dışındaki yerlerde faaliyet gösteren
+                    gerçek kişiler,
+                    SDT= Off-shore dışındaki yerlerde faaliyet gösteren
+                    diğer tüzel kişiler.
+24 İşlemin ticari    T= Ticari amaçlı                                       Ticari amaçlı
+   amaçlı           H= Hazine işlemi                                    yapılması veya
+   yapılması                                                            hazine         işlemi
+   veya hazine                                                          olması durumu
+   işlemi olması                                                        belirtilir.
+   durumu
+
+
+
+25 Risk grubu       6 alfanümerik karakter                                 Banka tarafından
+   kodu                                                                    raporlanan       ve
+                                                                           bankanın      taraf
+                                                                           olduğu işlemlerde
+                                                                           doldurulacaktır.
+                                                                           Bankacılık
+                                                                           Kanunu’nun 49.
+                                                                           maddesi ve buna
+                                                                           bağlı       yapılan
+                                                                           düzenlemelerde
+                                                                           öngörülen her bir
+                                                                           risk grubu ile
+                                                                           yapılan işlemler
+                                                                           için 6 alfanümerik
+                                                                           haneden       grup
+                                                                           kodu yazılacaktır.
+                                                                           Bu          tanıma
+                                                                           girmeyen
+
+                                             7
+
+                                                                       müşteriler için bu
+                                                                       kısım           boş
+                                                                       bırakılacaktır.
+                                                                       Bankanın dahil
+                                                                       olduğu          risk
+                                                                       grubunda yer alan
+                                                                       firma ve kişiler
+                                                                       için Risk Grubu
+                                                                       Kodu        olarak
+                                                                       BANKRG
+                                                                       yazılacaktır.
+26 Yatırım         1.   Müşteri İşlemleri                              Bu alan yatırım
+   kuruluşunun
+                   2.   Müşteri işlemlerini hedge etmek amacıyla kuruluşları
+   işlemi yapma                                                        tarafından
+                         gerçekleştirilen işlemler
+   amacı
+                   3.   Aktif-pasif yönetimi amacıyla gerçekleştirilen doldurulacaktır.
+                         işlemler                                      Gerçekleştirilen
+                   4.   Alım-satım amaçlı veya bunları hedge etmek türev işlemlerin
+                         amaçlı işlemler                               muhasebesel
+                                                                       ayrımdan farklı
+                                                                       olarak      yapılış
+                                                                       amacı belirtilir.
+
+27 Yatırım         1- Hedge Amaçlı                                        Bu alan yatırım
+   kuruluşu        2- Alım Satım Amaçlı                                   kuruluşları
+   dışındaki                                                              dışındaki taraflar
+   tarafların                                                             için
+   işlemi yapma                                                           doldurulacaktır.
+   amacı                                                                  İşlemi
+                                                                          gerçekleştirme
+                                                                          amacı belirtilir.
+
+28 Takas eşiği     Y= Üzerinde,                                           Sermaye Piyasası
+                   N= Altında                                             mevzuatında
+                   N/A                                                    takas        eşiğine
+                                                                          ilişkin düzenleme
+                                                                          yapılması halinde
+                                                                          adına raporlama
+                                                                          yapılan      tarafın
+                                                                          söz konusu eşiğin
+                                                                          üzerinde ya da
+                                                                          altında      olduğu
+                                                                          belirtilir.
+                                                                          Düzenleme
+                                                                          yapılmamış
+                                                                          olması      halinde
+                                                                          “N/A”         olarak
+                                                                          belirtilir.
+29 Sözleşmenin      Ondalıklar dahil 20 basamağa kadar.                   Tebliğin 8 inci
+   piyasa değeri   Ondalık işareti (,) ile negatif karakter (-) nümerik   maddesi uyarınca,
+                   karakter olarak sayılmaz.                              sözleşmelerin
+                                                                          piyasa      fiyatına
+                                                                          göre ya da modele
+
+
+                                             8
+
+                                                                    göre değerlenmiş
+                                                                    fiyatı.
+                                                                    Takası        MKT
+                                                                    tarafından
+                                                                    gerçekleştirilen
+                                                                    sözleşmelerde
+                                                                    MKT’nin
+                                                                    gerçekleştirdiği
+                                                                    değerleme
+                                                                    kullanılmalıdır.
+30 Sözleşmenin      ISO 4217 Para birimi kodu, 3 alfabetik hane.          Sözleşmenin
+   piyasa                                                           değerlemesi için
+   değerinin                                                        kullanılan      para
+   ifade edildiği                                                   birimi belirtilir.
+   para birimi
+
+
+
+31 Değerleme        ISO 8601 tarih formatı ve UTC zaman formatı     Son değerlemenin
+   Zamanı           YYYY-MMDDThh:mm:ssZ                             tarihi ve zamanı
+                                                                    belirtilir.
+                                                                    Piyasaya        göre
+                                                                    değerleme         söz
+                                                                    konusu            ise,
+                                                                    referans fiyatın
+                                                                    yayınlandığı tarih
+                                                                    ve            zaman
+                                                                    raporlanmalıdır.
+32 Değerleme        M= Piyasa fiyatına göre değerleme,              Değerlemenin
+   Tipi             O= Modele göre değerleme,                       piyasa       fiyatına
+                    MKT= Merkezi karşı tarafça yapılan değerleme.   göre mi modele
+                                                                    göre mi ya da
+                                                                    MKT tarafından
+                                                                    mı          yapıldığı
+                                                                    belirtilir.
+33 Teminatlandır U= Teminatlandırılmamış,
+   ma            PC= Kısmen teminatlandırılmış,                     Taraflar arasında
+                 OC= Tek taraflı teminatlandırılmış,                bir         teminat
+                 FC= Tamamen teminatlandırılmış.                    anlaşması varsa
+                                                                    belirtilir.
+34 Teminat          Y= Evet,                                        Teminatlandırma
+   portföyü         N = Hayır                                       nın         portföy
+                                                                    bazında yapılıp
+                                                                    yapılmadığı
+                                                                    belirtilir.
+                                                                    Portföy,      işlem
+                                                                    bazında değil, bir
+                                                                    dizi sözleşmeden
+                                                                    doğan            net
+                                                                    pozisyon bazında
+                                                                    hesaplanan
+                                                                    teminattır.
+
+
+
+
+                                            9
+
+35 Teminat                                                             Portföy bazında
+   portföyünün   “:.-_” şeklindeki 4 özel karakter dahil olmak üzere   teminatlandırma
+   kodu          52 alfanümerik karaktere kadar.                       yapılması
+                 Kodun başında ya da sonunda özel karaktere izin       durumunda, bu
+                 verilmez. Boşluk bırakılmaz.                          portföye ilişkin
+                                                                       adına raporlama
+                                                                       yapılan     tarafın
+                                                                       belirlediği özgün
+                                                                       bir kod kullanılır.
+36 Gönderilen    Ondalıklar dahil olmak üzere 20 nümerik karaktere Sözleşme
+   başlangıç     kadar.                                                tarafınca
+   teminatı      Ondalık işareti (,) nümerik karakter olarak sayılmaz. sözleşmenin karşı
+                                                                       tarafına
+                                                                       gönderilen
+                                                                       başlangıç
+                                                                       teminatının
+                                                                       değeri belirtilir.
+                                                                       Başlangıç
+                                                                       teminatı portföy
+                                                                       bazında
+                                                                       gönderildiğinde,
+                                                                       bu alan portföy
+                                                                       için gönderilen
+                                                                       başlangıç
+                                                                       teminatının tam
+                                                                       değerini
+                                                                       içermelidir.
+37 Gönderilen    ISO 4217 Para birimi kodu, 3 alfabetik karakter.      Gönderilen
+   başlangıç                                                           başlangıç
+   teminatının                                                         teminatının para
+   para birimi                                                         birimi belirtilir.
+38 Gönderilen    Ondalıklar dahil olmak üzere 20 nümerik karakter. Sözleşme
+   değişim       Ondalık işareti (,) nümerik karakter olarak sayılmaz. tarafınca
+   teminatı                                                            sözleşmenin karşı
+                                                                       tarafına       nakit
+                                                                       uzlaşı da dahil
+                                                                       olmak         üzere
+                                                                       gönderilen
+                                                                       değişim
+                                                                       teminatının
+                                                                       değeri belirtilir.
+                                                                       Değişim teminatı
+                                                                       portföy bazında
+                                                                       gönderildiğinde,
+                                                                       bu alan portföy
+                                                                       için gönderilen
+                                                                       değişim
+                                                                       teminatının tam
+                                                                       değerini
+                                                                       içermelidir
+39 Gönderilen    ISO 4217 Para birimi kodu, 3 alfabetik karakter.      Gönderilen
+   değişim                                                             başlangıç
+   teminatının                                                         teminatının para
+   para birimi                                                         birimi belirtilir.
+
+                                          10
+
+40 Alınan          Ondalıklar dahil olmak üzere 20 nümerik karakter. Sözleşme
+   başlangıç       Ondalık işareti (,) nümerik karakter olarak sayılmaz. tarafınca
+   teminatı                                                              sözleşmenin karşı
+                                                                         tarafından alınan
+                                                                         başlangıç
+                                                                         teminatının
+                                                                         değeri belirtilir.
+                                                                         Başlangıç
+                                                                         teminatı portföy
+                                                                         bazında
+                                                                         alındığında, bu
+                                                                         alan portföy için
+                                                                         alınan başlangıç
+                                                                         teminatının tam
+                                                                         değerini
+                                                                         içermelidir
+41 Alınan          ISO 4217 Para birimi kodu, 3 alfabetik karakter.      Alınan başlangıç
+   başlangıç                                                             teminatının para
+   teminatının                                                           birimi belirtilir.
+   para birimi
+42 Alınan          Ondalıklar dahil olmak üzere 20 nümerik karakter. Sözleşme
+   değişim         Ondalık işareti (,) nümerik karakter olarak sayılmaz. tarafınca
+   teminatı                                                              sözleşmenin karşı
+                                                                         tarafından alınan
+                                                                         değişim
+                                                                         teminatının
+                                                                         değeri belirtilir.
+                                                                         Değişim teminatı
+                                                                         portföy bazında
+                                                                         alındığında, bu
+                                                                         alan portföy için
+                                                                         alınan     değişim
+                                                                         teminatının tam
+                                                                         değerini
+                                                                         içermelidir
+43 Alınan          ISO 4217 Para birimi kodu, 3 alfabetik karakter.      Alınan değişim
+   değişim                                                               teminatının para
+   teminatının                                                           birimi belirtilir.
+   para birimi
+44 Gönderilen      Ondalıklar dahil olmak üzere 20 nümerik karakter. Gerekli teminat
+   fazla teminat   Ondalık işareti (,) nümerik karakter olarak sayılmaz. tutarından fazla
+                                                                         olarak gönderilen
+                                                                         tutar belirtilir.
+45 Gönderilen     ISO 4217 Para birimi kodu, 3 alfabetik karakter.       Gönderilen fazla
+   fazla                                                                 teminatın       para
+   teminatın para                                                        birimi belirtilir.
+   birimi
+46 Alınan fazla    Ondalıklar dahil olmak üzere 20 nümerik karakter. Alınan teminat
+   teminat         Ondalık işareti (,) nümerik karakter olarak sayılmaz. tutarından fazla
+                                                                         olarak gönderilen
+                                                                         tutar belirtilir.
+
+
+
+
+                                           11
+
+47 Alınan fazla   ISO 4217 Para birimi kodu, 3 alfabetik karakter.   Alınan fazla
+   teminatın para                                                    teminatın para
+   birimi                                                            birimi belirtilir.
+
+
+
+
+                                           12
+
+                                                                                          EK/2
+                              Sözleşmeye İlişkin Bilgiler Tablosu
+
+
+
+
+    Alan               Format                                       Raporlanacak Ayrıntılar
+    Bölüm 2a –
+    Sözleşme türü-
+    Tüm sözleşme
+    türleri için
+    doldurulur.
+1   Sözleşme türü CD = Fark sözleşmeleri                            Her raporlanan sözleşme
+                   FR = Forward oran sözleşmeleri                   türüne                göre
+                   FU = Future                                      sınıflandırılmalıdır.
+                   FW = Forward
+                   OP = Opsiyon
+                   SW = Swap
+                   ST = Swap Opsiyon
+                   OT = Diğer.
+
+
+2   Varlık sınıfı      CO = Emtia                                   Her raporlanan sözleşme
+                       CR = Kredi                                   dayandığı varlık sınıfına
+                       CU = Para birimi                             göre sınıflandırılmalıdır.
+                       EQ = Pay senedi
+                       IR = Faiz oranı.
+
+
+    Bölüm 2b –
+    Sözleşme
+    bilgileri-Tüm
+    sözleşme türleri
+    için doldurulur.
+
+
+3   Ürün               C = CFI (Finansal Araç Sınıfı-ISO 10692      İlgili ürünün sınıflandırma
+    sınıflandırma      Classification of Financial Instruments)     türü belirtilir.
+    türü               U = UPI (Ürün Kodu-Unique Product
+                       Identifier)
+
+
+
+
+                                               13
+
+4   Ürün              ISO 10692 CFI, 6 karakter alfabetik kod.       ISIN veya AII aracılığıyla
+    sınıflandırması   Atanan UPI.                                    tanımlanan ürünler için CFI
+                                                                     kodu belirtilmelidir.
+                                                                     ISIN veya AII kodu
+                                                                     bulunmayanlar için atanan
+                                                                     UPI tanımlanmalıdır. Bu
+                                                                     ürünler için UPI atanana
+                                                                     kadar CFI kodu ile
+                                                                     sınıflandırılmalıdır.
+
+
+5   Ürün kodu türü                                                   İlgili ürün    kodu    türü
+                      I = ISIN                                       belirtilir.
+                      A= AII
+
+
+
+6   Ürün Kodu
+                      Sınıflandırma türü I için:                     Ürün ISIN ya da AII
+                      ISO 6166 ISIN 12 karakter alfanümerik kod.     aracılığıyla
+                                                                     tanımlanmalıdır.
+                      Sınıflandırma türü A için:
+                      AII
+
+
+
+7   Dayanak varlık I= ISIN                                           Dayanak varlık, bu varlık
+    kodunun türü                                                     için özgün bir kod
+                   A= AII                                            kullanılarak tanımlanır.
+                   U= UPI
+                   B= Sepet;
+                   X= Endeks.
+
+
+8   Dayanak varlık Sınıflandırma türü I için: ISO 6166 ISIN 12
+    kodu           karakter alfanümerik kod.
+                   Sınıflandırma türü A için: AII
+                   Sınıflandırma türü U için: UPI
+                   Sınıflandırma türü B için: Sepetteki tüm
+                   ürünlerin ISIN ya da AII kodları “-“ çizgi işareti
+                   ile ayrılır.
+                   Sınıflandırma türü X için: Mümkün ise ISO
+                   6166 ISIN, değil ise endeks sağlayıcı tarafından
+                   atanan ismin tamamı.
+9   Nominal para   ISO 4217 Para birimi, 3 alfanümerik karakter.      Nominal     tutarın   para
+    birimi 1                                                          birimi.
+                                                                      Faiz oranına dayalı türev
+                                                                      sözleşme            olması
+                                                                      durumunda, 1 inci bacağa
+                                                                      ait nominal para birimi
+                                                                      belirtilir.
+
+
+
+
+                                               14
+
+10   Nominal para      ISO 4217 Para birimi, 3 alfanümerik karakter.    Nominal     tutarın   para
+     birimi 2                                                           birimi.
+                                                                        Faiz oranına dayalı türev
+                                                                        sözleşme            olması
+                                                                        durumunda, 2 inci bacağa
+                                                                        ait nominal para birimi
+                                                                        belirtilir.
+
+11   Teslim            ISO 4217 Para birimi, 3 alfanümerik karakter.    Teslim     edilecek    para
+     edilebilir para                                                    birimi.
+     birimi
+
+
+     Bölüm 2c –
+     İşlemin
+     ayrıntıları
+     (Tüm
+     sözleşmeler
+     için
+     doldurulur)
+12   İşlem kodu        Global UTI kullanılana kadar “:.-_” şeklinde 4   Adına raporlama yapılan
+                       özel karakter dahil olmak üzere 52 alfanümerik   tarafından sağlanan AB'de
+                       karaktere kadar.                                 kabul gören özgün işlem
+                       Kodun başında ya da sonunda özel karaktere       kodu yazılır.
+                       izin verilmez. Boşluk bırakılmaz.                Böyle bir işlem kodunun
+                                                                        bulunmaması durumunda
+                                                                        tarafların    ürettiği ve
+                                                                        mutabık kaldığı özgün bir
+                                                                        kod kullanılır.
+
+13   Rapor takip       52 alfanümerik karaktere kadar.                  Bir      sözleşmeye  bağlı
+     numarası                                                           raporlamaları tanımlamak
+                                                                        için kullanılan özgün kod
+                                                                        belirtilir.
+
+
+14   Karmaşık işlem 35 alfanümerik karaktere kadar.                     Bu kod iki ya da daha fazla
+     bileşen kodu                                                       finansal aracın bir araya
+                                                                        getirilmesiyle oluşturulan
+                                                                        sözleşmelerde kullanılır.
+                                                                        Bu sözleşmeyi oluşturan
+                                                                        finansal            araçları
+                                                                        (bileşenleri)     birbiriyle
+                                                                        ilişkilendirmek         için
+                                                                        raporlama yapan kurum
+                                                                        tarafından oluşturulan bir
+                                                                        koddur. Her sözleşme için
+                                                                        özgün bir kod kullanılır.
+
+
+
+
+                                               15
+
+15   İşlemin            4 basamaklı ISO 10383 Piyasa Kimlik              İşlemin gerçekleştiği kanal
+     gerçekleştirildi   Kodu(MIC).                                       özgün      bir   kod       ile
+     ği kanal                                                            tanımlanır. Tezgâh üstü
+                        Borsa dışı alım satım için XOFF;                 piyasada sonuçlandırılan
+                        Tezgâh üstü türevler için XXXX.                  bir     sözleşmenin      aynı
+                                                                         zamanda borsada da işlem
+                        Piyasa bazında MIC’lerin işlemin                 görmesine izin veriliyor
+                        gerçekleştirildiği kanal için bulunması          olması durumunda borsa
+                        durumunda piyasa bazında MIC kullanılır.         dışı alım satım, yalnızca
+                                                                         tezgâh     üstünde      işlem
+                                                                         görmesi durumunda tezgâh
+                                                                         üstü olduğu belirtilir.
+16   Banka şubeler      Y:Evet                                           Bankanın                genel
+     arası işlem        H: Hayır                                         merkez/yurtiçi şubesi ile
+                                                                         yurtdışı şubeleri arasında
+                                                                         yaptığı bir işlem olduğunu
+                                                                         belirtir.
+17   Reeskont tutarı    xxxx,yyyyy formatında 20 basamağa kadar.         Türev işlemlerin gelir ve
+                                                                         gider reeskontları belirtilir.
+
+
+
+18   Opsiyon şartı      Türev araç işlemi opsiyon içeriyorsa= Y          Bir türev işlemin aynı
+                        Türev araç işlemi opsiyon içermiyorsa= N         zamanda bir opsiyon veya
+                                                                         koşul içerip içermediği
+                                                                         belirtilir.
+
+
+
+
+19   Sıkıştırma         Y= Eğer sözleşme sıkıştırma ile sonuçlanmışsa; Raporlanan sözleşmenin
+                        N= Eğer sıkıştırma olmadan sonuçlanmışsa.      karşılıklı çok sayıda ters
+                                                                       pozisyonun netleştirilerek
+                                                                       pozisyon           sayısının
+                                                                       azaltılması            işlemi
+                                                                       sonucunda              oluşup
+                                                                       oluşmadığı belirtilir.
+
+20   Fiyat/oran      Ondalıklar dahil olmak üzere 20 nümerik             Komisyon ve tahakkuk
+                     karakter.                                           eden      faizin       dahil
+                     Ondalık işareti (,) ve negatif karakter (-)         edilmediği türev fiyatı.
+                     nümerik karakter olarak sayılmaz. Fiyatın
+                     yüzdelik değer olarak raporlanması durumunda
+                     yüzdelik değer olduğu belirtilir.
+21   Fiyat notasyonu U: Birim.                                           Fiyatın açıklandığı yöntem.
+                     P: Yüzdelik,
+                     Y: Getiri.
+
+22   Fiyatın para       ISO 4217 para birimi kodu, 3 alfabetik karakter. Fiyat/oran’ın açıklandığı
+     birimi                                                              para birimi belirtilir.
+
+
+
+
+                                                16
+
+23   Nominal tutarın Y= Evet,                                          Nominal değer sütununda
+     değişiminin     N = Hayır                                         raporlanan tutarın, işlemin
+     mümkün olup                                                       vadesi              içerisinde
+     olmadığı                                                          değişmesinin         mümkün
+                                                                       olup olmadığı belirtilir.
+24   Nominal            Ondalıklar dahil 20 karaktere kadar.           Sözleşmeden             doğan
+                        Ondalık işareti (,) ve negatif karakter (-)    ödemelerin        belirlendiği
+                        nümerik karakter olarak sayılmaz.              referans tutar belirtilir.
+                                                                       Sözleşmenin kısmen erken
+                                                                       sonlandırılması             ve
+                                                                       sözleşmenin niteliğinden
+                                                                       dolayı nominal değerin
+                                                                       zaman içerisinde değişmesi
+                                                                       durumlarında, değişiklik
+                                                                       gerçekleştikten sonra kalan
+                                                                       nominal                 değeri
+                                                                       göstermelidir.
+25   Fiyat çarpanı      Ondalıklar dahil 20 karaktere kadar.           Alım satıma konu olan bir
+                        Ondalık işareti (,) nümerik karakter olarak    lot içerisinde yer alan
+                        sayılmaz.                                      finansal araçların sayısı.
+                                                                       Örneğin; bir sözleşme ile
+                                                                       temsil      edilen       türev
+                                                                       araçların sayısı.
+
+26   Miktar             Ondalıklar dahil 20 karaktere kadar.           Birden fazla türev araç
+                        Ondalık işareti (,) nümerik karakter olarak    sözleşmesi
+                        sayılmaz.                                      raporlandığında, raporda
+                                                                       yer alan sözleşme sayısı.
+
+27   Ön ödeme           Ondalıklar dahil 20 karaktere kadar.            Raporlayan tarafın ödediği
+                        Negatif karakter (-) ödemenin yapıldığını ancak ya da ona ödenen ön
+                        alınmadığını göstermek için kullanılır.         ödemelerin tutarı.
+                        Ondalık işareti (,) ve negatif karakter (-)
+                        nümerik karakter olarak sayılmaz
+
+28   Teslim tipi        C= Nakit,                                      Sözleşmenin fiziki ya da
+                        P= Fiziksel,                                   nakit teslim esaslı olduğu
+                        O= Taraf için opsiyonel olması ya da üçüncü    belirtilir.
+                        bir tarafça belirlenmesi durumunda
+29   Sözleşmenin        ISO 8601 tarih formatı ve UTC zaman formatı/   Sözleşmenin
+     gerçekleştirildi   YYYY-MM-DDThh:mm:ssZ                           gerçekleştirildiği zaman.
+     ği zaman
+     damgası
+30   Valör tarihi       ISO 8601 tarih formatı                         Sözleşmeye               göre
+                        YYYY-MM-DDThh:mm:ssZ                           yükümlülüklerinin      ortaya
+                                                                       çıktığı tarih
+
+31   Vade tarihi        ISO 8601 tarih formatı                         Raporlanan sözleşmenin
+                        YYYY-MM-DDThh:mm:ssZ                           son bulma tarihi. Vade
+                                                                       tarihinden önce erken
+                                                                       sonlandırma bu alanda
+                                                                       raporlanmamalıdır.
+
+
+                                                   17
+
+32   Sözleşmenin      ISO 8601 tarih formatı                            Raporlanan sözleşmenin
+     erken            YYYY-MM-DDThh:mm:ssZ                              vade     tarihinden    önce
+     sonlandığı tarih                                                   sonlandığı tarih. Vade
+                                                                        tarihinden farklı değil ise
+                                                                        bu alan boş bırakılmalıdır.
+
+33   Teslim tarihi     ISO 8601 tarih formatı                           Dayanak varlığın teslim
+                       YYYY-MM-DDThh:mm:ssZ                             edildiği tarih, eğer birden
+                                                                        fazla ise daha fazla alan
+                                                                        ilave edilir.
+
+
+34   Master            50 karaktere kadar serbest metin, varsa          Raporlanan sözleşme için
+     agreement tipi    kullanılan Master Agreement tipini tanımlanır.   kullanılıyor    ise;   ilgili
+                                                                        master agreement'ın adı.
+                                                                        (örn;      ISDA      master
+                                                                        agreement; master power
+                                                                        purchase       and      sale
+                                                                        agreement; International
+                                                                        ForEx Master Agreement;
+                                                                        European             Master
+                                                                        Agreement)
+35   Master            ISO 8601 tarih formatı YYYY                      Sözleşmeyi raporlamada
+     agreement                                                          kullanılan           master
+     versiyonu                                                          agreement versiyonunun
+                                                                        yılı. Örn; 1992, 2002.
+
+
+     Bölüm 2d
+     Risk Azaltımı/
+     Raporlama
+     (Tüm
+     sözleşmeler
+     için
+     doldurulur)
+36   Teyitleşme     ISO 8601 tarih formatı ve UTC zaman formatı         Taraflar arasında türev
+     zaman damgası YYYY-MM-DDThh:mm:ssZ                                 sözleşmesine          ilişkin
+                                                                        teyitleşme
+                                                                        gerçekleştiriliyor        ise,
+                                                                        teyitleşmenin
+                                                                        gerçekleştirildiği zamanı
+                                                                        belirtilir.
+37   Teyitleşme        Y= Elektronik teyitleşme,                        Sözleşme elektronik ya da
+     kanalı            N= Teyitleşmenin sağlanamaması,                  elektronik olmayan bir
+                       E= Elektronik olmayan ortamda teyitleşme.        ortamda teyit edildiği ya da
+                                                                        teyitleşmenin
+                                                                        sağlanamadığı bilgisine yer
+                                                                        verilir.
+     Bölüm 2e –
+     Takas bilgileri
+     (Tüm
+     sözleşmeler
+     için
+     doldurulur)
+
+
+                                               18
+
+38   Takas            Y= Evet,                                            Sermaye           Piyasası
+     Yükümlülüğü      N= Hayır.                                           mevzuatında           takas
+                                                                          yükümlülüğüne       ilişkin
+                                                                          düzenleme        yapılması
+                                                                          halinde doldurulacaktır.
+39   Takas            Y= Evet,                                            Takasın        gerçekleşip
+                      N= Hayır.                                           gerçekleşmediğini belirtin.
+
+
+40   Gerçekleşen      ISO 8601 tarih formatı ve UTC zaman formatı / Takasın gerçekleştiği tarih
+     takasın zaman    YYYY-MM-DDThh:mm:ssZ                          ve zaman.
+     damgası
+41   MKT              ISO 17442 Tüzel Kişilik Kimlik Kodu LEI             Sözleşmenin        takasının
+                      kodu, 20 alfanümerik karakter                       yapılması      durumunda,
+                                                                          sözleşmenin          takasını
+                                                                          gerçekleştiren MKT için
+                                                                          özgün kod belirtilir.
+
+     Bölüm 2f –
+     Faiz oranına
+     dayalı
+     sözleşmeler
+     (Faiz oranına
+     dayalı
+     sözleşmeler
+     için
+     doldurulur)
+42   1 inci bacağın     %100’ün 100 olarak belirtildiği ondalıklar        Uygulanabiliyorsa, 1 inci
+     sabit oranı      dahil olmak üzere 10 nümerik karakter.              nakit bacağın sabit oranı
+                      Ondalık işareti (,) ve negatif işaret (-) nümerik   belirtilir.
+                      karakter olarak sayılmaz.
+43   2 nci bacağın    %100’ün 100 olarak belirtildiği ondalıklar dahil    Uygulanabiliyorsa, 2 nci
+     sabit oranı      olmak üzere 10 nümerik karakter.                    nakit bacağın sabit oranı
+                      Ondalık işareti (,) ve negatif işaret (-) nümerik   belirtilir.
+                      karakter olarak sayılmaz.
+44   Sabit oranlı 1   .                                                   Uygulanabilir ise, ilgili 1
+     inci bacağın     Pay/Payda olarak gösterilir.                        inci bacak için sabit oran
+     hesaplamaya      Pay ve payda nümerik karakter ya da alfabetik       ödeme           hesaplama
+     baz gün sayısı   karakter olarak belirtilir. Örn; 30/360 ya da       periyodundaki gün sayısı.
+                      Gün/365.
+45   Sabit oranlı 2   Pay/Payda olarak gösterilir.                        Uygulanabilir ise, ilgili 2
+     inci bacağın     Pay ve payda nümerik karakter ya da alfabetik       inci bacak için sabit oran
+     hesaplamaya      karakter olarak belirtilir. Örn; 30/360 ya da       ödeme           hesaplama
+     baz gün sayısı   Gün/365.                                            periyodundaki gün sayısı.
+
+46   Sabit oranlı 1  Tarafların hangi sıklıkla karşılıklı ödeme           Uygulanabilir ise, sabit
+     inci bacağın    yaptığını tanımlayan zaman periyodu.                 oranlı 1 inci bacak için
+     ödeme sıklığı - Aşağıdaki kısaltmalar uygulanabilir.                 ödemelerin       sıklığını
+     zaman periyodu Y: Yıl                                                belirten zaman periyodu
+                     M: Ay                                                ifade edilir.
+                     W: Hafta
+                     D: Gün.
+
+
+
+                                               19
+
+47   Sabit oranlı 1    Tarafların hangi sıklıkla ödemelerini yaptığını   Uygulanabilir ise, sabit
+     inci bacağın      tanımlayan zaman periyodunun tam sayı             oranlı 1 inci bacak için
+     ödeme sıklığı -   çarpanı.                                          ödemelerin       sıklığını
+     çarpan            3 nümerik karaktere kadar.                        belirten           zaman
+                                                                         periyodunun çarpanı ifade
+                                                                         edilir.
+48   Sabit oranlı 2  Tarafların hangi sıklıkla karşılıklı ödeme          Uygulanabilir ise, sabit
+     inci bacağın    yaptığını tanımlayan zaman periyodu.                oranlı 2 nci bacak için
+     ödeme sıklığı – Aşağıdaki kısaltmalar uygulanabilir.                ödemelerin       sıklığını
+     zaman periyodu Y: Yıl                                               belirten zaman periyodu
+                     M: Ay                                               ifade edilir.
+                     W: Hafta
+                     D: Gün.
+49   Sabit oranlı 2  Tarafların hangi sıklıkla ödemelerini yaptığını     Uygulanabilir ise, sabit
+     inci bacağın    tanımlayan zaman periyodunun tam sayı               oranlı 2 nci bacak için
+     ödeme sıklığı- çarpanı.                                             ödemelerin          sıklığını
+     çarpan          3 nümerik karaktere kadar.                          belirten              zaman
+                                                                         periyodunun çarpanı ifade
+                                                                         edilir.
+50   Değişken oranlı Tarafların hangi sıklıkla karşılıklı ödeme          Uygulanabilir ise, değişken
+     1 inci bacağın yaptığını tanımlayan zaman periyodu.                 oranlı 1 inci bacak
+     ödeme sıklığı – Aşağıdaki kısaltmalar uygulanabilir.                ödemelerinin sıklığı.
+     zaman periyodu Y: Yıl
+                     M: Ay
+                     W: Hafta
+                     D: Gün.
+51   Değişken oranlı Tarafların hangi sıklıkla ödemelerini yaptığını     Uygulanabilir ise, değişken
+     1 inci bacağın tanımlayan zaman periyodunun tam sayı                oranlı 1 inci bacak için
+     ödeme sıklığı - çarpanı.                                            ödemelerin          sıklığını
+     çarpanı         3 nümerik karaktere kadar.                          belirten              zaman
+                                                                         periyodunun çarpanı ifade
+                                                                         edilir.
+52   Değişken oranlı Tarafların hangi sıklıkla karşılıklı ödeme          Uygulanabilir ise, değişken
+     2 nci bacağın   yaptığını tanımlayan zaman periyodu.                oranlı   2    nci      bacak
+     ödeme sıklığı – Aşağıdaki kısaltmalar uygulanabilir.                ödemelerinin sıklığı.
+     zaman periyodu Y: Yıl
+                     M: Ay
+                     W: Hafta
+                     D: Gün.
+53   Değişken oranlı Tarafların hangi sıklıkla ödemelerini yaptığını     Uygulanabilir ise, değişken
+     2 nci bacağın   tanımlayan zaman periyodunun tam sayı               oranlı 2 nci bacak için
+     ödeme sıklığı - çarpanı.                                            ödemelerin          sıklığını
+     çarpan          3 nümerik karaktere kadar.                          belirten              zaman
+                                                                         periyodunun çarpanı ifade
+                                                                         edilir.
+54   Değişken oranlı   Tarafların hangi sıklıkla değişken oranı          Uygulanabilir ise, değişken
+     1 inci bacağın    sıfırladığını tanımlayan zaman periyodu.          oranlı 1 inci bacak
+     sıfırlanma        Aşağıdaki kısaltmalar uygulanabilir.              sıfırlanma sıklığı.
+     sıklığı – zaman   Y: Yıl
+     periyodu          M: Ay
+                       W: Hafta
+                       D: Gün.
+
+
+
+
+                                                20
+
+55   Değişken oranlı     Tarafların hangi sıklıkla değişken oranı         Uygulanabilir ise, değişken
+     1 inci bacağın      sıfırladığını tanımlayan zaman periyodunun tam   oranlı 1 inci bacak
+     sıfırlanma          sayı çarpanı.                                    sıfırlanma     ödemelerinin
+     sıklığı - çarpanı   3 nümerik karaktere kadar                        sıklığının çarpanı belirtilir.
+
+
+56   Değişken oranlı  Tarafların hangi sıklıkla değişken oranı            Uygulanabilir ise, değişken
+     2 nci bacağın    sıfırladığını tanımlayan zaman periyodu.            oranlı    2   nci     bacak
+     sıfırlanma       Aşağıdaki kısaltmalar uygulanabilir.                sıfırlanma    ödemelerinin
+     sıklığı – zaman  Y: Yıl                                              sıklığı.
+     periyodu         M: Ay
+                      W: Hafta
+                      D: Gün
+57   Değişken oranlı Tarafların hangi sıklıkla değişken oranı             Uygulanabilir ise, değişken
+     2 nci bacağın    sıfırladığını tanımlayan zaman periyodunun tam      oranlı    2    nci     bacak
+     sıfırlanma       sayı çarpanı.                                       sıfırlanma     ödemelerinin
+     sıklığı - çarpan 3 nümerik karaktere kadar                           sıklığının çarpanı belirtilir.
+
+
+58   Değişken oranlı Değişken oranlı endeksin adı.                        Uygulanabilir ise, piyasa
+     1 inci bacak    ‘EONA’ - EONIA                                       referans oranını referans
+                     ‘EONS’ - EONIA SWAP                                  alarak önceden belirlenmiş
+                     ‘EURI’ - EURIBOR                                     zaman             periyodunu
+                     ‘EUUS’ – EURODOLLAR                                  sıfırlamakta kullanılan faiz
+                     ‘EUCH’ - EuroSwiss                                   oranı belirtilir.
+                     ‘GCFR’ - GCF REPO
+                     ‘ISDA’ - ISDAFIX
+                     ’LIBI’ - LIBID
+                     ‘LIBO’ – LIBOR
+                     ‘MAAA’ – Muni AAA
+                     ‘PFAN’ - Pfandbriefe
+                     ‘TIBO’ - TIBOR
+                     ‘STBO’ - STIBOR
+                     ‘BBSW’ - BBSW
+                     ‘JIBA’ - JIBAR
+                     ‘BUBO’ – BUBOR
+                     ‘CDOR’ - CDOR
+                     ‘CIBO’ - CIBOR
+                     ‘MOSP’ - MOSPRIM
+                     ‘NIBO’ - NIBOR
+                     ‘PRBO’ - PRIBOR
+                     ‘TLBO’ - TELBOR
+                     ‘WIBO’ – WIBOR
+                     ‘TREA’ – Treasury
+                     ‘SWAP’ – SWAP
+                     ‘FUSW’ – Future SWAP
+                     Ya da eğer referans oranı yukarıdaki listede
+                     ifade edilmemişse 25 alfanümerik karaktere
+                     kadar.
+59   Değişken oranlı Referans zamanı tanımlayan zaman periyodu.           1 inci bacağın değişken
+     1 inci bacağın Aşağıdaki kısaltmalar uygulanabilir.                  oranının referans zaman
+     referans        Y: Yıl                                               periyodu belirtilir.
+     periyodu –      M: Ay
+     zaman periyodu W: Hafta
+                     D: Gün
+
+                                                 21
+
+60   Değişken oranlı Referans periyodu tanımlayan zaman             1 inci bacağın değişken
+     1 inci bacağın periyodunun tam sayı çarpanı.                   oranının referans zaman
+     referans        3 nümerik karaktere kadar                      periyodunun       çarpanı
+     periyodu –                                                     belirtilir.
+     çarpan
+61   Değişken oranlı Değişken oranlı endeksin adı.                  Uygulanabilir ise, piyasa
+     2 nci bacak     ‘EONA’ - EONIA                                 referans oranını referans
+                     ‘EONS’ - EONIA SWAP                            alarak önceden belirlenmiş
+                     ‘EURI’ - EURIBOR                               zaman             periyodunun
+                     ‘EUUS’ – EURODOLLAR                            sıfırlamakta kullanılan faiz
+                     ‘EUCH’ - EuroSwiss                             oranı belirtilir.
+                     ‘GCFR’ - GCF REPO
+                     ‘ISDA’ - ISDAFIX
+                     ’LIBI’ - LIBID
+                     ‘LIBO’ – LIBOR
+                     ‘MAAA’ – Muni AAA
+                     ‘PFAN’ - Pfandbriefe
+                     ‘TIBO’ - TIBOR
+                     ‘STBO’ - STIBOR
+                     ‘BBSW’ - BBSW
+                     ‘JIBA’ - JIBAR
+                     ‘BUBO’ – BUBOR
+                     ‘CDOR’ - CDOR
+                     ‘CIBO’ - CIBOR
+                     ‘MOSP’ - MOSPRIM
+                     ‘NIBO’ - NIBOR
+                     ‘PRBO’ - PRIBOR
+                     ‘TLBO’ - TELBOR
+                     ‘WIBO’ – WIBOR
+                     ‘TREA’ – Treasury
+                     ‘SWAP’ – SWAP
+                     ‘FUSW’ – Future SWAP
+                     Ya da eğer referans oranı yukarıdaki listede
+                     ifade edilmemişse 25 alfanümerik karaktere
+                     kadar.
+62   Değişken oranlı Referans zamanı tanımlayan zaman periyodu.     2 nci bacağın değişken
+     2 nci bacağın   Aşağıdaki kısaltmalar uygulanabilir.           oranının referans zaman
+     referans        Y: Yıl                                         periyodu belirtilir.
+     periyodu -      M: Ay
+     zaman periyodu W: Hafta
+                     D: Gün
+63   Değişken oranlı Referans periyodu tanımlayan zaman             2 nci bacağın değişken
+     2 nci bacağın   periyodunun tam sayı çarpanı.                  oranının referans zaman
+     referans        3 nümerik karaktere kadar                      periyodunun       çarpanı
+     periyodu -                                                     belirtilir.
+     çarpan
+64   1 inci bacağın xxxx,yyyyy formatında numaralar.                Referans faiz oranına ilave
+     referans faiz                                                  edilecek prim yazılır.
+     oranına
+     eklenecek prim
+     oranı
+
+
+
+
+                                             22
+
+65   2 nci bacağın  xxxx,yyyyy formatında numaralar.                       Referans faiz oranına ilave
+     referans faiz                                                         edilecek prim yazılır.
+     oranına
+     eklenecek prim
+     oranı
+
+
+     Bölüm 2g–
+     Dövize dayalı
+     sözleşmeler
+     (Dövize dayalı
+     sözleşmeler
+     için
+     doldurulur)
+66   Teslim para       ISO 4217 Para birimi, 3 alfanümerik karakter.       Teslim para biriminden
+     birimi 2                                                              farklı ise, çapraz para
+                                                                           birimi.
+
+67   Döviz kuru 1      Ondalıklar dahil olmak üzere 10 nümerik             Sözleşmenin akdedildiği
+                       karakter.                                           tarih ve zaman itibariyle
+                       Ondalık işareti (,) ve negatif işaret (-) nümerik   döviz kuru.
+                       karakter olarak sayılmaz.
+68   Forward döviz Ondalıklar dahil olmak üzere 10 nümerik                    Sözleşmede belirlenen
+     kuru              karakter.                                           forward döviz kuru.
+                       Ondalık işareti (,) ve negatif işaret (-) nümerik
+                       karakter olarak sayılmaz.
+69   Para birimi çifti “/” işareti ile ayrılan iki ISO 4217 para birimi    Para birimi çifti belirtilir.
+                       kodu. Birinci para birimi baz döviz, diğeri ise
+                       karşıt döviz olarak gösterilir.
+     Bölüm 2h-
+     Emtiaya
+     dayalı
+     sözleşmeler
+     (Emtiaya
+     dayalı
+     sözleşmeler
+     için
+     doldurulur)
+     Genel
+70   Baz emtia         AG= Tarım,                                          Sözleşmenin dayanağı olan
+                       EN= Enerji,                                         emtia türünü belirtin.
+                       FR=Navlun,
+                       ME= Metal,
+                       IN= Endeks,
+                       EV= Çevresel,
+                       EX= Egzotik,
+                       OT= Diğer.
+71   Emtia detayları Tarımsal                                              69 no’lu alanda belirtilen
+                                                                           emtia     türüne   ilişkin
+                       GO= Buğday ve Tahıl,                                detaylar.
+                       DA= Süt ürünleri,
+                       LI= Canlı hayvan,
+                       FO= Orman ürünleri,
+                       SO= Yumuşaklar( Pamuk, kahve, meyve gibi..)
+
+
+                                                  23
+
+                       Enerji
+
+                       OI= Petrol
+                       NG=Doğalgaz,
+                       CO= Kömür,
+                       EL= Elektrik,
+                       IE= Enerjiler arası( Inter-energy)
+
+
+                       Metaller
+
+                       PR= Kıymetli olanlar,
+                       NP= Kıymetli olmayanlar
+
+
+                       Çevresel
+
+                       WE= Hava,
+                       EM= Emisyon
+
+                       Diğer
+                       OT= Diğer.
+     Enerji
+
+72   Teslim noktası    EIC kodu, 16 alfanümerik kod.                 Piyasa(ların)        teslim
+     ya da bölgesi     Tekrarlayan alan.                             noktası.
+
+73   Ara bağlantı      50 karaktere kadar serbest metin.             İletim         sözleşmesinin
+     noktası                                                         sınırlarının ya da sınır
+                                                                     noktalarının tanımlanması
+                                                                     için kullanılır.
+74   Yükleme türü      BL= Temel yük,                                Teslim profili tanımlar.
+                       PL= Pik Yük,
+                       OP= Pik Dışı Yük,
+                       BH= Saat/ Blok Saatler,
+                       SH= Biçimlendirilmiş
+                       EF= 24 saatlik efektif dönem
+                       OT= Diğer.
+
+75   76 - 83
+     arasındaki
+     alanlar
+     tekrarlanabilir
+     bölümdür.
+
+76   Yükleme teslim Hh:mmZ                                           Blok ve biçimlendirmelerin
+     aralığı                                                         zaman aralığı.
+
+
+
+77   Teslimin          ISO 8601 tarih formatı ve UTC zaman formatı / Teslimin başlama tarihi ve
+     başlama tarihi    YYYY-MM-DDThh:mm:ssZ                          zamanı.
+     ve zamanı
+
+
+                                                 24
+
+78   Teslimin bitiş   ISO 8601 tarih formatı ve UTC zaman formatı / Teslimin bitiş tarihi ve
+     tarihi ve zamanı YYYY-MM-DDThh:mm:ssZ                          zamanı.
+
+79   Teslim          N=Dakika                                              Teslim periyodunun süresi
+     periyodunun     H= Saat                                               belirtilir.
+     süresi          D= Gün
+                     W=Hafta
+                     M=Ay
+                     Q = 3 Ay
+                     S= Mevsim
+                     Y= Yıl
+                     O= Diğer
+80   Haftanın teslim WD = Hafta içi                                        Haftanın      teslim   günleri
+     günleri         WN = Hafta sonu                                       belirtilir.
+                     MO = Pazartesi
+                     TU = Salı
+                     WE = Çarşamba
+                     TH = Perşembe
+                     FR = Cuma
+                     SA = Cumartesi
+                     SU = Pazar
+                      ‘’ / ‘’ işareti ile ayrılmak koşuluyla birden çok
+                     gün belirtilebilir.
+81   Teslim          Ondalıklar dahil olmak üzere 20 nümerik               Yükleme teslim aralığı
+     kapasitesi      karakter.                                             alanında belirtilen her
+                     Ondalık işareti (,) ve negatif işaret (-) nümerik     aralık için teslim kapasitesi
+                     karakter olarak sayılmaz.                             belirtilir.
+
+82   Miktar birimi     KW                                                  Dayanak varlığa uyan
+                       KWh/h                                               kWGH/d ya da MWh
+                       KWh/d                                               biçiminde günlük ya da
+                       MW                                                  saatlik miktar.
+                       MWh/h
+                       MWh/d
+                       GW
+                       GWh/h
+                       GWh/d
+                       Therm/d
+                       KTherm/d
+                       MTherm/d
+                       cm/d
+                       mcm/d
+83   Fiyat/Zaman       Ondalıklar dahil olmak üzere 20 nümerik             Uygulanabilir ise zaman
+     aralığı miktarı   karakter.                                           aralığındaki miktar başına
+                       Ondalık işareti (,) ve negatif işaret (-) nümerik   fiyat.
+                       karakter olarak sayılmaz.
+     Bölüm 2i–
+     Opsiyonlar
+     (Opsiyon
+     sözleşmeleri
+     için
+     doldurulur)
+84   Opsiyon tipi      P= Put Opsiyonu ,                                   Sözleşmenin alım opsiyonu
+                       C= Call Opsiyonu.                                   mu (belirli bir dayanak
+
+
+                                                 25
+
+                      O = Put ya da Call olup olmadığına karar       varlığı alma hakkı) satım
+                      verilemiyorsa                                  opsiyonu mu (belirli bir
+                                                                     dayanak varlığı satma
+                                                                     hakkı)olduğu        ya     da
+                                                                     sözleşmenin
+                                                                     sonuçlandırıldığı      zaman
+                                                                     itibariyle alım ya da satım
+                                                                     olup olmadığına karar
+                                                                     verilip          verilemediği
+                                                                     belirtilir
+                                                                     Swaption               olması
+                                                                     durumunda;
+                                                                     Alıcının swap opsiyonunda
+                                                                     sabit faiz alma hakkına
+                                                                     sahip       olduğu       alıcı
+                                                                     swaption’ı “Put” olarak
+                                                                     belirtilir. Alıcının swap
+                                                                     opsiyonunda sabit faiz
+                                                                     alma hakkına sahip olduğu
+                                                                     ödeyici swaption’ı “Call”
+                                                                     olarak belirtilir.
+                                                                     Tavan veya Taban olması
+                                                                     durumunda;
+                                                                     Taban       “Put”      olarak
+                                                                     belirtilir.
+                                                                     Tavan       “Call”     olarak
+                                                                     belirtilir.
+
+85   Opsiyon          A= Amerikan,                                   Opsiyonun yalnızca sabit
+     kullanma tarzı   B= Bermuda,                                    bir        günde          mi
+                      E= Avrupa,                                     kullanılacağını (Avrupa,
+                      S= Asya                                        Asya      tipi),   önceden
+                      Birden fazla değer girilebilir.                tanımlanan       günlerden
+                                                                     birinde mi kullanılacağını
+                                                                     (Bermuda tipi) ya da
+                                                                     sözleşmenin          vadesi
+                                                                     boyunca mi kullanılacağını
+                                                                     (Amerikan tipi) belirtin.
+
+86   Kullanım fiyatı Ondalıklar dahil 20 nümerik karakter.        Opsiyonun kullanım fiyatı.
+     (Tavan/Taban Ondalık işareti (,) ve negatif karakter (-)
+     oranı)          toplanırsa nümerik karakter olarak sayılmaz.
+                     Kullanım fiyatının yüzdelik değer olarak
+                     raporlanması durumunda yüzdelik değer olduğu
+                     belirtilir.
+87   Kullanım fiyatı U = Birim                                    Kullanım            fiyatının
+     notasyonu       P = Yüzde                                    açıklandığı şekil belirtilir.
+                     Y = Getiri
+88   Dayanak          ISO 8601 tarih formatı, YYYY-MM-DD             Swaption             olması
+     varlığın vade                                                   durumunda          dayanak
+     tarihi                                                          swap’ın vadesi belirtilir.
+
+
+
+
+                                                26
+
+89   Delta           xxxx,yyyyy formatında 10 basamağa kadar              Opsiyonun deltası belirtilir
+
+
+90   Gama            xxxx,yyyyy formatında 9 basamağa kadar               Opsiyon gaması belirtilir.
+
+
+     Bölüm 2j –
+     Kredi
+     türevleri
+91   Öncelik         SNDB = Üst dereceli, öncelikli teminatsız            Sözleşmenin endekse veya
+                     borçlar (şirket/finansal), yabancı para ülke         tek bir kuruluşa dayanması
+                     borçları (devlet) gibi,                              durumunda öncelik bilgisi
+                     SBOD = İkincil dereceli, ikincil dereceli ya da      belirtilir.
+                     ikinci katman borçlar (bankalar) gibi ,
+                     OTHR = Diğer, tercihli paylar ya da birinci
+                     katman sermaye (bankalar) ya da diğer kredi
+                     türevleri gibi
+92   Referans        ISO 3166 - 2 karakterli ülke kodu                    Dayanak referans kuruluşu
+     kuruluş         ya da                                                belirten kod.
+                     ISO 3166 - 2 karakterli ülke kodu, kesme
+                     işareti “-“ ile ayrılarak 3 alfanümerik karakterli
+                     ülke alt bölüm kodu ile birlikte
+                     ya da
+                     17442 Tüzel Kişilik Kimlik Kodu, 20
+                     alfanümerik karakter kodu kullanılır.
+93   Ödeme sıklığı   MNTH = Aylık                                         Faiz oranı veya kuponun
+                     QURT = Çeyrek dönem                                  ödeme sıklığı
+                     MIAN = Yarı dönem
+                     YEAR = Yıllık
+94   Baz hesaplama   Pay/Payda olarak gösterilir.                         Faiz oranının hesaplama
+                     Pay ve payda nümerik karakter ya da alfabetik        bazı
+                     karakter olarak belirtilir. Örn; 30/360 ya da
+                     Gün/365.
+95   Seriler         5 karaktere kadar tamsayı.                           Uygulanabilir ise, endeksin
+                                                                          bileşenlerinin         seri
+                                                                          numarası.
+96   Versiyon        5 karaktere kadar tamsayı.                           Bileşenlerden      herhangi
+                                                                          birinin ifa edilememesi
+                                                                          durumunda serinin yeni bir
+                                                                          versiyonu çıkarılır ve seri
+                                                                          endeksin içinde yer alan
+                                                                          toplam bileşenlerin yeni
+                                                                          rakamına göre yeniden
+                                                                          ağırlıklandırılır.
+
+
+97   Endeks          0 ile 1 arasında ondalık kesir olarak ifade edilen   23 inci alanda belirtilen
+     katsayısı       ondalıklar dahil olmak üzere 10 nümerik              “Nominal”i bu endeks
+                     karaktere kadar.                                     serisinde yer alan önceki
+                     Ondalık işareti (,) nümerik karakter olarak          tüm     kredi    olaylarına
+                     sayılmaz.                                            ayarlamak için “Nominal”e
+                                                                          uygulanan katsayı.
+
+
+                                               27
+
+                                                                           Değer 0 ile 100 arasında
+                                                                           değişir.
+
+98    Tranş           T=Tranşlı                                            Türev araç sözleşmesinin
+                      U= Tranşsız.                                         tranşlı     olup olmadığı
+                                                                           belirtilir.
+99    Bağlama         0 ile 1 arasında ondalık kesir olarak ifade edilen   Havuzdaki         kayıpların
+      noktası         ondalıklar dahil olmak üzere 10 nümerik              bağlanacağı belirli bir tranş
+                      karaktere kadar.                                     varsa belirtilir.
+                      Ondalık işareti (,) nümerik karakter olarak
+                      sayılmaz.
+100   Çözme noktası   0 ile 1 arasında ondalık kesir olarak ifade edilen   Kayıpların etkilemeyeceği
+                      ondalıklar dahil olmak üzere 10 nümerik              belirli bir tranşın ötesindeki
+                      karaktere kadar.                                     nokta belirtilir.
+                      Ondalık işareti (,) nümerik karakter olarak
+                      sayılmaz.
+      Bölüm 2k –
+      Raporda
+      değişiklikler
+      (Tüm
+      sözleşmeler
+      için
+      doldurulur)
+101   Eylem tipi      N= Yeni,                                             Raporun         aşağıdakileri
+                      M= Değişiklik,                                       içerip          içermediğini
+                      E= Hata,                                             belirtilir.
+                      C= Erken sonlandırma
+                      R= Düzeltme                                          1) Eğer bir türev araç
+                      Z= Sıkıştırma,                                       sözleşmesi ya da trade
+                      V= Değer güncelleme,                                 sonrası bir olay ilk defa
+                      P= Pozisyon bileşeni.                                gerçekleşiyorsa,    "yeni"
+                                                                           olarak belirtilir.
+
+                                                                           2) Önceden raporlanan
+                                                                           türev araç sözleşmesine
+                                                                           ilişkin raporun düzeltilmesi
+                                                                           hariç değişiklik detayları,
+                                                                           "değişiklik"          olarak
+                                                                           belirtilir.          Önceki
+                                                                           raporlamaya ilişkin yeni bir
+                                                                           işlem (alım satım) olması
+                                                                           durumunda            yapılan
+                                                                           güncelleme         değişiklik
+                                                                           olarak belirtilir.
+
+                                                                           3)    Yanlış   gönderilen
+                                                                           raporun iptal edilmesi,
+                                                                           sözleşme hiç meydana
+                                                                           gelmemiş veya bu Tebliğ
+                                                                           uyarınca       raporlama
+                                                                           yükümlülüğü kapsamına
+                                                                           girmemiş olmasına rağmen
+                                                                           VDK’ya         yanlışlıkla
+                                                                           raporlanmış        olması
+
+                                                28
+
+                                    durumunda "hata" olarak
+                                    belirtilir.
+
+                                    4)Var olan bir sözleşmenin
+                                    erken           sonlanması
+                                    durumunda            "erken
+                                    sonlandırma"         olarak
+                                    belirtilir.
+
+                                    5)Daha önceden raporlanan
+                                    bir sözleşme hatalı veri
+                                    alanları içeriyorsa önceki
+                                    raporlamaya            ilişkin
+                                    değişiklik         “düzeltme”
+                                    olarak belirtilir.
+
+                                    6)Raporlanan sözleşmenin
+                                    sıkıştırma (compression)
+                                    olması        durumunda
+                                    "sıkıştırma"       olarak
+                                    belirtilir.
+
+                                    7)Sözleşme değerinin ya da
+                                    teminatın güncellenmesi
+                                    durumunda             "değer
+                                    güncellemesi"          olarak
+                                    belirtilir.
+                                    8) Bir türev araç sözleşmesi
+                                    yeni bir işlem olarak
+                                    raporlanması ve ayrıca aynı
+                                    gün içinde raporlanan farklı
+                                    bir pozisyona dahil olması
+                                    durumunda          “pozisyon
+                                    bileşeni” olarak tanımlanır.
+                                    Bu değer sıkıştırmayı
+                                    gösteren             raporun
+                                    güncellenmesini takiben
+                                    raporlanan yeni işlemin
+                                    değerine eşit olur.
+
+
+102   Seviye   T= İşlem.            Raporun işlem ya da
+               P = Pozisyon.        pozisyon    seviyesi  ile
+                                    yapılıp       yapılmadığı
+                                    belirtilir.
+
+
+
+
+                               29

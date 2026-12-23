@@ -1,0 +1,2369 @@
+KAYNAK: https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/9.5.31372-Ek.zip
+ADI: ULUSAL MESLEK STANDARTLARINA DAİR TEBLİĞ (TEBLİĞ NO: 2019/4) — EK: Ekleri için tıklayınız
+ANA BELGE: tebligler/tum/2019/31372-ulusal-meslek-standartlarina-dair-teblig-teblig-no-2019-4.txt
+TÜR: Tebliğ (diğer) eki
+RESMÎ GAZETE: 27.03.2019 / 30727 Mükerrer
+ALINMA: 22.12.2026
+DÖNÜŞTÜRME: arşiv içeriği (unar); şekil ve biçim için kaynak dosyaya bakınız
+DOSYA SHA-256: 4ecb415795b85122b29f6c60e8487a07e0ba27823b55c7ba8cb8c3cf66d39867
+
+[Dosya: Ek-1 Robotik-Sistemler Operatörü (Seviye 5).docx]
+
+Ek-1
+
+         ROBOTİK SİSTEMLER OPERATÖRÜ (SEVİYE 5) ULUSAL MESLEK
+                              STANDARDI
+
+
+
+Meslek:                                               ROBOTİK SİSTEMLER OPERATÖRÜ
+
+
+
+
+Seviye:                                               5I
+
+
+
+
+Referans Kodu:                                        19UMS0712-5
+
+
+
+
+Standardı Hazırlayan Kuruluş(lar):                    Sanayi ve Teknoloji Derneği
+
+
+
+
+Standardı Doğrulayan Sektör
+                                                      MYK Bilişim Teknolojileri Sektör Komitesi
+Komitesi:
+
+
+
+
+MYK Yönetim Kurulu Onay Tarih/
+                                                      17.01.2019 Tarih ve 2019/01 Sayılı Karar
+Sayı:
+
+
+
+
+Resmî Gazete Tarih/Sayı:                              27/3/2019-30727 (Mükerrer)
+
+
+
+
+Revizyon No:                                          00
+
+
+
+
+I
+Mesleğin yeterlilik seviyesi, sekizli (8) seviye matrisinde seviye beş (5) olarak belirlenmiştir.
+
+© Mesleki Yeterlilik Kurumu, 2019                                                                   Sayfa 1
+
+Robotik Sistemler Operatörü (Seviye 5)                         19UMS0712-5/ 17.01.2019 /00
+Ulusal Meslek Standardı                                       Referans Kodu / Onay Tarihi / Rev. No
+
+                      TERİMLER, SİMGELER VE KISALTMALAR
+
+
+ACİL DURUM: İş yerinin tamamında veya bir kısmında meydana gelebilecek yangın,
+patlama, tehlikeli kimyasal maddelerden kaynaklanan yayılım, doğal afet gibi acil müdahale,
+mücadele, ilkyardım veya tahliye gerektiren olayları,
+ALGILAYICI: Robotik sistemlerdeki duyu elemanlarını,
+ATIK: Herhangi bir faaliyet sonucunda oluşan, çevreye atılan veya bırakılan herhangi bir
+maddeyi,
+BİLGİ GÜVENLİĞİ: Robotik işlem süreçlerinde üretilen dijital ve yazılı bilgilerin yetki dışı
+bir başka kişiye aktarılması, değiştirilmesi, tahrif edilmesi, kurcalanması ya da açığa
+vurulması tehlikelerine karşı korunmasını, bilginin kime ait olduğunun belirlenmesi,
+bütünlüğünün korunması ve kullanılabilirliğinin sağlanması aşamalarını, kurumsal
+prosedürlere göre korunmasını ve dağıtımının yapılmasını,
+EFEKTÖR: Bir robotun beklenilen görevi gerçekleştirebilmesi için kullanılan uç uzvu,
+EYLEYİCİ (AKTUATÖR): Bir mekanizma veya sisteme hareket veren bileşeni,
+HATA: Robotik sistemin beklenilen görevi yerine getirdiğinde, gerçekleşen işlemin beklenen
+işlemle olan farkını,
+ISCO: Uluslararası Standart Meslek Sınıflamasını,
+İSG: İş Sağlığı ve Güvenliğini,
+KARAKTERİZASYON: Ürünlerin/işlem özelliklerinin kendine özgü teknik standartlara
+göre ölçülerek raporlanmasını,
+KİŞİSEL KORUYUCU DONANIM (KKD):Çalışanı, yürütülen işten veya çalışılan
+ortamdan kaynaklanan, sağlık ve güvenliği etkileyen bir veya birden fazla riske karşı koruyan,
+çalışan tarafından giyilen, takılan veya tutulan, bu amaca uygun olarak tasarımı yapılmış tüm
+alet, araç, gereç ve cihazları,
+RAMAK KALA OLAY: İş yerinde meydana gelen, çalışan, iş yeri ya da ekipmanını zarara
+uğratma potansiyeli olduğu halde zarara uğratmayan olayı,
+REDÜKTÖR: Bir eyleyicinin çıkışındaki hızı düşürerek kuvveti arttıran donanımı,
+RİSK: Tehlikeden kaynaklanacak kayıp, yaralanma ya da başka zararlı sonuç meydana gelme
+ihtimalini,
+RİSK DEĞERLENDİRMESİ: İş yerinde var olan ya da dışarıdan gelebilecek tehlikelerin
+belirlenmesi, bu tehlikelerin riske dönüşmesine yol açan faktörler ile tehlikelerden
+kaynaklanan risklerin analiz edilerek derecelendirilmesi ve kontrol tedbirlerinin
+kararlaştırılması amacıyla yapılması gerekli çalışmaları,
+ROBOTİK SİSTEM: İnsan eşliğinde birçok farklı algılayıcı, eyleyici ve insan ara yüzleri ile
+akıllı hizmetler ve bilgi sağlayan sistemleri,
+ROBOTİZASYON            SÜREÇLERİ:       İnsanın    gerçekleştirdiği   bir   sürecin,   robotlara
+devredilmesini,
+SERVO MOTOR: Bir mekanizmanın hareketini, hareket sırasında oluşan hatayı ölçen ve bu
+hatayı düzelterek sağlayan eyleyiciyi,
+
+
+
+© Mesleki Yeterlilik Kurumu, 2019                                                        Sayfa 2
+
+Robotik Sistemler Operatörü (Seviye 5)                  19UMS0712-5/ 17.01.2019 /00
+Ulusal Meslek Standardı                                Referans Kodu / Onay Tarihi / Rev. No
+
+SİSTEM BİLEŞENLERİ: Robotik sistemin istenen operasyonu başarabilmesi için gerekli
+mekanik ve/veya elektronik alt donanımları,
+TEHLİKE: İş yerinde var olan ya da dışarıdan gelebilecek, çalışanı veya iş yerini
+etkileyebilecek, zarar veya hasar verme potansiyelini,
+TEKRARLANABİLİRLİK: Sistemin aynı işi, belirtilen teknik veriler doğrultusunda, kabul
+edilebilir hata içerisinde kalarak tekrarlayabilmesini,
+ifade eder.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2019                                                Sayfa 3
+
+Robotik Sistemler Operatörü (Seviye 5)                      19UMS0712-5/ 17.01.2019 /00
+Ulusal Meslek Standardı                                    Referans Kodu / Onay Tarihi / Rev. No
+
+1. GİRİŞ
+
+Robotik Sistemler Operatörü (Seviye 5) Ulusal Meslek Standardı, 19/10/2015 tarihli ve 29507
+sayılı Resmî Gazete’de yayımlanan Ulusal Meslek Standartlarının ve Ulusal Yeterliliklerin
+Hazırlanması Hakkında Yönetmelik ve 27/11/2007 tarihli ve 26713 sayılı Resmî Gazete’de
+yayımlanan Mesleki Yeterlilik Kurumu Sektör Komitelerinin Kuruluş, Görev, Çalışma Usul
+ve Esasları Hakkında Yönetmelik hükümlerine göre MYK’nın görevlendirdiği Sanayi ve
+Teknoloji Derneği tarafından hazırlanmış, sektördeki ilgili kurum ve kuruluşların görüşleri
+alınarak değerlendirilmiş ve MYK Bilişim Teknolojileri Sektör Komitesi tarafından
+incelendikten sonra MYK Yönetim Kurulunca onaylanmıştır.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2019                                                    Sayfa 4
+
+Robotik Sistemler Operatörü (Seviye 5)                          19UMS0712-5/ 17.01.2019 /00
+Ulusal Meslek Standardı                                        Referans Kodu / Onay Tarihi / Rev. No
+
+2. MESLEK TANITIMI
+
+2.1. Meslek Tanımı
+
+Robotik Sistemler Operatörü (Seviye 5); iş süreçlerinde iş sağlığı ve güvenliği ile çevre
+koruma önlemlerini uygulayarak kalite gereklilikleri çerçevesinde, yetkisi dâhilinde ve
+tanımlanmış görev talimatlarına göre mesleği ile ilgili iş organizasyonu yapan, robotik sistem
+uygulamalarını yürüten (robotik sistemlerin devreye alınmasına katkı verme, robotik
+sistemlerin güvenlik prosedürlerini uygulama, robotik sistemlerin programlamasını yapma,
+sistemin çalışma sürdürülebilirliğini takip etme ve hata belirleme ve giderme süreçlerini
+yürütme), robotik sistem süreçlerindeki mühendislik uygulamalarına katkı veren (robotik
+uygulama geliştirme ve tasarımına, robotik eyleyici, efektör tasarımı ve entegrasyonuna katkı
+verme, ölçümleme ve karakterizasyon yapma), robotik sistemlerin bakımını yapan ve
+onarımına katkı veren ve mesleki gelişim çalışmalarına katılan meslek elemanıdır.
+
+
+2.2. Mesleğin Uluslararası Sınıflandırma Sistemlerindeki Yeri
+ISCO 08: 3119 (Başka yerde sınıflandırılmamış fizik ve mühendislik bilimleri teknisyenleri)
+
+
+2.3. Sağlık, Güvenlik ve Çevre ile İlgili Düzenlemeler
+
+2872 sayılı Çevre Kanunu ve yürürlükteki alt mevzuatı.
+3359 sayılı Sağlık Hizmetleri Temel Kanunu ve yürürlükteki alt mevzuatı.
+4857 sayılı İş Kanunu ve yürürlükteki alt mevzuatı.
+5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu ve yürürlükteki alt mevzuatı.
+6331 sayılı İş Sağlığı ve Güvenliği Kanunu ve yürürlükteki alt mevzuatı.
+
+
+Ayrıca, iş sağlığı ve güvenliği ve çevre ile ilgili yürürlükte olan diğer mevzuata uyulması ve
+konu ile ilgili risk değerlendirmesi yapılması esastır.
+
+
+2.4. Meslek ile İlgili Diğer Mevzuat
+
+Mesleğe ilişkin diğer mevzuat bulunmamaktadır.
+
+2.5. Çalışma Ortamı ve Koşulları
+
+Robotik Sistemler Uygulama Operatörü (Seviye 5); iş süreçlerinde, genelde kapalı alanda,
+işlemlerin gerektirdiği ortam koşullarında (havalandırma, sıcaklık ve benzeri) esnek çalışma
+süreleriyle çalışır. Çalışma ortamlarında genellikle yalnız görev yapmasına karşın, sektöre
+bağlı olarak ekip çalışması da söz konusu olabilir. Çalışma ortamı ve koşulları ile bunlara
+bağlı sağlık ve güvenlik riskleri sektörlere göre farklılık gösterir. Çalıştığı işletmede malzeme
+güvenliği, çalışan sağlığı ve güvenliği ile bilgi gizliliği ilkelerine riayet eder.
+
+
+© Mesleki Yeterlilik Kurumu, 2019                                                        Sayfa 5
+
+Robotik Sistemler Operatörü (Seviye 5)                      19UMS0712-5/ 17.01.2019 /00
+Ulusal Meslek Standardı                                    Referans Kodu / Onay Tarihi / Rev. No
+
+Çalışma ortamında iş sağlığı ve güvenliği önlemlerini gerektiren sağlık ve güvenlik riskleri
+bulunmaktadır. Bu risklerin tamamen bertaraf edilmesi ve önlenebilmesi için işveren
+tarafından gerekli önlemler alınır. Risklerin tamamen ortadan kaldırılamadığı durumlarda
+toplu koruma önlemlerine uygun olarak çalışır; eğer toplu koruma önlemleri uygulanamıyorsa
+işveren tarafından sağlanan uygun kişisel koruyucu donanımı kullanarak çalışır.
+
+
+2.6. Mesleğe İlişkin Diğer Gereklilikler
+
+Mesleğe ilişkin diğer gereklilik bulunmamaktadır.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2019                                                    Sayfa 6
+
+Robotik Sistemler Operatörü (Seviye 5)                                                                              19UMS0712-5/ 17.01.2019 /00
+Ulusal Meslek Standardı                                                                                            Referans Kodu / Onay Tarihi / Rev. No
+
+3. MESLEK PROFİLİ
+
+3.1. Görevler, İşlemler ve Başarım Ölçütleri
+
+Görevler                        İşlemler                        Başarım Ölçütleri
+
+Kod    Adı                      Kod        Adı                  Kod     Açıklama
+
+                                                                        Çalışma ortamında, iş sağlığı ve güvenliği talimatlarına göre, kendisini ve
+                                                                A.1.1
+                                                                        çevresindekileri riske atmayacak şekilde çalışır.
+                                                                        Çalışma ortamındaki makine, araç, gereç, malzeme ve diğer üretim araçları ile bunların
+                                                                A.1.2   güvenlik donanımlarını sağlık ve güvenlik işaretlerine ve talimatlara uygun şekilde
+                                                                        kullanır.
+
+                                                                A.1.3   Çalışma ortamında, iş süreçlerine göre KKD’leri talimatlarına uygun olarak kullanır.
+                                           İSG prosedürlerini
+                                 A.1       uygulamak                    Kendisini ve çevresini etkileyeceğini gözlemlediği tehlike, risk ve ramak kala olayları
+       İş süreçlerinde İSG,                                     A.1.4
+                                                                        yazılı ve/veya sözlü olarak risk değerlendirmesi ekibi ve/veya ilgililer ile paylaşır.
+       çevre koruma ve kalite
+ A     prosedürlerini                                                   Çalışma ortamında, iş süreçlerine göre uygun güvenlik koşullarının oluşturulmasını
+                                                                A.1.5
+       uygulamak                                                        sağlar.
+       (devamı var)                                                     Patlayıcı ve kimyasal maddelerle çalışmalarda güvenlik prosedürleri doğrultusunda
+                                                                A.1.6
+                                                                        kişisel koruma ve ortama dair güvenli çalışma önlemlerini alır.
+                                                                        İş sağlığı ve güvenliği araçları ve KKD’leri talimatlarına göre çalışırlığını kontrol ederek
+                                                                A.1.7
+                                                                        güvenli kullanıma hazır halde tutar.
+                                                                        Acil durum planında belirtilen hususlar dâhilinde alınan önleyici ve sınırlandırıcı
+                                           Acil durum           A.2.1
+                                                                        tedbirleri uygular.
+                                 A.2       prosedürlerini
+                                           uygulamak            A.2.2   İşyerinde sağlık ve güvenlik hususlarında karşılaştığı acil durumları ilgili kişilere iletir.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2019                                                                                                                        Sayfa 7
+
+Robotik Sistemler Operatörü (Seviye 5)                                                                                19UMS0712-5/ 17.01.2019 /00
+Ulusal Meslek Standardı                                                                                              Referans Kodu / Onay Tarihi / Rev. No
+
+
+
+
+          Görevler                          İşlemler                                                       Başarım Ölçütleri
+
+Kod              Adı            Kod                Adı            Kod                                               Açıklama
+
+                                                                          Çalışma ortamında, olası çevre tehlike ve risklerinin tespit ve takibinde gözlemlediği
+                                         Çevre koruma             A.3.1
+                                                                          tehlike ve riskleri ilgili ekip ya da sorumluya iletir.
+                                A.3      prosedürlerini
+                                         uygulamak                        Robotik sistem uygulamalarında çalışma öncesi ve sonrası ortaya çıkan atık ve sarf
+                                                                  A.3.2
+                                                                          malzemelerin tasnif prosedürlerini uygular/uygulanmasını sağlar.
+
+                                                                  A.4.1   Çalışmalarını, ilgili proseslere dair kalite ve performans hedeflerine uygun yürütür.
+       İş süreçlerinde İSG,
+       çevre koruma ve kalite
+ A     prosedürlerini                                             A.4.2   Çalışma süreçlerindeki kalite çalışmalarına kendi görev alanı dâhilinde katılır.
+       uygulamak
+                                         Kalite ve verimlilik
+                                A.4                               A.4.3   İş süreçlerinde belirlenmiş kalite kontrollerini yaparak hataları ve nedenlerini belirler.
+                                         çalışmalarına katılmak
+
+                                                                  A.4.4   Ortaya çıkan hataları belirlenmiş teknik prosedürlerine göre giderir.
+
+                                                                          Çalışma süreçlerinin geliştirilmesi ve iyileştirilmesine yönelik gözlem ve önerilerini ilgili
+                                                                  A.4.5
+                                                                          kişi veya birime iletir.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2019                                                                                                               Sayfa 8
+
+Robotik Sistemler Operatörü (Seviye 5)                                                                                    19UMS0712-5/ 17.01.2019 /00
+Ulusal Meslek Standardı                                                                                                  Referans Kodu / Onay Tarihi / Rev. No
+
+          Görevler                           İşlemler                                                         Başarım Ölçütleri
+
+Kod              Adı            Kod                 Adı               Kod                                              Açıklama
+
+                                                                      B.1.1   İş programına ve iş emirlerine uygun zaman planlaması yapar.
+
+                                B.1      İş planlaması yapmak         B.1.2   İş süreçlerini zaman planlamasına uygun yürütür.
+                                                                              Zaman planlamasına ve ekibinin (varsa) bilgi, beceri ve yetkinliklerine göre görev
+                                                                      B.1.3
+                                                                              dağılımını ve takibini gerçekleştirir.
+                                                                              İş süreçleri kayıtlarının tutulması ve muhafazasına yönelik işlemleri prosedürlerine uygun
+                                                                      B.2.1
+                                                                              olarak yürütür.
+                                                                              İş süreçlerinin raporlarını teknik formatlarına ve prosedürlerine göre hazırlayarak ilgili
+                                                                      B.2.2
+                                         Kayıt ve raporlama                   taraflara iletir.
+                                B.2
+                                         yapmak
+                                                                      B.2.3   Kayıt, raporlar ve verilerin dijital ortamda yedeklemesini yaparak saklanmasını sağlar.
+
+                                                                      B.2.4   İş süreçlerinin verilerinin güvenliğini işletme prosedürlerine göre sağlar.
+       İş organizasyonu
+ B
+       yapmak                                                                 Sistemin kullanıcılarının seviyelerinin takip ve kontrolünü belirlenen ölçüt ve
+                                                                      B.3.1
+                                                                              prosedürlere göre yapar.
+                                         Bilgi güvenliği
+                                B.3                                   B.3.2   Düzenli olarak sistemlerin veri yedeklemelerini yapar.
+                                         prosedürlerini yürütmek
+                                                                              Güvenliğe aykırı durumlarda ilk müdahaleyi gerçekleştirerek prosedürüne uygun
+                                                                      B.3.3
+                                                                              bildirimde bulunur.
+                                                                              İş süreçlerinde kullanacağı cihazların ön kontrolünü yaparak bakım ve kalibrasyon
+                                                                      B.4.1
+                                                                              gereksinimlerini belirler.
+                                         İş süreçlerinde kullanılan   B.4.2   İş süreçlerinde kullanacağı cihazların bakım ve kalibrasyonlarının yapılmasını takip eder.
+                                         cihazların bakım ve
+                                B.4
+                                         kalibrasyonunu takip                 İş süreçlerinde kullanılan malzemelerin teminine dair talep işlemlerini ve kontrolünü
+                                         etmek                        B.4.3
+                                                                              yapar.
+                                                                              Güvenliğe aykırı durumlarda ilk müdahaleyi gerçekleştirerek prosedürüne uygun
+                                                                      B.4.4
+                                                                              bildirimde bulunur.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2019                                                                                                                   Sayfa 9
+
+Robotik Sistemler Operatörü (Seviye 5)                                                                                    19UMS0712-5/ 17.01.2019 /00
+Ulusal Meslek Standardı                                                                                                  Referans Kodu / Onay Tarihi / Rev. No
+
+Görevler                         İşlemler                              Başarım Ölçütleri
+
+Kod             Adı              Kod                  Adı              Kod                                              Açıklama
+
+                                                                       C.1.1   Sistem bileşenlerinin kurulumunun fiziki yerleşim planına uygunluğunu kontrol eder.
+
+                                                                       C.1.2   Sistem bileşenleri arasındaki iletişim bağlantılarını yaparak sisteme güç verir.
+                                            Robotik sistemlerin
+                                  C.1
+                                            devreye alınmasına katkı
+                                            vermek                     C.1.3   Sistemin yazılımsal programlarını teknik prosedürüne uygun olarak yükler.
+
+                                                                               Bileşenler arası haberleşmenin olup olmadığının ve işlevselliğinin kontrol ve takibini
+                                                                       C.1.4
+                                                                               yapar.
+                                                                               Sistem güvenliğini sağlayan araç ve donanımları ( ışık bariyeri ve benzeri) talimatına göre
+                                                                       C.2.1
+                                                                               yerleştirerek çalışırlığını kontrol eder.
+       Robotik sistem
+ C     uygulamalarını yürütmek              Robotik sistemlerin        C.2.2   Sisteme yetkisiz erişime yönelik kontrolleri yaparak önlemlere dair prosedürleri uygular.
+       (devamı var)               C.2       güvenlik prosedürlerini
+                                            uygulamak                          Güvenliğe aykırı durumlarda talimatlarda belirtilen ilk müdahaleyi gerçekleştirerek
+                                                                       C.2.3
+                                                                               prosedürüne uygun bildirimde bulunur.
+
+                                                                       C.2.4   Sistemin çalışması için talimatlarında belirlenen güvenlik kontrollerini yapar.
+
+                                                                               Sistemde kullanılan robotun tipi ve işlem özelliklerine göre robot programının işlem
+                                                                       C.3.1
+                                                                               basamaklarını oluşturur.
+                                            Robotik sistemlerin
+                                  C.3                                  C.3.2   İşlem basamaklarının gerçekleşebilmesi için robota işlemi tanıtır.
+                                            programlamasını yapmak
+
+                                                                       C.3.3   Uygulamaya geçmeden önce düşük hızlarda işlemi test eder.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2019                                                                                                                   Sayfa 10
+
+Robotik Sistemler Operatörü (Seviye 5)                                                                                      19UMS0712-5/ 17.01.2019 /00
+Ulusal Meslek Standardı                                                                                                    Referans Kodu / Onay Tarihi / Rev. No
+
+Görevler                         İşlemler                                Başarım Ölçütleri
+
+Kod             Adı              Kod                   Adı               Kod                                               Açıklama
+
+                                                                                 Sistemden elde edilen data ve göstergelere göre, sistemin çalışma sırasındaki verimliliğinin
+                                            Sistemin çalışma             C.4.1
+                                                                                 kontrol ve izlemesini yapar.
+                                  C.4       sürdürülebilirliğini takip
+                                            etmek                                Çalışma sürecinde teknik gereksinimlere uygun olmayan durumları proses sorumlusuna
+                                                                         C.4.2
+                                                                                 bildirir.
+       Robotik sistem
+ C                                                                       C.5.1   Sistemdeki hataları görsel olarak belirler.
+       uygulamalarını yürütmek
+                                            Hata belirleme ve
+                                            giderme süreçlerini
+                                  C.5                                    C.5.2   Hata kaynağına yönelik tespit çalışması yapar.
+                                            yürütmek
+
+                                                                         C.5.3   Hatanın giderilmesine yönelik teknik çalışmaları gerçekleştirir.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2019                                                                                                                    Sayfa 11
+
+Robotik Sistemler Operatörü (Seviye 5)                                                                                  19UMS0712-5/ 17.01.2019 /00
+Ulusal Meslek Standardı                                                                                                Referans Kodu / Onay Tarihi / Rev. No
+
+          Görevler                           İşlemler                                                         Başarım Ölçütleri
+
+Kod              Adı              Kod              Adı               Kod                                               Açıklama
+
+                                                                             Uygulamanın fiziki geliştirme ve tasarım çalışmalarında (kurulum, konumlama ve benzeri)
+                                                                     D.1.1
+                                                                             önerilerini bildirir.
+                                                                             Uygulamaya göre, geliştirilen robotik sistemin teknik gereksinimlerine göre malzeme
+                                         Robotik uygulama            D.1.2
+                                                                             seçiminde (kablo boyu, robot teknik özelikleri ve benzeri) önerilerini bildirir.
+                                  D.1    geliştirme ve tasarımına
+                                         katkı vermek                        İstenen kaliteye ulaşmak için, sistem tasarım veya spesifikasyonlarında iyileştirme
+                                                                     D.1.3
+                                                                             önerilerinde bulunur.
+                                                                             Robotizasyon süreçlerinin raporlanmasında, ilgili süreç kayıtlarını tutarak rapora
+                                                                     D.1.4
+                                                                             geribildirimde bulunur.
+       Robotik sistem
+       süreçlerinde mühendislik                                              Sistemde kullanılabilecek bileşenlerin(efektör, hidrolik/pnömatik valf/silindir, servo motor,
+ D                                                                   D.2.1
+       uygulamalarına katkı                                                  algılayıcı, redüktör ve benzeri) seçiminde öneriler verir.
+                                         Robotik eyleyici, efektör
+       vermek
+                                  D.2    tasarımı ve
+                                                                     D.2.2   Kullanılan elektronik bileşenlerin (kontrol kartlarının) seçiminde önerilerini bildirir.
+                                         entegrasyonuna katkı
+                                         vermek
+                                                                             Tasarlanan bileşenlerin entegrasyonu için gerekli ekipman ve malzemelerin
+                                                                     D.2.3
+                                                                             belirlenmesinde önerilerini bildirir.
+                                                                             Uygun cihaz ve ekipmanlarla, robotik sistemlerin ölçümlemelerini belirlenen proses
+                                                                     D.3.1
+                                         Ölçümleme ve                        değerlerine göre yapar.
+                                  D.3
+                                         karakterizasyon yapmak              Robotik sistemlerin geliştirilmesinde teknik gereksinimleri, ilgili cihazları kullanarak
+                                                                     D.3.2
+                                                                             karakterize eder.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2019                                                                                                                  Sayfa 12
+
+Robotik Sistemler Operatörü (Seviye 5)                                                                               19UMS0712-5/ 17.01.2019 /00
+Ulusal Meslek Standardı                                                                                             Referans Kodu / Onay Tarihi / Rev. No
+
+
+
+
+          Görevler                          İşlemler                                                      Başarım Ölçütleri
+
+Kod              Adı            Kod                Adı            Kod                                              Açıklama
+
+                                                                          Robotik sistem bileşenlerinin mekanik ve elektronik bakımını periyodik olarak teknik
+                                                                  E.1.1
+                                         Robotik sistemlerin              talimatlarına göre yapar.
+                                 E.1
+                                         bakımını yapmak
+       Robotik sistemlerin                                        E.1.2   Robotun tekrarlanabilirlik testlerini periyodik olarak teknik talimatlarına göre yapar.
+ E     bakım ve onarımını
+       yürütmek                                                           Sistem üzerinde onarıma yönelik uygulamalarda, uzman onarım ekibinin yönlendirmesine
+                                                                  E.2.1
+                                         Robotik sistemlerin              göre bildirilen işlemleri yapar.
+                                 E.2
+                                         onarımına katkı vermek
+                                                                  E.2.2   Onarım sonrası test uygulamalarını uzman onarım ekibinin yönlendirmesine göre yapar.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2019                                                                                                              Sayfa 13
+
+Robotik Sistemler Operatörü (Seviye 5)                                                                            19UMS0712-5/ 17.01.2019 /00
+Ulusal Meslek Standardı                                                                                          Referans Kodu / Onay Tarihi / Rev. No
+
+          Görevler                          İşlemler                                                   Başarım Ölçütleri
+
+Kod              Adı            Kod                Adı         Kod                                               Açıklama
+
+                                                               F.1.1   Sektörel gelişmeleri ve gelişim sağlayan aktiviteleri takip eder.
+                                         Kişisel mesleki
+                                 F.1
+                                         gelişimini sağlamak           Kariyer hedeflerine yönelik eğitimler, çalışmalar ve faaliyetlere katılarak mesleki
+                                                               F.1.2
+       Mesleki gelişim                                                 portföyünü oluşturur.
+ F
+       çalışmalarına katılmak
+                                         Meslektaşın/ekibin    F.2.1   Ekip elemanlarının eğitim ve yetişme ihtiyaçlarını tespit ederek ilgili birime iletir.
+                                 F.2     mesleki gelişimini
+                                         desteklemek           F.2.2   Yeni elemanların yetişmeleri ve yetkinleşmelerine iş süreçlerinde destek verir.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2019                                                                                                            Sayfa 14
+
+Robotik Sistemler Operatörü (Seviye 5)                          19UMS0712-5/ 17.01.2019 /00
+Ulusal Meslek Standardı                                        Referans Kodu / Onay Tarihi / Rev. No
+
+
+3.2. Kullanılan Araç, Gereç ve Ekipman
+
+1.   Bilgisayar ve ofis programları
+2.   Çeşitli ölçüm cihazları (komparatör, dijital su terazisi, kumpas, şeritmetre ve benzeri)
+3.   Elektrikli el aletleri (matkap, vidalama aleti ve benzeri)
+4.   KKD (iş kıyafeti, üretim sektörlerine/alanlarına özgü KKD’ler)
+5.   Mesleki yazılımlar
+6.   Temel el aletleri (tornavida, pense, çekiç ve benzeri)
+7.   Transpalet
+
+3.3. Bilgi ve Beceriler
+
+1. Acil durum bilgisi
+2. Alarm ve tehlike işaretleri bilgisi
+3. Analiz yapma becerisi
+4. Bilgisayar destekli üretim teknolojileri bilgisi
+5. Bilgisayar ve ofis programlarını kullanma bilgi ve becerisi
+6. Çevre koruma mevzuat ve uygulama yöntemleri bilgisi
+7. Çok boyutlu düşünme becerisi
+8. Dikkat ve konsantrasyon becerisi
+9. El aletlerini kullanma bilgi ve becerisi
+10. El-göz koordinasyonunu sağlayabilme becerisi
+11. Gözlem yapma becerisi
+12. Hata belirleme ve giderme süreçlerini yürütme bilgi ve becerisi
+13. İş ortamını düzenleme bilgi ve becerisi
+14. İş planlama ve öncelik belirleme bilgi ve becerisi
+15. İş sağlığı ve güvenliği bilgi ve becerisi
+16. Kalite kontrol bilgi ve becerisi
+17. Kayıt tutma ve raporlama becerisi
+18. Kişisel koruyucu donanım kullanma bilgi ve becerisi
+19. Mesleki algılayıcı ve eyleyici (aktuatör) teknoloji bilgisi
+20. Mesleki düzeyde İngilizce bilgisi
+21. Mesleki kalite uygulamaları bilgisi
+22. Mesleki kimya ve fizik bilgisi
+23. Mesleki kodlar ve semboller bilgisi
+24. Mesleki malzeme ve metalürji bilgisi
+25. Mesleki mekatronik bilgisi (mekanik, elektronik, elektrik, programlama)
+26. Mesleki mevzuat ve çalışma prosedürleri bilgisi
+27. Mesleki standart boyut bilgisi
+28. Mesleki terminoloji bilgisi
+29. Mühendislik verilerini analiz etme ve raporları yorumlama bilgi ve becerisi
+30. Ölçümleme ve karakterizasyon yapma bilgi ve becerisi
+31. Problem çözme becerileri
+
+© Mesleki Yeterlilik Kurumu, 2019                                                       Sayfa 15
+
+Robotik Sistemler Operatörü (Seviye 5)                           19UMS0712-5/ 17.01.201 /00
+Ulusal Meslek Standardı                                      Referans Kodu / Onay Tarihi / Rev. No
+
+32. Robotik eyleyici, efektör tasarımı ve entegrasyonuna katkı verme bilgi ve becerisi
+33. Robotik sistemler cihaz ve donanımların kullanımına dair bilgi ve beceri
+34. Robotik sistemlerin bakım ve onarımı bilgi ve becerisi
+35. Robotik sistemlerin çalışma sürdürülebilirliğini takip etme bilgi ve becerisi
+36. Robotik sistemlerin devreye alınmasına katkı verme bilgi ve becerisi
+37. Robotik sistemlerin güvenlik prosedürlerini uygulama bilgi ve becerisi
+38. Robotik sistemlerin programlamasını yapma bilgi ve becerisi
+39. Robotik uygulama geliştirme ve tasarımına katkı verme bilgi ve becerisi
+40. Sözlü ve yazılı iletişim becerisi
+41. Süreç yönetimi becerisi
+42. Şekil-uzay algısı becerisi
+43. Temel ilkyardım bilgi ve becerisi
+44. Tersine mühendislik ölçüm cihazlarını kullanma bilgi ve becerisi
+45. Test ve karakterizasyon cihazlarını kullanma bilgi ve becerisi
+
+3.4. Tutum ve Davranışlar
+
+1. Acil ve stresli durumlarda soğukkanlı ve sakin olmak
+2. Amirlerine doğru ve zamanında bilgi aktarmak
+3. Araç, gereç ve ekipmanların kullanımına özen göstermek
+4. Çalışma zamanını iş emrine uygun şekilde etkili ve verimli kullanmak
+5. Çevre, kalite ve İSG mevzuatında yer alan düzenlemeleri benimsemek
+6. Çevreyi korumaya karşı duyarlı olmak
+7. Deneyimlerini iş arkadaşlarına aktarmak
+8. İşletme kaynaklarının kullanımı ve geri kazanım konusunda duyarlı olmak
+9. İşyeri çalışma prensiplerine uymak
+10. İşyeri hiyerarşi ilişkisine uygun hareket etmek
+11. İşyeri prosedür ve talimatlarına göre çalışmaya özen göstermek
+12. Kendisinin ve diğer kişilerin güvenliğini gözetmek
+13. Mesleki gelişim için araştırmaya istekli olmak
+14. Risk faktörleri konusunda duyarlı olmak
+15. Sorumluluklarını zamanında yerine getirmek
+16. Tehlike durumlarında ilgilileri zamanında bilgilendirmek
+17. Temizlik, düzen ve işyeri tertibine özen göstermek
+18. Yeniliklere açık olmak ve değişen koşullara uyum sağlamak
+19. Zamanı verimli kullanmak
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2019                                                    Sayfa 16
+
+Robotik Sistemler Operatörü (Seviye 5)                           19UMS0712-5/ 17.01.201 /00
+Ulusal Meslek Standardı                                      Referans Kodu / Onay Tarihi / Rev. No
+
+4. ÖLÇME, DEĞERLENDİRME VE BELGELENDİRME
+
+Robotik Sistemler Operatörü (Seviye 5) meslek standardını esas alan ulusal yeterliliklere göre
+belgelendirme amacıyla yapılacak ölçme ve değerlendirme, gerekli şartların sağlandığı ölçme
+ve değerlendirme merkezlerinde yazılı ve/veya sözlü teorik ve uygulamalı olarak
+gerçekleştirilecektir.
+
+Ölçme ve değerlendirme yöntemi ile uygulama esasları bu meslek standardına göre
+hazırlanacak ulusal yeterliliklerde detaylandırılır. Ölçme ve değerlendirme ile
+belgelendirmeye ilişkin işlemler 15/10/2015 tarihli ve 29503 sayılı Resmî Gazete’de
+yayımlanan Mesleki Yeterlilik Kurumu, Sınav, Ölçme, Değerlendirme ve Belgelendirme
+Yönetmeliği çerçevesinde yürütülür.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2019                                                    Sayfa 17
+
+[Dosya: Ek-2 Hasta Yönlendirme Personeli (Seviye 3).doc]
+
+Ek-2
+
+          HASTA YÖNLENDİRME PERSONELİ (SEVİYE 3) ULUSAL MESLEK
+                              STANDARDI
+
+
+
+
+Meslek:                                               HASTA YÖNLENDİRME PERSONELİ
+
+
+
+
+Seviye:                                               3I
+
+
+
+
+                                                      19UMS0713-3
+Referans Kodu:
+
+
+
+
+                                                      Tüm Belediye ve Genel Hizmet İşçileri
+Standardı Hazırlayan Kuruluş(lar):
+                                                      Sendikası (Hizmet-İş)
+
+
+
+
+Standardı Doğrulayan Sektör                           MYK Sağlık ve Sosyal Hizmetler Sektör
+Komitesi:                                             Komitesi
+
+
+
+
+MYK Yönetim Kurulu Onay Tarih/                        17/01/2019 Tarih ve 2019/01 Sayılı Karar
+Sayı:
+
+
+
+Resmî Gazete Tarih/Sayı:                              27/3/2019-30727 (Mükerrer)
+
+
+
+
+Revizyon No:                                          00
+
+
+
+
+I
+Mesleğin yeterlilik seviyesi, sekizli (8) seviye matrisinde seviye üç (3) olarak belirlenmiştir.
+
+© Mesleki Yeterlilik Kurumu, 2019 Sayfa 1
+
+Hasta Yönlendirme Personeli (Seviye 3)                              19UMS0713-3/17.01.2019/00
+Ulusal Meslek Standardı                                                                             Refera
+
+                     TERİMLER, SİMGELER VE KISALTMALAR
+
+ACİL DURUM: İş yerinin tamamında veya bir kısmında meydana gelebilecek kaza, yangın,
+patlama, tehlikeli kimyasal maddelerden kaynaklanan yayılım, doğal afet gibi acil müdahale,
+mücadele, ilkyardım veya tahliye gerektiren olayları,
+
+ACİL DURUM İŞARET VE LEVHALARI: Özel bir amaç, faaliyet veya durumu işaret
+eden levha, renk, sesli ve/veya ışıklı sinyal, sözlü iletişim ya da el–kol işareti yoluyla iş
+sağlığı ve güvenliği hakkında bilgi veren, tehlikelere karşı uyaran ya da talimat veren
+işaretleri,
+
+HASTA: Hastalık, kaza veya yaralanma dolayısıyla fizik veya ruh sağlığı
+bozulmuş ve tedavi edilmesi gereken bireyi,
+
+HASTA YÖNLENDİRME: Hastane girişinde gelen hasta ve refakatçilerini karşılama ve
+gidecekleri bölüme yönlendirme işlemlerini,
+
+ISCO: Uluslararası Standart Meslek Sınıflamasını,
+
+İSG: İş Sağlığı ve Güvenliğini,
+
+KKD: Kişisel Koruyucu Donanımı,
+
+RİSK: Tehlikeden kaynaklanacak kayıp, yaralanma ya da başka zararlı sonuç meydana gelme
+ihtimalini,
+
+RİSK DEĞERLENDİRMESİ: İş yerlerinde var olan ya da dışarıdan gelebilecek
+tehlikelerin, çalışanlara işyerine ve çevresine verebileceği zararların ve bunlara karşı alınacak
+önlemlerin belirlenmesi amacıyla risk büyüklüğünün tahmin edilmesi ve riskin kabul edilip
+edilemeyeceği konusunda karar vermeye yönelik yapılan kapsamlı bir çalışmayı,
+
+TEHLİKE: İş yerinde var olan ya da dışarıdan gelebilecek, çalışanı veya işyerini
+etkileyebilecek, zarar veya hasar verme potansiyelini,
+
+TRİAJ: Acil servislerde tıbbi müdahale önceliklerini belirleme sistemini,
+
+ifade eder.
+
+
+
+
+1. GİRİŞ
+
+© Mesleki Yeterlilik Kurumu, 2019 Sayfa 2
+
+Hasta Yönlendirme Personeli (Seviye 3)                          19UMS0713-3/17.01.2019/00
+Ulusal Meslek Standardı                                                                       Refera
+
+Hasta Yönlendirme Personeli (Seviye 3) Ulusal Meslek Standardı, 19/10/2015 tarihli ve
+29507 sayılı Resmî Gazete’de yayımlanan Ulusal Meslek Standartlarının ve Ulusal
+Yeterliliklerin Hazırlanması Hakkında Yönetmelik ve 27/11/2007 tarihli ve 26713 sayılı
+Resmî Gazete’de yayımlanan Mesleki Yeterlilik Kurumu Sektör Komitelerinin Kuruluş,
+Görev, Çalışma Usul ve Esasları Hakkında Yönetmelik hükümlerine göre MYK’nın
+görevlendirdiği Tüm Belediye ve Genel Hizmet İşçileri Sendikası (Hizmet-İş) tarafından
+hazırlanmış, sektördeki ilgili kurum ve kuruluşların görüşleri alınarak değerlendirilmiş ve
+MYK Sağlık ve Sosyal Hizmetler Sektör Komitesi tarafından incelendikten sonra MYK
+Yönetim Kurulunca onaylanmıştır.
+
+
+
+
+2. MESLEK TANITIMI
+
+
+© Mesleki Yeterlilik Kurumu, 2019 Sayfa 3
+
+Hasta Yönlendirme Personeli (Seviye 3)                               19UMS0713-3/17.01.2019/00
+Ulusal Meslek Standardı                                                                             Refera
+
+2.1. Meslek Tanımı
+
+Hasta Yönlendirme Personeli (Seviye 3), İş Sağlığı ve Güvenliği çevre koruma, kalite kural
+ve yöntemleri çerçevesinde; yetkisi dâhilinde ve tanımlanmış görev talimatlarına göre,
+mesleği ile ilgili iş organizasyonu yapan, hastayı karşılayan, bilgilendiren, hasta ve hasta
+yakınlarını hastaneye geliş amacına göre muayene, acil müdahale, tetkik, yatış gibi işlemler
+için ilgili birimlere yönlendiren ve mesleki gelişim faaliyetlerini takip eden nitelikli kişidir.
+
+2.2. Mesleğin Uluslararası Sınıflandırma Sistemlerindeki Yeri
+
+ISCO 08: 4229 (Başka yerde sınıflandırılmamış müşteri danışma elemanları)
+
+2.3. Sağlık, Güvenlik ve Çevre ile İlgili Düzenlemeler
+
+2872 sayılı Çevre Kanunu ve yürürlükteki alt mevzuatı.
+4857 sayılı İş Kanunu ve yürürlükteki alt mevzuatı.
+5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu ve yürürlükteki alt mevzuatı.
+6331 sayılı İş Sağlığı ve Güvenliği Kanunu ve yürürlükteki alt mevzuatı.
+
+Ayrıca, iş sağlığı ve güvenliği ve çevre ile ilgili yürürlükte olan diğer mevzuata uyulması ve
+konu ile ilgili risk analizi yapılması esastır.
+
+2.4. Meslek ile İlgili Diğer Mevzuat
+
+Meslek ile ilgili yürürlükte olan diğer mevzuata uyulması esastır.
+
+2.5. Çalışma Ortamı ve Koşulları
+
+Hasta Yönlendirme Personeli (Seviye 3), hastane içi ve dışı ortamlarda görev yapar. Hastane
+personeli, hastalar, hasta yakınları ile iletişim içinde çalışır. Çalışma alanına bağlı olarak
+gürültü, solunum yoluyla bulaşan hastalıklar, enfeksiyon gibi unsurlardan etkilenebilir. İş
+süreçlerinin yürütülmesi yoğun iş temposunda stres altında çalışmayı ve süreçte ortaya çıkan
+güçlüklerin zamanında çözümlenmesi için esnek çalışma saatlerini gerektirebilir.
+Çoğunlukla ayakta çalışır ve hastanın durumuna göre sedye ya da tekerlekli sandalye kullanır.
+Mesleğin icrası esnasında iş sağlığı ve güvenliği önlemlerinin alınmasını gerektiren iş kazası
+ve meslek hastalığı riskleri bulunmaktadır. Risklerin tamamen ortadan kaldırılamadığı
+durumlarda ise işveren tarafından sağlanan uygun kişisel koruyucu donanımı kullanarak
+çalışır.
+
+2.6. Mesleğe İlişkin Diğer Gereklilikler
+
+Mesleğe ilişkin diğer gereklilikler bulunmamaktadır.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2019 Sayfa 4
+
+Hasta Yönlendirme Personeli (Seviye 3)
+19UMS0713-3/17.01.2019/00
+Ulusal Meslek Standardı                                                                                                              Referans Kodu / Onay Tarihi / Rev.
+No
+
+3. MESLEK PROFİLİ
+
+3.1. Görevler, İşlemler ve Başarım Ölçütleri
+
+Görevler                  İşlemler                         Başarım Ölçütleri
+
+Kod    Adı                Kod    Adı                       Kod      Açıklama
+
+                                                                    İSG ile ilgili önlemleri göz önünde bulundurarak kendisini ve çevresindekileri riske atmayacak şekilde
+                                                           A.1.1
+                                                                    çalışır.
+                                                                    İşyerindeki araç ve gereçleri ve ilgili donanımları sağlık ve güvenlik işaretlerine ve talimatlarına göre
+                                                           A.1.2
+                                                                    kullanır.
+                                                                    Çalışma ortamında iş süreçlerine göre uygun ve işveren tarafından sağlanan KKD’leri talimatlara uygun
+                                                           A.1.3
+                                 İSG önlemlerini                    kullanarak çalışır.
+                          A.1
+                                 uygulamak                          Kendisini ve çevresini etkileyeceğini gözlemlediği tehlike, risk ve ramak kala olayları yazılı ve/veya sözlü
+                                                           A.1.4
+                                                                    olarak ilgililere raporlar.
+       İş sağlığı ve
+       güvenliği, çevre                                    A.1.5    Acil durumlarda, acil durum planında yer alan önlemleri uygular.
+A      koruma ve kalite
+       gerekliliklerini                                    A.1.6    İşyerinde İSG ile ilgili karşılaştığı acil durumları ilgili kişilere iletir.
+       uygulamak
+
+                                 Çevre koruma              A.2.1    Çevre koruma açısından risk durumlarını ilgili görevliye iletir.
+                          A.2    önlemlerini
+                                 uygulamak                 A.2.2    Araç, gereç ve ekipmanları çevre korumaya uygun olarak etkin, verimli ve tasarruflu şekilde kullanır.
+
+                                                           A.3.1    Gerçekleştirdiği işlerde belirlenmiş kalite gerekliliklerine uygun olarak çalışır.
+                                 Kalite gerekliliklerini
+                          A.3
+                                 uygulamak
+                                                           A.3.2    İş süreçlerinin iyileştirilmesine yönelik görüş ve önerilerini amirine iletir.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2019                                                            Sayfa 5
+
+Hasta Yönlendirme Personeli (Seviye 3)
+19UMS0713-3/17.01.2019/00
+Ulusal Meslek Standardı                                                                                                       Referans Kodu / Onay Tarihi / Rev.
+No
+
+
+
+Görevler                  İşlemler                      Başarım Ölçütleri
+
+Kod    Adı                Kod    Adı                    Kod      Açıklama
+
+                                                        B.1.1    Hastane yönetiminden yürüteceği işe ilişkin günlük iş programını alır.
+                          B.1    İş planını uygulamak
+                                                                 Günlük iş programında yapılması gereken işleri bir önceki iş programının gerçekleşme durumuna göre
+                                                        B.1.2
+                                                                 belirler.
+
+                                                        B.2.1    Yapacağı işin özelliğine göre kullanacağı araç, ekipman ve malzemeleri belirler.
+
+                                 Malzeme hazırlığı
+                          B.2                           B.2.2    Hastanın ihtiyacı durumunda kullanması gereken malzemeleri çalışma ortamında hazırda bulundurur.
+                                 yapmak
+       İş organizasyonu                                          Hastane içi bilgilendirme/yönlendirme tabelalarında eksiklik var ise yönetime eksikliğin giderilmesi için
+ B                                                      B.2.3
+       yapmak                                                    öneride bulunur.
+
+                                                        B.3.1    İşletme tarafından belirlenmiş iş kıyafetini giyerek kendisini tanıtıcı yaka kartını takar.
+                                 Kişisel hazırlık
+                          B.3
+                                 yapmak
+                                                        B.3.2    İş süreçlerinde kişisel temizlik önlemlerini (kişisel bakım, el yıkama, traş olma ve benzeri) alır.
+
+
+                                 Kişisel bilgilerin     B.4.1    Hastanın güvenliğine ve mahremiyetine yönelik (3. şâhısa bilgi vermemek) erişim önlemlerini alır.
+                          B.4    gizliliği ve
+                                 güvenliğini sağlamak   B.4.2    Yatan hasta ziyaretine gelen ziyaretçileri güvenliği bilgilendirerek ilgili yere yönlendirir.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2019                                              Sayfa 6
+
+Hasta Yönlendirme Personeli (Seviye 3)
+19UMS0713-3/17.01.2019/00
+Ulusal Meslek Standardı                                                                                                         Referans Kodu / Onay Tarihi / Rev.
+No
+
+
+
+
+Görevler                  İşlemler                        Başarım Ölçütleri
+
+Kod    Adı                Kod    Adı                      Kod      Açıklama
+
+ C     Hasta
+       yönlendirmesi                                      C.1.1    Hastayı etkili iletişim tekniklerini kullanarak karşılar.
+       yapmak (devamı
+       var)                                               C.1.2    Hasta yürüyemeyecek durumdaysa tekerlekli sandalye ve sedye ile taşınmasını önerir.
+
+                                 Hastayı karşılamak
+                          C.1                             C.1.3    Tekerlekli sandalye ve/veya sedye temin eder.
+
+                                                          C.1.4    Hasta ve hasta yakınına nasıl yardımcı olacağını sorar.
+
+                                                                   Hastanın talebi veya şikayeti olması durumunda, talebin veya şikayetin türüne göre hastayı ilgili birime
+                                                          C.1.5
+                                                                   yönlendirir.
+
+                                                          C.2.1    Hastanın iletişimine ve fiziksel durumuna bakarak gerekiyorsa triaj personeline yönlendirir.
+                                 Acil             durum
+                                                                   Hastanın durumunda kötüleşme, şiddet, çocuk kaçırma gibi acil durumlarda ilgili butona basarak telefonla
+                          C.2    bildiriminde             C.2.2
+                                                                   yer bildirimi yaparak ilgili birimleri bilgilendirir.
+                                 bulunmak
+                                                          C.2.3    Acil durumlarda aldığı iş talimatına göre ilgili önlemleri alır.
+
+                          C.3    Hastayı                           Hastanenin çalışma biçimi ve kuralları hakkında (randevu sistemi, tetkik sonuçları zamanı vb.) hastayı
+                                 bilgilendirmek           C.3.1
+                                                                   bilgilendirir.
+
+                                                          C.3.2    İstenen tetkik öncesi yapılması gereken istemleri yerine getirmesi konusunda hastayı yönlendirir.
+
+                                                          C.3.3    Hastanın gideceği yöne ait tabela ve ekran gibi yönlendirme levhalarını okumasına yardımcı olur.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2019                                                 Sayfa 7
+
+Hasta Yönlendirme Personeli (Seviye 3)
+19UMS0713-3/17.01.2019/00
+Ulusal Meslek Standardı                                                                                                         Referans Kodu / Onay Tarihi / Rev.
+No
+                                                          C.3.4    Türkçe bilmeyen ya da işaret dili kullanan hastalar için tercüman talebinde bulunur.
+
+
+
+
+Görevler                  İşlemler                        Başarım Ölçütleri
+
+Kod    Adı                Kod    Adı                      Kod      Açıklama
+
+                                                          C.4.1    Hastadan aldığı sözlü/yazılı geri bildirime göre hastayı muayene olması gereken bölüme yönlendirir.
+
+                                 Hastayı ilgili birime
+                          C.4                             C.4.2    Hastadan aldığı sözlü/yazılı geri bildirime göre hastayı, yapılacak tetkik bölümüne yönlendirir.
+                                 yönlendirmek
+
+       Hasta                                              C.4.3    Poliklinik/tetkik bölümüne hastayı çıkararak ilgili hasta kabule bilgi vermesi için hastayı yönlendirir.
+ C     yönlendirmesi
+       yapmak                                             C.5.1    Yatış işlemlerini yaptırması için hastayı ilgili birime yönlendirir.
+
+                                 Yatışı yapılan hastayı            Hastanın yatışı yapılacaksa eşyalarıyla birlikte yatış yapılacak servise hastayı çıkararak hemşirelere teslim
+                          C.5                             C.5.2
+                                 yönlendirmek                      eder.
+
+                                                          C.5.3    Hasta tekerlekli sandalye veya sedye ile gelmişse bunları kullanarak hastayı ilgili yere götürür.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2019                                                Sayfa 8
+
+Hasta Yönlendirme Personeli (Seviye 3)
+19UMS0713-3/17.01.2019/00
+Ulusal Meslek Standardı                                                                                                      Referans Kodu / Onay Tarihi / Rev.
+No
+
+
+
+
+Görevler                  İşlemler                     Başarım Ölçütleri
+
+Kod    Adı                Kod    Adı                   Kod      Açıklama
+
+                                                       D.1.1    Mesleği ile ilgili eğitimlere katılım sağlar.
+
+       Mesleki gelişim
+                                 Kişisel mesleki       D.1.2    Mesleği ile ilgili yeni teknolojileri ve gelişmeleri takip eder.
+D      faaliyetlerini     D.1
+                                 gelişimini sağlamak
+       yürütmek
+
+                                                       D.1.3    İşle ilgili mevzuat ve normlara dair bilgi ve kaynakları takip eder.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2019                                             Sayfa 9
+
+Hasta Yönlendirme Personeli (Seviye 3)                              19UMS0713-3/17.01.2019/00
+Ulusal Meslek Standardı                                                                          Refera
+
+3.2. Kullanılan Araç, Gereç ve Ekipman
+
+   1.   Acil durum bildirim ekipmanları (buton ve benzeri)
+   2.   İletişim araçları (telsiz, telefon, anons sistemi ve benzeri)
+   3.   Sedye
+   4.   Tekerlekli sandalye
+   5.   Yangın tüpü
+
+3.3. Bilgi ve Beceriler
+
+   1.  Araç, gereç, ekipman, malzeme ve bunların kullanımına uygunluk durumları hakkında
+       bilgi
+   2. Basit ilkyardım ve temel sağlık bilgi ve becerisi
+   3. Çalışma ortamını uygun hale getirme becerisi
+   4. Çalışma ortamının özellikleri hakkında bilgi
+   5. Ekip içerisinde çalışma becerisi
+   6. Hasta güvenliği ve mahremiyeti ile ilgili yapılacaklar hakkında bilgi
+   7. Hasta muayene işlemleri hakkında bilgi
+   8. Hasta şikayet türleri hakkında bilgi
+   9. Hasta şikayet türüne göre yapılacak işlemler hakkında bilgi ve bunların iş süreçlerinde
+       uygulanma becerisi
+   10. Hasta yatış işlemleri hakkında bilgi
+   11. Hasta yönlendirmede kullanılan işaret ve levhalar hakkında bilgi
+   12. Hastane çalışma prosedürleri hakkında bilgi ve bunların iş süreçlerinde uygulanması
+       becerisi
+   13. Hastanın ihtiyacına göre araç, gereç, ekipman ve malzemeyi belirleme ve hazırlama
+       becerisi
+   14. Etkili iletişim teknikleri hakkında bilgi ve bunların iş süreçlerinde uygulanması
+       becerisi
+   15. Hastayla ilgili acil durumlar ve acil durumlarda uygulanacak prosedürler hakkında
+       bilgi
+   16. Kişisel hazırlık işlemleri ve kişisel hijyen hakkında bilgi ve bunların iş süreçlerinde
+       uygulanması becerisi
+   17. Mesleki çevre koruma uygulamaları hakkında bilgi ve bunların iş süreçlerinde
+       uygulanması becerisi
+   18. Mesleki etik kurallar hakkında bilgi ve bunların iş süreçlerinde uygulanması becerisi
+   19. Mesleki İSG uygulamaları hakkında bilgi ve bunların iş süreçlerinde uygulanması
+       becerisi
+   20. Mesleki mevzuat ve prosedürler hakkında bilgi ve bunların iş süreçlerinde
+       uygulanması becerisi
+   21. Mesleki terimler hakkında bilgi
+   22. Stresle baş etme bilgi ve becerisi
+   23. Temel bilgisayar okuryazarlığı
+   24. Tetkik öncesi yapılması gereken işlemler hakkında bilgi
+
+© Mesleki Yeterlilik Kurumu, 2019 Sayfa 10
+
+Hasta Yönlendirme Personeli (Seviye 3)              19UMS0713-3/17.01.2019/00
+Ulusal Meslek Standardı                                                          Refera
+
+3.4. Tutum ve Davranışlar
+
+   1.  Çalışma ortamındaki ilişkilerinde olumlu ve duyarlı olmak
+   2.  Çalışma zamanını işe uygun şekilde etkili ve verimli kullanmak
+   3.  Çalışma süreçlerini etik ve yasal kurallara uygun yürütmek
+   4.  Çalışma süreçlerinde kaliteye önem vermek
+   5.  Çevre korumaya karşı duyarlı olmak
+   6.  Hasta güvenliği ve mahremiyetinin öneminin farkında olmak ve buna uygun
+       davranmak
+   7. İş sağlığı ve güvenliği düzenlemelerini benimsemek
+   8. Kişisel hazırlık işlemleri konusunda gereken özeni göstermek
+   9. Mesleğine ilişkin konularda paylaşımcı olmak
+   10. Mesleğine ilişkin yeniliklere ve yeni fikirlere açık olmak
+   11. Mesleki gelişimini sürdürmeye önem vermek
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2019 Sayfa 11
+
+Hasta Yönlendirme Personeli (Seviye 3)                       19UMS0713-3/17.01.2019/00
+Ulusal Meslek Standardı                                                                        Refera
+
+4. ÖLÇME, DEĞERLENDİRME VE BELGELENDİRME
+
+Hasta Yönlendirme Personeli (Seviye 3) meslek standardını esas alan ulusal yeterliliklere
+göre belgelendirme amacıyla yapılacak ölçme ve değerlendirme, gerekli şartların sağlandığı
+ölçme ve değerlendirme merkezlerinde yazılı ve/veya sözlü teorik ve uygulamalı olarak
+gerçekleştirilecektir. Ölçme ve değerlendirme yöntemi ile uygulama esasları bu meslek
+standardına göre hazırlanacak ulusal yeterliliklerde detaylandırılır. Ölçme ve değerlendirme
+ile belgelendirmeye ilişkin işlemler 15/10/2015 tarihli ve 29503 sayılı Resmî Gazete’de
+yayımlanan Mesleki Yeterlilik Kurumu Sınav, Ölçme, Değerlendirme ve Belgelendirme
+Yönetmeliği çerçevesinde yürütülür.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2019 Sayfa 12
+
+[Dosya: Ek-3 Kar Küreme ve Tuzlama Aracı Oper  (Seviye 3).doc]
+
+Ek-3
+
+    KAR KÜREME VE TUZLAMA ARACI OPERATÖRÜ (SEVİYE 3) ULUSAL MESLEK
+                                                   STANDARDI
+
+
+
+
+                                                      KAR KÜREME VE TUZLAMA ARACI
+Meslek:                                               OPERATÖRÜ
+
+
+
+
+Seviye:                                               3I
+
+
+
+
+                                                      19UMS0714-3
+Referans Kodu:
+
+
+
+
+                                                      Tüm Belediye ve Genel Hizmet İşçileri
+Standardı Hazırlayan Kuruluş(lar):                    Sendikası (Hizmet-İş)
+
+
+
+Standardı Doğrulayan Sektör
+                                                      MYK Ulaştırma, Lojistik ve Haberleşme
+Komitesi:
+                                                      Sektör Komitesi
+
+
+
+MYK Yönetim Kurulu Onay Tarih/
+Sayı:                                                 06/02/2019 Tarih ve 2019/18 Sayılı Karar
+
+
+
+Resmî Gazete Tarih/Sayı:                              27/3/2019-30727 (Mükerrer)
+
+
+
+
+Revizyon No:                                          00
+
+
+
+
+I
+Mesleğin yeterlilik seviyesi, sekizli (8) seviye matrisinde seviye üç (3) olarak belirlenmiştir.
+
+© Mesleki Yeterlilik Kurumu, 2019 Sayfa 1
+
+Kar Küreme ve Tuzlama Aracı Operatörü (Seviye 3)              19UMS0714-3 / 06.02.2019 /00
+Ulusal Meslek Standardı                                                                         Refera
+
+                     TERİMLER, SİMGELER VE KISALTMALAR
+
+ACİL DURUM: İş yerinin tamamında veya bir kısmında meydana gelebilecek yangın,
+patlama, tehlikeli kimyasal maddelerden kaynaklanan yayılım, doğal afet gibi acil müdahale,
+mücadele, ilkyardım veya tahliye gerektiren olayları,
+
+ARKA TUZLAMA EKİPMANI:                    Atılacak   tuz   miktarı   ve   serpme    genişliği
+ayarlanabilen ekipmanı,
+
+ELEK: Tuzlama ekipmanının parçasını,
+
+GÜZERGÂH: Kendisine verilen iş planı içerisindeki kar küreme ve/veya tuzlama yapılacak
+cadde, sokak, yolu,
+
+ISCO: Uluslararası Standart Meslek Sınıflamasını,
+
+İSG: İş Sağlığı ve Güvenliğini,
+
+İŞ MAKİNESİ: Yol, inşaat makineleri ile benzeri tarım, sanayi, bayındırlık, milli savunma
+ile çeşitli kuruluşların iş ve hizmetlerinde kullanılan, iş amacına göre üzerine çeşitli
+ekipmanlar monte edilmiş, karayolunda insan, hayvan ve yük taşımasında kullanılmayan
+motorlu araçları,
+
+KİŞİSEL KORUYUCU DONANIM (KKD): Çalışanı, yürütülen işten kaynaklanan, sağlık
+ve güvenliği etkileyen bir veya birden fazla riske karşı koruyan, çalışan tarafından giyilen,
+takılan veya tutulan, bu amaca uygun olarak tasarımı yapılmış tüm alet, araç, gereç ve
+cihazları,
+KÜREME: Yol üzerine biriken karı temizleme/sıyırma işlemini,
+
+OPERATÖR: İş makinesini sevk ve idare eden kişiyi,
+
+SİNYAL LAMBASI: Kumanda edilen bir sistemin veya devrenin çalışıp çalışmadığını ışıkla
+gösteren devre elemanını,
+
+RAMAK KALA OLAY: İş yerinde meydana gelen, çalışan, iş yeri ya da ekipmanını zarara
+uğratma potansiyeli olduğu halde zarara uğratmayan olayı,
+RİSK: Tehlikeden kaynaklanacak kayıp, yaralanma ya da başka zararlı sonuç meydana gelme
+ihtimalini,
+
+RİSK DEĞERLENDİRMESİ: İş yerinde var olan ya da dışarıdan gelebilecek tehlikelerin
+belirlenmesi, bu tehlikelerin riske dönüşmesine yol açan faktörler ile tehlikelerden
+kaynaklanan risklerin analiz edilerek derecelendirilmesi ve kontrol tedbirlerinin
+kararlaştırılması amacıyla yapılması gerekli çalışmaları,
+TEHLİKE: İş yerinde var olan ya da dışarıdan gelebilecek, çalışanı veya işyerini
+etkileyebilecek, zarar veya hasar verme potansiyelini,
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2019 Sayfa 2
+
+Kar Küreme ve Tuzlama Aracı Operatörü (Seviye 3)          19UMS0714-3 / 06.02.2019 /00
+Ulusal Meslek Standardı                                                                  Refera
+
+TUZLAMA: Buzun erime noktasını düşürmek ve böylece buzun normalde katı olması
+gereken sıcaklıkta erimeye başlamasını sağlamak için yapılan tuz serpme işlemini,
+
+YOL SENSÖRÜ: Kar küreme aracının yol şeridini takip etmesini sağlayan sensörü,
+
+ifade eder.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2019 Sayfa 3
+
+Kar Küreme ve Tuzlama Aracı Operatörü (Seviye 3)             19UMS0714-3 / 06.02.2019 /00
+Ulusal Meslek Standardı                                                                       Refera
+
+1. GİRİŞ
+
+Kar Küreme ve Tuzlama Aracı Operatörü (Seviye 3) Ulusal Meslek Standardı, 19/10/2015
+tarihli ve 29507 sayılı Resmî Gazete’de yayımlanan Ulusal Meslek Standartlarının ve Ulusal
+Yeterliliklerin Hazırlanması Hakkında Yönetmelik ve 27/11/2007 tarihli ve 26713 sayılı
+Resmî Gazete’de yayımlanan Mesleki Yeterlilik Kurumu Sektör Komitelerinin Kuruluş,
+Görev, Çalışma Usul ve Esasları Hakkında Yönetmelik hükümlerine göre MYK’nın
+görevlendirdiği Tüm Belediye ve Genel Hizmet İşçileri Sendikası (Hizmet-İş) tarafından
+hazırlanmış, sektördeki ilgili kurum ve kuruluşların görüşleri alınarak değerlendirilmiş ve
+MYK Ulaştırma, Lojistik ve Haberleşme Sektör Komitesi tarafından incelendikten sonra
+MYK Yönetim Kurulunca onaylanmıştır.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2019 Sayfa 4
+
+Kar Küreme ve Tuzlama Aracı Operatörü (Seviye 3)                19UMS0714-3 / 06.02.2019 /00
+Ulusal Meslek Standardı                                                                          Refera
+
+2. MESLEK TANITIMI
+
+2.1. Meslek Tanımı
+
+Kar Küreme ve Tuzlama Aracı Operatörü (Seviye 3); İş Sağlığı ve Güvenliği çevre koruma
+önlemleri çerçevesinde; yetkisi dâhilinde ve tanımlanmış görev talimatlarına göre; iş
+organizasyonu yapan, aracın tuz ekipmanına tuz yükleme ve araç seyir işlemlerini yürüten,
+verilen güzergâh üzerinde kar küreme ve tuzlama işlemlerini yapan ve mesleki gelişim
+faaliyetlerini takip eden kişidir.
+
+2.2. Mesleğin Uluslararası Sınıflandırma Sistemlerindeki Yeri
+
+ISCO 08: 8342 (Hafriyat makineleri ve benzer makinelerin operatörleri)
+
+2.3. Sağlık, Güvenlik ve Çevre ile İlgili Düzenlemeler
+
+2872 sayılı Çevre Kanunu ve yürürlükteki alt mevzuatı.
+5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu ve yürürlükteki alt mevzuatı.
+6331 sayılı İş Sağlığı ve Güvenliği Kanunu ve yürürlükteki alt mevzuatı.
+
+Ayrıca, iş sağlığı ve güvenliği ve çevre ile ilgili yürürlükte olan diğer mevzuata uyulması ve
+konu ile ilgili risk analizi yapılması esastır.
+
+2.4. Meslek ile İlgili Diğer Mevzuat
+
+2918 sayılı Karayolları Trafik Kanunu ve yürürlükteki alt mevzuatı.
+4857 sayılı İş Kanunu ve yürürlükteki alt mevzuatı.
+5216 sayılı Büyükşehir Belediyesi Kanunu ve yürürlükteki alt mevzuatı.
+
+Ayrıca, meslek ile ilgili yürürlükte olan diğer mevzuata uyulması esastır.
+
+2.5. Çalışma Ortamı ve Koşulları
+
+Kar Küreme ve Tuzlama Aracı Operatörü (Seviye 3) açık alanda karlı ve buzlu havalarda yol
+güzergâhları üzerinde görev yapar. Mesleğin icrası esnasında iş sağlığı ve güvenliği
+önlemlerinin alınmasını gerektiren araçla çarpma, kayma gibi etkenlerden kaynaklanan kaza
+ve yaralanma riskleri bulunmaktadır. Bu risklerin tamamen bertaraf edilmesi ve önlenebilmesi
+için işveren tarafından gerekli önlemler alınır. Risklerin tamamen ortadan kaldırılamadığı
+durumlarda işveren tarafından sağlanan uygun kişisel koruyucu donanımı kullanarak çalışır.
+
+2.6. Mesleğe İlişkin Diğer Gereklilikler
+
+Kar Küreme ve Tuzlama Aracı Operatörü (Seviye 3), 6331 sayılı İş Sağlığı ve Güvenliği
+Kanununun 15 inci maddesi gereğince sağlık gözetimine tabi tutulur. 2918 sayılı Karayolları
+Trafik Kanununun ilgili maddelerinde belirtilen sürücü belgesine sahip olması gerekmektedir.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2019 Sayfa 5
+
+Kar Küreme ve Tuzlama Aracı Operatörü (Seviye 3)                                                                    19UMS0714-3 / 06.02.2019 /00
+Ulusal Meslek Standardı                                                                                                 Referans Kodu / Onay Tarihi / Rev.
+No
+
+3. MESLEK PROFİLİ
+
+3.1. Görevler, İşlemler ve Başarım Ölçütleri
+
+Görevler                    İşlemler                 Başarım Ölçütleri
+
+Kod    Adı                  Kod    Adı               Kod      Açıklama
+
+                                                              Talimatlar doğrultusunda, İSG ile ilgili önlemleri göz önünde bulundurarak, kendisini ve
+                                                     A.1.1
+                                                              çevresindekileri riske atmayacak şekilde çalışır.
+                                                              İşyerindeki makine, araç, gereç ve diğer üretim araçlarını, bunların güvenlik donanımlarını sağlık ve
+                                                     A.1.2
+                                                              güvenlik işaretlerine ve talimatlara uygun şekilde kullanır.
+                                                              Çalışma ortamında iş süreçlerine göre KKD’leri (fosforlu yelek, kask, koruyucu eldiven, soğuktan
+                                                     A.1.3
+                                                              koruyucu giysi, çelik burunlu ayakkabı ve benzeri) talimatlarına uygun olarak kullanır.
+                                   İSG önlemlerini
+                                                              Kendisini ve çevresini etkileyeceğini gözlemlediği tehlike, risk ve ramak kala olayları yazılı ve/veya
+                            A.1    uygulamak         A.1.4
+                                                              sözlü olarak ilgililer ile paylaşır.
+
+       İş sağlığı ve                                 A.1.5    Risk değerlendirmesi çalışmalarında gözlem ve görüşlerini risk değerlendirmesi ekibine iletir.
+       güvenliği ve çevre
+A      koruma önlemlerini                                     Yetkili olduğu makinelerin bakımları ile periyodik muayenelerini kontrol ederek uygunsuzlukları
+                                                     A.1.6
+       uygulamak                                              üstlerine bildirir.
+
+                                                     A.1.7    Araçta ilk yardım çantası ve yangın söndürücü bulundurur.
+
+
+                                   Acil durum        A.2.1    Acil durum planında belirtilen hususlar dâhilinde alınan önleyici ve sınırlandırıcı tedbirlere uyar.
+                            A.2    talimatlarını
+                                   uygulamak         A.2.2    Trafik kazaları ve benzeri sağlık ve güvenlik ile ilgili karşılaştığı acil durumları ilgili kişilere iletir.
+
+                                                     A.3.1    Çevre koruma açısından risk durumlarını ilgili görevliye iletir.
+                                   Çevre koruma
+                            A.3
+                                   önlemlerini
+                                   uygulamak         A.3.2    Araç, gereç ve ekipmanları çevre korumaya uygun olarak etkin, verimli ve tasarruflu şekilde kullanır.
+
+
+© Mesleki Yeterlilik Kurumu, 2019                                                     Sayfa 6
+
+Kar Küreme ve Tuzlama Aracı Operatörü (Seviye 3)                                                                            19UMS0714-3 / 06.02.2019 /00
+Ulusal Meslek Standardı                                                                                                         Referans Kodu / Onay Tarihi / Rev.
+No
+Görevler                  İşlemler                          Başarım Ölçütleri
+
+Kod    Adı                Kod    Adı                        Kod      Açıklama
+
+                                                                     Aracı teslim alacağı kişiden aracın kullanım durumu, yapılması gereken bakımlar, güzergâhın durumu ve
+                                                            B.1.1
+                                                                     yürütülen işlemler hakkında bilgi alır.
+                                 Vardiyayı teslim                    Aracı devredeceği kişiye; aracın kullanım durumu, yapılması gereken bakımlar, güzergâhın durumu ve
+                          B.1                               B.1.2
+                                 almak/ teslim etmek                 yürütülen işlemler hakkında bilgi verir.
+
+                                                            B.1.3    Aracın rutin kontrollerini yaparak vardiyayı teslim eder.
+
+                                                            B.2.1    İlgililerden yürüteceği işe ilişkin görev kâğıdını alır.
+       İş organizasyonu   B.2    İş emrini almak
+ B
+       yapmak                                               B.2.2    Aracın sigorta ve benzeri evraklarının güncel olup olmadığını kontrol ederek araç içerisinde bulundurur.
+
+                                                            B.3.1    Aracın yağ seviyesi ile su seviyesini kontrol ederek uygun seviyeye gelmesini sağlar.
+
+                                                                     Ön bıçaklar ve arka tuzlama ekipmanları aparatlarının çalışıp çalışmadığını ekran üzerinden/ kollarla
+                                 Araç ve aparatların        B.3.2
+                                                                     kontrol eder.
+                          B.3    çalışırlık kontrollerini
+                                 yapmak                     B.3.3    Bıçağın alt kısmındaki lastiğin hasar görüp görmediğini kontrol eder.
+
+                                                            B.3.4    Araç ve aparatlarda karşılaştığı arıza durumlarının nedenini tespit ederek tamirhaneye bildirir.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2019                                                   Sayfa 7
+
+Kar Küreme ve Tuzlama Aracı Operatörü (Seviye 3)                                                                        19UMS0714-3 / 06.02.2019 /00
+Ulusal Meslek Standardı                                                                                                     Referans Kodu / Onay Tarihi / Rev.
+No
+Görevler                   İşlemler                        Başarım Ölçütleri
+
+Kod    Adı                 Kod    Adı                      Kod      Açıklama
+
+C      Araçla kar küreme
+       ve tuzlama yapmak                                    C.1.1   Tuzlama ekipmanının kapasitesine göre yüklenecek tuz miktarını belirler.
+       (devamı var)
+                                  Aracın tuzlama            C.1.2   Tuzlama ekipmanının eleğinden geçecek büyüklükte tuzu seçer.
+                           C.1    ekipmanına tuz
+                                  yüklemek                  C.1.3   Aracın tuzlama ekipmanına tuzun yüklenmesini sağlar.
+
+                                                                    Tuzlama ekipmanına tuz yüklendikten sonra eleğin üzerinde kalan büyük tuz parçalarını temizleyerek
+                                                            C.1.4   branda ile üzerini kapatır.
+                                                                    Aracın karayolunda ilerlemesi için gerekli güvenlik önlemlerini (tepe lambasının açılması, bıçağın
+                                                            C.2.1
+                                  Araç seyir işlemlerini            ayarlanması gibi) alır.
+                           C.2
+                                  yürütmek
+                                                            C.2.2   Trafik kuralları doğrultusunda aracı yürüterek verilen güzergâha nakleder.
+
+                                                            C.3.1   Verilen güzergâh üzerinde hava durumuna göre kar yağışının yoğunluğunun olabileceği yerleri belirler.
+
+                                                                    Yolun yoğunluğu, kullanım durumu ve karın yağışına göre işe başlama zamanını/ara verme zamanını
+                                  Verilen güzergâh          C.3.2
+                                                                    belirler.
+                           C.3    üzerinde yol seçimi
+                                  yapmak                    C.3.3   Güzergâh üzerinde gireceği ara yolları aracın bıçağından en az 1 metre geniş olacak şekilde belirler.
+
+                                                            C.3.4   Verilen güzergâh üzerinde ambulans, araç kayması gibi acil durum gerektiren durumlara öncelik verir.
+                           C.4    Verilen güzergâh
+                                  üzerinde yapılacak        C.4.1   Güzergâh üzerinde kar yağışı varsa küreme yapar.
+                                  işlemi belirlemek
+                                                            C.4.2   Güzergâh üzerinde kar yağışı yoksa hem küreme hem tuzlama yapar.
+
+                                                            C.4.3   Güzergâh üzerinde gizli buzlanma varsa sadece tuzlama yapar.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2019                                                 Sayfa 8
+
+Kar Küreme ve Tuzlama Aracı Operatörü (Seviye 3)                                                                       19UMS0714-3 / 06.02.2019 /00
+Ulusal Meslek Standardı                                                                                                    Referans Kodu / Onay Tarihi / Rev.
+No
+                                                                 Güzergâh üzerinde rampa yukarı gitmesi durumunda veya operatörün belirleyeceği durumlarda araca zincir
+                                                         C.4.4
+                                                                 takar.
+
+
+
+Görevler                   İşlemler                     Başarım Ölçütleri
+
+Kod    Adı                 Kod    Adı                   Kod      Açıklama
+
+                                                         C.5.1   Araç seyir halindeyken küreme işlemi yapmıyorsa bıçağı yan konumda tutar.
+
+                                                         C.5.2   Küreme esnasında aracın sinyal lambalarını açar.
+
+                                                         C.5.3   Küreme esnasında sabit hızla ve vites değişikliği yapmadan aracı kullanır.
+                                  Verilen güzergâh
+                           C.5    üzerinde kar küreme
+                                  işlemi yapmak          C.5.4   Küremeyi düz yolda yâda rampa yukarı kullanır.
+
+                                                         C.5.5   Küreme esnasında yol sensörünü (“s” kolu) devreye alır.
+
+C      Araçla kar küreme                                         Aracın bıçak sayısına, yoldaki pozisyonuna ve belirlenmiş hız limitlerine göre aracı kullanarak küreme
+                                                         C.5.6
+       ve tuzlama yapmak                                         aparatındaki karın sağa sola atılmasını sağlar.
+
+                                                         C.6.1   Yolun genişliği ve buzlanma durumuna göre atılacak tuz miktarını belirler.
+
+                                                         C.6.2   Atılacak tuz miktarına göre tuzlama aparatının kasnak ayarını yapar.
+                                  Verilen güzergâh
+                           C.6    üzerinde tuzlama       C.6.3   Verilen güzergâh üzerinde tuzun akışını takip eder.
+                                  işlemi yapmak
+                                                         C.6.4   Tuzun akışında durma olması durumunda ekipmanın kontrolünü yapar.
+
+                                                         C.6.5   İş tamamlandıktan sonra aracın tuzlama ekipmanındaki tuzu boşaltır.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2019                                              Sayfa 9
+
+Kar Küreme ve Tuzlama Aracı Operatörü (Seviye 3)                                                                       19UMS0714-3 / 06.02.2019 /00
+Ulusal Meslek Standardı                                                                                                    Referans Kodu / Onay Tarihi / Rev.
+No
+
+
+
+
+Görevler                  İşlemler                     Başarım Ölçütleri
+
+Kod    Adı                Kod    Adı                   Kod       Açıklama
+
+                                                       D.1.1     Mesleği ile ilgili eğitimlere katılarak aldığı belgeleri muhafaza eder.
+       Mesleki gelişim
+                                 Kişisel mesleki
+ D     faaliyetlerini     D.1                          D.1.2     Mesleği ile ilgili yeni teknolojileri ve gelişmeleri takip eder.
+                                 gelişimini sağlamak
+       yürütmek
+                                                       D.1.3     Bilgi ve deneyimlerini birlikte çalıştığı kişilere aktarır.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2019                                             Sayfa 10
+
+Kar Küreme ve Tuzlama Aracı Operatörü (Seviye 3)               19UMS0714-3 / 06.02.2019 /00
+Ulusal Meslek Standardı                                                                        Refera
+
+3.2. Kullanılan Araç, Gereç ve Ekipman
+
+1. Gerdirme lastiği
+2. Kar küreme ekipmanları
+3. Kar küreme ve tuzlama aracı
+4. KKD (fosforlu yelek, kask, özel iş elbisesi, koruyucu eldiven, çelik burunlu ayakkabı ve
+   benzeri)
+5. Kürek
+6. Takoz
+7. Tuz
+8. Tuzlama ekipmanları
+9. Zincir
+
+3.3. Bilgi ve Beceriler
+
+1.  Acil durumlarda uygulanacak talimatlar bilgisi
+2.  Aracın tuzlama ekipmanına tuz yüklenmesinde dikkat edilecek unsurlar bilgisi
+3.  Aracın tuzlama ekipmanına tuzun yüklenmesi becerisi
+4.  Araç seyir işlemleri esnasında alınması gereken güvenlik önlemleri bilgisi
+5.  Araç seyir işlemleri esnasında uygulanması gereken trafik kuralları bilgisi
+6.  Araç seyir işlemlerinin güvenlik önlemleri ve trafik kurallarına göre gerçekleştirilmesi
+    becerisi
+7. Güzergâh üzerinde yol seçimi yaparken dikkat edilmesi gereken unsurlar bilgisi
+8. Güzergâh üzerinde yol seçimi yapılması becerisi
+9. İşleme uygun kişisel koruyucu donanımın belirlenmesi ve kullanılması becerisi
+10. İşlemler sırasında kullanılacak kişisel koruyucu donanımlar bilgisi
+11. Kar küreme işlemleri esnasında dikkat edilecek unsurlar bilgisi
+12. Kar küreme işlemleri esnasında meydana gelen uygunsuzluklar ve uygunsuzlukların
+    giderilme yöntemleri bilgisi
+13. Kar küreme işlemlerinin yapılması becerisi
+14. Kar küreme ve tuzlama işlemlerinde çevre koruma önlemlerinin uygulanması becerisi
+15. Kar küreme ve tuzlama işlemleri esnasında uygulanacak çevre koruma önlemleri bilgisi
+16. Kar küreme ve tuzlama işlemleri esnasında uygulanacak iş sağlığı ve güvenliği kuralları
+    bilgisi
+17. Kar küreme ve tuzlama işlemlerinde iş sağlığı ve güvenliği kurallarının uygulanması
+    becerisi
+18. Kar küremede kullanılan araç, gereç ve aparatlar ve araç, gereç ve aparatlara yapılacak
+    çalışırlık kontrolleri bilgisi
+19. Kar küremede kullanılan araç, gereç ve aparatların çalışırlık kontrollerinin yapılması
+    becerisi
+20. Kar küremede uygun araç, gereç ve aparatın kullanımı becerisi
+21. Kar tuzlama işlemleri esnasında dikkat edilecek unsurlar bilgisi
+22. Kar tuzlama işlemleri esnasında meydana gelen uygunsuzluklar ve uygunsuzlukların
+    giderilme yöntemleri bilgisi
+
+© Mesleki Yeterlilik Kurumu, 2019 Sayfa 11
+
+Kar Küreme ve Tuzlama Aracı Operatörü (Seviye 3)               19UMS0714-3 / 06.02.2019 /00
+Ulusal Meslek Standardı                                                                        Refera
+
+23. Kar tuzlama işlemlerinin yapılması becerisi
+24. Kar tuzlamada kullanılan araç, gereç ve aparatlar ve araç, gereç ve aparatlara yapılacak
+    çalışırlık kontrolleri bilgisi
+25. Kar tuzlamada kullanılan araç, gereç ve aparatların çalışırlık kontrollerinin yapılması
+    becerisi
+26. Kar tuzlamada uygun araç, gereç ve aparatın kullanımı becerisi
+27. Verilen güzergâh üzerinde yapılacak işlemler bilgisi
+28. Verilen güzergâh üzerinde yapılacak uygun işlemin belirlenmesi becerisi
+
+
+3.4. Tutum ve Davranışlar
+
+1.  Çalışma ortamındaki ilişkilerinde olumlu ve duyarlı olmak
+2.  Çalışma süreçlerinde güvenlik önlemleri ve trafik kurallarına uygun davranmak
+3.  Çalışma süreçlerinde kaliteye önem vermek
+4.  Çalışma süreçlerini etik ve yasal kurallara uygun yürütmek
+5.  Çalışma zamanını işe uygun şekilde etkili ve verimli kullanmak
+6.  Çevre korumaya karşı duyarlı olmak
+7.  Geribildirimlere ve eleştirilere açık olmak
+8.  İş sağlığı ve güvenliği kurallarını benimsemek ve bu kurallara uygun küreme ve tuzlama
+    işlemleri gerçekleştirmek
+9. Mesleğine ilişkin konularda paylaşımcı olmak
+10. Mesleğine ilişkin yeniliklere ve yeni fikirlere açık olmak
+11. Mesleki gelişimini sürdürmeye önem vermek
+12. Zamanı etkin şekilde kullanmak
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2019 Sayfa 12
+
+Kar Küreme ve Tuzlama Aracı Operatörü (Seviye 3)              19UMS0714-3 / 06.02.2019 /00
+Ulusal Meslek Standardı                                                                          Refera
+
+4. ÖLÇME, DEĞERLENDİRME VE BELGELENDİRME
+
+Kar Küreme ve Tuzlama Aracı Operatörü (Seviye 3) meslek standardını esas alan ulusal
+yeterliliklere göre belgelendirme amacıyla yapılacak ölçme ve değerlendirme, gerekli şartların
+sağlandığı ölçme ve değerlendirme merkezlerinde yazılı ve/veya sözlü teorik ve uygulamalı
+olarak gerçekleştirilecektir.
+
+Ölçme ve değerlendirme yöntemi ile uygulama esasları bu meslek standardına göre
+hazırlanacak ulusal yeterliliklerde detaylandırılır. Ölçme ve değerlendirme ile
+belgelendirmeye ilişkin işlemler 15/10/2015 tarihli ve 29503 sayılı Resmî Gazete’de
+yayımlanan Mesleki Yeterlilik Kurumu Sınav, Ölçme, Değerlendirme ve Belgelendirme
+Yönetmeliği çerçevesinde yürütülür.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2019 Sayfa 13
+
+[Dosya: Ek-4 Trafik İşaretleri Sinyalizasyon Operatörü (Seviye 5).docx]
+
+Ek-4
+
+     TRAFİK İŞARETLERİ SİNYALİZASYON OPERATÖRÜ (SEVİYE 5) ULUSAL
+                          MESLEK STANDARDI
+
+
+                                                       TRAFİK İŞARETLERİ SİNYALİZASYON
+    Meslek:
+                                                       OPERATÖRÜ
+
+
+
+
+    Seviye:                                            5I
+
+
+
+
+    Referans Kodu:                                     19UMS0715-5
+
+
+
+
+                                                       Tüm Belediye ve Genel Hizmet İşçileri
+    Standardı Hazırlayan Kuruluş(lar):
+                                                       Sendikası (Hizmet-İş)
+
+
+
+
+    Standardı Doğrulayan Sektör                        MYK Ulaştırma, Lojistik ve Haberleşme
+    Komitesi:                                          Sektör Komitesi
+
+
+
+
+    MYK Yönetim Kurulu Onay Tarih/
+                                                       06/02/2019 Tarih ve 2019/18 Sayılı Karar
+    Sayı:
+
+
+
+
+    Resmî Gazete Tarih/Sayı:                           27/3/2019-30727 (Mükerrer)
+
+
+
+
+    Revizyon No:                                       00
+
+
+
+
+I
+Mesleğin yeterlilik seviyesi, sekizli (8) seviye matrisinde seviye beş (5) olarak belirlenmiştir.
+
+© Mesleki Yeterlilik Kurumu, 2019                                                                   Sayfa 1
+
+Trafik İşaretleri Sinyalizasyon Operatörü (Seviye 5)              19UMS0715-5 / 06.02.2019 /00
+Ulusal Meslek Standardı                                        Referans Kodu / Onay Tarihi / Rev. No
+
+
+
+                      TERİMLER, SİMGELER VE KISALTMALAR
+ACİL DURUM: İş yerinin tamamında veya bir kısmında meydana gelebilecek yangın,
+patlama, tehlikeli kimyasal maddelerden kaynaklanan yayılım, doğal afet gibi acil müdahale,
+mücadele, ilkyardım veya tahliye gerektiren olayları,
+ATIK: Herhangi bir faaliyet sonucunda oluşan, çevreye atılan veya bırakılan herhangi bir
+maddeyi,
+ENERJİ: Alternatif elektrik akımını ve gerilimini (AC), doğru akımı ve gerilimini (DC),
+ISCO: Uluslararası Standart Meslek Sınıflamasını,
+İSG: İş Sağlığı ve Güvenliğini,
+KİŞİSEL KORUYUCU DONANIM (KKD): Çalışanı, yürütülen işten kaynaklanan, sağlık ve
+güvenliği etkileyen bir veya birden fazla riske karşı koruyan, çalışan tarafından giyilen, takılan
+veya tutulan, bu amaca uygun olarak tasarımı yapılmış tüm alet, araç, gereç ve cihazları,
+KURULUM NOKTASI: Sinyalizasyon sisteminin uygulanacağı koordinatları,
+OTO KART: Hafıza kartındaki bilgileri kurulan sisteme aktarmak için köprü görevi gören
+aracı,
+PVC BORU: PVC, Polivinil Klorür kelimesinin kısaltması olup kullanılan ham maddelerin
+sert plastik olması nedeniyle uzun yıllar kırılmalara ve aşınmalara karşı dayanıklı boruyu,
+RAMAK KALA OLAY: İş yerinde meydana gelen, çalışan, iş yeri ya da ekipmanın zarara
+uğratma potansiyeli olduğu halde zarara uğratmayan olayı,
+REFÜJ: Çok şeritli, gidiş ve gelişi ayrılmış yüksek hızlı yollarda kullanılan yardımcı
+elemanları,
+RİSK DEĞERLENDİRMESİ: İş yerinde var olan ya da dışarıdan gelebilecek tehlikelerin
+belirlenmesi, bu tehlikelerin riske dönüşmesine yol açan faktörler ile tehlikelerden kaynaklanan
+risklerin analiz edilerek derecelendirilmesi ve kontrol tedbirlerinin kararlaştırılması amacıyla
+yapılması gerekli çalışmaları,
+RİSK: Tehlikeden kaynaklanacak kayıp, yaralanma ya da başka zararlı sonuç meydana gelme
+ihtimalini,
+SIĞINMA CEBİ: Kara yollarında araçların durmasına, beklemesine ayrılmış, sağ tarafta yer
+alan bölümü, alanı,
+SİNYALİZASYON: Taşıt trafiğinin birbirleri veya yaya trafiği ile kesiştiği ya da belli bir
+takım nedenlerle sıkıştığı yerlerde, gerekli düzeni ve güvenliği sağlamak için özellikle
+elektronik ve ışıklı işaretlerin kullanıldığı sistemleri,
+TEHLİKE: İş yerinde var olan ya da dışarıdan gelebilecek, çalışanı veya iş yerini
+etkileyebilecek, zarar veya hasar verme potansiyelini,
+ifade eder.
+
+
+© Mesleki Yeterlilik Kurumu, 2019                                                         Sayfa 2
+
+Trafik İşaretleri Sinyalizasyon Operatörü (Seviye 5)            19UMS0715-5 / 06.02.2019 /00
+Ulusal Meslek Standardı                                      Referans Kodu / Onay Tarihi / Rev. No
+
+1. GİRİŞ
+
+Trafik İşaretleri Sinyalizasyon Operatörü (Seviye 5) Ulusal Meslek Standardı 19/10/2015 tarihli
+ve 29507 sayılı Resmî Gazete’de yayımlanan Ulusal Meslek Standartlarının ve Ulusal
+Yeterliliklerin Hazırlanması Hakkında Yönetmelik ve 27/11/2007 tarihli ve 26713 sayılı Resmî
+Gazete’de yayımlanan Mesleki Yeterlilik Kurumu Sektör Komitelerinin Kuruluş, Görev,
+Çalışma Usul ve Esasları Hakkında Yönetmelik hükümlerine göre MYK’nın görevlendirdiği
+Tüm Belediye ve Genel Hizmet İşçileri Sendikası (Hizmet-İş) tarafından hazırlanmış,
+sektördeki ilgili kurum ve kuruluşların görüşleri alınarak değerlendirilmiş ve MYK Ulaştırma,
+Lojistik ve Haberleşme Sektör Komitesi tarafından incelendikten sonra MYK Yönetim
+Kurulunca onaylanmıştır.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2019                                                      Sayfa 3
+
+Trafik İşaretleri Sinyalizasyon Operatörü (Seviye 5)              19UMS0715-5 / 06.02.2019 /00
+Ulusal Meslek Standardı                                        Referans Kodu / Onay Tarihi / Rev. No
+
+2. MESLEK TANITIMI
+
+2.1. Meslek Tanımı
+
+Trafik İşaretleri Sinyalizasyon Operatörü (Seviye 5); İş Sağlığı ve Güvenliği çevre koruma
+önlemleri çerçevesinde; yetkisi dâhilinde ve tanımlanmış görev talimatlarına göre; iş
+organizasyonu yapan, sinyalizasyon sistemi kurulumu öncesi fiziki altyapı kontrollerini yapan,
+sinyalizasyon sistemi kurulum planını hazırlayan ve kurulacak sinyalizasyon sisteminin türünü
+belirleyen; sinyalizasyon sistemlerinin kurulumunu yapan ve aktif hale getiren, kurulum
+faaliyetlerinde bilgi ve donanım güvenliğini sağlayan; sinyalizasyon sisteminin bakım ve
+onarımını yapan ve mesleki gelişim faaliyetlerini takip eden kişidir.
+
+2.2. Mesleğin Uluslararası Sınıflandırma Sistemlerindeki Yer
+
+ISCO 08: 3114 (Elektronik mühendisliği teknisyenleri)
+
+2.3. Sağlık, Güvenlik ve Çevre ile İlgili Düzenlemeler
+
+2872 sayılı Çevre Kanunu ve yürürlükteki alt mevzuatı.
+5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu ve yürürlükteki alt mevzuatı.
+6331 sayılı İş Sağlığı ve Güvenliği Kanunu ve yürürlükteki alt mevzuatı.
+
+Ayrıca, iş sağlığı ve güvenliği ve çevre ile ilgili yürürlükte olan diğer mevzuata uyulması ve
+konu ile ilgili risk analizi yapılması esastır.
+
+2.4. Meslek ile İlgili Diğer Mevzuat
+
+2918 sayılı Karayolları Trafik Kanunu ve yürürlükteki alt mevzuatı.
+4857 sayılı İş Kanunu ve yürürlükteki alt mevzuatı.
+5216 sayılı Büyükşehir Belediyesi Kanunu ve yürürlükteki alt mevzuatı.
+Büyükşehir Belediyeleri Alt Yapı Koordinasyon Merkezi (AYKOME)Yönetmelikleri
+
+Ayrıca, meslek ile ilgili yürürlükte diğer mevzuata uyulması esastır.
+
+2.5. Çalışma Ortamı ve Koşulları
+
+Trafik İşaretleri Sinyalizasyon Operatörü (Seviye 5)’in çalışma ortamı, hem büro ortamları hem
+de sinyalizasyon kurulum sahalarıdır. Bu meslek elemanı, hem masa başında oturarak hem de
+şebeke servis sahalarında hareket halinde ayakta çalışır. İş süreçlerini esnek süreli çalışmalarla
+yürütür. Mesleğin icrası esnasında iş sağlığı ve güvenliği önlemlerinin alınmasını gerektiren
+elektrik çarpması ve trafik kazası gibi etkenlerden kaynaklanan kaza ve yaralanma riskleri
+bulunmaktadır. Bu risklerin tamamen bertaraf edilmesi ve önlenebilmesi için işveren tarafından
+gerekli önlemler alınır. Risklerin tamamen ortadan kaldırılamadığı durumlarda işveren
+tarafından sağlanan uygun kişisel koruyucu donanımı kullanarak çalışır.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2019                                                         Sayfa 4
+
+Trafik İşaretleri Sinyalizasyon Operatörü (Seviye 5)         19UMS0715-5 / 06.02.2019 /00
+Ulusal Meslek Standardı                                   Referans Kodu / Onay Tarihi / Rev. No
+
+2.6. Mesleğe İlişkin Diğer Gereklilikler
+
+Trafik İşaretleri Sinyalizasyon Operatörü (Seviye 5) , 6331 sayılı İş Sağlığı ve Güvenliği
+Kanununun 15 inci maddesi gereğince sağlık gözetimine tabi tutulur.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2019                                                   Sayfa 5
+
+Trafik İşaretleri Sinyalizasyon Operatörü (Seviye 5)                                                                19UMS0715-5 / 06.02.2019 /00
+Ulusal Meslek Standardı                                                                                             Referans Kodu / Onay Tarihi / Rev. No
+
+3. MESLEK PROFİLİ
+
+3.1. Görevler, İşlemler ve Başarım Ölçütleri
+
+            Görevler                         İşlemler                                                      Başarım Ölçütleri
+
+ Kod              Adı             Kod               Adı              Kod                                            Açıklama
+
+                                                                            Talimatlar doğrultusunda, İSG ile ilgili önlemleri göz önünde bulundurarak, kendisini
+                                                                    A.1.1
+                                                                            ve çevresindekileri riske atmayacak şekilde çalışır.
+                                                                    A.1.2   İşyerindeki makine, araç, gereç ve diğer üretim araçlarını, bunların güvenlik
+                                                                            donanımlarını sağlık ve güvenlik işaretlerine ve talimatlara uygun şekilde kullanır.
+                                                                            Çalışma ortamında iş süreçlerine göre KKD’leri (fosforlu yelek, kask, koruyucu
+                                                                    A.1.3   eldiven, soğuktan koruyucu giysi, çelik burunlu ayakkabı ve benzeri) talimatlarına
+                                                                            uygun olarak kullanır.
+                                         İSG talimatlarını                  Kendisini ve çevresini etkileyeceğini gözlemlediği tehlike, risk ve ramak kala olayları
+                                  A.1.                              A.1.4
+                                         uygulamak                          yazılı ve/veya sözlü olarak ilgililer ile paylaşır.
+                                                                    A.1.5   Risk değerlendirmesi çalışmalarında gözlem ve görüşlerini risk değerlendirmesi
+                                                                            ekibine iletir.
+       İSG ve çevre koruma
+  A                                                                 A.1.6   Yetkili olduğu makinelerin bakımları ile periyodik muayenelerini kontrol ederek
+       önlemlerini uygulamak                                                uygunsuzlukları üstlerine bildirir.
+                                                                    A.1.7   Sorumluluğundaki kişilerin İSG kurallarına uyma durumlarını denetler.
+                                                                            Acil durum planında belirtilen hususlar dâhilinde alınan önleyici ve sınırlandırıcı
+                                                                    A.2.1
+                                         Acil durum talimatlarını           tedbirlere uyar.
+                                  A.2
+                                         uygulamak                          Trafik kazaları ve benzeri sağlık ve güvenlik ile ilgili karşılaştığı acil durumları ilgili
+                                                                    A.2.2
+                                                                            kişilere iletir.
+                                                                            Kurulum süreçlerinde ve saha çalışmalarında, çevre koruma ile ilgili tehlike ve riskleri
+                                         Çevre koruma               A.3.1
+                                                                            takip ederek karşılaştığı uygunsuzlukları ilgililere bildirir.
+                                  A.3    önlemlerinin alınmasını
+                                         desteklemek                A.3.2   İşletmenin çevre ve atık kontrolü prosedürlerini sahada ve iş süreçlerinde uygular.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2019                                                                                                                        Sayfa 6
+
+Trafik İşaretleri Sinyalizasyon Operatörü (Seviye 5)                                                                   19UMS0715-5 / 06.02.2019 /00
+Ulusal Meslek Standardı                                                                                                Referans Kodu / Onay Tarihi / Rev. No
+
+            Görevler                         İşlemler                                                        Başarım Ölçütleri
+
+ Kod              Adı              Kod              Adı               Kod                                              Açıklama
+
+
+                                                                      B.1.1   Sinyalizasyon yapılmasına ilişkin Ulaşım Koordinasyon Merkezi (UKOME) kararını
+                                                                              teslim alır.
+
+                                                                      B.1.2   Kurumlardan alınması gereken kurulum izinlerini mevzuatına uygun olarak takip eder.
+
+                                                                      B.1.3   Sinyalizasyon sisteminin içeriğine göre iş planını hazırlar.
+                                   B.1   İş planı yapmak
+                                                                      B.1.4   Sinyalizasyon sisteminin içeriği ve kurulacak yere göre çalışma ekibini oluşturur.
+
+       İş organizasyonu yapmak                                        B.1.5   Çalışmaların akışına ve sonuçlarına göre, gerektiğinde planlamalardaki aksaklıkları
+  B                                                                           düzeltici revizyonlar yapar.
+       (devamı var)
+                                                                              Planlamalar ve çalışmaların akışına göre programa uygun olmayan durumları amirine
+                                                                      B.1.6
+                                                                              bildirir.
+                                                                              Kurulum çalışmaları kapsamında gerekli malzeme, araç-gereç ve materyal (ölçüm
+                                         İş süreçlerinde kullanılan   B.2.1
+                                                                              cihazları ve benzeri) ihtiyaçlarını tespit eder.
+                                         malzeme, ekipman ve
+                                                                              Belirlediği ihtiyaçları prosedürlerine uygun şekilde, teknik şartlarına dair bilgilerle
+                                   B.2   materyalin kullanıma         B.2.2
+                                                                              birlikte ilgili birimden temin eder.
+                                         hazır bulundurulmasını
+                                         sağlamak                     B.2.3   Kullanılan ekipman, araç ve gerecin işlevsellik kontrollerini yapar.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2019                                                                                                                  Sayfa 7
+
+Trafik İşaretleri Sinyalizasyon Operatörü (Seviye 5)                                                                19UMS0715-5 / 06.02.2019 /00
+Ulusal Meslek Standardı                                                                                             Referans Kodu / Onay Tarihi / Rev. No
+
+            Görevler                         İşlemler                                                      Başarım Ölçütleri
+
+ Kod              Adı              Kod              Adı             Kod                                             Açıklama
+
+                                                                    B.3.1   İş programı, planlamalar ve belirlenmiş hedefler ile elemanların yetkinliklerine göre
+                                                                            ekipte elemanlar arası iş bölümü yapar.
+
+                                   B.3   Ekip planlaması yapmak     B.3.2   İş hacmine ve eleman sayısına göre ekipte zaman yönetimi uygular.
+
+
+                                                                    B.3.3   Ekibin ve ekip elemanlarının performansını işletme prosedürlerine uygun olarak
+                                                                            değerlendirir.
+
+                                                                    B.4.1   İş süreçlerinin kayıtlarının tutulması, raporlama ve kayıtların muhafazasına yönelik
+                                         İş süreçlerinin kayıt ve           işlemleri prosedürlerine uygun olarak yürütür.
+  B    İş organizasyonu yapmak     B.4   raporlama işlemlerini
+                                         yürütmek                   B.4.2   İş süreçlerinin raporlarını teknik formatlarına ve prosedürlerine göre hazırlayarak ilgili
+                                                                            taraflara iletir.
+
+                                                                    B.5.1   İş planlamasının performans hedeflerine uygunluğunu sağlar.
+
+                                         Kalite prosedürlerini              Ekibinde performans hedeflerine ulaşılmasına yönelik analiz ve değerlendirmeleri yapar.
+                                   B.5                              B.5.2
+                                         uygulamak
+                                                                            Analiz ve değerlendirme sonuçlarına göre iyileştirici ve geliştirici aksiyonları ekibine
+                                                                    B.5.3
+                                                                            ileterek uygulanma durumunu kontrol eder.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2019                                                                                                               Sayfa 8
+
+Trafik İşaretleri Sinyalizasyon Operatörü (Seviye 5)                                                                    19UMS0715-5 / 06.02.2019 /00
+Ulusal Meslek Standardı                                                                                                 Referans Kodu / Onay Tarihi / Rev. No
+
+            Görevler                         İşlemler                                                         Başarım Ölçütleri
+
+ Kod             Adı              Kod               Adı               Kod                                                Açıklama
+
+                                                                              Kavşağa bağlanan yolların genişliğine, araç yoğunluğuna ve yayaların güvenli geçişine
+                                                                      C.1.1
+                                                                              göre gerekli ana yol ve tali yol ihtiyacını belirler.
+
+                                                                      C.1.2   Ana yoldan tali yola katılım üçgeninin yerini belirler.
+
+                                                                      C.1.3   Refüj başlarının sinyalizasyon sistemi kurulumunun uygunluğuna bakar.
+                                         Kavşağın sinyalizasyon
+                                         sistemine uygunluğu için
+                                   C.1                                C.1.4   Orta refüjün genişliğine göre sığınma cebi ihtiyacı olup olmadığına bakar.
+                                         fiziki altyapısını kontrol
+       Sinyalizasyon sistemi             etmek
+       kurulum öncesi hazırlık                                        C.1.5   Sinyalizasyon kurulum noktasındaki koordinatların tespitini yapar.
+  C
+       işlemlerini yapmak
+       (devamı var)                                                   C.1.6   Sinyalizasyon kurulum noktasının ihtiyaç duyulan teknik düzenlemelerini belirler.
+
+                                                                      C.1.7   Belirlediği ihtiyaçları raporlayarak ilgili birime iletir.
+
+                                                                              Yol güzergâhı üzerinde yayaların geçişi için gerekli raylı sistem, okul, hastane gibi
+                                                                      C.2.1
+                                         Yolun özelliğine uygun               sinyalizasyon ihtiyacı olan noktaları belirler.
+                                   C.2   sinyalizasyon işlemini
+                                         belirlemek                           Yolun özelliğine göre kullanılması gereken bas geç sistemi, talepli çalışan sistemi gibi
+                                                                      C.2.2
+                                                                              sinyalizasyon sistemini seçer.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2019                                                                                                                Sayfa 9
+
+Trafik İşaretleri Sinyalizasyon Operatörü (Seviye 5)                                                             19UMS0715-5 / 06.02.2019 /00
+Ulusal Meslek Standardı                                                                                          Referans Kodu / Onay Tarihi / Rev. No
+
+            Görevler                         İşlemler                                                   Başarım Ölçütleri
+
+ Kod             Adı              Kod              Adı           Kod                                             Açıklama
+
+                                                                         Kavşak sinyalizasyon sistemi krokisini ana yol, tali yol, katılım üçgeni, refüjler, sığınma
+                                                                 C.3.1
+                                                                         cebi gibi unsurları içerecek şekilde bilgisayar ortamında hazırlar.
+
+                                                                         Sinyalizasyon sistemi krokisi üzerinde direklerin yerleri, logar yerleri ve kabloların
+                                                                 C.3.2
+                                                                         geçiş güzergâhlarını belirler.
+                                                                         Kavşağın fiziki yapısı ve trafiğin akış düzenine uygun kullanılacak kabloları
+                                                                 C.3.3
+       Sinyalizasyon sistemi                                             gruplandırır.
+       kurulum öncesi hazırlık           Sinyalizasyon sistemi
+  C                                C.3   kurulum planı           C.3.4   Gruplandırdığı kabloları kroki üzerinde numaralandırır.
+       işlemlerini yapmak                hazırlamak
+       (devamı var)
+                                                                 C.3.5   Sinyalizasyon lambalarının dikileceği yerleri/noktaları kroki üzerinde belirler.
+
+                                                                         Trafik akışını sağlayacak yön levhalarının özelliğini ve yerleşim yerini/noktalarını kroki
+                                                                 C.3.6
+                                                                         üzerinde belirler.
+
+                                                                 C.3.7   Yol çizgi boyalarının yapılacağı yerleri kroki üzerinde belirler.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2019                                                                                                            Sayfa 10
+
+Trafik İşaretleri Sinyalizasyon Operatörü (Seviye 5)                                                             19UMS0715-5 / 06.02.2019 /00
+Ulusal Meslek Standardı                                                                                          Referans Kodu / Onay Tarihi / Rev. No
+
+            Görevler                         İşlemler                                                  Başarım Ölçütleri
+
+ Kod             Adı              Kod              Adı             Kod                                            Açıklama
+
+                                                                           Kavşağın büyüklüğü, geçen araç sayısı durumuna göre kullanılacak sinyalizasyon
+                                                                   C.4.1
+                                                                           sistemi seçeneklerini belirler.
+                                                                           Cadde üzerinde birden fazla kavşak olması ve mesafelerinin yakın olması durumunda
+                                                                   C.4.2
+                                                                           yeşil ışık dalgası uygulamasını seçer.
+                                         Kurulacak sinyalizasyon
+                                   C.4   sisteminin türünü                 Kavşak kollarındaki yoğunluğun farklı olduğu durumlarda akıllı kavşak sistemi
+                                                                   C.4.3
+                                         belirlemek                        uygulamasını seçer.
+                                                                           Günün farklı zamanlarında, trafik yoğunluğun değiştiği durumlarda dinamik kavşak
+       Sinyalizasyon sistemi                                       C.4.4
+                                                                           sistemi uygulamasını seçer.
+  C    kurulum öncesi hazırlık
+                                                                           Geçiş sürecinin uzun olduğu, tramvay geçişi ve benzeri durumlarda talepli kavşak
+       işlemlerini yapmak                                          C.4.5
+                                                                           uygulamasını seçer.
+                                                                           Kavşak üzerinden geçen araç sayısını gün içerisinde sabah-öğle- akşam olacak şekilde
+                                                                   C.5.1
+                                                                           ölçecek kamera ve benzeri sistemi yerleştirir.
+                                         Işık/sinyalizasyon
+                                   C.5   sürelerini                        Simülasyon cihazı ile kavşak özelliklerini girerek farklı hızlarda geçen araçlara göre
+                                                                   C.5.2
+                                         ayarlamak/kodlamak                ışık süresini ayarlar.
+
+                                                                   C.5.3   Araç ve yaya yoğunluğuna göre kullanılacak yeşil ışık sürelerini belirler.
+
+
+
+
+            Görevler                         İşlemler                                                    Başarım Ölçütleri
+
+
+© Mesleki Yeterlilik Kurumu, 2019                                                                                                           Sayfa 11
+
+Trafik İşaretleri Sinyalizasyon Operatörü (Seviye 5)                                                                19UMS0715-5 / 06.02.2019 /00
+Ulusal Meslek Standardı                                                                                             Referans Kodu / Onay Tarihi / Rev. No
+
+ Ko
+                  Adı             Kod               Adı               Kod                                             Açıklama
+ d
+
+                                                                      D.1.1   Sinyalizasyon akışına uygun özellikteki kabloları seçer.
+
+                                                                              Trafik işaretindeki lamba sayısına göre yöntemine uygun olarak (yaya 2- araç 3- geçiş 1
+                                                                      D.1.2
+                                                                              gibi) kablo kesitini belirler.
+                                          Altyapı sisteminin/yer              Refüj noktasından 1-2 m alan içerisine gelecek ve sistemi kapsayacak şekilde PVC
+                                   D.1    altı kablolama sisteminin   D.1.3
+                                                                              borusu yerleştirilmesini sağlar.
+                                          kurulumunu sağlamak
+                                                                      D.1.4   Kablo dağıtım kutusu yerlerinin refüj başlarına gelecek şekilde yerleştirilmesini sağlar.
+
+                                                                              Yer altı kablosu ile kavşaklardaki sinyalizasyon direklerine hatları dağıtarak akımın
+                                                                      D.1.5
+                                                                              kavşak kontrol cihazından sinyalizasyon direğine geçişini sağlar.
+       Sinyalizasyon sistemi
+  D    kurulumu yapmak
+                                          Sinyalizasyon               D.2.1   Projede/planda yer alan direklerin sahadaki yerini belirler.
+       (devamı var)
+                                          (sinyalizasyon direği,
+                                          kamera vb.)                 D.2.2   Direklerin belirlenen noktalara uygun şekilde yerleştirilmesini sağlar.
+                                   D.2    ekipmanlarının
+                                          kurulumunu sağlamak                 Projede/planda belirlenen kamera ve benzeri ekipmanların yerlerine uygun şekilde
+                                                                      D.2.3
+                                                                              yerleştirilmesini sağlar.
+
+                                                                      D.3.1   Kavşak kontrol cihazı için alanda araç ve yaya trafiğini engellemeyecek bir yer seçer.
+
+                                          Kavşak kontrol cihazını     D.3.2   Bir kısmı zeminin altına gelecek şekilde kavşak kontrol cihazını sabitler.
+                                   D.3
+                                          kurmak
+
+                                                                      D.3.3   Cihazın yakın bir kısmına kabloların çıkacağı bir kapak yerleştirir.
+
+
+
+
+            Görevler                          İşlemler                                                      Başarım Ölçütleri
+
+
+
+© Mesleki Yeterlilik Kurumu, 2019                                                                                                              Sayfa 12
+
+Trafik İşaretleri Sinyalizasyon Operatörü (Seviye 5)                                                              19UMS0715-5 / 06.02.2019 /00
+Ulusal Meslek Standardı                                                                                           Referans Kodu / Onay Tarihi / Rev. No
+
+ Ko
+                  Adı             Kod               Adı             Kod                                             Açıklama
+ d
+                                                                            Kurulum amacına göre, bilgi güvenliği kurallarının, yasal hükümlere ve işletme
+                                          Kurulum faaliyetlerinde   D.4.1
+                                                                            prosedürlerine uygun şekilde uygulanmasını sağlar.
+                                  D.4     iletişim (bilgi ve
+                                          donanım) güvenliğini
+                                                                            Kurulan sinyalizasyon cihaz ve ekipmanlarının fiziki güvenliğinin sağlanmasına yönelik
+                                          sağlamak                  D.4.2
+                                                                            önlemleri teknik talimatlara göre alır/ alınmasını sağlar.
+
+                                                                            Sinyalizasyon için gerekli yol çizgilerinin ve trafik levhalarının tam olup olmadığını
+                                                                    D.5.1
+                                                                            kontrol ederek eksiklik varsa ilgilileri bilgilendirir.
+
+                                                                    D.5.2   Kullanılacak sinyalizasyon sistemine uygun bilişim altyapısını oluşturur.
+
+                                                                    D.5.3   Kavşak kontrol cihazına grup sayısına göre oto kartı takar.
+  D                               D.5     Sinyalizasyon sistemini           Kavşak kontrol cihazına besleme ünitesi ve programı yüklenmiş merkezi işlem birimi
+       Sinyalizasyon sistemi                                        D.5.4
+                                          aktif hale getirmek               (CPU) ana kartını yerleştirir.
+       kurulumu yapmak
+                                                                    D.5.5   Kabloları numaralandırmaya göre direklerle ilişkilendirir.
+
+                                                                    D.5.6   Gruplara sıra ile enerji vererek ışıkların projeye uygun olarak çalışmasını kontrol eder.
+
+                                                                    D.5.7   Kontrol sonucu sistemi çalıştırır.
+
+                                          Şebekenin                 D.6.1   Enerjilendirme için ön hazırlık işlemlerini yapar/yapılmasını sağlar.
+                                          enerjilendirilmesine
+                                  D.6                                       Kurulacak şebekenin enerjilendirilmesine yönelik taleple ilgili prosedürleri ilgili birime
+                                          yönelik işlemleri         D.6.2
+                                                                            ileterek takibini yapar.
+                                          yürütmek
+                                                                    D.6.3   Enerjinin şebekeye verilmesine yönelik teknik işlemleri prosedürlere göre gerçekleştirir.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2019                                                                                                             Sayfa 13
+
+Trafik İşaretleri Sinyalizasyon Operatörü (Seviye 5)                                                                19UMS0715-5 / 06.02.2019 /00
+Ulusal Meslek Standardı                                                                                             Referans Kodu / Onay Tarihi / Rev. No
+
+            Görevler                          İşlemler                                                      Başarım Ölçütleri
+
+ Ko
+                  Adı             Kod                Adı              Kod                                             Açıklama
+ d
+                                                                              Sinyalizasyon noktalarında ilgili tarafla eşgüdümlü olarak izleme ekipmanlarının fiziki
+                                                                      E.1.1
+                                                                              kontrollerini yapar.
+                                          Sinyalizasyon sisteminin
+                                  E.1                                         İlgili tarafla eşgüdümlü olarak sistemlerinin konfigürasyonları ve işlevselliğine dair
+                                          denetimini yapmak           E.1.2
+                                                                              kontrolleri yapar.
+
+                                                                      E.1.3   Denetim sonucu belirlediği uygunsuzlukları ilgili birimlere bildirir.
+
+                                                                              Sinyalizasyon ekipmanlarının teknik kontrollerini kriterlerine göre yaparak
+                                                                      E.2.1
+                                                                              uygunsuzluklarının giderilmesini sağlar.
+                                          Sinyalizasyon
+                                  E.2     ekipmanlarının
+       Sinyalizasyon sisteminin                                       E.2.2   Sinyalizasyon ekipmanlarının işlevsellik kontrollerini yapar/yapılmasını sağlar.
+                                          işlevsellik kontrollerini
+  E    bakım ve onarımını                 yapmak
+       yapmak                                                         E.2.3   Kontrol sonucu giderilemeyen uygunsuzlukları ilgili birimlere bildirir.
+
+                                                                      E.3.1   Sistemden kaynaklanan kablo kopması ve kartın yanması gibi arıza durumlarını belirler.
+
+                                                                              Arızanın nedenine göre kart değiştirme, lamba değiştirme, kablo değiştirme gibi
+                                                                      E.3.2
+                                  E.3     Arıza durumlarına                   yöntemlerle arızayı giderir.
+                                          müdahale etmek
+                                                                      E.3.3   Sinyalizasyon sistemini çalıştırarak bakım ve arıza giderme kontrolünü yapar.
+
+                                                                      E.3.4   Yürüttüğü bakım ve onarım işlemlerini kayıt altına alır.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2019                                                                                                               Sayfa 14
+
+Trafik İşaretleri Sinyalizasyon Operatörü (Seviye 5)                                                                19UMS0715-5 / 06.02.2019 /00
+Ulusal Meslek Standardı                                                                                             Referans Kodu / Onay Tarihi / Rev. No
+
+            Görevler                         İşlemler                                                    Başarım Ölçütleri
+
+ Kod              Adı              Kod             Adı            Kod                                               Açıklama
+
+                                                                  F.1.1   Sektörel gelişmeleri ve gelişim sağlayan aktiviteleri takip eder.
+                                         Kişisel mesleki
+                                   F.1
+                                         gelişimini sağlamak              Kariyer hedeflerine yönelik eğitimler, çalışmalar ve faaliyetlere katılarak mesleki
+                                                                  F.1.2
+                                                                          portföyünü geliştirir.
+       Mesleki gelişim                                                    Alanı ile ilgili konularda, iş süreçlerinde tespit ettiği ihtiyaçlara göre iş başı
+  F                                                               F.2.1
+       çalışmalarına katılmak                                             eğitimlerinin içerik ve programlarının oluşturulmasında öneriler verir.
+                                   F.2   İş başı eğitimi vermek
+                                                                  F.2.2   Eğitim ve yetiştirme faaliyetlerini amaç ve programlarına göre gerçekleştirir.
+
+                                                                  F.2.3   Yeni elemanların yetişmeleri ve yetkinleşmelerine iş süreçlerinde destek verir.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2019                                                                                                               Sayfa 15
+
+Trafik İşaretleri Sinyalizasyon Operatörü (Seviye 5)                    19UMS0715-5 / 06.02.2019 /00
+Ulusal Meslek Standardı                                          Referans Kodu / Onay Tarihi / Rev. No
+
+3.2. Kullanılan Araç, Gereç ve Ekipman
+
+1.  Alet takımı/çantası (anahtar setleri, tornavida setleri, alyen setleri, çeşitli penseler gibi)
+2.  Çeşitli merdivenler
+3.  Dürbün
+4.  GPS cihazı
+5.  Harita programları
+6.  IT araçları (Bilgisayar ve donanımları, projeksiyon gibi)
+7.  İkaz/takip/uyarı (alarm) sistemi yazılımları
+8.  İletişim sistem ve cihazları (telekonferans donanımları, telefon gibi)
+9.  KKD (saha çalışmalarında; tam vücut tipi emniyet kemeri, kask, eldiven, kaydırmaz
+    ayakkabı, saha iş kıyafeti, koruyucu gözlük, halat gibi)
+10. Kurulum akış süreçlerine dair yazılım programları
+11. Ofis donanımları ve programları
+12. Pusula
+13. Taşıt aracı
+14. Test ve ölçüm cihazları (avometre, trafik üretici, site master, OTDR, Fiber ek cihazı,
+    eternet tester, PDA, test telefonları gibi)
+
+3.3. Bilgi ve Beceriler
+
+1.  Acil durumlarda uygulanacak talimatlar bilgisi
+2.  Altyapı sisteminin/yer altı kablolama sisteminin kurulumu becerisi
+3.  Altyapı sisteminin/yer altı kablolama sisteminin kurulumunda dikkat edilecek unsurlar ve
+    izlenecek adımlar bilgisi
+4. Ekip planlamasında dikkat edilecek unsurlar bilgisi
+5. Işık/sinyalizasyon sürelerini ayarlamada kullanılan araç, gereç ve ekipmanlar hakkında
+    bilgi
+6. Işık/sinyalizasyon sürelerini ayarlamada kullanılan araç, gereç ve ekipmanların seçimi ve
+    kullanımı becerisi
+7. Işık/sinyalizasyon sürelerinin belirlenmesi becerisi
+8. Işık/sinyalizasyon sürelerinin belirlenmesinde dikkat edilecek unsurlar bilgisi
+9. İş planına ve eleman yetkinliklerine göre ekip planını yapma becerisi
+10. İş planını performans hedeflerini karşılayacak şekilde yapma becerisi
+11. İş planının yapılmasında dikkate edilecek hususlar ve izlenecek adımlar bilgisi
+12. İş süreçlerinde tutulacak kayıtlar bilgisi
+13. İş süreçlerinde yapılacak raporlamalar bilgisi
+14. İşleme uygun kişisel koruyucu donanımın belirlenmesi ve kullanılması becerisi
+15. İşlemler sırasında kullanılacak kişisel koruyucu donanımlar bilgisi
+16. İzleme ekipmanlarının fiziki kontrollerinin yapılmasında dikkat edilecek unsurlar bilgisi
+17. İzleme ekipmanlarının fiziki kontrolü becerisi
+18. Kavşağın sinyalizasyon sistemine uygunluğunun belirlenmesi amacıyla yapılacak
+    kontroller bilgisi
+19. Kavşağın sinyalizasyon sistemine uygunluğunun kontrolü becerisi
+
+© Mesleki Yeterlilik Kurumu, 2019                                                           Sayfa 16
+
+Trafik İşaretleri Sinyalizasyon Operatörü (Seviye 5)          19UMS0715-5 / 06.02.2019 /00
+Ulusal Meslek Standardı                                     Referans Kodu / Onay Tarihi / Rev. No
+
+20. Kavşak kontrol cihazının kurulumu becerisi
+21. Kavşak kontrol cihazının kurulumu için yer seçiminde dikkat edilecek unsurlar bilgisi
+22. Kavşak kontrol cihazının kurulumu işlemlerinde izlenecek adımlar bilgisi
+23. Kavşak sinyalizasyon sistemi krokisinde yer alacak unsurlar ve bu unsurların karşılaması
+    gereken özellikler bilgisi
+24. Kavşak sinyalizasyon sistemi kurulum planının hazırlanması becerisi
+25. Kayıt işlemlerini prosedürlere göre yürütme becerisi
+26. Kontroller sonucu tespit edilecek olası ihtiyaçlar bilgisi
+27. Kurulum çalışmalarında kullanılacak malzeme, araç-gereç ve materyal bilgisi
+28. Kurulum çalışmalarında kullanılacak malzeme, araç-gereç ve materyal ihtiyacı belirleme
+    ve temin etme becerisi
+29. Kurulum çalışmalarında kullanılacak malzeme, araç-gereç ve materyalin işlevsellik
+    kontrolleri becerisi
+30. Kurulum işlemlerinde bilgi güvenliği ile ilgili mevzuat ve prosedürler bilgisi
+31. Kurulum işlemlerinde cihaz ve ekipmanlarının fiziki güvenliğinin sağlanması becerisi
+32. Kurulum işlemlerini mevzuata uygun gerçekleştirme becerisi
+33. Özel uygulamalar için yolun sinyalizasyon işlemine uygunluğunun belirlenmesi becerisi
+34. Performans hedefleri bilgisi
+35. Raporlamaları prosedürlere göre yapma becerisi
+36. Sinyalizasyon ekipmanlarının işlevsellik kontrollerinin yapılmasında dikkat edilecek
+    hususlar bilgisi
+37. Sinyalizasyon ekipmanlarının işlevsellik kontrolü becerisi
+38. Sinyalizasyon ekipmanlarının kurulumu becerisi
+39. Sinyalizasyon ekipmanlarının sahadaki yerleri belirlenirken dikkat edilecek unsurlar
+    bilgisi
+40. Sinyalizasyon ekipmanlarının sahadaki yerlerine yerleştirilmesinde izlenecek adımlar
+    bilgisi
+41. Sinyalizasyon ekipmanlarının teknik kontrollerinin yapılmasında dikkat edilecek hususlar
+    bilgisi
+42. Sinyalizasyon ekipmanlarının teknik kontrolü becerisi
+43. Sinyalizasyon işlemleri ile ilgili mevzuat bilgisi
+44. Sinyalizasyon sistem türünün belirlenmesi becerisi
+45. Sinyalizasyon sistemi seçiminde dikkat edilecek unsurlar hakkında bilgi
+46. Sinyalizasyon sistemi türleri hakkında bilgi
+47. Sinyalizasyon sisteminde meydana gelen arızalar ve arızaların giderilmesi bilgisi
+48. Sinyalizasyon sisteminde meydana gelen arızaların giderilmesi becerisi
+49. Sinyalizasyon sisteminin aktif hale getirilmesi becerisi
+50. Sinyalizasyon sisteminin aktif hale getirilmesinde dikkat edilecek unsurlar bilgisi
+51. Sinyalizasyon sisteminin aktif hale getirilmesinde kullanılan araç, gereç ve ekipmanlar
+    hakkında bilgi
+52. Sinyalizasyon sisteminin aktif hale getirilmesinde kullanılan araç, gereç ve ekipmanların
+    seçimi ve kullanımı becerisi
+53. Sinyalizasyon sisteminin içeriğine göre iş planını hazırlama becerisi
+
+
+© Mesleki Yeterlilik Kurumu, 2019                                                   Sayfa 17
+
+Trafik İşaretleri Sinyalizasyon Operatörü (Seviye 5)          19UMS0715-5 / 06.02.2019 /00
+Ulusal Meslek Standardı                                     Referans Kodu / Onay Tarihi / Rev. No
+
+54. Sinyalizasyon sistemlerinde meydana gelen uygunsuzluklar ve uygunsuzlukların
+    giderilme yöntemleri bilgisi
+55. Sinyalizasyon sistemlerinin konfigürasyonları ve işlevselliğine dair kontroller bilgisi
+56. Sinyalizasyon sistemlerinin konfigürasyonları ve işlevselliğinin kontrolü becerisi
+57. Şebekenin enerjilendirilmesi işlemleri esnasında dikkat edilecek unsurlar bilgisi
+58. Şebekenin enerjilendirilmesi işlemlerinin yapılması becerisi
+59. Trafik işaretleri sinyalizasyon işlemleri esnasında uygulanacak çevre koruma önlemleri
+    bilgisi
+60. Trafik işaretleri sinyalizasyon işlemleri esnasında uygulanacak iş sağlığı ve güvenliği
+    kuralları bilgisi
+61. Trafik işaretleri sinyalizasyon işlemlerinde çevre koruma önlemlerinin uygulanması
+    becerisi
+62. Trafik işaretleri sinyalizasyon işlemlerinde iş sağlığı ve güvenliği kurallarının
+    uygulanması becerisi
+
+3.4. Tutum ve Davranışlar
+
+1. Acil ve stresli durumlarda soğukkanlı ve sakin olmak
+2. Amirlerine doğru ve zamanında bilgi aktarmak
+3. Araç, gereç ve ekipmanların kullanımına özen göstermek
+4. Çalışma zamanını iş emrine uygun şekilde etkili ve verimli kullanmak
+5. Çevre, kalite ve İSG mevzuatında yer alan düzenlemeleri benimsemek
+6. Çevreyi korumaya karşı duyarlı olmak
+7. Deneyimlerini iş arkadaşlarına aktarmak
+8. İşletme kaynaklarının kullanımı ve geri kazanım konusunda duyarlı olmak
+9. İşyeri çalışma prensiplerine uymak ve uyulmasını sağlamak
+10. İşyeri hiyerarşi ilişkisine uygun hareket etmek
+11. İşyeri prosedür ve talimatlarına uygun davranmak
+12. Kendisinin ve diğer kişilerin güvenliğini gözetmek
+13. Mesleki gelişim için araştırmaya istekli olmak
+14. Risk faktörleri konusunda duyarlı olmak
+15. Sorumluluklarını zamanında yerine getirmek
+16. Tehlike durumlarında ilgilileri bilgilendirmek
+17. Temizlik, düzen ve işyeri tertibine özen göstermek
+18. Vardiya değişimlerinde etkili, açık ve doğru şekilde bilgi paylaşmak
+19. Yeniliklere açık olmak ve değişen koşullara uyum sağlamak
+20. Zamanı etkin şekilde kullanmak
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2019                                                    Sayfa 18
+
+Trafik İşaretleri Sinyalizasyon Operatörü (Seviye 5)           19UMS0715-5 / 06.02.2019 /00
+Ulusal Meslek Standardı                                      Referans Kodu / Onay Tarihi / Rev. No
+
+4. ÖLÇME, DEĞERLENDİRME VE BELGELENDİRME
+
+Trafik İşaretleri Sinyalizasyon Operatörü (Seviye 5) ulusal meslek standardını esas alan ulusal
+yeterliliklere göre belgelendirme amacıyla yapılacak ölçme ve değerlendirme, gerekli şartların
+sağlandığı ölçme ve değerlendirme merkezlerinde yazılı ve/veya sözlü teorik ve uygulamalı
+olarak gerçekleştirilecektir.
+
+Ölçme ve değerlendirme yöntemi ile uygulama esasları bu meslek standardına göre
+hazırlanacak ulusal yeterliliklerde detaylandırılır. Ölçme ve değerlendirme ile belgelendirmeye
+ilişkin işlemler 15/10/2015 tarihli ve 29503 sayılı Resmî Gazete’de yayımlanan Mesleki
+Yeterlilik Kurumu Sınav, Ölçme, Değerlendirme ve Belgelendirme Yönetmeliği çerçevesinde
+yürütülür.
+
+
+
+
+© Mesleki Yeterlilik Kurumu, 2019                                                     Sayfa 19

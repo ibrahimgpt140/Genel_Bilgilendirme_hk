@@ -1,0 +1,39 @@
+---
+tur: Duyuru eki
+baslik: "ek_06122018.docx"
+duyuru: "Yurt Dışı İlaçlar Hakkında Duyuru"
+tarih: 2018-12-06
+kaynak: https://www.sgk.gov.tr/Download/DownloadFile?f=a01e6bd8-5e8e-4f85-8582-a73d29fe4bb4.docx&d=b38eff58-ef8b-48b9-838c-935e19565477
+sha256: 2b1509026cab9c2adf1ff72b09c1915cadda07755904ea42a9d9aa3872ec6bb8
+yontem: office_md
+alindi: 2026-12-22
+---
+
+# ek_06122018.docx
+
+KURUMCA YURTDIŞINDAN TEMİN EDİLECEK İLAÇ LİSTESİ
+
+|  |  |
+| --- | --- |
+|  | **İLAÇ ADI** |
+| **1** | SODIUM DICHLOROACETATE 50 G POWDER |
+| **2** | SODIUM DICHLOROACETAT 50 MG/ML 200 ML SUSP. |
+| **3** | REMODULIN 5 MG/ML 20 ML AMPUL |
+| **4** | REMODULIN ENJ.2,5 MG/ML 20 ML.AMPUL |
+| **5** | AMMONAPS 500 MG 250 TABLET |
+| **6** | AMMONAPS 940 MG/G 266 G GRANUL |
+| **7** | COMETRIQ 4 ADET 140 MG (7X80 MG KAPSÜL ve 21X20 MG KAPSÜL ) |
+| **8** | PREKUNIL 500 MG 550 TABLET |
+| **9** | MEXILETINE HCL 200 MG 100 CAPSULES |
+| **10** | MEXIL CAPSULE 200 MG 100 CAPSUL |
+| **11** | METALCAPTASE 150 MG 100 TABLET |
+| **12** | METALCAPTASE 300 MG 100 TABLET |
+| **13** | NEOPHE 685 MG 550 TABLET |
+| **14** | NEOFE 685 MG 550 TABLET |
+| **15** | NEOPHE POWDER 376,75 G |
+| **16** | NEOFE POWDER 377 GRAM |
+| **17** | THIOLA 100 MG 100 TABLET |
+| **18** | CAPTIMER 100 MG 50 DRJ. |
+| **19** | CAPTIMER 250 MG 100 DRJ. |
+| **20** | PRODETOXONE 1000 MG 1 IMPLANT PELLET |
+| **21** | NALPLANT 1000MG 1 IMPLANT PELLET |

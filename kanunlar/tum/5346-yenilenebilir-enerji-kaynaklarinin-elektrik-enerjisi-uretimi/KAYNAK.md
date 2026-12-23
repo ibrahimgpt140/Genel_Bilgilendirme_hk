@@ -6,9 +6,9 @@
 | Kaynak | https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5346&MevzuatTur=1&MevzuatTertip=5 |
 | Resmî Gazete | 18.05.2005 / 25819 |
 | Kabul | 10.05.2005 |
-| Alınma | 18.11.2026 (mevzuat.gov.tr güncel metni) |
+| Alınma | 22.12.2026 (mevzuat.gov.tr güncel metni) |
 | PDF | `kaynak-dosyalar/kanun-pdf/1.5.5346.pdf` |
-| SHA-256 | `f859ef32420d562173e272783cae992374af7488c2683a5879bc9feeb68a2ac5` |
+| SHA-256 | `d60fe91380265f70b115bad0ef35c5b64846a9e6f154b8b4fa76fbed7594627d` |
 | Madde bölme | bölündü |
 
 Bölme betiği çıktısı:

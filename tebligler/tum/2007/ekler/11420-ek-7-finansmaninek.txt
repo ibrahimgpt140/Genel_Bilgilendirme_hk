@@ -1,0 +1,142 @@
+KAYNAK: https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/9.5.11420-finansmaninek.xls
+ADI: 2008-2010 DÖNEMİ BÜTÇE ÇAĞRISI — EK: Finansmanın Ekonomik Sınıflandırması
+ANA BELGE: tebligler/tum/2007/11420-2008-2010-donemi-butce-cagrisi.txt
+TÜR: Tebliğ (diğer) eki
+RESMÎ GAZETE: 03.07.2007 / 26571
+ALINMA: 22.12.2026
+DÖNÜŞTÜRME: openpyxl/xlrd (hücre biçimine göre); şekil ve biçim için kaynak dosyaya bakınız
+DOSYA SHA-256: 2a468e152cebffefd0ea4823088ec81221f741dc9dcb11ea6c740d7b6c15ddc4
+
+## Sayfa: EK ES-6
+
+| S1 | S2 | S3 | S4 | S5 |
+|---|---|---|---|---|
+|  |  |  |  | EK: ES6 |
+| ANALİTİK BÜTÇE SINIFLANDIRMASI |  |  |  |  |
+| FİNANSMANIN EKONOMİK SINIFLANDIRMASI |  |  |  |  |
+| I | II | III | IV | FİNANSMANIN EKONOMİK SINIFLANDIRMASI |
+| 1 |  |  |  | İÇ BORÇLANMA |
+|  | 1 |  |  | TÜRK LİRASI TAHVİLLER |
+|  |  | 1 |  | Türk Lirası Tahviller |
+|  |  |  | 1 | İhraç |
+|  |  |  | 2 | Ödeme |
+|  | 2 |  |  | DÖVİZE ENDEKSLİ VE DÖVİZ CİNSİNDEN TAHVİLLER |
+|  |  | 1 |  | ABD Doları Cinsinden Tahviller |
+|  |  |  | 1 | İhraç |
+|  |  |  | 2 | Ödeme |
+|  |  |  | 3 | Kur Farkı |
+|  |  | 2 |  | Euro Cinsinden Tahviller |
+|  |  |  | 1 | İhraç |
+|  |  |  | 2 | Ödeme |
+|  |  |  | 3 | Kur Farkı |
+|  | 3 |  |  | TÜRK LİRASI BONOLAR |
+|  |  | 1 |  | Üç Aya Kadar Vadeli Türk Lirası Bonolar |
+|  |  |  | 1 | İhraç |
+|  |  |  | 2 | Ödeme |
+|  |  | 2 |  | Altı Aya Kadar Vadeli Türk Lirası Bonolar |
+|  |  |  | 1 | İhraç |
+|  |  |  | 2 | Ödeme |
+|  |  | 3 |  | Dokuz Aya Kadar Vadeli Türk Lirası Bonolar |
+|  |  |  | 1 | İhraç |
+|  |  |  | 2 | Ödeme |
+|  |  | 4 |  | Oniki Aya Kadar Vadeli Türk Lirası Bonolar |
+|  |  |  | 1 | İhraç |
+|  |  |  | 2 | Ödeme |
+|  | 4 |  |  | DÖVİZE ENDEKSLİ VE DÖVİZ CİNSİNDEN BONOLAR |
+|  |  | 1 |  | ABD Doları Cinsinden Bonolar |
+|  |  |  | 1 | İhraç |
+|  |  |  | 2 | Ödeme |
+|  |  |  | 3 | Kur Farkı |
+|  |  | 2 |  | Euro Cinsinden Bonolar |
+|  |  |  | 1 | İhraç |
+|  |  |  | 2 | Ödeme |
+|  |  |  | 3 | Kur  Farkı |
+|  | 5 |  |  | İSKONTO GİDERLERİ |
+|  |  | 1 |  | İç Borç İskontosu |
+|  |  |  | 1 | İhraç |
+|  |  |  | 2 | Ödeme |
+|  |  |  | 3 | Kur Farkı |
+|  | 6 |  |  | BAŞKA YERDE SINIFLANDIRILMAMIŞ UZUN VADELİ TAHVİLLER |
+|  | 7 |  |  | BAŞKA YERDE SINIFLANDIRILMAMIŞ KISA VADELİ TAHVİLLER |
+|  | 8 |  |  | MALİ KURULUŞLARDAN SAĞLANAN FİNANSMAN |
+|  |  | 1 |  | Bankalar |
+|  |  |  | 1 | Borçlanma |
+|  |  |  | 2 | Ödeme |
+|  |  | 2 |  | İller Bankası |
+|  |  |  | 1 | Borçlanma |
+|  |  |  | 2 | Ödeme |
+|  |  | 9 |  | Diğer Mali Kuruluşlar |
+|  |  |  | 1 | Borçlanma |
+|  |  |  | 2 | Ödeme |
+|  | 9 |  |  | DİĞER YÜKÜMLÜLÜKLER |
+|  |  | 9 |  | Diğer |
+|  |  |  | 1 | Borçlanma |
+|  |  |  | 2 | Ödeme |
+| 2 |  |  |  | DIŞ BORÇLANMA |
+|  | 1 |  |  | UZUN VADELİ TAHVİLLER |
+|  |  |  | 1 | İhraç |
+|  |  |  | 2 | Ödeme |
+|  |  |  | 3 | Kur Farkı |
+|  |  | 1 |  | ABD Doları Cinsinden Tahviller |
+|  |  |  | 1 | İhraç |
+|  |  |  | 2 | Ödeme |
+|  |  |  | 3 | Kur Farkı |
+|  |  | 2 |  | Euro Cinsinden Tahviller |
+|  |  |  | 1 | İhraç |
+|  |  |  | 2 | Ödeme |
+|  |  |  | 3 | Kur Farkı |
+|  |  | 3 |  | Dış Borç İskontosu |
+|  |  |  | 1 | İhraç |
+|  |  |  | 2 | Ödeme |
+|  |  |  | 3 | Kur Farkı |
+|  |  | 9 |  | Diğer Döviz Cinsinden Tahviller |
+|  |  |  | 1 | İhraç |
+|  |  |  | 2 | Ödeme |
+|  |  |  | 3 | Kur Farkı |
+|  | 3 |  |  | BAŞKA YERDE SINIFLANDIRILMAMIŞ UZUN VADELİ TAHVİLLER |
+|  | 4 |  |  | BAŞKA YERDE SINIFLANDIRILMAMIŞ KISA VADELİ TAHVİLLER |
+|  | 8 |  |  | MALİ KURULUŞLARDAN SAĞLANAN FİNANSMAN |
+|  |  | 1 |  | Bankalar |
+|  |  |  | 1 | Borçlanma |
+|  |  |  | 2 | Ödeme |
+|  |  |  | 3 | Kur Farkı |
+|  |  | 9 |  | Diğer Mali Kuruluşlar |
+|  |  |  | 1 | Borçlanma |
+|  |  |  | 2 | Ödeme |
+|  |  |  | 3 | Kur Farkı |
+|  | 9 |  |  | DİĞER YÜKÜMLÜLÜKLER |
+|  |  | 9 |  | Diğer |
+|  |  |  | 1 | Borçlanma |
+|  |  |  | 2 | Ödeme |
+|  |  |  | 3 | Kur Farkı |
+| 3 |  |  |  | LİKİDİTE AMAÇLI TUTULAN NAKİT, MEVDUAT VE MENKUL KIYMETLERDEKİ DEĞİŞİKLİKLER |
+|  | 1 |  |  | KASA |
+|  |  | 1 |  | Kasa |
+|  |  |  | 1 | Türk Lirası Cinsinden Kasa Nakti |
+|  |  |  | 2 | Döviz Cinsinden Kasa Nakti |
+|  | 2 |  |  | BANKALAR |
+|  |  | 1 |  | Bankalar |
+|  |  |  | 1 | Türk Lirası Cinsinden Banka Hesapları |
+|  |  |  | 2 | Döviz Cinsinden Banka Hesapları |
+|  | 3 |  |  | MENKUL KIYMETLER |
+|  |  | 1 |  | Hisse Senedi |
+|  |  |  | 1 | Kamu Sektörü Hisse Senetleri |
+|  |  |  | 2 | Özel Sektör Hisse Senetleri |
+|  |  | 2 |  | Bono |
+|  |  |  | 1 | Döviz Cinsinden Bonolar |
+|  |  |  | 2 | Türk Lirası Cinsinden Bonolar |
+|  |  | 3 |  | Tahvil |
+|  |  |  | 1 | Döviz Cinsinden Tahviller |
+|  |  |  | 2 | Türk Lirası Cinsinden Tahviller |
+|  |  | 9 |  | Diğer |
+|  |  |  | 1 | Senetler |
+|  |  |  | 2 | Kıymetli Madenler |
+|  |  |  | 9 | Diğer |
+| 4 |  |  |  | NET BORÇLANMA |
+|  | 0 |  |  | NET BORÇLANMA |
+|  |  | 0 |  | Net Borçlanma |
+|  |  |  | 0 | Net Borçlanma |
+| 5 |  |  |  | NET FİNANSMAN |
+|  | 0 |  |  | NET FİNANSMAN |
+|  |  | 0 |  | Net Finansman |
+|  |  |  | 0 | Net Finansman |

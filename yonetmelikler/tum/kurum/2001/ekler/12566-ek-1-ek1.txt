@@ -1,0 +1,66 @@
+KAYNAK: https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.12566%20ek1.xls
+ADI: EMNİYET GENEL MÜDÜRLÜĞÜ ÇOCUK ŞUBE MÜDÜRLÜĞÜ/BÜRO AMİRLİĞİ KURULUŞ, GÖREV VE ÇALIŞMA YÖNETMELİĞİ — EK: EK-1 için tıklayınız.
+ANA BELGE: yonetmelikler/tum/kurum/2001/12566-emniyet-genel-mudurlugu-cocuk-sube-mudurlugu-buro-amirligi-kurulus-gor.txt
+TÜR: Kurum yönetmeliği (diğer) eki
+RESMÎ GAZETE: 13.04.2001 / 24372
+ALINMA: 22.12.2026
+DÖNÜŞTÜRME: openpyxl/xlrd (hücre biçimine göre); şekil ve biçim için kaynak dosyaya bakınız
+DOSYA SHA-256: 44734bbb7bd306e247ee43bb2c26773a47b2a8fefe6935fdaeccf8ddb12fa9d5
+
+## Sayfa: Sayfa1
+
+| S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 |
+|---|---|---|---|---|---|---|---|---|---|
+|  |  |  |  |  |  |  | (Değişik:RG-2/11/2008-27042) |  |  |
+|  |  | ÇOCUK BİLGİ FORMU |  |  |  |  |  |  | EK-1 |
+|  |  | ÇOCUK HAKKINDAKİ BİLGİLER |  |  |  |  |  |  |  |
+|  | 1- T.C. Kimlik No     : |  |  |  |  |  |  |  |  |
+|  | 2- Adı Soyadı           : |  |  |  |  |  |  |  |  |
+|  | 3- Takma Adı           : |  |  |  |  |  |  |  |  |
+|  | 4- Baba Adı             : |  |  |  |  |  |  |  |  |
+|  | 5- Ana Adı               : |  |  |  |  |  |  |  |  |
+|  | 6- Cinsiyeti              : | 1.Erkek |  |  | 2-Kız | 2-Kız |  |  |  |
+|  | 7- Doğum Tarihi       : |  |  |  |  |  |  |  |  |
+|  | 8-Doğum Yeri          : | 1-İl………………… |  |  |  | 2.İlçe |  |  |  |
+|  | 9-Nüf. Kay. Ol. Yer. : | 1-İl………………… |  |  |  | 2.İlçe |  |  |  |
+|  | 10-Cilt/AileSıraNo/Sıra No: | 1……..2……….3…… |  |  |  | 3-Mah./Köy: |  |  |  |
+|  | 11-Uyruğu                : |  |  |  |  |  |  |  |  |
+|  | 12-Mesleği               : |  |  |  |  |  |  |  |  |
+|  | 13-Öğrenimi             : |  |  |  |  |  |  |  |  |
+|  | 14-En Son İkameti    : |  |  |  |  |  |  |  |  |
+|  | 15-Engelli Olup Olmadığı | 1-Engelli |  |  |  | 2-Engelli Değil |  |  |  |
+|  | 16.Engelli İse | 1-Fiziksel |  |  |  | 2-Zihinsel |  |  |  |
+|  | 17-Halen Kimlerle birlikte veya | 1Öz Anne |  |  |  | 8-Tanıdık |  |  |  |
+|  | nerede yaşadığı(Hane halkında | 2-Üvey Anne |  |  |  | 9-Tek başına |  |  |  |
+|  | bulunan tüm fertler ayrı ayrı | 3-Öz baba |  |  |  | 10-Arkadaş |  |  |  |
+|  | işaretlenecek) | 4-Üvey baba |  |  |  | 11-Yetiş.Yurdu |  |  |  |
+|  |  | 5-Kardeş |  |  |  | 12-Sokakta |  |  |  |
+|  |  | 6-Yakın akraba |  |  |  | 13-Diğer(     ) |  |  |  |
+|  |  | 7-Uzak akraba |  |  |  | ................................................... |  |  |  |
+|  | 18-Bağımlılık yapan herhangi | 1-Kullanıyor |  |  |  |  |  |  |  |
+|  | bir madde(alkol,uyuşturucu, |  |  |  |  | 3-Kullanılan madde veya maddelerin cinsi |  |  |  |
+|  | uyarıcı,uçucu,çözücü ve ilaç | 2-Kullanmıyor |  |  |  | ………………………………………………………. |  |  |  |
+|  | gibi) kullanıp kullanmadığı |  |  |  |  |  |  |  |  |
+|  | 19-Daha önce güvenlik birimine | 1-Geldi |  |  |  | 3-Geldi ise kaç defa:.................................... |  |  |  |
+|  | geldi ise kaç defa ve geliş ned. |  |  |  |  | 4-Geliş nedeni        :.................................... |  |  |  |
+|  |  | 2-Gelmedi |  |  |  |  |  |  |  |
+|  | 20-Güvenlik birimine şu anki | 1-Durumu Şüpheli |  |  |  | 5-Terk |  |  |  |
+|  | geliş nedeni(Bu sorununcebabı | 2-Evden Kaçma |  |  |  | 6-Buluntu |  |  |  |
+|  | suçisnadı ise aşağıdakisoruları | 3-Kayıp |  |  |  | 7-Mağdur |  |  |  |
+|  | cevaplayınız) | 4-Suç isnadı |  |  |  | 8-Diğer |  |  |  |
+|  | 21-İsnat edilen suçun adı/tarihi | 1………………………………………………………. |  |  |  |  |  | 2……………………………………… |  |
+|  | 22-İsnat edilen suçun işlenişi | 1-Tek Başına |  | 2Planlamadan fazlakişiyle |  |  |  |  |  |
+|  |  |  |  | 3Planlayarak fazla kişiyle |  |  |  |  |  |
+|  | 23-İsnat edilen suçun işlenişine | 1-Adı Soyadı |  |  |  | 2-Yakınlık Derecesi |  |  |  |
+|  | iştirak eden varsa |  |  |  |  |  |  |  |  |
+|  | 24-İsnat edilen bu suçla ilgili | 1-Edildi |  |  |  |  |  |  |  |
+|  | olarak adli mercilere sevk |  |  |  |  |  |  |  |  |
+|  |  | 2-Edilmedi |  |  |  |  |  |  |  |
+|  | 25-Teslim edildiği yer | 1-Ailesi |  |  |  | 3-Diğer |  |  | Cumhuriyet B.Savcılığı |
+|  |  | 2-Kurum |  |  |  |  |  |  |  |
+|  | 26-Teslim edildiği tarih |  |  |  |  |  |  |  |  |
+|  | EŞLEMİ YAPAN BİRİM HAKKINDAKİ BİLGİLER | İŞLEMİ YAPAN | BİRİM HAKKINDAKİ BİLGİLER |  |  |  |  |  |  |
+|  | İşlemi Yapan Birim        :                                                                 İşlemi Yapan |  |  |  |  | İşlemi Yapan |  |  |  |
+|  | Amirin Adı Soyadı         : |  |  |  |  | Memurun Adı Soyadı |  |  | : |
+|  | İmzası |  |  |  |  | İmzası |  |  | : |
+| Ek-1 Emniyet Genel Müdürlüğü Çocuk Şube Müdürlüğü / Büro Amirliği Kuruluş Görev ve Sorumlulukları Yönetmeliği Ekidir. |  |  |  |  |  |  |  |  |  |

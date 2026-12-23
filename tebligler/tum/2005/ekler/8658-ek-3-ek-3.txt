@@ -1,0 +1,333 @@
+KAYNAK: https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/9.5.8658-Ek-3.xls
+ADI: 2005 MALİ YILI BÜTÇE UYGULAMA TALİMATI (Sıra No: 11) — EK: FONKSİYONEL KODLAR
+ANA BELGE: tebligler/tum/2005/8658-2005-mali-yili-butce-uygulama-talimati-sira-no-11.txt
+TÜR: Tebliğ (diğer) eki
+RESMÎ GAZETE: 30.05.2005 / 25830
+ALINMA: 22.12.2026
+DÖNÜŞTÜRME: openpyxl/xlrd (hücre biçimine göre); şekil ve biçim için kaynak dosyaya bakınız
+DOSYA SHA-256: 40f1f09e2df4bd7f3cc224d948f7c6e3394a7ca8a0d64fcea31d612e4e2b5f73
+
+## Sayfa: BİRİNCİ DÜZEY
+
+| S1 | S2 | S3 |
+|---|---|---|
+| EK 3 / a |  |  |
+| ANALİTİK BÜTÇE SINIFLANDIRMASI |  |  |
+| BİRİNCİ DÜZEY FONKSİYONEL KODLAR |  |  |
+|  | FONKSİYONEL SINIFLANDIRMA | GFS Kodu |
+| I |  | I |
+| 1 | GENEL KAMU HİZMETLERİ | 1 |
+| 2 | SAVUNMA HİZMETLERİ | 2 |
+| 3 | KAMU DÜZENİ VE GÜVENLİK HİZMETLERİ | 3 |
+| 4 | EKONOMİK İŞLER VE HİZMETLER | 4 |
+| 5 | ÇEVRE KORUMA HİZMETLERİ | 5 |
+| 6 | İSKAN VE TOPLUM REFAHI HİZMETLERİ | 6 |
+| 7 | SAĞLIK HİZMETLERİ | 7 |
+| 8 | DİNLENME, KÜLTÜR VE DİN HİZMETLERİ | 8 |
+| 9 | EĞİTİM HİZMETLERİ | 9 |
+| 10 | SOSYAL GÜVENLİK VE SOSYAL YARDIM HİZMETLERİ | 10 |
+
+## Sayfa: İKİNCİ DÜZEY
+
+| S1 | S2 | S3 | S4 | S5 |
+|---|---|---|---|---|
+| EK 3 / b |  |  |  |  |
+| ANALİTİK BÜTÇE SINIFLANDIRMASI |  |  |  |  |
+| İKİNCİ DÜZEY FONKSİYONEL KODLAR |  |  |  |  |
+| I | II | FONKSİYONEL SINIFLANDIRMA | GFS Kodu |  |
+|  |  |  | I | II |
+| 1 |  | GENEL KAMU HİZMETLERİ | 1 |  |
+|  | 1 | Yasama ve Yürütme Organları,  Finansal ve Mali İşler, Dışişleri Hizmetleri |  | 1 |
+|  | 2 | Dış Ekonomik Yardım Hizmetleri |  | 2 |
+|  | 3 | Genel Hizmetler |  | 3 |
+|  | 4 | Temel Araştırma Hizmetleri |  | 4 |
+|  | 5 | Borç Yönetimi Hizmetleri |  | 7 |
+|  | 6 | Genel Nitelikli Transferlere İlişkin Hizmetler |  | 8 |
+|  | 8 | Genel Kamu Hizmetlerine İlişkin Araştırma ve Geliştirme Hizmetleri |  | 5 |
+|  | 9 | Sınıflandırmaya Girmeyen Genel Kamu Hizmetleri |  | 6 |
+| 2 |  | SAVUNMA HİZMETLERİ | 2 |  |
+|  | 1 | Askeri  Savunma Hizmetleri |  | 1 |
+|  | 2 | Sivil Savunma Hizmetleri |  | 2 |
+|  | 3 | Dış Askeri Yardım Hizmetleri |  | 3 |
+|  | 8 | Savunmaya İlişkin Araştırma ve Geliştirme Hizmetleri |  | 4 |
+|  | 9 | Sınıflandırmaya Girmeyen Savunma Hizmetleri |  | 5 |
+| 3 |  | KAMU DÜZENİ VE GÜVENLİK HİZMETLERİ | 3 |  |
+|  | 1 | Güvenlik Hizmetleri |  | 1 |
+|  | 2 | Yangından Korunma Hizmetleri |  | 2 |
+|  | 3 | Mahkeme Hizmetleri |  | 3 |
+|  | 4 | Cezaevi İdaresi Hizmetleri |  | 4 |
+|  | 8 | Kamu Düzeni ve Güvenliğe İlişkin Araştırma ve Geliştirme Hizmetleri |  | 5 |
+|  | 9 | Sınıflandırmaya Girmeyen Kamu Düzeni ve Güvenlik Hizmetleri |  | 6 |
+| 4 |  | EKONOMİK İŞLER VE HİZMETLER | 4 |  |
+|  | 1 | Genel Ekonomik İşler ve Hizmetler |  | 1 |
+|  | 2 | Tarım, Ormancılık, Balıkçılık ve Avcılık Hizmetleri |  | 2 |
+|  | 3 | Yakıt ve Enerji Hizmetleri |  | 3 |
+|  | 4 | Madencilik, İmalat ve İnşaat Hizmetleri |  | 4 |
+|  | 5 | Ulaştırma Hizmetleri |  | 5 |
+|  | 6 | İletişim Hizmetleri |  | 6 |
+|  | 7 | Diğer Endüstriler |  | 7 |
+|  | 8 | Ekonomik Faaliyetlere İlişkin Araştırma ve Geliştirme Hizmetleri |  | 8 |
+|  | 9 | Sınıflandırmaya Girmeyen Ekonomik İşler ve Hizmetler |  | 9 |
+| 5 |  | ÇEVRE KORUMA HİZMETLERİ | 5 |  |
+|  | 1 | Atık Yönetimi Hizmetleri |  | 1 |
+|  | 2 | Atık Su Yönetimi Hizmetleri |  | 2 |
+|  | 3 | Kirliliğin Azaltılması Hizmetleri |  | 3 |
+|  | 4 | Doğal Ortamın ve Bio Çeşitliliğin Korunması |  | 4 |
+|  | 8 | Çevre Korumaya İlişkin Araştırma ve Geliştirme Hizmetleri |  | 5 |
+|  | 9 | Sınıflandırmaya Girmeyen Çevre Koruma Hizmetleri |  | 6 |
+| 6 |  | İSKAN VE TOPLUM REFAHI HİZMETLERİ | 6 |  |
+|  | 1 | İskan İşleri ve Hizmetleri |  | 1 |
+|  | 2 | Toplum Refahı Hizmetleri |  | 2 |
+|  | 3 | Su Temini İşleri ve Hizmetleri |  | 3 |
+|  | 4 | Sokak ve Caddelerin Aydınlatılması Hizmetleri |  | 4 |
+|  | 8 | İskan ve Toplum Refahına İlişkin Araştırma ve Geliştirme Hizmetleri |  | 5 |
+|  | 9 | Sınıflandırmaya Girmeyen İskan ve Toplum Refahı Hizmetleri |  | 6 |
+| 7 |  | SAĞLIK HİZMETLERİ | 7 |  |
+|  | 1 | Tıbbi Ürünler, Cihaz ve Ekipmanlara İlişkin  İşler ve Hizmetler |  | 1 |
+|  | 2 | Ayakta Yürütülen Tedavi Hizmetleri |  | 2 |
+|  | 3 | Hastane İşleri ve Hizmetleri |  | 3 |
+|  | 4 | Halk Sağlığı hizmetleri |  | 4 |
+|  | 8 | Sağlık Hizmetlerine İlişkin Araştırma ve Geliştirme Hizmetleri |  | 5 |
+|  | 9 | Sınıflandırmaya Girmeyen Sağlık Hizmetleri |  | 6 |
+| 8 |  | DİNLENME, KÜLTÜR VE DİN HİZMETLERİ | 8 |  |
+|  | 1 | Dinlenme ve Spor Hizmetleri |  | 1 |
+|  | 2 | Kültür Hizmetleri |  | 2 |
+|  | 3 | Yayın ve Yayım Hizmetleri |  | 3 |
+|  | 4 | Din Hizmetleri |  | 4 |
+|  | 8 | Dinlenme Kültür ve Din Hizmetlerine İlişkin Araştırma ve Geliştirme Hizmetleri |  | 5 |
+|  | 9 | Sınıflandırmaya Girmeyen Dinlenme, Kültür ve Din Hizmetleri |  | 6 |
+| 9 |  | EĞİTİM HİZMETLERİ | 9 |  |
+|  | 1 | Okul Öncesi Eğitim ve İlköğretim Hizmetleri |  | 1 |
+|  | 2 | Ortaöğretim Hizmetleri |  | 2 |
+|  | 3 | Ortaöğretim Sonrası Mesleki Eğitim Hizmetleri |  | 3 |
+|  | 4 | Yükseköğretim Hizmetleri |  | 4 |
+|  | 5 | Seviyeye Göre Sınıflandırılamayan Eğitim Hizmetleri |  | 5 |
+|  | 6 | Eğitime Yardımcı Hizmetler |  | 6 |
+|  | 8 | Eğitime İlişkin Araştırma ve Geliştirme Hizmetleri |  | 7 |
+|  | 9 | Sınıflandırmaya Girmeyen Eğitim Hizmetleri |  | 8 |
+| 10 |  | SOSYAL GÜVENLİK VE SOSYAL YARDIM HİZMETLERİ | 10 |  |
+|  | 1 | Hastalık ve Malullük Yardım Hizmetleri |  | 1 |
+|  | 2 | Yaşlılık Yardımı Hizmetleri |  | 2 |
+|  | 3 | Dul ve Yetim Aylığı Hizmetleri |  | 3 |
+|  | 4 | Aile ve Çocuk Yardımı Hizmetleri |  | 4 |
+|  | 5 | İşsizlik Yardımı Hizmetleri |  | 5 |
+|  | 6 | İskan Yardımı Hizmetleri |  | 6 |
+|  | 7 | Sosyal Güvenliği Bulunmayanlara Sağlanan Hizmetler |  | 7 |
+|  | 8 | Sosyal Güvenlik ve Sosyal Yardımlara İlişkin Araştırma ve Geliştirme Hizmetleri |  | 8 |
+|  | 9 | Sınıflandırmaya Girmeyen Sosyal Güvenlik ve Sosyal Yardım Hizmetleri |  | 9 |
+
+## Sayfa: ÜÇÜNCÜ DÜZEY
+
+| S1 | S2 | S3 | S4 |
+|---|---|---|---|
+| EK 3 / c |  |  |  |
+| ANALİTİK BÜTÇE SINIFLANDIRMASI |  |  |  |
+| ÜÇÜNCÜ DÜZEY FONKSİYONEL KODLAR |  |  |  |
+| I | II | III | FONKSİYONEL SINIFLANDIRMA |
+| 1 |  |  | GENEL KAMU HİZMETLERİ |
+|  | 1 |  | Yasama ve Yürütme Organları,  Finansal ve Mali işler, Dışişleri Hizmetleri |
+|  |  | 1 | Yasama ve yürütme organları hizmetleri |
+|  |  | 2 | Finansal ve mali işler ve hizmetler |
+|  |  | 3 | Dışişleri hizmetleri |
+|  |  | 9 | Sınıflandırmaya girmeyen yasama ve yürütme organları, finansal ve mali işler, dışişleri hizmetleri |
+|  | 2 |  | Dış Ekonomik Yardım Hizmetleri |
+|  |  | 1 | Gelişmekte olan ülkelere yapılan ekonomik yardım hizmetleri |
+|  |  | 2 | Uluslararası kuruluşlar aracılığı ile yapılan ekonomik yardım hizmetleri |
+|  |  | 9 | Sınıflandırmaya girmeyen dış ekonomik yardım hizmetleri |
+|  | 3 |  | Genel Hizmetler |
+|  |  | 1 | Genel personel hizmetleri |
+|  |  | 2 | Genel planlama ve istatistik hizmetleri |
+|  |  | 9 | Diğer genel hizmetler |
+|  | 4 |  | Temel Araştırma Hizmetleri |
+|  |  | 1 | Doğal bilimler, mühendislik ve teknoloji konusundaki temel araştırma hizmetleri |
+|  |  | 2 | Sosyal  ve beşeri bilimler konusundaki temel araştırma hizmetleri |
+|  |  | 3 | Çok branşlı temel araştırma hizmetleri |
+|  |  | 9 | Sınıflandırmaya girmeyen temel araştırma hizmetleri |
+|  | 5 |  | Borç Yönetimi Hizmetleri |
+|  |  | 0 | Borç yönetimi hizmetleri |
+|  | 6 |  | Genel Nitelikli Transferlere İlişkin Hizmetler |
+|  |  | 0 | Genel nitelikli transferlere ilişkin hizmetler |
+|  | 8 |  | Genel Kamu Hizmetlerine İlişkin Araştırma ve Geliştirme Hizmetleri |
+|  |  | 8 | Genel Kamu Hizmetlerine İlişkin Araştırma ve Geliştirme Hizmetleri |
+|  | 9 |  | Sınıflandırmaya Girmeyen Genel Kamu Hizmetleri |
+|  |  | 9 | Sınıflandırmaya girmeyen genel kamu hizmetleri |
+| 2 |  |  | SAVUNMA HİZMETLERİ |
+|  | 1 |  | Askeri  Savunma Hizmetleri |
+|  |  | 0 | Askeri  savunma hizmetleri |
+|  | 2 |  | Sivil Savunma Hizmetleri |
+|  |  | 0 | Sivil savunma hizmetleri |
+|  | 3 |  | Dış Askeri Yardım Hizmetleri |
+|  |  | 0 | Dış askeri yardım hizmetleri |
+|  | 8 |  | Savunmaya İlişkin Araştırma ve Geliştirme Hizmetleri |
+|  |  | 8 | Savunmaya ilişkin araştırma ve geliştirme hizmetleri |
+|  | 9 |  | Sınıflandırmaya Girmeyen Savunma Hizmetleri |
+|  |  | 9 | Sınıflandırmaya girmeyen savunma hizmetleri |
+| 3 |  |  | KAMU DÜZENİ VE GÜVENLİK HİZMETLERİ |
+|  | 1 |  | Güvenlik Hizmetleri |
+|  |  | 1 | Genel güvenlik hizmetleri |
+|  |  | 2 | Adli güvenlik hizmetleri |
+|  |  | 3 | Trafik güvenliği hizmetleri |
+|  |  | 4 | Kurumsal güvenlik hizmetleri |
+|  |  | 9 | Sınıflandırmaya girmeyen güvenlik hizmetleri |
+|  | 2 |  | Yangından Korunma Hizmetleri |
+|  |  | 0 | Yangından korunma hizmetleri |
+|  | 3 |  | Mahkeme Hizmetleri |
+|  |  | 1 | Yüksek mahkeme hizmetleri |
+|  |  | 2 | Adli mahkeme hizmetleri |
+|  |  | 3 | İdari mahkeme hizmetleri |
+|  |  | 4 | Tahkim kurulları ve ombudsmanlık vb. hizmetleri |
+|  |  | 9 | Diğer mahkeme hizmetleri |
+|  | 4 |  | Cezaevi İdaresi Hizmetleri |
+|  |  | 0 | Cezaevi idaresi hizmetleri |
+|  | 8 |  | Kamu Düzeni ve Güvenliğe İlişkin Araştırma ve Geliştirme Hizmetleri |
+|  |  | 8 | Kamu düzeni ve güvenliğe ilişkin araştırma ve geliştirme hizmetleri |
+|  | 9 |  | Sınıflandırmaya Girmeyen Kamu Düzeni ve Güvenlik Hizmetleri |
+|  |  | 9 | Sınıflandırmaya girmeyen kamu düzeni ve güvenlik hizmetleri |
+| 4 |  |  | EKONOMİK İŞLER VE HİZMETLER |
+|  | 1 |  | Genel Ekonomik İşler ve Hizmetler |
+|  |  | 1 | Genel ekonomik ve ticari  işler ve hizmetler |
+|  |  | 2 | İşgücü işleri ve hizmetleri |
+|  | 2 |  | Tarım, Ormancılık, Balıkçılık ve Avcılık Hizmetleri |
+|  |  | 1 | Tarım hizmetleri |
+|  |  | 2 | Ormancılık hizmetleri |
+|  |  | 3 | Balıkçılık ve avcılık hizmetleri |
+|  | 3 |  | Yakıt ve Enerji Hizmetleri |
+|  |  | 1 | Kömür ve diğer katı yakıt hizmetleri |
+|  |  | 2 | Petrol ve gaz işleri ve hizmetleri |
+|  |  | 3 | Nükleer yakıt işleri ve hizmetleri |
+|  |  | 4 | Elektrik işleri ve hizmetleri |
+|  |  | 5 | Elektrik dışındaki enerji işleri ve hizmetleri |
+|  |  | 9 | Sınıflandırmaya girmeyen yakıt işleri ve hizmetleri |
+|  | 4 |  | Madencilik, İmalat ve İnşaat Hizmetleri |
+|  |  | 1 | Yakıt dışındaki madencilik, İmalat ve inşaat hizmetleri |
+|  |  | 2 | İmalat işleri hizmetleri |
+|  |  | 3 | İnşaat işleri hizmetleri |
+|  | 5 |  | Ulaştırma Hizmetleri |
+|  |  | 1 | Karayolu inşaat işleri ve hizmetleri |
+|  |  | 2 | Karayolu sistemi işletme işleri ve hizmetleri |
+|  |  | 3 | Suyolu taşımacılığı tesisleri inşaat işleri ve hizmetleri |
+|  |  | 4 | Suyolu taşımacılığı işletme işleri ve hizmetleri |
+|  |  | 5 | Demiryolu inşaatı ve işletme işleri ve hizmetleri |
+|  |  | 6 | Havayolu taşımacılığı tesisleri inşaat ve işletme işleri ve hizmetleri |
+|  |  | 7 | Boru hattı ve diğer nakil tesislerinin inşaat işleri ve hizmetleri |
+|  |  | 8 | Boru hattı ile nakletme ve diğer taşımacılık sistemi işletme işleri ve hizmetleri |
+|  |  | 9 | Sınıflandırmaya girmeyen ulaştırma hizmetleri |
+|  | 6 |  | İletişim Hizmetleri |
+|  |  | 0 | İletişim hizmetleri |
+|  | 7 |  | Diğer Endüstriler |
+|  |  | 1 | Dağıtım ticareti, ambar ve depolama hizmetleri |
+|  |  | 2 | Otel ve lokanta hizmetleri |
+|  |  | 3 | Turizm hizmetleri |
+|  |  | 4 | Çok amaçlı geliştirme projeleri işleri ve hizmetleri |
+|  | 8 |  | Ekonomik Faaliyetlere İlişkin Araştırma ve Geliştirme Hizmetleri |
+|  |  | 1 | Genel ekonomik,ticari ve işgücü araştırma ve geliştirme hizmetleri |
+|  |  | 2 | Tarım, ormancılık ,balıkçılık ve  avcılık araştırma ve geliştirme hizmetleri |
+|  |  | 3 | Yakıt ve enerji araştırma ve geliştirme hizmetleri |
+|  |  | 4 | Madencilik, imalat ve inşaat  araştırma ve geliştirme hizmetleri |
+|  |  | 5 | Ulaştırma araştırma ve geliştirme hizmetleri |
+|  |  | 6 | İletişim araştırma ve geliştirme hizmetleri |
+|  |  | 7 | Diğer endüstriler araştırma ve geliştirme hizmetleri |
+|  | 9 |  | Sınıflandırmaya Girmeyen Ekonomik İşler ve Hizmetler |
+|  |  | 9 | Sınıflandırmaya girmeyen ekonomik işler ve hizmetler |
+| 5 |  |  | ÇEVRE KORUMA HİZMETLERİ |
+|  | 1 |  | Atık Yönetimi Hizmetleri |
+|  |  | 0 | Atık yönetimi hizmetleri |
+|  | 2 |  | Atık Su Yönetimi Hizmetleri |
+|  |  | 0 | Atık su yönetimi hizmetleri |
+|  | 3 |  | Kirliliğin Azaltılması Hizmetleri |
+|  |  | 0 | Kirliliğin azaltılması hizmetleri |
+|  | 4 |  | Doğal Ortamın ve Bio Çeşitliliğin Korunması |
+|  |  | 0 | Doğal ortamın ve bio çeşitliliğin korunması |
+|  | 8 |  | Çevre Korumaya İlişkin Araştırma ve Geliştirme Hizmetleri |
+|  |  | 8 | Çevre korumaya ilişkin araştırma ve geliştirme hizmetleri |
+|  | 9 |  | Sınıflandırmaya Girmeyen Çevre Koruma Hizmetleri |
+|  |  | 9 | Sınıflandırmaya girmeyen çevre koruma hizmetleri |
+| 6 |  |  | İSKAN VE TOPLUM REFAHI HİZMETLERİ |
+|  | 1 |  | İskan İşleri ve Hizmetleri |
+|  |  | 0 | İskan işleri ve hizmetleri |
+|  | 2 |  | Toplum Refahı Hizmetleri |
+|  |  | 0 | Toplum refahı hizmetleri |
+|  | 3 |  | Su Temini İşleri ve Hizmetleri |
+|  |  | 0 | Su temini işleri ve hizmetleri |
+|  | 4 |  | Sokak ve Caddelerin Aydınlatılması Hizmetleri |
+|  |  | 0 | Sokak ve caddelerin aydınlatılması hizmetleri |
+|  | 8 |  | İskan ve Toplum Refahına İlişkin Araştırma ve Geliştirme Hizmetleri |
+|  |  | 8 | İskan ve toplum refahına ilişkin araştırma ve geliştirme hizmetleri |
+|  | 9 |  | Sınıflandırmaya Girmeyen İskan ve Toplum Refahı Hizmetleri |
+|  |  | 9 | Sınıflandırmaya girmeyen iskan ve toplum refahı hizmetleri |
+| 7 |  |  | SAĞLIK HİZMETLERİ |
+|  | 1 |  | Tıbbi Ürünler, Cihaz ve Ekipmanlara İlişkin  İşler ve Hizmetler |
+|  |  | 1 | İlaç ve ilaç benzeri ürünlerin temini hizmetleri |
+|  |  | 2 | Diğer tıbbi ürünler |
+|  |  | 3 | Terapik alet ve araç hizmetleri |
+|  | 2 |  | Ayakta Yürütülen Tedavi Hizmetleri |
+|  |  | 1 | Genel poliklinikler |
+|  |  | 2 | İhtisaslaşmış poliklinikler |
+|  |  | 3 | Dişçilik hizmetleri |
+|  |  | 4 | Yardımcı sağlık hizmetleri |
+|  | 3 |  | Hastane İşleri ve Hizmetleri |
+|  |  | 1 | Genel hastane hizmetleri |
+|  |  | 2 | İhtisas hastaneleri tarafından verilen hizmetler |
+|  |  | 3 | Tıp merkezi ve doğumevlerinde verilen hizmetler |
+|  |  | 4 | Hastane bakım ve nekahat merkezlerinde verilen hizmetler |
+|  |  | 9 | Sınıflandırmaya girmeyen hastane işleri ve hizmetleri |
+|  | 4 |  | Halk Sağlığı Hizmetleri |
+|  |  | 0 | Halk sağlığı hizmetleri |
+|  | 8 |  | Sağlık Hizmetlerine İlişkin Araştırma ve Geliştirme Hizmetleri |
+|  |  | 8 | Sağlık hizmetlerine ilişkin araştırma ve geliştirme hizmetleri |
+|  | 9 |  | Sınıflandırmaya Girmeyen Sağlık Hizmetleri |
+|  |  | 9 | Sınıflandırmaya girmeyen sağlık hizmetleri |
+| 8 |  |  | DİNLENME, KÜLTÜR VE DİN HİZMETLERİ |
+|  | 1 |  | Dinlenme ve Spor Hizmetleri |
+|  |  | 0 | Dinlenme ve spor hizmetleri |
+|  | 2 |  | Kültür Hizmetleri |
+|  |  | 0 | Kültür hizmetleri |
+|  | 3 |  | Yayın ve Yayım Hizmetleri |
+|  |  | 0 | Yayın ve yayım hizmetleri |
+|  | 4 |  | Din Hizmetleri |
+|  |  | 0 | Din hizmetleri |
+|  | 8 |  | Dinlenme Kültür ve Din Hizmetlerine İlişkin Araştırma ve Geliştirme Hizmetleri |
+|  |  | 8 | Dinlenme kültür ve din hizmetlerine ilişkin araştırma ve geliştirme hizmetleri |
+|  | 9 |  | Sınıflandırmaya Girmeyen Dinlenme, Kültür ve Din Hizmetleri |
+|  |  | 9 | Sınıflandırmaya girmeyen dinlenme, kültür ve din hizmetleri |
+| 9 |  |  | EĞİTİM HİZMETLERİ |
+|  | 1 |  | Okul Öncesi ve İlköğretim Hizmetleri |
+|  |  | 1 | Okul öncesi eğitim hizmetleri |
+|  |  | 2 | İlköğretim hizmetleri |
+|  | 2 |  | Ortaöğretim Hizmetleri |
+|  |  | 1 | Ortaöğretim genel programlar |
+|  |  | 2 | Mesleki ve teknik ortaöğretim |
+|  |  | 9 | Sınıflandırmaya girmeyen ortaöğretim hizmetleri |
+|  | 3 |  | Ortaöğretim Sonrası Mesleki Eğitim Hizmetleri |
+|  |  | 0 | Ortaöğretim sonrası mesleki eğitim hizmetleri |
+|  | 4 |  | Yükseköğretim Hizmetleri |
+|  |  | 1 | Üniversiteler ve yükseköğretim hizmeti veren  kurumlar |
+|  |  | 2 | Doktora eğitimi veren yükseköğretim hizmetleri |
+|  | 5 |  | Seviyeye Göre Sınıflandırılamayan Eğitim Hizmetleri |
+|  |  | 0 | Seviyeye göre sınıflandırılamayan eğitim hizmetleri |
+|  | 6 |  | Eğitime yardımcı hizmetler |
+|  |  | 0 | Eğitime yardımcı hizmetler |
+|  | 8 |  | Eğitime İlişkin Araştırma ve Geliştirme Hizmetleri |
+|  |  | 8 | Eğitime ilişkin araştırma ve geliştirme hizmetleri |
+|  | 9 |  | Sınıflandırmaya Girmeyen Eğitim Hizmetleri |
+|  |  | 9 | Sınıflandırmaya girmeyen eğitim hizmetleri |
+| 10 |  |  | SOSYAL GÜVENLİK VE SOSYAL YARDIM HİZMETLERİ |
+|  | 1 |  | Hastalık ve Malullük Yardım Hizmetleri |
+|  |  | 1 | Hastalık yardım hizmetleri |
+|  |  | 2 | Malullük yardım hizmetleri |
+|  | 2 |  | Yaşlılık Yardımı Hizmetleri |
+|  |  | 0 | Yaşlılık yardımı hizmetleri |
+|  | 3 |  | Dul ve Yetim Aylığı Hizmetleri |
+|  |  | 0 | Dul ve yetim aylığı hizmetleri |
+|  | 4 |  | Aile ve Çocuk Yardımı Hizmetleri |
+|  |  | 0 | Aile ve çocuk yardımı hizmetleri |
+|  | 5 |  | İşsizlik Yardımı Hizmetleri |
+|  |  | 0 | İşsizlik yardımları hizmetleri |
+|  | 6 |  | İskan Yardımı Hizmetleri |
+|  |  | 0 | İskan yardımı hizmetleri |
+|  | 7 |  | Sosyal Güvenliği Bulunmayanlara Sağlanan Hizmetler |
+|  |  | 0 | Sosyal güvenliği bulunmayanlara sağlanan hizmetler |
+|  | 8 |  | Sosyal Güvenlik ve Sosyal Yardımlara İlişkin Araştırma ve Geliştirme Hizmetleri |
+|  |  | 8 | Sosyal güvenlik ve sosyal yardımlara ilişkin araştırma ve geliştirme hizmetleri |
+|  | 9 |  | Sınıflandırmaya Girmeyen Sosyal Güvenlik ve Sosyal Yardım Hizmetleri |
+|  |  | 9 | Sınıflandırmaya girmeyen sosyal güvenlik ve sosyal yardım hizmetleri |

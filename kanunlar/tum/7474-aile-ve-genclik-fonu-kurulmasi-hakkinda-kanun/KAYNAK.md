@@ -6,9 +6,9 @@
 | Kaynak | https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=7474&MevzuatTur=1&MevzuatTertip=5 |
 | Resmî Gazete | 29.11.2023 / 32384 |
 | Kabul | 22.11.2023 |
-| Alınma | 18.11.2026 (mevzuat.gov.tr güncel metni) |
+| Alınma | 22.12.2026 (mevzuat.gov.tr güncel metni) |
 | PDF | `kaynak-dosyalar/kanun-pdf/1.5.7474.pdf` |
-| SHA-256 | `26917d373042d3d742e49305d7ecacb925cd9ca6ef1786cafb792d8549e224b8` |
+| SHA-256 | `1b0c41b1615c7cae7782bb2cad3441401893fb13f6cdeade69f383ef6fab2326` |
 | Madde bölme | bölündü |
 
 Bölme betiği çıktısı:

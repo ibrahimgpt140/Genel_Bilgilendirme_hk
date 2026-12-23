@@ -1,0 +1,14 @@
+---
+tur: Duyuru
+kurum: Gelir İdaresi Başkanlığı (GİB)
+gib_id: JjmCyZkB1X_HtpQOfNep
+kategori: sistem-uygulama
+baslik: "E-Beyannameden Yeni Bir Hizmet: İhtirazı Kayıtla Verilen Beyannamelerin Dökümü hk"
+tarih: 2017-11-06
+kaynak: https://dijital.gib.gov.tr/duyurular#0/JjmCyZkB1X_HtpQOfNep
+alindi: 2026-12-22
+---
+
+# E-Beyannameden Yeni Bir Hizmet: İhtirazı Kayıtla Verilen Beyannamelerin Dökümü hk
+
+Başkanlığımız tarafından, meslek mensubu ve mükelleflerimizden gelen talepler doğrultusunda, zaman kaybını azaltmak ve iş yükünü hafifletmek amacıyla, ihtirazı kayıtla verilen beyannamelerde ihtirazı kayıt nedeninin beyanname çıktısı üzerine yazdırılması sağlanmıştır. Önceki dönemlerde ihtirazı kayıtla verilen beyannamelerin çıktılarının tekrar alınması durumunda ihtirazı kayıt nedeni beyanname üzerindeki yeni tanımlanan alanda görülebilecektir.

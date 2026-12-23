@@ -1,0 +1,86 @@
+KAYNAK: https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.24392-Ek.docx
+ADI: SANAYİ İŞBİRLİĞİ PROJELERİNİN UYGULANMASINA İLİŞKİN YÖNETMELİK — EK: Ekleri için tıklayınız
+ANA BELGE: yonetmelikler/tum/kurum/2018/24392-sanayi-isbirligi-projelerinin-uygulanmasina-iliskin-yonetmelik.txt
+TÜR: Kurum yönetmeliği (diğer) eki
+RESMÎ GAZETE: 17.02.2018 / 30335
+ALINMA: 22.12.2026
+DÖNÜŞTÜRME: MarkItDown; şekil ve biçim için kaynak dosyaya bakınız
+DOSYA SHA-256: 23457720c96253e888532674ce0a51627673603a073bc09c7b0bb8710072b802
+
+**Ek-1**
+
+**Örnek Kriter Ağacı**
+
+| --- | --- | --- | --- | --- | --- | --- |
+| **Teknik Kriter Ağacı** | | | | | | |
+| **Kriter No** | **Kriter Tanımı** | **Kriter Çeşidi** | **Kriter Ağırlığı**  **(A)** | **Teklife Verilen Puan**  **(B)** | **Ağırlıklı Puan**  **(A x B)** |
+| 1. | Teklif edilen ürünün hızı |  |  |  |  |
+| 1.1. |  |  |  |  |  |
+| ….. |  |  |  |  |  |
+| 2. | Teklif edilen ürünün malzemesi |  |  |  |  |
+| 2.1. |  |  |  |  |  |
+| …… |  |  |  |  |  |
+| 3 | Teklif edilen ürünün çözünürlüğü |  |  |  |  |
+| 3.1. |  |  |  |  |  |
+| …… |  |  |  |  |  |
+| **Teknik Puan (T)** | | | | |  | |
+
+| --- | --- | --- | --- | --- | --- |
+| **İdari Kriter Ağacı** | | | | | |
+| **Kriter No** | **Kriter Tanımı** | **Kriter Çeşidi** | **Kriter Ağırlığı**  **(A)** | **Teklife Verilen Puan**  **(B)** | **Ağırlıklı Puan**  **(A x B)** |
+| 1. | İsteklinin ihale konusu iş ile ilgili olarak daha önce yaptığı üretimler/teslimatlar |  |  |  |  |
+| 1.1. |  |  |  |  |  |
+| ….. |  |  |  |  |  |
+| 2. | İsteklinin satışları ve ihracatları |  |  |  |  |
+| 2.1 |  |  |  |  |  |
+| …… |  |  |  |  |  |
+| 3. | İsteklinin personel sayısı ve yapısı |  |  |  |  |
+| 3.1. |  |  |  |  |  |
+| …… |  |  |  |  |  |
+| **İdari Puan (İ)** | | | | |  |
+
+| --- | --- | --- | --- | --- | --- |
+| **STK Kriter Ağacı** | | | | | |
+| **Kriter No** | **Kriter Tanımı** | **Kriter Çeşidi** | **Kriter Ağırlığı**  **(A)** | **Teklife Verilen Puan**  **(B)** | **Ağırlıklı Puan**  **(A x B)** |
+| 1. | Kategori-A taahhüt oranı |  |  |  |  |
+| 1.1. |  |  |  |  |  |
+| ….. |  |  |  |  |  |
+| 2. | Kategori-B taahhüt oranı |  |  |  |  |
+| 2.1. |  |  |  |  |  |
+| …… |  |  |  |  |  |
+| 3. | KOBİ iş payı taahhüt oranı |  |  |  |  |
+| 3.1. |  |  |  |  |  |
+| …… |  |  |  |  |  |
+| **STK Puanı (S)** | | | | |  |
+
+Kriter Çeşidi: Zorunlu (Z), Zorunlu Puanlı (ZP), Puanlı (P), Bilgi (B)
+
+**Ek-2**
+
+**Maliyet Etkinlik Formülü**
+
+P
+
+K =
+
+(a x T) + (b x İ) + (c x S)
+
+K : Etkin Maliyet
+
+P : Fiyat Teklifi
+
+T : Teknik Puan
+
+İ : İdari Puan
+
+S : Sanayi ve Teknoloji Katılımı Puanı
+
+a : T Puanının Ağırlığı
+
+b : İ Puanının Ağırlığı
+
+c : S Puanının Ağırlığı
+
+a, b, c ağırlıkları; projenin özelliği ve öncelikleri dikkate alınarak, 0 ve 1 arasında olacak ve toplamları 1 yapacak şekilde belirlenir.
+
+T, İ ve S puanları, aynı tabanda ve aynı sayı aralığında olan bir puanlama sistemiyle hesaplanır.

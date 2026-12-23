@@ -102,32 +102,32 @@ Demir/alaşımsız çelikten sıcak haddelenmiş, kangal halinde filmaşin; hadd
 5 7213.20.00.00.19 | Otomat çeliğinden sıcak haddelenmiş, kangal halinde diğer filmaşin 175 $/ton
 6 | 7213.91.10.00.00 | Demir/alaşımsız çelikten sıcak haddelenmiş, kangal halinde diğer filmaşin; betonun takviyesinde kullanılan, enine kesiti daire, çapı < 14mm 175 $/ton
 7 | 7213.91.20.00.00 | Demir/alaşımsız çelikten sıcak haddelenmiş, kangal halinde diğer filmaşin; tekerlek dış lastiği çelik kordu için, enine kesiti daire, çapı < 14mm 175 $/ton
-8 | 7213.9141.00.11 | Demiralaşımsız çelikten sıcak haddelenmiş, kangal halinde diğer filmaşin; civata ve somun imali için, enine kesiti daire, çapı < 14mm, C << 960.06 175 $/ton
-9 7213.9141.00.12 | Demir/alaşımsız çelikten sıcak haddelenmiş, kangal halinde diğer filmaşin; elektrot imali için, enine kesiti daire, çapı < 14mm, C << 900.06 175 $/ton
-10 | 7213.9141.00.13 | Demir/alaşımsız çelikten sıcak haddelenmiş, kangal halinde diğer filmaşin; tel ve çivi imali için, enine kesiti daire, çapı < 14mm, C << 960.06 175 $/ton
-11 | 72139141.00.19 | Demirfalaşımsız çelikten sıcak haddelenmiş, kangal halinde diğer filmaşin; enine kesiti daire, çapı < 14mm, C <- 960.06 175 $/ton
-12 | 72139149.00.11 | Demir/alaşımsız çelikten sıcak haddelenmiş, kangal halinde diğer filmaşin; civata ve somun imali için, kesiti daire, çapı < 14mm, 240.06 <C < 900.25 175 $/ton
-13 | 72139149.00.12 | Demir/alaşımsız çelikten sıcak haddelenmiş, kangal halinde diğer filmaşin; elektrot imali için, enine kesiti daire, çapı < 14mm, 900.06 <C < 960.25 175 $ton
-14 | 7213.9149.00.13 | Demir/alaşımsız çelikten sıcak haddelenmiş, kangal halinde diğer filmaşin; tel ve çivi imali için, enine kesiti daire, çapı < 14mm, 200.06 < C < 60.25 175 $/ton
-15 | 72139149.00.19 | Demir/alaşımsız çelikten sıcak haddelenmiş, kangal halinde diğer filmaşin; enine kesiti daire, çapı < 14mm, 940.06 < C < 960.25 175 $/ton
-Demir/alaşımsız çelikten sıcak haddelenmiş, kangal halinde diğer filmaşin; civata ve somun imali için, kesiti daire, çapı < 14mm, 900.25 <-C < 175 $hton
-16 | 721391.70.1011 | 900.6
-17 | 721391.70.10.12 | Demir/alaşımsız çelikten sıcak haddelenmiş, kangal halinde diğer filmaşin; elektrot imali için, enine kesiti daire, çapı < 14mm, 960.25 <- C < 960.6 175 $/ton
-18 | 721391.70.10.13 | Demir/alaşımsız çelikten sıcak haddelenmiş, kangal halinde diğer filmaşin; tel ve çivi imali için, enine kesiti daire, çapı < 14mm, 940.25 <-C <940.6 175 $/ton
-19 | 7213.91.70.10.19 | Demiralaşımsız çelikten sıcak haddelenmiş, kangal halinde diğer filmaşin; enine kesiti daire, çapı < 14mm, 940.25 << C < 940.6 175 $/ton
-20 | 7213.91.7090.00 | Demir/alaşımsız çelikten sıcak haddelenmiş, kangal halinde diğer filmaşin; enine kesiti daire, çapı < 14mm, 900.6 <— C <— 700.75 175 $/ton
-21 7213.91.90.00.00 | Demir/alaşımsız çelikten sıcak haddelenmiş, kangal halinde diğer filmaşin; enine kesiti daire, çapı < 14mm, C > 960.75 175 $/ton
-22 | 7213.99.10.00.11 | Demir veya alaşımsız çelikten sıcak haddelenmiş, kangal halinde diğer filmaşin; civata ve somun imali için, C < 960.25 175 $/ton
-235 | 7213.99.10.00.13 | Demir veya alaşımsız çelikten sıcak haddelenmiş, kangal halinde diğer filmaşin; tel ve çivi imali için, C < 960.25 175 $/ton
-24 | 7213.99.10.00.19 | Demir veya alaşımsız çelikten sıcak haddelenmiş, kangal halinde diğer filmaşin; C < 900.25 175 $/ton
-25 | 7213.9990.10.11 | Demir veya alaşımsız çelikten sıcak haddelenmiş, kangal halinde diğer filmaşin; civata ve somun imali için, 960.25 <- C < 900.6 175 $/ton
-26 | 721399.90.10.13 | Demir veya alaşımsız çelikten sıcak haddelenmiş, kangal halinde diğer filmaşin; tel ve çivi imali için, 900.25 <- C < 60.6 175 $/ton
-27 | 7213.99.90.10.19 | Demir veya alaşımsız çelikten sıcak haddelenmiş, kangal halinde diğer filmaşin; 940.25 << C < 900.6 175 $/ton
-28 | 7213.99.90.90.00 | Demir veya alaşımsız çelikten sıcak haddelenmiş, kangal halinde diğer filmaşin; C >— 960.6 175 $/ton
+8 | 7213.9141.00.11 | Demiralaşımsız çelikten sıcak haddelenmiş, kangal halinde diğer filmaşin; civata ve somun imali için, enine kesiti daire, çapı < 14mm, C << %0.06 175 $/ton
+9 7213.9141.00.12 | Demir/alaşımsız çelikten sıcak haddelenmiş, kangal halinde diğer filmaşin; elektrot imali için, enine kesiti daire, çapı < 14mm, C << %0.06 175 $/ton
+10 | 7213.9141.00.13 | Demir/alaşımsız çelikten sıcak haddelenmiş, kangal halinde diğer filmaşin; tel ve çivi imali için, enine kesiti daire, çapı < 14mm, C << %0.06 175 $/ton
+11 | 72139141.00.19 | Demirfalaşımsız çelikten sıcak haddelenmiş, kangal halinde diğer filmaşin; enine kesiti daire, çapı < 14mm, C <- %0.06 175 $/ton
+12 | 72139149.00.11 | Demir/alaşımsız çelikten sıcak haddelenmiş, kangal halinde diğer filmaşin; civata ve somun imali için, kesiti daire, çapı < 14mm, %0.06 <C < %0.25 175 $/ton
+13 | 72139149.00.12 | Demir/alaşımsız çelikten sıcak haddelenmiş, kangal halinde diğer filmaşin; elektrot imali için, enine kesiti daire, çapı < 14mm, %0.06 <C < %0.25 175 $ton
+14 | 7213.9149.00.13 | Demir/alaşımsız çelikten sıcak haddelenmiş, kangal halinde diğer filmaşin; tel ve çivi imali için, enine kesiti daire, çapı < 14mm, %0.06 < C < 60.25 175 $/ton
+15 | 72139149.00.19 | Demir/alaşımsız çelikten sıcak haddelenmiş, kangal halinde diğer filmaşin; enine kesiti daire, çapı < 14mm, %0.06 < C < %0.25 175 $/ton
+Demir/alaşımsız çelikten sıcak haddelenmiş, kangal halinde diğer filmaşin; civata ve somun imali için, kesiti daire, çapı < 14mm, %0.25 <-C < 175 $hton
+16 | 721391.70.1011 | %0.6
+17 | 721391.70.10.12 | Demir/alaşımsız çelikten sıcak haddelenmiş, kangal halinde diğer filmaşin; elektrot imali için, enine kesiti daire, çapı < 14mm, %0.25 <- C < %0.6 175 $/ton
+18 | 721391.70.10.13 | Demir/alaşımsız çelikten sıcak haddelenmiş, kangal halinde diğer filmaşin; tel ve çivi imali için, enine kesiti daire, çapı < 14mm, %0.25 <-C <%0.6 175 $/ton
+19 | 7213.91.70.10.19 | Demiralaşımsız çelikten sıcak haddelenmiş, kangal halinde diğer filmaşin; enine kesiti daire, çapı < 14mm, %0.25 << C < %0.6 175 $/ton
+20 | 7213.91.7090.00 | Demir/alaşımsız çelikten sıcak haddelenmiş, kangal halinde diğer filmaşin; enine kesiti daire, çapı < 14mm, %0.6 <— C <— 700.75 175 $/ton
+21 7213.91.90.00.00 | Demir/alaşımsız çelikten sıcak haddelenmiş, kangal halinde diğer filmaşin; enine kesiti daire, çapı < 14mm, C > %0.75 175 $/ton
+22 | 7213.99.10.00.11 | Demir veya alaşımsız çelikten sıcak haddelenmiş, kangal halinde diğer filmaşin; civata ve somun imali için, C < %0.25 175 $/ton
+235 | 7213.99.10.00.13 | Demir veya alaşımsız çelikten sıcak haddelenmiş, kangal halinde diğer filmaşin; tel ve çivi imali için, C < %0.25 175 $/ton
+24 | 7213.99.10.00.19 | Demir veya alaşımsız çelikten sıcak haddelenmiş, kangal halinde diğer filmaşin; C < %0.25 175 $/ton
+25 | 7213.9990.10.11 | Demir veya alaşımsız çelikten sıcak haddelenmiş, kangal halinde diğer filmaşin; civata ve somun imali için, %0.25 <- C < %0.6 175 $/ton
+26 | 721399.90.10.13 | Demir veya alaşımsız çelikten sıcak haddelenmiş, kangal halinde diğer filmaşin; tel ve çivi imali için, %0.25 <- C < 60.6 175 $/ton
+27 | 7213.99.90.10.19 | Demir veya alaşımsız çelikten sıcak haddelenmiş, kangal halinde diğer filmaşin; %0.25 << C < %0.6 175 $/ton
+28 | 7213.99.90.90.00 | Demir veya alaşımsız çelikten sıcak haddelenmiş, kangal halinde diğer filmaşin; C >— %0.6 175 $/ton
 29 | 7227.10.00.00.00 | Yüksek hız çeliğinden filmaşin; sıcak haddelenmiş, kangal halinde 175 $/ton
 30 | 7227.20.00.00.00 | Siliko manganez çeliğinden filmaşin; sıcak haddelenmiş, kangal halinde 175 $/ton
-31 | 7227.90.10.00.00 | Diğer alaşımlı çelikten filmaşin; sıcak haddelenmiş, kangal halinde; Bor > 960.0008 ile fasılın 1 (f) notunda belirtilen ..., devamı resmi gazetede 175 $/ton
-32 | 722790.50.00.00 | Diğer alaşımlı çelikten filmaşin; sıcak haddelenmiş, kangal halinde, *00.9 <— C — 91.15, 960.5 << Krom << *w2 ve varsa Molibden —< 900.5 175 $/ton
+31 | 7227.90.10.00.00 | Diğer alaşımlı çelikten filmaşin; sıcak haddelenmiş, kangal halinde; Bor > %0.0008 ile fasılın 1 (f) notunda belirtilen ..., devamı resmi gazetede 175 $/ton
+32 | 722790.50.00.00 | Diğer alaşımlı çelikten filmaşin; sıcak haddelenmiş, kangal halinde, *00.9 <— C — %1.15, 960.5 << Krom << *w2 ve varsa Molibden —< %0.5 175 $/ton
 33 | 722790.95.00.00 | Diğer alaşımlı çelikten sıcak haddelenmiş, kangal halinde diğer filmaşin 175 $/ton
 
 [Sayfa 4]

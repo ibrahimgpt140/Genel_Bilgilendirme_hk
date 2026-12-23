@@ -2446,7 +2446,7 @@ GTİP DİPNOT ORANI (94)
 1 Sayılı Tablo
 
 GÜMRÜK VERGİSİ
-GTİP DİPNOT ORANI (940)
+GTİP DİPNOT ORANI (%)
 2204.21.62.00.00 49
 2204.21.66.00.00 49
 2204.21.67.00.00 49
@@ -2784,10 +2784,10 @@ GTİP DİPNOT ORANI (94)
 5302.10.00.00.00
 5302.90.00.00.11
 5302.90.00.00.19
-(1) Yalnız Deve Sütünde gümrük vergisi 900 olarak uygulanır.
+(1) Yalnız Deve Sütünde gümrük vergisi %0 olarak uygulanır.
 
 (2) "Tohumluk İthalatı Uygulama Genelgesi" kapsamında Tarım ve Orman Bakanlığınca
-düzenlenen "ithalat ön izin yazısı"nda ithalat amacının "çoğaltım" olduğu belirtilirse 901 olarak
+düzenlenen "ithalat ön izin yazısı"nda ithalat amacının "çoğaltım" olduğu belirtilirse %1 olarak
 uygulanır.
 
 (3) Gümrük vergisi oranları ile birlikte 764 $/ton ek mali yükümlülük uygulanır.
@@ -2833,12 +2833,12 @@ gümrük vergisi Yol olarak uygulanır.
 
 (20) "Tohumluk İthalatı Uygulama Genelgesi" kapsamında Tarım ve Orman Bakanlığınca
 düzenlenen "ithalat ön izin yazısı"nın ilgili gümrük idaresine ibraz edilmesi halinde söz konusu
-gümrük vergisi 9015 olarak uygulanır , ithalat ön izin yazısında ithalat amacının "çoğaltım"
-olduğu belirtilirse gümrük vergisi 901 olarak uygulanır.
+gümrük vergisi %15 olarak uygulanır , ithalat ön izin yazısında ithalat amacının "çoğaltım"
+olduğu belirtilirse gümrük vergisi %1 olarak uygulanır.
 
 (21) Gümrük vergisi oranları ile birlikte 656 $/ton ek mali yükümlülük uygulanır.
 
-(22) Yalnız Hurma Şurubunda gümrük vergisinin 9050'si uygulanır.
+(22) Yalnız Hurma Şurubunda gümrük vergisinin %50'si uygulanır.
 
 (a) Gümrük mevzuatının nihai kullanıma ilişkin hükümlerine tabidir.
 
@@ -3547,7 +3547,7 @@ GTİP
 
 GÜMRÜK
 VERGİSİ
-ORANI (206)
+ORANI (%)
 
 5402.33.00.10.00
 
@@ -3807,7 +3807,7 @@ ORANI (20)
 
 GÜMRÜK
 GTİP VERGİSİ
-ORANI (206)
+ORANI (%)
 5407.69.10.90.14 7.3
 5407.69.10.90.19 7.3
 5407.69.90.10.00 7.3
@@ -4317,7 +4317,7 @@ ORANI (26)
 
 GÜMRÜK
 GTİP VERGİSİ
-ORANI (246)
+ORANI (%)
 7214.30.00.00.15 30
 7214.30.00.00.16 30
 7214.30.00.00.19 30

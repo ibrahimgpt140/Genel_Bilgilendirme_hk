@@ -1,0 +1,549 @@
+KAYNAK: https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.13171%20ek.doc
+ADI: NUMARALANDIRMA YÖNETMELİĞİ — EK: Ekleri görmek için tıklayınız
+ANA BELGE: yonetmelikler/tum/kurum/2009/13171-numaralandirma-yonetmeligi.txt
+TÜR: Kurum yönetmeliği (diğer) eki
+RESMÎ GAZETE: 27.06.2009 / 27271
+ALINMA: 22.12.2026
+DÖNÜŞTÜRME: LibreOffice PDF çıktısı ve pdftotext; şekil ve biçim için kaynak dosyaya bakınız
+DOSYA SHA-256: 1255c8341462e2258662e8c1d297120777451b75829d94bc7022894f6a2ae558
+
+EK - A1
+
+                                                ULUSAL NUMARALANDIRMA PLANI
+
+          Amaç ve kapsam
+          MADDE 1 - (1) Ulusal Numaralandırma Planı, elektronik haberleşme şebekelerinde kullanılan ve ITU-T E.164 Tavsiye Kararına
+göre düzenlenen numaralandırma planında, ulusal anlamlı numara bölümünün planlamasını kapsar.
+          Tanımlar
+          MADDE 2 - (1) Bu ekte geçen;
+          a) Coğrafi numara: Ulusal numaralandırma planında rakamları coğrafi anlam taşıyan ve şebeke sonlanma noktasına çağrının
+yönlendirilmesini sağlayacak şekilde yapılandırılan numarayı,
+          b) Coğrafi olmayan numara: Ulusal numaralandırma planında rakamları coğrafi anlam taşımayan numaraları,
+          c) Kısa numara: Azami 6 haneden oluşan numarayı,
+          ç) Mobil numara: Ulusal numaralandırma planında mobil hizmetler için ayrılmış olan numaraları,
+          d) Önek: Farklı numara yapılarını, şebekeleri ve/veya hizmetleri seçmek amacıyla numaradan önce kullanılan, bir veya daha fazla
+haneden oluşan dizini,
+          e) Ulusal alan kodu: Ülke içindeki bir numaralandırma alanını, şebekeyi ve/veya hizmeti tanımlayan ondalık rakamlar dizinini,
+          f) Ulusal anlamlı numara: ITU-T E.164 Tavsiye Kararına göre azami 15 haneden oluşan uluslararası elektronik haberleşme
+numaralandırma planında, ülke kodu dışında kalan ve ülkelerin ulusal planlamalarına bırakılan numara bölümünü,
+          g) Ülke kodu: Bir ülkeyi, entegre numaralandırma planlarındaki ülkeleri veya coğrafi bir alanı tanımlayan bir, iki veya üç
+rakamdan oluşan ve ITU tarafından tahsis edilen kodu
+          ifade eder.
+          Ulusal numaralandırma planının genel yapısı
+          MADDE 3 - (1) Ulusal numaralandırma planı, ITU-T E.164 Tavsiye Kararı ve ITU nun ilgili diğer tavsiye kararlarına uygun
+olarak düzenlenir. Ulusal anlamlı numara toplam on haneden oluşur. İlk üç hane ulusal alan kodu, müteakip yedi hane ise abone numarasıdır.
+Numara yapısı aşağıdaki gibidir.
+
+
+                     Ülke Kodu                        Ulusal Alan Kodu                           Abone Numarası
+                        90                                (3 haneli)                                (7 haneli)
+
+
+                                                                  Ulusal Anlamlı Numara (10 hane)
+
+
+          İlk haneye göre numara kategorileri
+          MADDE 4 - (1) Ulusal numaralandırma planında numaralar, ulusal anlamlı numaranın ilk hanesine göre mevcut numara
+kategorileri aşağıdaki tabloda gösterilmiştir.
+
+
+                                      Ulusal Anlamlı Numaranın İlk
+                                                                                Numara Kategorisi
+                                                 Hanesi
+                                                                              Kısa numaralar, Taşıyıcı
+                                                      1
+                                                                                    seçim kodu
+                                                      2
+                                                      3                          Coğrafi numaralar
+                                                      4
+                                                      5                           Mobil numaralar
+                                                      6                                   -
+                                                      7                                   -
+                                                      8
+                                                                             Coğrafi olmayan numaralar
+                                                      9
+
+
+          a) Ulusal önek “0” olup alan kodundan farklı bir alan koduna doğru yapılacak çağrılarda kullanılır. Bu öneki üç haneli ulusal alan
+kodu izler.
+          b) Uluslararası önek olarak “00” kullanılır. Uluslararası aramalarda, bu öneki aranılan ülkenin ülke kodu ve ulusal anlamlı
+numarası izler.
+          c) İlk hane “1”: Ulusal anlamlı numaranın ilk hanesi “1”, taşıyıcı seçim kodu ve kısa numara alanıdır. Taşıyıcı seçim kodu ve kısa
+numaralara ilişkin özel hususlar, bu Yönetmeliğin eklerinde düzenlenmiştir. Bu numaralarda ikincil tahsis yapılmaz.
+
+
+
+                                                                                                                                        1
+
+           ç) İlk hane “2”, “3”, “4”: Ulusal anlamlı numaranın ilk hanesi “2”, “3”,“4” coğrafi numara alanıdır. Coğrafi numara tahsisleri
+hizmetin coğrafi kapsamı dikkate alınarak, bulunulan ilin abone numarası grubundan blok olarak tahsis edilir. Bu numaralarda ikincil tahsis
+yapılabilir.
+           d) İlk Hane “5”: Ulusal anlamlı numaranın ilk hanesi “5”, mobil hizmetler ile Kurumun belirleyeceği diğer hizmetler için
+kullanılır. Numara tahsisleri blok olarak yapılır. Bu numara grubunda ikincil tahsis yapılabilir.
+           e) İlk Hane “6”, “7”: Ulusal anlamlı numaranın ilk hanesi “6” ve “7” Kurumun yapacağı düzenlemeler çerçevesinde kullanılır.
+           f) (Değişik:RG-24/2/2013-28569) İlk hane “8”: Ulusal anlamlı numaranın ilk hanesi “8”; konumdan bağımsız numaralar, ücretsiz
+aranır telefon, internet erişim hizmetleri, iki kademeli arama yöntemi ile sunulan hizmetler, Kurumca belirlenen katma değerli elektronik
+haberleşme hizmetleri ile Kurumun belirleyeceği diğer hizmetler için kullanılan numara alanıdır. Numara tahsisleri, hizmetin türüne göre
+Kurumun düzenlemeleri doğrultusunda blok veya münferit olarak yapılır. Tahsis yapılan işletmeci kendisine tahsis edilen numaralardan
+abonelerine ikincil tahsis yapabilir.
+           g) (Değişik:RG-24/2/2013-28569) İlk Hane “9”: Ulusal anlamlı numaranın ilk hanesi “9”; Kurumca belirlenen katma değerli
+elektronik haberleşme hizmetleri ve Kurumun belirleyeceği diğer hizmetler için kullanılan numara alanıdır. Numara tahsisleri, hizmetin
+türüne göre Kurumun düzenlemeleri doğrultusunda blok veya münferit olarak yapılır. Tahsis yapılan işletmeci kendisine tahsis edilen
+numaralardan abonelerine ikincil tahsis yapabilir.
+           (2) (Değişik:RG-24/2/2013-28569) Numara tahsisine ilişkin başvurularda Ek –B'de yer alan form kullanılır.
+           Hizmet türüne göre mevcut numara grupları
+           MADDE 5 – (Değişik:RG-24/2/2013-28569)
+           (1) Hâlihazırda kullanımda olan ve hizmet türüne göre belirlenen mevcut numara grupları aşağıda verilmiştir. Kurum hizmet
+türlerine özel yeni numara grupları belirleyebilir.
+           a) Erişim numarası: İki kademeli arama yöntemi ile sunulacak hizmetlerde kullanılan 81X alan kodlu coğrafi olmayan
+numaralardır. Bu numaralar Kurum düzenlemelerine göre Kurum tarafından işletmecilere münferit olarak tahsis edilir. Sabit şebekeler
+üzerinden iki kademeli arama yöntemi ile hizmet sunumu için 811 alan kodlu numaralar kullanılır. Yetkilendirme kapsamında tahsis edilecek
+erişim numaralarının kullanımına yönelik hususlar ilgili yetkilendirme koşullarında ve ilgili Kurum düzenlemelerinde yer alır. İhtiyaç olması
+durumunda, yeni erişim numaraları Kurum tarafından belirlenebilir.
+           b) GMPCS mobil telefon hizmeti numaraları: Uydu şebekeleri üzerinden telefon hizmeti sunma hakkına sahip işletmecilere tahsis
+edilen 592 alan kodlu mobil numaralardır. Bu numaralar Kurum tarafından işletmecilere blok olarak tahsis edilir. Tahsis yapılan işletmeci
+kendisine tahsis edilen numaralardan abonelerine ikincil tahsis yapabilir. İhtiyaç olması durumunda, 592 alan kodlu numaralar dışında yeni
+GMPCS mobil telefon hizmeti numara blokları Kurum tarafından belirlenebilir.
+           c) İnternet Servis Sağlayıcılığı çevirmeli bağlantı numaraları: 822 alan kodlu numaralar İnternet Servis Sağlayıcılığı hizmeti
+faaliyetlerinde çevirmeli bağlantı sağlamak amacıyla kullanılır. Bu gruptaki numaralar, Kurum düzenlemelerine göre işletmecilere blok veya
+münferit olarak tahsis edilir.
+           ç) Katma değerli elektronik haberleşme hizmet numaraları: Kurumca belirlenen katma değerli elektronik haberleşme hizmetleri
+ulusal anlamlı numaranın ilk hanesi “8” veya “9” altında bulunan numaralar üzerinden sunulur. Canlı sohbet, önceden kaydedilmiş hikâye,
+arkadaşlık hattı, tanışma hattı ve benzeri her ne ad altında olursa olsun cinsel içerik ihtiva eden uygulamalar, sadece 900 alan kodu altında
+bulunan numaralardan verilir. Cinsel içerik ihtiva eden katma değerli elektronik haberleşme hizmetleri dışında bulunan diğer katma değerli
+elektronik haberleşme hizmetleri 888 veya 898 alan kodunda bulunan numaralar üzerinden verilir. İhtiyaç duyulması halinde Kurum
+tarafından 88X, 89X ve 90X grubunda bulunan (X=0 –9) alan kodları kullanıma açılır. Bu numaralar Kurum düzenlemelerine göre Kurum
+tarafından işletmecilere blok veya münferit olarak tahsis edilir. Tahsis yapılan işletmeci kendisine tahsis edilen numaralardan abonelerine
+ikincil tahsis yapabilir. İşletmeciler, Kurumca belirlenen katma değerli elektronik haberleşme hizmetlerini sadece bu numara grubundan
+verir.
+           d) Konumdan bağımsız numara: Konumdan bağımsız olarak sunulacak hizmetlerde kullanılan, 850 alan kodlu coğrafi olmayan
+numaralardır. Bu numaralar Kurum tarafından işletmecilere blok olarak tahsis edilir. Tahsis yapılan işletmeci kendisine tahsis edilen
+numaralardan abonelerine ikincil tahsis yapabilir. İhtiyaç olması durumunda, 850 alan kodlu numaralar dışında yeni konumdan bağımsız
+numara blokları Kurum tarafından belirlenebilir.
+           e) Rehberlik hizmeti numaraları: Üzerinden bilinmeyen numaralar veya rehberlik hizmeti sunulan kısa numaralardır. Bu numaralar
+Kurum düzenlemelerine göre Kurum tarafından işletmecilere münferit olarak tahsis edilir. Yetkilendirme kapsamında verilecek rehberlik
+hizmeti numaralarının tahsisi ve kullanımına yönelik hususlar ilgili yetkilendirme koşullarında yer alır. Rehberlik hizmeti numaralarının
+yapısı 118XY (X=0 –9, Y=0 –9) şeklindedir.
+           f) Sanal mobil şebeke hizmeti numaraları: Mobil şebekeler üzerinden hizmet sunma hakkına sahip işletmecilere tahsis edilen 510
+alan kodlu mobil numaralardır. Bu numaralar Kurum tarafından işletmecilere blok olarak tahsis edilir. Tahsis yapılan işletmeci kendisine
+tahsis edilen numaralardan abonelerine ikincil tahsis yapabilir. İhtiyaç olması durumunda, 510 alan kodlu numaralar dışında yeni sanal mobil
+şebeke hizmeti numara blokları Kurum tarafından belirlenebilir.
+           g) Ücretsiz aranır telefon numaraları: Arandığında, arayan tarafa herhangi bir ücret tahakkuk ettirilmeyen, 800 alan kodlu
+numaralardır. Bu numaralar, Kurum düzenlemelerine göre işletmecilere blok veya münferit olarak tahsis edilir. Numara tahsis edilen
+işletmeci, kendisine tahsis edilen numara bloğundan abonelerine ikincil tahsis yapabilir. İhtiyaç olması durumunda, 800 alan kodlu numaralar
+dışında yeni ücretsiz aranır numara blokları Kurum tarafından belirlenebilir.
+           ğ) Yerel Aranır Numaralar: Ülkenin her yerinden, şebekeden bağımsız olarak aynı sayıda rakam çevrilmesi suretiyle erişilen
+numaralardır. Hâlihazırda, 444 XXXX şeklinde Türk Telekomünikasyon A.Ş. tarafından ikincil tahsisi yapılan ve ülkenin her yerinden 7
+hane çevrilmek suretiyle aranan numaraların kullanımına devam olunur. Ancak, yeni yerel aranır numara grupları Kurum tarafından
+belirlenebilir. Yerel aranır numaraların tahsisi ve kullanımında uygulanacak usûl ve esaslar Kurum tarafından belirlenir.
+
+         Arama planı
+         MADDE 6 - (1) Arama planı aşağıdaki gibidir.
+         a) (Değişik:RG-24/2/2013-28569) Coğrafi numaralardan aynı alan kodlu numaralara doğru yapılan aramalar:
+                   NYZ XXXX         N=2-9, Y=0-9, Z=0-9, X=0-9
+
+
+
+                                                                                                                                         2
+
+b) (Değişik:RG-24/2/2013-28569) Coğrafi numaralardan farklı alan kodlu numaralara doğru yapılan aramalar:
+          0 YXX NXXXXXX                Y=2-9, N=0-9, X=0-9 YXX: Ulusal Alan Kodu
+c) (Değişik:RG-24/2/2013-28569) Mobil numaralardan aynı/farklı alan kodlu numaralara doğru yapılan aramalar:
+          0 YXX NXXXXXX                Y=2-9, N=0-9, X=0-9 YXX: Ulusal Alan Kodu
+ç) Türkiye’den çıkan uluslararası aramalar:
+          00 + Ülke Kodu + Ulusal Anlamlı Numara
+(2) İşletmeciler, arama planını uygulamak ve şebekelerinde gerekli düzenlemeleri yapmakla yükümlüdür.
+
+Başvuruda istenen bilgi ve belgeler
+MADDE 7 – (Mülga:RG-24/2/2013-28569)
+
+
+
+
+                                                                                                               3
+
+                                                                   EK - A2
+
+                                                          MOBİL ŞEBEKE KODU
+
+          Amaç ve kapsam
+          MADDE 1 – (Değişik:RG-24/2/2013-28569)
+          (1) Mobil şebeke kodu, ITU-T E.212 Tavsiye Kararına uygun olarak, Uluslararası Mobil Abone Kimliği’nin bir bölümünü
+oluşturur ve Mobil Ülke Kodu ile birlikte abonesi olunan işletmeci şebekesinin tanımlanmasını sağlar.
+          Tanımlar
+          MADDE 2 - (1) Bu ekte yer alan;
+          a) IMSI : Uluslararası Mobil Abone Kimliğini (International Mobile Subscriber Identity),
+          b) MCC : Mobil Ülke Kodunu (Mobile Country Code),
+          c) MNC : Mobil Şebeke Kodunu (Mobile Network Code),
+          ç) MSIN : Mobil Abone Kimlik Numarasını (Mobile Subscriber Identification Number)
+          ifade eder.
+          Kod yapısı
+          MADDE 3 - (1) ITU-T E.212 Tavsiye Kararında tanımlanan IMSI, mobil terminali veya mobil aboneyi tanımlar. IMSI azami 15
+haneli numara olup, yapısı aşağıda tanımlandığı gibidir:
+
+
+                    MCC                        MNC                                             MSIN
+
+
+
+                   3 haneli                  2-3 haneli                                      9-10 haneli
+
+
+                                                                      Ulusal Mobil Abone Kimliği
+
+
+                                                      Uluslararası Mobil Abone Kimliği
+
+
+          (2) MCC, IMSI nin 3 haneli ilk bölümü olup, bir ülkeyi veya MCC yi paylaşan şebekeler grubunu temsil eder. Türkiye’ye ITU
+tarafından tahsis edilen MCC, “286” dır.
+          (3) (Değişik:RG-24/2/2013-28569) MNC, IMSI nin 2 haneli ikinci bölümü olup, işletmecilere Kurum tarafından tahsis edilir.
+Kurum MNC kapasitesi ihtiyacı nedeniyle 3 haneli MNC yapısına geçişi düzenleyebilir.
+          (4) MSIN, IMSI nin azami 10 haneli üçüncü bölümü olup, ait olduğu şebekede mobil terminal cihazını veya kullanıcıyı tanımlar.
+MSIN tahsisi, kendisine MNC tahsis edilen tarafından yapılır.
+          MNC tahsisi
+          MADDE 4 – (Değişik:RG-24/2/2013-28569)
+          (1) Mobil şebekeler üzerinden hizmet sunma hakkı bulunan işletmeciler ve sabit şebekeler üzerinden sunulan hizmetler için MNC
+ihtiyacı bulunan işletmeciler MNC tahsisi için Kuruma başvurabilir. İşletmeciye talebi halinde bir MNC tahsis edilir. İlave kod talep eden
+işletmeciler, talebe ilişkin gerekçeleri ile birlikte kanıtlayıcı bilgi ve belgelerle Kuruma başvurur. Kurum, yapılan başvuruyu değerlendirir ve
+gerekçeleri haklı bulması halinde, tahsis edilebilir durumda bulunan kod sayısını da dikkate almak suretiyle, ilave kod tahsisi yapabilir. Bir
+işletmeciye tahsisli MNC nin başka bir işletmeciye kullandırılması Kurumun iznine tabidir.
+          Başvuruda istenen bilgi ve belgeler
+          MADDE 5 – (Mülga:RG-24/2/2013-28569)
+
+
+
+
+                                                                                                                                            4
+
+                                                                   EK - A3
+
+                                             ULUSLARARASI İŞARETLEŞME NOKTA KODU
+
+          Amaç ve kapsam
+          MADDE 1 - (1) Uluslararası İşaretleşme Nokta Kodu, ITU-T Q.704, Q.705 ve Q.708 Tavsiye Kararlarına uygun olarak No.7
+İşaretleşme Sistemi kullanan elektronik haberleşme şebekelerinde uluslararası santral veya eşdeğer tesis için tahsis edilir.
+          Tanımlar
+          MADDE 2 - (1) Bu ekte yer alan;
+          a) ISPC: Uluslararası İşaretleşme Nokta Kodunu (International Signalling Point Code),
+          b) No.7 İşaretleşme Sistemi: Elektronik haberleşme şebekelerinde işaretleşme bilgilerinin adreslenen mesajla birlikte tek bir kanal
+üzerinden iletilmesine olanak sağlayan ortak kanal işaretleşme sistemini
+          ifade eder.
+          Kod yapısı
+          MADDE 3 - (1) ISPC uzunluğu, ikilik düzende 14 bit olup, yapısı aşağıdaki gibidir.
+
+
+                N       M       L        K        J       I       H        G       F        E       D        C       B       A
+                      3 bit                                         8 bit                                         3 bit
+                     (0 – 7)                                      (0 – 255)                                      (0 – 7)
+                 ondalık düzende                               ondalık düzende                               ondalık düzende
+
+
+           Tahsis yöntemi
+           MADDE 4 - (1) Üç bölümden oluşan ISPC nin ilk iki bölümü (NMLKJIHGFED) ITU tarafından ülkelere tahsis edilir. ISPC-nin 3
+bitlik (CBA) son bölümü Kurum tarafından bu Yönetmelik hükümlerine uygun şekilde işletmecilere münferit olarak tahsis edilir. ISPC nin
+blok tahsisi yapılmaz.
+           Ön koşul
+           MADDE 5 - (1) Başvuru sahibinin ISPC tahsisi talep ettiği santral veya eş değer işlevselliğe sahip tesis Türkiye sınırları içerisinde
+olmalıdır.
+           Başvuruda istenen bilgi ve belgeler
+           MADDE 6 – (Mülga:RG-24/2/2013-28569)
+           Kullanım koşulları
+           MADDE 7 - (1) Kurum, kendisine ISPC tahsis edilen işletmeciden söz konusu ISPC nin belli bir süre içinde hizmete verilmesini
+isteyebilir. Hizmete verilen ISPC ler bir ay içerisinde Kuruma bildirilir.
+           (2) Tahsis edilen ISPC ler, ITU-T Q.704, Q.705 ve Q.708 Tavsiye Kararları başta olmak üzere, Türkiye’nin taraf olduğu
+uluslararası kuruluşların düzenlemelerine uygun olarak kullanılır.
+
+
+
+
+                                                                                                                                            5
+
+                                                                        EK - A4
+
+                                                 ULUSAL İŞARETLEŞME NOKTA KODU
+
+          Amaç ve kapsam
+          MADDE 1 - (1) Ulusal İşaretleşme Nokta Kodu, No.7 işaretleşme sistemine göre çalışan elektronik haberleşme şebekelerinde
+işaretleşme noktalarını tanımlamak amacıyla kullanılır.
+          Tanımlar
+          MADDE 2 - (1) Bu ekte yer alan;
+          a) NSPC : Ulusal İşaretleşme Nokta Kodunu (National Signalling Point Code),
+          b) No.7 İşaretleşme Sistemi: Elektronik haberleşme şebekelerinde işaretleşme bilgilerinin adreslenen mesajla birlikte tek bir kanal
+üzerinden iletilmesine olanak sağlayan ortak kanal işaretleşme sistemini
+          ifade eder.
+          Kod yapısı
+          MADDE 3 - (1) NSPC, No.7 işaretleşme sistemine göre çalışan elektronik haberleşme şebekelerinde kullanılır. NSPC uzunluğu,
+ikilik düzende 14 bit olup, yapısı aşağıdaki gibidir.
+
+
+                A      B        C       D       E        F          G       H     I       J       K        L       M       N
+                           4 bit                        3 bit                                  7 bit
+                          (0-15)                        (0-7)                                 (0-127)
+                      onluk düzende                 onluk düzende                          onluk düzende
+
+
+           Tahsis yöntemi
+           MADDE 4 - (1) NSPC tahsisi münferit olarak yapılır. Başvuru sahibinin birden fazla kod tahsis talep etmesi halinde, Kurum,
+ihtiyaca yönelik ispatlayıcı bilgi ve belgeleri değerlendirmek suretiyle, başvuru sahibine bir defada birden fazla kod tahsisi yapabilir.
+           Ön koşul
+            MADDE 5 - (1) Başvuru sahibinin tahsisini talep etmiş olduğu NSPC nin kullanılacağı fiziksel adres Türkiye sınırları içerisinde
+olmalıdır.
+           Başvuruda istenen bilgi ve belgeler
+            MADDE 6 - (1) (Mülga:RG-24/2/2013-28569)
+           (2) Başvurunun uygun bulunması durumunda Kurum, NSPC tahsisi yapar. Kurum, ilave NSPC tahsislerinde, işletmeciden daha
+önce tahsis edilmiş NSPC lerde yüzde seksen oranında doluluk oranına ulaşması koşulunu arar.
+            Kullanım koşulları
+            MADDE 7 - (1) Kendisine NSPC tahsis edilen işletmeci, söz konusu NSPC yi başvurusunda işaretleşme adresi olarak belirttiği
+fiziksel adreste kullanır. NSPC tahsis başvurusunda bildirilen fiziksel adresin değişmesi durumunda, işletmeci yeni adresi bir ay içerisinde
+Kuruma bildirir.
+
+
+
+
+                                                                                                                                         6
+
+                                                                 EK - A5
+                                                            KISA NUMARALAR
+            Amaç ve kapsam
+            MADDE 1 - (1) Kısa numaralar, millî güvenlik, kamu sağlığı, kamu düzeni, asayiş, can ve mal güvenliği, acil durum hizmetleri
+gibi kamu yararının azami düzeyde görüldüğü, kullanıcıların az sayıda rakam çevirmesi suretiyle kolay erişimlerinin gerekli olduğu
+değerlendirilen hizmetler için tahsis edilen numaralardır.
+            Tanımlar
+            MADDE 2 - (1) Bu ekte yer alan;
+            a) Başvuru sahibi: Numara tahsis talebi ile Kuruma başvuran işletmeci veya kamu kurum ve kuruluşlarını,
+            b) Çağrı potansiyeli: Belirli bir zaman diliminde, kısa numaraya yapılabilecek tahmini arama sayısını
+            ifade eder.
+            Numara yapısı
+            MADDE 3 - (1) (Değişik:RG-24/2/2013-28569) Ulusal numaralandırma planında, hâlihazırda 1XY (X=1 –9, Y=0-9) yapısında
+düzenlenmiştir. Kısa numara kapsamında yer alan taşıyıcı seçim kodlarının tahsisi ve kullanımına ilişkin usul ve esaslara bu Yönetmeliğin
+Ek-A6 sında yer verilmiştir.
+            (2) Kurum gerekli gördüğü hallerde kısa numaraların yapısında değişikliğe gidebilir.
+            Tahsis yöntemi
+            MADDE 4 - (1) Kısa numaralar Kurum tarafından münferit olarak tahsis edilir.
+            Başvuru koşulları
+            MADDE 5 – (Değişik:RG-24/2/2013-28569)
+            (1) Başvuru sahibi, EK-B’de yer alan Kısa Numara Tahsis Başvuru Formunu eksiksiz doldurarak, kısa numara tahsis talebini
+içeren dilekçe ile Kuruma başvurur. Kurum, başvuru sahibinden sunulacak hizmete ve/veya kurulacak teçhizata ilişkin ek bilgi ve belge talep
+edebilir.
+            Tahsis koşulları
+            MADDE 6 - (1) Kısa numara tahsisinde, asgari aşağıdaki koşullar dikkate alınır:
+            a) Hizmetin millî güvenlik, kamu sağlığı, kamu düzeni, asayiş, can ve mal güvenliği ile acil durum ihtiyaçlarına yönelik bir hizmet
+veya kamu yararının azami düzeyde görüldüğü kamu hizmeti veya sosyal hizmet olması,
+            b) Hizmetin ülke çapında sunulacak bir hizmet olması,
+            c) Aynı kapsamdaki bir hizmet için tahsis edilmiş kısa numara bulunmaması,
+            ç) Yüksek oranda çağrı potansiyeline sahip bir hizmet olması,
+            d) Hizmetin ticari bir amaç taşımaması,
+            e) Başvuru sahibinin meri mevzuat kapsamında hizmeti sunmaya yetkili olması,
+            f) (Mülga:RG-24/2/2013-28569)
+            g) Kısa numara tahsisi ile sunulacak hizmetin rekabeti engelleyici bir duruma yol açmayacak bir hizmet olması.
+            (2) Ancak, Kurumun yapacağı düzenlemeler doğrultusunda bazı kısa numaralar ticari amaçlı hizmetler için tahsis edilebilir.
+            (3) Millî güvenlik ve acil durum hizmetleri gibi kamu yararının azami düzeyde görüldüğü durumlarda birinci fıkranın (ç) ve (f)
+bendlerinde yer alan koşullar aranmaz. Kısa numara tahsisine ilişkin başvuruların değerlendirilmesinde hizmete özel hususlar da dikkate
+alınabilir.
+            (4) Numaralandırmaya ilişkin olarak Avrupa Birliği mevzuatının veya Türkiye’nin taraf olduğu uluslararası birlik veya
+kuruluşların belirlediği esaslar ile uyumu sağlamak veya bunu kolaylaştırmak üzere kısa numara tahsisinin gerektiği durumlarda, tahsis
+başvuruları üstteki koşullardan bağımsız olarak ayrıca değerlendirilebilir.
+            (5) Kurum, kısa numara tahsis taleplerini, tahsis edilebilir kaynakların yetersizliği, numara kapasitesi ihtiyacı veya numara
+planlaması kapsamında gerekli gördüğü diğer sebepler dolayısıyla reddedebilir.
+            (6) Tahsisli kısa numaranın hizmete sunulmasına yönelik olarak, gerekli teçhizatın kurulması, işletilmesi ve diğer teknik ve idari
+sorumluluklar kısa numara tahsisi yapılana aittir. Tahsis edilen numaraların işletmecilere bildirilmesi işlemi Kurum tarafından yapılır.
+            (7) Tahsisli kısa numaralar, etkin ve verimli kullanılmadığı takdirde veya tahsisli kısa numaraya yapılan çağrı sayısının tahsis
+başvurusu sırasında öngörülen sayıdan düşük olması ve benzeri hallerde, Kurum tarafından geri alınabilir.
+
+            Kısa numara kullanım koşulları
+            MADDE 7 - (1) Tahsisli kısa numaralar aşağıdaki hükümlere uygun olarak kullanılır:
+            a) (Değişik:RG-24/2/2013-28569) Kısa numara tahsisi yapılan taraf, tahsisin yapılmasından itibaren en geç altı ay içerisinde
+numarayı kullanıma açar. Belirtilen süre içerisinde numaranın kullanıma açılmaması halinde, Kurum ilgili tarafı yazılı olarak uyarır ve onbeş
+gün içerisinde kullanıma açılmayan numaralar için bu Yönetmelik hükümleri uyarınca geri alım prosedürü izlenir. Ancak, Kurumun uygun
+göreceği hallerde, numaranın kullanıma açılması için altı ayı geçmeyecek şekilde ilave süre verilebilir.
+            b) Tahsisli kısa numara üzerinden sunulacak hizmetin, mücbir sebepler hariç, devamlılığı esastır. Kendisine numara tahsisi yapılan
+taraf, sistemin çalışır durumda tutulmasını sağlamakla yükümlüdür. Aksi halde Kurum ilgili tarafı yazılı olarak uyarır ve uyarıyı takip eden
+onbeş gün içerisinde çalışır hale getirilmeyen numaralar için geri alım prosedürü izlenir.
+            c) Tahsisli kısa numara üzerinden, yalnızca içeriği tahsis başvurusunda beyan edilen hizmetler sunulur. Sunulan hizmetlerin
+kapsamında yapılacak değişiklikler Kurumun iznine tabidir.
+            ç) Kurum, tahsisli kısa numaralara ilişkin olarak, kendisine kısa numara tahsisi yapılanlardan her türlü bilgi ve belgeyi isteyebilir.
+            d) Kendisine kısa numara tahsisi yapılanlar, kısa numara ile verilecek hizmete yönelik gerekli teçhizatın kurulması ile
+işletilmesinden ve tahsis edilen kısa numaraya kullanıcıların erişebilmesi için gereği kadar hat temin edilmesinden sorumludur.
+
+                                                                                                                                              7
+
+           İşletmecilerin yükümlülükleri
+           MADDE 8 - (1) İşletmeciler; Kurum tarafından tahsis edilen kısa numaralara ilgili mevzuat uyarınca kullanıcıların erişimlerini
+sağlamak, şebekelerinde bu yönde gerekli düzenlemeleri yapmak, numaraya gelen arama sayısı ve benzeri trafik bilgileri de dahil olmak
+üzere Kurum tarafından talep edilen her türlü bilgi ve belgeyi temin etmekle yükümlüdür.
+           Diğer hükümler
+           MADDE 9 - (1) Hâlihazırda tahsisli bulunan kısa numaralar, kısa numara tahsisi yapılan için müktesep hak anlamı taşımaz.
+Numara kaynağının etkin ve verimli kullanılmasına yönelik Kurumun yapacağı düzenlemeler ve Türkiye’nin taraf olduğu uluslararası
+kuruluşların düzenlemeleri doğrultusunda yapılabilecek yeni planlamalar çerçevesinde tahsisli kısa numaraların iptali de dahil olmak üzere
+her türlü değişiklik Kurum tarafından yapılır.
+
+
+
+
+                                                                                                                                      8
+
+                                                             EK - A6
+                                                      TAŞIYICI SEÇİM KODU
+
+           Amaç ve kapsam
+           MADDE 1 - (1) Taşıyıcı seçim kodu, taşıyıcı seçimi ile hizmeti sunmak üzere Kurum tarafından yetkilendirilen işletmecilere
+tahsis edilir.
+           Kod yapısı
+           MADDE 2 - (1) (Değişik:RG-24/2/2013-28569) Taşıyıcı seçim kodunun yapısı 10XY (X=1-9, Y= 0-9) şeklindedir.
+           (2) Kurum, taşıyıcı seçim kodu kapasitesi ihtiyacı nedeniyle 10XYZ şeklinde beş haneli taşıyıcı seçim kodu yapısına geçişi
+düzenleyebilir.
+           Başvuruda istenen bilgi ve belgeler
+           MADDE 3 - (Mülga:RG-24/2/2013-28569)
+           Kullanım koşulları
+           MADDE 4 - (1) Taşıyıcı seçim kodu Kurum düzenlemelerine uygun olarak yalnızca, yetkilendirmeleri kapsamında taşıyıcı seçimi
+hizmeti veren işletmecilere erişim için kullanılır.
+           Taşıyıcı seçiminde arama planı
+           MADDE 5 - (1) Taşıyıcı seçimi kullanılarak yapılacak aramalar için Kurum düzenlemeleri ile belirlenen arama planı uygulanır.
+
+
+
+
+                                                                                                                                   9
+
+                                                                 EK - A7
+                                                   VERİ ŞEBEKESİ TANIMLAMA KODU
+          Amaç ve kapsam
+          MADDE 1 - (1) Veri Şebekesi Tanımlama Kodu, ITU-T X.121 ve ITU-T X.122 Tavsiye Kararlarına uygun olarak veri şebekesi
+işletmecilerine veya veri şebekesi ile beraber çalışan ilgili işletmecilere tahsis edilir.
+          Tanımlar
+          MADDE 2 - (1) Bu ekte yer alan;
+          a) DNIC : Veri Şebekesi Tanımlama Kodunu (Data Network Identification Code),
+          b) DCC : Veri Ülke Kodunu (Data Country Code),
+          c) NTN : Şebeke Terminal Numarasını (Network Terminal Number)
+          ifade eder.
+          Kod yapısı
+          MADDE 3 - (1) ITU-T X.121 numara yapısı aşağıdaki gibidir.
+
+                                   DNIC                                                     NTN
+
+                                   4 hane                                              Azami 10 hane
+
+
+          (2) DNIC 4 haneden oluşur. İlk 3 hane ITU tarafından tahsis edilen DCC yi ifade eder.
+          Ön koşul
+          MADDE 4 - (1) Kurum, sadece Türkiye sınırları içindeki şebeke noktalarına DNIC tahsis eder.
+          Tahsis yöntemi
+          MADDE 5 - (1) Kurum tarafından işletmecilere 4 haneli DNIC tahsis edilir. Ancak DNIC kaynağında kıtlık dolayısıyla bir DNIC
+in birden fazla işletmeci tarafından kullanılması uygulamasına gidilebilir. Azami 10 haneli NTN, kendisine DNIC tahsisli işletmeciler
+tarafından kullanıcı terminallerine tahsis edilir.
+          Başvuruda istenen bilgi ve belgeler
+          MADDE 6 - (1) (Mülga:RG-24/2/2013-28569)
+          (2) DNIC başvurusunda bulunan işletmeci, başvurusunda kendisine daha önce ITU tarafından veya başka ülke tarafından tahsis
+edilmiş kod varsa bu kodları Kuruma bildirir.
+          (3) Ayrıca başvuru sahibi, başvurusunun değerlendirilmesinde gerekli olabilecek her türlü teknik detayları başvurusunda belirtir.
+          Kullanım koşulları
+          MADDE 7 - (1) DNIC ve veri şebekelerinde kullanılan diğer numaralar ITU-T X.121 ve X.122 tavsiye kararları ile ilgili diğer ITU
+Tavsiye Kararları ve uluslararası standartlara uygun olarak kullanılır.
+          (2) DNIC sayısındaki azalma neticesinde Kurum belli sayıda kodu rezerve olarak tutabilir.
+
+
+
+
+                                                                                                                                       10
+
+                                                                                                                                                                                                          EK
+                                                                                                                                           (Değişik:RG-24/2/2013-28569)
+                                      ELEKTRONİK HABERLEŞME ŞEBEKELERİNDE KULLANILAN
+                                                      NUMARALAR İÇİN
+                                                   TAHSİS BAŞVURU FORMU
+                                                           (EK-B)
+
+Bu formu doldurmadan önce, “Numaralandırma Yönetmeliği”ni okuyunuz. Formun ilgili bölümlerinde belirtilen ek bilgi ve belgeleri
+eksiksiz olarak veriniz.
+
+Başvuru sahibinin
+
+   Adı / Ünvanı                 :   ..........................................................................................................................................................................
+
+   Adresi                       :   ..........................................................................................................................................................................
+
+                                    ..........................................................................................................................................................................
+
+   Tlf / Faks Numarası          :
+
+   E-posta / Web Adresi         :   ........................................ @ ..................................           www..........................................................................
+
+
+Temas kurulacak kişi            :   ..........................................................................................................................................................................
+
+   Tlf / Faks Numarası          :
+
+   E-posta Adresi               :   ........................................ @ ..................................
+
+
+Kullanım hakkı verilmesini gerektiren             ……………………………………………………………………………………………...............
+yetkilendirme türü:
+
+
+Tahsisi talep edilen numaranın                    ............................................................................................................................................................
+kullanım amacı:                                   ............................................................................................................................................................
+
+
+Tahsisi talep edilen numaralar:                   ...........................     ...........................     ...........................     ...........................     ...........................
+(Boş numara blokları için Kurum                   ...........................     ...........................     ...........................     ...........................     ...........................
+internet sitesine bakınız)                        ...........................     ...........................     ...........................     ...........................     ...........................
+
+
+(varsa) Daha önce tahsis edilen aynı
+                                                   ............................................................................................................................................................
+tür veya aynı alan kodu altındaki
+                                                   ............................................................................................................................................................
+numaraların listesi ve doluluk oranı:              ............................................................................................................................................................
+(Buna ilişkin bilgi ve belgeler bu formun          ............................................................................................................................................................
+ekinde sunulacaktır)
+
+
+Tahsisi talep edilen kısa
+numara ise verilecek                ...........................................................................................................................................................................
+hizmetin coğrafi kapsamı ve         ..........................................................................................................................................................................
+numaranın hangi isimle              ..........................................................................................................................................................................
+kullanılacağı:
+(Alo .......... hizmeti gibi)
+
+
+Tesis edilecek işaretleşme noktasının             ............................................................................................................................................................
+adresi : (Yalnızca NSPC ve ISPC                   ............................................................................................................................................................
+başvurularında doldurulacaktır.)                  ............................................................................................................................................................
+
+
+Yukarıda belirtilen bilgilerin ve eklenen belgelerin doğruluğunu; yanlış bilgi vermemiz durumunda ortaya
+çıkacak tüm mali, idari ve cezai yükümlülükleri peşinen kabul ettiğimizi taahhüt ederiz.
+                                                                                               (Yetkili) İmza
+                                                                                                                                                                            Tarih : ..... /..... /20....
+                                                                                                 Adı Soyadı
+                                                                                                  Unvanı
+                                                                                                Kuruluş Kaşesi
+
+
+
+
+                                                                                                                                                                                                         11
+
+                    EK-B2
+(Mülga:RG-24/2/2013-28569)
+
+                    EK-B3
+(Mülga:RG-24/2/2013-28569)
+
+                    EK-B4
+(Mülga:RG-24/2/2013-28569)
+
+                    EK-B5
+(Mülga:RG-24/2/2013-28569)
+
+                    EK-B6
+(Mülga:RG-24/2/2013-28569)
+
+                    EK-B7
+(Mülga:RG-24/2/2013-28569)
+
+
+
+
+                       12

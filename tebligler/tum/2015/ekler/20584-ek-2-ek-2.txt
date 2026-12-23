@@ -1,0 +1,559 @@
+KAYNAK: https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/9.5.20584-Ek-2.docx
+ADI: ULUSAL MESLEK STANDARTLARINA DAİR TEBLİĞ (TEBLİĞ NO: 2015/2) — EK: Ek-2 Işık Elemanı (Seviye 4) Ulusal Meslek Standardı
+ANA BELGE: tebligler/tum/2015/20584-ulusal-meslek-standartlarina-dair-teblig-teblig-no-2015-2.txt
+TÜR: Tebliğ (diğer) eki
+RESMÎ GAZETE: 06.03.2015 / 29287 mükerrer
+ALINMA: 22.12.2026
+DÖNÜŞTÜRME: LibreOffice PDF çıktısı ve pdftotext; şekil ve biçim için kaynak dosyaya bakınız
+DOSYA SHA-256: a05f29778a49dcfd4d28341ba2ac8df4093f939ec2c4320104b06edd88e2fc6c
+
+Ek-2 (Değişik:RG-21/9/2025-33024)
+
+
+                        IŞIK ELEMANI (SEVİYE 4) ULUSAL MESLEK STANDARDI
+
+
+
+    Meslek:                                              Işık Elemanı
+
+
+
+
+    Seviye:                                              41
+
+
+
+
+    Referans Kodu:                                       15UMS0464-4
+
+
+                                                         Hazırlayan:
+                                                         Radyo Televizyon Yayıncıları Meslek Birliği
+                                                         (RATEM)
+    Standardı Hazırlayan/Güncelleyen
+    Kuruluş(lar):
+                                                         Güncelleyen:
+                                                         Tüm Etkinlik Teknolojileri Sektörü Derneği
+                                                         (TETSED)
+
+                                                         MYK Medya, İletişim ve Yayıncılık Sektör
+    Standardı Doğrulayan Sektör
+    Komitesi:
+                                                         Komitesi
+
+
+
+                                                         11.2.2015 Tarih ve 2015/6 Sayılı Karar
+    MYK Yönetim Kurulu Onay Tarih/
+    Sayı:                                                Rev.01: 23.7.2025 Tarih ve 2025/79 Sayılı
+                                                         Karar
+
+
+                                                         6/3/2015 – 29287 (Mükerrer)
+    Resmî Gazete Tarih/Sayı:
+                                                         Rev 01.: 21/9/2025 - 33024
+
+
+
+    Revizyon No:                                         01
+
+
+
+
+1
+    Mesleğin yeterlilik seviyesi, 8 seviyeli Türkiye Yeterlilikler Çerçevesine göre seviye 4 olarak belirlenmiştir.
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                                             Sayfa 1
+
+Işık Elemanı (Seviye 4)                                           15UMS0464-4 / 23.7.2025 / 01
+Ulusal Meslek Standardı                                       Referans Kodu / Onay Tarihi / Rev. No
+
+                          TERİMLER, SİMGELER VE KISALTMALAR
+
+ACİL DURUM: İş yerinin tamamında veya bir kısmında meydana gelebilecek veya iş yerini
+dışarıdan etkileyebilecek yangın, patlama, tehlikeli kimyasal maddelerden kaynaklanan yayılım,
+zehirlenme, salgın hastalık, radyoaktif sızıntı, sabotaj ve doğal afet gibi ivedilikle müdahale
+gerektiren olayları,
+
+ACİL DURUM PLANI: İşyerlerinde meydana gelebilecek acil durumlarda yapılacak iş ve
+işlemler dâhil bilgilerin ve uygulamaya yönelik eylemlerin yer aldığı planı,
+
+AĞ: Birbiriyle veri alışverişi yapabilen ve kaynak paylaşımında bulunabilen birbirine bağlı bilgi
+işlem cihazlarını,
+AKILLI IŞIK: Üzerindeki elektronik devrelerin kontrolüyle ve ışık masasından gelen komutlarla
+çalışan ışıkları,
+ARTNET: DMX 512 için gerekli veri paketlerinin dağıtımını ethernet ağı üzerinden yapan bir veri
+iletim protokolünü,
+BT: Bilişim Teknolojilerini,
+DMX: Işık kontrol sistemlerinde kullanılan bir sayısal sinyal iletişim protokolünü,
+ETKİNLİK: Kongre, konferans, tören (anma, kutlama), toplantı, fuar, festival, parti, spor etkinliği
+gibi düzenlenen sosyal, eğlence amaçlı veya kurumsal etkinlikleri,
+ETKİNLİK ALANI: Etkinliğin gerçekleştiği yeri,
+HAZER: Etkinliklerde görsel efektler yaratmak amacıyla kullanılan,              bileşenlerini havaya
+yayarak hafif bir sis oluşturan ekipmanı,
+
+ISCO: Uluslararası Standart Meslek Sınıflamasını,
+
+İSG: İş Sağlığı ve Güvenliğini,
+
+KİŞİSEL KORUYUCU DONANIM (KKD): Çalışanı, yürütülen işten kaynaklanan, sağlık ve
+güvenliği etkileyen bir veya birden fazla riske karşı koruyan, çalışan tarafından giyilen, takılan
+veya tutulan, bu amaca uygun olarak tasarımı yapılmış tüm alet, araç, gereç ve cihazları,
+
+KONVANSİYONEL IŞIK: Üzerinde herhangi bir elektronik kontrol sistemi bulunmayan basit
+ışıkları,
+
+RAMAK KALA OLAY: İşyerinde meydana gelen, çalışan, iş yeri ya da ekipmanını zarara
+uğratma potansiyeli olduğu halde zarara uğratmayan olayı,
+
+RİSK: Tehlikeden kaynaklanacak kayıp, yaralanma ya da başka zararlı sonuç meydana gelme
+ihtimalini,
+
+RİSK DEĞERLENDİRMESİ: İş yeri veya iş yeri dışında meydana gelebilecek tehlikelerin
+belirlenmesi, bu tehlikelerin riske dönüşmesine yol açan faktörlerin teşhis edilmesi, risklerin analiz
+edilerek derecelendirilmesi ve kontrol tedbirlerin alınması amacıyla yapılması gereken çalışmaları,
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                          Sayfa 2
+
+Işık Elemanı (Seviye 4)                                        15UMS0464-4 / 23.7.2025 / 01
+Ulusal Meslek Standardı                                    Referans Kodu / Onay Tarihi / Rev. No
+
+TAŞIYICI SİSTEM (TRUSS): Profesyonel etkinlik ışığı sektöründe, ışık sistemlerinin ve ses
+gibi diğer sahne ekipmanlarının asılarak taşınmasına imkân veren alüminyum ya da çelikten imal
+edilen makaslı bir yapıya sahip taşıyıcı portatif sistemi,
+
+TEHLİKE: İş yerinde var olan ya da dışarıdan gelebilecek, çalışanı veya iş yerini etkileyebilecek
+zarar veya hasar verme potansiyelini,
+
+TIME CODE: Bir zaman kodu, bir zamanlama eşgüdüm sistemi tarafından düzenli aralıklarla
+oluşturulan bir sayısal kod dizisini,
+ifade eder.
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                     Sayfa 3
+
+Işık Elemanı (Seviye 4)                                         15UMS0464-4 / 23.7.2025 / 01
+Ulusal Meslek Standardı                                     Referans Kodu / Onay Tarihi / Rev. No
+
+1. GİRİŞ
+
+Işık Asistanı (Seviye 3) Ulusal Meslek Standardı 19/10/2015 tarihli ve 29507 sayılı Resmî
+Gazete’de yayımlanan Ulusal Meslek Standartlarının ve Ulusal Yeterliliklerin Hazırlanması
+Hakkında Yönetmelik ve 27/11/2007 tarihli ve 26713 sayılı Resmî Gazete’de yayımlanan Mesleki
+Yeterlilik Kurumu Sektör Komitelerinin Kuruluş, Görev, Çalışma Usul ve Esasları Hakkında
+Yönetmelik hükümlerine göre MYK’nın görevlendirdiği Radyo Televizyon Yayıncıları Meslek
+Birliği (RATEM) tarafından hazırlanmış, sektördeki ilgili kurum ve kuruluşların görüşleri alınarak
+değerlendirilmiş ve MYK Medya, İletişim ve Yayıncılık Sektör Komitesi tarafından incelendikten
+sonra MYK Yönetim Kurulunca onaylanmıştır.
+
+15UMS0464-3 Işık Asistanı (Seviye 3) Ulusal Meslek Standardının 01 no’lu revizyonu Tüm
+Etkinlik Teknolojileri Sektörü Derneği (TETSED) tarafından yapılmış ve MYK Medya, İletişim
+ve Yayıncılık Sektör Komitesi tarafından incelendikten sonra 15UMS0464-4 Işık Elemanı (Seviye
+4) olarak MYK Yönetim Kurulunca onaylanmıştır.
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                      Sayfa 4
+
+Işık Elemanı (Seviye 4)                                             15UMS0464-4 / 23.7.2025 / 01
+Ulusal Meslek Standardı                                         Referans Kodu / Onay Tarihi / Rev. No
+
+2. MESLEK TANITIMI
+
+2.1. Meslek Tanımı
+
+Işık Elemanı (Seviye 4); İSG ile çevre koruma önlemlerini uygulayarak, kalite gereklilikleri
+çerçevesinde iç ve dış mekânlarda gerçekleştirilen etkinlik alanında ışık sisteminin kurulumunu,
+sökümünü ve periyodik bakımını yapan, ışık sorumlusu ile iletişim halinde ışık sistemini çalıştıran
+ve mesleki gelişim faaliyetlerine katılan nitelikli kişidir.
+
+2.2. Mesleğin Meslek Sınıflandırma Sistemlerindeki Yeri
+
+ISCO 08: 3435 (Başka yerde sınıflandırılmamış sanat ve kültür ile ilgili yardımcı profesyonel
+meslek mensupları)
+
+2.3. Mesleğe Yönelik Özel Düzenlemeler
+
+4857 sayılı İş Kanunu ve yürürlükteki alt mevzuatı.
+5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu ve yürürlükteki alt mevzuatı.
+6331 sayılı İş Sağlığı ve Güvenliği Kanunu ve yürürlükteki alt mevzuatı.
+
+Işık Elemanı (Seviye 4)’ün 6331 sayılı İş Sağlığı ve Güvenliği Kanununun 15 inci maddesi
+gereğince sağlık gözetimine tabi tutulması; 17 nci maddesi gereğince gerekli iş sağlığı ve güvenliği
+eğitimini alması ve bunu belgelendirmesi gerekmektedir.
+
+*Mesleğin icrasına yönelik İSG, Çevre ve diğer konulardaki mevzuata uyulması esastır.
+
+2.4. Çalışma Ortamı ve Koşulları
+
+Işık Elemanı (Seviye 4); iç ve dış mekânlarda gerçekleştirilen her türlü etkinliklerde, teknik
+ekipmanın muhafaza edildiği depo ve benzeri kapalı alanlarda ışık sistemi ekipmanlarını
+hazırlamada ve ışık sistemi kurulumunda ışık elemanı olarak görev yapar.
+
+Işık Elemanı (seviye 4), hem Sorumlu Işık Elemanı (Seviye 5) ile hem de diğer çalışanlar ile iş
+birliği halinde çalışır. İş süreçlerinde hareket halinde olması ve esnek mesai saatlerinde çalışması
+gerekebilir. Uzun süre ayakta durması ve sık seyahat etmesi gerekebilir.
+
+Mesleğin icrası esnasında iş sağlığı ve güvenliği önlemlerinin alınmasını gerektiren elektrik
+çarpması, yüksekten düşme, yaralanma gibi risklere maruz kalma durumu göz önünde
+bulundurulur. İşveren tarafından mesleğe yönelik olarak ortaya çıkabilecek risklerle kaynağında
+mücadele edilir ve gerekli iş sağlığı ve güvenliği tedbirlerine uyularak bu riskler bertaraf edilebilir.
+Risklerin tamamen ortadan kaldırılamadığı durumlara yönelik işveren tarafından sağlanan uygun
+kişisel koruyucu donanımı (KKD) kullanarak çalışır.
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                           Sayfa 5
+
+Işık Elemanı (Seviye 4)                                                                                                                   15UMS0464-4 / 23.7.2025 / 01
+Ulusal Meslek Standardı                                                                                                                Referans Kodu / Onay Tarihi / Rev. No
+
+3. MESLEK PROFİLİ
+
+3.1. Görevler, İşlemler, Başarım Ölçütleri, Mesleki Bilgi ve Uygulama Becerileri
+
+Görev      A. İş sağlığı ve güvenliği, çevre koruma ve kalite gerekliliklerini uygulamak
+İşlemler                                    Başarım Ölçütleri
+                                                                                                                          Mesleki Bilgiler ve Uygulama Becerileri
+Kod        Açıklama                         Kod     Açıklama
+                                                  Talimatlar doğrultusunda, İSG ile ilgili önlemleri göz önünde 1.     İSG mevzuatı ve iş süreçlerine uygulanması
+                                            A.1.1 bulundurarak, kendisini ve çevresindekileri riske atmayacak 2.       Acil durum planı
+                                                  şekilde çalışır.                                              3.     Makine, araç, gereç ve ekipmanın sağlık ve
+                                                                                                                       güvenlik işaretleri
+                                                  İşyerindeki makine, araç ve gereçlerini, bunların güvenlik       4.  Uyarı ve işaret levhaları
+                                            A.1.2 donanımlarını sağlık ve güvenlik işaretlerine ve talimatlara     5.  KKD kullanımı
+                                                  uygun şekilde kullanır.                                          6.  Çalışma ortamındaki risk ve tehlikeler
+                                                                                                                   7. Tehlike ve risklere karşı yapılacak işlemler
+                                                  Çalışma ortamında iş süreçlerine göre KKD’leri talimatlarına 8. İşyerinde meydana gelebilecek kazalar
+                                            A.1.3                                                                  9. Acil durum türleri ve önlemleri
+                                                  uygun olarak kullanır.
+                                                                                                                   10. Temel ilkyardım
+                                                  Kendisini ve çevresini etkileyeceğini gözlemlediği tehlike, risk
+  A.1      İSG önlemlerini uygulamak        A.1.4 ve ramak kala olayları yazılı ve/veya sözlü olarak ilgililer ile
+                                                  paylaşır.
+                                                    Risk değerlendirmesi çalışmalarında gözlem ve görüşlerini risk
+                                            A.1.5
+                                                    değerlendirmesi ekibine iletir.
+                                                    Acil durum planında belirtilen hususlar dâhilinde alınan önleyici
+                                            A.1.6
+                                                    ve sınırlandırıcı tedbirlere uyar.
+                                                    İşyerinde sağlık ve güvenlik ile ilgili karşılaştığı acil durumları
+                                            A.1.7
+                                                    ilgili kişilere iletir.
+                                                    Kas iskelet sistemini zorlamadan ergonomik duruş ve hareket
+                                            A.1.8
+                                                    pozisyonlarına uygun olarak çalışır.
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                                                                                                   Sayfa 6
+
+Işık Elemanı (Seviye 4)                                                                                                                   15UMS0464-4 / 23.7.2025 / 01
+Ulusal Meslek Standardı                                                                                                                Referans Kodu / Onay Tarihi / Rev. No
+
+
+ Görev         A. İş sağlığı ve güvenliği, çevre koruma ve kalite gerekliliklerini uygulamak
+
+İşlemler                                      Başarım Ölçütleri
+                                                                                                                             Mesleki Bilgiler ve Uygulama Becerileri
+  Kod      Açıklama                           Kod     Açıklama
+                                                                                                                         11. Çalışma yeri ve ekipmanların düzenli tutulması
+                                                      İş süreçlerinde çevre için olası tehlike ve risklere karşı
+                                              A.2.1                                                                      12. Çevre koruma talimatlarının iş süreçlerinde
+                                                      belirlenmiş önlemleri uygular.
+                                                                                                                             uygulanması
+                                                      İş süreçlerinde ortaya çıkan atıkların tasnifini talimatlara göre 13. İş süreçlerinde ortaya çıkan atıkların, tasnifi ve
+                                              A.2.2                                                                          bertaraf edilmesi
+                                                      yapar.
+                                                                                                                         14. Enerji verimliliği ve temel tasarruf uygulamaları
+           Çevre koruma önlemlerini                   İş süreçlerinde ortaya çıkan atık malzemelerin bertarafını
+  A.2                                         A.2.3                                                                      15. İş süreçlerinde ortaya çıkan atık türleri, tasnifi ve
+           uygulamak                                  talimatlara göre gerçekleştirir.
+                                                                                                                             atıklara yeni işlev kazandırma yöntemleri
+                                                      Çalıştığı    ortamdaki      geri    kazanılabilir    materyallerin
+                                              A.2.4   toplanmasına ve muhafazasına ilişkin belirlenen önlemleri          16. Doğal kaynakların korunmasına yönelik alınacak
+                                                      uygular.                                                               önlemler
+                                                      Geri dönüşümü olan atıkların teslim işlemlerini talimatlara göre 17. Su kaynaklarının korunması yönelik alınacak
+                                              A.2.5
+                                                      gerçekleştirir.                                                        önlemler
+                                                      Sürdürülebilirlik stratejileri kapsamında oluşturulan politika ve  18. İş süreçlerindeki kalite gereklilikleri ve uygulanması
+                                              A.3.1                                                                      19. Kas iskelet sistemi rahatsızlıkları ve ergonomi
+                                                      eylem planı çerçevesinde çalışmalarını yürütür.
+                                                      Çalışma sürecinde kullanılan enerji, sarf malzemesi ve benzeri
+                                                      kaynakların etkin, tasarruflu ve verimli bir şekilde
+                                              A.3.2
+                                                      kullanılmasına yönelik önlemleri alır ve önlemlerin alınmasını
+                                                      sağlar.
+  A.3      Sürdürülebilirlik stratejilerini
+                                                      Çalışma sürecinde tüm süreçleri doğaya ve doğal kaynaklara
+           uygulamak                          A.3.3
+                                                      zarar vermeden yürütür.
+                                                      Çalışma sürecinde sürdürülebilirlik stratejileri kapsamında su
+                                              A.3.4   tüketimini etkin, tasarruflu ve verimli bir şekilde kullanılmasına
+                                                      yönelik önlemler alır ve önlemlerin alınmasını sağlar.
+                                                      Sürdürülebilirlik stratejilerinin oluşturulması için çalışmalara
+                                              A.3.5
+                                                      katkıda bulunur.
+                                                    Yürütülen işlerde belirlenmiş kalite gerekliliklerine uygun
+                                              A.4.1
+           Kalite gerekliliklerini                  olarak çalışır.
+  A.4
+           uygulamak                                İş süreçlerinin iyileştirilmesine yönelik görüş ve önerilerde
+                                              A.4.2
+                                                    bulunur.
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                                                                                                       Sayfa 7
+
+Işık Elemanı (Seviye 4)                                                                                                                   15UMS0464-4 / 23.7.2025 / 01
+Ulusal Meslek Standardı                                                                                                                Referans Kodu / Onay Tarihi / Rev. No
+
+
+
+ Görev      B. Basit ışık sistemlerini kurmak (devamı var)
+
+ İşlemler                                      Başarım Ölçütleri
+                                                                                                                        Mesleki Bilgi ve Uygulama Becerileri
+ Kod        Açıklama                           Kod     Açıklama
+                                                       Kurulum planı çerçevesinde gerekli ışık ekipman ve               1.   Işık sistemi malzemeleri
+                                               B.1.1
+            Ekipman ve ekipmanları                     malzemeleri depoda hazırlar.                                     2.   Işık sistemi malzemelerinin nakli
+   B.1
+            hazırlamak                                 Hazırlanan ekipman ve malzemeleri etkinlik alanına               3.   Nakil işlemlerinin koordinasyonu
+                                               B.1.2                                                                    4.   DMX, Artnet ve benzeri protokoller
+                                                       nakledilmesini sağlar.
+                                                       Işıkları ve diğer sahne ekipmanlarını asmak için gerekli truss
+                                               B.2.1
+                                                       ve benzeri yapısal unsurların kurulumuna yardım eder.
+
+                                               B.2.2   Konvansiyonel ışıkları kurulum planına göre kurar.
+
+                                               B.2.3   Akıllı ışıkları kurulum planına göre kurar.
+
+                                                       Kurulum planına göre kontrol protokollerine bağlı sinyalleri
+                                               B.2.4
+            Işık sistemini etkinlik alanında           dağıtacak cihazları yerleştirir.
+   B.2
+            kurmak
+                                               B.2.5   Işık masasını kurulum planına göre kurar.
+
+                                                       Sis makinası, hazer gibi ışık sistemi çevresel aygıtlarını
+                                               B.2.6
+                                                       kurulum plana göre kurar.
+                                                       Kurulan cihazların çalışması için gerekli kontrol sinyali ve
+                                               B.2.7
+                                                       enerji kablolamalarını yapar.
+                                                       Cihaz konumlarına uygun şekilde gerekli elektrik panolarını
+                                               B.2.8
+                                                       yerleştirerek enerji dağıtım altyapısını kurar.
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                                                                                                 Sayfa 8
+
+Işık Elemanı (Seviye 4)                                                                                                               15UMS0464-4 / 23.7.2025 / 01
+Ulusal Meslek Standardı                                                                                                            Referans Kodu / Onay Tarihi / Rev. No
+
+
+ Görev      B. Basit ışık sistemlerini kurmak
+
+ İşlemler                                Başarım Ölçütleri
+                                                                                                                                   Mesleki Bilgi ve Uygulama Becerileri
+ Kod        Açıklama                     Kod      Açıklama
+
+                                                  Etkinlik mekânının elektrikçisi ile temasa geçerek kurulu sistemi ana enerjiye   5.   Temel elektrik bilgisi
+                                          B.3.1                                                                                    6.   Akıllı ışık cihazları adresleme
+                                                  bağlatır.
+                                                                                                                                        bilgisi
+                                                  Sistemi besleyecek ana panoyu açmadan önce gelen enerjinin voltajını, toprak     7.   Işık masası temel ayarları ve
+                                          B.3.2
+                                                  seviyesini ve fazlarını kontrol eder.                                                 programlaması
+
+                                          B.3.3   Önce ana panoyu sonra tüm aktif cihazları açar.
+   B.3      Kurulan ışık sistemini
+            çalışır hale getirmek
+                                          B.3.4   Akıllı ışık cihazların ışık projesine bağlı olarak adreslemelerini yapar.
+
+
+                                          B.3.5   Konvansiyonel ışıkların konumlarını ayarlar.
+
+                                                  Giriş seviyesi ışık masalarında temel ayarlar ile beraber basit ışık
+                                          B.3.6
+                                                  programlarını yapar.
+                                                  Etkinlik program akışına göre sorumlu olduğu giriş seviyesi ışık masalarını
+                                          B.4.1
+            Etkinlik sırasında kurulu             kullanır.
+   B.4
+            ışık sistemini yönetmek
+                                          B.4.2   Sorumlu olduğu alandaki kişilerle gerekli iletişimi kurar.
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                                                                                                  Sayfa 9
+
+Işık Elemanı (Seviye 4)                                                                                                              15UMS0464-4 / 23.7.2025 / 01
+Ulusal Meslek Standardı                                                                                                           Referans Kodu / Onay Tarihi / Rev. No
+
+
+ Görev      C. Kurulu ışık sistemini sökmek
+
+ İşlemler                               Başarım Ölçütleri
+                                                                                                                                  Mesleki Bilgi ve Uygulama Becerileri
+ Kod        Açıklama                    Kod     Açıklama
+                                                                                                                            1. Kurulu cihazların söküme hazır hale
+                                                Etkinlik mekanının elektrikçisi ile temasa geçerek kurulu sistemin ana enerjiye
+                                        C.1.1                                                                                  getirme prosedürü
+            Kurulu ekipman ve                   bağlantısının kesilmesini sağlar.
+   C.1                                                                                                                      2. Kurulu cihazları sökme
+            malzemeleri toplamak
+                                                Kurulu her cihazı toplayıp o cihaza ait ekipman taşıma çantasına tüm ilgili 3. Malzemeyi doğru şekilde paketlemek
+                                        C.1.2                                                                               4. Malzemeyi nakliye için hazırlama
+                                                aparat ve kabloları ile birlikte koyar.
+                                                                                                                            5. Araca yerleştirme
+                                                Söküm işlemi bittikten sonra depo çıkış listesi ile malzemenin eksiksiz 6. Yükleme güvenlik önlemleri
+                                        C.2.1
+            Ekipman ve malzemeleri              toplandığını kontrol eder.
+   C.2
+            nakletmek
+                                        C.2.2   Taşınmaya hazır olan ekipmanların depoya nakledilmesini sağlar.
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                                                                                             Sayfa 10
+
+Işık Elemanı (Seviye 4)                                                                                                                 15UMS0464-4 / 23.07.2025 / 01
+Ulusal Meslek Standardı                                                                                                               Referans Kodu / Onay Tarihi / Rev. No
+
+
+ Görev      D. Ekipman ve cihazların bakım ve onarımını yapmak
+
+ İşlemler                                  Başarım Ölçütleri
+                                                                                                                                      Mesleki Bilgi ve Uygulama Becerileri
+ Kod        Açıklama                       Kod     Açıklama
+                                                                                                                                      1.   Periyodik bakım prosedürü
+                                           D.1.1   Işık ekipman ve cihazları planlamaya göre periyodik olarak temizler.               2.   Ekipman ve cihaz bilgisi
+                                                                                                                                      3.   Ön arıza tespitinin yapılması
+
+                                           D.1.2   Akıllı ekipman ve cihazların yazılımlarını ve işletim sistemlerini günceller.
+
+
+   D.1      Periyodik bakım yapmak                 Işık kablolarının özellikle konnektör uçlarını kontrol ederek herhangi bir temas
+                                           D.1.3
+                                                   sorunu olup olmadığını kontrol eder.
+
+                                           D.1.4   Fiber optik kablolarda herhangi bir kırılma olup olmadığını kontrol eder.
+
+                                                   Ekipman ve cihazların genel durumunu gösterecek testleri yaparak ekipman ve
+                                           D.1.5
+                                                   cihazları bir sonraki işe hazır hale getirir.
+
+                                           D.2.1   Arızalı ekipman ve cihazların ön arıza tespitini yapar.
+            Arızalı ekipman ve cihazları
+   D.2
+            belirlemek
+                                                   Arızalı ekipman ve cihazlar hakkında firmadaki amir konumundaki yetkili
+                                           D.2.2
+                                                   kişiyi bilgilendirir.
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                                                                                                     Sayfa 11
+
+Işık Elemanı (Seviye 4)                                                                                                                  15UMS0464-4 / 23.7.2025 / 01
+Ulusal Meslek Standardı                                                                                                               Referans Kodu / Onay Tarihi / Rev. No
+
+
+Görev      E. Mesleki gelişim faaliyetlerine katılmak
+
+İşlemler                                  Başarım Ölçütleri
+                                                                                                                                 Mesleki Bilgiler ve Uygulama Becerileri
+Kod        Açıklama                       Kod      Açıklama
+                                                                                                                                 1.    Mesleki gelişim ihtiyacını belirleme ve
+                                           E.1.1   Mesleki gelişim ihtiyaçlarını rehberlik eşliğinde belirler.                         giderme
+                                                                                                                                 2.    Kariyer gelişim süreçleri
+           Mesleki gelişimi konusunda              Mesleki gelişim ihtiyaçlarını karşılayacak eğitimlere ve faaliyetlere katılım 3.    Mesleki eğitim veren kurum ve
+   E.1                                     E.1.2
+           çalışmalar yapmak                       sağlar.                                                                             kuruluşlar
+                                                   Meslek ve sektördeki yeni alet, araç, gereç, yöntem, sistem gibi teknolojik 4.      İşbaşı eğitim yöntemleri
+                                           E.1.3                                                                                 5.    Meslekle ilgili gelişmeleri takip etme
+                                                   gelişmeleri çeşitli kaynaklardan takip eder.
+                                                                                                                                 6.    Mesleki gelişim ihtiyacını belirleme
+                                                   Meslek ve sektördeki yeni alet, araç, gereç, yeni yöntem, yeni sistem gibi          konusunda başkalarına sınırlı rehberlik
+                                           E.2.1
+                                                   teknolojik gelişmeleri çeşitli kaynaklardan takip eder.                             etme
+           Sorumluluğunda çalışan                                                                                                7.    Mesleki bilgi ve deneyimlerini aktarma
+   E.2     kişilerin mesleki gelişimi      E.2.2   Sorumluluğunda çalışan kişilerin mesleki gelişim ihtiyaçlarını belirler.
+           konusunda sınırlı rehberlik
+           yapmak                                  Sorumluluğunda çalışan kişilerin mesleki gelişimleri konusunda sınırlı
+                                           E.2.3
+                                                   rehberlik yapar.
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                                                                                                    Sayfa 12
+
+Işık Elemanı (Seviye 4)                                         15UMS0464-4 / 23.7.2025 / 01
+Ulusal Meslek Standardı                                     Referans Kodu / Onay Tarihi / Rev. No
+
+3.2. Kullanılan Araç, Gereç ve Ekipmanlar
+    1. Cihaz ve ışık ekipmanları (BT ağ cihazları, ışık kontrol masası, ilgili kablolar ve yan
+        donanımları ve benzeri)
+    2. Kişisel koruyucu donanım (eldiven, ayakkabı, baret, emniyet kemeri ve benzeri)
+    3. Yardımcı araç ve gereçler (tornavida, pense, yan keski ve benzeri)
+    4. Montaj malzemeleri (vida, somun, kelepçe, kablo bağı ve benzeri)
+    5. Ölçüm ve test cihazları
+    6. Bilgisayar
+    7. İşe özel bantlar
+    8. Hareketli platform
+    9. Merdiven
+    10. İskele
+    11. Yangın söndürme cihazı
+    12. İlk yardım çantası
+3.3. Tutum ve Davranışlar
+    1. Acil ve stresli durumlarda soğukkanlı ve sakin olmak
+    2. Amirlerine doğru ve zamanında bilgi aktarmak
+    3. Beraber çalıştığı kişilerle işe göre hareket koordinasyonu kurmak ve eş zamanlı hareket
+        etmek
+    4. Çalışma zamanını iş emrine uygun şekilde etkili ve verimli kullanmak
+    5. Çevre korumaya karşı duyarlı olmak
+    6. Çevre, kalite ve İSG kurallarını benimsemek ve kurallara uygun davranmak
+    7. Değişime karşı açık olmak ve değişen koşullara uyum sağlamak
+    8. Ekip içinde uyumlu çalışmak
+    9. Göreviyle ilgili yenilikleri güncel olarak takip etmek ve uygulamak
+    10. İnsan ilişkilerine özen göstermek
+    11. İş disiplinine sahip olmak
+    12. İşyeri çalışma prensiplerine uymak
+    13. İşyerine ait araç, gereç ve ekipmanın kullanımına özen göstermek
+    14. Malzemelerinin tasarruflu kullanılmasına özen göstermek
+    15. Kalite gerekliliklerine önem vermek ve gereklilikler doğrultusunda işlemleri yürütmek
+    16. Kendini geliştirme konusunda istekli olmak
+    17. Kendinin ve diğer kişilerin güvenliğini gözetmek
+    18. Meslek ahlakına sahip olmak
+    19. Planlı ve organize olmak
+    20. Risk ve tehlike faktörleri konusunda duyarlı davranmak
+    21. Sorumluluklarını zamanında yerine getirmek
+    22. Talimat ve kılavuzlara titizlikle uymak
+    23. Tedbirli olmak
+    24. Tehlikeli durumlarda kendi hareket alanında etkin şekilde, hızlı ve doğru tepki verebilmek
+        ve ilgilileri zamanında bilgilendirmek
+    25. Temizlik, düzen ve iş yeri tertibine özen göstermek
+    26. Vardiya değişimlerinde etkili, açık ve doğru şekilde bilgi paylaşmak
+    27. Yetkisinde olmayan kusurlar hakkında ilgilileri zamanında bilgilendirmek
+
+
+© Meslekî Yeterlilik Kurumu, 2025                                                     Sayfa 13

@@ -1,0 +1,51 @@
+KAYNAK: https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/9.5.16065%20ekler.doc
+ADI: GSM MOBİL TELEFON HİZMETLERİNDE HİZMET KALİTESİ ÖLÇÜTLERİNİN ELDE EDİLMESİNE İLİŞKİN TEBLİĞ — EK: Ekleri görmek için tıklayınız
+ANA BELGE: tebligler/tum/2012/16065-gsm-mobil-telefon-hizmetlerinde-hizmet-kalitesi-olcutlerinin-elde-edil.txt
+TÜR: Tebliğ (diğer) eki
+RESMÎ GAZETE: 17.04.2012 / 28267
+ALINMA: 22.12.2026
+DÖNÜŞTÜRME: MarkItDown (LibreOffice ile ön dönüştürme); şekil ve biçim için kaynak dosyaya bakınız
+DOSYA SHA-256: 2ff2311a3cfe35cb0fbd7bdf5686ae244aaed3b01fe6432bbacdf205ea7ca76f
+
+**EK-1**
+
+**İLGİLİ DÖNEM :**
+
+**İŞLETMECİNİN ADI - ÜNVANI :**
+
+**Ülke Geneli Hizmet Kalitesi Bildirimlerinde Doldurulacak Tablo:**
+
+| --- | --- | --- | --- | --- | --- |
+| Hizmet Kalitesi Ölçütü | İlgili Ölçümler | Ölçüm Değeri | | | Hedef Değerler |
+| … Ay | … Ay | … Ay |
+| Ülke geneli arama başarısızlık oranı | Arama başarısızlık sayısının toplam başarılı arama girişimi sayısına oranı | %... | %... | %... | ≤2 |
+| Ülke geneli arama blokaj oranı | Bloke edilmiş aramaların, toplam aramalara oranıdır | %... | %... | %... | ≤5 |
+| KMH tamamlanma oranı | Uçtan uca kısa mesaj teslim süresi içerisinde başarılı bir şekilde iletilen KMH sayısının gönderilen toplam KMH sayısına oranı | %… | %… | %… | ≥95 |
+| KMH için yapılan gözlem sayısı ve gözlemin yapıldığı zaman aralığı | … Adet  … Dönem | … Adet  … Dönem | … Adet  … Dönem |  |
+| Uçtan uca KMH teslim süresi | Uçtan uca en kısa sürede gönderilen %99’luk KMH’nin teslim süresi | … Saniye | … Saniye | … Saniye | ≤15 |
+
+**EK-2**
+
+**İLGİLİ DÖNEM :**
+
+**İŞLETMECİNİN ADI - ÜNVANI :**
+
+**Nüfusu 10.000 (onbin) ve Üzeri Yerleşim Yerleri Bazında Hizmet Kalitesi Bildirimlerinde Doldurulacak Tablo:**
+
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Yıl** | **Ay** | **İl Adı** | **Yerleşim Adı** | **Toplam Arama Sayısı** | **Bloke Olan Arama Sayısı** | **Toplam Başarılı Arama Sayısı** | **Başarısız Arama Sayısı** | **Arama Blokaj Oranı %** | **Arama Başarısızlık Oranı %** | **En Yoğun Saatteki Toplam Trafik (Erlang)** | **Ölçümlerde kullanılan BTS sayısı** | **Ölçümlerde kullanılan TRx sayısı** |
+
+**EK-3**
+
+**İLGİLİ DÖNEM :**
+
+**İŞLETMECİNİN ADI - ÜNVANI :**
+
+**Saha testleri, OKD ve Aramanın Kurulma Süresi Bildirimlerinde Doldurulacak Tablo:**
+
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Ölçüm Yapılan Yerleşim Yeri Adı | Test Başlangıç Zamanı  (Tarih ve Saat:….) | Test Bitiş Zamanı  ( Tarih ve Saat:…) | Toplam Arama Sayısı  (…Adet) | Başarısız Arama Sayısı  (…Adet) | Arama Başarısızlık Oranı (¹)  (Hedef Değer ≤%2)  (%…..) | Arama Blokaj Oranı  (¹)  (Hedef Değer ≤%5)  (% ……) | OKD Değeri  (Hedef Değer ≥3,5/5) | Aramanın Kurulma Süresi(²)  (Hedef Değer ≤10 Saniye)  (…Saniye) |
+
+(¹): Madde 18’e istinaden yapılan bildirimlerde doldurulmayacaktır.
+
+(²): En kısa sürede kurulan %95’lik aramanın kurulum süresi.

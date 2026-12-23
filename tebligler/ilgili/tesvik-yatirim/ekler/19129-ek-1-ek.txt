@@ -1,0 +1,738 @@
+KAYNAK: https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/9.5.19129%20ek.doc
+ADI: BİREYSEL PORTFÖYLERİN VE KOLEKTİF YATIRIM KURULUŞLARININ PERFORMANS SUNUMUNA, PERFORMANSA DAYALI ÜCRETLENDİRİLMESİNE VE KOLEKTİF YATIRIM KURULUŞLARINI NOTLANDIRMA VE SIRALAMA FAALİYETLERİNE İLİŞKİN ESASLAR HAKKINDA TEBLİĞ (VII-128.5) — EK: Tebliğin eklerini görmek için tıklayınız
+ANA BELGE: tebligler/ilgili/tesvik-yatirim/19129-bireysel-portfoylerin-ve-kolektif-yatirim-kuruluslarinin-performans-su.txt
+TÜR: Tebliğ eki
+RESMÎ GAZETE: 17.12.2013 / 28854
+ALINMA: 22.12.2026
+DÖNÜŞTÜRME: LibreOffice PDF çıktısı ve pdftotext; şekil ve biçim için kaynak dosyaya bakınız
+DOSYA SHA-256: a87753e6c0d7fc6f2e4daed6fde1af323a9ba5416e860b0c965daad7ded069ee
+
+EK-1
+           ZAMAN-AĞIRLIKLI GETİRİ ORANINA İLİŞKİN AÇIKLAMALAR
+
+
+           Portföy getirisinin, portföye ilişkin nakit akımlarının hesaplamalar üzerindeki
+olumsuz etkilerini bertaraf eden zaman ağırlıklı getiri yöntemi ile hesaplanması zorunludur.
+Nakit giriş çıkışlarının olmadığı zamanlarda “Basit Getiri Oranı” hesaplaması aşağıdaki
+gibidir:
+           G = (DSD – DBD) / DBD, G= Dönem boyunca kazanılan getiri oranı, DSD
+=Dönem sonu piyasa değeri, DBD = Dönem başı piyasa değeri
+           Dönem boyunca kazanılan getiri oranı (G); portföy piyasa değerindeki değişiklik
+değerinin (DSD-DBD), portföyün dönem başındaki piyasa değerine (DBD) bölünmesiyle
+bulunur. DSD ve DBD piyasa değerleri olup, DSD dönem süresince kazanılan gelirleri
+(temettü, faiz vs.), DBD ise önceki dönem içerisinde kazanılan gelirleri içerir.
+           Bu formül, portföy değerindeki büyümeyi veya küçülmeyi, hem sermaye kazancını
+hem de gelir unsurunu dikkate alarak portföyün başlangıç değerine oranlamak suretiyle
+ölçer.
+           Ancak, bu formül nakit giriş-çıkışlarının mevcut olması ve bu giriş-çıkışların
+dikkate alınmaması halinde yanıltıcı olmaktadır. Bu durumda portföy getirisinin
+ölçülmesinde en doğru yaklaşım nakit hareketinin olduğu gün portföyün piyasa değerinin
+hesaplanmasıdır. Bu şekilde alt dönemler (iki nakit hareketi arasındaki dönem) için
+yukarıdaki formüle göre getiri oranının hesaplanması ve söz konusu getiri oranlarının
+birikimli hale getirilmesi gerekir. Bu yöntem Zaman Ağırlıklı Getiri Oranı olarak
+adlandırılmaktadır.
+           Günlük değerlemeye dayanan zaman-ağırlıklı ortalama kullanıldığında nakit
+akışlarının gün başında veya gün sonunda gerçekleştiği kabul edilir. Ayrıca getiri oranının
+hesaplanmasına ilişkin varsayımlar hakkında bilgi verilir. Aşağıdaki örneklerde gün başında
+ve gün sonunda nakit akışları olan portföyler için zaman-ağırlıklı getiri oranı hesaplaması
+gösterilmektedir
+
+   Örnek 1:
+                                                              Nakit Girişi                        Günlük Getiri Oranı             Birikimli Getiri Oranı
+              Önceki Gün Sonu                                                       Gün Sonu
+Tarih                                                         Sonrası Piyasa
+              Piyasa Değeri                                                         Piyasa Değeri
+                                    Nakit Girişi (Gün         Değeri
+              (A)                   Başı)(B)                                        (D)
+                                                              (A+B)= (C)                            (D/C)-1=E                     [(1+E1)*(1+E2)*(1+E3)*..........(1+En)] – 1 = =G
+
+01/06/2013                      0                  1000                      1000             940 (940/1000)-1       =   -0.060   [1+(-0.060)] -1                                      = -0.060
+
+02/06/2013                 940                          50                    990            1025 (1025/990)-1       =   0.035    [(1+(-0.060))*(1+0.035)] -1                          = -0.027
+
+03/06/2013                1025                     -100                       925             960 (960/925)-1        =   0.038    [(1+(-0.060))*(1+0.035)*(1+0.038)] -1                = 0.010
+
+04/06/2013                 960                          -50                   910             950 (950/910)-1        =   0.044    [(1+(-0.060))*(1+0.035)*(1+0.038)*(1+0.044)] -1      = 0.054
+
+
+
+Örnek 2:
+
+                                                                                    Nakit Girişi
+              Önceki Gün Sonu Gün Sonu Piyasa                 Nakit Girişi
+                                                                                    Sonrası Piyasa Günlük Getiri Oranı            Birikimli Getiri Oranı
+              Piyasa Değeri   Değeri                          (Gün Sonu)
+Tarih                                                                               Değeri
+                                                                                                   (B/A)-1= E                     [(1+E1)*(1+E2)*(1+E3)*..........(1+En)] – 1 = =G
+              (A)                   (B)                       (C)
+                                                                                    (B+C)=D
+
+31/05/2013    0                                          0                   1000            1000                -                                         -
+
+01/06/2013    1000                                  940                        50             990 (940/1000)-1       =   -0.060   [1+(-0.060)] -1                                    = -0.060
+
+02/06/2013    990                                  1025                      -100             925 (1025/990)-1       =   0.035    [(1+(-0.060))*(1+0.035)] -1                        = -0.027
+
+03/06/2013    925                                   960                       -50             910 (960/925)-1        =   0.038    [(1+(-0.060))*(1+0.035)*(1+0.038)] -1              = 0.010
+
+04/06/2013    910                                   950                         0             950 (950/910)-1        =   0.044    [(1+(-0.060))*(1+0.035)*(1+0.038)*(1+0.044)] -1    = 0.054
+
+         G getiri oranı, En alt dönem getiri oranı iken;
+
+
+
+         G = [(1+E1)*(1+E2)*(1+E3)*..........(1+En)] – 1 = (0,940 x 1.035 x 1.038 x 1.044) – 1 = 0.054 = %5,4
+
+          Birikimli getiri oranını elde etmek için, alt dönemlerin getiri oranlarını ilişkilendirmek gerekir. Bu yöntem alt dönem getiri oranlarına 1 eklenerek
+bulunan rakamların çarpımından 1 çıkarılmasını içerir. Yukarıdaki örneklerde günlük nakit akışı söz konusu olduğundan, alt dönem 1 gündür ve dönem
+sonundaki birikimli getiri oranı %5,4 tür. Nakit giriş-çıkışlarını dikkate almadan dönem başı ve dönem sonu toplam portföy değerleri üzerinden hesaplanan
+basit getiri oranı ise hatalı olarak -%5 lik bir getiri göstermektedir.
+
+
+
+                                                                              950 – 1.000
+
+                                             Basit Getiri Oranı = ------------------------------------ =   - 0.05   =-%5
+
+                                                                                 1.000
+
+                                                            PARA-AĞIRLIKLI GETİRİ ORANINA İLİŞKİN AÇIKLAMALAR
+
+
+
+          Portföyün performansının sunumunda zaman ağırlıklı getiri oranı yönteminin uygulanması zorunlu olmakla beraber, para ağırlıklı getiri oranı yöntemi ile portföyün nispi
+getirisinin tutar olarak hesaplanması ve ücretlendirme için yapılacak hesaplamalarda bu yöntemin kullanılması da mümkündür. Bu yöntemde alt dönemler (iki nakit hareketi arasındaki
+dönem) itibariyle portföyün gerçekleşen getiri tutarı, portföy, karşılaştırma ölçütünün getiri oranı yada eşik değer ile değerlendirilse idi ulaşılacak olan getiri tutarı ile karşılaştırılmakta
+ve aradaki fark nispi getiri tutarı olarak ifade edilmektedir.
+
+         Aşağıda para ağırlıklı getiri oranı ile nispi getiri tutarı hesaplanmasına ilişkin bir örnek yer almaktadır.
+
+
+
+                                                                           Karşılaştırma  Karşılaştırma
+                       Gün Nakit Nakit Girişi      Gün                                                  KÖ/ED              KÖ/ED İle                  Nakit Girişi      KÖ/ED İle
+                                                         Günlük Birikimli Ölçütünün/Eşik Ölçütünün/Eşik
+                       Başı Girişi Sonrası Gün    Sonu                                                  Günlük           Değerlendirilse Nakit Girişi Sonrası Gün     Değerlendirilse
+                                                         Getiri  Getiri   Değerin Önceki  Değerin Gün
+                      Piyasa (Gün Başı Piyasa     Piyasa                                                Getiri           Gün Başı Piyasa (Gün Başı) Başı Piyasa         Portföyün
+                                                         Oranı   Oranı Gün Sonu Değeri Sonu Değeri
+                      Değeri Başı)   Değeri       Değeri                                                 Oranı               Değeri                     Değeri        Ulaşacağı Tutar
+                                                                             (Endeks)       (Endeks)
+
+           01/06/13        0 1,000        1,000      980     -0.020   -0.020            1,600           1,585   -0.009                  -      1,000          1,000               991
+
+           02/06/13      980   100        1,080     1,050    -0.028   -0.047            1,585           1,540   -0.028               991         100          1,091             1,060
+
+           03/06/13    1,050   200        1,250     1,240    -0.008   -0.055            1,540           1,530   -0.006              1,060        200          1,260             1,251
+
+           04/06/13    1,240 1,000        2,240     2,290    0.022    -0.034            1,530           1,560    0.020              1,251      1,000          2,251             2,296
+
+           05/06/13    2,290   500        2,790     2,860    0.025    -0.010            1,560           1,600    0.026              2,296        500          2,796             2,867
+
+           06/06/13    2,860   100        2,960     3,010    0.017    0.007             1,600           1,610    0.006              2,867        100          2,967             2,986
+
+
+
+          Portföy, nakit giriş ve çıkışları dikkate alındığında dönem sonunda 3.010 TL değerine ulaşmıştır. Portföy karşılaştırma ölçütü/eşik değer ile aynı oranda getiri sağlasa ve aynı
+nakit giriş ve çıkışları yaşansa idi portföyün ulaşacağı değer 2.986 TL olacaktı. Bu durumda portföyün nispi getiri tutarı 3,010 – 2.986 = 24 TL olarak hesaplanmaktadır.
+
+                                                                                                                  EK- 2
+
+  KARŞILAŞTIRMA ÖLÇÜTÜNÜN VE EŞİK DEĞERİN BELİRLENMESİNE İLİŞKİN AÇIKLAMALAR
+
+         Yönetilecek portföyün yatırım stratejisi ile yatırım yapılan varlık ve işlemlerin niteliklerine uygun şekilde
+bir “Karşılaştırma Ölçütü” seçilmelidir.
+
+         Karşılaştırma ölçütü portföyün yapısına göre tek bir endeks olarak veya endekslerin ağırlıklandırılması
+yoluyla belirlenebilir.
+
+         Farklı varlık türü içeren ve ağırlıkları dönem içinde değişebilen portföyler ile yatırım stratejisi değişen
+kolektif yatırım kuruluşları için karşılaştırma ölçütü bu değişikliklere paralel olarak değiştirilmelidir.
+
+
+
+          Karşılaştırma Ölçütünün Belirlenmesine İlişkin Örnekler:
+          a) Fon toplam değerinin en az %80’i devamlı olarak yerli ve/veya yabancı ihraççıların paylarına
+yatırılan fonlar hisse senedi fonu olarak tanımlanmıştır. Bu durumda karşılaştırma ölçütünün belirlenmesinde;
+yatırım stratejisi ve yatırım yapılan varlıkların portföy içindeki ağırlığı dikkate alınarak BIST 100 endeksi veya BIST
+30 endeksi karşılaştırma ölçütü olarak belirlenebilecektir. Bu durumda ilgili dönemde;
+          K; Karşılaştırma ölçütünün getirisi, B; Borsa endeksinin getirisi iken;
+          B; %15 ise;                  K= %15 olacaktır.
+
+           b) Fon toplam değerinin en az %80’i devamlı olarak, yerli ve/veya yabancı kamu borçlanma araçlarına
+yatırılan fonlar kamu borçlanma araçları fonu olarak tanımlanmıştır.
+
+         Fonun yatırım yaptığı varlıkların portföy içindeki ağırlığı ve vadesi dikkate alınarak borsa endeksi ile kamu
+borçlanma araçları endeksinin ağırlıklandırılması ile hesaplanacak değer karşılaştırma ölçütü olarak belirlenebilecektir.
+        İlgili dönemde;
+        K= %60 KYD DİBS 365 Endeksi + %20 KYD DİBS 547 Endeksi + %20 BIST 30 Endeksi
+        KYD DİBS 365 Endeksi: %15, KYD DİBS 547 Endeksi : %20, BIST 30 Endeksi: %5 ise;
+        K= 0,60*(0,15)+ 0,20*(0,20)+0,20*(0.05) =%14 olacaktır.
+
+       c) Aynı/benzer yatırım stratejisi izleyen bir yatırım fonu için aynı kategoride bulunan tüm fonların ilgili
+dönemdeki ağırlıklı ortalama getirilerinin de karşılaştırma ölçütü olarak belirlenmesi mümkündür.
+
+          Örneğin, bir değişken fon, değişken fonların tamamının ilgili dönemdeki getirilerinin portföy büyüklüğüne
+göre ağırlıklandırılmış ortalamasını karşılaştırma ölçütü olarak belirleyebilir.
+
+
+
+          Eşik değer: Eşik değer portföyde yer alan varlıklardan bağımsız olarak belirlenebilir ve sabit ve/veya
+değişken unsurlardan oluşabilir. Eşik değerin belirlenmesinde, bir yatırım aracı veya işleminin getirisi referans olarak
+alınabilir veya eşik değer bağımsız olarak sabit bir yüzdesel değer olarak belirlenebilir. Performans dönemi başında
+belirlenen eşik değerin, gecelik Türk Lirası referans faiz oranının performans dönemine denk gelen bileşik getirisinden
+düşük olması durumunda, eşik değer olarak gecelik Türk Lirası referans faiz oranının performans dönemine denk
+gelen bileşik getiri oranı kullanılır.
+
+          Eşik Değerin Belirlenmesine İlişkin Örnek:
+
+         Eşik değer :
+               En büyük beş banka tarafından 1 yıl vadeli mevduat hesabı için verilen faiz oranlarının ortalaması
+               En büyük beş banka tarafından 1 yıl vadeli mevduat hesabı için verilen faiz oranlarının ortalaması +
+                   %1
+               Döviz kuru değerindeki yüzdesel değişim
+               Sabit bir oran
+olarak belirlenebilir.
+
+Örnek:
+
+Yatırımcı A, X Değişken Yatırım Fonu’na (Fon) 02.01.2013 tarihinde ilk kez yatırım yapmış ve 31.01.2013 tarihi
+itibarıyla da tüm katılma paylarını Fon’a iade etmiştir. Yıllık eşik değerin a)%10, b)%4 olarak belirlendiği
+varsayımıyla Yatırımcı A’dan tahsil edilecek performans ücretinin belirlenmesine esas teşkil edecek eşik değerin
+tespiti şu şekildedir:
+
+Yatırımcının 02.01.2013 ve 31.01.2013 tarihleri arasında (30 gün) Fon’da kaldığı dikkate alınarak hem günlük O/N
+TRLIBOR oranı hem de ilan edilen yıllık eşik değerin söz konusu süre zarfına denk gelen getirisinin hesaplanması
+gerekmektedir.
+
+i) O/N TRLIBOR’un performans dönemine denk gelen bileşik getirisinin hesaplanması
+
+
+
+
+                                                                 t=1,……..,T                                 (1)
+
+
+
+Örnekte performans dönemi 30 gündür. Toplam gün sayısının hesaplanmasında hafta sonları ve resmi tatiller de
+dikkate alınacak olup, bu günler için yapılacak hesaplama en son ilan edilen oranlar üzerinden gerçekleştirilecektir. (1)
+numaralı formülde yer alan günlük TRLIBOR oranı Türkiye Bankalar Birliği (TBB) tarafından ilan edilen O/N
+TRLIBOR oranının (2) numaralı formül çerçevesinde günlüğe çevrilmesi sonucu bulunacaktır. 1 yılın 360 günden
+oluştuğu varsayılacaktır.
+
+
+
+
+                                                                 t=1,……..,T                                 (1)
+
+
+
+
+                                                                                                                  (2)
+
+
+
+TBB tarafından ilan edilen 02.01.2013 ve 31.01.2013 tarihleri arasındaki O/N TRLIBOR oranları
+aşağıdaki gibidir:
+                 O/N TRLIBOR(Yıllık)(%)                       O/N TRLIBOR (Günlük)
+   Tarih
+                           (A)                                     (A/360) (%)
+31 Ocak                  5,2937                                    0,014704826
+
+30 Ocak                    5,3436                                    0,014843368
+
+29 Ocak                    5,3485                                    0,014856972
+
+28 Ocak                    5,3488                                    0,014857729
+
+27 Ocak *                  5,3621                                    0,014894778
+
+26 Ocak *                  5,3621                                    0,014894778
+
+25 Ocak                    5,3621                                    0,014894778
+
+24 Ocak                    5,2966                                    0,014712674
+
+23 Ocak                    5,2966                                    0,014712674
+
+22 Ocak                    5,5606                                    0,015446076
+
+21 Ocak                    5,5606                                    0,015446076
+
+20 Ocak *                  5,5612                                    0,015447813
+
+19 Ocak *                  5,5612                                    0,015447813
+
+18 Ocak                  5,5612                                 0,015447813
+
+17 Ocak                  5,5600                                 0,01544434
+
+16 Ocak                  5,5600                                 0,01544434
+
+15 Ocak                  5,5606                                 0,015446076
+
+14 Ocak                  5,5612                                 0,015447708
+
+13 Ocak *                5,5612                                 0,015447813
+
+12 Ocak *                5,5612                                 0,015447813
+
+11 Ocak                  5,5612                                 0,015447813
+
+10 Ocak                  5,5612                                 0,015447813
+
+09 Ocak                  5,5606                                 0,015446076
+
+08 Ocak                  5,5606                                 0,015446076
+
+07 Ocak                  5,5503                                 0,015417431
+
+06 Ocak *                5,5835                                 0,015509792
+
+05 Ocak *                5,5835                                 0,015509792
+
+04 Ocak                  5,5835                                 0,015509792
+
+03 Ocak                  5,5088                                 0,015302326
+
+02 Ocak                  5,6180                                 0,015605625
+
+*Hafta sonları için, en son ilan edilen oranlar dikkate alınmıştır.
+Günlük TRLIBOR oranı verilerinin (1) numaralı formüle yerleştirilmesi sonucunda performans dönemine denk gelen
+O/N TRLIBOR bileşik getirisi %0,459 olarak bulunacaktır.
+
+
+
+ii) Performans dönemine denk gelen eşik değerin hesaplanması
+
+Günlük eşik değerin hesaplanmasında 1 yılın 360 günden oluştuğu varsayılacaktır. Günlük eşik değer aşağıdaki
+formüle göre bulunacaktır:
+
+                                            -1                                                    (3)
+
+Günlük eşik değer dikkate alınarak performans dönemine denk gelen eşik değer (4) numaralı formül çerçevesinde
+bulunacaktır.
+
+
+
+
+                                                             t=1,……..,T                             (4)
+
+
+
+Fon’un yıllık eşik değeri %10 olarak belirlediği varsayımında (3) ve (4) numaralı formüllerin kullanılması
+sonucunda 02.01.2013-31.01.2013 dönemindeki eşik değer %0,797 bulunacaktır.
+
+Fon’un yıllık eşik değeri %4 olarak belirlendiği varsayımında ise, yukarıdaki formüllerin kullanılması sonucunda
+performans dönemine denk gelen eşik değer %0,327 olarak bulunacaktır.
+
+iii)Performans ücreti hesaplamasında kullanılacak oranının tespiti
+
+Performans ücretinin hesaplamasında performans dönemine denk gelen eşik değer ile O/N
+TRLIBOR’un bileşik getirisinden büyük olanı esas alınacaktır.
+
+                                      Yıllık Eşik Değer %10 iken            Yıllık Eşik Değer %4 iken
+Performans Dönemine Denk                            %0,459                                %0,459
+Gelen O/N TRLIBOR Getirisi
+(%)
+Performans Dönemine Denk                            %0,797                                %0,327
+Gelen Eşik Değer (%)
+
+
+Tablodan da görüleceği üzere yıllık eşik değer oranı %10 olarak belirlendiği takdirde yatırımcı A için performans
+dönemine denk gelen eşik değer (%0,797) performans dönemine denk gelen O/N TRLIBOR’un bileşik getirisinden
+(%0,459) büyük olduğu için performans ücreti hesaplamasında %0,797 eşik değer olarak dikkate alınacaktır.
+
+Diğer yandan yıllık eşik değer %4 olarak belirlendiği takdirde, performans dönemine denk gelen O/N TRLIBOR’un
+bileşik getirisi (%0,459) performans dönemine denk gelen eşik değerden (%0,327) fazla olduğu için performans ücreti
+hesaplamasında %0,459 eşik değer olarak dikkate alınacaktır.
+
+                                                                                                       EK- 3
+
+                                               PERFORMANSA DAYALI ÜCRETLENDİRME
+
+
+
+
+1) KARŞILAŞTIRMA ÖLÇÜTÜ ve YÜKSEK İZ DEĞER
+
+
+
+
+                                                                      Alış Tarihindeki Karşılaştırma
+    Alış Tarihi   Katılma Payı Adedi   Alış Fiyatı      Alış Tutarı    Ölçütünün Nominal Değeri
+
+    01.04.2013          5.000                104         520.000                   200
+
+    02.06.2013          10.000               110        1.100.000                  210
+
+     Toplam             15.000                          1.620.000
+
+
+
+
+                                                        31.12.2013
+
+                                                                                                                                       Alış tarihi
+                                                                                                                                     veya En Son
+                                                         Yılsonu         Alış fiyatı veya   Alış fiyatı veya   Alış tarihi veya En    Performans                                   Perf.
+                                                        İtibariyle           En Son             En Son          Son Performans         Ücretine                                    Ücreti
+                  Yılsonu     Yılsonu                  Karşılaştırma      Performans         Performans          Ücretine Göre           Göre                           Perf.      (TL)
+                 itibariyle   Katılma                   Ölçütünün        Ücretine Göre      Ücretine Göre        Karşılaştırma       Karşılaştırma                      Ücreti
+                elde kalan      Payı                     Nominal         Katılma Payı        Fon Getirisi       Ölçütü Nominal          Ölçütü           Göreceli       Oranı    (İ)= H*I (E
+                  katılma      Fiyatı                     Değeri              Fiyatı              (%)                 Değeri          Getirisi (%)      Kar/Zarar        (%)        pozitif
+                payı adedi               Yılsonu                                                                                                                                    olduğu
+   Tarih             (A)           (B)   Değeri             (C)                  (D)          E=(B/D-1)               (F)            (G)=(C/F-1)     (H)= [(E-G)*D*A]    (I)      durumda)
+
+ 31.12.2013       5.000            108   540.000            205                  104           3,8462%                200               2,50%             7.000         20%        1.400
+
+ 31.12.2013       10.000           108   1.080.000          205                  110           -1,8182%               210              -2,381%            6.190         20%           -
+
+Toplam            15.000                                                                                                                                  13.190                   1.400
+
+
+
+
+ Satış Tarihi       Katılma Payı Adedi       Satış Fiyatı         Satış Tutarı
+
+  31.12.2013                  13                 108                 1.404
+
+*Yılsonu itibarıyla performans ücreti yatırımcının sahip olduğu katılma paylarının performans ücretine tekabül eden tutarda bozdurulması suretiyle tahsil edilebilmektedir.
+Performans ücreti tahsilinin yapıldığı yılın son iş gününe mahsus olmak üzere katılma payı fiyatı bir önceki iş günü baz alınarak belirlenmiştir.
+
+                                                                                                   01.02.2014
+
+
+
+                                                                                                                                            Alış tarihi
+                                                                Satış           Alış fiyatı veya                      Alış tarihi veya En veya En Son
+                                                             Tarihindeki            En Son           Alış fiyatı veya  Son Performans      Performans
+                                                            Karşılaştırma        Performans              En Son         Ücretine Göre     Ücretine Göre                      Perf.
+                                                               Ölçütü           Ücretine Göre         Performans        Karşılaştırma     Karşılaştırma                      Ücreti
+                    Katılma      Satış                        Nominal           Katılma Payı         Ücretine Göre     Ölçütü Nominal        Ölçütü           Göreceli       Oranı    Perf. Ücreti
+                   Payı Adedi    Fiyatı                        Değeri                Fiyatı         Fon Getirisi (%)         Değeri        Getirisi (%)      Kar/Zarar        (%)        (TL)
+                                                   Satış
+Satış Tarihi          (A)          (B)            Tutarı        (C)                   (D)             (E)=(B/D-1)            (F)           (G)=(C/F-1)    (H)= [(E-G)*D*A]    (I)      (İ)= H*I
+
+01.02.2014           4.987        112             558.544       207                   108               3,7038%             205             0,9756%          14.693,40       20%       2.938,68
+
+01.02.2014           5.013        112             561.456       207                   110               1,8182%             210             -1,4286%         17.903,57       20%       3.580,71
+
+  Toplam             10.000                                                                                                                                  32.596,98                 6.519,40
+
+
+
+
+                                                                                                                       Satış Tarihindeki Karşılaştırma
+    Satış Tarihi                Katılma Payı Adedi                    Satış Fiyatı                 Satış Tutarı            Ölçütü Nominal Değeri
+
+     01.02.2014                          10.000                           112                       1.120.000                        207
+
+      Toplam                             10.000                                                     1.120.000
+
+                                                                                           01.06.2014
+
+
+
+                                                                                                                                       Alış tarihi
+                                                                                                                  Alış tarihi veya    veya En Son
+                                                           Satış        Alış fiyatı veya                              En Son          Performans
+                                                        Tarihindeki         En Son             Alış fiyatı veya     Performans          Ücretine
+                                                       Karşılaştırma     Performans                En Son          Ücretine Göre          Göre                          Perf.
+                                                          Ölçütü        Ücretine Göre           Performans         Karşılaştırma      Karşılaştırm                      Ücreti
+                   Katılma       Satış                   Nominal        Katılma Payı           Ücretine Göre      Ölçütü Nominal        a Ölçütü         Göreceli       Oranı    Perf. Ücreti
+                  Payı Adedi     Fiyatı                   Değeri             Fiyatı           Fon Getirisi (%)         Değeri         Getirisi (%)      Kar/Zarar        (%)        (TL)
+                                              Satış
+Satış Tarihi         (A)          (B)        Tutarı        (C)                (D)               (E)=(B/D-1)              (F)          (G)=(C/F-1)    (H)= [(E-G)*D*A]    (I)      (İ)= H*I
+
+01.06.2014          4.987         115        573.505       211                112                 2,6786%                207            1,9324%          4.167,88       20%        833,58
+
+  Toplam            4.987                                                                                                                                4.167,88                  833,58
+
+
+
+
+                                                                                                                  Satış Tarihindeki Karşılaştırma
+   Satış Tarihi                Katılma Payı Adedi             Satış Fiyatı                 Satış Tutarı               Ölçütü Nominal Değeri
+
+    01.06.2014                       4.987                        115                        573.505                           211
+
+     Toplam                          4.987                                                   573.505
+
+2- EŞİK DEĞER ve YÜKSEK İZ DEĞER
+
+
+
+                                                                                                                Alış Tarihindeki Karşılaştırma
+      Alış Tarihi           Katılma Payı Adedi                Alış Fiyatı                  Alış Tutarı              Ölçütü Nominal Değeri
+
+      01.04.2013                      5.000                       104                       520.000                            200
+
+      02.06.2013                    10.000                        110                      1.100.000                           210
+
+         Toplam                     15.000                                                 1.620.000
+
+
+
+
+                                                                  31.12.2013
+
+
+                                                                                             Alış fiyatı veya
+                                                                        Alış fiyatı veya         En Son
+                Yılsonu     Yılsonu                                         En Son            Performans                             Perf.
+               itibariyle   Katılma                                      Performans          Ücretine Göre                           Ücreti    Perf.
+              elde kalan      Payı                   Eşik Değer         Ücretine Göre         Fon Getirisi          Göreceli         Oranı     Ücreti
+                katılma      Fiyatı                     (%)               Fon Fiyatı               (%)             Kar/Zarar          (%)      (TL)
+              payı adedi                  Yılsonu
+   Tarih           (A)        (B)         Değeri        (C)                   (D)             (E)=(B/D-1)       (F)= [(E-C)*D*A]      (G)     (I)= F*G
+
+ 31.12.2013        5.000      108         540.000      2,00%                  104               3,8462%              9.600           20%       1.920
+
+ 31.12.2013       10.000      108        1.080.000     2,00%                  110               -1,8182%            -42.000          20%         -
+
+Toplam            15.000                                                                                            -31.400                    1.920
+
+Satış Tarihi      Katılma Payı Adedi            Satış Fiyatı        Satış Tutarı
+
+31.12.2013                    17                    108                  1,924
+
+*Yılsonu itibarıyla performans ücreti yatırımcının sahip olduğu katılma paylarının performans ücretine tekabül eden kısmının bozdurulması suretiyle tahsil edilmektedir. Performans
+ücreti tahsilinin yapıldığı yılın son iş gününe mahsus olmak üzere fon fiyatı bir önceki iş günü baz alınarak belirlenmiştir.
+
+
+
+                                                                          01.02.2014
+
+
+
+
+                                                                                                       Alış fiyatı
+                                                                               Alış fiyatı veya En    veya En Son
+                                                                                Son Performans        Performans                        Perf.
+                                                                                 Ücretine Göre       Ücretine Göre                      Ücreti
+                  Katılma          Satış                       Eşik Değer        Katılma Payı         Fon Getirisi       Göreceli       Oranı    Perf. Ücreti
+                 Payı Adedi        Fiyatı                         (%)                 Fiyatı              (%)           Kar/Zarar        (%)        (TL)
+
+Satış Tarihi        (A)             (B)     Satış Tutarı          (C)                 (D)             (E)=(B/D-1)    (F)= [(E-C)*D*A]    (G)      (I)= F*G
+
+01.02.2014         4.983            112         558.096          1,50%                108              3,7037%          11.859,54       20%       2.371,91
+
+01.02.2014         5.017            112         561.904          1,50%                110              1,8182%           1.755,95       20%        351,19
+
+  Toplam           10.000                                                                                               13.615,49                  2723,10
+
+
+
+
+   Satış Tarihi                Katılma Payı Adedi                   Satış Fiyatı               Satış Tutarı
+
+    01.02.2014                         10.000                            112                     1.120.000
+
+     Toplam                            10.000                                                    1.120.000
+
+                                                            01.06.2014
+
+
+
+
+                                                              Alış fiyatı veya
+                                                                  En Son          Alış fiyatı veya
+                                                               Performans             En Son                            Perf.
+                                                              Ücretine Göre        Performans                           Ücreti    Perf.
+                Katılma     Satış              Eşik Değer     Katılma Payı        Ücretine Göre          Göreceli       Oranı     Ücreti
+               Payı Adedi   Fiyatı                (%)              Fiyatı        Fon Getirisi (%)       Kar/Zarar        (%)      (TL)
+                                      Satış
+Satış Tarihi      (A)        (B)     Tutarı       (C)               (D)            (E)=(B/D-1)       (F)= [(E-C)*D*A]    (G)     (I)= F*G
+
+01.06.2014       4.983       115     573.045     2,15%              112              2,6786%             2949,94        20%       589,99
+
+  Toplam         4.983                                                                                   2949,94                  589,99
+
+                                                                                       EK-4
+                      SUNUMA İLİŞKİN RAPORLAMA STANDARDI
+
+        ABC PORTFÖY YÖNETİM ŞİRKETİ A.Ş. TARAFINDAN
+                   KURULAN/YÖNETİLEN
+     ………………*………………….. AİT PERFORMANS SUNUM RAPORU
+
+
+
+     Bu bölüme yönetilen portföyün adı yazılmalıdır.
+
+
+
+ABC A.Ş. HİSSE SENEDİ FONUNA VEYA ABC YATIRIM ORTAKLIĞI A.Ş.’YE
+                  AİT PERFORMANS SUNUM RAPORU
+
+
+
+          A. TANITICI BİLGİLER (Formun bu bölümü sadece yatırım fonları ve yatırım
+ortaklıkları için kullanılacaktır)
+
+
+             PORTFÖYE BAKIŞ                     YATIRIM VE YÖNETİME İLİŞKİN
+           Halka arz tarihi:**/**/****                   BİLGİLER
+           31/12/2014 Tarihi itibariyle         Fonun Yatırım   Portföy Yöneticileri
+                                                  Stratejisi
+     Fon Toplam Değeri                           ……………          Ahmet AK,
+                                                 ……………          …………………
+                                                   …
+      Birim Pay Değeri
+       Yatırımcı Sayısı                                         Ayşe ÖZ,
+                                                                …………………
+      Tedavül Oranı %
+       Portföy Dağılımı                           Yatırım
+                                                  Stratejisi
+- Paylar                                  %….    ……………
+                                                  ……….
+- Devlet Tahvili/ Hazine                  %….
+Bonosu
+Özel Sektör Borçlanma                     %….
+Araçları
+-Ters Repo                                %….
+-Takasbank Para Piyasası                  %….
+İşlemleri
+……                                        %….
+
+          Payların                                                En Az Alınabilir Pay
+    Sektörel Dağılımı (*)                                         Adeti:…. Adet
+- Enerji                             %….         ……………
+                                                   …
+-Mali Kuruluşlar                     %….
+
+
+(*) Payların sektörel dağılım oranları verilirken, oranlamada payların değil portföyün toplam
+tutarı esas alınacaktır.
+
+B. PERFORMANS BİLGİSİ
+
+
+PERFORMANS BİLGİSİ
+
+                             Karşılaştırma
+                             Ölçütünün                                                                                        Sunuma Dahil Dönem Sonu
+                  Toplam                      Enflasyon    Portföyün Zaman İçinde   Karşılaştırma Ölçütünün
+YILLAR                       Getirisi/Eşik                                                                    Bilgi Rasyosu   Portföyün Toplam Değeri/Net
+                  Getiri (%)                  Oranı        Standart Sapması (%)     Standart Sapması (*)
+                             Değer (%)                                                                                        Aktif Değeri
+
+
+     1. yıl
+      2.yıl
+      3.yıl
+      4.yıl
+      5.yıl
+
+* Bu sütun eşik değer belirleyenler için kullanılmayacaktır.
+
+
+                                                                         GRAFİK
+
+* Bu bölümde varsa grafiksel gösterime yer verilecektir. Performans sonuçlarını gösteren verilere yukarıdaki tabloda yer vermeksizin sadece grafiksel gösterimde yer
+verilmez.
+                             GEÇMİŞ GETİRİLER GELECEK DÖNEM PERFORMANSI İÇİN BİR GÖSTERGE SAYILMAZ.
+
+       C.          DİPNOTLAR
+
+         1. Yetkili kurumun faaliyet kapsamına; (portföy yönetim politikası, varsa
+uzmanlaşılan yönetim alanları ya da hedeflenen yatırımcı kitlesi) yer verilir.
+         2. Portföyün yatırım amacına ve yatırım stratejisine yer verilir.
+         3. Getiri oranı, net olarak hesaplanır.
+         4. Yönetim ücretleri, vergi, saklama ücretleri ve diğer faaliyet giderlerinin günlük
+brüt portföy değerine oranının ağırlıklı ortalaması bilgisine de yer verilir. Yetkili kurumun
+yönettiği portföylere ilişkin performans sonuçlarının tam listesi yatırımcının isteğine bağlı
+olarak sunulabilir.
+         5. Performans sunum döneminde varsa yatırım stratejisi değişiklikleri ve sıklığı
+bilgisine yer verilir.
+         6. Kullanılan endeks ve portföy hakkında stopaja tabi vergiler açısından bilgi
+verilir ve karşılaştırma yapılır. Yönetim ücretleri, saklama ücretleri ve diğer giderler ile vergi
+düşülmeden önceki performans bilgisi verilebilir.
+
+       D.          İLAVE BİLGİLER VE AÇIKLAMALAR
+
+        1. Tüm dönemler için portföyün ve karşılaştırma ölçütünün birikimli getiri
+oranına /eşik değere de yer verilebilir.
+        2. Döviz kurlarının dönemsel getirilerine yer verilebilir.
+        3. Hem portföy hem karşılaştırma ölçütü için takip hatası, beta, süre gibi risk
+ölçümleri de verilebilir.
+        4. Yıllık getirilerin standart sapması ile ölçülmelidir.
+        5. Karşılaştırma ölçütünün yanı sıra yatırım fonu endeksleri ile de karşılaştırma
+yapılmak istenmesi halinde bu bilgiye de yer verilir.
+        6. Portföyü oluşturan varlıkların getiri oranlarının ayrı ayrı sunulmak istenmesi
+halinde, getiri oranını teşkil eden varlık grubunun portföy içerisindeki oranı açıklanmalıdır.
+Portföy değerleri toplam değer cinsinden ifade edilirken portföy değerinde yer almayan
+varlıklar getiri oranı açıklanmak istenen varlığa oransal olarak dağıtılır.
+        7. Bu bölümde yukarıdaki dipnotlarda belirtilmeyen ilave bilgilere yer verilebilir.
+
+
+
+                          RİSKE GÖRE DÜZELTİLMİŞ GETİRİ
+
+Performans sunumlarında riske göre düzeltilmiş getirinin hesaplanmasında “Bilgi Rasyosu”
+(Information Ratio) kullanılacaktır. Bilgi rasyosu aşağıdaki formüle göre hesaplanmaktadır:
+
+
+
+
+Rp= Portföyün/fonun getiri oranı
+
+Rb= Karşılaştırma ölçütünün getiri oranı/Eşik değer
+
+E (Rp-Rb)= Portföyün/fonun günlük getiri oranı ile karşılaştırma ölçütünün günlük getiri
+oranı/eşik değer farklarının performans sunumu dönemi boyunca ortalaması
+
+var (Rp-Rb)= Portföyün/fonun günlük getiri oranı ile karşılaştırma ölçütünün günlük getiri
+oranı/eşik değer farklarının performans sunumu dönemi boyunca varyansı
+
+
+
+Örnek Hesaplama:
+
+ “BIST-30 Hisse Senedi Fonu” karşılaştırma ölçütü olarak BIST-30 Endeksini kullanmakta
+olup, performans sunumunu 1 aylık dönemlerde yapmaktadır.
+
+Ekim 2013 için “Bilgi Rasyosu” hesaplanması için gerekli veriler aşağıdaki yer
+almaktadır:
+
+
+ Değerleme                                   Günlük Getiri    BIST-30 Getirisi
+                 Pay fiyatı     BIST-30                                           Artık Getiri (Rp-Rb) (%)
+   Tarihi                                      (Rp) (%)          (Rb) (%)
+
+
+   01.10.2013      0,084765       81989,86
+   02.10.2013      0,085824       82969,76            1,249               1,195                      0,054
+   03.10.2013      0,085798       82098,16           -0,030              -1,051                      1,020
+   04.10.2013        0,0845       82358,84           -1,513               0,318                     -1,830
+   05.10.2013      0,085908       82961,41            1,666               0,732                      0,935
+   08.10.2013       0,08595       83154,75            0,049               0,233                     -0,184
+   09.10.2013      0,086431       83978,12            0,560               0,990                     -0,431
+   10.10.2013      0,086931       84436,45            0,578               0,546                      0,033
+   11.10.2013      0,088105       86145,82            1,350               2,024                     -0,674
+   12.10.2013      0,088496       86070,24            0,444              -0,088                      0,532
+   15.10.2013      0,088455       86435,09           -0,046               0,424                     -0,470
+   16.10.2013      0,089067       87083,74            0,692               0,750                     -0,059
+   17.10.2013      0,089266       87629,58            0,223               0,627                     -0,403
+   18.10.2013      0,088831       87174,24           -0,487              -0,520                      0,032
+   19.10.2013      0,088753       87662,21           -0,088               0,560                     -0,648
+   22.10.2013       0,08937       88381,01            0,695               0,820                     -0,125
+   23.10.2013      0,088922       87684,55           -0,501              -0,788                      0,287
+   24.10.2013      0,088903       87538,52           -0,021              -0,167                      0,145
+   30.10.2013      0,089559       88993,47            0,738               1,662                     -0,924
+   31.10.2013      0,090808       90360,21            1,395               1,536                      0,141
+
+
+Bu veriler ışığında; “Bilgi Rasyosu”nun hesaplanması için gereken parametreler
+aşağıdaki gibidir.
+
+                        Rp               Rb                  (Rp-Rb)
+
+Ortalama (%)                 0,366            0,516                    -0,150
+Varyans (%)                                                            0,004
+
+
+
+
+“Bilgi rasyosu”nun bir önceki dönemle karşılaştırmalı yorumuna ayrıca performans dönemi
+raporunda ayrıca yer verilmelidir.

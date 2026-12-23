@@ -1,0 +1,1434 @@
+KAYNAK: https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/9.5.15297.zip
+ADI: ULUSAL MESLEK STANDARTLARINA DAİR TEBLİĞ — EK: Eki için tıklayınız.
+ANA BELGE: tebligler/tum/2011/15297-ulusal-meslek-standartlarina-dair-teblig.txt
+TÜR: Tebliğ (diğer) eki
+RESMÎ GAZETE: 14.09.2011 / 28054
+ALINMA: 22.12.2026
+DÖNÜŞTÜRME: arşiv içeriği (unar); şekil ve biçim için kaynak dosyaya bakınız
+DOSYA SHA-256: a3af798191ed48e6b77c77a289db4da7203b3e8b2e38202a8350d5281ef25cd2
+
+[Dosya: 15297/9.5.15297-ek-1.doc]
+
+**(Değişik:RG-6/12/2018-30617) Mükerrer Ek-1**
+
+**MEKATRONİK SİSTEM OPERATÖRÜ (SEVİYE 4) ULUSAL MESLEK STANDARDI**
+
+| --- | --- |
+| **Meslek:** | **MEKATRONİK SİSTEM OPERATÖRÜ** |
+| **Seviye:** | **4[[1]](#footnote-2)** |
+| **Referans Kodu:** | **11UMS0152-4** |
+| **Standardı Hazırlayan Kuruluş(lar):** | **TEKNOLOJİK EĞİTİMİ GELİŞTİRME VAKFI (TEGEV)** |
+| **Standardı Doğrulayan Sektör Komitesi:** | **MYK Elektrik ve Elektronik Sektör Komitesi** |
+| **MYK Yönetim Kurulu Onay Tarih/ Sayı:** | **9.8.2011 Tarih ve 2011/55 Sayılı Karar**  **Rev.01: 9.5.2018 Tarih ve 2018/67 Sayılı Karar** |
+| **Resmî Gazete Tarih/Sayı:** | **14.09.2011-28054**  **Rev.01: 6/12/2018-30617) Mükerrer** |
+| **Revizyon No:** | **01** |
+
+**TERİMLER, SİMGELER VE KISALTMALAR**
+
+**ACİL DURUM:** İş yerinin tamamında veya bir kısmında meydana gelebilecek yangın, patlama, tehlikeli kimyasal maddelerden kaynaklanan yayılım, doğal afet gibi acil müdahale, mücadele, ilkyardım veya tahliye gerektiren olayları,
+
+**AKIM:** Hava, su gibi akışkan maddelerin veya elektrik yüklerinin belli bir yönde akışını, yer değiştirmesini,
+
+**BAKIM:** İlgili makine, donanım, alet ya da sistemlerin aşınmış, periyodik olarak değişmesi gereken veya kullanım ömrü dolan sarf malzemelerinin ve parçalarının değiştirilmesini, yağlama, temizlik türü işlemlerin gerçekleştirilmesini ve ayarlarının teknik talimatlara ve kullanım kılavuzlarına göre yapılmasını kapsayan çalışmaları,
+
+**DEBİ:** Birim zamanda birim kesitten geçen akışkanın miktarını,
+
+**DEVRE ŞEMASI:** Bir sistemi oluşturan hidrolik, pnömatik ve elektrik ekipmanın birbirleri ile olan bağlantılarını gösteren çizimi,
+
+**DEVREYE ALMAK:** Kurulumu yapılmış olan mekatronik ürün ve mekatronik üretim sistemlerinintanımlanmış tüm fonksiyonlarını yerine getirecek şekilde çalışmasını sağlamayı,
+
+**ELEKTROHİDROLİK:** Elektrikli unsurlar ile çalışması sağlanan ve kumanda edilen hidrolik sistemleri,
+
+**ELEKTROMEKANİK:** Elektrikli unsurlar ile çalışması sağlanan ve kumanda edilen mekanik sistemleri,
+
+**ELEKTROPNÖMATİK:** Elektrikli unsurlar ile çalışması sağlanan ve kumanda edilen pnömatik sistemleri,
+
+**ESD (ELEKTRO STATİK DEŞARJ):** Farklı gerilim potansiyeline sahip iki cisim arasında, sürtünme veya ayrılma sonucu meydana gelen elektrik yük alışverişini,
+
+**FONKSİYON TESTİ:** Mekatronik ürün ve mekatronik üretim sistemlerinin tanımlanmış işlevlerinin kontrolü için yapılan testleri,
+
+**GERİLİM:** Bir iletkenin uçları arasındaki potansiyel farkı, voltajı,
+
+**HİDROLİK:** Basınçlı sıvılar vasıtasıyla gücün iletimi, kontrolü ve kullanımı ile ilgili teknolojiyi,
+
+**ISCO:** Uluslararası Standart Meslek Sınıflamasını,
+
+**İSG:** İş Sağlığı ve Güvenliğini,
+
+**KALİBRASYON:** Belirlenmiş koşullar altında, doğruluğu ulusal veya uluslararası standartlar ile belgelenmiş bir ölçüm standardını veya sistemini kullanarak diğer ölçüm ve test aletinin doğruluğunun ölçülmesi, sapmaların belirlenmesi ve doküman haline getirilmesi için kullanılan ölçümler dizisini,
+
+**KİŞİSEL KORUYUCU DONANIM (KKD):** Çalışanı, yürütülen işten kaynaklanan, bir veya birden fazla sağlık ve güvenlik tehlikesine karşı koruyan, çalışan tarafından giyilen, takılan veya tutulan herhangi bir alet, malzeme veya cihazı,
+
+**MEKATRONİK ÜRETİM SİSTEMİ:** Mekanik, elektrik, elektronik ve bilişim teknolojilerini içeren üretim sistemlerini,
+
+**MEKATRONİK ÜRÜN:** Mekanik, elektrik, elektronik ve bilişim teknolojilerini içeren ürünü,
+
+**MEKATRONİK:** Mekanik, elektrik, elektronik ve bilişim teknolojilerini içeren disiplinlerarası bilim dalını, meslek alanını,
+
+**ONARIM:** İlgili makine, donanım, alet ya da sistemlerde meydana gelen arızaların tespit edilmesini ve giderilmesini ifade eden işlemler bütününü,
+
+**OTOMASYON:** İşlerin tanımlanmış bir akışa göre gerektiğinde insan denetiminde makineler ve/veya sistemler tarafından otomatik olarak yapılmasını,
+
+**PARAMETRE LİSTESİ:** Elektronik bir ürünün kumanda ettiği sistemin çalışma şeklini belirleyen değişkenleri,
+
+**PNÖMATİK:** Basınçlı gazlar vasıtasıyla gücün iletimi, kontrolü ve kullanımı ile ilgili teknolojiyi,
+
+**RAMAK KALA OLAY:** İş yerinde meydana gelen, çalışan, iş yeri ya da ekipmanını zarara uğratma potansiyeli olduğu halde zarara uğratmayan olayı,
+
+**RİSK DEĞERLENDİRMESİ:** İş yerinde var olan ya da dışarıdan gelebilecek tehlikelerin belirlenmesi, bu tehlikelerin riske dönüşmesine yol açan faktörler ile tehlikelerden kaynaklanan risklerin analiz edilerek derecelendirilmesi ve kontrol tedbirlerinin kararlaştırılması amacıyla yapılması gereken çalışmaları,
+
+**RİSK:** Tehlikeli bir olayın meydana gelme olasılığı ile sonuçlarının bileşimini,
+
+**TALAŞLI İMALAT YÖNTEMLERİ:** Mekanik parçaların uygun talaşlı imalat tezgâhlarında (torna, freze ve benzeri), belirlenmiş kesici takımlar yardımıyla kesme operasyonuna tabi tutularak şekillendirilmesini kapsayan imalat yöntemlerini,
+
+**TALAŞSIZ İMALAT YÖNTEMLERİ:** Üretim aşamalarında talaş çıkarmayan dökümcülük, bükme, kaynak, kalıpçılık gibi imalat yöntemlerini,
+
+**TEHLİKE:** İş yerinde var olan ya da dışarıdan gelebilecek, çalışanı veya iş yerini etkileyebilecek zarar veya hasar verme potansiyelini,
+
+**TOLERANS:** Bir ölçüyle ilgili kabul edilebilir sınır değerlerini,
+
+**YEDEK ALMAK:** Bir dosyayı ya da sistemin o anki halini kullanılan etkin disk alanı dışında bir yere kopyalamayı,
+
+ifade eder.
+
+1. **GİRİŞ**
+
+Mekatronik Sistem Operatörü (Seviye 4) Ulusal Meslek Standardı, 19/10/2015 tarihli ve 29507 sayılı Resmî Gazete’de yayımlanan Ulusal Meslek Standartlarının ve Ulusal Yeterliliklerin Hazırlanması Hakkında Yönetmelik ve 27/11/2007 tarihli ve 26713 sayılı Resmî Gazete’de yayımlanan Mesleki Yeterlilik Kurumu Sektör Komitelerinin Kuruluş, Görev, Çalışma Usul ve Esasları Hakkında Yönetmelik hükümlerine göre MYK'nın görevlendirdiği Teknolojik Eğitimi Geliştirme Vakfı (TEGEV) tarafından hazırlanmıştır.
+
+Mekatronik Sistem Operatörü (Seviye 4) Ulusal Meslek Standardının 01 no’lu revizyonu Teknolojik Eğitimi Geliştirme Vakfı (TEGEV) tarafından yapılmış ve MYK Elektrik Elektronik Sektör Komitesi tarafından incelendikten sonra MYK Yönetim Kurulunca onaylanmıştır.
+
+1. **MESLEK TANITIMI**
+   1. **Meslek Tanımı**
+
+Mekatronik Sistem Operatörü (Seviye 4); mekatronik ürün ve mekatronik üretim sistemlerinin üretildiği ve/veya kullanıldığı sektörlerde, iş sağlığı ve güvenliği önlemlerini alarak, çevre ve kalite gerekliliklerine uygun şekilde, yetkisi dâhilinde ve talimatlara göre mekatronik ürün ve mekatronik üretim sistemlerinin montajını yapma, yerini değiştirme, bakımını ve onarımını yapma bilgi, beceri ve yetkinliğine sahip kişidir.
+
+* 1. **Mesleğin Uluslararası Sınıflandırma Sistemlerindeki Yeri**
+
+**ISCO 08:** 3119 (Başka yerde sınıflandırılmamış fizik ve mühendislik bilimleri teknisyenleri)
+
+* 1. **Sağlık, Güvenlik ve Çevre ile İlgili Düzenlemeler**
+
+2872 sayılı Çevre Kanunu ve ilgili alt mevzuatı.
+
+4857 sayılı İş Kanunu ve ilgili alt mevzuatı.
+
+5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu ve ilgili alt mevzuatı.
+
+6331 sayılı İş Sağlığı ve Güvenliği Kanunu ve ilgili alt mevzuatı.
+
+Ayrıca, iş sağlığı ve güvenliği ve çevre ile ilgili yürürlükte olan diğer mevzuata uyulması ve konu ile ilgili risk değerlendirmesi yapılması esastır.
+
+* 1. **Meslek ile İlgili Diğer Mevzuat**
+
+Mesleğe ilişkin diğer mevzuat bulunmamaktadır.
+
+* 1. **Çalışma Ortamı ve Koşulları**
+
+Mekatronik Sistem Operatörü (Seviye 4) açık ve kapalı alanlarda, gerektiğinde yüksekte çalışır. Çalışma ortamı ve koşulları sektörlere göre farklılıklar gösterir. Mekatronik Sistem Operatörü çalışma alanında faaliyetlerini yürütürken uygun kişisel koruyucu donanım kullanır. Mesleğin icrası esnasında iş sağlığı ve güvenliği önlemlerini gerektiren kaza ve yaralanma riskleri bulunmaktadır. Mesleğe yönelik olarak ortaya çıkabilecek risklerle kaynağında mücadele edilir ve gerekli iş sağlığı ve güvenliği tedbirlerine uyularak bu riskler bertaraf edilebilir. Risklerin tamamen ortadan kaldırılamadığı durumlarda ise işveren tarafından sağlanan uygun kişisel koruyucu donanım kullanılarak çalışılır.
+
+* 1. **Mesleğe İlişkin Diğer Gereklilikler**
+
+Mekatronik Sistem Operatörü (Seviye 4) 6331 sayılı İş Sağlığı ve Güvenliği Kanununun 15 inci maddesi gereğince sağlık gözetimine tabi tutulur.
+
+1. **MESLEK PROFİLİ**
+   1. **Görevler, İşlemler ve Başarım Ölçütleri**
+
+| --- | --- | --- | --- | --- | --- | --- |
+| **Görevler** | | | **İşlemler** | | **Başarım Ölçütleri** | |
+| **Kod** | **Adı** | | **Kod** | **Adı** | **Kod** | **Açıklama** |
+| **A** | İş sağlığı ve güvenliği önlemlerini uygulamak | | **A.1** | İSG önlemlerini uygulamak | **A.1.1** | İSG ile ilgili önlemleri göz önünde bulundurarak kendisini ve çevresindekileri riske atmayacak şekilde çalışır. |
+| **A.1.2** | İşyerindeki makine araç ve gereçlerini ve ilgili donanımlarını sağlık ve güvenlik işaretlerine ve talimatlarına göre kullanır. |
+| **A.1.3** | Çalışma ortamında iş süreçlerine göre uygun ve işveren tarafından sağlanan KKD’leri talimatlara uygun kullanarak çalışır. |
+| **A.1.4** | Kendisini ve çevresini etkileyeceğini gözlemlediği tehlike, risk ve ramak kala olayları yazılı ve/veya sözlü olarak ilgililere raporlar. |
+| **A.1.5** | Acil durumlarda, acil durum planında yer alan önlemleri uygular. |
+| **A.1.6** | İşyerinde İSG ile ilgili karşılaştığı acil durumları ilgili kişilere iletir. |
+| **A.1.7** | Risk değerlendirme çalışmalarında gözlem ve görüşlerini ilgililere iletir. |
+| **A.2** | İş süreçlerinde çevre koruma önlemlerini uygulamak | **A.2.1** | İş süreçlerindeki olası çevre tehlike ve risklerine uygun çalışır. |
+| **A.2.2** | İş süreçlerinde ortaya çıkan atıkların tasnifini talimatlara göre yapar. |
+| **A.2.3** | İş süreçlerinde ortaya çıkan atık malzemelerin bertarafını talimatlara göre gerçekleştirir |
+| **A.2.4** | Çalıştığı ortamdaki geri kazanılabilir materyallerin toplanmasına ve muhafazasına ilişkin belirlenen önlemleri uygular. |
+| **A.2.5** | Geri dönüşümü olan atıkların teslim işlemlerini talimatlara göre gerçekleştirir. |
+| **A.3** | Kalite gerekliliklerini uygulamak | **A.3.1** | Yürütülen işlerde belirlenmiş kalite gerekliliklerine uygun olarak çalışır. |
+| **A.3.2** | Kontrol sonuçlarına göre belirlediği ve yetkisi dâhilinde olan uygunsuzlukları giderir. |
+| **A.3.3** | Kontrol sonuçlarına göre yetkisi dâhilinde olmayan ve gideremediği uygunsuzlukları amirine/ilgililere iletir. |
+| **A.3.4** | İş süreçlerinin iyileştirilmesine yönelik görüş ve önerilerini amirine iletir. |
+| **Görevler** | | **İşlemler** | | | **Başarım Ölçütleri** | |
+| **Kod** | **Adı** | **Kod** | | **Adı** | **Kod** | **Açıklama** |
+| **B** | İş organizasyonu ile ilgili işlemleri yürütmek | **B.1** | | İş planını uygulamak | **B.1.1** | İş programına ve iş emirlerine göre uygulama ve zaman planlaması yapar. |
+| **B.1.2** | İş planlamasına uygun olarak çalışmaları gerçekleştirir. |
+| **B.2** | | İş süreçlerinin kayıt ve raporlama işlemlerini yürütmek | **B.2.1** | İş süreçlerinde prosedürlerine uygun kayıt tutar. |
+| **B.2.2** | İş süreçlerinde kullanacağı ekipman ve malzemelerin ön kontrollerini yapar. |
+| **B.2.3** | İş süreçlerinde kullanacağı ekipmanların kalibrasyon takibini yapar. |
+| **B.2.4** | İş süreçlerinde ve kontrollerde belirlediği noksanlık ve olası sorunları rapor eder. |
+| **B.3** | | Gerekli makine, donanım ve malzemeyi hazırlamak | **B.3.1** | Kullanılacak malzemeleri yapılacak çalışma ile ilgili işlem formu ve yöntemlerine uygun olarak hazırlar. |
+| **B.3.2** | Belirlenen işleme göre, kontrol ve muayene araçlarını ve cihazlarını kullanır. |
+| **B.3.3** | Çalışma için gerekli aparat, makine, tezgâh ve donanımları çalışmaya hazır hale getirir. |
+| **B.4** | | İş bitiminde donanım ve iş alanı temizliğini yapmak | **B.4.1** | Kullanılan makine ve ekipmanın iş bitiminde temizlenmesi ve kaldırılması işlemlerini yürütür. |
+| **B.4.2** | Çalışma alanının daha sonra gerçekleştirilecek işlemlere uygun hale getirilmesi işlemlerini yürütür. |
+
+| --- | --- | --- | --- | --- | --- |
+| **Görevler** | | **İşlemler** | | **Başarım Ölçütleri** | |
+| **Kod** | **Adı** | **Kod** | **Adı** | **Kod** | **Açıklama** |
+| **C** | Mekatronik ürün ve mekatronik üretim sistemlerinin üretiminde montaj yapmak (Devamı var) | **C.1** | Montaj öncesi hazırlık yapmak | **C.1.1** | Montajı yapılacak mekatronik ürün / mekatronik üretim sistemleri ile ilgili teknik dokümanları (montaj talimatı, montaj resmi, parça listesi ve devre şemaları) alır. |
+| **C.1.2** | Parça listesine göre yapacağı montaj parçalarının doğruluğunu ve eksik olup olmadığını kontrol eder. |
+| **C.1.3** | Eksiklik durumunda ilgili birimle temasa geçerek eksikliklerin giderilmesini sağlar. |
+| **C.1.4** | Talimatların uygunluğunu kontrol ederek uygunsuzluk durumunda ilgili birimle temasa geçerek düzeltilmesini sağlar. |
+| **C.1.5** | Montaj çalışmalarında kullanacağı ekipmanı çalışır durumda hazırlar. |
+| **C.2** | Mekanik montaj yapmak | **C.2.1** | Sabit ve hareketli parçaların ölçü ve tolerans kontrollerini yapar. |
+| **C.2.2** | Hareketli parçaların işlevsel kontrolünü yapar. |
+| **C.2.3** | Talimatlarda belirtilen şekilde mekatronik ürün/ mekatronik üretim sistemlerinin mekanik montajını yapar. |
+| **C.2.4** | Elektrik motorlarının, sensörlerin ve diğer otomasyon ekipmanının mekanik montajını talimatlara göre yapar. |
+| **C.2.5** | Mekanik montaj ile ilgili tüm kontrolleri yaparak kayıtları tutar. |
+| **C.2.6** | Karşılaştığı uygunsuzluklarda ilgili birime bilgi vererek eksikliklerin giderilmesini sağlar. |
+| **C.3** | Hidrolik ve pnömatik montaj yapmak | **C.3.1** | Mekatronik ürün /mekatronik üretim sistemlerini oluşturacak hidrolik ve pnömatik parçaların ön montajını yapar. |
+| **C.3.2** | Talimatlarda belirtilen şekilde hidrolik ve pnömatik parçaların montajını yapar. |
+| **C.3.3** | Devre şemalarına göre hidrolik ve pnömatik tesisat montajını yapar. |
+| **C.3.4** | Akışı güvence altına alacak şekilde bağlantı noktalarını kontrol eder. |
+| **C.3.5** | Karşılaştığı uygunsuzluklarda ilgili birime bilgi vererek eksikliklerin giderilmesini sağlar. |
+
+| --- | --- | --- | --- | --- | --- |
+| **Görevler** | | **İşlemler** | | **Başarım Ölçütleri** | |
+| **Kod** | **Adı** | **Kod** | **Adı** | **Kod** | **Açıklama** |
+| **C** | Mekatronik ürün ve mekatronik üretim sistemlerinin üretiminde montaj yapmak | **C.4** | Elektrik kumanda pano montajı yapmak | **C.4.1** | Pano üzerinde kesme, delme ve benzeri projeye göre mekanik işlemler yapar. |
+| **C.4.2** | Elektromekanik, elektrik ve elektronik parçaları yerleşim planına göre panoya monte eder. |
+| **C.4.3** | Elektrik devre şemasına göre kabloları hazırlar. |
+| **C.4.4** | Pano içi kablo bağlantılarını yapar. |
+| **C.4.5** | Projeye uygun şekilde pano içi etiketleme işlemini yapar. |
+| **C.4.6** | Kablo bağlantılarını devre şemasına göre kontrol eder. |
+| **C.4.7** | Panoya enerji vererek bağlantıların doğruluğunu test eder. |
+| **C.4.8** | Yetkisi dahilinde sisteme yazılım /parametre listesi yükleyerek test eder. |
+| **C.4.9** | Elektrik pano montajı ile ilgili kayıtları tutar. |
+| **C.4.10** | Karşılaştığı uygunsuzluklarda ilgili birime bilgi vererek eksikliklerin giderilmesini sağlar. |
+| **C.5** | Elektrik tesisatının montajını yapmak | **C.5.1** | Kablo kanallarının mekanik montajını yapar. |
+| **C.5.2** | Tesisat montajı için gerekli kabloları hazırlar. |
+| **C.5.3** | Devre şemasına göre kablo bağlantılarını yapar. |
+| **C.5.4** | Kablo bağlantılarını kontrol ederek projeye uygun etiketleme işlemini yapar. |
+| **C.5.5** | Montajı tamamlanmış mekatronik ürün / mekatronik üretim sistemlerinin fonksiyon testlerinin yapılması için ilgili birime bilgi verir. |
+| **C.6** | Yetkisi dahilinde tanımlanmış yazılımı sisteme yükleyerek kontrol etmek | **C.6.1** | Tanımlanmış yazılımı yükleyerek test eder. |
+| **C.6.2** | Yazılımla ilgili parametre ayarı yapar. |
+
+| --- | --- | --- | --- | --- | --- |
+| **Görevler** | | **İşlemler** | | **Başarım Ölçütleri** | |
+| **Kod** | **Adı** | **Kod** | **Adı** | **Kod** | **Açıklama** |
+| **D** | Mekatronik ürün ve mekatronik üretim sistemlerinin yerini değiştirmek (devamı var) | **D.1** | Mekatronik ürün ve mekatronik üretim sistemlerini sökmek | **D.1.1** | Sökülecek mekatronik ürün / mekatronik üretim sistemi ile ilgili sökme talimatına/montaj resmine/ devre şemasına göre uygunluğunu kontrol eder. |
+| **D.1.2** | Sökme işleminde kullanılacak ekipmanı çalışır durumunda hazırlar. |
+| **D.1.3** | Çalışma sahası ile ilgili talimatlarda belirtilen güvenlik önlemlerini alır. |
+| **D.1.4** | Hareketli kısımları talimatlarda belirtilen şekilde güvenli konuma alır. |
+| **D.1.5** | Sistem yazılımının yedeğini alır/alınmasını sağlar. |
+| **D.1.6** | Sökme talimatında belirtilen diğer önlemleri alır. |
+| **D.1.7** | Parçaları işaretleyerek tanımlar. |
+| **D.1.8** | Talimatlarda belirtilen şekilde sistemleri söker. |
+| **D.1.9** | Korunması gereken parçalarla ilgili önlemleri ilgili kayıtları tutarak alır. |
+| **D.2** | Mekatronik ürün ve mekatronik üretim sistemlerini taşımak | **D.2.1** | Taşınacak parçaların paketleme işlemlerini yapar / yapılmasını sağlar. |
+| **D.2.2** | Taşıma aracının uygunluğunu talimata göre kontrol ederek uygunsuzluk durumunda ilgili birime haber vererek düzeltilmesini sağlar. |
+| **D.2.3** | Parçaların taşıma talimatına uygun olarak taşıyıcı araca yüklenmesini / araçtan indirilmesini sağlar. |
+| **D.2.4** | İlgili kayıtları tutarak taşımayla ilgili belirtilen güvenlik önlemlerinin alınmasını sağlar. |
+
+| --- | --- | --- | --- | --- | --- |
+| **Görevler** | | **İşlemler** | | **Başarım Ölçütleri** | |
+| **Kod** | **Adı** | **Kod** | **Adı** | **Kod** | **Açıklama** |
+| **D** | Mekatronik ürün ve mekatronik üretim sistemlerinin yerini değiştirmek | **D.3** | Mekatronik ürün ve mekatronik üretim sistemlerini kurmak | **D.3.1** | Kurulacak olan mekatronik ürün / mekatronik üretim sistemi ile ilgili teknik dokümanların uygunluğunu kontrol eder. |
+| **D.3.2** | Kurma işleminde kullanılacak ekipmanı gerekli kontrolleri yaparak hazırlar. |
+| **D.3.3** | Karşılaştığı uygunsuzluklarda ilgili birime bilgi vererek eksikliklerin giderilmesini sağlar. |
+| **D.3.4** | Talimatlara göre mekatronik ürün / mekatronik üretim sistemini gerekli kayıtları tutarak kurar. |
+| **D.4** | Mekatronik ürün ve mekatronik üretim sistemlerini devreye almak | **D.4.1** | Devreye alma talimatında belirtilen ekipmanı çalışır durumda hazırlar. |
+| **D.4.2** | Elektrik, hidrolik ve pnömatik enerji kaynaklarını ve bu enerjileri sağlayan kaynakların bileşenlerinin talimatlara uygunluğunu kontrol eder. |
+| **D.4.3** | Talimatlara göre, sistemin enerji verilebilir durumda olup olmadığını kontrol eder. |
+| **D.4.4** | Yetkisi dahilinde sisteme elektrik, hidrolik ve pnömatik enerjisini verir. |
+| **D.4.5** | Sistemdeki enerji değerlerini (akım, gerilim, basınç, debi ve benzeri) kontrol eder. |
+| **D.4.6** | Sisteme uygun elektrik vererek en düşük pnömatik ve hidrolik enerji seviyelerinde sistemi çalıştırır. |
+| **D.4.7** | Yazılımı yükleyerek talimatlarda belirtilen tanımlanmış testleri yapar. |
+| **D.4.8** | Mekatronik üretim sistemlerinde numune üretilmesini sağlar. |
+| **D.4.9** | Numunenin özelliklerini teknik dokümanlara göre kontrol eder / edilmesini sağlar. |
+| **D.4.10** | Devreye alma ile ilgili kayıtları tutar. |
+| **D.4.11** | Karşılaştığı uygunsuzluklarda ilgili birime bilgi vererek eksikliklerin giderilmesini sağlar. |
+
+| --- | --- | --- | --- | --- | --- |
+| **Görevler** | | **İşlemler** | | **Başarım Ölçütleri** | |
+| **Kod** | **Adı** | **Kod** | **Adı** | **Kod** | **Açıklama** |
+| **E** | Mekatronik ürün / mekatronik üretim sistemlerinin bakımını ve onarımını yapmak | **E.1** | Bakım / onarım hazırlığı yapmak | **E.1.1** | Bakım / onarım talimatında belirtilen yedek parçaları gerekli kontrolleri yaparak hazırlar. |
+| **E.1.2** | Bakım / onarım ile ilgili güvenlik önlemlerini alır. |
+| **E.2** | Mekatronik ürün / mekatronik üretim sistemlerinin bakımını yapmak | **E.2.1** | İş talimatına göre parçaların bakımını yapar. |
+| **E.2.2** | Bakım esnasında tespit edilen uygunsuzlukları giderir / giderilmesini sağlar. |
+| **E.2.3** | Mekatronik ürün / mekatronik üretim sistemlerinin talimatlarda belirtilen şekilde çalışıp çalışmadığını kontrol eder / edilmesini sağlar. |
+| **E.2.4** | Bakım ile ilgili kayıtları tutar. |
+| **E.3** | Mekatronik ürün / mekatronik üretim sistemlerinin onarımını yapmak | **E.3.1** | Arıza ile ilgili bilgilere göre arızayı tanımlar. |
+| **E.3.2** | Sistemin teknik dokümanlarını ilgili birimden temin ederek inceler. |
+| **E.3.3** | Arızaya sebep olabilecek olası nedenleri belirler. |
+| **E.3.4** | Olasılıkları kontrol ederek arızayı tespit eder. |
+| **E.3.5** | Onarım hazırlığını yapar. |
+| **E.3.6** | Ayarları bozulmuş ekipmanın ayarlarını talimatlara göre yapar. |
+| **E.3.7** | Arızalı parçayı talimata göre onarır, onarılmasını sağlar veya yenisi ile değiştirir. |
+| **E.3.8** | Yetkisi dahilinde sisteme yazılım ve/veya parametre listesi yükler. |
+| **E.3.9** | Sistemin çalışır durumda olduğunu kontrol eder. |
+| **E.3.10** | Arıza ve onarım ile ilgili kayıtları tutar. |
+
+| --- | --- | --- | --- | --- | --- |
+| **Görevler** | | **İşlemler** | | **Başarım Ölçütleri** | |
+| **Kod** | **Adı** | **Kod** | **Adı** | **Kod** | **Açıklama** |
+| **F** | Mesleki gelişim faaliyetlerine katılmak | **F.1** | Bireysel mesleki gelişimi konusunda çalışmalar yapmak | **F.1.1** | Mekatronik sistemlerin temel özellikleri ile ilgili eğitimlere katılır. |
+| **F.1.2** | Mekatronik sistemler ilgili yeni gelişmeleri takip ederek iş süreçlerine uygular. |
+| **F.2** | Diğer çalışanların mesleki gelişimlerini desteklemek | **F.2.1** | Bilgi ve deneyimlerini birlikte çalıştığı kişilere aktarır. |
+| **F.2.2** | Mekatronik sistemler ile ilgili sınırlı seviyede bilgilendirme ve eğitimler yapar. |
+
+* 1. **Kullanılan Araç, Gereç ve Ekipman**
+
+1. Antistatik (ESD) ekipman (topraklama kablosu, bilezik, önlük, masa örtüsü ve benzeri)
+2. Bağlama elemanları (cıvata, somun, vida, perçin ve benzeri)
+3. Bakım onarım katalogları
+4. Bezler ve emici malzemeler
+5. Bilgisayar ve bilgisayar yazılımları
+6. Çeşitli anahtar takımları
+7. Elektrikli el aletleri
+8. Fener
+9. Form çeşitleri
+10. Hidrolik el aletleri
+11. İkaz levhaları
+12. İletişim cihazları
+13. Kaldırma ve taşıma ekipmanı
+14. Kırtasiye malzemeleri
+15. Kişisel koruyucu donanım (baret, koruyucu burunlu ayakkabı, eldiven, gaz maskesi, kulak tıkacı, siperlik, koruyucu gözlük, toz maskesi, koruyucu elbise ve benzeri)
+16. Mekanik el aletleri
+17. Merdiven
+18. Pnömatik el aletleri
+19. Su terazisi
+20. Şablon çeşitleri
+21. Teknik çizim ve dokümanlar
+22. Temel el aletleri
+23. Temizlik malzemeleri
+24. Test ve ölçü aletleri
+    1. **Bilgi ve Beceriler**
+25. Acil durum bilgisi
+26. Araç, gereç ve ekipman kullanım bilgi ve becerisi
+27. Atıkların kaynakta doğru ayrılması, geri dönüşüm faaliyetleri bilgisi
+28. Bilgisayar ve yazılım kullanım bilgi ve becerisi
+29. Çalışma ve kontrol prosedürleri bilgisi
+30. Çevre koruma yöntemleri bilgisi
+31. Devre şemaları okuma bilgisi
+32. Ekipman, malzeme koruma ve temizlik bilgisi
+33. El becerisi
+34. El ve göz ile muayene esasları bilgisi
+35. Elleçleme, taşıma ve sabitleme donanımını güvenli şekilde kullanım bilgi ve becerisi
+36. ESD bilgisi
+37. Hidrolik bilgisi
+38. Hijyen bilgisi
+39. İş organizasyonu bilgi ve becerisi
+40. İş sağlığı ve güvenliği bilgisi
+41. İş yeri çalışma talimatları bilgisi
+42. Kalite dokümantasyonu, teknik spesifikasyonlar bilgisi
+43. Kalite kontrol prensipleri bilgisi
+44. Kalite yönetim sistemi bilgisi
+45. Kayıt tutma bilgi ve becerisi
+46. Kimyasal maddelerle güvenli çalışma bilgisi
+47. Lehimcilik bilgi ve becerisi
+48. Mesleki matematik bilgisi
+49. Mesleki terim bilgisi
+50. Ölçme ve kontrol bilgisi
+51. Ölçü aletlerinin kullanımı becerisi
+52. Ölçü aletlerinin korunması bilgisi
+53. Pnömatik bilgisi
+54. Sektöre ve işyerine özel ulusal ve uluslararası talimatlar ve standartlar bilgisi
+55. Sistematik arıza arama bilgi ve becerisi
+56. Standart ölçüler bilgisi
+57. Takım tezgahlarını kullanma bilgi ve becerisi
+58. Teknik dokümanları okuma ve anlama bilgi ve becerisi
+59. Temel çalışma mevzuatı bilgisi
+60. Temel elektrik bilgisi
+61. Temel elektrohidrolik bilgisi
+62. Temel elektromekanik bilgisi
+63. Temel elektronik bilgisi
+64. Temel elektropnömatik bilgisi
+65. Temel ilk yardım bilgisi
+66. Temel kalibrasyon ve doğrulama bilgisi
+67. Temel malzeme bilgisi
+68. Temel mekanik bilgisi
+69. Yangın önleme, yangınla mücadele, acil durum ve tahliye bilgisi
+70. Yazılı ve sözlü iletişim becerisi
+71. Yazılım yedekleme ve yükleme bilgi ve becerisi
+    1. **Tutum ve Davranışlar**
+72. Acil ve stresli durumlarda soğukkanlı ve sakin olmak
+73. Amirlerine doğru ve zamanında bilgi aktarmak
+74. Bilgi ve tecrübesi dahilinde karar vermek
+75. Çevre, kalite ve İSG mevzuatında yer alan düzenlemeleri benimsemek
+76. Detaylara özen göstermek
+77. Eğitmeye ve öğretmeye istekli olmak
+78. Ekip içinde uyumlu çalışmak
+79. Gerekli ve acil durumlarda donanımın çalışmasını durdurmak
+80. İş disiplinine sahip olmak
+81. İşletme kaynaklarının kullanımı ve geri kazanım konusunda duyarlı olmak
+82. İş yeri çalışma prensiplerine uymak
+83. İş yerine ait araç, gereç ve ekipmanın kullanımına ve korunmasına özen göstermek
+84. Kendisinin ve diğer kişilerin güvenliğini gözetmek
+85. Makine, cihaz ve aparatların limitlerini zorlamamak, limitleri dahilinde çalışmak
+86. Mesleği ile ilgili etik kurallara uymak
+87. Mesleki gelişim için araştırmaya istekli olmak
+88. Programlı ve düzenli çalışmak
+89. Risk faktörleri konusunda duyarlı davranmak
+90. Sorumluluklarını zamanında yerine getirmek
+91. Süreç kalitesine özen göstermek
+92. Talimat ve kılavuzlara uymak
+93. Taşıma ve kaldırma donanımını doğru şekilde kullanmak
+94. Tehlike durumlarını algılayıp değerlendirmek ve ilgilileri bilgilendirmek
+95. Temizlik, düzen ve iş yeri tertibine özen göstermek
+96. Vardiya değişimlerinde etkili, açık ve doğru şekilde bilgi paylaşmak
+97. Yetkisinde olmayan uygunsuzluklar hakkında ilgilileri bilgilendirmek
+98. Zamanı verimli bir şekilde kullanmak
+
+**4.ÖLÇME, DEĞERLENDİRME VE BELGELENDİRME**
+
+Mekatronik Sistem Operatörü (Seviye 4) meslek standardını esas alan ulusal yeterliliklere göre belgelendirme amacıyla yapılacak ölçme ve değerlendirme, gerekli şartların sağlandığı ölçme ve değerlendirme merkezlerinde yazılı ve/veya sözlü teorik ve uygulamalı olarak gerçekleştirilecektir.
+
+Ölçme ve değerlendirme yöntemi ile uygulama esasları bu meslek standardına göre hazırlanacak ulusal yeterliliklerde detaylandırılır. Ölçme ve değerlendirme ile belgelendirmeye ilişkin işlemler 15/10/2015 tarihli ve 29503 sayılı Resmî Gazete’de yayımlanan Mesleki Yeterlilik Kurumu Sınav, Ölçme, Değerlendirme ve Belgelendirme Yönetmeliği çerçevesinde yürütülür.
+
+1. Mesleğin yeterlilik seviyesi, sekizli (8) seviye matrisinde seviye (4) olarak belirlenmiştir. [↑](#footnote-ref-2)
+
+[Dosya: 15297/9.5.15297-ek.2.doc]
+
+**(Değişik:RG-6/12/2018-30617) Mükerrer**
+
+**Ek-2**
+
+**MEKATRONİK SİSTEM OPERATÖRÜ (SEVİYE 5) ULUSAL MESLEK STANDARDI**
+
+| --- | --- |
+| **Meslek:** | **MEKATRONİK SİSTEM OPERATÖRÜ** |
+| **Seviye:** | **5[[1]](#footnote-2)** |
+| **Referans Kodu:** | **11UMS0152-5** |
+| **Standardı Hazırlayan Kuruluş(lar):** | **TEKNOLOJİK EĞİTİMİ GELİŞTİRME VAKFI (TEGEV)** |
+| **Standardı Doğrulayan Sektör Komitesi:** | **MYK Elektrik ve Elektronik Sektör Komitesi** |
+| **MYK Yönetim Kurulu Onay Tarih / Sayı:** | **9.8.2011 Tarih ve 2011/55 Sayılı Karar**  **Rev.01: 9.5.2018 Tarih ve 2018/67 Sayılı Karar** |
+| **Resmî Gazete Tarih/Sayı:** | **14.9.2011-28054**  **Rev.01: 6/12/2018-30617) Mükerrer** |
+| **Revizyon No:** | **01** |
+
+**TERİMLER, SİMGELER VE KISALTMALAR**
+
+**ACİL DURUM:** İş yerinin tamamında veya bir kısmında meydana gelebilecek yangın, patlama, tehlikeli kimyasal maddelerden kaynaklanan yayılım, doğal afet gibi acil müdahale, mücadele, ilkyardım veya tahliye gerektiren olayları,
+
+**AKIM:** Hava, su gibi akışkan maddelerin veya elektrik yüklerinin belli bir yönde akışını, yer değiştirmesini,
+
+**ALGORİTMA:** Bir işi yapmak için tanımlanmış işlemler kümesini,
+
+**ARA YÜZ:** Kullanıcının bir makine, cihaz, bilgisayar programı ya da karmaşık aletlerle etkileşimini sağlayan yöntemlerin bileşkesini,
+
+**BAKIM:** İlgili makine, donanım, alet ya da sistemlerin aşınmış, periyodik olarak değişmesi gereken veya kullanım ömrü dolan sarf malzemelerinin ve parçalarının değiştirilmesini, yağlama, temizlik türü işlemlerin gerçekleştirilmesini ve ayarlarının teknik talimatlara ve kullanım kılavuzlarına göre yapılmasını kapsayan çalışmaları,
+
+**DEBİ:** Birim zamanda birim kesitten geçen akışkanın miktarını,
+
+**DEVRE ŞEMASI:** Bir sistemi oluşturan hidrolik, pnömatik ve elektrik ekipmanın birbirleri ile olan bağlantılarını gösteren çizimi,
+
+**DEVREYE ALMAK:** Kurulumu yapılmış olan mekatronik ürün ve mekatronik üretim sistemlerinintanımlanmış tüm fonksiyonlarını yerine getirecek şekilde çalışmasını sağlamayı,
+
+**ELEKTROHİDROLİK:** Elektrikli unsurlar ile çalışması sağlanan ve kumanda edilen hidrolik sistemleri,
+
+**ELEKTROMEKANİK:** Elektrikli unsurlar ile çalışması sağlanan ve kumanda edilen mekanik sistemleri,
+
+**ELEKTROPNÖMATİK:** Elektrikli unsurlar ile çalışması sağlanan ve kumanda edilen pnömatik sistemleri,
+
+**ESD (ELEKTRO STATİK DEŞARJ):** Farklı gerilim potansiyeline sahip iki cisim arasında, sürtünme veya ayrılma sonucu meydana gelen elektrik yük alışverişini,
+
+**FONKSİYON TESTİ:** Mekatronik ürün ve mekatronik üretim sistemlerinin tanımlanmış işlevlerinin kontrolü için yapılan testleri,
+
+**GERİLİM:** Bir iletkenin uçları arasındaki potansiyel farkı, voltajı,
+
+**HİDROLİK:** Basınçlı sıvılar vasıtasıyla gücün iletimi, kontrolü ve kullanımı ile ilgili teknolojiyi,
+
+**HÜCRE:** Mekatronik ürün ve mekatronik üretim sistemini oluşturan birimlerin her birini,
+
+**HÜCRESEL TASARIM:** Mekatronik ürün ve mekatronik üretim sistemini oluşturan birimlerin tasarımını,
+
+**ISCO:** Uluslararası Standart Meslek Sınıflamasını,
+
+**İSG:** İş Sağlığı ve Güvenliğini,
+
+**KALİBRASYON:** Belirlenmiş koşullar altında, doğruluğu ulusal veya uluslararası standartlar ile belgelenmiş bir ölçüm standardını veya sistemini kullanarak diğer ölçüm ve test aletinin doğruluğunun ölçülmesi, sapmaların belirlenmesi ve doküman haline getirilmesi için kullanılan ölçümler dizisini,
+
+**KİŞİSEL KORUYUCU DONANIM (KKD):** Çalışanı, yürütülen işten kaynaklanan, bir veya birden fazla sağlık ve güvenlik tehlikesine karşı koruyan, çalışan tarafından giyilen, takılan veya tutulan herhangi bir alet, malzeme veya cihazı,
+
+**KRİTİK YEDEK PARÇA:** Tedarik edilme süresi uzun olan ve arızası durumunda sistemin durmasına neden olan parçaları,
+
+**MEKATRONİK ÜRETİM SİSTEMİ:** Mekanik, elektrik, elektronik ve bilişim teknolojilerini içeren üretim sistemlerini,
+
+**MEKATRONİK ÜRÜN:** Mekanik, elektrik, elektronik ve bilişim teknolojilerini içeren ürünü,
+
+**MEKATRONİK:** Mekanik, elektrik, elektronik ve bilişim teknolojilerini içeren disiplinlerarası bilim dalını, meslek alanını,
+
+**ONARIM:** İlgili makine, donanım, alet ya da sistemlerde meydana gelen arızaların tespit edilmesini ve giderilmesini ifade eden işlemler bütününü,
+
+**OTOMASYON:** İşlerin tanımlanmış bir akışa göre gerektiğinde insan denetiminde makineler ve/veya sistemler tarafından otomatik olarak yapılmasını,
+
+**PARAMETRE LİSTESİ:** Elektronik bir ürünün kumanda ettiği sistemin çalışma şeklini belirleyen değişkenleri,
+
+**PERFORMANS TESTİ:** Mekatronik ürün ve mekatronik üretim sistemlerinin çıktılarının tanımlanan kalite ve zamana uygunluğunu kontrol eden testleri,
+
+**PNÖMATİK:** Basınçlı gazlar vasıtasıyla gücün iletimi, kontrolü ve kullanımı ile ilgili teknolojiyi,
+
+**PROJE:** Bir ekibin, özgün bir mekatronik ürün veya özgün bir mekatronik üretim sistemini gerçekleştirmek üzere, başlangıcı ve bitişi belirli bir süre ve sınırlı bir finansman dahilinde, birtakım kaynaklar kullanarak, müşteri memnuniyetini, kaliteyi ve olası riskleri yönetmek koşuluyla, tanımlanmış teknik ve ticari hedefler doğrultusunda özgün bir planı başlatma, yürütme, kontrol etme ve sonuca bağlama sürecini,
+
+**RAMAK KALA OLAY:** İş yerinde meydana gelen, çalışan, iş yeri ya da ekipmanını zarara uğratma potansiyeli olduğu halde zarara uğratmayan olayı,
+
+**REVİZYON:** Yeniden gözden geçirip düzeltmeyi,
+
+**RİSK DEĞERLENDİRMESİ:** İş yerinde var olan ya da dışarıdan gelebilecek tehlikelerin belirlenmesi, bu tehlikelerin riske dönüşmesine yol açan faktörler ile tehlikelerden kaynaklanan risklerin analiz edilerek derecelendirilmesi ve kontrol tedbirlerinin kararlaştırılması amacıyla yapılması gereken çalışmaları,
+
+**RİSK:** Tehlikeli bir olayın meydana gelme olasılığı ile sonuçlarının bileşimini,
+
+**SİMÜLASYON:** Sistem fonksiyonlarının gerçeğe uygun olarak bilgisayar ortamında çalıştırılmasını,
+
+**TALAŞLI İMALAT YÖNTEMLERİ:** Mekanik parçaların uygun talaşlı imalat tezgahlarında (torna, freze ve benzeri), belirlenmiş kesici takımlar yardımıyla kesme operasyonuna tabi tutularak şekillendirilmesini kapsayan imalat yöntemlerini,
+
+**TALAŞSIZ İMALAT YÖNTEMLERİ:** Üretim aşamalarında talaş çıkarmayan dökümcülük, bükme, kaynak, kalıpçılık gibi imalat yöntemlerini,
+
+**TEHLİKE:** İş yerinde var olan ya da dışarıdan gelebilecek, çalışanı veya iş yerini etkileyebilecek zarar veya hasar verme potansiyelini,
+
+**TOLERANS:** Bir ölçüyle ilgili kabul edilebilir sınır değerlerini,
+
+**YEDEK ALMAK:** Bir dosyayı ya da sistemin o anki halini, kullanılan etkin disk alanı dışında bir yere kopyalamayı,
+
+ifade eder.
+
+1. **GİRİŞ**
+
+Mekatronik Sistem Operatörü (Seviye 5) Ulusal Meslek Standardı, 19/10/2015 tarihli ve 29507 sayılı Resmî Gazete’de yayımlanan Ulusal Meslek Standartlarının ve Ulusal Yeterliliklerin Hazırlanması Hakkında Yönetmelik ve 27/11/2007 tarihli ve 26713 sayılı Resmî Gazete’de yayımlanan Meslekî Yeterlilik Kurumu Sektör Komitelerinin Kuruluş, Görev, Çalışma Usul ve Esasları Hakkında Yönetmelik hükümlerine göre MYK'nın görevlendirdiği Teknolojik Eğitimi Geliştirme Vakfı (TEGEV) tarafından hazırlanmıştır.
+
+Mekatronik Sistem Operatörü (Seviye 5) Ulusal Meslek Standardının 01 no’lu revizyonu Teknolojik Eğitimi Geliştirme Vakfı (TEGEV) tarafından yapılmış ve MYK Elektrik Elektronik Sektör Komitesi tarafından incelendikten sonra MYK Yönetim Kurulunca onaylanmıştır.
+
+1. **MESLEK TANITIMI**
+   1. **Meslek Tanımı**
+
+Mekatronik Sistem Operatörü (Seviye 5), mekatronik ürün ve mekatronik üretim sistemlerinin üretildiği ve/veya kullanıldığı sektörlerde, iş sağlığı ve güvenliği önlemlerini alarak, çevre ve kalite gerekliliklerine uygun şekilde, yetkisi dâhilinde ve talimatlara göre mekatronik ürün ve mekatronik üretim sistemleri ile ilgili tanımlı proje yönetimi, tanımlı hücresel tasarım, montaj, test ve kabul işlemleri, yer değiştirme, bakım, onarım ve revizyon yapma bilgi, beceri ve yetkinliğine sahip kişidir.
+
+* 1. **Mesleğin Uluslararası Sınıflandırma Sistemlerindeki Yeri**
+
+**ISCO 08:** 3119 (Başka yerde sınıflandırılmamış fizik ve mühendislik bilimleri teknisyenleri)
+
+* 1. **Sağlık, Güvenlik ve Çevre ile İlgili Düzenlemeler**
+
+2872 sayılı Çevre Kanunu ve ilgili alt mevzuatı.
+
+4857 sayılı İş Kanunu ve ilgili alt mevzuatı.
+
+5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu ve ilgili alt mevzuatı.
+
+6331 sayılı İş Sağlığı ve Güvenliği Kanunu ve ilgili alt mevzuatı.
+
+Ayrıca, iş sağlığı ve güvenliği ve çevre ile ilgili yürürlükte olan diğer mevzuata uyulması ve konu ile ilgili risk değerlendirmesi yapılması esastır.
+
+* 1. **Meslek ile İlgili Diğer Mevzuat**
+
+Mesleğe ilişkin diğer mevzuat bulunmamaktadır.
+
+* 1. **Çalışma Ortamı ve Koşulları**
+
+Mekatronik Sistem Operatörü (Seviye 5) açık ve kapalı alanlarda, gerektiğinde yüksekte çalışır. Çalışma ortamı ve koşulları sektörlere göre farklılıklar gösterir. Mekatronik Sistem Operatörü çalışma alanında faaliyetlerini yürütürken uygun kişisel koruyucu donanım kullanır. Mesleğin icrası esnasında iş sağlığı ve güvenliği önlemlerinin alınmasını gerektiren kaza ve yaralanma riskleri bulunmaktadır. Mesleğe yönelik olarak ortaya çıkabilecek risklerle kaynağında mücadele edilir ve gerekli iş sağlığı ve güvenliği tedbirlerine uyularak bu riskler bertaraf edilebilir. Risklerin tamamen ortadan kaldırılamadığı durumlarda ise işveren tarafından sağlanan uygun kişisel koruyucu donanım kullanılarak çalışılır.
+
+* 1. **Mesleğe İlişkin Diğer Gereklilikler**
+
+Mekatronik Sistem Operatörü (Seviye 5) 6331 sayılı İş Sağlığı ve Güvenliği Kanununun 15 inci maddesi gereğince sağlık gözetimine tabi tutulur.
+
+1. **MESLEK PROFİLİ**
+   1. **Görevler, İşlemler ve Başarım Ölçütleri**
+
+| --- | --- | --- | --- | --- | --- |
+| **Görevler** | | **İşlemler** | | **Başarım Ölçütleri** | |
+| **Kod** | **Adı** | **Kod** | **Adı** | **Kod** | **Açıklama** |
+| **A** | İSG, çevre koruma ve kalite önlemlerinin uygulanması ile ilgili işlemleri yürütmek (devamı var) | **A.1** | İş ortamında İSG önlemlerini uygulamak | **A.1.1** | İSG ile ilgili önlemleri göz önünde bulundurarak kendisini ve çevresindekileri riske atmayacak şekilde çalışır. |
+| **A.1.2** | İşyerindeki makine araç ve gereçlerini ve ilgili donanımlarını sağlık ve güvenlik işaretlerine ve talimatlarına göre kullanır. |
+| **A.1.3** | Çalışma ortamında iş süreçlerine göre uygun ve işveren tarafından sağlanan KKD’leri talimatlara uygun kullanarak çalışır. |
+| **A.1.4** | Kendisini ve çevresini etkileyeceğini gözlemlediği tehlike, risk ve ramak kala olayları yazılı ve/veya sözlü olarak ilgililere raporlar. |
+| **A.1.5** | Acil durumlarda, acil durum planında yer alan önlemleri uygular. |
+| **A.1.6** | İşyerinde İSG ile ilgili karşılaştığı acil durumları ilgili kişilere iletir. |
+| **A.1.7** | Risk değerlendirme çalışmalarında gözlem ve görüşlerini ilgililere iletir. |
+| **A.1.8** | Sorumluluğundaki kişilerin İSG kurallarına uyma durumlarını denetler. |
+
+| --- | --- | --- | --- | --- | --- |
+| **Görevler** | | **İşlemler** | | **Başarım Ölçütleri** | |
+| **Kod** | **Adı** | **Kod** | **Adı** | **Kod** | **Açıklama** |
+| **A** | İSG, çevre koruma ve kalite önlemlerinin uygulanması ile ilgili işlemleri yürütmek | **A.2** | İş süreçlerinde çevre koruma önlemlerinin uygulanmasını sağlamak | **A.2.1** | İş süreçlerindeki olası çevre tehlike ve risklerine uygun çalışır. |
+| **A.2.2** | İş süreçlerinde ortaya çıkan atıkların tasnifini talimatlara göre yapar/yapılmasını sağlar. |
+| **A.2.3** | İş süreçlerinde ortaya çıkan atık malzemelerin bertarafını talimatlara göre gerçekleştirir/gerçekleştirilmesini sağlar. |
+| **A.2.4** | Çalıştığı ortamdaki geri kazanılabilir materyallerin toplanmasına ve muhafazasına ilişkin belirlenen önlemleri uygular. |
+| **A.2.5** | Geri dönüşümü olan atıkların teslim işlemlerini talimatlara göre gerçekleştirir/ gerçekleştirilmesini sağlar. |
+| **A.3** | Kalite gerekliliklerinin uygulanmasını sağlamak | **A.3.1** | Yürütülen işlerde belirlenmiş kalite gerekliliklerine uygun olarak çalışır/çalışılmasını sağlar. |
+| **A.3.2** | Kontrol sonuçlarına göre belirlediği ve yetkisi dâhilinde olan uygunsuzlukları giderir. |
+| **A.3.3** | Kontrol sonuçlarına göre yetkisi dâhilinde olmayan ve gideremediği uygunsuzlukları ilgililere iletir. |
+| **A.3.4** | İş süreçlerinin iyileştirilmesine yönelik görüş ve önerilerini ilgililere iletir. |
+
+| --- | --- | --- | --- | --- | --- |
+| **Görevler** | | **İşlemler** | | **Başarım Ölçütleri** | |
+| **Kod** | **Adı** | **Kod** | **Adı** | **Kod** | **Açıklama** |
+| **B** | İş organizasyonu ile ilgili işleri yürütmek | **B.1** | İş programının uygulanmasını sağlamak | **B.1.1** | İhtiyaç duyulan malzemeleri ve insan kaynağını belirleyerek iş programının oluşturulmasına katkı sağlar. |
+| **B.1.2** | İş programına ve iş emirlerine göre işlemlerin gerçekleştirilmesini sağlar. |
+| **B.2** | İşlerinin kayıt ve raporlama işlemlerini yürütmek | **B.2.1** | İş süreçlerinde kayıt tutmaya yönelik işlemleri prosedürlerine uygun olarak yapılmasını denetler. |
+| **B.2.2** | İş süreçlerinde kullanacağı ekipman ve malzemelerin ön kontrollerini yapar/yapılmasını sağlar. |
+| **B.2.3** | İş süreçlerinde kullanacağı ekipmanların kalibrasyon ayarlarının yapılmasını sağlar. |
+| **B.2.4** | İş süreçlerinde ve kontrollerde belirlediği noksanlık ve olası sorunları değerlendirerek yetkisi dâhilinde giderilmelerini sağlar. |
+| **B.3** | Gerekli makine, donanım ve malzemelerin hazırlanmasını sağlamak | **B.3.1** | Kullanılacak malzemeleri yapılacak çalışma ile ilgili işlem formu ve yöntemlerine uygun olarak hazırlar/hazırlatılmasını sağlar. |
+| **B.3.2** | İşleme göre kullanılması gereken araç, gereç ve ekipmanı belirler. |
+| **B.3.3** | Çalışma için gerekli aparat, makine, tezgâh ve donanımların çalışmaya hazır hale getirilmesini sağlar. |
+| **B.4** | İş bitiminde donanım ve iş alanı temizliğinin yapılmasını sağlamak | **B.4.1** | Kullanılan makine ve ekipmanın iş bitiminde kaldırılmasını ve temizlenmesini sağlar. |
+| **B.4.2** | Çalışma alanının daha sonra gerçekleştirilecek işlemlere uygun bırakılmasını sağlar. |
+
+| --- | --- | --- | --- | --- | --- |
+| **Görevler** | | **İşlemler** | | **Başarım Ölçütleri** | |
+| **Kod** | **Adı** | **Kod** | **Adı** | **Kod** | **Açıklama** |
+| **C** | Tanımlanmış proje faaliyetlerini yapmak | **C.1** | Projeye teknik destek vermek | **C.1.1** | Proje iş akış şemasını hazırlar. |
+| **C.1.2** | Proje zaman çizelgesini hazırlar. |
+| **C.1.3** | Tasarımı tamamlanmış ve onaylanmış projenin malzeme ve hizmet sağlayıcı listesine göre malzemelerin ve hizmetin tedarik edilmesini sağlar. |
+| **C.2** | Proje denetimi yapmak | **C.2.1** | Proje dokümanlarının güncel kalmasını sağlar. |
+| **C.2.2** | Proje maliyetini belirli aralıklarla kontrol eder. |
+| **C.2.3** | Projenin planlanan zamana ve teknik şartlara uygun ilerlemesini sağlar. |
+| **C.2.4** | Projeyle ilgili alınan önlemleri (zaman, maliyet, kalite ve benzeri ) uygular/ uygulanmasını sağlar. |
+| **C.2.5** | Projede kullanılan malzemelerin uygunluğunu kontrol eder. |
+| **C.2.6** | Denetim süreçleri hakkında kayıtları tutarak ilgili birime bilgi verir. |
+| **C.3** | Projeyi teslim etmek | **C.3.1** | Proje ile ilgili kullanıcı dokümanlarını (kullanım kılavuzunu, bakım talimatını, yedek parça listesini, şemaları ve benzeri ) hazırlar. |
+| **C.3.2** | Test ve kontrol işlemleri tamamlanmış projeyi son kullanıcıya teslim eder. |
+| **C.3.3** | Son kullanıcı eğitimini planlar. |
+| **C.3.4** | Son kullanıcı eğitim programını hazırlar. |
+
+| --- | --- | --- | --- | --- | --- |
+| **Görevler** | | **İşlemler** | | **Başarım Ölçütleri** | |
+| **Kod** | **Adı** | **Kod** | **Adı** | **Kod** | **Açıklama** |
+| **D** | Tanımlanmış hücresel tasarım faaliyetlerini yürütmek | **D.1** | Teknik dokümanları hazırlamak | **D.1.1** | Mevcut yazılım ve donanımın yapılacak tasarıma uygunluğunu kontrol eder. |
+| **D.1.2** | Uygunsuzluk durumunda gerekli revizyonu yapar/yapılmasını sağlar. |
+| **D.2** | Tanımlanmış mekanik, pnömatik, hidrolik ve elektrik tasarım yapmak | **D.2.1** | Tasarım ile ilgili teknik hesaplamaları yapar. |
+| **D.2.2** | Tasarımın çalışma prensibine uygun akış şemasını (fonksiyon şemasını) hazırlar. |
+| **D.2.3** | Teknik hesaplara uygun malzeme ve parça seçimini yapar. |
+| **D.2.4** | Mekanik parçalarla ilgili teknik resimleri çizer. |
+| **D.2.5** | Hidrolik ve pnömatik devre şeması çizer. |
+| **D.2.6** | Elektrik devre şeması çizer. |
+| **D.2.7** | Tasarımın teknik şartnameye uygunluğunu kontrol eder, simülasyon yazılımı kullanır. |
+| **D.2.8** | Tasarım ile ilgili kayıtları tutar. |
+| **D.2.9** | İlgili birimden tasarımın onayını alır. |
+| **D.3** | Tanımlanmış yazılım geliştirmek | **D.3.1** | Akış şemasını (fonksiyon şemasını) alır. |
+| **D.3.2** | Tasarıma ve müşteri beklentilerine göre mekatronik ürün ve mekatronik üretim sistemlerinin çalışma mantığını tanımlayan algoritmayı alır. |
+| **D.3.3** | Seçilen elektrik ve elektronik malzemelere, parçalara, tanımlanan mantığa ve ara yüzlere göre yazılımı geliştirir. |
+| **D.3.4** | Oluşturduğu yazılımı sisteme yükler. |
+| **D.3.5** | Yüklediği yazılımın beklentilere uygunluğunu test ederek uygunsuzlukları giderir. |
+| **D.3.6** | Program ile ilgili onayı alır. |
+| **Görevler** | | **İşlemler** | | **Başarım Ölçütleri** | |
+| **Kod** | **Adı** | **Kod** | **Adı** | **Kod** | **Açıklama** |
+| **E** | Mekatronik ürün ve mekatronik üretim sistemlerinin üretiminde montaj işlemlerini yürütmek  *(devamı var)* | **E.1** | Montaj öncesi hazırlık sürecini yürütmek | **E.1.1** | Montajı yapılacak mekatronik ürün veya mekatronik üretim sistemleri ile ilgili teknik dokümanları alır. |
+| **E.1.2** | Parça listesine göre yapacağı montaj parçalarının doğruluğunu ve eksik olup olmadığını kontrol eder. |
+| **E.1.3** | Talimatların uygunluğunu kontrol eder. |
+| **E.1.4** | Montaj çalışmalarında kullanacağı ekipmanı çalışır şekilde hazırlar. |
+| **E.1.5** | Karşılaştığı uygunsuzluklarda ilgili birime bilgi vererek eksikliklerin giderilmesini sağlar. |
+| **E.2** | Mekanik montaj sürecini yürütmek | **E.2.1** | Sabit ve hareketli parçaların boyut ve tolerans kontrollerini yapar. |
+| **E.2.2** | Hareketli parçaların işlevsel kontrolünü yapar. |
+| **E.2.3** | Talimatlarda ve teknik dokümanlarda belirtilen şekilde mekatronik ürün ve mekatronik üretim sistemlerinin mekanik montajını yapar veya yapılmasını sağlar. |
+| **E.2.4** | Elektrik motorlarının, sensörlerin ve diğer otomasyon ekipmanının mekanik montajını talimatlara göre yapar veya yapılmasını sağlar. |
+| **E.2.5** | Mekanik montaj ile ilgili tüm kontrolleri kayıt tutarak yapar. |
+| **E.2.6** | Karşılaştığı uygunsuzluklarda ilgili birime bilgi vererek eksikliklerin giderilmesini sağlar. |
+| **E.3** | Hidrolik ve pnömatik montaj sürecini yürütmek | **E.3.1** | Mekatronik ürün ve mekatronik üretim sistemlerini oluşturacak hidrolik ve pnömatik parçaların ön montajını yapar veya yapılmasını sağlar. |
+| **E.3.2** | Talimatlarda ve teknik dokümanlarda belirtilen şekilde hidrolik ve pnömatik parçaların montajını yapar veya yapılmasını sağlar. |
+| **E.3.3** | Devre şemalarına göre hidrolik ve pnömatik tesisat montajını yapar veya yapılmasını sağlar. |
+| **E.3.4** | Akışı güvence altına alacak şekilde bağlantı noktalarını kontrol eder. |
+| **E.3.5** | Karşılaştığı uygunsuzluklarda ilgili birime bilgi vererek eksikliklerin giderilmesini sağlar. |
+| **Görevler** | | **İşlemler** | | **Başarım Ölçütleri** | |
+| **Kod** | **Adı** | **Kod** | **Adı** | **Kod** | **Açıklama** |
+| **E** | Mekatronik ürün ve mekatronik üretim sistemlerinin üretiminde montaj işlemlerini yürütmek | **E.4** | Elektrik kumanda pano montajı işlemlerini yürütmek | **E.4.1** | Pano üzerinde kesme, delme ve benzeri projeye göre mekanik işlemler yapar veya yapılmasını sağlar. |
+| **E.4.2** | Elektromekanik, elektrik ve elektronik parçaları yerleşim planına göre panoya monte eder veya monte edilmesini sağlar. |
+| **E.4.3** | Elektrik devre şemasına göre kabloları hazırlar ve pano içi kablo bağlantılarını yapar veya yapılmasını sağlar. |
+| **E.4.4** | Projeye uygun şekilde pano içi etiketleme işlemini yapar veya yapılmasını sağlar. |
+| **E.4.5** | Kablo bağlantılarını devre şemasına göre kontrol eder. |
+| **E.4.6** | Panoya enerji vererek bağlantıların doğruluğunu test eder. |
+| **E.4.7** | Yetkisi dahilinde sisteme yazılım ve/veya parametre listesi yükleyerek test edip ayar yapar. |
+| **E.4.8** | Elektrik kumanda pano montajı ile ilgili kayıtları tutar. |
+| **E.4.9** | Karşılaştığı uygunsuzluklarda ilgili birime bilgi vererek eksikliklerin giderilmesini sağlar. |
+| **E.5** | Elektrik tesisatının montaj işlemlerini yürütmek | **E.5.1** | Kablo kanallarının mekanik montajını yapar veya yapılmasını sağlar. |
+| **E.5.2** | Tesisat montajı için gerekli kabloların hazırlanmasını sağlar. |
+| **E.5.3** | Devre şemasına göre kablo bağlantılarını yapar/ yapılmasını sağlar. |
+| **E.5.4** | Projeye uygun etiketleme işlemini yaparak /yapılmasını sağlayarak kablo bağlantılarını kontrol eder. |
+| **E.6** | Montaj test ve kontrol işlemlerini yürütmek | **E.6.1** | Montajı tamamlanmış mekatronik ürün ve mekatronik üretim sistemlerinin fonksiyon testlerini ve kontrollerini yapar. |
+| **E.6.2** | Test ve kontrollerle ilgili kayıtları tutar. |
+
+| --- | --- | --- | --- | --- | --- |
+| **Görevler** | | **İşlemler** | | **Başarım Ölçütleri** | |
+| **Kod** | **Adı** | **Kod** | **Adı** | **Kod** | **Açıklama** |
+| **F** | Test ve kontrol işlemlerini yürütmek | **F.1** | Test ve kontrol için hazırlık sürecini yürütmek | **F.1.1** | Test ve kontrol iş emrini ve ilgili dokümanlarını alır. |
+| **F.1.2** | Test ve kontrolde kullanılacak cihaz ve ekipmanın uygunluğunu kontrol eder. |
+| **F.1.3** | Karşılaştığı uygunsuzluklarda ilgili birime bilgi vererek eksikliklerin giderilmesini sağlar |
+| **F.2** | Ön kabul, nihai kabul test ve kontrol sürecini yürütmek | **F.2.1** | Ön kabul için üretimi tamamlanmış mekatronik ürün ve mekatronik üretim sistemlerinde örnek ürün üretimi yapar veya yapılmasını sağlar. |
+| **F.2.2** | Nihai kabul için üretimi tamamlanmış mekatronik ürün ve mekatronik üretim sistemlerinde seri üretim yapar veya yapılmasını sağlar. |
+| **F.2.3** | Mekatronik ürün ve mekatronik üretim sistemlerinin teknik şartnamede belirtilen kriterleri karşılayıp karşılamadığını talimatlara göre kontrol eder. |
+| **F.2.4** | Kriterlerin karşılanmaması durumunda ilgili birime bilgi vererek uygunsuzluğun giderilmesini sağlar. |
+| **F.2.5** | Test ve kontrollerle ilgili dokümanları tutar. |
+
+| --- | --- | --- | --- | --- | --- |
+| **Görevler** | | **İşlemler** | | **Başarım Ölçütleri** | |
+| **Kod** | **Adı** | **Kod** | **Adı** | **Kod** | **Açıklama** |
+| **G** | Mekatronik ürün ve mekatronik üretim sistemlerinin yerinin değiştirilmesi işlemlerini yürütmek (devamı var) | **G.1** | Mekatronik ürün ve mekatronik üretim sistemlerinin sökülmesi sürecini yürütmek | **G.1.1** | Sökülecek mekatronik ürün/mekatronik üretim sistemi ile ilgili sökme talimatını, montaj resmini, devre şemasını inceleyerek uygunluğunu kontrol eder. |
+| **G.1.2** | Sökme işleminde kullanılacak ekipmanı, çalıştığını kontrol ederek hazırlar. |
+| **G.1.3** | Çalışma sahası ile ilgili gerekli güvenlik önlemlerini alır / alınmasını sağlar. |
+| **G.1.4** | Hareketli kısımları talimatlarda belirtilen şekilde güvenli konuma alır veya alınmasını sağlar. |
+| **G.1.5** | Sistem yazılımının yedeğini alır. |
+| **G.1.6** | Sökme talimatında belirtilen diğer önlemleri alır veya alınmasını sağlar. |
+| **G.1.7** | Parçaları işaretleyerek tanımlar veya tanımlanmasını sağlar. |
+| **G.1.8** | Talimatlarda belirtilen şekilde mekatronik ürün ve mekatronik üretim sistemlerini söker veya sökülmesini sağlar. |
+| **G.1.9** | Korunması gereken parçalarla ilgili önlemleri alır veya alınmasını sağlayarak ilgili kayıtları tutar. |
+| **G.1.10** | Karşılaştığı uygunsuzluklarda ilgili birime bilgi vererek eksikliklerin giderilmesini sağlar. |
+| **G.2** | Mekatronik ürün ve mekatronik üretim sistemlerinin taşınması sürecini yürütmek | **G.2.1** | Taşınacak parçaların paketleme işlemlerini yapar veya yapılmasını sağlar. |
+| **G.2.2** | Taşıma aracının uygunluğunu talimata göre kontrol eder. |
+| **G.2.3** | Parçaların taşıma talimatına uygun olarak taşıyıcı araca yüklenmesini veya indirilmesini sağlar ve kontrol eder. |
+| **G.2.4** | Taşıma ile ilgili belirtilen güvenlik önlemlerinin alınmasını sağlar ve kontrol eder. |
+| **G.2.5** | Taşıma ile ilgili kayıtları tutar. |
+
+| --- | --- | --- | --- | --- | --- |
+| **Görevler** | | **İşlemler** | | **Başarım Ölçütleri** | |
+| **Kod** | **Adı** | **Kod** | **Adı** | **Kod** | **Açıklama** |
+| **G** | Mekatronik ürün ve mekatronik üretim sistemlerinin yerinin değiştirilmesi işlemlerini yürütmek | **G.3** | Mekatronik ürün ve mekatronik üretim sistemlerinin kurulma sürecini yürütmek | **G.3.1** | Kurma işleminde kullanılacak ekipmanı hazırlar / hazırlanmasını sağlar. |
+| **G.3.2** | Çalışma sahası ile ilgili gerekli güvenlik önlemlerini alır / alınmasını sağlar. |
+| **G.3.3** | Talimatlara göre mekatronik ürün / üretim sistemini ilgili kayıtları tutarak kurar / kurulmasını sağlar. |
+| **G.4** | Mekatronik ürün ve mekatronik üretim sistemlerinin devreye alınma sürecini yürütmek | **G.4.1** | Devreye alma talimatında belirtilen ekipmanı hazırlar/hazırlanmasını sağlar. |
+| **G.4.2** | Elektrik, hidrolik ve pnömatik enerji kaynaklarını ve bu enerjileri sağlayan kaynakların bileşenlerinin talimatlara uygunluğunu kontrol eder. |
+| **G.4.3** | Talimatlara göre sistemin enerji verilebilir durumda olup olmadığını kontrol eder. |
+| **G.4.4** | Yetkisi dahilinde sisteme elektrik, hidrolik ve pnömatik enerjisini verir. |
+| **G.4.5** | Sistemdeki enerji değerlerini (akım, gerilim, basınç, debi ve benzeri) kontrol eder. |
+| **G.4.6** | Sisteme uygun elektrik vererek en düşük pnömatik ve hidrolik enerji seviyelerinde sistemi çalıştırır / çalıştırılmasını sağlar. |
+| **G.4.7** | Talimatlarda belirtilen fonksiyon testlerini yapar / yapılmasını sağlar. |
+| **G.4.8** | Mekatronik üretim sistemlerinde örnek ürün üretilmesini sağlar. |
+| **G.4.9** | Örnek ürünün özelliklerini teknik dokümanlara göre kontrol eder. |
+| **G.4.10** | Devreye alma ile ilgili kayıtları tutar. |
+| **G.4.11** | Karşılaştığı uygunsuzluklarda ilgili birime bilgi vererek eksikliklerin giderilmesini sağlar. |
+
+| --- | --- | --- | --- | --- | --- |
+| **Görevler** | | **İşlemler** | | **Başarım Ölçütleri** | |
+| **Kod** | **Adı** | **Kod** | **Adı** | **Kod** | **Açıklama** |
+| **H** | Mekatronik ürün ve mekatronik üretim sistemlerinin bakım, onarım ve revizyon işlemlerini yürütmek  *(Devamı var)* | **H.1** | Bakım planı yapmak / revize etmek | **H.1.1** | Bakım yapılacak mekatronik ürün veya mekatronik üretim sisteminin talimatlarını inceler. |
+| **H.1.2** | Bakım planlarını hazırlar / revize eder. |
+| **H.2** | Bakım ve onarım hazırlığı sürecini yürütmek | **H.2.1** | Bakım veya onarım talimatında belirtilen yedek parçaları gerekli kontrolleri yaparak hazırlar veya hazırlanmasını sağlar. |
+| **H.2.2** | Bakım veya onarım ile ilgili güvenlik önlemlerini alır. |
+| **H.3** | Mekatronik ürün ve mekatronik üretim sistemlerinin bakım sürecini yürütmek | **H.3.1** | İş talimatına göre parçaların bakımını yapar veya yapılmasını sağlar. |
+| **H.3.2** | Mekatronik ürün ve mekatronik üretim sistemlerinin talimatlarda belirtilen şekilde çalışıp çalışmadığını kontrol eder. |
+| **H.3.3** | Bakım ile ilgili kayıtları tutar. |
+| **H.3.4** | Karşılaştığı uygunsuzluklarda ilgili birime bilgi vererek eksikliklerin giderilmesini sağlar. |
+| **H.4** | Mekatronik ürün ve mekatronik üretim sistemlerinin onarım sürecini yürütmek | **H.4.1** | Arıza ile ilgili bilgileri alarak arızayı tanımlar. |
+| **H.4.2** | Sistemin teknik dokümanlarını ilgili birimden alarak inceler. |
+| **H.4.3** | Arızaya sebep oluşturabilecek olası nedenleri belirler. |
+| **H.4.4** | Olasılıkları kontrol ederek arızayı tespit eder. |
+| **H.4.5** | Onarım hazırlığını yapar veya yapılmasını sağlar. |
+| **H.4.6** | Ayarları bozulmuş ekipmanın ayarlarını talimatlara göre yapar / yapılmasını sağlar. |
+| **H.4.7** | Arızalı parçayı talimata göre onarır / onarılmasını sağlar /yenisi ile değiştirir / değiştirilmesini sağlar. |
+| **H.4.8** | Yetkisi dahilinde sisteme yazılım ve/veya parametre listesi yükler / yüklenmesini sağlar. |
+| **H.4.9** | Sistemin çalışır durumda olup olmadığını kontrol eder. |
+| **H.4.10** | Arıza ve onarım ile ilgili kayıtları tutar. |
+| **H.4.11** | Karşılaştığı uygunsuzluklarda ilgili birime bilgi vererek eksikliklerin giderilmesini sağlar. |
+| **Görevler** | | **İşlemler** | | **Başarım Ölçütleri** | |
+| **Kod** | **Adı** | **Kod** | **Adı** | **Kod** | **Açıklama** |
+| **H** | Mekatronik ürün ve mekatronik üretim sistemlerinin bakım, onarım ve revizyon işlemlerini yürütmek | **H.5** | Mekatronik ürün ve mekatronik üretim sistemlerinin revizyon sürecini yürütmek | **H.5.1** | Revizyonu yapılacak mekatronik ürün veya mekatronik üretim sistemi ile ilgili teknik dokümanları (revizyon talimatı, revizyon resmi, parça listesi ve devre şemaları) alır. |
+| **H.5.2** | Parça listesine göre yapacağı revizyon çalışmasında kullanacağı parçaların doğruluğunu ve eksik olup olmadığını kontrol eder. |
+| **H.5.3** | Sistem yazılımının yedeğini alır. |
+| **H.5.4** | Talimatlara göre mekanik, hidrolik, pnömatik, elektrik ve elektronik revizyonu yapar. |
+| **H.5.5** | Yazılımda gerekli revizyonu yapar. |
+| **H.5.6** | Yazılımı sisteme yükleyerek kontrol eder. |
+| **H.5.7** | Revizyonu tamamlanmış hücresel bileşenin fonksiyon testlerini yapar. |
+| **H.5.8** | Mekatronik ürün ve mekatronik üretim sistemlerinin fonksiyon testini yapar. |
+| **H.5.9** | Mekatronik ürünlerin ve mekatronik üretim sistemlerinin teknik şartnamede belirtilen kriterleri karşılayıp karşılamadığını kontrol eder. |
+| **H.5.10** | Örnek ürün üretir veya üretilmesini sağlar. |
+| **H.5.11** | Ürünün teknik şartnamede belirtilen kriterleri karşılayıp karşılamadığını kontrol eder. |
+| **H.5.12** | Revizyon ile ilgili kayıtları tutar. |
+| **H.5.13** | Karşılaştığı uygunsuzluklarda ilgili birime bilgi vererek eksikliklerin giderilmesini sağlar. |
+| **H.6** | Yedek parça stok kontrol sürecini yürütmek | **H.6.1** | İlgili birimden kritik yedek parça stok listesini alır. |
+| **H.6.2** | Yedek parça stok deposunu liste ile karşılaştırarak eksikleri tespit eder. |
+| **H.6.3** | Eksik olan yedek parçaların malzeme sağlayıcı listesine göre tedarik edilmesini sağlar. |
+
+| --- | --- | --- | --- | --- | --- |
+| **Görevler** | | **İşlemler** | | **Başarım Ölçütleri** | |
+| **Kod** | **Adı** | **Kod** | **Adı** | **Kod** | **Açıklama** |
+| **I** | Mesleki gelişim faaliyetlerini yürütmek | **I.1** | Eğitim ihtiyaçlarını tespit etmek | **I.1.1** | Tespit ettiği eğitim ihtiyaçlarını ilgili birime iletir. |
+| **I.1.2** | Kendisinin ve astlarının eğitim ihtiyaçlarını tespit eder. |
+| **I.2** | Bireysel mesleki gelişimi konusunda çalışmalar yapmak | **I.2.1** | Mesleki ve kişisel gelişim için gerekli araştırma faaliyetlerini gerçekleştirir. |
+| **I.2.2** | Meslekle ilgili yeni teknolojileri, yöntemleri ve gelişmeleri takip eder. |
+| **I.3** | Diğer çalışanların mesleki gelişimlerini desteklemek | **I.3.1** | Bilgi ve deneyimlerini birlikte çalıştığı kişilere aktarır. |
+| **I.3.2** | Meslekle ilgili ilgili sınırlı seviyede bilgilendirme ve eğitimler yapar. |
+
+* 1. **Kullanılan Araç, Gereç ve Ekipman**
+
+1. Antistatik (ESD) ekipman (topraklama kablosu, bilezik, önlük, masa örtüsü ve benzeri)
+2. Bağlama elemanları (cıvata, somun, vida, perçin ve benzeri)
+3. Bakım onarım katalogları
+4. Bezler ve emici malzemeler
+5. Bilgisayar ve bilgisayar yazılımları
+6. Çeşitli anahtar takımları
+7. Elektrikli el aletleri
+8. Fener
+9. Form çeşitleri
+10. Hidrolik el aletleri
+11. İkaz levhaları
+12. İletişim cihazları
+13. Kaldırma ve taşıma ekipmanı
+14. Kırtasiye malzemeleri
+15. Kişisel koruyucu donanım ( baret, koruyucu burunlu ayakkabı, eldiven, gaz maskesi, kulak tıkacı, siperlik, koruyucu gözlük, toz maskesi, koruyucu elbise)
+16. Mekanik el aletleri
+17. Merdiven
+18. Pnömatik el aletleri
+19. Su terazisi
+20. Şablon çeşitleri
+21. Teknik çizim ve dokümanlar
+22. Temel el aletleri
+23. Temizlik malzemeleri
+24. Test ve ölçü aletleri
+    1. **Bilgi ve Beceriler**
+25. Acil durum bilgisi
+26. Araç, gereç ve ekipman kullanım bilgi ve becerisi
+27. Atıkların kaynakta doğru ayrılması, geri dönüşüm faaliyetleri bilgisi
+28. Bilgisayar ve yazılım kullanım bilgi ve becerisi
+29. Çalışma ve kontrol prosedürleri bilgisi
+30. Çevre koruma yöntemleri bilgisi
+31. Devre şemaları okuma bilgisi
+32. Ekipman, malzeme koruma ve temizlik bilgisi
+33. El aletleri ile güvenli çalışma bilgi ve becerisi
+34. El becerisi
+35. El ve göz ile muayene esasları bilgisi
+36. Temel elektrik bilgisi
+37. Temel elektrohidrolik bilgisi
+38. Temel elektromekanik bilgisi
+39. Temel elektronik bilgisi
+40. Temel elektropnömatik bilgisi
+41. Elleçleme, taşıma ve sabitleme donanımını güvenli şekilde kullanım bilgi ve becerisi
+42. ESD bilgisi
+43. Temel hidrolik bilgisi
+44. Hijyen bilgisi
+45. İş organizasyonu bilgi ve becerisi
+46. İş sağlığı ve güvenliği bilgisi
+47. İşyeri çalışma talimatları bilgisi
+48. Kalite dokümantasyonu, teknik spesifikasyonlar bilgisi
+49. Kalite kontrol prensipleri bilgisi
+50. Kalite yönetim sistemi bilgisi
+51. Kayıt tutma bilgi ve becerisi
+52. Kimyasal maddelerle güvenli çalışma bilgisi
+53. Lehimcilik bilgi ve becerisi
+54. Temel malzeme bilgisi
+55. Temel mekanik bilgisi
+56. Mesleki matematik bilgisi
+57. Mesleki terim bilgisi
+58. Organizasyon bilgi ve becerisi
+59. Ölçme ve kontrol bilgisi
+60. Ölçü aletlerinin kullanımı becerisi
+61. Ölçü aletlerinin korunması bilgisi
+62. Planlama bilgi ve becerisi
+63. Temel pnömatik bilgisi
+64. Sektöre ve işyerine özel ulusal ve uluslararası talimatlar ve standartlar bilgisi
+65. Sınırlı tasarım yapma bilgi ve becerisi
+66. Sınırlı yazılım geliştirme, revizyon yapma, yedekleme ve yükleme bilgi ve becerisi
+67. Sistematik arıza arama bilgi ve becerisi
+68. Standart ölçüler bilgisi
+69. Takım tezgahlarını kullanma bilgi ve becerisi
+70. Talimat hazırlama becerisi
+71. Teknik dokümanları hazırlama bilgi ve becerisi
+72. Teknik dokümanları okuma ve anlama bilgi ve becerisi
+73. Temel çalışma mevzuatı bilgisi
+74. Temel kalibrasyon ve doğrulama bilgisi
+75. Yangın önleme, yangınla mücadele, acil durum ve tahliye bilgisi
+76. Yazılı ve sözlü iletişim becerisi
+77. Yönetim bilgi ve becerisi
+    1. **Tutum ve Davranışlar**
+78. Acil ve stresli durumlarda soğukkanlı ve sakin olmak
+79. Amirlerine doğru ve zamanında bilgi aktarmak
+80. Bilgi ve tecrübesi dahilinde karar vermek
+81. Çevre, kalite ve İSG mevzuatında yer alan düzenlemeleri benimsemek
+82. Detaylara özen göstermek
+83. Eğitmeye ve öğretmeye istekli olmak
+84. Ekip içinde uyumlu çalışmak ve ekipleri yönlendirmek
+85. Gerekli ve acil durumlarda donanımın çalışmasını durdurmak
+86. İş disiplinine sahip olmak
+87. İşletme kaynaklarının kullanımı ve geri kazanım konusunda duyarlı olmak
+88. İş yeri çalışma prensiplerine uymak
+89. İş yerine ait araç, gereç ve ekipmanın kullanımına ve korunmasına özen göstermek
+90. Kendisinin ve diğer kişilerin güvenliğini gözetmek
+91. Makine, cihaz ve aparatların limitlerini zorlamamak, limitleri dahilinde çalışmak
+92. Mesleği ile ilgili etik kurallara uymak
+93. Mesleki gelişim için araştırmaya istekli olmak
+94. Programlı ve düzenli çalışmak
+95. Risk faktörleri konusunda duyarlı davranmak
+96. Sorumluluklarını zamanında yerine getirmek
+97. Süreç kalitesine özen göstermek
+98. Talimat ve kılavuzlara uymak
+99. Taşıma ve kaldırma donanımını doğru şekilde kullanmak
+100. Tehlike durumlarını algılayıp değerlendirmek ve ilgilileri bilgilendirmek
+101. Temizlik, düzen ve iş yeri tertibine özen göstermek
+102. Vardiya değişimlerinde etkili, açık ve doğru şekilde bilgi paylaşmak
+103. Yetkisinde olmayan uygunsuzluklar hakkında ilgilileri bilgilendirmek
+104. Zamanı verimli bir şekilde kullanmak
+
+**4.ÖLÇME, DEĞERLENDİRME VE BELGELENDİRME**
+
+Mekatronik Sistem Operatörü (Seviye 5) meslek standardını esas alan ulusal yeterliliklere göre belgelendirme amacıyla yapılacak ölçme ve değerlendirme, gerekli şartların sağlandığı ölçme ve değerlendirme merkezlerinde yazılı ve/veya sözlü teorik ve uygulamalı olarak gerçekleştirilecektir.
+
+Ölçme ve değerlendirme yöntemi ile uygulama esasları bu meslek standardına göre hazırlanacak ulusal yeterliliklerde detaylandırılır. Ölçme ve değerlendirme ile belgelendirmeye ilişkin işlemler 15/10/2015 tarihli ve 29503 sayılı Resmî Gazete’de yayımlanan Mesleki Yeterlilik Kurumu Sınav, Ölçme, Değerlendirme ve Belgelendirme Yönetmeliği çerçevesinde yürütülür.
+
+1. Mesleğin yeterlilik seviyesi, sekizli (8) seviye matrisinde seviye (5) olarak belirlenmiştir. [↑](#footnote-ref-2)
+
+[Dosya: 15297/9.5.15297-ek.3.doc]
+
+**
+
+***ULUSAL MESLEK STANDARDI***
+
+***MEKATRONİK SİSTEM UZMANI (1)***
+
+***SEVİYE 6 (1)***
+
+***REFERANS KODU*** */* ***11UMS0153-6***
+
+***RESMİ GAZETE TARİH-SAYI/ 14/9/2011-28054***
+
+*(1) Danıştay Onuncu Dairesin 6/10/2015 tarihli ve Esas:2011/11632 sayılı Kararı ile Ulusal Meslek Standartlarına Dair Tebiği Ek 3 ünde yeralan Mekatronik Sistem Uzmanı (seviye 6)’nın yürütmesinin durdurulmasına karar verilmiştir.*
+
+| --- | --- |
+| ***Meslek:*** | ***MEKATRONİK SİSTEM UZMANI*** |
+| ***Seviye:*** | ***6[[1]](#footnote-2)*** |
+| ***Referans Kodu:*** | ***11UMS0153-6*** |
+| ***Standardı Hazırlayan Kuruluş(lar):*** | ***TEKNOLOJİK EĞİTİMİ GELİŞTİRME VAKFI (TEGEV)*** |
+| ***Standardı Doğrulayan Sektör Komitesi:*** | ***MYK Elektrik ve Elektronik Sektör Komitesi*** |
+| ***MYK Yönetim Kurulu Onay Tarih/ Sayı:*** | ***09.08.2011 Tarih ve 2011/55 Sayılı Karar*** |
+| ***Resmi Gazete Tarih/Sayı:*** | ***14/9/2011-28054*** |
+| ***Revizyon No:*** | ***00*** |
+
+***TERİMLER, SİMGELER VE KISALTMALAR***
+
+***AKIM:*** *Hava, su gibi akışkan maddelerin veya elektrik yüklerinin belli bir yönde akışını, yer değiştirmesini,*
+
+***ALGORİTMA:*** *Bir işi yapmak için tanımlanmış işlemler kümesini,*
+
+***ARA YÜZ:*** *Kullanıcının bir makine, cihaz, bilgisayar programı ya da karmaşık aletlerle etkileşimini sağlayan yöntemlerin bileşkesini,*
+
+***BAKIM:*** *İlgili makine, donanım, alet ya da sistemlerin aşınmış, periyodik olarak değişmesi gereken veya kullanım ömrü dolan sarf malzemelerinin ve parçalarının değiştirilmesini, yağlama, temizlik türü işlemlerin gerçekleştirilmesini ve ayarlarının teknik talimatlara ve kullanım kılavuzlarına göre yapılmasını kapsayan çalışmaları,*
+
+***DEBİ:*** *Birim zamanda birim kesitten geçen akışkanın miktarını,*
+
+***DEVRE ŞEMASI:*** *Bir sistemi oluşturan hidrolik, pnömatik ve elektrik ekipmanın birbirleri ile olan bağlantılarını gösteren çizimi,*
+
+***DEVREYE ALMAK:*** *Kurulumu yapılmış olan mekatronik ürün ve mekatronik üretim sistemlerinin**tanımlanmış tüm fonksiyonlarını yerine getirecek şekilde çalışmasını sağlamayı,*
+
+***ELEKTROHİDROLİK:*** *Elektrikli unsurlar ile çalışması sağlanan ve kumanda edilen hidrolik sistemleri,*
+
+***ELEKTROMEKANİK:*** *Elektrikli unsurlar ile çalışması sağlanan ve kumanda edilen mekanik sistemleri,*
+
+***ELEKTROPNÖMATİK:*** *Elektrikli unsurlar ile çalışması sağlanan ve kumanda edilen pnömatik sistemleri,*
+
+***ESD (ELEKTRO STATİK DEŞARJ):*** *Farklı gerilim potansiyeline sahip iki cisim arasında, sürtünme veya ayrılma sonucu meydana gelen elektrik yük alış verişi,*
+
+***FONKSİYON TESTİ:*** *Mekatronik ürün ve mekatronik üretim sistemlerinin tanımlanmış işlevlerinin kontrolü için yapılan testleri,*
+
+***GERİLİM:*** *Bir iletkenin uçları arasındaki potansiyel farkı, voltajı,*
+
+***HİDROLİK:*** *Basınçlı sıvılar vasıtasıyla gücün iletimi, kontrolü ve kullanımı ile ilgili teknolojiyi,*
+
+***HÜCRE:*** *Mekatronik ürün ve mekatronik üretim sistemini oluşturan birimlerin her birini,*
+
+***HÜCRESEL TASARIM:*** *Mekatronik ürün ve mekatronik üretim sistemini oluşturan birimlerin tasarımını,*
+
+***ISCO:*** *Uluslararası Standart Meslek Sınıflaması’nı,*
+
+***İSG:*** *İş Sağlığı ve Güvenliğini,*
+
+***KALİBRASYON:*** *Belirlenmiş koşullar altında, doğruluğu ulusal veya uluslararası standartlar ile belgelenmiş bir ölçüm standardını veya sistemini kullanarak diğer ölçüm ve test aletinin doğruluğunun ölçülmesi, sapmaların belirlenmesi ve doküman haline getirilmesi için kullanılan ölçümler dizisini,*
+
+***KİŞİSEL KORUYUCU DONANIM (KKD):*** *Çalışanı, yürütülen işten kaynaklanan, bir veya birden fazla sağlık ve güvenlik tehlikesine karşı koruyan, çalışan tarafından giyilen, takılan veya tutulan herhangi bir alet, malzeme veya cihazı,*
+
+***KRİTİK YEDEK PARÇA:*** *Tedarik edilme süresi uzun ve arızası durumunda sistemin durmasına neden olan parçaları,*
+
+***MEKATRONİK ÜRETİM SİSTEMİ:*** *Mekanik, elektrik, elektronik ve bilişim teknolojilerini içeren üretim sistemlerini,*
+
+***MEKATRONİK ÜRÜN:*** *Mekanik, elektrik, elektronik ve bilişim teknolojilerini içeren ürünü,*
+
+***MEKATRONİK:*** *Mekanik, elektrik, elektronik ve bilişim teknolojilerini içeren disiplinler arası bilim dalını, meslek alanını,*
+
+***ONARIM:*** *İlgili makine, donanım, alet ya da sitemlerde meydana gelen arızaların tespit edilmesini ve giderilmesini ifade eden işlemler bütününü,*
+
+***OTOMASYON:*** *İşlerin tanımlanmış bir akışa göre gerektiğinde insan denetiminde makineler ve/veya sistemler tarafından otomatik olarak yapılmasını,*
+
+***PARAMETRE LİSTESİ:*** *Elektronik bir ürünün kumanda ettiği sistemin çalışma şeklini belirleyen değişkenleri,*
+
+***PERFORMANS TESTİ:*** *Mekatronik ürün ve mekatronik üretim sistemlerinin çıktılarının tanımlanan kalite ve zamana uygunluğunu kontrol eden testleri,*
+
+***PNÖMATİK:*** *Basınçlı gazlar vasıtasıyla gücün iletimi, kontrolü ve kullanımı ile ilgili teknolojiyi,*
+
+***PROJE:*** *Bir ekibin, özgün bir mekatronik ürün veya özgün bir mekatronik üretim sistemini gerçekleştirmek üzere, başlangıcı ve bitişi belirli bir süre ve sınırlı bir finansman dahilinde, birtakım kaynaklar kullanarak, müşteri memnuniyetini, kaliteyi ve olası riskleri yönetmek koşuluyla, tanımlanmış teknik ve ticari hedefler doğrultusunda özgün bir planı başlatma, yürütme, kontrol etme ve sonuca bağlama sürecini,*
+
+***REVİZYON:*** *Yeniden gözden geçirip düzeltmeyi,*
+
+***RİSK:*** *Tehlikeli bir olayın meydana gelme olasılığı ile sonuçlarının bileşimini,*
+
+***SİMÜLASYON:*** *Sistem fonksiyonlarının gerçeğe uygun olarak bilgisayar ortamında çalıştırılmasını,*
+
+***TALAŞLI İMALAT YÖNTEMLERİ:*** *Mekanik parçaların uygun talaşlı imalat tezgahlarında (torna, freze vb.), belirlenmiş kesici takımlar yardımıyla kesme operasyonuna tabi tutularak şekillendirilmesini kapsayan imalat yöntemlerini,*
+
+***TALAŞSIZ İMALAT YÖNTEMLERİ:*** *Üretim aşamalarında talaş çıkarmayan dökümcülük, bükme, kaynak, kalıpçılık gibi imalat yöntemlerini,*
+
+***TEHLİKE:*** *İşyerinde var olan ya da dışarıdan gelebilecek, çalışanı veya işyerini etkileyebilecek zarar veya hasar verme potansiyelini,*
+
+***TOLERANS:*** *Bir ölçüyle ilgili kabul edilebilir sınır değerlerini,*
+
+***YEDEK ALMAK:*** *Bir dosyayı ya da sistemin o anki halini kullanılan etkin disk alanı dışında bir yere kopyalamayı*
+
+*ifade eder.*
+
+İÇİNDEKİLER
+
+[***1. GİRİŞ 7***](#__RefHeading___Toc231790941)
+
+[***2. MESLEK TANITIMI 8***](#__RefHeading___Toc231790942)
+
+[***2.1. Meslek Tanımı 8***](#__RefHeading___Toc231790943)
+
+[***2.2. Mesleğin Uluslararası Sınıflandırma Sistemlerindeki Yeri 8***](#__RefHeading___Toc231790944)
+
+[***2.3. Sağlık, Güvenlik ve Çevre ile ilgili Düzenlemeler 8***](#__RefHeading___Toc231790945)
+
+[***2.4. Meslek ile İlgili Diğer Mevzuat 9***](#__RefHeading___Toc231790946)
+
+[***2.5. Çalışma Ortamı ve Koşulları 9***](#__RefHeading___Toc231790947)
+
+[***2.6. Mesleğe İlişkin Diğer Gereklilikler 9***](#__RefHeading___Toc231790948)
+
+[***3. MESLEK PROFİLİ 10***](#__RefHeading___Toc231790949)
+
+[***3.1. Görevler, İşlemler ve Başarım Ölçütleri 10***](#__RefHeading___Toc231790950)
+
+[***3.2. Kullanılan Araç, Gereç ve Ekipman 24***](#__RefHeading___Toc231790951)
+
+[***3.3. Bilgi ve Beceriler 24***](#__RefHeading___Toc231790952)
+
+[***3.4. Tutum ve Davranışlar 26***](#__RefHeading___Toc231790953)
+
+[***4. ÖLÇME, DEĞERLENDİRME VE BELGELENDİRME 27***](#__RefHeading___Toc231790954)
+
+1. ***GİRİŞ***
+
+*Mekatronik Sistem Uzmanı (Seviye 6) ulusal meslek standardı 5544 sayılı Mesleki Yeterlilik Kurumu (MYK) Kanunu ile anılan Kanun uyarınca çıkartılan “Ulusal Meslek Standartlarının Hazırlanması Hakkında Yönetmelik” ve “Mesleki Yeterlilik Kurumu Sektör Komitelerinin Kuruluş, Görev, Çalışma Usul ve Esasları Hakkında Yönetmelik” hükümlerine göre MYK’nın görevlendirdiği Teknolojik Eğitimi Geliştirme Vakfı (TEGEV) tarafından hazırlanmıştır.*
+
+*Mekatronik Sistem Uzmanı (Seviye 6) ulusal meslek standardı, sektördeki ilgili kurum ve kuruluşların görüşleri alınarak değerlendirilmiş, MYK Elektrik ve Elektronik Sektör Komitesi tarafından incelendikten sonra MYK Yönetim Kurulunca onaylanmıştır.*
+
+1. ***MESLEK TANITIMI***
+   1. ***Meslek Tanımı***
+
+*Mekatronik Sistem Uzmanı (Seviye 6) mekatronik ürün ve mekatronik üretim sistemlerinin üretildiği ve/veya kullanıldığı sektörlerde, iş sağlığı ve güvenliği önlemlerini alarak, çevre koruma mevzuatına ve kalite yönetim sistemi dokümanlarına uygun şekilde, yetkisi dâhilinde ve talimatlara göre mekatronik ürün ve mekatronik üretim sistemleri ile ilgili proje, montaj, yer değiştirme, bakım, onarım ve revizyon süreçlerini yönetme; hücresel tasarım, test ve kontrol işlemlerini yapma ve yönetme bilgi, beceri ve yetkinliğine sahip kişidir. Yönettiği süreçleri planlar ve organize eder, ilgili talimatları hazırlar ve birimler arası koordinasyonu sağlar. Bu görevleri yerine getirebilmesi için gerekli olan mekanik, elektrik, elektronik, pnömatik, hidrolik, yazılım bilgi ve becerisine sahiptir.*
+
+* 1. ***Mesleğin Uluslararası Sınıflandırma Sistemlerindeki Yeri***
+
+***ISCO 08:*** *2149 (Başka yerde sınıflandırılmamış mühendislik ile ilgili profesyonel meslek mensupları)*
+
+* 1. ***Sağlık, Güvenlik ve Çevre ile İlgili Düzenlemeler***
+
+*4857 Sayılı İş Kanunu*
+
+*5510 Sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu*
+
+*Ağır ve Tehlikeli İşler Yönetmeliği*
+
+*Ambalaj Atıklarının Kontrolü Yönetmeliği*
+
+*Atık Yönetimi Genel Esaslarına İlişkin Yönetmelik*
+
+*Binaların Yangından Korunması Hakkında Yönetmelik*
+
+*Büyük Endüstriyel Kazaların Kontrolü Hakkında Yönetmelik*
+
+*Çalışanların İş Sağlığı ve Güvenliği Eğitimlerinin Usul ve Esasları Hakkında Yönetmelik*
+
+*Çevresel Gürültünün Değerlendirilmesi ve Yönetimi Yönetmeliği*
+
+*Elle Taşıma İşleri Yönetmeliği*
+
+*Gürültü Yönetmeliği*
+
+*Güvenlik ve Sağlık İşaretleri Yönetmeliği*
+
+*Hazırlama, Tamamlama ve Temizleme İşleri Yönetmeliği*
+
+*İş Ekipmanının Kullanımında Sağlık ve Güvenlik Şartları Yönetmeliği*
+
+*İşçi Sağlığı ve İş Güvenliği Tüzüğü*
+
+*İşyeri Bina ve Eklentilerinde Alınacak Sağlık ve Güvenlik Önlemlerine İlişkin Yönetmelik*
+
+*Kanserojen ve Mutajen Maddelerle Çalışmalarda Sağlık ve Güvenlik Önlemleri Hakkında Yönetmelik*
+
+*Katı Atıkların Kontrolü Yönetmeliği*
+
+*Kimyasal Maddelerle Çalışmalarda Sağlık ve Güvenlik Önlemleri Hakkında Yönetmelik*
+
+*Kişisel Koruyucu Donanım Yönetmeliği*
+
+*Kişisel Koruyucu Donanımların İşyerlerinde Kullanılması Hakkında Yönetmelik*
+
+*Makine Emniyeti Yönetmeliği*
+
+*Muhtemel Patlayıcı Ortamda Kullanılan Teçhizat Ve Koruyucu Sistemler İle İlgili Yönetmelik*
+
+*Parlayıcı Patlayıcı Tehlikeli ve Zararlı Maddelerle Çalışılan İşyerlerinde ve İşlerde Alınacak Tedbirler Hakkında Tüzük*
+
+*Patlayıcı Ortamların Tehlikelerinden Çalışanların Korunması Hakkında Yönetmelik*
+
+*Tehlikeli Atıkların Kontrolü Yönetmeliği*
+
+*Tehlikeli Maddelere ve Müstahzarlara İlişkin Güvenlik Bilgi Formlarının Hazırlanması ve Dağıtılması Hakkında Yönetmelik*
+
+*Tehlikeli Maddelerin ve Müstahzarların Sınıflandırılması, Etiketlendirilmesi ve Ambalajlanması Hakkında Yönetmelik*
+
+*Titreşim Yönetmeliği*
+
+*TS 18001 İş Sağlığı ve Güvenliği Yönetim Sistemi*
+
+*TS EN ISO 14001 Çevre Yönetim Sistemi*
+
+*TS EN ISO 9001 Kalite Yönetim Sistemi*
+
+*TS ISO/IEC 27001 Bilgi Güvenliği Yönetim Sistemi*
+
+*Ayrıca; iş sağlığı ve güvenliği ve çevre ile ilgili yürürlükte olan, kanun, tüzük ve yönetmeliklere uyulması ve konu ile ilgili risk değerlendirmesi yapılması esastır.*
+
+* 1. ***Meslek ile İlgili Diğer Mevzuat***
+
+*Mesleğe ilişkin diğer mevzuat bulunmamaktadır.*
+
+* 1. ***Çalışma Ortamı ve Koşulları***
+
+*Mekatronik Sistem Uzmanı (Seviye 6) açık ve kapalı alanlarda, gerektiğinde yüksekte çalışır. Çalışma ortamı ve koşulları sektörlere göre farklılıklar gösterir. Mekatronik Sistem Uzmanı çalışma alanında faaliyetlerini yürütürken uygun kişisel koruyucu donanım kullanır. Mesleğin icrası esnasında iş sağlığı ve güvenliği önlemlerini gerektiren kaza ve yaralanma riskleri bulunmaktadır.*
+
+* 1. ***Mesleğe İlişkin Diğer Gereklilikler***
+
+*Çalıştığı sektöre bağlı olarak, “Ağır ve Tehlikeli İşlerde Çalışacaklara Ait İşe Giriş/Periyodik Muayene Formu” raporuna sahip olması gerekir.*
+
+1. ***MESLEK PROFİLİ***
+   1. ***Görevler, İşlemler ve Başarım Ölçütleri***
+
+| --- | --- | --- | --- | --- | --- |
+| ***Görevler*** | | ***İşlemler*** | | ***Başarım Ölçütleri*** | |
+| ***Kod*** | ***Adı*** | ***Kod*** | ***Adı*** | ***Kod*** | ***Açıklama*** |
+| ***A*** | *İş sağlığı ve güvenliği, yangın ve acil durum kurallarını uygulamak*  *(Devamı var)* | ***A.1*** | *İş sağlığı ve güvenliği konusundaki yasal ve işyerine ait kuralları uygulamak* | ***A.1.1*** | *İş sağlığı ve güvenliği konusundaki normların anlaşılması için, işyerinin düzenlediği eğitimlere veya işyeri dışındaki kurumların eğitimlerine katılır.* |
+| ***A.1.2*** | *Yapılan işe uygun iş elbiseleri ve kişisel koruyucu donanımların (KKD) kullanılmasını denetler.* |
+| ***A.1.3*** | *Kişisel koruyucu donanımların, eksikliğini, kullanıma uygunluğunu ve son kullanım tarihlerinin uygunluğunu ve uygun olmayanların yenileri ile değiştirilmesi faaliyetlerini denetler.* |
+| ***A.1.4*** | *İş sağlığı ve güvenliği koruma ve müdahale araçlarının uygun ve çalışır şekilde bulundurulmasını sağlar.* |
+| ***A.1.5*** | *İş sağlığı ve güvenliği ile ilgili ulusal ve uluslar arası talimatlara ve yönetmeliklere uyulmasını sağlar.* |
+| ***A.1.6*** | *Yapılan çalışmaya ait uyarı işaret ve levhalarının talimatlar doğrultusunda yerleştirilmesini ve çalışma sırasında koruyarak iş alanının ve personelinin güvenliğini sağlar.* |
+| ***A.1.7*** | *İş sağlığı ve güvenliğini tehlikeye atacak durumların ortadan kaldırılmasını sağlar.* |
+| ***A.2*** | *Risk etmenlerini azaltmak* | ***A.2.1*** | *Riskli maddelerin kullanımı sırasında gereken özeni gösterir ve belirlenmiş yerlerde uygun bir şekilde depolanmasını sağlar.* |
+| ***A.2.2*** | *Yaptığı işle ilgili tehlike ve riskleri ulusal mevzuat ve standartlar kapsamında değerlendirerek, tehlikelerin belirlenmesi çalışmalarını yürütür.* |
+| ***A.2.3*** | *Risk faktörlerinin azaltılmasına yönelik yapılan çalışmaları yürütür.* |
+
+| --- | --- | --- | --- | --- | --- |
+| ***Görevler*** | | ***İşlemler*** | | ***Başarım Ölçütleri*** | |
+| ***Kod*** | ***Adı*** | ***Kod*** | ***Adı*** | ***Kod*** | ***Açıklama*** |
+| ***A*** | *İş sağlığı ve güvenliği, yangın ve acil durum kurallarını uygulamak* | ***A.3*** | *Tehlike durumunda acil durum prosedürlerini uygulamak* | ***A.3.1*** | *Statik elektrik biriktirme ve kıvılcım atlama ihtimali olan uygulamalarda talimatlar doğrultusunda topraklama yapılmasını ve teknik emniyet önlemlerinin alınmasını sağlar.* |
+| ***A.3.2*** | *Tehlike durumlarını saptayıp hızlı bir şekilde yok etmek üzere önlem alma çalışmalarını koordine eder.* |
+| ***A.3.3*** | *Anında giderilemeyecek türden tehlike durumlarını yetkililere bildirir.* |
+| ***A.3.4*** | *Kullanılan ekipmana özel acil durum prosedürlerini uygular.* |
+| ***A.3.5*** | *Acil durumlarda kendisine tanımlanan görevleri yerine getirir.* |
+| ***A.3.6*** | *Acil durumlarda çıkış veya kaçış prosedürlerini uygular.* |
+| ***A.3.7*** | *Acil çıkış veya kaçış ile ilgili deneyimleri ilgililerle ve iş arkadaşlarıyla paylaşmak üzere yapılan periyodik çalışmalara ve tatbikatlara katılır.* |
+
+| --- | --- | --- | --- | --- | --- |
+| ***Görevler*** | | ***İşlemler*** | | ***Başarım Ölçütleri*** | |
+| ***Kod*** | ***Adı*** | ***Kod*** | ***Adı*** | ***Kod*** | ***Açıklama*** |
+| ***B*** | *Çevre koruma mevzuatına uygun çalışmak* | ***B.1*** | *Çevre koruma standart ve yöntemlerini uygulamak* | ***B.1.1*** | *Yaptığı işle ilgili olarak Çevre Boyut-Etki değerlendirmesi yapılmasına yardımcı olur, gerçekleştirilen işlemler ile ilgili çevresel etkilerin doğru bir şekilde saptanması çalışmalarını yürütür.* |
+| ***B.1.2*** | *Çevre koruma gereklerine ve uygulamalarına yönelik periyodik eğitimlere katılır.* |
+| ***B.1.3*** | *İş süreçlerinin uygulanması sırasında çevre etkilerini gözler ve zararlı sonuçların önlenmesi çalışmalarına katılır.* |
+| ***B.2*** | *Çevresel risklerin azaltılmasına katkıda bulunmak* | ***B.2.1*** | *Dönüştürülebilen malzemelerin geri kazanımı için gerekli ayırmanın ve sınıflamanın yapılmasını denetler.* |
+| ***B.2.2*** | *Tehlikeli ve zararlı atıkların verilen talimatlar doğrultusunda diğer malzemelerden ayrıştırılması ve talimatlarda belirtilen önlemlerin alınarak geçici depolanmasını sağlar.* |
+| ***B.2.3*** | *Atıkların tartılarak ve atığın cinsi, kaynağı, tehlike derecesi ve miktarı bilgilerinin kaydedilerek görevliye teslimini sağlar.* |
+| ***B.2.4*** | *Yanıcı ve parlayıcı malzemelerin güvenli bir şekilde saklanmasını sağlar.* |
+| ***B.2.5*** | *Dökülme ve sızıntılara karşı kullanılacak uygun donanım, malzeme ve ekipmanın hazır bulundurulmasını sağlar.* |
+
+| --- | --- | --- | --- | --- | --- |
+| ***Görevler*** | | ***İşlemler*** | | ***Başarım Ölçütleri*** | |
+| ***Kod*** | ***Adı*** | ***Kod*** | ***Adı*** | ***Kod*** | ***Açıklama*** |
+| ***C*** | *Kalite yönetim sistemi dokümanlarına uygun çalışmak* | ***C.1*** | *İşe ait kalite gerekliliklerini uygulamak* | ***C.1.1*** | *İşlem formlarında yer alan talimatlara ve planlara göre kalite gerekliliklerini izin verilen tolerans ve sapmalara göre uygular.* |
+| ***C.1.2*** | *Makine, alet, donanım ya da sistemin kalite gerekliliklerine uygun çalışır.* |
+| ***C.2*** | *Kalite sağlamadaki teknik prosedürleri uygulamak* | ***C.2.1*** | *Yapılacak işlemin türüne göre kalite sağlama tekniklerini uygular.* |
+| ***C.2.2*** | *İşlemler sırasında kalite sağlama ile ilgili teknik prosedürleri uygulayarak, özel kalite şartlarını uygular.* |
+| ***C.2.3*** | *Çalışmayla ilgili kalite ve diğer formları doldurur.* |
+| ***C.3*** | *Yapılan çalışmaların kalitesini kontrol etmek* | ***C.3.1*** | *Operasyon bazında çalışmaların kalitesini denetleme çalışmalarını yürütür.* |
+| ***C.3.2*** | *Makine, alet, donanım ya da sistem üzerinde yapılan ayarların talimatlara uygunluğunu denetler.* |
+| ***C.3.3*** | *Bakımı veya onarımı gerçekleştirilen cihazın ya da sistemin ilgili dokümanlarda belirtilen teknik özelliklere uygunluğunu denetler.* |
+| ***C.4*** | *Süreçlerde saptanan uygunsuzlukların giderilmesi çalışmalarına katılmak* | ***C.4.1*** | *Çalışma sırasında saptanan uygunsuzlukları yetkili kişilere bildirir, ilgili kayıtları tutar.* |
+| ***C.4.2*** | *Uygunsuzluğu oluşturan nedenlerin belirlenmesini ve ortadan kaldırılmasını sağlar.* |
+| ***C.4.3*** | *Uygunsuzluğun giderilmesiyle ilgili uygulama ve yöntemleri uygular.* |
+| ***C.4.4*** | *Yetkisi dahilinde olmayan veya gideremediği uygunsuzlukları ilgili birime bildirir.* |
+
+| --- | --- | --- | --- | --- | --- |
+| ***Görevler*** | | ***İşlemler*** | | ***Başarım Ölçütleri*** | |
+| ***Kod*** | ***Adı*** | ***Kod*** | ***Adı*** | ***Kod*** | ***Açıklama*** |
+| ***D*** | *İş organizasyonu yapmak* | ***D.1*** | *Çalışma alanını düzenlemek* | ***D.1.1*** | *Çalışmaların verimli şekilde sürdürülmesi için, iş alanının uygunluğunu kontrol eder, uygun olmasını sağlar.* |
+| ***D.1.2*** | *Çalışma alanı içerisinde işiyle ilgili olmayan malzemeleri ortamdan uzaklaştırır veya uzaklaştırılmasını sağlar.* |
+| ***D.1.3*** | *Çalışma alanı ile ilgili ekipmanın yerlerini tanımlar ve yerlerinde bulunmasını sağlar.* |
+| ***D.1.4*** | *Kullandığı makine ve ekipmanın sürekli temiz ve çalışabilir durumda olmasını sağlar.* |
+| ***D.1.5*** | *İş alanının olumsuz özelliklerinin iyileştirilmesine ve standartlaştırılmasına katkıda bulunur.* |
+| ***D.1.6*** | *Çalışma alanını gerçekleştirilecek diğer işlemlere uygun şekilde bırakır.* |
+| ***D.2*** | *İş programı yapmak* | ***D.2.1*** | *Yapılacak işleri planlar, iş emirlerini, talimatları ve ilgili dokümanları hazırlar.* |
+| ***D.2.2*** | *İşyeri prosedürleri ve talimatlarına göre çalışma programını yapar.* |
+| ***D.2.3*** | *Devreden işlerin kontrolünü yapar.* |
+| ***D.2.4*** | *Günlük, haftalık, aylık ve yıllık çalışma programlarını hazırlar ve takip eder.* |
+| ***D.2.5*** | *Çalışma ekipleri oluşturur, iş dağılımını yapar ve denetler.* |
+| ***D.2.6*** | *Birimler arası iletişim ve koordinasyon sağlar.* |
+| ***D.3*** | *Araç, gereç ve ekipman hazırlamak* | ***D.3.1*** | *Yapacağı iş ile ilgili araç, gereç ve ekipmanı hazırlar, çalışır durumda olup olmadıklarını kontrol eder.* |
+| ***D.3.2*** | *Kalibrasyon etiketlerini kontrol eder, uygunsuzluk durumunda ilgili birimlere bilgi verir.* |
+
+| --- | --- | --- | --- | --- | --- |
+| ***Görevler*** | | ***İşlemler*** | | ***Başarım Ölçütleri*** | |
+| ***Kod*** | ***Adı*** | ***Kod*** | ***Adı*** | ***Kod*** | ***Açıklama*** |
+| ***E*** | *Proje faaliyetlerini yönetmek*  *(Devamı var)* | ***E.1*** | *Proje genel analizini yapmak* | ***E.1.1*** | *Satış birimine teknik destek verir.* |
+| ***E.1.2*** | *Projeyle ilgili birimler arası koordinasyonu ve iletişimi sağlar.* |
+| ***E.1.3*** | *Müşteri isteklerinin yapılabilirliğini (teknik, yasal vb.) kontrol eder.* |
+| ***E.1.4*** | *Müşteri isteklerine uygun taslak çözümü hazırlar.* |
+| ***E.1.5*** | *Taslak çözüme göre maliyet hesabını yapar ve proje teslim tarihini belirler.* |
+| ***E.2*** | *Proje risk analizini yapmak* | ***E.2.1*** | *Yasal, teknik ve güvenlik yönünden son kullanıcı isteklerinin karşılanmasında yaşanabilecek olası sorunları tespit eder.* |
+| ***E.2.2*** | *Olası sorunlar için alternatif çözümler geliştirir.* |
+| ***E.2.3*** | *Olası sorunların maliyete ve teslim süresine etkisini hesaplar.* |
+| ***E.2.4*** | *Alternatif çözümler içinden maliyet, zaman ve fonksiyon değerlerine göre en uygun çözümü belirler.* |
+| ***E.2.5*** | *Olası değişikliklerle ilgili son kullanıcının ve ilgili birimlerin onayını alır.* |
+| ***E.3*** | *Proje ve kaynak planlaması yapmak* | ***E.3.1*** | *Projeyi bağımsız olarak yapılabilecek alt gruplara ayırır ve nihai maliyet hesabını yapar.* |
+| ***E.3.2*** | *Projenin iş akış şemasını hazırlar veya hazırlanmasını sağlar.* |
+| ***E.3.3*** | *Proje zaman çizelgesini hazırlar veya hazırlanmasını sağlar.* |
+| ***E.3.4*** | *Proje kapsamında çalışacak personel sayısı ile niteliğini belirler ve planlar.* |
+| ***E.3.5*** | *Proje kapsamında kullanılacak iç ve dış kaynakları belirler ve planlar.* |
+| ***E.3.6*** | *Tasarımı tamamlanmış ve onaylanmış projenin malzeme ve hizmet sağlayıcı listesini belirler; malzemelerin ve hizmetin tedarik edilmesini sağlar.* |
+
+| --- | --- | --- | --- | --- | --- |
+| ***Görevler*** | | ***İşlemler*** | | ***Başarım Ölçütleri*** | |
+| ***Kod*** | ***Adı*** | ***Kod*** | ***Adı*** | ***Kod*** | ***Açıklama*** |
+| ***E*** | *Proje faaliyetlerini yönetmek* | ***E.4*** | *Proje denetimi yapmak* | ***E.4.1*** | *Proje maliyetini belirli aralıklarla kontrol eder.* |
+| ***E.4.2*** | *Projenin planlanan zamana ve teknik şartlara uygun ilerlemesini sağlar, gerekli kontrolleri yapar.* |
+| ***E.4.3*** | *Projede kullanılan malzemelerin uygunluğunu kontrol eder veya edilmesini sağlar.* |
+| ***E.4.4*** | *Denetim süreçleri ile ilgili gerekli önlemleri alır ve uygulanmasını kontrol eder.* |
+| ***E.5*** | *Projeyi teslim etmek* | ***E.5.1*** | *Proje ile ilgili kullanıcı dokümanlarını (kullanım kılavuzu, bakım talimatı, yedek parça listesi, şemalar vb.) hazırlar veya hazırlanmasını sağlar.* |
+| ***E.5.2*** | *Test ve kontrol işlemleri tamamlanmış projeyi son kullanıcıya teslim eder, ilgili kayıtları tutar.* |
+| ***E.5.3*** | *Son kullanıcı eğitimini planlar ve eğitim programını hazırlar.* |
+
+| --- | --- | --- | --- | --- | --- |
+| ***Görevler*** | | ***İşlemler*** | | ***Başarım Ölçütleri*** | |
+| ***Kod*** | ***Adı*** | ***Kod*** | ***Adı*** | ***Kod*** | ***Açıklama*** |
+| ***F*** | *Hücresel tasarım faaliyetlerini yürütmek*  *(Devamı var)* | ***F.1*** | *Tasarım ön hazırlığı yapmak* | ***F.1.1*** | *Müşteri ile görüşerek tasarımı yapılacak mekatronik ürün ve mekatronik üretim sistemleri ile ilgili detay bilgileri alır.* |
+| ***F.1.2*** | *Hazırlanmış taslak çözüm üzerinden teknik şartnameyle ilgili nihai çözümü uygun teknoloji seçimi yaparak oluşturur.* |
+| ***F.1.3*** | *Mevcut yazılım ve donanımın yapılacak tasarıma uygunluğunu kontrol eder, uygun değilse gerekli revizyonu yapar veya yapılmasını sağlar.* |
+| ***F.2*** | *Güvenlik risk analizi yapmak* | ***F.2.1*** | *Tanımlanmış ulusal ve/veya uluslararası güvenlik talimatlarına ve standartlarına göre mekanik, elektrik, pnömatik ve hidrolik ile ilgili risk analizi yapar.* |
+| ***F.2.2*** | *Risk analizi sonuçlarına göre tasarım değişikliği yaparak riski ortadan kaldırır, kaldıramıyorsa talimatlarda ve/veya standartlarda belirtilen önlemleri alır.* |
+| ***F3*** | *Mekanik, pnömatik, hidrolik ve elektrik tasarım yapmak* | ***F.3.1*** | *Tasarım ile ilgili teknik hesaplamaları yapar.* |
+| ***F.3.2*** | *Tasarımın çalışma prensibine uygun akış şemasını (fonksiyon şemasını) hazırlar.* |
+| ***F.3.3*** | *Teknik hesaplara uygun malzeme ve parça seçimini yapar.* |
+| ***F.3.4*** | *Mekanik parçalarla ilgili teknik resimleri çizer veya çizilmesini sağlar.* |
+| ***F.3.5*** | *Hidrolik ve pnömatik devre şeması çizer veya çizilmesini sağlar.* |
+| ***F.3.6*** | *Elektrik devre şeması çizer veya çizilmesini sağlar.* |
+| ***F.3.7*** | *Tasarım ile ilgili tüm işlemlerin proje maliyetine uygun olup olmadığını kontrol eder, uygunsuzluk durumunda ilgili birimle ve/veya müşteriye bilgi verir.* |
+| ***F.3.8*** | *Tasarımın teknik şartnameye uygunluğunu kontrol eder, simülasyon yazılımını kullanır.* |
+| ***F.3.9*** | *Tasarım ile ilgili kayıtları tutar.* |
+| ***F.3.10*** | *İlgili birimden ve/veya müşteriden tasarımın onayını alır.* |
+
+| --- | --- | --- | --- | --- | --- |
+| ***Görevler*** | | ***İşlemler*** | | ***Başarım Ölçütleri*** | |
+| ***Kod*** | ***Adı*** | ***Kod*** | ***Adı*** | ***Kod*** | ***Açıklama*** |
+| ***F*** | *Hücresel tasarım faaliyetlerini yürütmek* | ***F.4*** | *Yazılım geliştirmek* | ***F.4.1*** | *Akış şemasını (fonksiyon şemasını) alır.* |
+| ***F.4.2*** | *Tasarıma ve müşteri beklentilerine göre mekatronik ürün ve mekatronik üretim sistemlerinin çalışma mantığını tanımlayan algoritmayı hazırlar.* |
+| ***F.4.3*** | *İnsan- makine ara yüzünü tanımlar.* |
+| ***F.4.4*** | *Seçilen elektrik ve elektronik malzemelere, parçalara, tanımlanan mantığa ve ara yüzlere göre yazılımı geliştirir.* |
+| ***F.4.5*** | *Oluşturduğu yazılımı sisteme yükler.* |
+| ***F.4.6*** | *Yüklediği yazılımın beklentilere uygunluğunu test eder ve varsa uygunsuzlukları giderir.* |
+| ***F.4.7*** | *Program ile ilgili onayı alır.* |
+| ***F.5*** | *Test ve kontrol yöntemlerini belirlemek* | ***F.5.1*** | *Mekatronik ürün ve mekatronik üretim sistemleri ile ilgili fonksiyon, performans, güvenlik ve süreç/kalite testlerini belirler.* |
+| ***F.5.2*** | *Test yöntemlerini talimat haline getirir.* |
+
+| --- | --- | --- | --- | --- | --- |
+| ***Görevler*** | | ***İşlemler*** | | ***Başarım Ölçütleri*** | |
+| ***Kod*** | ***Adı*** | ***Kod*** | ***Adı*** | ***Kod*** | ***Açıklama*** |
+| ***G*** | *Mekatronik ürün ve mekatronik üretim sistemlerinin üretiminde montajı yönetmek* | ***G.1*** | *Montaj yönetimi ile ilgili dokümanları hazırlamak* | ***G.1.1*** | *Montaj süreçlerini belirler ve montaj talimatlarını hazırlar.* |
+| ***G.1.2*** | *Montaj planını hazırlar.* |
+| ***G.1.3*** | *Montajda kullanılan dokümanların güncelliğini kontrol eder ve güncel olmasını sağlar.* |
+| ***G.2*** | *Montaj kontrollerini yapmak* | ***G.2.1*** | *Montajda kullanılan ölçme cihazlarının uygunluğunu kontrol eder, uygunsuzluk durumunda giderir veya giderilmesini sağlar.* |
+| ***G.2.2*** | *Mekanik, hidrolik ve pnömatik montajın tasarım ve talimatlara uygun olarak yapılmasını sağlar ve kontrol eder.* |
+| ***G.2.3*** | *Elektrik pano ve tesisat montajının tasarım ve talimatlara uygun olarak yapılmasını sağlar ve kontrol eder.* |
+| ***G.2.4*** | *Montajın planlanan sürede yapılmasını sağlar.* |
+| ***G.2.5*** | *Kontrollerle ilgili kayıtları tutar ve ilgili raporları hazırlar.* |
+| ***G.3*** | *Montajla ilgili düzeltici ve önleyici faaliyet yapmak* | ***G.3.1*** | *Montajda tespit edilen uygunsuzluklarla ilgili verileri toplar.* |
+| ***G.3.2*** | *Uygunsuzluğu tanımlar ve giderilmesi için ilgili birime rapor eder.* |
+| ***G.3.3*** | *Uygunsuzluğun giderilmesi için yapılan çalışmalara katılır ve/veya ilgili çalışmaları takip eder.* |
+| ***G.3.4*** | *İlgili kayıtları tutar.* |
+
+| --- | --- | --- | --- | --- | --- |
+| ***Görevler*** | | ***İşlemler*** | | ***Başarım Ölçütleri*** | |
+| ***Kod*** | ***Adı*** | ***Kod*** | ***Adı*** | ***Kod*** | ***Açıklama*** |
+| ***H*** | *Test ve kontrol işlemlerini yapmak* | ***H.1*** | *Test ve kontrol ile ilgili dokümanları hazırlamak* | ***H.1.1*** | *Test ve kontrol talimatlarını hazırlar.* |
+| ***H.1.2*** | *Test ve kontrol planlarını hazırlar.* |
+| ***H.1.3*** | *Test ve kontrolde kullanılan dokümanların güncelliğini kontrol eder ve güncel olmasını sağlar.* |
+| ***H.2*** | *Ön kabul, nihai kabul test ve kontrollerini yapmak* | ***H.2.1*** | *Test ve kontrolde kullanılacak cihaz ve ekipmanın uygunluğunu kontrol eder, uygunsuzluk durumunda giderir veya giderilmesini sağlar.* |
+| ***H.2.2*** | *Ön kabul için üretimi tamamlanmış mekatronik ürün ve mekatronik üretim sistemlerinde örnek ürün üretimi yapar veya yapılmasını sağlar.* |
+| ***H.2.3*** | *Nihai kabul için üretimi tamamlanmış mekatronik ürün ve mekatronik üretim sistemlerinde seri üretim yapar veya yapılmasını sağlar.* |
+| ***H.2.4*** | *Mekatronik ürünlerin ve mekatronik üretim sistemlerinin teknik şartnamede belirtilen kriterleri karşılayıp karşılamadığını talimat ve kontrol dokümanlarına göre test ve kontrol eder.* |
+| ***H.2.5*** | *Kriterler karşılanıyorsa gerekli onayları verir; karşılanmıyor ise uygunsuzluğu giderir veya giderilmesini sağlar.* |
+| ***H.2.6*** | *Test ve kontrollerle ilgili dokümanları tutar ve rapor hazırlar.* |
+
+| --- | --- | --- | --- | --- | --- |
+| ***Görevler*** | | ***İşlemler*** | | ***Başarım Ölçütleri*** | |
+| ***Kod*** | ***Adı*** | ***Kod*** | ***Adı*** | ***Kod*** | ***Açıklama*** |
+| ***I*** | *Mekatronik ürün ve mekatronik üretim sistemlerinin yer değiştirme sürecini yönetmek* | ***I.1*** | *Yer değiştirme süreci ile ilgili dokümanları hazırlamak* | ***I.1.1*** | *Sökme, taşıma, kurma ve devreye alma talimatlarını hazırlar.* |
+| ***I.1.2*** | *Yer değiştirme planlarını ve şemalarını hazırlar.* |
+| ***I.1.3*** | *Yer değiştirme sürecinde kullanılan dokümanların güncelliğini kontrol eder ve güncel olmasını sağlar.* |
+| ***I.2*** | *Yer değiştirme sürecini kontrol etmek* | ***I.2.1*** | *Kurma ve devreye alma sırasında kullanılan ölçme cihazlarının uygunluğunu kontrol eder, uygunsuzluk durumunda giderir veya giderilmesini sağlar.* |
+| ***I.2.2*** | *Yer değiştirme süreci ile ilgili talimatlarda belirtilen tüm güvenlik önlemlerinin alınıp alınmadığını kontrol eder.* |
+| ***I.2.3*** | *Mekatronik ürünlerin ve mekatronik üretim sistemlerinin sökme ve taşıma işlemlerinin talimatlara uygun olarak yapılmasını sağlar ve kontrol eder.* |
+| ***I.2.4*** | *Mekatronik ürünlerin ve mekatronik üretim sistemlerinin kurma ve devreye alma işlemlerinin talimatlara uygun olarak yapılmasını sağlar ve kontrol eder.* |
+| ***I.2.5*** | *Fonksiyon testlerini yapar veya yapılmasını sağlar.* |
+| ***I.2.6*** | *Yer değiştirmenin planlanan sürede yapılmasını sağlar.* |
+| ***I.2.7*** | *Kontrollerle ilgili kayıtları tutar, ilgili raporları hazırlar, düzeltici ve önleyici faaliyetleri gerçekleştirir.* |
+
+| --- | --- | --- | --- | --- | --- |
+| ***Görevler*** | | ***İşlemler*** | | ***Başarım Ölçütleri*** | |
+| ***Kod*** | ***Adı*** | ***Kod*** | ***Adı*** | ***Kod*** | ***Açıklama*** |
+| ***J*** | *Mekatronik ürün ve mekatronik üretim sistemlerinin bakım, onarım ve revizyon süreçlerini yönetmek* | ***J.1*** | *Bakım, onarım ve revizyon süreci ile ilgili dokümanları hazırlamak* | ***J.1.1*** | *Bakım, onarım ve revizyon talimatlarını hazırlar.* |
+| ***J.1.2*** | *Bakım planlarını ve şemalarını hazırlar.* |
+| ***J.1.3*** | *Revizyon planlarını ve şemalarını hazırlar.* |
+| ***J.1.4*** | *Bakım, onarım ve revizyon sürecinde kullanılan dokümanların güncelliğini kontrol eder ve güncel olmasını sağlar.* |
+| ***J.2*** | *Bakım, onarım ve revizyon süreçlerini kontrol etmek* | ***J.2.1*** | *Bakım, onarım ve revizyon sırasında kullanılan ölçme cihazlarının uygunluğunu kontrol eder.* |
+| ***J.2.2*** | *Bakım, onarım ve revizyon süreçlerinde talimatlarda belirtilen güvenlik önlemlerinin alınıp alınmadığını kontrol eder.* |
+| ***J.2.3*** | *Mekatronik ürün ve mekatronik üretim sistemlerinin bakımlarının ve onarımlarının talimatlara uygun olarak yapılmasını sağlar ve kontrol eder.* |
+| ***J.2.4*** | *Mekatronik ürün ve mekatronik üretim sistemlerinde planlanan revizyonların yapılmasını sağlar ve kontrol eder.* |
+| ***J.2.5*** | *Bakım, onarım ve revizyonda tespit edilen uygunsuzluklarla ilgili verileri toplar.* |
+| ***J.2.6*** | *Uygunsuzluğu tanımlar ve giderilmesi için düzeltici ve önleyici faaliyetleri gerçekleştirir.* |
+| ***J.2.7*** | *Bakım, onarım ve revizyonla ilgili kayıtları tutar, raporları hazırlar.* |
+| ***J.3*** | *Yedek parça stokunu yönetmek* | ***J.3.1*** | *Kritik yedek parça stok listesini hazırlar.* |
+| ***J.3.2*** | *Yedek parça stok deposunu liste ile karşılaştırır veya karşılaştırılmasını sağlar ve eksikleri tespit eder.* |
+| ***J.3.3*** | *Eksik olan yedek parçaların malzeme sağlayıcı listesine göre tedarik edilmesini sağlar.* |
+
+| --- | --- | --- | --- | --- | --- |
+| ***Görevler*** | | ***İşlemler*** | | ***Başarım Ölçütleri*** | |
+| ***Kod*** | ***Adı*** | ***Kod*** | ***Adı*** | ***Kod*** | ***Açıklama*** |
+| ***K*** | *Mesleki gelişim faaliyetlerini yürütmek* | ***K.1*** | *Eğitim çalışmalarını organize etmek* | ***K.1.1*** | *Eğitim ihtiyaçlarını belirler.* |
+| ***K.1.2*** | *Eğitimleri organize eder ve gerçekleşmesini sağlar.* |
+| ***K.1.3*** | *Eğitimlerin etkinliğini ve verimliliğini denetler.* |
+| ***K.1.4*** | *Planlanan eğitim çalışmalarına katılır.* |
+| ***K.1.5*** | *Mesleği ile ilgili yenilikleri takip eder ve öğrenir.* |
+| ***K.2*** | *Astlarına, yardımcı elemanlara ve diğer çalışanlara mesleki ve teknik eğitimler vermek* | ***K.2.1*** | *Bilgi ve deneyimlerini birlikte çalıştığı kişilere aktarır, eğitimleri uygular.* |
+| ***K.2.2*** | *Ekip üyelerinin gelişimi için gerekli çalışmaları yapar.* |
+| ***K.3*** | *Son kullanıcı eğitimi vermek* | ***K.3.1*** | *Son kullanıcı eğitim programını yapar.* |
+| ***K.3.2*** | *Makine başında talimatlara uygun eğitimi son kullanıcıya verir.* |
+
+* 1. ***Kullanılan Araç, Gereç ve Ekipman***
+
+1. *Antistatik (ESD) ekipman (topraklama kablosu, bilezik, önlük, masa örtüsü vb.)*
+2. *Bağlama elemanları (cıvata, somun, vida, perçin vb.)*
+3. *Bakım onarım katalogları*
+4. *Bezler ve emici malzemeler*
+5. *Bilgisayar ve bilgisayar yazılımları*
+6. *Çeşitli anahtar takımları*
+7. *Elektrikli el aletleri*
+8. *Fener*
+9. *Form çeşitleri*
+10. *Hidrolik el aletleri*
+11. *İkaz levhaları*
+12. *İletişim cihazları*
+13. *Kaldırma ve taşıma ekipmanı*
+14. *Kaynak makinesi*
+15. *Kırtasiye malzemeleri*
+16. *Kişisel koruyucu donanım ( baret, koruyucu burunlu ayakkabı, eldiven, gaz maskesi, kulak tıkacı, siperlik, koruyucu gözlük, toz maskesi, koruyucu elbise gibi)*
+17. *Mekanik el aletleri*
+18. *Merdiven*
+19. *Pnömatik el aletleri*
+20. *Su terazisi*
+21. *Şablon çeşitleri*
+22. *Teknik çizim ve dokümanlar*
+23. *Temel el aletleri*
+24. *Temizlik malzemeleri*
+25. *Test ve ölçü aletleri*
+    1. ***Bilgi ve Beceriler***
+26. *Acil durum bilgisi*
+27. *Analitik düşünme yeteneği*
+28. *Araç, gereç ve ekipman kullanım bilgi ve becerisi*
+29. *Atıkların kaynakta doğru ayrılması, geri dönüşüm faaliyetleri bilgisi*
+30. *Basit kaynak yapma bilgi ve becerisi*
+31. *Bilgisayar ve yazılım kullanım bilgi ve becerisi*
+32. *Çalışma ve kontrol prosedürleri bilgisi*
+33. *Çevre koruma yöntemleri bilgisi*
+34. *Devre şemaları okuma bilgisi*
+35. *Doğal kaynakların (su, elektrik, doğalgaz, hammaddeler vb.) etkin kullanımı bilgisi*
+36. *Ekip içinde çalışma becerisi*
+37. *Ekipman, malzeme koruma ve temizlik bilgisi*
+38. *El aletleri ile güvenli çalışma bilgi ve becerisi*
+39. *El becerisi*
+40. *El ve göz ile muayene esasları bilgisi*
+41. *Elektrik bilgisi*
+42. *Elektrohidrolik bilgisi*
+43. *Elektromekanik bilgisi*
+44. *Elektronik bilgisi*
+45. *Elektropnömatik bilgisi*
+46. *Elleçleme, taşıma ve sabitleme donanımını güvenli şekilde kullanım bilgisi*
+47. *ESD Bilgisi*
+48. *Hidrolik bilgisi*
+49. *Hijyen bilgisi*
+50. *İlkyardım bilgisi*
+51. *İş geliştirme bilgisi*
+52. *İş organizasyonu bilgi ve becerisi*
+53. *İş sağlığı ve güvenliği bilgisi*
+54. *İşyeri çalışma talimatları bilgisi*
+55. *Kalibrasyon ve doğrulama bilgisi*
+56. *Kalite dokümantasyonu, teknik spesifikasyonlar bilgisi*
+57. *Kalite kontrol prensipleri bilgisi*
+58. *Kalite yönetim sistemi bilgisi*
+59. *Karar verme yeteneği*
+60. *Kimyasal maddelerle güvenli çalışma bilgisi*
+61. *Kriz yönetimi becerisi*
+62. *Lehimcilik bilgi ve becerisi*
+63. *Maliyet hesabı yapma bilgi ve becerisi*
+64. *Malzeme bilgisi*
+65. *Mekanik bilgisi*
+66. *Mekatronik sistem tasarım yapma bilgi ve becerisi*
+67. *Mesleki matematik bilgisi*
+68. *Mesleki terim bilgisi*
+69. *Mesleki yabancı dil bilgisi*
+70. *Müşteri ile iletişim kurma becerisi*
+71. *Organizasyon bilgi ve becerisi*
+72. *Öğrenme, öğretme ve kendini geliştirme becerisi*
+73. *Ölçme ve kontrol bilgisi*
+74. *Ölçme ve kontrol cihazlarının kullanımı ve korunması ile ilgili bilgi ve beceri*
+75. *Ölçü aletlerinin kullanımı ve korunması bilgisi*
+76. *Planlama bilgi ve becerisi*
+77. *Pnömatik bilgisi*
+78. *Proje yönetimi bilgisi*
+79. *Raporlama bilgi ve becerisi*
+80. *Risk analizi yapma bilgi ve becerisi*
+81. *Sektöre ve işyerine özel ulusal ve uluslararası talimatlar ve standartlar bilgisi*
+82. *Sistematik arıza arama bilgi ve becerisi*
+83. *Standart ölçüler bilgisi*
+84. *Takım tezgahlarını kullanma bilgi ve becerisi*
+85. *Talimat hazırlama becerisi*
+86. *Teknik dokümanları hazırlama bilgi ve becerisi*
+87. *Teknik dokümanları okuma ve anlama bilgi ve becerisi*
+88. *Temel çalışma mevzuatı bilgisi*
+89. *Yangın önleme, yangınla mücadele, acil durum ve tahliye bilgisi*
+90. *Yazılı ve sözlü iletişim yeteneği*
+91. *Yazılım geliştirme, yedekleme ve yükleme bilgi ve becerisi*
+92. *Yönetim bilgi ve becerisi*
+93. *Zamanı iyi kullanma becerisi*
+    1. ***Tutum ve Davranışlar***
+94. *Acil ve stresli durumlarda soğukkanlı ve sakin olmak*
+95. *Amirlerine doğru ve zamanında bilgi aktarmak*
+96. *Beraber çalıştığı kişileri yönlendirmek ve motive etmek*
+97. *Bilgi ve tecrübesi dahilinde karar vermek*
+98. *Çevre, kalite ve İSG mevzuatında yer alan düzenlemeleri benimsemek*
+99. *Detaylara özen göstermek*
+100. *Eğitmeye ve öğretmeye istekli olmak*
+101. *Gerekli ve acil durumlarda donanımın çalışmasını durdurmak*
+102. *İş disiplinine sahip olmak*
+103. *İşletme kaynaklarının kullanımı ve geri kazanım konusunda duyarlı olmak*
+104. *İşyeri çalışma prensiplerine uymak*
+105. *İşyerine ait araç, gereç ve ekipmanın kullanımına ve korunmasına özen göstermek*
+106. *Kendi ve diğer kişilerin güvenliğini gözetmek*
+107. *Mesleği ile ilgili etik kurallara uymak*
+108. *Mesleki gelişim için araştırmaya istekli olmak*
+109. *Olumsuz çevresel etkileri belirlemek*
+110. *Programlı ve düzenli çalışmak*
+111. *Risk faktörleri konusunda duyarlı davranmak*
+112. *Sorumluluklarını bilmek ve zamanında yerine getirmek*
+113. *Süreç kalitesine özen göstermek*
+114. *Talimat ve kılavuzlara uymak*
+115. *Tehlike durumlarını algılayıp değerlendirmek ve ilgilileri bilgilendirmek*
+116. *Temizlik, düzen ve işyeri tertibine özen göstermek*
+117. *Yetkisinde olmayan uygunsuzluklar hakkında ilgilileri bilgilendirmek*
+118. *Zamanı verimli bir şekilde kullanmak*
+
+***4. ÖLÇME, DEĞERLENDİRME VE BELGELENDİRME***
+
+*Mekatronik Sistem Uzmanı (Seviye 6). meslek standardını esas alan ulusal yeterliliklere göre belgelendirme amacıyla yapılacak ölçme ve değerlendirme, gerekli çalışma şartların sağlandığı ölçme ve değerlendirme merkezlerinde yazılı ve/veya sözlü teorik ve uygulamalı olarak gerçekleştirilecektir.*
+
+*Ölçme ve değerlendirme yöntemi ile uygulama esasları bu meslek standardına göre hazırlanacak ulusal yeterliliklerde detaylandırılır. Ölçme ve değerlendirme ile belgelendirmeye ilişkin işlemler Mesleki Yeterlilik, Sınav ve Belgelendirme Yönetmeliği çerçevesinde yürütülür.*
+
+1. Mesleğin yeterlilik seviyesi, sekizli (8) seviye matrisinde seviye (6) olarak belirlenmiştir. [↑](#footnote-ref-2)

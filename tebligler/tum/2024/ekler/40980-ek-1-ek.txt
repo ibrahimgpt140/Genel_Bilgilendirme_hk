@@ -1,0 +1,2004 @@
+KAYNAK: https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/9.5.40980-Ek.zip
+ADI: ULUSAL MESLEK STANDARTLARINA DAİR TEBLİĞ (TEBLİĞ NO: 2024/28) — EK: Ekleri görmek için tıklayınız
+ANA BELGE: tebligler/tum/2024/40980-ulusal-meslek-standartlarina-dair-teblig-teblig-no-2024-28.txt
+TÜR: Tebliğ (diğer) eki
+RESMÎ GAZETE: 15.09.2024 / 32663
+ALINMA: 22.12.2026
+DÖNÜŞTÜRME: arşiv içeriği (unar); şekil ve biçim için kaynak dosyaya bakınız
+DOSYA SHA-256: 6970baea1f6aa5567753cb25a8a13dc88047d6973dacb0c72ee44f657b76403b
+
+[Dosya: Ek-1.docx]
+
+Ek-1
+
+              OTOMASYON BAKIMCISI (SEVİYE 5) ULUSAL MESLEK STANDARDI
+
+
+    Meslek:                                         OTOMASYON BAKIMCISI
+
+
+
+
+    Seviye:                                         51
+
+
+
+
+    Referans Kodu:
+                                                    24UMS0822-5
+
+
+
+
+    Standardı Hazırlayan Kuruluş(lar):
+                                                    Türkiye Metal Sanayicileri Sendikası (MESS)
+
+
+
+
+    Standardı Doğrulayan Sektör
+                                                    MYK Elektrik Elektronik Sektör Komitesi
+    Komitesi:
+
+
+
+
+    MYK Yönetim Kurulu Onay Tarih/
+    Sayı:                                           31.7.2024 tarih ve 2024/149 sayılı Karar
+
+
+
+
+    Resmî Gazete Tarih/Sayı:                        15/9/2024 – 32663
+
+
+
+                             TERİMLER, SİMGELER VE KISALTMALAR
+1
+    Mesleğin yeterlilik seviyesi, 8 seviyeli Türkiye Yeterlilikler Çerçevesine göre seviye 5 olarak belirlenmiştir.
+
+
+
+© Meslekî Yeterlilik Kurumu, 2024                                                                   Sayfa 1
+
+Otomasyon Bakımcısı (Seviye 5)                                        24UMS0822-5/ 31/7/2024 / 00
+Ulusal Meslek Standardı                                          Referans Kodu / Onay Tarihi / Rev. No
+
+ ACİL DURUM: İş yerinin tamamında veya bir kısmında meydana gelebilecek yangın, patlama,
+ tehlikeli kimyasal maddelerden kaynaklanan yayılım, doğal afet gibi acil müdahale, mücadele,
+ ilkyardım veya tahliye gerektiren olayları,
+
+ ALGORİTMA: Bir işi yapmak için tanımlanmış işlemler kümesini,
+
+ ANALOG MODÜL: Analog sinyalleri işleyen modülü,
+
+ ANALOG SİNYAL: Zamana bağlı olarak yönü ve şiddeti değişen sürekli sinyali,
+
+ ÇEVRE KORUMA: Çalışmalarda, çevreye zarar vermeyen malzemeleri veya süreçleri kullanmayı
+ veya zararlı atıkların uygun şekilde bertaraf edilmesini,
+
+ DEVRE ŞEMASI: Bir sistemi oluşturan ekipmanın birbirleri ile olan bağlantılarını gösteren çizimi,
+
+ DEVREYE ALMAK: Kurulumu yapılmış olan otomasyon sisteminin tanımlanmış tüm
+ fonksiyonlarını yerine getirecek şekilde çalışmasını sağlamayı,
+
+ DİJİTAL SİNYAL: Sayısal olarak işlenebilen kesintili sinyali,
+
+ ELEKTROMEKANİK: Elektrikli unsurlar ile çalışması sağlanan ve kumanda edilen mekanik
+ sistemleri,
+
+ ENERJİ VERİMLİLİĞİ: Makine ve donanımların daha az enerji kullanılarak çalışmalarını
+ sağlamak amacıyla alınan önlemleri,
+
+ ENSTRÜMAN: Hız, ivme, eğim, basınç, sıcaklık gibi nicelikleri elektrik sinyallerine çeviren ve elde
+ edilen sonuçları hidrolik ve pnömatik sistemler yardımıyla mekanik harekete çeviren cihazı,
+
+ ESD (ELEKTRO STATİK DEŞARJ): Farklı gerilim potansiyeline sahip iki cisim arasında,
+ sürtünme veya ayrılma sonucu meydana gelen elektrik yük alışverişini,
+
+ FONKSİYON TESTİ: Sistemin tanımlanmış işlevlerinin kontrolü için yapılan testleri,
+
+ GERİ KAZANIM: Malzemeleri doğrudan veya işlemden geçirdikten sonra tekrar kullanıma
+ sunmayı ve ilgili süreçleri yönetmeyi,
+
+ HİDROLİK: Basınçlı sıvılar vasıtasıyla gücün iletimi, kontrolü ve kullanımı ile ilgili teknolojiyi,
+
+ ISCO: Uluslararası Standart Meslek Sınıflamasını,
+
+ İSG: İş Sağlığı ve Güvenliğini,
+
+ KALİBRASYON: Doğruluğundan emin olunan (izlenebilirliği sağlanmış) referans ölçüm cihazı ile
+ doğruluğundan emin olunamayan bir ölçüm cihazını mukayese ederek ölçüm sonuçlarını raporlama
+ işlemini,
+
+
+
+
+ © Meslekî Yeterlilik Kurumu, 2024                                                      Sayfa 2
+
+Otomasyon Bakımcısı (Seviye 5)                                           24UMS0822-5/ 31/7/2024 / 00
+Ulusal Meslek Standardı                                             Referans Kodu / Onay Tarihi / Rev. No
+
+ KESTİRİMCİ BAKIM: Periyodik gözlem, muayene ve kayıt sistemiyle makine, parça ve
+ donanımın bakım/onarım gereksinimlerinin belirlendiği bakımı,
+
+ KİŞİSEL KORUYUCU DONANIM: Çalışanı, yürütülen işten kaynaklanan, sağlık ve güvenliği
+ etkileyen bir veya birden fazla riske karşı koruyan, çalışan tarafından giyilen, takılan veya tutulan, bu
+ amaca uygun olarak tasarımı yapılmış tüm alet, araç, gereç ve cihazları,
+
+ KLEMENS: İletkenleri birbirine tutturmaya yarayan gereci,
+
+ KLİPS / KELEPÇE: Metal ya da plastik malzemeden yapılmış bağlantı elemanını,
+
+ KONDANSATÖR: Bir yalıtkan malzemenin iki metal tabaka arasına yerleştirilmesiyle oluşturulan,
+ içinde akımsız elektrik yükü biriktirilen cihazı,
+
+ KORUYUCU BAKIM: Yapılan incelemeler sonucu belirlenen bir bakım programının periyodik
+ olarak uygulandığı ve bakım anlarında gerekli onarım faaliyetlerinin gerçekleştirildiği bakımı,
+
+ KUMANDA DEVRESİ: Sistemin istenildiği şekilde çalışmasını sağlayan devreyi,
+
+ LADDER DİYAGRAMI: Basamak biçiminde yapılan elektriksel hat çizimini,
+
+ ONARIM/ARIZA GİDERME: İlgili makine, donanım, alet ya da sistemlerde meydana gelen
+ arızaların tespit edilmesini ve giderilmesini ifade eden işlemler bütününü,
+
+ OTOMASYON: İşlerin tanımlanmış bir akışa göre gerektiğinde insan denetiminde makineler
+ ve/veya sistemler tarafından otomatik olarak yapılmasını,
+
+ OTONOM BAKIM: Makineleri ve donanımları çalıştıran veya kullanan işçilerin özel bir bakımcılık
+ bilgisi olmaksızın yapabilecekleri türden bakım çalışmalarını,
+
+ OPERATÖR PANELİ: İzleme ve değişkenlerin/verilerin değiştirildiği kontrol birimini,
+
+ ÖNLEYİCİ BAKIM: Tesis ve donanımın belirli bir programa göre arıza oluşma koşulu
+ aranmaksızın yapılan bakımını,
+
+ PANO: Bir sistemin çalışması için elektriksel aygıtların içinde olduğu kutuyu/dolabı,
+
+ PARAMETRE LİSTESİ: Elektronik bir ürünün kumanda ettiği sistemin çalışma şeklini belirleyen
+ değerleri,
+
+ PLC (PROGRAMMABLE LOGIC CONTROLLER): Programlanabilir mantıksal denetleyiciyi,
+
+ PROJE: Bir ekibin, özgün bir otomasyon ürünü veya özgün bir otomasyon üretim sistemini
+ gerçekleştirmek üzere, başlangıcı ve bitişi belirli bir süre ve sınırlı bir finansman içinde, birtakım
+ kaynaklar kullanarak, müşteri memnuniyetini, kaliteyi ve olası riskleri yönetmek koşuluyla,
+ tanımlanmış teknik ve ticari hedefler doğrultusunda özgün bir planı başlatma, yürütme, kontrol etme
+ ve sonuca bağlama sürecini,
+
+
+
+
+ © Meslekî Yeterlilik Kurumu, 2024                                                         Sayfa 3
+
+Otomasyon Bakımcısı (Seviye 5)                                       24UMS0822-5/ 31/7/2024 / 00
+Ulusal Meslek Standardı                                         Referans Kodu / Onay Tarihi / Rev. No
+
+ PROSES: Olguların ya da olayların, belli bir taslağa uygun ve belli bir sonuca varacak biçimde
+ düzenlenmesini,
+
+ RAMAK KALA OLAY: İş yerinde meydana gelen, çalışan, iş yeri ya da ekipmanını zarara uğratma
+ potansiyeli olduğu halde zarara uğratmayan olayı,
+
+ RİSK: Tehlikeden kaynaklanacak kayıp, yaralanma ya da başka zararlı sonuç meydana gelme
+ ihtimalini,
+
+ SAPMA: Cihaz üzerindeki standart değerle ölçülen değer arasındaki farkı,
+ SİGORTA: Aşırı akıma karşı devreyi koruyan ekipmanı,
+ SÜRDÜRÜLEBİLİRLİK STRATEJİSİ: İşletmenin gerek mevzuat gerekse çıkarımları ile
+ belirlediği sürdürülebilirlik politikalarına ilişkin yol haritasını,
+
+ RİSK DEĞERLENDİRMESİ: İş yerinde var olan ya da dışarıdan gelebilecek tehlikelerin
+ belirlenmesi, bu tehlikelerin riske dönüşmesine yol açan faktörler ile tehlikelerden kaynaklanan
+ risklerin analiz edilerek derecelendirilmesi ve kontrol tedbirlerinin kararlaştırılması amacıyla
+ yapılması gereken çalışmaları,
+
+ RÖLE: Elektromekanik devre açma kapama elemanını,
+
+ SAYICI: Kumanda işleminde sayma yapan devre elemanını,
+
+ SİNYAL LİSTESİ: Girişlerin ve çıkışların anlamlı bir şekilde sıralandığı listeyi,
+
+ SICAK TEST: Bir elektrik devresinin enerji verilerek kontrol edilmesini,
+
+ SOĞUK TEST: Bir elektrik devresinin enerji verilmeden önce, direnç ölçen ölçü aletiyle kontrol
+ edilmesini,
+
+ TEHLİKE: İşyerinde var olan ya da dışarıdan gelebilecek, çalışanı veya işyerini etkileyebilecek
+ zarar veya hasar verme potansiyelini,
+
+ TOLERANS: Bir ölçüyle ilgili kabul edilebilir sınır değerlerini,
+
+ ifade eder.
+
+
+
+
+ © Meslekî Yeterlilik Kurumu, 2024                                                     Sayfa 4
+
+Otomasyon Bakımcısı (Seviye 5)                                    24UMS0822-5/ 31/7/2024 / 00
+Ulusal Meslek Standardı                                      Referans Kodu / Onay Tarihi / Rev. No
+
+ 1. GİRİŞ
+
+ Otomasyon Bakımcısı (Seviye 5) Ulusal Meslek Standardı 19/10/2015 tarihli ve 29507 sayılı Resmî
+ Gazete‘de yayımlanan Ulusal Meslek Standartlarının ve Ulusal Yeterliliklerin Hazırlanması
+ Hakkında Yönetmelik ve 27/11/2007 tarihli ve 26713 sayılı Resmî Gazete’de yayımlanan Mesleki
+ Yeterlilik Kurumu Sektör Komitelerinin Kuruluş, Görev, Çalışma Usul ve Esasları Hakkında
+ Yönetmelik hükümlerine göre MYK’nın görevlendirdiği Türkiye Metal Sanayicileri Sendikası
+ (MESS) tarafından hazırlanmış, sektördeki ilgili kurum ve kuruluşların görüşleri alınarak
+ değerlendirilmiş ve MYK Elektrik ve Elektronik Sektör Komitesi tarafından incelendikten sonra
+ MYK Yönetim Kurulunca onaylanmıştır.
+
+
+
+
+ © Meslekî Yeterlilik Kurumu, 2024                                                  Sayfa 5
+
+Otomasyon Bakımcısı (Seviye 5)                                           24UMS0822-5/ 31/7/2024 / 00
+Ulusal Meslek Standardı                                             Referans Kodu / Onay Tarihi / Rev. No
+
+ 2. MESLEK TANITIMI
+
+ 2.1. Meslek Tanımı
+ Otomasyon Bakımcısı (Seviye 5), iş sağlığı ve güvenliği ile çevre koruma önlemlerini uygulayarak
+ kalite gereklilikleri çerçevesinde, entegre veya ayrışık çalışan kontrol ve otomasyon sistemlerinin
+ bakımı, onarımı ve kontrolünü gerçekleştiren kişilerdir. Bakım ve onarım çalışmaları esnasında
+ meydana gelen/gelebilecek arızaların belirlenmesi, bu arızaların nedenlerinin bulunarak giderilmesi
+ ve üretim sürekliliğinin sağlanması amacıyla söz konusu sistemlerin mümkün olan en uzun süre için
+ verimli bir şekilde çalışmalarının sağlanması esastır. Bu işlemler sırasında kontrol ve otomasyon
+ sistemlerinin üzerinde ölçüm ve kontroller yapma, ayarlama, bakım, onarım ve arıza giderme gibi
+ işlemler uygun bilgi ve beceriler kullanılarak sağlanır.
+
+ Otomasyon Bakımcısı, genel nezaret altında gerçekleştirdiği bakım işlemlerinde, yaptığı işlemlerin
+ doğruluğundan, zamanlamasından ve kalitesinden sorumludur. İşlemlerin yapılmasında iş
+ talimatlarına uygun olarak çalışır ve sorumluluk alanı dışında kalan arızaları ve hataları ilgili kişilere
+ bildirir. İşlemleri tamamlanan makine, alet, donanım ya da sistemlerin uygun şekilde çalışması ve
+ birlikte çalışılan diğer kişilerin emniyetinin sağlanması otomasyon bakımcısının sorumlulukları
+ arasında yer alır.
+
+
+
+ 2.2. Mesleğin Meslek Sınıflandırma Sistemlerindeki Yeri
+
+ ISCO 08: 3139 (Başka yerde sınıflandırılmamış işlem kontrol teknisyenleri)
+
+
+
+ 2.3. Mesleğe Yönelik Özel Düzenlemeler
+ 2872 sayılı Çevre Kanunu ve yürürlükteki alt mevzuatı.
+ 4857 sayılı İş Kanunu ve yürürlükteki alt mevzuatı.
+ 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu ve yürürlükteki alt mevzuatı.
+ 6331 sayılı İş Sağlığı ve Güvenliği Kanunu ve yürürlükteki alt mevzuatı.
+
+ Otomasyon Bakımcısı (Seviye 5)’in 6331 sayılı İş Sağlığı Güvenliği Kanununun 15 inci maddesi
+ gereğince sağlık gözetimine tabi tutulması; 17 nci maddesi gereğince gerekli İş Sağlığı ve Güvenliği
+ Eğitimini alması ve bunu belgelendirmesi gerekmektedir.
+
+
+
+ *Mesleğin icrasına yönelik İSG, Çevre ve diğer konulardaki mevzuata uyulması esastır.
+
+
+
+
+ © Meslekî Yeterlilik Kurumu, 2024                                                          Sayfa 6
+
+Otomasyon Bakımcısı (Seviye 5)                                            24UMS0822-5/ 31/7/2024 / 00
+Ulusal Meslek Standardı                                              Referans Kodu / Onay Tarihi / Rev. No
+
+ 2.4. Çalışma Ortamı ve Koşulları
+ Otomasyon sistemleri bakım işlemleri, otomasyon sistemlerine sahip işletmelerin açık ve kapalı
+ ortamlarında gerçekleşir. Çalışma ortamı ve koşulları sektörlere göre farklılıklar gösterse de
+ genellikle temiz, sağlıklı ve iş güvenliği kurallarına uygundur. Otomasyon Bakımcısı bakımı yapılan
+ sistemlerde çalışan operatörler ile birlikte ilgili alanda sorumu bakım yardımcıları ve şefler ile birlikte
+ çalışmaktadır.
+
+ Mesleğin icrası esnasında iş sağlığı ve güvenliği önlemlerini gerektiren kaza ve yaralanma riskleri
+ bulunmaktadır. Mesleğe yönelik olarak ortaya çıkabilecek risklerle kaynağında mücadele edilir ve
+ gerekli iş sağlığı ve güvenliği tedbirlerine uyularak bu riskler bertaraf edilebilir. Risklerin tamamen
+ ortadan kaldırılamadığı durumlarda işveren tarafından sağlanan uygun kişisel koruyucu donanım
+ kullanılarak çalışılır.
+
+
+
+
+ © Meslekî Yeterlilik Kurumu, 2024                                                           Sayfa 7
+
+ Otomasyon Bakımcısı (Seviye 5)                                                                                                                   24UMS0822-5 / 31/7/2024 / 00
+ Ulusal Meslek Standardı                                                                                                                      Referans Kodu / Onay Tarihi / Rev. No
+
+3. MESLEK PROFİLİ
+
+  3.1.     Görevler, İşlemler, Başarım Ölçütleri, Mesleki Bilgi ve Uygulama Becerileri
+
+   Görev      A. İş Sağlığı ve Güvenliği (İSG), Çevre Koruma, Kalite, Sürdürülebilirlik Gerekliliklerini Uygulamak
+
+   İşlemler                               Başarım Ölçütleri
+                                                                                                                                 Mesleki Bilgi ve Uygulama Becerileri
+   Kod        Açıklama                    Kod      Açıklama
+                                                 İş ortamında İSG ile ilgili önlemleri göz önünde bulundurarak, kendisini        1.  İş sağlığı ve güvenliği konusundaki yasal
+                                          A.1.1  ve çevresindekileri riske atmayacak şekilde prosedürlere uygun olarak               mevzuat ve işyeri kuralları,
+                                                 çalışır.                                                                        2. Kişisel koruyucu donanım (KKD) türleri,
+                                                 Yapılan işe ve risklere uygun uyarı ve işaret levhalarını talimatlara uygun         özellikleri ve seçim kriterleri,
+                                          A.1.2 olarak çalışma sahasına yerleştirip, iş alanının ve ilgili çalışanların          3. Araç, gereç ve ekipmanların güvenli kullanım
+                                                 güvenliğini sağlar.                                                                 talimatları,
+                                                 Çalışma ortamında iş süreçlerine göre uygun KKD’leri talimatlara uygun          4. Acil durum türleri ve acil durum talimatları,
+                                          A.1.3
+                                                 bir şekilde kullanarak çalışır.                                                 5. Sağlık ve güvenlik işaretleri,
+                                                 Kendisini ve çevresini etkileyeceğini gözlemlediği tehlike, risk ve ramak       6. Tehlikeli ve riskli durumlar,
+                                          A.1.4
+                                                 kala olayları yazılı ve/veya sözlü olarak ilgililere raporlar.                  7. Tehlikeli ve riskli durumlara karşı alınacak
+              İş ortamında İSG
+     A.1                                         Acil durum planında belirtilen hususlar dâhilinde alınan önleyici ve                önlemler,
+              önlemlerini uygulamak       A.1.5                                                                                  8. Çalışma ortamındaki risk ve tehlikeler ile
+                                                 sınırlandırıcı tedbirleri uygular.
+                                          A.1.6 İşyerinde İSG ile ilgili karşılaştığı acil durumları ilgili kişilere iletir.         bunları belirleme yöntem ve teknikleri,
+                                                 Çalışma ortamındaki risklerin belirlenmesi ve risk faktörlerinin                9. Çevre koruma mevzuat ve uygulama
+                                          A.1.7                                                                                      yöntemleri,
+                                                 azaltılması çalışmalarına katkıda bulunur.
+                                                 Tehlike oluşturan durumları saptayarak, bu durumları hızlı bir şekilde          10. Çevre korumaya yönelik işlemler ve alınan
+                                          A.1.8                                                                                      önlemler,
+                                                 ortadan kaldırmak üzere önlem alma çalışmalarına katkıda bulunur.
+                                                 Üzerinde işlem yapılacak kontrol ve otomasyon sistemine ve yapılan              11. Atıklar ve geri kazanılabilir materyallere
+                                          A.1.9                                                                                      yönelik işlemler,
+                                                 işleme özel acil durum prosedürlerini uygular.
+                                                 Acil çıkış veya kaçış ile ilgili deneyimleri ilgililerle ve iş arkadaşlarıyla   12. İş süreçlerinde kalite gereklilikleri
+                                          A.1.10                                                                                 13. Elektrostatik deşarj (ESD) bilgisi
+                                                 paylaşmak üzere yapılan periyodik çalışma ve tatbikatlarda görev alır.
+                                          A.2.1 İş süreçlerinde olası çevresel tehlike ve risklere karşı belirlenmiş
+              Çalışma ortamında çevre            önlemleri uygular.
+     A.2      koruma önlemlerini          A.2.2 İş süreçlerinde ortaya çıkan atıkların tasnifini ve bertarafını talimatlara
+                                                 göre gerçekleştirir.
+              uygulamak (devamı var)
+                                          A.2.3 Çalıştığı ortamdaki geri kazanılabilir materyallerin toplanmasına ve
+                                                 muhafazasına ilişkin belirlenen önlemleri uygular.
+
+
+  © Meslekî Yeterlilik Kurumu, 2024                                                                                                                                     Sayfa 8
+
+Otomasyon Bakımcısı (Seviye 5)                                                                                                                   24UMS0822-5 / 31/7/2024 / 00
+Ulusal Meslek Standardı                                                                                                                      Referans Kodu / Onay Tarihi / Rev. No
+
+  Görev      A. İş Sağlığı ve Güvenliği (İSG), Çevre Koruma, Kalite, Sürdürülebilirlik Gerekliliklerini Uygulamak
+
+  İşlemler                               Başarım Ölçütleri
+                                                                                                                               Mesleki Bilgi ve Uygulama Becerileri
+  Kod        Açıklama                    Kod     Açıklama
+                                                 Geri dönüşümü olan atıkların teslim işlemlerini talimatlara göre              14. Kalite sağlamadaki teknik prosedürler ve iş
+                                         A.2.4
+                                                 gerçekleştirir.                                                                   süreçleri,
+                                                 Gerçekleştirilen işlemler ile ilgili çevresel etkilerin doğru bir şekilde     15. Kontrol     süreçleri     ve    tespit   edilen
+                                         A.2.5                                                                                     uygunsuzluklar ile iyileştirme faaliyetleri.
+                                                 saptanması çalışmalarında görev alır.
+                                                                                                                               16. Kontrol ve otomasyon sistemlerinin üzerinde
+                                                 Çevre koruma gereklerine ve uygulamalarına yönelik periyodik
+                                         A.2.6                                                                                     yapılan ayarlar
+                                                 eğitimlere katılarak, çevre korumaya dönük tutum ve davranışları edinir.      17. Sürdürülebilirlik stratejileri ve entegre
+                                                 İş süreçlerinin uygulanması sırasında çevre etkilerini gözler ve zararlı          raporlama,
+                                         A.2.7
+                                                 sonuçların önlenmesi çalışmalarında görev alır.                               18. Enerji verimliliğine ilişkin uygulamalar,
+                                                 İşletme kaynaklarının daha verimli kullanımı için gerekli tespit ve           19. Yenilenebilir enerji,
+                                         A.2.8
+                                                 planlama çalışmalarında görev alır.                                           20. İklim değişikliği ve emisyon salınımları,
+                                                                                                                               21. Doğal kaynakların korunması
+                                         A.3.1   Yürütülen işlerde belirlenmiş kalite gerekliliklerine uygun olarak çalışır.   22. Su kaynaklarının korunması
+                                                 Gerçekleştirdiği çalışmalarla ilgili gerekli formları (kalite formu,
+                                         A.3.2
+                                                 fire/hata formu, ve benzeri.) doldurur.
+                                                 Kontrol sonuçlarına göre belirlediği ve yetkisi dâhilinde olan
+                                         A.3.3
+                                                 uygunsuzlukları giderir.
+                                                 Kontrol sonuçlarına göre yetkisi dâhilinde olmayan ve gideremediği
+             İş süreçlerinde kalite      A.3.4
+                                                 uygunsuzlukları amirine/ilgililere iletir.
+  A.3        gerekliliklerini
+                                                 İş süreçlerinin iyileştirilmesine yönelik görüş ve önerilerini amirine
+             uygulamak                   A.3.5
+                                                 iletir.
+                                                 Operasyon bazında çalışmaların kalitesini denetleme çalışmalarında
+                                         A.3.6
+                                                 görev alır.
+                                                 Kontrol ve otomasyon sistemlerinin üzerinde yapılan ayarların kullanım
+                                         A.3.7
+                                                 kılavuzlarına uygunluğunu denetler.
+                                                 Bakımı veya onarımı gerçekleştirilen kontrol ve otomasyon sistemlerinin
+                                         A.3.8
+                                                 teknik özelliklere uygunluğunu denetler.
+
+
+
+
+ © Meslekî Yeterlilik Kurumu, 2024                                                                                                                                     Sayfa 9
+
+Otomasyon Bakımcısı (Seviye 5)                                                                                                                  24UMS0822-5 / 31/7/2024 / 00
+Ulusal Meslek Standardı                                                                                                                     Referans Kodu / Onay Tarihi / Rev. No
+
+  Görev      A. İş Sağlığı ve Güvenliği (İSG), Çevre Koruma, Kalite, Sürdürülebilirlik Gerekliliklerini Uygulamak
+
+  İşlemler                               Başarım Ölçütleri
+                                                                                                                              Mesleki Bilgi ve Uygulama Becerileri
+  Kod        Açıklama                    Kod      Açıklama
+                                                  Sürdürülebilirlik stratejileri kapsamında oluşturulan politika ve eylem
+                                         A.4.1
+                                                  planı çerçevesinde çalışmalarını yürütür.
+                                                  Çalışma sürecinde kullanılan enerji, sarf malzemesi ve benzeri
+                                         A.4.2    kaynakların etkin, tasarruflu ve verimli bir şekilde kullanılmasına
+                                                  yönelik önlemleri alır/alınmasını sağlar.
+             Sürdürülebilirlik                    Çalışma sürecinde tüm süreçleri doğaya ve doğal kaynaklara zarar
+  A.4                                    A.4.3
+             stratejilerini uygulamak             vermeden yürütür.
+                                                  Çalışma sürecinde sürdürülebilirlik stratejileri kapsamında su tüketimini
+                                         A.4.4    etkin, tasarruflu ve verimli bir şekilde kullanılmasına yönelik önlemler
+                                                  alır/alınmasını sağlar.
+                                                  Sürdürülebilirlik stratejilerinin oluşturulması için çalışmalara katkıda
+                                         A.4.5
+                                                  bulunur.
+
+  Görev      B. İş organizasyonu ve ön hazırlık işlemlerini gerçekleştirmek
+
+  İşlemler                               Başarım Ölçütleri
+                                                                                                                                Mesleki Bilgi ve Uygulama Becerileri
+  Kod        Açıklama                    Kod      Açıklama
+
+                                                  İş yerinin yöntem, kural ve formatlarına uygun olarak iş emirlerini          1.   İş emri temini
+                                          B.1.1
+                                                  sistemden/ilgili birimden/amirinden alır.                                    2.   İş emrine göre iş ve personel planı
+    B.1      İş planlaması yapmak                                                                                              3.   Kayıt ve raporlama
+                                          B.1.2   İş emirlerine göre iş ve zaman planlaması yapar.
+                                          B.1.3                                                                                4.   İş süreçlerinde karşılaşılabilecek muhtemel
+                                                  İş planlamasına göre ekipler/personel arasında iş dağılımı yapar.
+                                                                                                                                    engeller
+    B.2      İş sürecinde kayıt ve        B.2.1   İş süreçlerinde kayıt ve raporlamaya yönelik prosedürleri uygular.           5.   Çalışanlara bakım ve onarımla ilgili
+             raporlama işlemlerini                                                                                                  yapılacak bilgilendirmeler ve eğitimler
+                                          B.2.2   Yapılan tüm işlemlerin teknik kayıtlarını uygun bir şekilde raporlar.
+             yürütmek                                                                                                     6.        Çalışma alanının özellikleri
+                                                  İş süreçleri sonunda, iş emirlerini talimatına göre kapatarak teslimini
+                                          B.2.3                                                                           7.        Çalışma alanındaki muhtemel olumsuz
+                                                  yapar.                                                                            koşullar
+                                          B.2.4   İş süreçlerinde kullanacağı ekipmanların kalibrasyon durumunu ve 8.               Çalışma alanının temizliği
+                                                  kayıtlarını kontrol eder.
+
+
+ © Meslekî Yeterlilik Kurumu, 2024                                                                                                                                   Sayfa 10
+
+Otomasyon Bakımcısı (Seviye 5)                                                                                                                  24UMS0822-5 / 31/7/2024 / 00
+Ulusal Meslek Standardı                                                                                                                     Referans Kodu / Onay Tarihi / Rev. No
+
+  Görev      B. İş organizasyonu ve ön hazırlık işlemlerini gerçekleştirmek
+
+  İşlemler                               Başarım Ölçütleri
+                                                                                                                                Mesleki Bilgi ve Uygulama Becerileri
+  Kod        Açıklama                    Kod      Açıklama
+
+                                                  İş süreçlerinde ve kontrollerde belirlediği noksanlık ve olası sorunları 9.      İş süreçlerinde kullanılan çalışma alet,
+                                          B.2.5
+                                                  rapor eder.                                                                      donanımları ve malzemeleri ve bunların
+                                                                                                                                   hazırlığı
+                                                  Çalışmaların kesintisiz ve uygun şekilde sürdürülmesi için, çalışılacak
+                                          B.3.1                                                                                10. Çalışma alet ve donanımlarının kontrolleri
+                                                  alanı inceleyerek çalışma noktalarının kapsamını belirler.
+                                                                                                                               11. İş süreçlerinde kullanılan cihazların bakım
+                                                  Çalışma kapsamına ve belirlenen özelliklerine göre, çalışma alanının             ve kalibrasyon işlemleri
+                                          B.3.2   emniyet açısından ve teknik bakımdan yapılacak işe uygun koşullara           12. Donanımların çalışma öncesi hazırlıklarıyla
+                                                  getirilmesini sağlar.                                                            ilgili işlem prosedürleri
+                                          B.3.3   Çalışma alanındaki olumsuz koşulların iyileştirilmesine katkıda bulunur.     13. Parça       ve    donanımlardaki     aşınma,
+                                                  Çalışma sonunda, çalışma alanını işin özelliklerine, etkisine ve bunlarla        deformasyon       ve    bozulma     türünden
+             Çalışma alanının             B.3.4                                                                                    olumsuzluklar ve olumsuzluklara karşı
+    B.3                                           ilgili yöntemlere göre temizleyerek düzenler.
+             özelliklerini belirlemek                                                                                              yapılacak işlemler
+                                                  Çalışanların sağlık ve güvenliğine zarar verebilecek maddelerin kullanımı
+                                          B.3.5   sırasında gereken özeni göstererek bu maddeleri belirlenmiş yerlerde
+                                                  uygun bir şekilde depolar.
+
+                                                  Çalışma tamamlandıktan sonra kullanılan makine ve ekipmanın
+                                          B.3.6
+                                                  kaldırılmasını ve temizlenmesini sağlar.
+
+   Görev     B. İş organizasyonu ve ön hazırlık işlemlerini gerçekleştirmek
+
+  İşlemler                               Başarım Ölçütleri
+                                                                                                                              Mesleki Bilgi ve Uygulama Becerileri
+   Kod       Açıklama                    Kod      Açıklama
+
+                                                  Yapılacak işleme göre kullanılacak malzemeleri, ilgili işlem formu ve       14. Donanımların genel durumlarıyla ilgili
+                                          B.4.1
+                                                  yöntemlerine uygun olarak hazırlar/hazırlatılmasını sağlar.                     prosedürler,
+             Gerekli çalışma alet ve
+                                                  Yapılacak işleme göre kullanılması gereken araç, gereç ve ekipmanı          15. Arızalı donanım ve parçalarla ilgili işlemler,
+    B.4      donanımları ile              B.4.2                                                                               16. Hata belirleme ve giderme süreçleri,
+             malzemeleri hazırlamak               belirler.
+                                                                                                                              17. Çalışma alet ve donanımlarının koruyucu
+                                          B.4.3   Yapılacak işleme göre kontrol ve muayene araç ve cihazlarını seçer.
+                                                                                                                                  bakım prosedürleri,Bakım/onarımı yapılacak
+
+
+ © Meslekî Yeterlilik Kurumu, 2024                                                                                                                                     Sayfa 11
+
+Otomasyon Bakımcısı (Seviye 5)                                                                                                                   24UMS0822-5 / 31/7/2024 / 00
+Ulusal Meslek Standardı                                                                                                                      Referans Kodu / Onay Tarihi / Rev. No
+
+                                                  Çalışma süresince kullanılacak araç, gereç, ekipman ve cihazların İSG            kontrol ve otomasyon sisteminin teknik
+                                          B.4.4
+                                                  kapsamında uygunluğunu kontrol eder.                                             özellikleri Kontrol ve otomasyon sistemleri
+                                                  Uygun olmayan parça veya malzeme alanını kontrol altında tutar ve ilgili     18. Temel üretim prosesleri
+                                          B.4.5                                                                                19. Ölçme ve kontrol yöntemleri,
+                                                  kişilere bilgilendirme yapar.
+                                                                                                                               20. Koruyucu bakım prosedürleri,
+                                                  İş süreçlerinde kullanacağı çalışma alet ve donanımlarının ön kontrolünü
+                                          B.5.1                                                                                21. Önleyici bakım prosedürleri,
+                                                  yaparak bakım ve kalibrasyon gereksinimlerini belirler.
+                                                                                                                               22. Kestirimci bakım prosedürleri,
+                                                  İş süreçlerinde kullanacağı çalışma alet ve donanımlarının bakım ve          23. Kusur belirleme ve giderme yöntemleri,
+                                          B.5.2
+             Çalışma alet ve                      kalibrasyon durumlarını takip eder.                                          24. Kontrol ve otomasyon sistemlerindeki olası
+             donanımlarının                       Çalışma alet ve donanımları ile araç ve gereçlerin çalışma öncesi ve             arıza çeşitleri.
+    B.5      kontrollerini ve koruyucu    B.5.3   sonundaki gerekli kontrollerini ve koruyucu bakımlarını ilgili talimatlara
+             ve talimatlı bakımlarını             göre yapar.
+             yapmak                               Çalışma alet ve donanımlarının genel durumu ile ilgili bilgilendirmeyi
+                                          B.5.4
+                                                  amirine/ilgililere prosedürlere uygun bir şekilde yapar.
+                                                  Çalışma alet ve donanımlarındaki deformasyon, uygunsuzluk ve arızaların
+                                          B.5.5
+                                                  ön tespitini yaparak bildirim prosedürlerini uygular.
+                                                  Bakımı/onarımı yapılacak kontrol ve otomasyon sistemlerinin kullanım
+                                          B.6.1
+             Bakımı/onarımı yapılacak             kılavuzlarını, teknik resimlerini ve devre şemalarını inceler.
+             kontrol ve otomasyon                 İlgili kontrol ve otomasyon sistemlerinin çalışma prensibini ve
+    B.6                                   B.6.2
+             sisteminin teknik                    teknolojilerini inceler.
+             özelliklerini incelemek              Bakımı/onarımı yapılacak kontrol ve otomasyon sistemlerinin kontrol ve
+                                          B.6.3
+                                                  bakım formlarını inceler.
+   Görev     B. İş organizasyonu ve ön hazırlık işlemlerini gerçekleştirmek
+
+  İşlemler                               Başarım Ölçütleri
+                                                                                                                               Mesleki Bilgi ve Uygulama Becerileri
+   Kod       Açıklama                     Kod     Açıklama
+
+                                                  Kontrol ve otomasyon sistemlerini kullanan operatörlerden sistemin
+                                          B.7.1
+                                                  çalışmasına dair bilgi alır.
+                                                  Kontrol ve otomasyon sistemlerinin performansını sistematik olarak
+                                          B.7.2
+             Bakım/onarım faaliyetleri            denetler.
+    B.7      öncesi işlemleri             B.7.3   Ölçülen değerleri teknik talimatlarda bulunan değerler ile karşılaştırır.
+             tamamlamak
+                                                  Sistemin çalıştığı ortamda iş güvenliğini etkileyecek olumsuzlukları
+                                          B.7.4
+                                                  denetler.
+                                          B.7.5   Ses, sıcaklık, koku ve kirlilik gibi durumların kontrolünü yapar.
+
+ © Meslekî Yeterlilik Kurumu, 2024                                                                                                                                    Sayfa 12
+
+Otomasyon Bakımcısı (Seviye 5)                                                                                              24UMS0822-5 / 31/7/2024 / 00
+Ulusal Meslek Standardı                                                                                                 Referans Kodu / Onay Tarihi / Rev. No
+
+                                     B.7.6   Kestirimci bakım amacıyla yapılan gözlemlere nezaret eder.
+
+                                     B.7.7   Önleyici bakım amacıyla yapılan gözlemlere nezaret eder.
+                                             Yetkili olmayan kişileri ve yabancı/tehlikeli maddeleri uzak tutmak gibi
+                                     B.7.8
+                                             çalışma ortamının güvenliğini sağlayacak önlemleri alır.
+                                             Bakım/Onarım yapılacak kontrol ve otomasyon sisteminin çalışmasını
+                                     B.7.9
+                                             kendi denetimi altında tutar.
+
+
+
+
+ © Meslekî Yeterlilik Kurumu, 2024                                                                                                            Sayfa 13
+
+Otomasyon Bakımcısı (Seviye 5)                                                                                                                   24UMS0822-5 / 31/7/2024 / 00
+Ulusal Meslek Standardı                                                                                                                      Referans Kodu / Onay Tarihi / Rev. No
+
+  Görev      C. Bakım faaliyetlerini gerçekleştirmek
+
+  İşlemler                                Başarım Ölçütleri
+                                                                                                                                 Mesleki Bilgi ve Uygulama Becerileri
+  Kod        Açıklama                     Kod     Açıklama
+
+                                                  Kontrol ve otomasyon sistemlerinde gerçekleştirilmesi gereken                  1.  Bakım planlarının oluşturulmasında görev
+                                          C.1.1
+                                                  bakımların takibini düzenli olarak yapar.                                          ve sorumluluklar,
+                                                  Kontrol ve otomasyon sistemlerinin geçmiş periyodik bakımlarına ilişkin        2. Bakım ve onarım ekibini işbaşı programları,
+                                          C.1.2   kayıtları, önerilen parça değişimleri, yaşanan aksaklıklar ve benzeri          3. Bakım ve onarıma ilişkin teknik
+                                                                                                                                     hesaplamalar,
+                                                  verileri inceler.
+             Kontrol ve otomasyon                                                                                                4. Bakım ve onarımda planları ile ilgili kayıt
+                                                  Kontrol ve otomasyon sistemlerinde yapılan incelemelere göre yapılacak
+    C.1      sistemlerinin bakım          C.1.3                                                                                      tutma,
+                                                  bakım işlemlerinin detaylarını belirler.                                       5. Bakım ve onarıma ilişkin eğitimlerin
+             planlarını takip etmek
+                                                  Bakım zamanı gelen kontrol ve otomasyon sistemlerinin bulunduğu                    verilmesi,
+                                          C.1.4
+                                                  birime bakım hakkında bilgi verir.                                             6. Yedek parça hazırlanması,
+                                          C.1.5   Tamamlanan ve gerçekleştirilecek bir sonraki bakımla ilgili kayıtları tutar.   7. İş öncesi güvenlik önlemlerinin alınması,
+                                                                                                                                 8. Kontrol ve otomasyon sistemlerinin bakım
+                                          C.1.6   Bakım planlarının oluşturulmasına destek verir.                                    ve onarımı,
+                                                                                                                                 9. Kontrol ve otomasyon sistemlerinde
+                                                  Gerekli kontrolleri yaparak, ilgili kontrol ve otomasyon sistemlerinin
+                                          C.2.1                                                                                      fonksiyonel kontrol ve testler,
+                                                  bakım talimatlarında belirtilen yedek parçalarını hazırlar.                    10. Ölçme ve kontrol yöntemleri,
+                                          C.2.2   Yapılacak bakım işlemleriyle ilgili güvenlik önlemlerini alır.                 11. Ölçüm sonuçlarına göre faaliyet planı,
+                                                                                                                                 12. Kontrol ve otomasyon sistemlerinin
+             Kontrol ve otomasyon                 İş talimatına göre ilgili kontrol ve otomasyon sistemlerinin bakımlarını           kalibrasyon işlemleri ve takibi,
+                                          C.2.3
+             sistemlerinin planlı bakım           yapar.                                                                         13. Koruyucu/önleyici/kestirimci bakım
+    C.2
+             faaliyetlerini                       Bakım esnasında tespit edilen uygunsuzlukları giderir/giderilmesini                prosedürleri,
+                                          C.2.4
+             gerçekleştirmek                      sağlar.                                                                        14. Elektronik bilgisi
+                                                  Bakımı yapılan kontrol ve otomasyon sistemlerinin talimatlarda belirtilen      15. Endüstriyel otomasyon bilgisi
+                                          C.2.5
+                                                  şekilde çalışıp çalışmadığını kontrol eder/edilmesini sağlar.                  16. Yazılım bilgisi
+                                                  Bakım sonucunda, çalışılmasının sakıncalı olduğu belirlenen arızalı            17. Bilişim ve ağ teknolojileri bilgisi
+                                          C.2.6
+                                                  sistem bileşenlerini üstlerine raporlar.
+
+
+
+
+ © Meslekî Yeterlilik Kurumu, 2024                                                                                                                                   Sayfa 14
+
+Otomasyon Bakımcısı (Seviye 5)                                                                                                                       24UMS0822-5 / 31/7/2024 / 00
+Ulusal Meslek Standardı                                                                                                                          Referans Kodu / Onay Tarihi / Rev. No
+
+  Görev      C. Bakım faaliyetlerini gerçekleştirmek
+
+  İşlemler                                 Başarım Ölçütleri
+                                                                                                                                      Mesleki Bilgi ve Uygulama Becerileri
+  Kod        Açıklama                      Kod     Açıklama
+
+                                                   Kontrol ve otomasyon sistemlerinde gerçekleştirilecek test ve ölçümlere
+                                           C.3.1
+                                                   yönelik teknik dokümantasyonu inceler.
+                                                   Kontrol ve otomasyon sistemlerinin özelliklerine göre ölçme metot ve
+                                           C.3.2
+                                                   aparatlarını belirler.
+                                                   Kontrol ve otomasyon sistemlerinin bakım talimatlarında belirtilen test ve
+                                           C.3.3
+                                                   ölçüm işlemlerini gerçekleştirir.
+             Kontrol ve otomasyon                  Talimat ve/veya kılavuzdaki değerler ile kıyaslama yaparak elde edilen
+                                           C.3.4
+             sistemlerinin fonksiyonel             ölçüm sonuçlarının uygunluğunu değerlendirir.
+    C.3                                            Ölçüm sonuçlarına göre tespit ettiği uygunsuzlukları ilgili talimatlara göre
+             kontrol, ölçüm ve             C.3.5
+             ayarlarını yapmak                     düzeltir.
+                                           C.3.6   Ölçüm sonuçlarına göre gerekli ayarları talimatlara uygun şekilde yapar.
+
+                                                   Kontrol ve otomasyon sistemlerinde yüklü işletim sistemi, yazılım veya
+                                           C.3.7
+                                                   programlara ait algoritmayı koddan veya arayüzlerden takip eder.
+                                                   Gerektiğinde kodda veya parametrelerde talimatlar çerçevesinde
+                                           C.3.8
+                                                   belirlenmiş sınırlar içerisinde değişiklik, güncelleme ve eklemeler yapar.
+                                                   Bakımı yapılan kontrol ve otomasyon sistemlerinin daha güvenli ve
+                                           C.4.1
+                                                   verimli çalışması için yapılacak değişikliklere ilişkin öneriler geliştirir.
+                                                   Bakımı yapılan kontrol ve otomasyon sistemleriyle ilgili kendisinin
+                                           C.4.2   geliştirdiği ya da diğer çalışanlardan gelen geliştirme önerilerini
+             Kontrol ve otomasyon
+                                                   amirlerine iletir.
+             sistemlerinde yapılması
+    C.4                                            İlgili değişiklik önerileri ile ilgili taslak çizimleri ve gerekli hesaplamaları
+             zorunlu olan değişiklikleri   C.4.3
+                                                   yapar.
+             gerçekleştirmek
+                                                   İlgili kontrol ve otomasyon sistemleriyle ilgili uygun görülen değişiklikler
+                                           C.4.4
+                                                   için gerekli hazırlıkları yapar.
+                                                   İlgili kontrol ve otomasyon sistemleri üzerinde uygun görülen
+                                           C.4.5
+                                                   değişiklikleri gerçekleştirir.
+    C.5      Kontrol ve otomasyon          C.5.1   Bakımı yapılan kontrol ve otomasyon sistemlerinin teknik/fonksiyonel
+             sistemlerinin kalibrasyon             özelliklerine göre olması gereken sistemsel değerlerini tespit eder.
+
+ © Meslekî Yeterlilik Kurumu, 2024                                                                                                                                       Sayfa 15
+
+Otomasyon Bakımcısı (Seviye 5)                                                                                                          24UMS0822-5 / 31/7/2024 / 00
+Ulusal Meslek Standardı                                                                                                             Referans Kodu / Onay Tarihi / Rev. No
+
+  Görev      C. Bakım faaliyetlerini gerçekleştirmek
+
+  İşlemler                                 Başarım Ölçütleri
+                                                                                                                         Mesleki Bilgi ve Uygulama Becerileri
+  Kod        Açıklama                      Kod     Açıklama
+
+                                                   Tespitlerine göre mevcut ve referans değerlerini karşılaştırarak ve
+                                           C.5.2
+             ve doğrulama ihtiyaçlarının           kalibrasyon tarihlerini gözeterek kalibrasyon ihtiyacını belirler.
+             giderilmesini sağlamak
+                                           C.5.3   Belirlediği kalibrasyon ihtiyacını ilgili birime/görevliye iletir.
+
+
+
+
+ © Meslekî Yeterlilik Kurumu, 2024                                                                                                                          Sayfa 16
+
+Otomasyon Bakımcısı (Seviye 5)                                                                                                                24UMS0822-5 / 31/7/2024 / 00
+Ulusal Meslek Standardı                                                                                                                   Referans Kodu / Onay Tarihi / Rev. No
+
+  Görev      D. Arıza Giderme Faaliyetlerini Gerçekleştirmek
+
+  İşlemler                              Başarım Ölçütleri
+                                                                                                                            Mesleki Bilgi ve Uygulama Becerileri
+  Kod        Açıklama                   Kod     Açıklama
+
+                                                Kontrol ve otomasyon sistemlerindeki arızalar hakkında ilgili kişilerden     1. Bakım ve onarım ekibini işbaşında yetiştirme
+                                        D.1.1
+                                                bilgi alır.                                                                  2. Bakım ve onarıma ilişkin teknik hesaplamalar
+                                                Arızalı kontrol ve otomasyon sistemlerinin projelerini ve/veya kullanma      3. Bakım ve onarım incelemesi
+                                        D.1.2                                                                                4. Proje ve katalog incelemesi
+                                                kılavuzlarını inceler.
+                                                                                                                             5. Kontrol ve otomasyon sistemlerinin
+                                                Arızalı kontrol ve otomasyon sistemlerini fiziki olarak inceleyerek
+                                        D.1.3                                                                                   fonksiyonel kontrol ve testleri
+             Kontrol ve otomasyon               değerlendirir.
+                                                                                                                             6. Arıza belirleme ve giderme yöntemleri
+    D.1      sistemlerindeki arızayı            İlgili akış şemalarını veya fonksiyon diyagramlarını okuyarak ve takip       7. Kontrol ve otomasyon sistemlerinde meydana
+             tespit etmek               D.1.4   ederek ve olasılıkları kontrol ederek kontrol ve otomasyon                      gelen olası arızalar
+                                                sistemlerindeki arızayı tespit eder.                                         8. Arıza özelliğine göre yapılan fonksiyonel test
+                                                Tespit edilen arızalarla ilgili kök neden analizi yaparak arızaların            ve ölçümler
+                                        D.1.5
+                                                nedenlerini tespit eder.                                                     9. Arızaların nedenleri ve kaynakları
+                                                Bu nedenleri ortadan kaldıracak çözüm yollarını geliştirerek, onarım         10.Bakım ve onarım birimi ile ilgili olmayan
+                                        D.1.6                                                                                   arızalar
+                                                hazırlığını yapar.
+                                                                                                                             11.Arıza giderme işlemleri
+                                                Arızalı sistem bileşenini talimatlara ve kullanım kılavuzlarına göre
+                                        D.2.1                                                                                12.Arızası giderilmiş sistem ve cihazların
+                                                güvenle ve zarar vermeden söker.
+                                                                                                                                devreye alınması ve çalışırlık takipleri
+                                                Arızalı sistem bileşenini inceleyerek arıza sebebini tespit eder ve          13.Rapor hazırlama ve değerlendirme
+                                        D.2.2
+                                                onarılmasına veya değiştirilmesine karar verir.
+                                                Değiştirilmesine ihtiyaç duyulmayan sistem bileşeni üzerinde gerekli
+                                        D.2.3
+                                                onarım işlemlerini gerçekleştirir.
+             Kontrol ve otomasyon               Değişimi ve onarım işlemleri tamamlanan sistem bileşenlerinin
+                                        D.2.4
+    D.2      sistemlerindeki arızayı            uygunluğunu kontrol eder.
+             gidermek                           Uygun görülen sistem bileşenlerini talimatlara ve kullanım kılavuzlarına
+                                        D.2.5   göre yerlerine geri takarak ilgili kontrol ve otomasyon sistemini çalışır
+                                                hale getirir.
+                                                Arızası giderilmiş kontrol ve otomasyon sistemin onarım sonrası
+                                        D.2.6
+                                                çalışmasını takip eder.
+                                                İlgili kontrol ve otomasyon sistemleriyle ilgili arıza analiz raporu
+                                        D.2.7
+                                                hazırlayarak arızaların tekrarlanmaması için öneriler geliştirir.
+
+
+
+ © Meslekî Yeterlilik Kurumu, 2024                                                                                                                                  Sayfa 17
+
+Otomasyon Bakımcısı (Seviye 5)                                                                                                                      24UMS0822-5 / 31/7/2024 / 00
+Ulusal Meslek Standardı                                                                                                                         Referans Kodu / Onay Tarihi / Rev. No
+
+  Görev      E. Temel Seviyede Otomasyon Sistemlerini Kontrol Etmek
+
+  İşlemler                                  Başarım Ölçütleri
+                                                                                                                                   Mesleki Bilgi ve Uygulama Becerileri
+  Kod        Açıklama                       Kod     Açıklama
+
+                                                                                                                                   1.  Proje okuma bilgi ve becerisi
+                                            E.1.1   Sistemi inceleyerek giriş, çıkış ve iş elemanlarını kontrol eder.
+                                                                                                                                   2.  PLC bilgisi
+                                                    Giriş, çıkış ve iş elemanlarının işlevlerini (çalışma süresi, çalışma sayısı   3.  Otomasyon        sistemlerinde  fonksiyonel
+                                            E.1.2                                                                                      kontrol ve testler
+                                                    ve benzeri) kontrol eder.
+                                                    Temel kumanda devrelerinin (ileri geri çalıştırma, zamanlayıcı ve              4. Ölçme ve kontrol yöntemleri
+                                            E.1.3                                                                                  5. Fiziki ve göz kontrolleri
+                                                    emniyet devreleri, motor yol verme ve benzeri) işlevlerini kontrol eder.
+             Giriş, çıkış ve iş                                                                                                    6. Ölçüm sonuçlarına göre faaliyet planı
+    E.1                                     E.1.4   Kablo bağlantılarının uygunluğunu kontrol eder.                                7. Projenin devreye alınması bilgi ve becerisi
+             elemanlarını kontrol etmek
+                                                                                                                                   8. Pano beslemesi
+                                            E.1.5   Kablo ve klemens etiketlerini kontrol eder.                                    9. Alt ünite enerji üretimi
+                                                                                                                                   10. Geliştirme önerileri
+                                            E.1.6   Pano topraklamasını kontrol eder.
+
+                                            E.1.7   PLC donanımı montajının uygunluğunu kontrol eder.
+
+                                            E.2.1   Pano dahilindeki ekipman bağlantısının sağlamlık kontrolünü yapar.
+                                                    Klemens ile saha arası (MCC, uzak giriş – çıkış, makine üzeri)
+                                            E.2.2
+                                                    bağlantılarının doğruluğunu ölçü aleti ile kontrol eder.
+             Soğuk (enerjisiz) testlerini           Klemens ile PLC arası bağlantıların doğruluğunu ölçü aleti ile kontrol
+    E.2                                     E.2.3
+             yapmak                                 eder.
+                                            E.2.4   Pano içindeki ekipmanların bağlantılarının doğruluk kontrolünü yapar.
+
+                                            E.2.5   Besleme bağlantısının doğruluğunu kontrol eder.
+
+                                            E.3.1   Enerji ihtiyacına göre panonun beslemesini sağlar.
+             Sıcak (enerjili) testlerini
+    E.3                                     E.3.2   PLC ve alt ünitelerin enerjisini verir.
+             yapmak (devamı var)
+                                            E.3.3   PLC üzerinden çalışma testlerini yapar.
+
+
+ © Meslekî Yeterlilik Kurumu, 2024                                                                                                                                        Sayfa 18
+
+Otomasyon Bakımcısı (Seviye 5)                                                                                                      24UMS0822-5 / 31/7/2024 / 00
+Ulusal Meslek Standardı                                                                                                         Referans Kodu / Onay Tarihi / Rev. No
+
+  Görev      E. Temel Seviyede Otomasyon Sistemlerini Kontrol Etmek
+
+  İşlemler                             Başarım Ölçütleri
+                                                                                                                   Mesleki Bilgi ve Uygulama Becerileri
+  Kod        Açıklama                  Kod     Açıklama
+
+                                               Saha elemanlarının operatör paneli üzerinden projeye göre çalışma
+                                       E.3.4
+                                               testlerini yapar.
+                                       E.3.5   Mevcut projeyi optimize etmek amacıyla önerilerde bulunur.
+
+
+
+
+ © Meslekî Yeterlilik Kurumu, 2024                                                                                                                        Sayfa 19
+
+Otomasyon Bakımcısı (Seviye 5)                                                                                                                    24UMS0822-5 / 31/7/2024 / 00
+Ulusal Meslek Standardı                                                                                                                       Referans Kodu / Onay Tarihi / Rev. No
+
+
+
+  Görev      F. Son kontrol ve raporlama işlemlerini gerçekleştirmek
+
+  İşlemler                              Başarım Ölçütleri
+                                                                                                                                Mesleki Bilgi ve Uygulama Becerileri
+  Kod        Açıklama                   Kod      Açıklama
+
+                                                 Kontrol ve otomasyon sistemlerindeki elektriksel bağlantıları ve               1.   Bakım/onarımı yapılacak sisteme ait talimat
+                                         F.1.1   yazılımı kontrol ederek kullanım kılavuzları ve talimatlara göre gerekli            ve kılavuzlar,
+                                                 ayarları yapar.                                                                2.   Test süreçleri,
+                                                                                                                                3.   Kontrol süreçleri ve tespit edilen
+                                         F.1.2   Kontrol ve otomasyon sistemlerinin çalışmasını test eder.                           uygunsuzlukları iyileştirme faaliyetleri
+             Son kontrol işlemlerini                                                                                            4.   Çalışma alanı düzeni,
+    F.1                                          Uygunsuzlukları tespit ederek gerekli düzeltme işlemlerini
+             gerçekleştirmek             F.1.3                                                                                  5.   Kayıt ve raporlamaya yönelik prosedürler,
+                                                 gerçekleştirir.
+                                                                                                                                6.   Form doldurma ve kayıt tutma prosedürleri,
+                                                 Kontrol ve otomasyon sistemlerinin talimat ve kılavuzlara göre                 7.   Raporlama prosedürleri,
+                                         F.1.4
+                                                 kontrollerini yaparak uygunsuzluklar için gerekli önlemleri alır.              8.   Kalite sağlamaya yönelik teknik prosedürler,
+                                                 İşlemler sırasında kullanılan tüm malzeme ve gereçleri çalışma                 9.   Bakım ve onarım sürecini iyileştirme
+                                         F.1.5
+                                                 alanından kaldırır.                                                                 faaliyetleri
+                                         F.2.1   Yapılan bakım/onarım işlemlerini kontrol kartlarına işler.
+
+             Bakımı veya onarımı         F.2.2   Yapılan bakım/onarım işlemleri hakkında ilgili operatörü bilgilendirir.
+             tamamlanan kontrol ve
+                                                 Yapılan bakım/onarım        işlemlerini   iş   planına   işleyerek   gerekli
+    F.2      otomasyon sistemleri        F.2.3
+                                                 güncellemeleri yapar.
+             hakkında raporlama
+             işlemleri yapmak            F.2.4   Yapılan bakım/onarım işlemleri ile ilgili amirlerine ayrıntılı rapor sunar.
+
+                                         F.2.5   Yapılamayan bakımların nedenlerini analiz ederek amirine raporlar.
+    F.3      Bakım ve onarımla ilgili
+                                         F.3.1   Kontrol ve otomasyon sistemlerine ilişkin verileri izler.
+             iyileştirme önerilerinde
+             bulunmak (devamı var)               Kontrol ve otomasyon sistemlerinde gerçekleştirilen bakım ve
+                                         F.3.2
+                                                 onarımlara ilişkin istatistiksel bilgileri çıkarır.
+                                                 Bu verileri ve ilgili diğer bilgi ve belgeleri yorumlayarak çıkarttığı
+                                         F.3.3
+                                                 sonuçlara ilişkin gelişmeye açık yönler hakkında öneriler geliştirir.
+                                         F.3.4   Kontrol ve otomasyon sistemlerinin daha verimli çalışması ve
+                                                 iyileştirilmesine yönelik gerçekleştirilen çalışmalara katılır.
+
+ © Meslekî Yeterlilik Kurumu, 2024                                                                                                                                     Sayfa 20
+
+Otomasyon Bakımcısı (Seviye 5)                                                                                                                    24UMS0822-5 / 31/7/2024 / 00
+Ulusal Meslek Standardı                                                                                                                       Referans Kodu / Onay Tarihi / Rev. No
+
+  Görev      F. Son kontrol ve raporlama işlemlerini gerçekleştirmek
+
+  İşlemler                              Başarım Ölçütleri
+                                                                                                                                 Mesleki Bilgi ve Uygulama Becerileri
+  Kod        Açıklama                   Kod      Açıklama
+
+                                         F.3.5   Verimliliği, kaliteyi veya performansı arttırmak için öneriler geliştirir.
+                                                 Söz konusu önerilerin fizibilitesini, maliyetini ve performans faydasını
+                                         F.3.6
+                                                 belirlemek için çalışmalar yürütür.
+                                                 Bu önerilere ilişkin teknik gereksinimleri ve kaynak gereksinimlerini
+                                         F.3.7
+                                                 belirler.
+                                                 Önerileri geliştirmek için bilgisayar destekli tasarım yazılımları ile makine
+                                         F.3.8
+                                                 devre şemalarını oluşturur veya değiştirir.
+                                         F.3.9   Yorum ve önerilerini rapor halinde üstlerine sunar.
+
+
+
+
+ © Meslekî Yeterlilik Kurumu, 2024                                                                                                                                      Sayfa 21
+
+Otomasyon Bakımcısı (Seviye 5)                                                                                                                    24UMS0822-5 / 31/7/2024 / 00
+Ulusal Meslek Standardı                                                                                                                       Referans Kodu / Onay Tarihi / Rev. No
+
+
+
+  Görev      G. Meslekî gelişim faaliyetlerine katılmak
+
+  İşlemler                               Başarım Ölçütleri
+                                                                                                                                  Meslekî Bilgi ve Uygulama Becerileri
+  Kod        Açıklama                    Kod      Açıklama
+                                                                                                                                  1.   Meslekî eğitim ihtiyacını belirleme ve giderme
+                                          G.1.1   Meslekî gelişim ihtiyaçlarını belirler.
+                                                                                                                                  2.   Kariyer gelişim süreçleri
+                                                  Meslekî gelişim ihtiyaçlarını karşılayacak eğitimlere ve faaliyetlere katılım   3.   Meslekî eğitim veren kurum ve kuruluşlar
+  G.1        Kendisinin meslekî           G.1.2                                                                                   4.   İşbaşı eğitim yöntemleri
+                                                  sağlar.
+             gelişimi konusunda                                                                                                   5.   Meslekle ilgili teknolojileri ve gelişmeleri takip
+                                                  Meslek ve sektördeki yeni alet, araç, gereç, yeni yöntem, yeni sistem gibi           etme
+             çalışmalar yapmak            G.1.3
+                                                  teknolojik gelişmeleri çeşitli kaynaklardan takip eder.                         6.   Meslekî gelişim ihtiyacını belirleme konusunda
+                                                  Kontrol ve otomasyon sistemlerinin temel özellikleriyle ilgili eğitimlere            başkalarına rehberlik etme
+                                          G.1.4                                                                                   7.   Meslekî bilgi ve deneyimleri aktarma
+                                                  katılır.
+
+                                          G.2.1   Birlikte çalıştığı ekip elemanlarının meslekî gelişim ihtiyaçlarını belirler.
+             Başkalarının meslekî
+                                                  Bilgi ve deneyimlerini iş süreçleri dâhilinde birlikte çalıştığı ekip
+  G.2        gelişimi konusunda           G.2.2
+                                                  elemanlarına aktarır.
+             çalışmalar yapmak
+                                                  Kontrol ve otomasyon sistemlerini kullanan operatörlere, bakım ve
+                                          G.2.3
+                                                  onarımla ilgili bilgilendirme ve eğitimleri uygulamalı olarak verir.
+
+
+
+
+ © Meslekî Yeterlilik Kurumu, 2024                                                                                                                                       Sayfa 22
+
+Otomasyon Bakımcısı (Seviye 5)                                      24UMS0822-5 / 31/7/2024 /00
+Ulusal Meslek Standardı                                         Referans Kodu / Onay Tarihi / Rev. No
+
+ 3.2. Kullanılan Araç, Gereç ve Ekipmanlar
+
+ 1.  Anahtar takımı (alyan, açık, yıldız, lokma takımı, tork anahtar takımı, ve benzeri.)
+ 2.  Antistatik (ESD) ekipman (topraklama kablosu, bilezik, önlük, masa örtüsü ve benzeri)
+ 3.  Ayarlı güç kaynağı
+ 4.  Bağlama elemanları (cıvata, somun, vida, perçin ve benzeri)
+ 5.  Bakım onarım katalogları
+ 6.  Bezler, emici malzemeler
+ 7.  Bilgi ve değerlendirme formları
+ 8.  Bilgisayar ve bilgisayar yazılımları
+ 9.  Çeşitli aydınlatma cihazları (el feneri, büyüteçli tezgâh lambası, mapa, seyyar lambalar, ve
+     benzeri.)
+ 10. Çeşitli kablolar, kablo başlığı, kablo kesme makası, kablo soyma ve sonlandırma aparatları,
+     izoleli kablo yüksüğü ve susta/kablo kılavuzu, ve benzeri
+ 11. Çeşitli elektrikli el aletleri
+ 12. Çeşitli ikaz levhaları
+ 13. Çeşitli iletişim cihazları
+ 14. Çeşitli kimyasal sıvılar
+ 15. Çeşitli markalama kalemleri ve markalama etiketleri
+ 16. Çeşitli ölçme ve kontrol aletleri (gönye, mihengir, şeritmetre, çelik cetvel, pergel)
+ 17. Çeşitli penseler (segman pensesi, ayarlı pense, kablo pabucu sıkma pensesi ve benzeri.)
+ 18. Çeşitli temizlik maddeleri ve aparatları
+ 19. Desibel metre
+ 20. Devre kesiciler
+ 21. Elektrik izole malzemeleri
+ 22. Elektrik/elektronik devre bileşenleri (kontaktör, operatör panelleri, programlama cihazları,
+     sensörler (algılayıcılar), sinyal dönüştürücüler, ve benzeri.)
+ 23. Elektrik/elektronik test ve ölçüm cihazları (ampermetre çeşitleri, avometre, galvanometre, güç
+     analizörü, haberleşme kablo ölçüm/test cihazı, ohmmetre, osiloskop, voltmetre, wattmetre,
+     vakum kaçağı test cihazı, izolasyon ölçüm cihazı, kısa devre test cihazı, test tüpü, ve benzeri.)
+ 24. Jeneratörler
+ 25. Kişisel koruyucu donanım (baret, koruyucu burunlu ayakkabı, eldiven, gaz maskesi, kulak
+     tıkacı, siperlik, toz gözlüğü, toz maskesi, koruyucu elbise)
+ 26. Kullanım kılavuzları
+ 27. Yapıştırıcı malzemeler
+ 28. Zımpara makinesi, taşları ve kâğıtları
+
+ 3.3. Tutum ve Davranışlar
+
+ 1. Acil durumlarda sakin ve soğukkanlı davranmak
+ 2. Acil durum türleri ve acil durum talimatlarına uygun davranmak
+ 3. Acil durumlarda gerekli prosedürleri zaman kaybetmeden uygulamak
+ 4. Bilgi ve tecrübesi dahilinde karar vermek
+ 5. Çalışma ortamında temizlik, düzen ve işyeri tertibine özen göstermek
+ 6. Çalışma ortamında potansiyel risklere/tehlikelere karşı duyarlı olmak
+ 7. Çalışma zamanını iş emrine uygun şekilde etkili ve verimli kullanmak
+ 8. Çevre, kalite ve İSG kurallarını benimsemek
+ 9. Değişim odaklı ve yenilikçi olmak
+ 10. Deneyimlerini iş arkadaşlarına aktarmak
+
+
+
+ © Meslekî Yeterlilik Kurumu, 2024                                                        Sayfa 23
+
+Otomasyon Bakımcısı (Seviye 5)                                   24UMS0822-5 / 31/7/2024 /00
+Ulusal Meslek Standardı                                         Referans Kodu/Onay Tarihi/Rev. No
+
+ 11. Doğru bilgiyi ilgililere zamanında aktarmak
+ 12. Ekip içinde uyumlu çalışmak
+ 13. Sorumluluğunda çalışanları etkin ve etkili şekilde koordine etmek
+ 14. Sorumluluğunda çalışanların meslekî gelişimlerini sağlama konusunda istekli olmak
+ 15. Kaynak kullanımı ve geri kazanım konusunda duyarlı olmak
+ 16. Kendi ve diğer kişilerin güvenliğini gözetmek
+ 17. Kendini geliştirme konusunda istekli olmak
+ 18. Sorumluluklarına uygun iş disiplinine sahip olmak
+ 19. Sorumluluklarını zamanında yerine getirmek
+ 20. Süreç kalitesine özen göstermek
+ 21. Talimat ve kılavuzlara uygun davranmak
+ 22. Tehlikeli durumları vakit kaybetmeden ilgililere bildirmek
+
+
+
+
+ © Meslekî Yeterlilik Kurumu, 2024                                                   Sayfa 24
+
+[Dosya: Ek-2.docx]
+
+Ek-2
+
+         MEKATRONİK BAKIMCISI (SEVİYE 5) ULUSAL MESLEK STANDARDI
+
+
+
+
+    Meslek:                                  MEKATRONİK BAKIMCISI
+
+
+
+
+    Seviye:                                  51
+
+
+
+
+    Referans Kodu:                           24UMS0823-5
+
+
+
+
+    Standardı Hazırlayan Kuruluş(lar):       Türkiye Metal Sanayicileri Sendikası (MESS)
+
+
+
+
+    Standardı Doğrulayan Sektör
+    Komitesi:                                MYK Elektrik Elektronik Sektör Komitesi
+
+
+
+
+    MYK Yönetim Kurulu Onay Tarih/           31.7.2024 tarih ve 2024/149 sayılı Karar
+    Sayı:
+
+
+
+
+    Resmî Gazete Tarih/Sayı:                 15/9/2024 – 32663
+
+
+
+
+                       TERİMLER, SİMGELER VE KISALTMALAR
+
+
+
+1
+  Mesleğin yeterlilik seviyesi, 8 seviyeli Türkiye Yeterlilikler Çerçevesine göre seviye 5 olarak
+belirlenmiştir.
+
+
+© Meslekî Yeterlilik Kurumu, 2024                                                      Sayfa 1
+
+ACİL DURUM: İş yerinin tamamında veya bir kısmında meydana gelebilecek yangın, patlama,
+tehlikeli kimyasal maddelerden kaynaklanan yayılı, doğal afet gibi acil müdahale, mücadele,
+ilkyardım veya tahliye gerektiren olayları,
+
+AMPERMETRE: Bir iletkenden geçen elektrik akımının şiddetini ölçen aleti,
+
+
+DEVRE ŞEMASI: Bir sistemi oluşturan hidrolik, pnömatik ve elektrik ekipmanının birbirleri ile
+olan bağlantılarını gösteren çizimi,
+
+DEVREYE ALMAK: Kurulumu yapılmış olan mekatronik sistemin tanımlanmış tüm
+fonksiyonlarını yerine getirecek şekilde çalışmasını sağlamayı,
+
+ELEKTROHİDROLİK: Elektrikli unsurlar ile çalışması sağlanan ve kumanda edilen hidrolik
+sistemleri,
+
+ELEKTROMEKANİK: Elektrikli unsurlar ile çalışması sağlanan ve kumanda edilen mekanik
+sistemleri,
+
+ELEKTROPNÖMATİK: Elektrikli unsurlar ile çalışması sağlanan ve kumanda edilen pnömatik
+sistemleri,
+
+ENSTRÜMAN: Hız, ivme, eğim, basınç, sıcaklık gibi nicelikleri elektrik sinyallerine çeviren ve
+elde edilen sonuçları hidrolik ve pnömatik sistemler yardımıyla mekanik harekete çeviren cihazı,
+
+ESD (ELEKTRO STATİK DEŞARJ): Farklı gerilim potansiyeline sahip iki cisim arasında,
+sürtünme veya ayrılma sonucu meydana gelen elektrik yük alışverişini,
+
+FONKSİYON TESTİ: Mekatronik sistemin tanımlanmış işlevlerinin kontrolü için yapılan
+testleri,
+
+GERİ KAZANIM: Malzemeleri doğrudan veya işlemden geçirdikten sonra tekrar kullanıma
+sunmayı ve ilgili süreçleri yönetmeyi,
+
+HİDROLİK: Basınçlı sıvılar vasıtasıyla gücün iletimi, kontrolü ve kullanımı ile ilgili teknolojiyi,
+
+ISCO: Uluslararası Standart Meslek Sınıflamasını,
+
+İSG: İş Sağlığı ve Güvenliğini,
+
+KALİBRASYON: Doğruluğundan emin olunan (izlenebilirliği sağlanmış) referans ölçüm cihazı
+ile doğruluğundan emin olunamayan bir ölçüm cihazını mukayese ederek ölçüm sonuçlarını
+raporlama işlemini,
+
+KESTİRİMCİ BAKIM: Periyodik gözlem, muayene ve kayıt sistemiyle makine, parça ve
+donanımın bakım/onarım gereksinimlerinin belirlendiği bakımı,
+
+KİŞİSEL KORUYUCU DONANIM: Çalışanı, yürütülen işten kaynaklanan, sağlık ve güvenliği
+etkileyen bir veya birden fazla riske karşı koruyan, çalışan tarafından giyilen, takılan veya tutulan,
+bu amaca uygun olarak tasarımı yapılmış tüm alet, araç, gereç ve cihazları,
+
+KLEMENS: İletkenleri birbirine tutturmaya yarayan gereci,
+KLİPS / KELEPÇE: Metal ya da plastik malzemeden yapılmış bağlantı elemanını,
+
+
+© Meslekî Yeterlilik Kurumu, 2024                                                          Sayfa 2
+
+KONDANSATÖR: Bir yalıtkan malzemenin iki metal tabaka arasına yerleştirilmesiyle
+oluşturulan, içinde akımsız elektrik yükü biriktirilen cihazı,
+
+KORUYUCU BAKIM: Yapılan incelemeler sonucu belirlenen bir bakım programının periyodik
+olarak uygulandığı ve bakım anlarında gerekli onarım faaliyetlerinin gerçekleştirildiği bakımı,
+
+MEKATRONİK ÜRETİM SİSTEMİ: Mekanik, elektrik, elektronik ve bilişim teknolojilerini
+içeren üretim sistemlerini,
+
+MEKATRONİK ÜRÜN: Mekanik, elektrik, elektronik ve bilişim teknolojilerini içeren ürünü,
+
+MEKATRONİK: Mekanik, elektrik, elektronik ve bilişim teknolojilerini içeren disiplinler arası
+bilim dalını, meslek alanını,
+
+ONARIM/ARIZA GİDERME: İlgili makine, donanım, alet ya da sistemlerde meydana gelen
+arızaların tespit edilmesini ve giderilmesini ifade eden işlemler bütününü,
+
+OTOMASYON: İşlerin tanımlanmış bir akışa göre gerektiğinde insan denetiminde makineler
+ve/veya sistemler tarafından otomatik olarak yapılmasını,
+
+OTONOM BAKIM: Makineleri ve donanımları çalıştıran veya kullanan işçilerin özel bir bakım
+eğitimi olmaksızın yapabilecekleri türden bakım çalışmalarını,
+
+ÖNLEYİCİ BAKIM: Tesis ve donanımın belirli bir programa göre arıza oluşma koşulu
+aranmaksızın yapılan bakımını,
+
+PARAMETRE LİSTESİ: Elektronik bir ürünün kumanda ettiği sistemin çalışma şeklini
+belirleyen değerleri,
+
+PNÖMATİK: Basınçlı gazlar vasıtasıyla gücün iletimi, kontrolü ve kullanımı ile ilgili teknolojiyi,
+
+RAMAK KALA OLAY: İş yerinde meydana gelen, çalışan, iş yeri ya da ekipmanını zarara
+uğratma potansiyeli olduğu halde zarara uğratmayan olayı,
+
+RİSK: Tehlikeden kaynaklanacak kayıp, yaralanma ya da başka zararlı sonuç meydana gelme
+ihtimalini,
+
+SAPMA: Cihaz üzerindeki standart değerle ölçülen değer arasındaki farkı,
+SİGORTA: Aşırı akıma karşı devreyi koruyan ekipmanı,
+SÜRDÜRÜLEBİLİRLİK STRATEJİSİ: İşletmenin gerek mevzuat gerekse çıkarımları ile
+belirlediği sürdürülebilirlik politikalarına ilişkin yol haritasını,
+
+RİSK DEĞERLENDİRMESİ: İş yerinde var olan ya da dışarıdan gelebilecek tehlikelerin
+belirlenmesi, bu tehlikelerin riske dönüşmesine yol açan faktörler ile tehlikelerden kaynaklanan
+risklerin analiz edilerek derecelendirilmesi ve kontrol tedbirlerinin kararlaştırılması amacıyla
+yapılması gereken çalışmaları,
+
+SICAK TEST: Bir elektrik devresinin enerji verilerek kontrol edilmesini,
+
+SOĞUK TEST: Bir elektrik devresinin enerji verilmeden önce, direnç ölçen ölçü aletiyle kontrol
+edilmesini,
+
+
+© Meslekî Yeterlilik Kurumu, 2024                                                       Sayfa 3
+
+TEHLİKE: İşyerinde var olan ya da dışarıdan gelebilecek, çalışanı veya işyerini etkileyebilecek
+zarar veya hasar verme potansiyelini,
+
+TOLERANS: Bir ölçüyle ilgili kabul edilebilir sınır değerlerini,
+
+ifade eder.
+
+
+
+
+© Meslekî Yeterlilik Kurumu, 2024                                                    Sayfa 4
+
+Mekatronik Bakımcısı (Seviye 5)                               24UMS0823-5 / 31/7/2024 / 00
+Ulusal Meslek Standardı                                    Referans Kodu / Onay Tarihi / Rev. No
+
+ 1. GİRİŞ
+
+ Mekatronik Bakımcısı (Seviye 5) Ulusal Meslek Standardı 19.10.2015 tarihli ve 29507 sayılı
+ Resmî Gazete’de yayımlanan Ulusal Meslek Standartlarının ve Ulusal Yeterliliklerin
+ Hazırlanması Hakkında Yönetmelik ve 27.11.2007 tarihli ve 26713 sayılı Resmî Gazete’de
+ yayımlanan Mesleki Yeterlilik Kurumu Sektör Komitelerinin Kuruluş, Görev, Çalışma Usul ve
+ Esasları Hakkında Yönetmelik hükümlerine göre MYK’nın görevlendirdiği Türkiye Metal
+ Sanayicileri Sendikası (MESS) tarafından hazırlanmış, sektördeki ilgili kurum ve kuruluşların
+ görüşleri alınarak değerlendirilmiş ve MYK Elektrik ve Elektronik Sektör Komitesi tarafından
+ incelendikten sonra MYK Yönetim Kurulunca onaylanmıştır.
+
+
+
+
+ © Meslekî Yeterlilik Kurumu, 2024                                                   Sayfa 5
+
+Mekatronik Bakımcısı (Seviye 5)                                     24UMS0823-5 / 31/7/2024 / 00
+Ulusal Meslek Standardı                                          Referans Kodu / Onay Tarihi / Rev. No
+
+ 2. MESLEK TANITIMI
+
+ 2.1. Meslek Tanımı
+
+ Mekatronik Bakımcısı (Seviye 5), iş sağlığı ve güvenliği ile çevre koruma önlemlerini uygulayarak
+ kalite gereklilikleri çerçevesinde, mekatronik makine, tezgah, robot, donanım, ekipman ve
+ sistemlerin bakımını, onarımını ve kontrolünü gerçekleştiren kişidir. Bakım ve onarım çalışmaları
+ esnasında meydana gelen/gelebilecek arızaların belirlenmesi, bu arızaların nedenlerinin bulunarak
+ giderilmesi ve üretim sürekliliğinin sağlanması amacıyla söz konusu cihaz ve sistemlerin mümkün
+ olan en uzun süre için verimli bir şekilde çalışmalarının sağlanması esastır. Bu işlemler sırasında
+ mekatronik cihaz ve sistemlerin üzerinde ölçüm ve kontroller yapma, ayarlama, bakım, onarım ve
+ arıza giderme gibi işlemler uygun bilgi ve beceriler kullanılarak sağlanır.
+
+ Mekatronik Bakımcısı, genel nezaret altında gerçekleştirdiği bakım işlemlerinde, yaptığı
+ işlemlerin doğruluğundan, zamanlamasından ve kalitesinden sorumludur. İşlemlerin yapılmasında
+ iş talimatlarına uygun çalışır ve sorumluluk alanı dışında kalan arızaları ve hataları ilgili kişilere
+ bildirir. İşlemleri tamamlanan makine, tezgah, robot, donanım, ekipman ve sistemlerin uygun
+ şekilde çalışması ve birlikte çalışılan diğer kişilerin emniyetinin sağlanması Mekatronik
+ Bakımcısının sorumlulukları arasında yer alır.
+
+
+
+ 2.2. Mesleğin Meslek Sınıflandırma Sistemlerindeki Yeri
+
+ ISCO 08: 7421 (Elektronik mekanikerleri ve servis elemanları)
+
+ 2.3. Mesleğe Yönelik Özel Düzenlemeler
+ 2872 sayılı Çevre Kanunu ve yürürlükteki alt mevzuatı.
+ 4857 sayılı İş Kanunu ve yürürlükteki alt mevzuatı.
+ 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu ve yürürlükteki alt mevzuatı.
+ 6331 sayılı İş Sağlığı ve Güvenliği Kanunu ve yürürlükteki alt mevzuatı.
+
+ Mekatronik Bakımcısı (Seviye 5)’in 6331 sayılı İş Sağlığı Güvenliği Kanununun 15 inci maddesi
+ gereğince sağlık gözetimine tabi tutulması; 17 nci maddesi gereğince gerekli İş Sağlığı ve
+ Güvenliği Eğitimini alması ve bunu belgelendirmesi gerekmektedir.
+
+
+
+ *Mesleğin icrasına yönelik İSG, Çevre ve diğer konulardaki mevzuata uyulması esastır
+
+
+
+
+ © Meslekî Yeterlilik Kurumu, 2024                                                          Sayfa 6
+
+Mekatronik Bakımcısı (Seviye 5)                                      24UMS0823-5 / 31/7/2024 / 00
+Ulusal Meslek Standardı                                           Referans Kodu / Onay Tarihi / Rev. No
+
+ 2.4. Çalışma Ortamı ve Koşulları
+ Mekatronik Bakım işlemleri, her türlü açık, kapalı ortam veya atölyede uygulanır. Çalışma
+ ortamının olumsuz koşulları arasında, koku, gürültü, nem, sıcaklık farkı, toz, gaz, titreşim, kaygan
+ zemin, yağlı ortam, kısıtlı hareket alanı, zorlamalı vücut pozisyonları, ağır yük kaldırma, yüksekte
+ çalışma ve çeşitli kimyasal maddelere maruz kalma sayılabilir. Mekatronik Bakımcısı (Seviye 5);
+ bakım, onarım veya arıza giderme işlemi yapılan sistemlerde çalışan operatörler ile birlikte ilgili
+ alanda sorumlu bakım yardımcıları ve şefler ile birlikte çalışmaktadır.
+
+ Mesleğin icrası esnasında iş sağlığı ve güvenliği önlemlerinin alınmasını gerektiren kaza ve
+ yaralanma riskleri bulunmaktadır. Mesleğe yönelik olarak ortaya çıkabilecek risklerle kaynağında
+ mücadele edilir ve gerekli iş sağlığı ve güvenliği tedbirlerine uyularak bu riskler bertaraf edilebilir.
+ Risklerin tamamen ortadan kaldırılamadığı durumlarda ise işveren tarafından sağlanan uygun
+ kişisel koruyucu donanım kullanarak çalışır.
+
+
+
+
+ © Meslekî Yeterlilik Kurumu, 2024                                                            Sayfa 7
+
+ Mekatronik Bakımcısı (Seviye 5)                                                                                                                     24UMS0823-5 / 31/7/2024 / 00
+ Ulusal Meslek Standardı                                                                                                                         Referans Kodu / Onay Tarihi / Rev. No
+
+3. MESLEK PROFİLİ
+
+  3.1.     Görevler, İşlemler, Başarım Ölçütleri, Mesleki Bilgi ve Uygulama Becerileri
+
+   Görev      A. İş Sağlığı ve Güvenliği (İSG), Çevre Koruma, Kalite ve Sürdürülebilirlik Gerekliliklerini Uygulamak
+
+   İşlemler                               Başarım Ölçütleri
+
+   Kod        Açıklama                    Kod      Açıklama
+                                                   İş ortamında İSG ile ilgili önlemleri göz önünde bulundurarak, kendisini       1. İş sağlığı ve güvenliği konusundaki yasal
+                                          A.1.1    ve çevresindekileri riske atmayacak şekilde prosedürlere uygun olarak               mevzuat ve işyeri kuralları,
+                                                   çalışır.                                                                       2. Kişisel koruyucu donanım (KKD) türleri,
+                                                   Yapılan işe ve risklere uygun uyarı ve işaret levhalarını talimatlara uygun         özellikleri ve seçim kriterleri,
+                                          A.1.2    olarak çalışma sahasına yerleştirip, iş alanının ve ilgili çalışanların        3. Araç, gereç ve ekipmanların güvenli kullanım
+                                                   güvenliğini sağlar.                                                                talimatları,
+                                                   Çalışma ortamında iş süreçlerine göre uygun KKD’leri talimatlara uygun         4.  Acil durum türleri ve acil durum talimatları,
+                                          A.1.3
+                                                   bir şekilde kullanarak çalışır.                                                5.  Sağlık ve güvenlik işaretleri,
+                                                   Kendisini ve çevresini etkileyeceğini gözlemlediği tehlike, risk ve ramak      6.  Tehlikeli ve riskli durumlar,
+                                          A.1.4
+                                                   kala olayları yazılı ve/veya sözlü olarak ilgililere raporlar.                 7.  Tehlikeli ve riskli durumlara karşı alınacak
+                                                   Acil durum planında belirtilen hususlar dâhilinde alınan önleyici ve               önlemler,
+                                          A.1.5
+                                                   sınırlandırıcı tedbirleri uygular.                                             8. Çalışma ortamındaki risk ve tehlikeler ile
+                                          A.1.6    İşyerinde İSG ile ilgili karşılaştığı acil durumları ilgili kişilere iletir.       bunları belirleme yöntem ve teknikleri,
+                                                                                                                                  9. Çevre koruma mevzuat ve uygulama
+                                                 Çalışma ortamındaki risklerin belirlenmesi ve risk faktörlerinin                     yöntemleri,
+                                          A.1.7
+                                                 azaltılması çalışmalarına katkıda bulunur.                                       10. Çevre korumaya yönelik işlemler ve alınan
+                                                 Tehlike oluşturan durumları saptayarak, bu durumları hızlı bir şekilde               önlemler,
+                                          A.1.8
+                                                 ortadan kaldırmak üzere önlem alma çalışmalarına katkıda bulunur.                11. Atıklar ve geri kazanılabilir materyallere
+                                                 Üzerinde işlem yapılacak mekatronik cihaz ve sisteme ve yapılan işleme               yönelik işlemler,
+                                          A.1.9
+                                                 özel acil durum prosedürlerini uygular.                                          12. Elektrostatik Deşarj (ESD) bilgisi
+                                                 Acil çıkış veya kaçış ile ilgili deneyimleri ilgililerle ve iş arkadaşlarıyla    13. Kalite sağlamaya yönelik teknik prosedürler
+                                          A.1.10
+                                                 paylaşmak üzere yapılan periyodik çalışma ve tatbikatlarda görev alır.               ve iş süreçleri,
+     A.2      Çalışma ortamında çevre                                                                                             14. Kontrol süreçleri ve tespit edilen
+                                          A.2.1 İş süreçlerinde olası çevresel tehlike ve risklere karşı belirlenmiş
+              koruma önlemlerini                 önlemleri uygular.                                                                   uygunsuzluklarla ilgili iyileştirme faaliyetleri,
+              uygulamak                   A.2.2 İş süreçlerinde ortaya çıkan atıkların tasnifini ve bertarafını talimatlara       15. Sürdürülebilirlik stratejileri ve entegre
+                                                 göre gerçekleştirir.                                                                 raporlama,
+
+
+  © Meslekî Yeterlilik Kurumu, 2024                                                                                                                                 Sayfa 8
+
+Mekatronik Bakımcısı (Seviye 5)                                                                                                                      24UMS0823-5 / 31/7/2024 / 00
+Ulusal Meslek Standardı                                                                                                                          Referans Kodu / Onay Tarihi / Rev. No
+
+
+  Görev      A. İş Sağlığı ve Güvenliği (İSG), Çevre Koruma, Kalite ve Sürdürülebilirlik Gerekliliklerini Uygulamak
+
+  İşlemler                                Başarım Ölçütleri
+                                                                                                                                   Mesleki Bilgi ve Uygulama Becerileri
+  Kod        Açıklama                     Kod     Açıklama
+
+                                          A.2.3   Çalıştığı ortamdaki geri kazanılabilir materyallerin toplanmasına ve             16. Enerji verimliliğine ilişkin uygulamalar,
+                                                  muhafazasına ilişkin belirlenen önlemleri uygular.                               17. Yenilenebilir enerji,
+                                          A.2.4   Geri dönüşümü olan atıkların teslim işlemlerini talimatlara göre                 18. İklim değişikliği ve emisyon salınımları,
+                                                  gerçekleştirir.                                                                  19. Doğal kaynakların korunması
+                                          A.2.5   Gerçekleştirilen işlemler ile ilgili çevresel etkilerin doğru bir şekilde        20. Su kaynaklarının korunması
+                                                  saptanması çalışmalarında görev alır.
+                                          A.2.6   Çevre koruma gereklerine ve uygulamalarına yönelik periyodik eğitimlere
+                                                  katılarak, çevre korumaya dönük tutum ve davranışları edinir.
+                                          A.2.7   İş süreçlerinin uygulanması sırasında çevre etkilerini gözler ve zararlı
+                                                  sonuçların önlenmesi çalışmalarında görev alır.
+                                          A.2.8   İşletme kaynaklarının daha verimli kullanımı için gerekli tespit ve
+                                                  planlama çalışmalarında görev alır.
+
+                                          A.3.1   Yürütülen işlerde belirlenmiş kalite gerekliliklerine uygun olarak çalışır.
+                                                  Gerçekleştirdiği çalışmalarla ilgili gerekli formları (kalite formu, fire/hata
+                                          A.3.2
+                                                  formu ve benzeri) doldurur.
+                                                  Kontrol sonuçlarına göre belirlediği ve yetkisi dâhilinde olan
+                                          A.3.3
+                                                  uygunsuzlukları giderir.
+             İş süreçlerinde kalite               Kontrol sonuçlarına göre yetkisi dâhilinde olmayan ve gideremediği
+                                          A.3.4
+                                                  uygunsuzlukları amirine/ilgililere iletir.
+    A.3      gerekliliklerini uygulamak
+             (devamı var)                 A.3.5   İş süreçlerinin iyileştirilmesine yönelik görüş ve önerilerini amirine iletir.
+                                                  Operasyon bazında çalışmaların kalitesini denetleme çalışmalarında
+                                          A.3.6
+                                                  görev alır.
+                                                  Mekatronik cihaz ve sistemler üzerinde yapılan ayarların kullanım
+                                          A.3.7
+                                                  kılavuzlarına uygunluğunu denetler.
+                                                  Bakımı veya onarımı gerçekleştirilen mekatronik cihaz ve sistemlerin
+                                          A.3.8
+                                                  teknik özelliklere uygunluğunu denetler.
+    A.4      Sürdürülebilirlik            A.4.1   Sürdürülebilirlik stratejileri kapsamında oluşturulan politika ve eylem
+             stratejilerini uygulamak             planı çerçevesinde çalışmalarını yürütür.
+
+
+ © Meslekî Yeterlilik Kurumu, 2024                                                                                                                                Sayfa 9
+
+Mekatronik Bakımcısı (Seviye 5)                                                                                                                 24UMS0823-5 / 31/7/2024 / 00
+Ulusal Meslek Standardı                                                                                                                     Referans Kodu / Onay Tarihi / Rev. No
+
+
+  Görev      A. İş Sağlığı ve Güvenliği (İSG), Çevre Koruma, Kalite ve Sürdürülebilirlik Gerekliliklerini Uygulamak
+
+  İşlemler                               Başarım Ölçütleri
+                                                                                                                               Mesleki Bilgi ve Uygulama Becerileri
+  Kod        Açıklama                    Kod     Açıklama
+                                                 Çalışma sürecinde kullanılan enerji, sarf malzemesi ve benzeri
+                                         A.4.2   kaynakların etkin, tasarruflu ve verimli bir şekilde kullanılmasına yönelik
+                                                 önlemleri alır/alınmasını sağlar.
+                                                 Çalışma sürecinde tüm süreçleri doğaya ve doğal kaynaklara zarar
+                                         A.4.3
+                                                 vermeden yürütür.
+                                                 Çalışma sürecinde sürdürülebilirlik stratejileri kapsamında su tüketimini
+                                         A.4.4   etkin, tasarruflu ve verimli bir şekilde kullanılmasına yönelik önlemler
+                                                 alır/alınmasını sağlar.
+                                                 Sürdürülebilirlik stratejilerinin oluşturulması için çalışmalara katkıda
+                                         A.4.5
+                                                 bulunur.
+
+
+
+
+ © Meslekî Yeterlilik Kurumu, 2024                                                                                                                         Sayfa 10
+
+Mekatronik Bakımcısı (Seviye 5)                                                                                                                24UMS0823-5 / 31/7/2024 / 00
+Ulusal Meslek Standardı                                                                                                                    Referans Kodu / Onay Tarihi / Rev. No
+
+
+  Görev      B. İş Organizasyonu ve Ön Hazırlık İşlemlerini Gerçekleştirmek
+
+  İşlemler                              Başarım Ölçütleri
+                                                                                                                             Mesleki Bilgi ve Uygulama Becerileri
+  Kod        Açıklama                   Kod      Açıklama
+
+                                                 İş yerinin yöntem, kural ve formatlarına uygun olarak iş emirlerini             1.  İş emri temini
+                                         B.1.1                                                                                   2.  İş emrine göre iş ve personel planı
+                                                 sistemden/ilgili birimden/amirinden alır.
+                                                                                                                                 3.  Kayıt ve raporlama
+    B.1      İş planlaması yapmak
+                                         B.1.2   İş emirlerine göre iş ve zaman planlaması yapar.                                4.  İş     süreçlerinde         karşılaşılabilecek
+                                                                                                                                     muhtemel engeller
+                                         B.1.3   İş planlamasına göre ekipler/personel arasında iş dağılımı yapar.               5. Operatörlere bakım ve onarımla ilgili
+                                                                                                                                     yapılacak bilgilendirmeler ve eğitimler
+                                         B.1.4   İş süreçlerine yönelik talimat ve prosedürleri uygular.                         6. Çalışma alanının özellikleri
+                                                 İş sürecinde yapılan tüm işlemlerin teknik kayıtları ve raporlamalarını         7. Çalışma alanındaki muhtemel olumsuz
+                                         B.2.1                                                                                       koşullar
+                                                 formatına göre gerçekleştirir.
+                                                                                                                                 8. Çalışma alanının temizliği
+             İş sürecinde kayıt ve               İş süreçleri sonunda, iş emirlerini talimatına göre kapatarak teslimini
+                                         B.2.2                                                                                   9. İş süreçlerinde kullanılan çalışma alet,
+    B.2      raporlama işlemlerini               yapar.                                                                              donanımları ve malzemeleri ve bunların
+             gerçekleştirmek                     İş süreçlerinde kullanacağı cihazların/ekipmanların uygunluğunu                     hazırlığı
+                                         B.2.3
+                                                 kontrol eder.                                                                   10. Çalışma alet ve donanımlarının
+                                                 İş süreçlerinde ve kontrollerde belirlediği noksanlık ve olası sorunları            kontrolleri
+                                         B.2.4
+                                                 rapor eder.                                                                     11. İş süreçlerinde kullanılan cihazların
+    B.3      Çalışma alanının                    Çalışmaların kesintisiz ve uygun şekilde sürdürülmesi için, çalışılacak             bakım ve kalibrasyon işlemleri
+                                         B.3.1                                                                                   12. Donanımların            çalışma         öncesi
+             özelliklerini belirlemek            alanı inceleyerek çalışma noktalarının kapsamını belirler.
+             (devamı var)                                                                                                            hazırlıklarıyla ilgili işlem prosedürleri
+                                                 Çalışma kapsamına ve belirlenen özelliklerine göre, çalışma alanının
+                                                                                                                                 13. Parça ve donanımlardaki aşınma,
+                                         B.3.2   emniyet açısından ve teknik bakımdan yapılacak işe uygun koşullara                  deformasyon ve bozulma türünden
+                                                 getirilmesini sağlar.                                                               olumsuzluklar ve olumsuzluklara karşı
+                                                 Çalışma alanındaki olumsuz koşulların iyileştirilmesine katkıda                     yapılacak işlemler
+                                         B.3.3
+                                                 bulunur.                                                                        14. Donanımların genel durumlarıyla ilgili
+                                                 Çalışma sonunda, çalışma alanını işin özelliklerine, etkisine ve bunlarla           prosedürler,
+                                         B.3.4                                                                                   15. Arızalı donanım ve parçalarla ilgili
+                                                 ilgili yöntemlere göre temizleyerek düzenler.
+                                                                                                                                     işlemler,
+                                         B.3.5   Çalışanların sağlık ve güvenliğine zarar verebilecek maddelerin
+                                                                                                                                 16. Hata belirleme ve giderme süreçleri,
+                                                 kullanımı sırasında gereken özeni göstererek bu maddeleri belirlenmiş           17. Çalışma alet ve donanımlarının koruyucu
+                                                 yerlerde uygun bir şekilde depolar.
+
+
+ © Meslekî Yeterlilik Kurumu, 2024                                                                                                                            Sayfa 11
+
+Mekatronik Bakımcısı (Seviye 5)                                                                                                                 24UMS0823-5 / 31/7/2024 / 00
+Ulusal Meslek Standardı                                                                                                                     Referans Kodu / Onay Tarihi / Rev. No
+
+
+  Görev      B. İş Organizasyonu ve Ön Hazırlık İşlemlerini Gerçekleştirmek
+
+  İşlemler                              Başarım Ölçütleri
+                                                                                                                              Mesleki Bilgi ve Uygulama Becerileri
+  Kod        Açıklama                   Kod      Açıklama
+
+                                                 Çalışma tamamlandıktan sonra kullanılan makine ve ekipmanın                          bakım prosedürleri,
+                                         B.3.6
+                                                 kaldırılmasını ve temizlenmesini sağlar.                                         18. Bakım/onarımı yapılacak mekatronik
+                                                 Yapılacak işleme göre kullanılacak malzemeleri, ilgili işlem formu ve                sisteminin teknik özellikleri.
+                                         B.4.1                                                                                    19. Mekatronik sistemler
+                                                 yöntemlerine uygun olarak hazırlar/hazırlatılmasını sağlar.
+                                                 Yapılacak işleme göre kullanılması gereken araç, gereç ve ekipmanı               20. Temel üretim prosesleri
+                                         B.4.2                                                                                    21. Ölçme ve kontrol yöntemleri,
+                                                 belirler.
+                                                                                                                                  22. Koruyucu bakım prosedürleri,
+                                         B.4.3   Yapılacak işleme göre kontrol ve muayene araç ve cihazlarını seçer.              23. Önleyici bakım prosedürleri,
+                                                 Çalışma süresince kullanılacak araç, gereç, ekipman ve cihazların İSG            24. Kestirimci bakım prosedürleri,
+                                         B.4.4                                                                                    25. Arıza belirleme ve giderme yöntemleri,
+                                                 kapsamında uygunluğunu kontrol eder.
+                                                                                                                                  26. Mekatronik sistemlerindeki olası arıza
+                                                 Uygun olmayan parça veya malzeme alanını kontrol altında tutarak ilgili
+                                         B.4.5                                                                                        çeşitleri.
+                                                 kişilere bilgilendirme yapar.
+             Gerekli çalışma alet ve             İş süreçlerinde kullanacağı çalışma alet ve donanımlarının ön
+                                         B.4.6
+    B.4      donanımları ile                     kontrolünü yaparak bakım ve kalibrasyon gereksinimlerini belirler.
+             malzemeleri hazırlamak              İş süreçlerinde kullanacağı çalışma alet ve donanımlarının bakım ve
+                                         B.4.7
+                                                 kalibrasyon durumlarını takip eder.
+                                                 Çalışma alet ve donanımları ile araç ve gereçlerin çalışma öncesi ve
+                                         B.4.8   sonundaki gerekli kontrollerini ve koruyucu bakımlarını ilgili talimatlara
+                                                 göre yapar.
+                                                 Çalışma alet ve donanımlarının genel durumu ile ilgili bilgilendirmeyi
+                                         B.4.9
+                                                 amirine/ilgililere prosedürlere uygun bir şekilde yapar.
+                                                 Çalışma alet ve donanımlarındaki deformasyon, uygunsuzluk ve
+                                                 arızaların ön tespitini yaparak bildirim prosedürlerini uygular.
+                                        B.4.10
+
+
+    B.5                                          Bakımı/Onarımı yapılacak mekatronik cihaz ve sistemlerin kullanım
+                                         B.5.1
+                                                 kılavuzlarını, teknik resimlerini ve devre şemalarını inceler.
+             Bakımı/onarımı yapılacak    B.5.2   İlgili mekatronik cihaz ve sistemlerin çalışma prensibini ve
+             mekatronik cihaz veya               teknolojilerini inceler.
+
+ © Meslekî Yeterlilik Kurumu, 2024                                                                                                                           Sayfa 12
+
+Mekatronik Bakımcısı (Seviye 5)                                                                                                                 24UMS0823-5 / 31/7/2024 / 00
+Ulusal Meslek Standardı                                                                                                                     Referans Kodu / Onay Tarihi / Rev. No
+
+
+  Görev      B. İş Organizasyonu ve Ön Hazırlık İşlemlerini Gerçekleştirmek
+
+  İşlemler                               Başarım Ölçütleri
+                                                                                                                               Mesleki Bilgi ve Uygulama Becerileri
+  Kod        Açıklama                    Kod      Açıklama
+
+                                                  Kullanılacak yedek parçalar hakkında araştırma yaparak kritik
+                                          B.5.3
+                                                  özelliklerini belirler.
+                                                  Kullanılacak yedek parçalar hakkında araştırma yaparak alternatif yedek
+                                          B.5.4
+             sistemin teknik                      parçaları tespit eder.
+             özelliklerini incelemek              Bakımı/onarımı yapılacak mekatronik cihaz veya sistemin kontrol ve
+                                          B.5.5
+                                                  bakım formlarını inceler.
+                                                  Mekatronik       cihaz   ve   sistemleri      kullanan  operatörlerden
+                                          B.6.1
+                                                  cihazın/sistemin çalışmasına dair bilgi alır.
+
+                                          B.6.2   Cihazın performansını sistematik olarak denetler.
+
+                                          B.6.3   Ölçülen değerleri teknik talimatlarda bulunan değerler ile karşılaştırır.
+
+                                                  Cihazın çalıştığı ortamda iş güvenliğini etkileyecek olumsuzlukları
+             Bakım/onarım faaliyetleri    B.6.4
+                                                  denetler.
+    B.6      öncesi işlemleri
+             tamamlamak                   B.6.5   Ses, sıcaklık, koku ve kirlilik gibi durumların kontrolünü yapar.
+
+                                                  Yetkili olmayan kişileri ve yabancı/tehlikeli maddeleri uzak tutmak gibi
+                                          B.6.6
+                                                  çalışma ortamının güvenliğini sağlayacak önlemleri alır.
+                                                  Bakım/onarım faaliyetleri öncesi elektrik, su, basınçlı hava, buhar ve gaz
+                                          B.6.7
+                                                  tesisatlarının bağlantılarını kapatır veya kontrol altına alır.
+                                                  Bakım/onarım yapılacak mekatronik cihazın/sistemin çalışmasını kendi
+                                          B.6.8
+                                                  denetimi altında tutar.
+
+
+
+
+ © Meslekî Yeterlilik Kurumu, 2024                                                                                                                         Sayfa 13
+
+Mekatronik Bakımcısı (Seviye 5)                                                                                                              24UMS0823-5 / 31/7/2024 / 00
+Ulusal Meslek Standardı                                                                                                                  Referans Kodu / Onay Tarihi / Rev. No
+
+
+
+  Görev      C. Bakım/Onarım Faaliyetlerini Gerçekleştirmek
+
+  İşlemler                              Başarım Ölçütleri
+                                                                                                                             Mesleki Bilgi ve Uygulama Becerileri
+  Kod        Açıklama                   Kod      Açıklama
+                                                 Mekatronik cihaz ve sistemlerde gerçekleştirilmesi gereken bakımların       1.  Bakım planlarının oluşturulmasında görev ve
+                                         C.1.1
+                                                 takibini düzenli olarak yapar.                                                  sorumluluklar,
+                                                 Mekatronik cihaz ve sistemlerin geçmiş periyodik bakımlarına ilişkin        2. Bakım ve onarım ekibinin işbaşı programları,
+                                         C.1.2   kayıtları, önerilen parça değişimleri, yaşanan aksaklıklar ve benzeri       3. Bakım ve onarıma ilişkin teknik
+                                                                                                                                 hesaplamalar,
+                                                 verileri inceler.
+                                                                                                                             4. Bakım ve onarımda kullanılan ölçme ve
+                                                 Mekatronik cihaz ve sistemlerde yapılan incelemelere göre yapılacak             kontrol cihazları,
+             Mekatronik cihaz ve         C.1.3
+                                                 bakım işlemlerinin detaylarını belirler.                                    5. Mekatronik cihaz ve sistemlerin bakım ve
+    C.1      sistemlerin bakım
+             planlarını takip etmek              Bakım zamanı gelen mekatronik cihaz ve sistemlerin bulunduğu birime             onarımı,
+                                         C.1.4
+                                                 bakım hakkında bilgi verir.                                                 6. Mekatronik cihaz ve sistemlere ilişkin
+                                                                                                                                 fonksiyonel kontrol ve testler,
+                                                 Tamamlanan ve gerçekleştirilecek bir sonraki bakımla ilgili kayıtları       7. Ölçme ve kontrol yöntemleri,
+                                         C.1.5
+                                                 tutar.                                                                      8. Ölçüm sonuçlarına göre faaliyet planı,
+                                                                                                                             9. Mekatronik cihaz ve sistemlerin kalibrasyon
+                                         C.1.6   Bakım planlarının oluşturulmasına destek verir.                                 işlemleri ve takibi,
+                                                                                                                             10. Koruyucu/önleyici/kestirimci bakım
+                                                 Gerekli kontrolleri yaparak, ilgili mekatronik cihaz ve sistemlerin bakım       prosedürleri,
+                                         C.2.1                                                                               11. Mekanik bilgisi
+                                                 talimatlarında belirtilen yedek parçalarını hazırlar.
+                                                                                                                             12. Elektrik bilgisi
+                                         C.2.2   Yapılacak bakım işlemleriyle ilgili güvenlik önlemlerini alır.              13. Elektronik bilgisi
+                                                                                                                             14. Pnomatik bilgisi
+             Mekatronik cihaz ve
+                                                 İş talimatına göre ilgili mekatronik cihaz ve sistemlerin bakımlarını       15. Hidrolik bilgisi
+             sistemlerin planlı bakım    C.2.3
+                                                 yapar.                                                                      16. Robotik bilgisi
+    C.2      faaliyetlerini                                                                                                  17. Kontrol sistemleri bilgisi
+                                                 Bakım esnasında tespit edilen uygunsuzlukları giderir/giderilmesini
+             gerçekleştirmek (devamı     C.2.4                                                                               18. Yazılım bilgisi
+                                                 sağlar.
+             var)                                                                                                            19. Yazılım standartları
+                                                 Bakımı yapılan mekatronik cihaz ve sistemlerin talimatlarda belirtilen
+                                         C.2.5
+                                                 şekilde çalışıp çalışmadıklarını kontrol eder/edilmesini sağlar.
+
+                                         C.2.6   Bakım sonucunda, arızalı cihaz/sistem bileşenlerini üstlerine raporlar.
+
+
+ © Meslekî Yeterlilik Kurumu, 2024                                                                                                                       Sayfa 14
+
+Mekatronik Bakımcısı (Seviye 5)                                                                                                             24UMS0823-5 / 31/7/2024 / 00
+Ulusal Meslek Standardı                                                                                                                 Referans Kodu / Onay Tarihi / Rev. No
+
+
+  Görev      C. Bakım/Onarım Faaliyetlerini Gerçekleştirmek
+
+  İşlemler                             Başarım Ölçütleri
+                                                                                                                            Mesleki Bilgi ve Uygulama Becerileri
+  Kod        Açıklama                  Kod      Açıklama
+
+                                                Mekatronik cihaz ve sistemlerde gerçekleştirilecek test ve ölçümlere
+                                        C.3.1
+                                                yönelik teknik dokümantasyonu inceler.
+                                                Mekatronik cihaz ve sistemlerin özelliklerine göre ölçme metot ve
+                                        C.3.2
+                                                aparatlarını belirler
+                                                Mekatronik cihaz ve sistemlerin bakım talimatlarında belirtilen test ve
+                                        C.3.3
+                                                ölçüm işlemlerini gerçekleştirir.
+             Mekatronik cihaz ve                Talimat ve/veya kılavuzdaki değerler ile kıyaslama yaparak elde edilen
+             sistemlerin fonksiyonel    C.3.4
+    C.3                                         ölçüm sonuçlarının uygunluğunu değerlendirir.
+             kontrol, ölçüm ve                  Ölçüm sonuçlarına göre tespit ettiği uygunsuzlukları ilgili talimatlara
+             ayarlarını yapmak          C.3.5
+                                                göre düzeltir.
+                                        C.3.6   Ölçüm sonuçlarına göre gerekli ayarları talimatlara uygun şekilde yapar.
+                                                Mekatronik cihaz ve sistemlerde yüklü işletim sistemi, yazılım veya
+                                        C.3.7
+                                                programlara ait değerleri takip eder.
+                                        C.3.8   Gerektiğinde takip ettiği değerleri talimatlar çerçevesinde değiştirir.
+
+                                                Bakımı yapılan mekatronik cihaz ve sistemlerin daha güvenli ve verimli
+                                        C.4.1
+                                                çalışması için yapılacak değişikliklere ilişkin öneriler geliştirir.
+
+             Mekatronik cihaz ve                Bakımı yapılan mekatronik cihaz ve sistemlerle ilgili kendisinin
+             sistemler üzerinde         C.4.2   geliştirdiği ya da diğer çalışanlardan gelen geliştirme önerilerini
+             yapılması zorunlu olan             amirlerine iletir.
+    C.4                                         İlgili değişiklik önerileri ile ilgili taslak çizimleri ve gerekli
+             değişiklikleri             C.4.3
+             gerçekleştirmek (devamı            hesaplamaları yapar.
+             var)                               İlgili mekatronik cihaz ve sistemlerle ilgili uygun görülen değişiklikler
+                                        C.4.4
+                                                için gerekli hazırlıkları yapar.
+                                                İlgili mekatronik cihaz ve sistemler üzerinde uygun görülen
+                                        C.4.5
+                                                değişiklikleri gerçekleştirir.
+    C.5      Mekatronik cihaz ve        C.5.1   Bakımı yapılan mekatronik cihaz ve sistemlerin teknik/fonksiyonel
+
+ © Meslekî Yeterlilik Kurumu, 2024                                                                                                                      Sayfa 15
+
+Mekatronik Bakımcısı (Seviye 5)                                                                                                           24UMS0823-5 / 31/7/2024 / 00
+Ulusal Meslek Standardı                                                                                                               Referans Kodu / Onay Tarihi / Rev. No
+
+
+  Görev      C. Bakım/Onarım Faaliyetlerini Gerçekleştirmek
+
+  İşlemler                                Başarım Ölçütleri
+                                                                                                                          Mesleki Bilgi ve Uygulama Becerileri
+  Kod        Açıklama                     Kod      Açıklama
+
+                                                   özelliklerine göre olması gereken sistemsel değerlerini tespit eder.
+             sistemlerin kalibrasyon ve            Tespitlerine göre mevcut ve referans değerlerini karşılaştırarak ve
+             doğrulama ihtiyaçlarının      C.5.2
+                                                   kalibrasyon tarihlerini gözeterek kalibrasyon ihtiyacını belirler.
+             giderilmesini sağlamak
+                                           C.5.3   Belirlediği kalibrasyon ihtiyacını ilgili birime/görevliye iletir.
+
+
+
+
+ © Meslekî Yeterlilik Kurumu, 2024                                                                                                                    Sayfa 16
+
+Mekatronik Bakımcısı (Seviye 5)                                                                                                                        24UMS0823-5 / 31/7/2024 / 00
+Ulusal Meslek Standardı                                                                                                                            Referans Kodu / Onay Tarihi / Rev. No
+
+
+  Görev      D. Arıza Giderme işlemlerini Gerçekleştirmek
+
+  İşlemler                                  Başarım Ölçütleri
+                                                                                                                                     Mesleki Bilgi ve Uygulama Becerileri
+  Kod        Açıklama                       Kod     Açıklama
+                                                    Mekatronik cihaz ve sistemlerdeki arızalar hakkında ilgili kişilerden bilgi      1.  Bakım ve onarım ekibini işbaşında yetiştirme
+                                            D.1.1
+                                                    alır.                                                                            2.  Bakım ve onarıma ilişkin teknik hesaplamalar
+                                                    Arızalı mekatronik cihaz ve sistemlerin projelerini ve/veya kullanma             3.  Bakım ve onarımda kullanılan ölçme ve
+                                            D.1.2                                                                                        kontrol cihazları
+                                                    kılavuzlarını inceler.
+                                                                                                                                     4. Mekatronik cihaz ve sistemlerin bakım ve
+                                                    Arızalı mekatronik cihaz ve sistemleri fiziki olarak inceleyerek
+             Mekatronik cihaz ve            D.1.3                                                                                        onarımı
+                                                    değerlendirir.                                                                   5. Mekatronik cihaz ve sistemlerin fonksiyonel
+    D.1      sistemlerdeki arızayı tespit
+             etmek                                  İlgili devreler üzerinden devre şemalarına göre takip ederek ve ölçümler             kontrol ve testleri
+                                            D.1.4
+                                                    yaparak mekatronik cihaz ve sistemlerdeki arızayı tespit eder.                   6. Arıza belirleme ve giderme yöntemleri
+                                                    Tespit edilen arızalarla ilgili kök neden analizi yaparak arızaların             7. Mekatronik cihaz ve sistemlerde meydana
+                                            D.1.5
+                                                    nedenlerini tespit eder.                                                             gelebilecek olası arızalar
+                                                    Bu nedenleri ortadan kaldıracak çözüm yollarını geliştirerek onarım              8. Arıza özelliğine göre yapılan fonksiyonel test
+                                            D.1.6                                                                                        ve ölçümler
+                                                    hazırlığını yapar.
+                                                    Arızalı parçalara ulaşmak için sökülmesi gereken parçaları talimatlara           9. Arızaların nedenleri ve kaynakları
+                                            D.2.1                                                                                    10. Bakım ve onarım birimi ile ilgili olmayan
+                                                    ve kullanım kılavuzlarına göre güvenle ve zarar vermeden söker.
+                                                                                                                                         arızalar
+                                                    Arızalı parçaları inceleyerek arıza sebebini tespit ederek parçaların            11. Arıza giderme işlemleri
+                                            D.2.2
+                                                    onarılmasına/değiştirilmesine karar verir.                                       12. Arızası giderilmiş sistem ve cihazların
+                                                    Değiştirilmesine ihtiyaç duyulmayan parçalar üzerinde gerekli onarım                 devreye alınması ve çalışırlık takipleri
+                                            D.2.3
+                                                    işlemlerini gerçekleştirir.                                                      13. Mekanik bilgisi
+                                                    Değiştirilmesine ihtiyaç duyulan parçaların işyeri stok durumunu                 14. Elektrik bilgisi
+                                            D.2.4
+             Mekatronik cihaz ve                    kontrol eder.                                                                    15. Elektronik bilgisi
+    D.2      sistemlerdeki arızayı                  Stokta bulunmayan parçaların satın alma işlemlerinin gerçekleştirilmesi          16. Pnömatik bilgisi
+                                            D.2.5   için ilgili kişilere parçanın detaylarını bildirerek satın alma sürecini takip   17. Hidrolik bilgisi
+             gidermek (devamı var)
+                                                                                                                                     18. Robotik bilgisi
+                                                    eder.
+                                                                                                                                     19. Kontrol sistemleri bilgisi
+                                                    Arızası giderilen veya satın alma işlemleri tamamlanan parçaların
+                                            D.2.6                                                                                    20. Yazılım bilgisi
+                                                    uygunluğunu kontrol eder.
+                                                    Uygun görülen parçaları talimatlara ve kullanım kılavuzlarına göre
+                                            D.2.7   yerlerine geri takarak ilgili mekatronik cihaz ve sistemleri çalışır hale
+                                                    getirir.
+                                            D.2.8   Arızası giderilmiş mekatronik cihaz ve sistemlerin onarım sonrası
+
+ © Meslekî Yeterlilik Kurumu, 2024                                                                                                                                 Sayfa 17
+
+Mekatronik Bakımcısı (Seviye 5)                                                                                                       24UMS0823-5 / 31/7/2024 / 00
+Ulusal Meslek Standardı                                                                                                           Referans Kodu / Onay Tarihi / Rev. No
+
+
+  Görev      D. Arıza Giderme işlemlerini Gerçekleştirmek
+
+  İşlemler                              Başarım Ölçütleri
+                                                                                                                     Mesleki Bilgi ve Uygulama Becerileri
+  Kod        Açıklama                   Kod      Açıklama
+
+                                                 çalışmasını takip eder.
+                                                 İlgili mekatronik cihaz ve sistemlerle ilgili arıza analiz raporu
+                                         D.2.9
+                                                 hazırlayarak arızaların tekrarlanmaması için öneriler geliştirir.
+
+
+
+
+ © Meslekî Yeterlilik Kurumu, 2024                                                                                                               Sayfa 18
+
+Mekatronik Bakımcısı (Seviye 5)                                                                                                                    24UMS0823-5 / 31/7/2024 / 00
+Ulusal Meslek Standardı                                                                                                                        Referans Kodu / Onay Tarihi / Rev. No
+
+
+  Görev      E. Son Kontrol ve Raporlama İşlemlerini Gerçekleştirmek
+
+  İşlemler                                Başarım Ölçütleri
+                                                                                                                                 Mesleki Bilgi ve Uygulama Becerileri
+  Kod        Açıklama                     Kod     Açıklama
+                                                  Mekatronik cihaz ve sistemlerdeki mekanik ve elektrik / elektronik             1.   Son kontrol işlemleri
+                                          E.1.1   bağlantıları kontrol ederek kullanım kılavuzları ve talimatlara göre gerekli   2.   Bakım/onarımı yapılacak cihaza/sisteme ait
+                                                  ayarları yapar.                                                                     talimat ve kılavuzlar,
+                                                                                                                                 3.   Kayıt ve raporlamaya yönelik prosedürler,
+                                                  Mekatronik cihaz ve sistemlerin çalışmasını test sırasında
+             Son kontrol işlemlerini      E.1.2                                                                                  4.   Form doldurma ve kayıt tutma prosedürleri,
+    E.1                                           uygunsuzlukları tespit ederek gerekli düzeltme işlemlerini gerçekleştirir.
+             gerçekleştirmek                                                                                                     5.   Kalite sağlamaya yönelik teknik prosedürler,
+                                                  Mekatronik cihaz ve sistemlerin talimat ve kılavuzlara göre kontrollerini      6.   Kontrol süreçleri ve tespit edilen
+                                          E.1.3
+                                                  yaparak uygunsuzluklar için gerekli önlemleri alır.                                 uygunsuzlukları iyileştirme faaliyetleri
+                                                  İşlemler sırasında kullanılan tüm malzeme ve gereçleri çalışma                 7.   Bakım ve onarım sürecini iyileştirme
+                                          E.1.4
+                                                  alanından kaldırır.                                                                 faaliyetleri.
+                                          E.2.1   Yapılan bakım/onarım/arıza giderme işlemlerini kontrol kartlarına işler.
+                                                  Yapılan bakım/onarım/arıza giderme işlemleri hakkında ilgili operatörü
+             Bakım/Onarım/Arıza           E.2.2
+                                                  bilgilendirir.
+             işlemleri tamamlanan
+                                                  Yapılan bakım/onarım/arıza giderme işlemlerini iş planına işleyerek
+    E.2      mekatronik cihaz ve          E.2.3
+                                                  gerekli güncellemeleri yapar.
+             sistemler hakkında
+                                                  Yapılan bakım/onarım/arıza giderme işlemleri ile ilgili formu
+             raporlama işlemleri yapmak   E.2.4
+                                                  doldurarak amirlerine ayrıntılı rapor sunar.
+                                          E.2.5   Yapılamayan bakımların nedenlerini analiz ederek amirine rapor sunar.
+    E.3      Bakım/Onarım/Arıza
+                                          E.3.1   Mekatronik cihaz ve sistemlere ilişkin verileri izler.
+             işlemleri ile ilgili
+             iyileştirme önerilerinde             Mekatronik cihaz ve sistemlerde gerçekleştirilen bakım ve onarımlara
+                                          E.3.2
+             bulunmak (devamı var)                ilişkin istatistiksel bilgileri çıkarır.
+                                                  İzlenen veriler ve ilgili diğer bilgi ve belgeler sonucu değerlendirme
+                                          E.3.3
+                                                  yaparak gelişmeye açık yönler hakkında öneriler geliştirir.
+                                                  Mekatronik cihaz ve sistemlerin daha verimli çalışması ve
+                                          E.3.4
+                                                  iyileştirilmesine yönelik gerçekleştirilen çalışmalara katılır.
+                                          E.3.5   Verimliliği, kaliteyi veya performansı arttırmak için teknik tasarım veya
+                                                  süreç değişiklikleri önerir.
+
+ © Meslekî Yeterlilik Kurumu, 2024                                                                                                                             Sayfa 19
+
+Mekatronik Bakımcısı (Seviye 5)                                                                                                              24UMS0823-5 / 31/7/2024 / 00
+Ulusal Meslek Standardı                                                                                                                  Referans Kodu / Onay Tarihi / Rev. No
+
+
+  Görev      E. Son Kontrol ve Raporlama İşlemlerini Gerçekleştirmek
+
+  İşlemler                              Başarım Ölçütleri                                                                   Mesleki Bilgi ve Uygulama Becerileri
+
+                                                 Söz konusu önerilerin fizibilitesini, maliyetini ve performans faydasını
+                                         E.3.6
+                                                 belirlemek için çalışmalar yürütür.
+                                                 Bu önerilere ilişkin teknik gereksinimleri ve kaynak gereksinimlerini
+                                         E.3.7
+                                                 belirler.
+                                                 Önerileri geliştirmek için bilgisayar destekli tasarım yazılımları
+                                         E.3.8
+                                                 kullanarak çeşitli yöntemlerle ölçüm ve testler yapar.
+                                         E.3.9   Yorum ve önerilerini rapor halinde üstlerine sunar.
+
+
+
+
+ © Meslekî Yeterlilik Kurumu, 2024                                                                                                                      Sayfa 20
+
+Mekatronik Bakımcısı (Seviye 5)                                                                                                                   24UMS0823-5 / 31/7/2024 / 00
+Ulusal Meslek Standardı                                                                                                                       Referans Kodu / Onay Tarihi / Rev. No
+
+
+  Görev      F. Meslekî Gelişim Faaliyetlerine Katılmak
+
+  İşlemler                              Başarım Ölçütleri
+                                                                                                                                   Meslekî Bilgi ve Uygulama Becerileri
+  Kod        Açıklama                   Kod      Açıklama
+                                                                                                                                       1.   Meslekî eğitim ihtiyacını belirleme ve
+                                         F.1.1   Meslekî gelişim ihtiyaçlarını belirler.
+                                                                                                                                            giderme
+                                                 Meslekî gelişim ihtiyaçlarını karşılayacak eğitimlere ve faaliyetlere katılım         2.   Kariyer gelişim süreçleri
+  F.1        Kendisinin meslekî          F.1.2                                                                                         3.   Meslekî eğitim veren kurum ve kuruluşlar
+                                                 sağlar.
+             gelişimi konusunda                                                                                                        4.   İşbaşı eğitim yöntemleri
+                                                 Meslek ve sektördeki yeni alet, araç, gereç, yeni yöntem, yeni sistem gibi
+             çalışmalar yapmak           F.1.3                                                                                         5.   Meslekle ilgili teknolojileri ve gelişmeleri
+                                                 teknolojik gelişmeleri çeşitli kaynaklardan takip eder.                                    takip etme
+                                                                                                                                       6.   Meslekî gelişim ihtiyacını belirleme
+                                         F.1.4   Mekatronik cihaz ve sistemlerin temel özellikleriyle ilgili eğitimlere katılır.
+                                                                                                                                            konusunda başkalarına rehberlik etme
+                                                                                                                                       7.   Meslekî bilgi ve deneyimleri aktarma
+                                         F.2.1   Birlikte çalıştığı ekip elemanlarının meslekî gelişim ihtiyaçlarını belirler.
+             Başkalarının meslekî
+                                                 Bilgi ve deneyimlerini iş süreçleri dâhilinde birlikte çalıştığı ekip
+  F.2        gelişimi konusunda          F.2.2
+                                                 elemanlarına aktarır.
+             çalışmalar yapmak
+                                                 Mekatronik cihaz ve sistemleri kullanan operatörlere, bakım ve onarımla
+                                         F.2.3
+                                                 ilgili bilgilendirme ve eğitimleri uygulamalı olarak verir.
+
+
+
+
+ © Meslekî Yeterlilik Kurumu, 2024                                                                                                                              Sayfa 21
+
+Mekatronik Bakımcısı (Seviye 5)                                     24UMS0823-5 / 31/7/2024 / 00
+Ulusal Meslek Standardı                                         Referans Kodu / Onay Tarihi / Rev. No
+
+ 3.2. Kullanılan Araç, Gereç ve Ekipmanlar
+
+ 1. Anahtar takımı (alyan, açık, yıldız, lokma takımı, tork anahtar takımı, ve benzeri)
+ 2. Antistatik (ESD) ekipman (topraklama kablosu, bilezik, önlük, masa örtüsü ve benzeri)
+ 3. Ayarlı güç kaynağı
+ 4. Bağlama elemanları (cıvata, somun, vida, perçin, ve benzeri)
+ 5. Bakım onarım katalogları
+ 6. Bezler, emici malzemeler
+ 7. Bilgi ve değerlendirme formları
+ 8. Bilgisayar ve bilgisayar yazılımları
+ 9. Çelik halat, zincir, ve benzeri malzemeler
+ 10. Çektirme
+ 11. Çeşitli aydınlatma cihazları (el feneri, büyüteçli tezgâh lambası, mapa, seyyar lambalar, ve
+     benzeri)
+ 12. Çeşitli elektrik motorları
+ 13. Çeşitli kablolar, kablo başlığı, kablo kesme makası, kablo soyma ve sonlandırma aparatları,
+     izoleli kablo yüksüğü ve susta/kablo kılavuzu, ve benzeri
+ 14. Çeşitli borular, filtreler, vanalar ve bağlantı malzemeleri
+ 15. Çeşitli elektrikli el aletleri
+ 16. Çeşitli ikaz levhaları
+ 17. Çeşitli iletişim cihazları
+ 18. Çeşitli kaldırma ve taşıma ekipmanları (caraskal, manivela, el arabaları, trifor, ve benzeri)
+ 19. Çeşitli kesme, delme araçları ve cihazları
+ 20. Çeşitli kimyasal sıvılar
+ 21. Çeşitli markalama kalemleri ve markalama etiketleri
+ 22. Çeşitli ölçme ve kontrol aletleri (gönye, mihengir, şeritmetre, çelik cetvel, pergel)
+ 23. Çeşitli penseler (segman pensesi, ayarlı pense, kablo pabucu sıkma pensesi, ve benzeri)
+ 24. Çeşitli temizlik maddeleri ve aparatları
+ 25. Desibel metre
+ 26. Devre kesiciler
+ 27. Eğe takımı
+ 28. Elektrik izole malzemeleri
+ 29. Elektrik/elektronik devre bileşenleri
+ 30. Elektrik/elektronik test ve ölçüm cihazları (ampermetre çeşitleri, avometre, galvanometre, güç
+     analizörü, haberleşme kablo ölçüm/test cihazı, ohmmetre, osiloskop, voltmetre, wattmetre,
+     vakum kaçağı test cihazı, izolasyon ölçüm cihazı, kısa devre test cihazı, test tüpü, ve benzeri)
+ 31. Hidrolik ve pnömatik el aletleri
+ 32. Jeneratörler
+ 33. Kişisel koruyucu donanım (baret, koruyucu burunlu ayakkabı, eldiven, gaz maskesi, kulak tıkacı,
+     siperlik, toz gözlüğü, toz maskesi, koruyucu elbise)
+ 34. Kompresör
+ 35. Kullanım kılavuzları
+ 36. Makine kontrol kartları
+ 37. Makine yağı
+ 38. Manometre
+ 39. Merdiven
+ 40. Yağdanlık
+ 41. Yapıştırıcı malzemeler
+ 42. Zımpara makinesi, taşları ve kâğıtları
+
+
+
+
+ © Meslekî Yeterlilik Kurumu, 2024                                                        Sayfa 22
+
+Mekatronik Bakımcısı (Seviye 5)                                 24UMS0823-5 / 31/7/2024 / 00
+Ulusal Meslek Standardı                                     Referans Kodu / Onay Tarihi / Rev. No
+
+ 3.3. Tutum ve Davranışlar
+
+ 1. Acil durumlarda sakin ve soğukkanlı davranmak
+ 2. Acil durum türleri ve acil durum talimatlarına uygun davranmak
+ 3. Acil durumlarda gerekli prosedürleri zaman kaybetmeden uygulamak
+ 4. Bilgi ve tecrübesi dahilinde karar vermek
+ 5. Çalışma ortamında temizlik, düzen ve işyeri tertibine özen göstermek
+ 6. Çalışma ortamında potansiyel risklere/tehlikelere karşı duyarlı olmak
+ 7. Çalışma zamanını iş emrine uygun şekilde etkili ve verimli kullanmak
+ 8. Çevre, kalite ve İSG kurallarını benimsemek
+ 9. Değişim odaklı ve yenilikçi olmak
+ 10. Deneyimlerini iş arkadaşlarına aktarmak
+ 11. Doğru bilgiyi ilgililere zamanında aktarmak
+ 12. Ekip içinde uyumlu çalışmak
+ 13. Sorumluluğunda çalışanları etkin ve etkili şekilde koordine etmek
+ 14. Sorumluluğunda çalışanların meslekî gelişimlerini sağlama konusunda istekli olmak
+ 15. Kaynak kullanımı ve geri kazanım konusunda duyarlı olmak
+ 16. Kendi ve diğer kişilerin güvenliğini gözetmek
+ 17. Kendini geliştirme konusunda istekli olmak
+ 18. Sorumluluklarına uygun iş disiplinine sahip olmak
+ 19. Sorumluluklarını zamanında yerine getirmek
+ 20. Süreç kalitesine özen göstermek
+ 21. Talimat ve kılavuzlara uygun davranmak
+ 22. Tehlikeli durumları vakit kaybetmeden ilgililere bildirmek
+
+
+
+
+ © Meslekî Yeterlilik Kurumu, 2024                                                   Sayfa 23

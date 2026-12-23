@@ -1,0 +1,210 @@
+KAYNAK: https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/9.5.15268-ek.doc
+ADI: SABİT TELEFON HİZMETİNE İLİŞKİN HİZMET KALİTESİ TEBLİĞİ — EK: Ekleri için tıklayınız.
+ANA BELGE: tebligler/tum/2011/15268-sabit-telefon-hizmetine-iliskin-hizmet-kalitesi-tebligi.txt
+TÜR: Tebliğ (diğer) eki
+RESMÎ GAZETE: 27.08.2011 / 28038
+ALINMA: 22.12.2026
+DÖNÜŞTÜRME: MarkItDown (LibreOffice ile ön dönüştürme); şekil ve biçim için kaynak dosyaya bakınız
+DOSYA SHA-256: 11f0030c5b6a6995c1281068d4083e7b96f03fdb4e62e040910c36bd39e75201
+
+**Ek-1**
+
+***“En Hızlı Karşılanan %”* veya *“En Hızlı %”* İfadelerini İçeren**
+
+**Ölçümlere İlişkin Açıklama**
+
+Bu ek, Tebliğde tanımlamış olan bazı ölçümlerde geçen *“En Hızlı Karşılanan %”*veya *“En Hızlı %”*ifadelerinin açıklanması amacıyla hazırlanmıştır.
+
+Söz konusu ifadelerin yer aldığı ölçümlerde, ilgili ölçütte gözlemlenen olaylar ile ölçülen değerleri içeren ve küçükten büyüğe doğru sıralanan bir liste oluşturulur.
+
+Gözlem sayısının istenilen yüzdesi, diğer bir ifade ile % x’i belirlenir. Elde edilen sonuçta tam sayı olmayan değerler bir üst sayıya tamamlanır.
+
+Listede elde edilen sayı değerindeki sırada yer alan gözleme ilişkin ölçüm değeri hesaplanması istenilen değerdir.
+
+**Örnek:** Tüm geçerli arızaların en hızlı karşılanan % 95’inin giderildiği süreye ilişkin hesaplama
+
+* Bir ölçüm periyodunda meydana gelen arızalar ve giderilme süreleri Tablo 1’de verilmiştir.
+
+Tablo 1: İlgili ölçüm periyodunda oluşan arızalar ve giderilme süreleri
+
+| --- | --- | --- | --- | --- | --- |
+| Arıza | Giderilme Süresi  (saat) | Arıza | Giderilme Süresi  (saat) | Arıza | Giderilme Süresi  (saat) |
+| A | 39 | D | 54 | Ğ | 22 |
+| B | 53 | E | 17 | H | 15 |
+| C | 23 | F | 29 | I | 19 |
+| Ç | 11 | G | 36 | İ | 21 |
+
+* Arızalar giderilme sürelerine göre küçükten büyüğe Tablo 2’deki gibi sıralanır.
+
+Tablo 2: Sıralanmış arızalar ve giderilme süreleri
+
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Sıra | Arıza | Giderilme Süresi  (saat) | Sıra | Arıza | Giderilme Süresi  (saat) | Sıra | Arıza | Giderilme Süresi  (saat) |
+| 1. | Ç | 11 | 5. | İ | 21 | 9. | G | 36 |
+| 2. | H | 15 | 6. | Ğ | 22 | 10. | A | 39 |
+| 3. | E | 17 | 7. | C | 23 | 11. | B | 53 |
+| 4. | I | 19 | 8. | F | 29 | 12. | D | 54 |
+
+* Gözlem sayısı olan 12’nin %80’i hesaplanır. 12.(0,80) = 9,6 ≈ 10 elde edilir.
+
+* Tablo 2’de 10 uncu sırada yer alan “A” arızasına ilişkin “39” değeri hesaplanmak istenen değerdir.
+
+**Ek-2**
+
+**Gözlem Sayısının Belirlenmesinde Kullanılacak Yöntem**
+
+Bu Tebliğde, belirli ölçütler için hizmet kalitesi ölçümlerinin örnekleme üzerinden yapılmasına imkân tanınmıştır. Söz konusu ölçümlerde örnekleme yapılması durumunda elde edilen sonuçların istatistikî olarak bütünü temsil edebilmesi için yapılması gereken en az gözlem sayılarının belirlenmesi gerekmektedir. Gözlem sayılarının belirlenmesinde kullanılan yöntem ölçümün nicel (süre gibi) veya nitel (yüzde veya oran gibi) unsurlar içermesine bağlı olarak değişiklik göstermektedir.
+
+**1.Nicel ölçümler için gözlem sayısının belirlenmesi**
+
+İlgili ölçütler altında tanımlamış olan “ulusal aramalar için ortalama kurulma süresi” gibi nicel ölçümler için örnekleme yapılması durumunda, gözlem sayısı aşağıdaki formül ile ifade edilmektedir.
+
+Söz konusu formülde;
+
+n: Yapılması gereken en az gözlem sayısını,
+
+z1‑/2: Standart normal dağılımın 1-güven aralığındaki değerini,
+
+s: Yapılan ölçüme ilişkin beklenen standart sapmayı,
+
+ort(x): Yapılan ölçüme ilişkin beklenen aritmetik ortalamayı ,
+
+a: Anlamlılık düzeyini
+
+ifade etmektedir.
+
+Hesaplamalarda %95 güven aralığına karşılık gelen z1‑/2 değeri 1,96 ve anlamlılık düzeyi için 0,02 olarak alınacak olup, gözlem sayısı aşağıdaki formül ile hesaplanacaktır. Elde edilen sonuçta tamsayı olmayan ifadeler bir üst tamsayıya yuvarlanacaktır.
+
+Hesaplamalarda kullanılan standart sapma ve ortalama değerlerinin bir önceki aya ilişkin verilerden hareketle belirlenmesi gerekmektedir. Söz konusu değerlerin bulunmaması durumunda, ilk aya ilişkin ölçüm için standart sapma ve ortalama değerleri 50 adet gözlem yapılarak belirlenir. Ortalama ve standart sapma aşağıdaki formüllerle hesaplanabilmekle birlikte, veri yoğunluğu nedeniyle, hesaplamalarda yazılım kullanımı tavsiye edilmektedir.
+
+Hesaplamalar sonucunda elde edilen “n” değeri yapılması gereken en az gözlem sayısını belirtmekte olup, gözlem sayısının artırılması örnekleme ile elde edilen değerlerin bütünü temsil etme düzeyini artırmaktadır.
+
+**Örnek:** Aramanın kurulma süresi ölçütünde ulusal aramalar için ortalama kurulma süresi ölçümüne ilişkin gözlem sayısının hesaplanması
+
+Haziran ayında ulusal aramalar için ortalama kurulma süresi ölçümüne ilişkin gerekli gözlem sayısı hesaplanmak istenmektedir. Bu durumda gözlem sayısı hesabında kullanılmak üzere ilgili ölçümün, Mayıs ayındaki aritmetik ortalama ve standart sapma değerlerine ihtiyaç duyulmaktadır. İlk kez ölçüm yapılması nedeniyle söz konusu verilerin bulunmadığı varsayılarak, aritmetik ortalama ve standart sapma yapılan 50 adet ön gözlem üzerinden belirlenecektir. Söz konusu gözlem değerlerinin Tablo 3’te verildiği gibi olduğu varsayılmaktadır.
+
+Tablo 3: Ön gözlem sonuçları
+
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Gözlem | Süre  (sn.) | Gözlem | Süre  (sn.) | Gözlem | Süre  (sn.) | Gözlem | Süre  (sn.) | Gözlem | Süre  (sn.) |
+| 1. | 2,8 | 11. | 1,6 | 21. | 1,1 | 31. | 1,6 | 41. | 1,8 |
+| 2. | 1,9 | 12. | 1,7 | 22. | 1,0 | 32. | 1,5 | 42. | 1,9 |
+| 3. | 2,0 | 13. | 1,8 | 23. | 2,0 | 33. | 1,8 | 43. | 2,0 |
+| 4. | 1,1 | 14. | 1,6 | 24. | 2,5 | 34. | 1,2 | 44. | 2,1 |
+| 5. | 1,3 | 15. | 1,4 | 25. | 1,6 | 35. | 2,3 | 45. | 2,0 |
+| 6. | 1,2 | 16. | 1,2 | 26. | 2,0 | 36. | 2,2 | 46. | 1,5 |
+| 7. | 2,1 | 17. | 2,3 | 27. | 2,1 | 37. | 1,8 | 47. | 1,4 |
+| 8. | 1,1 | 18. | 2,1 | 28. | 1,3 | 38. | 1,3 | 48. | 1,7 |
+| 9. | 1,0 | 19. | 1,9 | 29. | 1,7 | 39. | 1,4 | 49. | 1,8 |
+| 10. | 1,5 | 20. | 1,7 | 30 | 1,9 | 40. | 1,5 | 50. | 2,4 |
+
+Söz konusu değerlere ilişkin aritmetik ortalama ve standart sapma değerleri aşağıdaki gibi hesaplanır.
+
+Elde edilen aritmetik ortalama ve standart sapma değerlerinden hareketle gerekli en az gözlem sayısı aşağıdaki gibi hesaplanır.
+
+Haziran ayında ulusal aramalar için ortalama kurulma süresi ölçümü ile ilgili olarak en az 558 gözlem yapılması gerekmektedir.
+
+2**. Nitel ölçümler için gözlem sayısının belirlenmesi**
+
+İlgili ölçütler altında tanımlamış olan “uluslararası aramalarda arama blokaj oranı” gibi nitel ölçümler için örnekleme yapılması durumunda, belirli bir anlamlılık düzeyi için gözlem sayısı ile beklenen ölçüm değeri arasındaki bağlantı aşağıdaki formüller ile ifade edilebilmektedir.
+
+p ≤ 0,01 ise,  p > 0,01 ise, 
+
+Söz konusu formülde;
+
+n: Yapılması gereken en az gözlem sayısını,
+
+(Ortalaması “0”, standart sapması “1” olan normal dağılımın 1-güven aralığına karşılık gelen değerini,
+
+p: Yapılan ölçüme ilişkin beklenen değeri,
+
+: Göreceli anlamlılık düzeyini,
+
+: Mutlak anlamlılık düzeyini
+
+ifade etmektedir.
+
+Hesaplamalarda; %95 güven aralığına karşılık gelen (değeri için 1,96 ve göreceli anlamlılık düzeyi için 0,1 ile mutlak anlamlılık düzeyi için 0,001 alınarak, gözlem sayısı aşağıdaki formüller ile hesaplanacaktır. Elde edilen sonuçta tamsayı olmayan ifadeler bir üst tamsayıya yuvarlanacaktır.
+
+p ≤ 0,01 ise,  p > 0,01 ise, 
+
+Hesaplamalarda kullanılan beklenen değerin (p), bir önceki aya ilişkin verilerden hareketle belirlenmesi gerekmektedir. Söz konusu değerin bulunmaması durumunda, ilk aya ilişkin ölçüm için beklenen değer 50 adet gözlem yapılarak belirlenir.
+
+Hesaplamalar sonucunda elde edilen “n” değeri yapılması gereken en az gözlem sayısını belirtmekte olup, gözlem sayısının artırılması örnekleme ile elde edilen değerlerin bütünü temsil etme düzeyini artırmaktadır.
+
+**Örnek:** Arama blokaj oranı ölçütünde uluslararası aramalarda arama blokaj oranı ölçümüne ilişkin gözlem sayısının hesaplanması
+
+Haziran ayında uluslararası aramalarda arama blokaj oranı ölçümüne ilişkin gerekli gözlem sayısı hesaplanmak istenmektedir. Bu durumda gözlem sayısı hesabında kullanılmak üzere ilgili ölçümün, Mayıs ayındaki değerine ihtiyaç duyulmaktadır. İlk kez ölçüm yapılması nedeniyle söz konusu değerin bulunmadığı varsayılarak, beklenen değer, 50 adet ön gözlem üzerinden belirlenecektir. Söz konusu gözlemler sonucunda 50 aramanın 1’inde blokaj olduğu varsayılarak uluslararası aramalarda arama blokaj oranının beklenen değeri 0,02 olarak hesaplanır.
+
+Elde edilen değerden hareketle, gerekli en az gözlem sayısı aşağıdaki gibi hesaplanır.
+
+Haziran ayında uluslararası aramalarda arama blokaj oranı ölçümü ile ilgili olarak en az 18824 gözlem yapılması gerekmektedir.
+
+**Ek-3**
+
+**Gözlem Yerinin Belirlenmesinde Kullanılacak Yöntem**
+
+Bu Tebliğde belirli ölçütler için hizmet kalitesi ölçümlerinin örnekleme üzerinden yapılmasına imkân tanınmıştır. Söz konusu ölçümlerde örnekleme yapılması durumunda elde edilen sonuçların istatistikî olarak bütünü temsil edebilmesi için gözlem yerlerinin belirlenmesi gerekmektedir. Öncelikle ölçüm bölgesi sayısı belirlenir. En az 10 ölçüm bölgesinin belirlenmesi zorunlu olmakla birlikte ölçüm bölgesi sayısının artırılması örnekleme ile elde edilen değerlerin bütünü temsil etme düzeyini artırmaktadır. Ölçüm bölgesi seçilirken Tablo 4’te verilen gruplar dikkate alınır. Seçim turlar halinde yapılır. Her turda 1 inci gruptan başlanarak her gruptan bir adet il ölçüm bölgesi olarak seçilir. Eğer gruplardan herhangi birindeki illerin hiçbirinde faaliyet gösterilmiyor ise bir sonraki gruptan il seçimi yapılır. Toplam ölçüm bölgesi sayısı tamamlanana kadar turlar yenilenir.
+
+Tablo 4: İl grupları
+
+| --- | --- | --- | --- | --- |
+| **1.Grup** | **2.Grup** | **3.Grup** | **4. Grup** | **5. Grup** |
+| İstanbul  Ankara  İzmir  Bursa  Adana | Konya  Antalya  Gaziantep  Mersin  Şanlıurfa  Kocaeli  Diyarbakır  Hatay  Manisa  Samsun  Kayseri  Balıkesir  Kahramanmaraş  Van | Aydın  Denizli  Sakarya  Muğla  Tekirdağ  Erzurum  Trabzon  Eskişehir  Mardin  Malatya  Ordu  Afyonkarahisar  Sivas  Tokat  Zonguldak  Adıyaman  Kütahya  Elazığ  Çorum  Ağrı | Batman  Yozgat  Çanakkale  Osmaniye  Şırnak  Giresun  Isparta  Muş  Edirne  Aksaray  Kastamonu  Niğde  Uşak  Düzce  Kırklareli  Bitlis  Amasya  Rize  Kars  Siirt  Nevşehir  Kırıkkale  Bolu  Hakkari  Bingöl  Burdur | Karaman  Kırşehir  Karabük  Erzincan  Yalova  Bilecik  Sinop  Bartın  Çankırı  Iğdır  Artvin  Gümüşhane  Kilis  Ardahan  Tunceli  Bayburt |
+
+Seçilen ölçüm bölgeleri bir yıl boyunca örnekleme yapılan tüm ölçümler için geçerlidir. Belirlenen ölçüm bölgeleri hizmet kalitesi raporunda yer alır. Kurum işletmeci tarafından belirlenmiş olan ölçüm bölgelerinde değişiklik yapma yetkisine sahiptir.
+
+İşletmecinin faaliyet gösterdiği il sayısının 10’dan az olması durumda bölge seçimi yapılmaksızın tüm iller ölçüme dahil edilir.
+
+**Örnek:** Gözlem yerlerinin belirlenmesi:
+
+Bir işletmecinin, Haziran Temmuz Ağustos ölçüm döneminde, arama blokaj oranı ve aramanın kurulma süresi ölçütlerine ilişkin ölçümleri örnekleme üzerinden yapmak istediği ve toplamda 12 ölçüm bölgesi kullanmayı planladığı varsayılmaktadır. Yapılacak gözlemlerin yerleri aşağıdaki gibi tespit edilir.
+
+* Ölçüm bölgesi sayısı 12 olarak belirlenir.
+* Birinci turda her bir gruptan bir il olmak üzere toplam 5 il seçilir.
+
+| --- | --- | --- | --- | --- |
+| **1.Grup** | **2.Grup** | **3.Grup** | **4. Grup** | **5. Grup** |
+| İstanbul | Antalya | Erzurum | Yozgat | Iğdır |
+
+* İkinci turda her bir gruptan bir il olmak üzere 5 il daha seçilir.
+
+| --- | --- | --- | --- | --- |
+| **1.Grup** | **2.Grup** | **3.Grup** | **4. Grup** | **5. Grup** |
+| İstanbul  Ankara | Antalya  Kayseri | Erzurum  Trabzon | Yozgat  Hakkâri | Iğdır  Sinop |
+
+* Üçüncü turda 2 il daha seçilerek toplam ölçüm bölgesi sayısı 12’ye tamamlanır.
+
+| --- | --- | --- | --- | --- |
+| **1.Grup** | **2.Grup** | **3.Grup** | **4. Grup** | **5. Grup** |
+| İstanbul  Ankara  Bursa | Antalya  Kayseri  Samsun | Erzurum  Trabzon | Yozgat  Hakkâri | Iğdır  Sinop |
+
+Söz konusu işletmeci, Haziran Temmuz Ağustos ölçüm döneminden başlayarak bir sonraki yıl aynı döneme kadar arama blokaj oranı ve aramanın kurulma süresi ölçütlerine ilişkin ölçümlerinde örneklemede kullanacağı gözlemleri yukarıdaki tabloda verilen illerden alacaktır.
+
+**(Değişik:RG-30/11/2015-29548) EK-4**
+
+**Evrensel Hizmet Yükümlüsü Sabit Telefon Hizmeti Sunan İşletmecilere Yönelik Hizmet Kalitesi Ölçüm Sonuçları Tablosu**
+
+| --- | --- | --- | --- | --- |
+| Ölçüm Dönemi | …..-.....-..... | Ölçüm Ayı: | ……. | |
+| İşletmecinin Adı | .................................................................................................................... | | | |
+| Hizmet Kalitesi Ölçütü | İlgili Veriler | | Ölçüm Değeri | Hedef Değerler |
+| Bağlantı süresi | Tüm taleplerin en hızlı karşılanan %50’sinin yerine getirilmesinde geçen süre | | …Gün | - |
+| Tüm taleplerin en hızlı karşılanan %95’inin yerine getirilmesinde geçen süre | | …Gün | ≤ 6 |
+| Tüm taleplerin en hızlı karşılanan %99’inin yerine getirilmesinde geçen süre | | … Gün | - |
+| Arıza bildirme oranı | Geçerli arıza sayısının toplam kullanılan abone hattı sayısına oranı | | %... | ≤ 2.2 |
+| Arıza giderme süresi | Tüm geçerli arızaların en hızlı karşılanan % 80’inin giderildiği süre | | …Saat | - |
+| Tüm geçerli arızaların en hızlı karşılanan % 95’inin giderildiği süre | | … Saat | ≤ 90 |
+| Engelli abonelere yönelik arıza giderme süresi | Engelli aboneler tarafından bildirilen tüm geçerli arızaların en hızlı karşılanan %95’inin giderildiği süre | | … Saat | ≤ 48 |
+| Arama blokaj oranı | Ulusal aramalarda arama blokaj oranı | | % … | ≤ 1.5 |
+| Uluslararası aramalarda arama blokaj oranı | | % … | ≤ 2.5 |
+| Ulusal aramalar için gözlem sayısı | | … Adet | - |
+| Uluslararası aramalar için gözlem sayısı | | … Adet | - |
+| Aramanın kurulma süresi | Ulusal aramalar için ortalama kurulma süresi | | … Saniye | ≤ 3 |
+| Ulusal aramaların en hızlı %95’inin kurulduğu süre | | … Saniye | - |
+| Uluslararası aramalar için ortalama kurulma süresi | | … Saniye | ≤ 7 |
+| Uluslararası aramaların en hızlı %95’inin kurulduğu süre | | … Saniye | - |
+| Arama blokaj olarak sınıflandırılan aramalar dışındaki ulusal aramalar için yapılan gözlem sayısı | | … Adet | - |
+| Arama blokaj olarak sınıflandırılan aramalar dışındaki uluslararası aramalar için yapılan gözlem sayısı | | … Adet | - |
+| Çalışır durumdaki ankesörlü telefonların oranı | Çalışır durumdaki ankesörlü telefonların sayısının, ankesörlü telefonların toplam sayısına oranı | | % … | ≥ 95 |
+| Fatura şikâyet oranı | Abone şikâyetlerinin olduğu fatura sayısının toplam fatura sayısına oranı | | % … | ≤ 1 |

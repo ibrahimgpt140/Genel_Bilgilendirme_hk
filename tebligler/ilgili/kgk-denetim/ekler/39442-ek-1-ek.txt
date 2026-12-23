@@ -1,0 +1,162 @@
+KAYNAK: https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/9.5.39442-EK.doc
+ADI: BİLGİ SİSTEMLERİ VE İŞ SÜREÇLERİ BAĞIMSIZ DENETİMİNE İLİŞKİN RAPOR HAKKINDA TEBLİĞ — EK: Ekleri için tıklayınız.
+ANA BELGE: tebligler/ilgili/kgk-denetim/39442-bilgi-sistemleri-ve-is-surecleri-bagimsiz-denetimine-iliskin-rapor-hak.txt
+TÜR: Tebliğ eki
+RESMÎ GAZETE: 25.03.2022 / 31789
+ALINMA: 22.12.2026
+DÖNÜŞTÜRME: MarkItDown (LibreOffice ile ön dönüştürme); şekil ve biçim için kaynak dosyaya bakınız
+DOSYA SHA-256: 7985d19cd4e57d6bc2533acbfa5aa8ced7b59a57c73662a5e82476a7c0c42189
+
+**Ek-1**
+
+**Denetim Alanları**
+
+| --- | --- |
+| **Bilgi Sistemleri Denetim Alanları** | **Kısaltma** |
+| Bilgi Sistemleri Yönetişimi | BSYN |
+| Bilgi Sistemleri Risklerinin Yönetilmesi | BSRY |
+| Bilgi Güvenliği Yönetimi | BGYN |
+| Sistem Geliştirme ve Değişiklik Yönetimi | SGDY |
+| Bilgi Sistemleri Sürekliliği ve Erişilebilirlik Yönetimi | BSSE |
+| Dış Hizmet Alımı | DHZM |
+| Bilgi Sistemleri İç Kontrol ve İç Denetim Faaliyetleri | İKİD |
+| Elektronik Hizmetler | EHZM |
+| İnternet Bankacılığı | İNTB |
+| Mobil Bankacılık | MBLB |
+| Telefon Bankacılığı | TLFB |
+| Açık Bankacılık Servisleri | AÇKB |
+| ATM Bankacılığı | ATMB |
+| Diğer | BDĞR |
+
+| --- | --- |
+| **İş Süreçleri Denetim Alanları** | **Kısaltma** |
+| Mevduat | MVDT |
+| Kurumsal Krediler | KURK |
+| Bireysel Krediler | BRYK |
+| Kredi Kartları | KKRT |
+| Muhasebe | MHSB |
+| Hazine | HZNE |
+| Finansal Raporlama | FRPR |
+| Ödeme Sistemleri | ÖSİS |
+| İç Sistemler | İÇKS |
+| Diğer | SDĞR |
+
+**(\*)** *15/3/2020 tarihli ve 31069 sayılı Resmî Gazete’de yayımlanan Bankaların Bilgi Sistemleri ve Elektronik Bankacılık Hizmetleri Hakkında Yönetmelikteki bölüm adları denetim alanı olarak sınıflandırılmıştır. Diğer finansal kuruluşlarda yapılan denetimlerde denetim alanı ilgili mevzuat maddesinin bankalardaki mevzuatının karşılık geldiği denetim alanı olarak raporlanır/kodlanır.*
+
+**Ek-2**
+
+**Bilgi Sistemleri Denetimlerinde Tespit Edilen Bulguların Kodlanması**
+
+**AÇIKLAMALAR :**
+
+**Denetim Yılı:** Bu alana bulgunun tespit edildiği denetim yılı dört hane olarak (2020, 2021, …) yazılır.
+
+**K/S:** Konsolide bilgi sistemleri denetimi bulguları için “K”, solo bilgi sistemleri denetimi bulguları için “S” harfi kullanılır.
+
+**Süreç:** Bu alana bulgunun tespit edildiği Ek-1’de yer alan denetim alanlarının kısaltması yazılır.
+
+**Bulgu Sıra No:** Bu alana solo bilgi sistemleri denetimi raporunda yer alan tüm bulgular, tespit edildiği süreç ve denetim alanından bağımsız olarak, her yıl için 1’den başlayacak şekilde numaralandırılır. Konsolide bilgi sistemleri denetimi raporundaki bulgular da, tespit edildiği ortaklık, süreç ve denetim alanından bağımsız olarak, her yıl için 1’den başlayacak şekilde numaralandırılır. Numaralandırma sonrasında bulguya ait sıra no bilgisi dört haneli olarak girilir. (0001, 0153, … gibi)
+
+**Önemlilik Derecesi:** Bu alana bulgu ilk tespit edildiğinde, bulguya verilen önemlilik derecesi girilir. Bu bilgi takip eden dönemlerde değiştirilmez. Kontrol zayıflığı olarak sınıflandırılan bulgular için “KZ”, kayda değer kontrol eksikliği olarak sınıflandırılan bulgular için “KD”, önemli kontrol eksikliği olarak sınıflandırılan bulgular için “ÖK” kısaltmaları kullanılır.
+
+**Önemlilik Derecesi 2:** Bu alana önceki dönemlerde tespit edilen bulguların önemlilik derecesinde, cari dönem itibariyle değişiklik oluştuğu durumlarda, bulgunun yeni önemlilik derecesi girilir. Bulgunun önemlilik derecesinin birden fazla değiştirildiği durumlarda, bulguya son durum itibariyle verilen önemlilik derecesi bu alana girilir. **Bulgunun önemlilik derecesinde bir değişiklik yoksa bu bölüm boş bırakılır.**
+
+**Diğer Hususlar:**
+
+1. Bulguya verilen kod bilgisinde “Önemlilik Derecesi 2” bölümü hariç diğer bölümler değiştirilmez.
+2. Ana ortaklık bankanın, konsolide bilgi sistemleri denetimi raporunda yer alan bulguları konsolide bulgu olarak ayrıca kodlanır. Konsolide bilgi sistemleri denetim raporunda yer alan bulgular kodlanırken atanacak kodlamada yer alan “Bulgu Sıra No” bilgisi, bankadaki ve tüm iştiraklerdeki bulgular göz önünde bulundurularak, her yıl için 1’den başlayıp bankanın ve tüm iştiraklerin bulguları kodlanana kadar kesintisiz devam edecek şekilde belirlenir.
+3. Bilgi sistemleri denetimi raporunda bulguların sunulacağı yerlerde öncelikle yukarıda açıklanan yönteme göre hazırlanacak bulgu kodu bilgisi yazılır ve bulgu ile ilgili açıklamalar ile devam edilir. Daha sonra bulgular referanslanırken bu kod bilgisi kullanılır.
+
+**Örnek Kodlamalar:**
+
+2021.S.BGYN.0002.KD
+
+2020.S.BDĞR.0004.ÖK.KD
+
+2020.K.DHZM.0036.KD
+
+**Ek-3**
+
+**Denetim Bulgu Tablosu**
+
+| --- | --- | --- | --- |
+| Bulgu Kodu |  | Süreç/Denetim Alanı[[1]](#footnote-2) |  |
+| Kontrol Numarası[[2]](#footnote-3) |  | | |
+| Bulgu[[3]](#footnote-4) **(\*)** |  | | |
+| Risk[[4]](#footnote-5) |  | | |
+| Denetlenenin Görüşü[[5]](#footnote-6) |  | | |
+| Sonuç Değerlendirmesi[[6]](#footnote-7) **(\*)** |  | | |
+
+**(\*)** *ile belirtilenlerde geçmiş ve cari dönemler arasında farklar varsa her iki döneme ait durum/değerlendirmeler ayrı yazılır.*
+
+**Ek-4**
+
+**Özet Bulgu Tablosu**
+
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| **[[7]](#footnote-8)Denetim Alanı[[8]](#footnote-9)** | **Bulgunun Önemlilik Seviyesi** | **Cari Dönem[[9]](#footnote-10)** | | **Geçmiş Dönemler[[10]](#footnote-11)** | | | |
+| Tespit Edilen Toplam Bulgu Sayısı | Denetim Esnasında Düzeltilen Bulgu Sayısı | Düzeltilen Bulgu Sayısı | Kısmen Düzeltilen Bulgu Sayısı[[11]](#footnote-12) | Devam Eden Bulgu Sayısı | Geçmiş Dönem Toplam Bulgu Sayısı |
+| ... | ÖK[[12]](#footnote-13) |  |  |  |  |  |  |
+| KD[[13]](#footnote-14) |  |  |  |  |  |  |
+| KZ[[14]](#footnote-15) |  |  |  |  |  |  |
+| **İş Süreçleri Toplam** | ÖK |  |  |  |  |  |  |
+| KD |  |  |  |  |  |  |
+| KZ |  |  |  |  |  |  |
+
+| … | ÖK |  |  |  |  |  |  |
+| KD |  |  |  |  |  |  |
+| KZ |  |  |  |  |  |  |
+| **Bilgi Sistemleri Toplam** | ÖK |  |  |  |  |  |  |
+| KD |  |  |  |  |  |  |
+| KZ |  |  |  |  |  |  |
+
+| **İç Kontrol / Denetim** | ÖK |  |  |  |  |  |  |
+| KD |  |  |  |  |  |  |
+| KZ |  |  |  |  |  |  |
+
+**Ek-5**
+
+**İş Süreçleri Üzerindeki Uygulama Kontrolleri Tablosu(\*)**
+
+| --- | --- | --- | --- |
+| **Süreç:** | | | |
+
+| **Kontrol Numarası** | **Uygulama** | **Kontrol Tanımı** | **Test** |
+
+| --- | --- |
+| **Tablo Açıklamaları** |  |
+| ***Süreç*** | Önemlilik kriterine göre seçilen ve denetlenenin faaliyetlerine ilişkin süreç adı |
+| ***Uygulama Adı*** | Varsa ilgili faaliyete ilişkin süreç üzerindeki destekleyen/gerçekleştiren uygulama adı. Bir uygulama yardımıyla gerçekleştirilmeyen kontroller için boş bırakılmalıdır. |
+| ***Kontrol Numarası*** | İş akış diyagramları üzerinde gösterilen ve süreç üzerinde yer alan kontrole ait numara. Kontrolün iş akış diyagramında denk geldiği yerin tespit edilebilmesini sağlayacak şekilde ve anlamlı bir numara |
+| ***Kontrol Tanımı*** | Kontrol işlevinin anlatıldığı kısa ve öz bir tanım |
+| ***Test*** | Denetçinin bu kontrol üzerinde test gerçekleştirip, gerçekleştirmediği (Test Edildi/Edilmedi). Test edildiyse gerçekleştirilen testte kullanılan örneklem sayısını da ifade edecek şekilde. Örneğin; '*Test Edildi - 25*' veya '*Test Edilmedi*' |
+
+(\*) Raporun ekinde verilir.
+
+**Ek-6**
+
+**Bankanın Pay Sahibi Olduğu Kuruluşlar İle İlgili Tablo**
+
+| --- | --- | --- | --- | --- |
+| **No** | **Kuruluş** | **Finansal Kuruluş Olma Durumu (\*)** | **Konsolide Finansal Denetime Tabi (\*)** | **Bilgi Sistemleri ve İş Süreçleri Denetimine Tabi (\*)** |
+| **1** |  |  |  |  |
+| **2** |  |  |  |  |
+| **3** |  |  |  |  |
+| **..** |  |  |  |  |
+
+**(\*)** Olumlu durumlarda “” işareti ile olumsuz durumlarda ise boş bırakılarak doldurulur.
+
+1. Bir bulgunun, Bankaların Bilgi Sistemleri ve Elektronik Bankacılık Hizmetleri Hakkında Yönetmeliğin Elektronik Bankacılık Hizmetleri başlıklı 3 üncü kısmındaki alt başlıklardan birkaçına aynı anda aykırılık oluşturması durumunda EHZM kodu kullanılmalıdır. Birden fazla denetim alanını ilgilendiren bulgularda önemlilik ilkesine göre uygun olan denetim alanı kullanılır. [↑](#footnote-ref-2)
+2. Ek-5’de belirtilen ilgili kontrol numarası ve/veya numaraları [↑](#footnote-ref-3)
+3. Bu Tebliğin 5 inci maddesinde tanımlandığı şekliyle bulgular [↑](#footnote-ref-4)
+4. Bulgunun gerçekleşmesi ile karşılaşılabilecek riskler [↑](#footnote-ref-5)
+5. Bu Tebliğin 6 ncı maddesinde açıklandığı şekliyle denetlenenin görüşleri [↑](#footnote-ref-6)
+6. Bu Tebliğin 7 nci maddesinde açıklandığı şekliyle sonuç değerlendirmesi [↑](#footnote-ref-7)
+7. D [↑](#footnote-ref-8)
+8. Ek-1’de tanımlanan genel denetim alanlarını ifade eder. [↑](#footnote-ref-9)
+9. Sadece cari dönemde tespit edilmiş bulguları ifade eder. [↑](#footnote-ref-10)
+10. Denetçinin daha önceki denetim dönemlerinde tespit ettiği, ancak daha önceki denetim dönemlerinde giderildiğini ifade etmediği bulguları ifade eder. [↑](#footnote-ref-11)
+11. Denetlenenin yaptığı çalışmalar neticesinde bulgunun taşıdığı riskte azalma olmuş ise bulgu bu sınıfa dâhil olur. Kısmen düzeltilen bulguların, devam eden bulgular içinde mükerrerlik yaratmamasına dikkat edilir. [↑](#footnote-ref-12)
+12. Önemli Kontrol Eksikliği [↑](#footnote-ref-13)
+13. Kayda Değer Kontrol Eksikliği [↑](#footnote-ref-14)
+14. Kontrol Zayıflığı [↑](#footnote-ref-15)

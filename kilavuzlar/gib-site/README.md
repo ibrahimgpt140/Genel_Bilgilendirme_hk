@@ -4,9 +4,10 @@ GİB sitesinde bulunan ve vergi uygulamasında doğrudan kullanılan (A grubu) b
 
 - Her dosyanın başında GİB adresi, varsa ilgili GİB duyurusu (numara, başlık, tarih), SHA-256 ve dönüştürme yöntemi vardır.
 - PDF asılları depoya konmamıştır; 2 MB altındaki Word/Excel asılları metnin yanındadır.
-- "OCR İLE ÇEVRİLDİ" notlu 51 metinde rakam ve tarihler kaynak dosyadan teyit edilmeden dayanak gösterilmez.
+- "OCR İLE ÇEVRİLDİ" notlu 57 metinde rakam ve tarihler kaynak dosyadan teyit edilmeden dayanak gösterilmez.
 - GİB'de birden fazla adreste yayımlanan aynı belge bir kez yazılmış, diğer adresler `ayni_icerik` alanındadır. Depoda başka klasörde zaten bulunan 218 belge ve atlanan 41 e-dergi kopyası `gib/_envanter/depodaki_kopyalar.csv` dosyasındadır.
 - GİB tarafında açılmayan 32 bağlantı aşağıda listelenmiştir.
+- 23.12.2026: `gib/` altında yalnızca "tıklayınız" bağlantısı bulunan 33 kaydın (Cumhurbaşkanı ve Bakanlar Kurulu kararı, sirküler, iç genelge, genel yazı, kanun gerekçesi) metni 42 dosya olarak eklendi. Her dosyanın `gib_kayit` alanı `gib/` altındaki kaydı gösterir. `gib/` klasörüne ek dosya konmaz; günlük tarama oradaki fazladan dosyaları silebilir.
 
 ## İçerik
 

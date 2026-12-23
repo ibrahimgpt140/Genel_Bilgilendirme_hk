@@ -90,5 +90,5 @@ for (s,y),xs in gr.items():
         w=csv.writer(f); w.writerow(['daire','esas_no','karar_no','karar_tarihi','belge_no','konular','tam_metin','kaynak','alinma_tarihi'])
         for x in xs:
             p=os.path.join(s,y,ad(x)+'.md')
-            w.writerow([x['daire'],x['esas'],x['karar'],x['tarih'],x['id'],'; '.join(sorted(x['konular'])),p if os.path.exists(os.path.join(OUT,p)) else '',f"https://karararama.danistay.gov.tr/karar/{x['id']}",x.get('alinma') or ALINMA])
+            w.writerow([x['daire'],x['esas'],x['karar'],x['tarih'],x['id'],'; '.join(sorted(x['konular'])),p if os.path.exists(os.path.join(OUT,p)) else '',x.get('kaynak') or f"https://karararama.danistay.gov.tr/karar/{x['id']}",x.get('alinma') or ALINMA])
 print('yazılan',yazilan,'doğrulanmayan',len(dogrulanmayan),dogrulanmayan[:10]); print({f'{s}-{y}':len(v) for (s,y),v in sorted(gr.items())})

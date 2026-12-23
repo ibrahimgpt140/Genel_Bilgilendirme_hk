@@ -2,6 +2,26 @@
 
 `araclar/mevzuat/mevzuat_tara.py` her çalıştığında değişen ve yeni eklenen kayıtları buraya yazar (en yeni üstte).
 
+## 23.12.2026 (değişen metin)
+
+**Değişen (1)**
+
+- `yonetmelikler/tum/kurum/2012/16154-milli-egitim-bakanligi-ozel-egitim-kurumlari-yonetmeligi.txt` (Metin, +3043 karakter)
+
+## 23.12.2026 (guncelle)
+
+**Yeni (9)**
+
+- Tebliğ (diğer) 47436 — ETİL ALKOL VE METANOLÜN ÜRETİMİ İLE İÇ VE DIŞ TİCARETİNE İLİŞKİN USUL VE ESASLAR HAKKINDA YÖNETMELİĞİN 25 İNCİ VE 26 NCI MADDELERİNİN UYGULANMASINA DAİR TEBLİĞ (TEBLİĞ NO: 2026/36) (RG 23.12.2026) → `tebligler/tum/2026/47436-etil-alkol-ve-metanolun-uretimi-ile-ic-ve-dis-ticaretine-iliskin-usul.txt`
+- Tebliğ (diğer) 47435 — ALKOL VE ALKOLLÜ İÇKİLERİN İÇ VE DIŞ TİCARETİNE İLİŞKİN USUL VE ESASLAR HAKKINDA YÖNETMELİĞİN 14 ÜNCÜ VE GEÇİCİ 5 İNCİ MADDELERİNİN UYGULANMASINA DAİR TEBLİĞ (TEBLİĞ NO: 2026/35) (RG 23.12.2026) → `tebligler/tum/2026/47435-alkol-ve-alkollu-ickilerin-ic-ve-dis-ticaretine-iliskin-usul-ve-esasla.txt`
+- Tebliğ (diğer) 47434 — ALKOL VE ALKOLLÜ İÇKİ TESİSLERİNİN HAİZ OLMALARI GEREKEN TEKNİK ŞARTLAR, KURULMALARI, İŞLETİLMELERİ VE DENETLENMELERİNE İLİŞKİN USUL VE ESASLAR HAKKINDA YÖNETMELİĞİN 21 İNCİ MADDESİNİN UYGULANMASINA DAİR TEBLİĞ (TEBLİĞ NO: 2026/34) (RG 23.12.2026) → `tebligler/tum/2026/47434-alkol-ve-alkollu-icki-tesislerinin-haiz-olmalari-gereken-teknik-sartla.txt`
+- Tebliğ (diğer) 47433 — TÜTÜN MAMULLERİ VE ALKOLLÜ İÇKİLERİN SATIŞINA VE SUNUMUNA İLİŞKİN USUL VE ESASLAR HAKKINDA YÖNETMELİĞİN 15 İNCİ MADDESİNİN UYGULANMASI İLE İLGİLİ TEBLİĞ (TEBLİĞ NO: 2026/33) (RG 23.12.2026) → `tebligler/tum/2026/47433-tutun-mamulleri-ve-alkollu-ickilerin-satisina-ve-sunumuna-iliskin-usul.txt`
+- Tebliğ (diğer) 47432 — 2027 YILINA AİT GENEL YATIRIM VE FİNANSMAN PROGRAMININ UYGULANMASINA İLİŞKİN USUL VE ESASLARIN BELİRLENMESİNE DAİR TEBLİĞ (RG 23.12.2026) → `tebligler/tum/2026/47432-2027-yilina-ait-genel-yatirim-ve-finansman-programinin-uygulanmasina-i.txt`
+- Tebliğ (diğer) 47431 — 2872 SAYILI ÇEVRE KANUNU UYARINCA VERİLECEK İDARİ PARA CEZALARINA İLİŞKİN TEBLİĞ (2027/1) (RG 23.12.2026) → `tebligler/tum/2026/47431-2872-sayili-cevre-kanunu-uyarinca-verilecek-idari-para-cezalarina-ilis.txt`
+- Tebliğ (diğer) 47430 — SATIŞ GİDERLERİ TARİFESİ (RG 23.12.2026) → `tebligler/tum/2026/47430-satis-giderleri-tarifesi.txt`
+- Tebliğ (diğer) 47429 — LİSANSLI YEDİEMİN DEPOLARI YÖNETMELİĞİ ÜCRET TARİFESİ (RG 23.12.2026) → `tebligler/tum/2026/47429-lisansli-yediemin-depolari-yonetmeligi-ucret-tarifesi.txt`
+- Tebliğ (diğer) 47428 — 2027 YILI TANIKLIK ÜCRET TARİFESİ (RG 23.12.2026) → `tebligler/tum/2026/47428-2027-yili-taniklik-ucret-tarifesi.txt`
+
 ## 23.12.2026 (guncelle)
 
 **Yeni (8)**

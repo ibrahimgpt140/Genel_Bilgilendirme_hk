@@ -7,6 +7,7 @@ değişikliğin izi (etiket) metinde görülene kadar bekler.
 Kullanım (depo kökünde):
   python3 araclar/mevzuat/metin_yenile.py ekle 9.19543 "RG-16/12/2026-33462"   # <MevzuatTur>.<MevzuatNo> ve etiket
   python3 araclar/mevzuat/metin_yenile.py calistir
+  python3 araclar/mevzuat/metin_yenile.py temel    # 12 vergi kanunu ve KDVGUT: her çalışmada resmî metinle karşılaştırılır
 Etiket: tebliğ ve yönetmelikte "RG-g/a/yyyy-sayı"; kanunda değiştiren kanunun numarası ve eğik çizgi ("7524/").
 Son satır JSON özettir."""
 import datetime as dt, json, pathlib, re, sys
@@ -14,6 +15,8 @@ import datetime as dt, json, pathlib, re, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import mevzuat_tara as m
 
+TEMEL = {"1.213": "VUK", "1.6183": "AATUHK", "1.193": "GVK", "1.5520": "KVK", "1.3065": "KDVK", "1.4760": "ÖTVK", "1.6802": "Gider Vergileri",
+         "1.1319": "Emlak Vergisi", "1.197": "MTVK", "1.7338": "VİVK", "1.488": "Damga Vergisi", "1.492": "Harçlar", "9.19631": "KDVGUT"}
 LISTE = m.KOK / "durum/bekleyen-metinler.json"
 
 
@@ -61,6 +64,23 @@ def main():
             o["geciken" if (bugun - dt.date.fromisoformat(x["eklenme"])).days > 30 else "bekleyen"].append([x["no"], x["etiket"], x["eklenme"]])
         L = kalan
         m.gunluk(r)
+    elif sys.argv[1:] == ["temel"]:
+        r = {"tarih": m.BUGUN_TR, "kip": "temel vergi kanunları", "degisen": [], "yeni": [], "listede_yok": []}
+        o = {"degisen": r["degisen"], "ayni": [], "depoda_yok": [], "hata": []}
+        for no, ad in TEMEL.items():
+            if no not in env:
+                o["depoda_yok"].append(ad); continue
+            for k in env[no]:
+                try:
+                    d = (m.pdf_kontrol if "dir" in k else m.html_kontrol)(k, False)
+                    if d:
+                        r["degisen"].append({**d, "tur": "Metin"})
+                    else:
+                        o["ayni"].append(ad)
+                except Exception as e:
+                    o["hata"].append([ad, str(e)[:200]])
+        m.gunluk(r)
+        print(json.dumps(o, ensure_ascii=False)); return
     else:
         sys.exit(__doc__)
     LISTE.parent.mkdir(exist_ok=True)

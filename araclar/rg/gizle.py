@@ -1,18 +1,17 @@
 #!/usr/bin/env python3
-"""Resmî Gazete arşivinde kişi ve mükellef bilgisini ayıklar (CLAUDE.md, 6. bölüm).
+"""Resmî Gazete arşivinde T.C. kimlik numaralarını "[TCKN gizlendi]" ile değiştirir.
 
-1. Yalnızca kişi veya firma dökümü olan maddelerin (vatandaşlık, ceza kaldırma, malvarlığı
-   dondurma ve madalya kararları; teşvik, izin ve istisna belgesi listeleri) metnini çıkarır.
-   Başlık, kaynak bağlantısı ve fihrist satırı kalır.
-2. Kalan metinlerdeki T.C. kimlik ve vergi kimlik numaralarını "[TCKN gizlendi]" ve
-   "[VKN gizlendi]" ile değiştirir.
+Resmî Gazete kamuya açık olduğundan kişi ve firma adları metinde kalır; yalnızca T.C. kimlik
+numaraları gizlenir (kullanıcı kararı, 23.12.2026). Etiketli numaralar ve "kimlik", "nüfusa",
+"doğumlu" yakınındaki geçerli numaralar her maddede, kişi ve firma dökümü olan maddelerde ise
+0 ile başlamayan bütün 11 haneli numaralar gizlenir (şahıs firmalarının vergi numarası yerine
+kimlik numarası yazılıdır).
 
 Kullanım: python3 araclar/rg/gizle.py --yil 2000-2021 [--say]
 """
 import argparse, collections, multiprocessing, pathlib, re
 
 KOK = pathlib.Path(__file__).resolve().parents[2]
-NOT = "> METİN ALINMADI: Kişi veya firma dökümü (CLAUDE.md, 6. bölüm). Metin için kaynak bağlantısına bakınız."
 BOLUM = re.compile(r"(?m)^(?=### [^\n]*\n\n_[^\n]*Kaynak: )")
 DUZENLEME = re.compile(r"(?i)yönetmeli|kanun(?:u|un|una|unda|)\b(?!.*(?:karar|tebliğ))|us[uû]l|protokol|ölüm ceza|anayasa mahkemesi")
 KISI = re.compile(
@@ -21,12 +20,11 @@ KISI = re.compile(
 BELGE = r"(?:teşvik|izin|istisnası|teslim|yeterlik)(?: ve yatırım izin)? belge"
 FIRMA = re.compile(rf"(?i){BELGE}\w*.*(?:liste|dağılım|iptal)|belgeler ve yararlandırılan teşvik|(?:iptal|kapatılan).*{BELGE}")
 ETIKET = r"T\.?\s?C\.?\s*kimlik|vatandaşlık|kimlik"
-TCKN = [re.compile(rf"(?i)((?:{ETIKET})\s*(?:no|numara)\w*\.?\s*[:\-]?\s*)\d{{11}}(?!\d)"),
+TCKN = [re.compile(rf"(?i)((?:{ETIKET})\s*(?:no|numara)\w*\.?\s*[:\-]?\s*)\d{{11,12}}(?!\d)"),
         re.compile(rf"(?i)()(?<!\d)\d{{11}}(?=\s*(?:{ETIKET})\s*n)")]
-VKN = [re.compile(r"(?i)((?:vergi\s*(?:kimlik|sicil|dairesi)?|V\.?K\.?)\s*(?:no|numara)\w*\.?\s*[:\-]?\s*)\d{10}(?!\d)"),
-       re.compile(r"(?i)()(?<!\d)\d{10}(?=\s*vergi\s*(?:kimlik\s*)?n)")]
-YAKIN = re.compile(r"(?i)kimlik|nüfusa|doğumlu|T\.C\. ?no|vergi (?:no|numara)")
+YAKIN = re.compile(r"(?i)kimlik|nüfusa|doğumlu|T\.C\. ?no")
 ONBIR = re.compile(r"(?<![\d.,/])\d{11}(?!\d|[.,/]\d)")
+DOKUM_NO = re.compile(r"(?<!\d)(?<!\d[.,/])[1-9]\d{10}(?!\d|[.,/]\d)")
 
 
 def tckn_mi(s):
@@ -41,25 +39,23 @@ def dokum_mu(baslik):
 
 def gizle(metin):
     say = collections.Counter()
+
+    def degistir(m):
+        say["TCKN"] += 1
+        return "[TCKN gizlendi]"
     parcalar = BOLUM.split(metin)
     for i, b in enumerate(parcalar[1:], 1):
-        baslik, _, kalan = b.partition("\n\n")
-        kunye, _, govde = kalan.partition("\n")
-        if dokum_mu(baslik[4:]) and govde.strip() and NOT not in govde:
-            parcalar[i] = f"{baslik}\n\n{kunye}\n\n{NOT}\n\n"
-            say["dokum"] += 1
+        baslik, ayrac, govde = b.partition("\n\n")
+        if dokum_mu(baslik[4:]):
+            parcalar[i] = baslik + ayrac + DOKUM_NO.sub(degistir, govde)
     metin = "".join(parcalar)
-    for ad, kaliplar in (("TCKN", TCKN), ("VKN", VKN)):
-        for k in kaliplar:
-            metin, n = k.subn(rf"\1[{ad} gizlendi]", metin)
-            say[ad] += n
+    for k in TCKN:
+        metin, n = k.subn(r"\1[TCKN gizlendi]", metin)
+        say["TCKN"] += n
 
     def yalin(m):
         cevre = metin[max(0, m.start() - 150):m.end() + 60]
-        if tckn_mi(m.group()) and YAKIN.search(cevre):
-            say["TCKN"] += 1
-            return "[TCKN gizlendi]"
-        return m.group()
+        return degistir(m) if tckn_mi(m.group()) and YAKIN.search(cevre) else m.group()
     return ONBIR.sub(yalin, metin), say
 
 

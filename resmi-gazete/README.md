@@ -23,10 +23,8 @@ yalnızca vergi, gümrük, ticaret, yatırım, ekonomi, mali konular ve sosyal g
 **Yalnızca fihristte yer alanlar (başlık ve bağlantı):** İlân bölümü, atama kararları,
 üniversite ve yükseköğretim yönetmelikleri, diğer milletlerarası andlaşmalar.
 
-**2000–2021 arasında kişisel veri gereği metni çıkarılanlar:** yalnızca kişi veya firma dökümü olan
-maddeler (vatandaşlık, ceza kaldırma, malvarlığı dondurma ve madalya kararları; teşvik, izin ve
-istisna belgesi listeleri). Başlık ve kaynak bağlantısı durur, metnin yerinde `METİN ALINMADI` notu
-bulunur. Kalan metinlerde etiketli T.C. kimlik ve vergi kimlik numaraları gizlenmiştir
+**Kişisel veri:** Resmî Gazete kamuya açık olduğundan kişi ve firma adları metinde kalır. 2000–2021
+arasındaki metinlerde T.C. kimlik numaraları `[TCKN gizlendi]` olarak gizlenmiştir
 (`araclar/rg/gizle.py`).
 
 ## Dikkat

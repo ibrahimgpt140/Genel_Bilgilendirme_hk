@@ -7,13 +7,19 @@ kullanmadan önce resmî metinle teyit ediniz.
 | Klasör | İçerik | Dosya |
 |---|---|---|
 | `kararnameler/` | Cumhurbaşkanlığı Kararnameleri, işlenmiş güncel metin (her gün değişiklik kontrolü) | 33 |
-| `kararlar/<yıl>/` | Cumhurbaşkanı Kararları, PDF'ten çıkarılan metin (yeni kararlar her gün, değişiklik kontrolü haftalık) | 4428 |
+| `kararlar/<yıl>/` | Cumhurbaşkanı Kararları, PDF'ten çıkarılan metin (yeni kararlar her gün, değişiklik kontrolü haftalık) | 4434 |
 | `genelgeler/<yıl>/` | Cumhurbaşkanlığı Genelgeleri, PDF'ten çıkarılan metin | 161 |
 
 ## Cumhurbaşkanı Kararları dizini (en yeni önce)
 
 | RG tarihi | Sayı | Karar | Dosya |
 |---|---|---|---|
+| 24.12.2026 | 12146 | 17/4/2006 TARİHLİ VE 2006/10344 SAYILI BAKANLAR KURULU KARARI İLE YÜRÜRLÜĞE KONULAN DEVLET MEMURLARINA ÖDENECEK ZAM VE TAZMİNATLARA İLİŞKİN KARAR VE EKİ CETVELL | `kararlar/2026/12146-17-4-2006-tarihli-ve-2006-10344-sayili-bakanlar-kurulu-karari-ile-yuru.txt` |
+| 24.12.2026 | 12145 | 5510 SAYILI SOSYAL SİGORTALAR VE GENEL SAĞLIK SİGORTASI KANUNUNUN GEÇİCİ 108 İNCİ MADDESİNİN UYGULANMA SÜRESİNİN 31/12/2027 TARİHİNE KADAR UZATILMASI HAKKINDA K | `kararlar/2026/12145-5510-sayili-sosyal-sigortalar-ve-genel-saglik-sigortasi-kanununun-geci.txt` |
+| 24.12.2026 | 12143 | 633 SAYILI SOSYAL HİZMETLER ALANINDA BAZI DÜZENLEMELER HAKKINDA KANUN HÜKMÜNDE KARARNAMENİN EK 4 ÜNCÜ MADDESİNİN BİRİNCİ FIKRASININ (B) BENDİNDE YER ALAN DOĞUM  | `kararlar/2026/12143-633-sayili-sosyal-hizmetler-alaninda-bazi-duzenlemeler-hakkinda-kanun.txt` |
+| 24.12.2026 | 12142 | 8/1/2002 TARİHLİ VE 4736 SAYILI KANUNUN 1 İNCİ MADDESİNİN BİRİNCİ FIKRASI HÜKMÜNDEN MUAF TUTULACAKLARIN TESPİTİNE DAİR 28/1/2002 TARİHLİ VE 2002/3654 SAYILI BAK | `kararlar/2026/12142-8-1-2002-tarihli-ve-4736-sayili-kanunun-1-inci-maddesinin-birinci-fikr.txt` |
+| 24.12.2026 | 12141 | ANKARA İLİ, KIZILCAHAMAM İLÇESİNDE BULUNAN BAZI ALANLARIN TÜRKİYE SAĞLIK VADİSİ ENDÜSTRİ BÖLGESİ OLARAK İLAN EDİLMESİ HAKKINDA KARAR (KARAR SAYISI: 12141) | `kararlar/2026/12141-ankara-ili-kizilcahamam-ilcesinde-bulunan-bazi-alanlarin-turkiye-sagli.txt` |
+| 24.12.2026 | 12140 | 23/11/2021 TARİHLİ VE 4858 SAYILI CUMHURBAŞKANI KARARIYLA ONAYLANAN EKONOMİK İŞBİRLİĞİ TEŞKİLATI (EİT) KÜLTÜR ENSTİTÜSÜ ŞARTININ TÜRKİYE CUMHURİYETİ BAKIMINDAN  | `kararlar/2026/12140-23-11-2021-tarihli-ve-4858-sayili-cumhurbaskani-karariyla-onaylanan-ek.txt` |
 | 16.12.2026 | 12131 | BAZI MALLARA UYGULANAN ÖZEL TÜKETİM VERGİSİ TUTARLARININ YENİDEN BELİRLENMESİ HAKKINDA KARAR (KARAR SAYISI: 12131) | `kararlar/2026/12131-bazi-mallara-uygulanan-ozel-tuketim-vergisi-tutarlarinin-yeniden-belir.txt` |
 | 13.12.2026 | 12129 | 4760 SAYILI ÖZEL TÜKETİM VERGİSİ KANUNUNA EKLİ (III) SAYILI LİSTENİN (A) CETVELİNDE YER ALAN BAZI MALLARA UYGULANACAK ASGARİ MAKTU VERGİ TUTARININ YENİDEN BELİR | `kararlar/2026/12129-4760-sayili-ozel-tuketim-vergisi-kanununa-ekli-iii-sayili-listenin-a-c.txt` |
 | 13.12.2026 | 12128 | BİRLEŞMİŞ MİLLETLER GÜVENLİK KONSEYİNİN 1267 (1999), 1988 (2011), 1989 (2011) VE 2253 (2015) SAYILI KARARLARIYLA LİSTELENEN KİŞİ, KURULUŞ VEYA ORGANİZASYONLARIN | `kararlar/2026/12128-birlesmis-milletler-guvenlik-konseyinin-1267-1999-1988-2011-1989-2011.txt` |

@@ -1,9 +1,11 @@
-# GİB Cumhurbaşkanı Kararı dizini (250 kayıt)
+# GİB Cumhurbaşkanı Kararı dizini (252 kayıt)
 
 Kaynak: gib.gov.tr mevzuat. En yeni üstte.
 
 | Tarih | Sayı | Kanun | Başlık |
 |---|---|---|---|
+| 2026-12-24 | 12142 | 4736 KAMU KURUM VE KURULUŞLARININ ÜRETTİKLERİ MAL VE HİZMET TARİFELERİ İLE BAZI KANUNLARDA DEĞİŞİKLİK YAPILMASI HAKKINDA KANUN | [8/1/2002 Tarihli ve 4736 Sayılı Kanunun 1 inci Maddesinin Birinci Fıkrası Hükmünden Muaf Tutulacakların Tespitine Dair 28/1/2002 Tarihli ve 2002/3654 Sayılı Bakanlar Kurulu Kararında Değişiklik Yapılması Hakkında Karar (Karar Sayısı: 12142)](476-8-1-2002-tarihli-ve-4736-sayili-kanunun-1-inci-maddesinin-birinci-fikr.md) |
+| 2026-12-24 | 12144 | 3065 KATMA DEĞER VERGİSİ KANUNU | [Hasılat Esaslı Vergilendirme Usulü Uygulanacak Sektör ve Vergi Oranı Hakkında Karar (Karar Sayısı: 12144)](475-hasilat-esasli-vergilendirme-usulu-uygulanacak-sektor-ve-vergi-orani-h.md) |
 | 2026-12-16 | 12131 | 4760 ÖZEL TÜKETİM VERGİSİ KANUNU | [Bazı Mallara Uygulanan Özel Tüketim Vergisi Tutarlarının Yeniden Belirlenmesi Hakkında Karar (Karar Sayısı: 12131)](474-bazi-mallara-uygulanan-ozel-tuketim-vergisi-tutarlarinin-yeniden-belir.md) |
 | 2026-12-13 | 12129 | 4760 ÖZEL TÜKETİM VERGİSİ KANUNU | [Bazı Mallara Uygulanan Özel Tüketim Vergisi Tutarlarının Yeniden Belirlenmesi Hakkında Karar (Karar Sayısı: 12129)](473-bazi-mallara-uygulanan-ozel-tuketim-vergisi-tutarlarinin-yeniden-belir.md) |
 | 2026-12-10 | 12107 | 193 GELİR VERGİSİ KANUNU | [193 Sayılı Gelir Vergisi Kanununun 94 üncü Maddesinin İkinci Fıkrası ile 5520 Sayılı Kurumlar Vergisi Kanununun 30 uncu Maddesinin Yedinci Fıkrası Kapsamında Vergi Kesintisi Yapılacak Ülkeler ile Uygulanacak Vergi Kesintisi Oranlarının Belirlenmesine İlişkin Karar (Karar Sayısı: 12107)](472-193-sayili-gelir-vergisi-kanununun-94-uncu-maddesinin-ikinci-fikrasi-i.md) |

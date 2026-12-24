@@ -1,4 +1,4 @@
-# Sosyal Güvenlik Kurumu (SGK) duyuruları (2740 kayıt)
+# Sosyal Güvenlik Kurumu (SGK) duyuruları (2741 kayıt)
 
 Bu dizini `araclar/gib/duyuru_tara.py` üretir; elle değiştirmeyiniz. En yeni üsttedir.
 
@@ -6,7 +6,7 @@ Kişi veya mükellef bilgisi içerebilecek 28 satış, ihale ve ilanen tebliğ d
 
 | Yıl | Kayıt |
 |---|---|
-| [2026](#2026) | 156 |
+| [2026](#2026) | 157 |
 | [2025](#2025) | 164 |
 | [2024](#2024) | 211 |
 | [2023](#2023) | 181 |
@@ -29,6 +29,7 @@ Kişi veya mükellef bilgisi içerebilecek 28 satış, ihale ve ilanen tebliğ d
 |---|---|
 | 2026-12-23 | [Young-Up Projesi Sözleşmeli Personel Seçme Sınavı İlanı](2026/2026-12-23-young-up-projesi-sozlesmeli-personel-secme-sinavi-ilani.md) |
 | 2026-12-23 | [Müfettiş Yardımcılığı Giriş Sınavına Katılmaya Hak Kazanan Adaylara İlişkin Duyuru](2026/2026-12-23-mufettis-yardimciligi-giris-sinavina-katilmaya-hak-kazanan-a.md) |
+| 2026-12-23 | [Bedeli Ödenecek İlaçlar Listesinde Yapılan Düzenlemeler Hakkında Duyuru 2026/50](2026/2026-12-23-bedeli-odenecek-ilaclar-listesinde-yapilan-duzenlemeler-hakk.md) |
 | 2026-12-20 | [2027 Yılı Sosyal Güvenlik Kurumu Özel Diyaliz Merkezlerinden Sağlık Hizmeti Satın Alım Sözleşmesi](2026/2026-12-20-2027-yili-sosyal-guvenlik-kurumu-ozel-diyaliz-merkezlerinden.md) |
 | 2026-12-18 | [2027 Yılı Sosyal Güvenlik Kurumu Özel Sağlık Hizmeti Sunucularından Sağlık Hizmeti Satın Alım Sözleşmesi](2026/2026-12-18-2027-yili-sosyal-guvenlik-kurumu-ozel-saglik-hizmeti-sunucul.md) |
 | 2026-12-18 | [2027 Yılı Sosyal Güvenlik Kurumu Vakıf Üniversitelerinden Sağlık Hizmeti Satın Alım Sözleşmesi](2026/2026-12-18-2027-yili-sosyal-guvenlik-kurumu-vakif-universitelerinden-sa.md) |

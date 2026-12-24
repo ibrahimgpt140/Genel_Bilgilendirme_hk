@@ -1,5 +1,15 @@
 # GİB mevzuat değişiklik günlüğü
 
+## 2026-12-24 taraması (2 yeni/güncellenen)
+
+- **Cumhurbaşkanı Kararı** 2026-12-24 — [8/1/2002 Tarihli ve 4736 Sayılı Kanunun 1 inci Maddesinin Birinci Fıkrası Hükmünden Muaf Tutulacakların Tespitine Dair 28/1/2002 Tarihli ve 2002/3654 Sayılı Bakanlar Kurulu Kararında Değişiklik Yapılması Hakkında Karar (Karar Sayısı: 12142)](cbk/476-8-1-2002-tarihli-ve-4736-sayili-kanunun-1-inci-maddesinin-birinci-fikr.md)
+- **Cumhurbaşkanı Kararı** 2026-12-24 — [Hasılat Esaslı Vergilendirme Usulü Uygulanacak Sektör ve Vergi Oranı Hakkında Karar (Karar Sayısı: 12144)](cbk/475-hasilat-esasli-vergilendirme-usulu-uygulanacak-sektor-ve-vergi-orani-h.md)
+
+**5 yılı dolan belgeler (2):**
+
+- ⚠ Özelge 2021-12-23 — 22415-ikinci-el-oto-alim-satimi-faaliyetinde-binek-otomobiller-icin-yapilan.md
+- ⚠ Özelge 2021-12-23 — 22416-ikinci-el-oto-alim-satimi-faaliyetinde-binek-otomobiller-icin-yapilan.md
+
 ## 2026-12-23 taraması (0 yeni/güncellenen)
 
 

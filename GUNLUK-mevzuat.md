@@ -2,6 +2,30 @@
 
 `araclar/mevzuat/mevzuat_tara.py` her çalıştığında değişen ve yeni eklenen kayıtları buraya yazar (en yeni üstte).
 
+## 24.12.2026 (değişen metin)
+
+**Değişen (7)**
+
+- `yonetmelikler/tum/kurum/2022/39740-ozellik-arz-eden-binalarin-tasarim-gozetimi-ve-kontrolu-hizmetlerine-d.txt` (Metin, -61 karakter)
+- `yonetmelikler/tum/kurum/2017/23722-planli-alanlar-imar-yonetmeligi.txt` (Metin, +1838 karakter)
+- `yonetmelikler/tum/kurum/2020/34643-icisleri-bakanliginin-trafik-gorevlerinin-yurutulmesi-hakkinda-yonetme.txt` (Metin, +223 karakter)
+- `yonetmelikler/tum/kurum/2023/40616-elektrik-su-ve-gaz-sayaclari-muayene-yonetmeligi.txt` (Metin, +343 karakter)
+- `yonetmelikler/ilgili/vergi-harc/9820-olcu-ve-olcu-aletlerinden-alinacak-muayene-ve-damgalama-ucret-yonetmel.txt` (Metin, +32 karakter)
+- `yonetmelikler/tum/kurum/2019/31441-turkiye-urun-ihtisas-borsasinda-aracilik-faaliyetleri-ile-aracilarin-g.txt` (Metin, +17 karakter)
+- `yonetmelikler/ilgili/muhasebe-defter-belge/9413-turkiye-odalar-ve-borsalar-birligi-ile-odalar-ve-borsalar-butce-ve-muh.txt` (Metin, +463 karakter)
+
+## 24.12.2026 (guncelle)
+
+**Yeni (7)**
+
+- Cumhurbaşkanı Kararı 12146 — 17/4/2006 TARİHLİ VE 2006/10344 SAYILI BAKANLAR KURULU KARARI İLE YÜRÜRLÜĞE KONULAN DEVLET MEMURLARINA ÖDENECEK ZAM VE TAZMİNATLARA İLİŞKİN KARAR VE EKİ CETVELLERİN 2027 YILINDA DA UYGULANMAYA DEVAM EDİLMESİ HAKKINDA KARAR (KARAR SAYISI: 12146) (RG 24.12.2026) → `cumhurbaskanligi/kararlar/2026/12146-17-4-2006-tarihli-ve-2006-10344-sayili-bakanlar-kurulu-karari-ile-yuru.txt`
+- Cumhurbaşkanı Kararı 12145 — 5510 SAYILI SOSYAL SİGORTALAR VE GENEL SAĞLIK SİGORTASI KANUNUNUN GEÇİCİ 108 İNCİ MADDESİNİN UYGULANMA SÜRESİNİN 31/12/2027 TARİHİNE KADAR UZATILMASI HAKKINDA KARAR (KARAR SAYISI: 12145) (RG 24.12.2026) → `cumhurbaskanligi/kararlar/2026/12145-5510-sayili-sosyal-sigortalar-ve-genel-saglik-sigortasi-kanununun-geci.txt`
+- Cumhurbaşkanı Kararı 12143 — 633 SAYILI SOSYAL HİZMETLER ALANINDA BAZI DÜZENLEMELER HAKKINDA KANUN HÜKMÜNDE KARARNAMENİN EK 4 ÜNCÜ MADDESİNİN BİRİNCİ FIKRASININ (B) BENDİNDE YER ALAN DOĞUM YARDIMI TUTARININ YENİDEN BELİRLENMESİ HAKKINDA KARAR (KARAR SAYISI: 12143) (RG 24.12.2026) → `cumhurbaskanligi/kararlar/2026/12143-633-sayili-sosyal-hizmetler-alaninda-bazi-duzenlemeler-hakkinda-kanun.txt`
+- Cumhurbaşkanı Kararı 12142 — 8/1/2002 TARİHLİ VE 4736 SAYILI KANUNUN 1 İNCİ MADDESİNİN BİRİNCİ FIKRASI HÜKMÜNDEN MUAF TUTULACAKLARIN TESPİTİNE DAİR 28/1/2002 TARİHLİ VE 2002/3654 SAYILI BAKANLAR KURULU KARARINDA DEĞİŞİKLİK YAPILMASI HAKKINDA KARAR (KARAR SAYISI: 12142) (RG 24.12.2026) → `cumhurbaskanligi/kararlar/2026/12142-8-1-2002-tarihli-ve-4736-sayili-kanunun-1-inci-maddesinin-birinci-fikr.txt`
+- Cumhurbaşkanı Kararı 12141 — ANKARA İLİ, KIZILCAHAMAM İLÇESİNDE BULUNAN BAZI ALANLARIN TÜRKİYE SAĞLIK VADİSİ ENDÜSTRİ BÖLGESİ OLARAK İLAN EDİLMESİ HAKKINDA KARAR (KARAR SAYISI: 12141) (RG 24.12.2026) → `cumhurbaskanligi/kararlar/2026/12141-ankara-ili-kizilcahamam-ilcesinde-bulunan-bazi-alanlarin-turkiye-sagli.txt`
+- Cumhurbaşkanı Kararı 12140 — 23/11/2021 TARİHLİ VE 4858 SAYILI CUMHURBAŞKANI KARARIYLA ONAYLANAN EKONOMİK İŞBİRLİĞİ TEŞKİLATI (EİT) KÜLTÜR ENSTİTÜSÜ ŞARTININ TÜRKİYE CUMHURİYETİ BAKIMINDAN SONA ERDİRİLMESİ HAKKINDA KARAR (KARAR SAYISI: 12140) (RG 24.12.2026) → `cumhurbaskanligi/kararlar/2026/12140-23-11-2021-tarihli-ve-4858-sayili-cumhurbaskani-karariyla-onaylanan-ek.txt`
+- Tebliğ (diğer) 47437 — SU, ELEKTRİK VE GAZ SAYAÇLARI TAMİR VE AYAR ÜCRET TARİFESİ HAKKINDA TEBLİĞ (TEBLİĞ NO: MSÜGGM – 2026/1) (RG 24.12.2026) → `tebligler/tum/2026/47437-su-elektrik-ve-gaz-sayaclari-tamir-ve-ayar-ucret-tarifesi-hakkinda-teb.txt`
+
 ## 23.12.2026 (değişen metin)
 
 **Değişen (1)**

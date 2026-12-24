@@ -7,7 +7,7 @@ sayi: "38418978-120[40-2020/9-İ]-451502"
 kanun: "193 GELİR VERGİSİ KANUNU"
 kaynak: https://gib.gov.tr/mevzuat/kanun/433/ozelge/22415
 gib_guncelleme: 2025-03-24T19:29:18
-bes_yil: gecerli
+bes_yil: ASILDI
 alindi: 2026-11-23
 ---
 

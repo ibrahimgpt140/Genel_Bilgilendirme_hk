@@ -7,13 +7,18 @@ kullanmadan önce resmî metinle teyit ediniz.
 | Klasör | İçerik | Dosya |
 |---|---|---|
 | `kararnameler/` | Cumhurbaşkanlığı Kararnameleri, işlenmiş güncel metin (her gün değişiklik kontrolü) | 33 |
-| `kararlar/<yıl>/` | Cumhurbaşkanı Kararları, PDF'ten çıkarılan metin (yeni kararlar her gün, değişiklik kontrolü haftalık) | 4434 |
-| `genelgeler/<yıl>/` | Cumhurbaşkanlığı Genelgeleri, PDF'ten çıkarılan metin | 161 |
+| `kararlar/<yıl>/` | Cumhurbaşkanı Kararları, PDF'ten çıkarılan metin (yeni kararlar her gün, değişiklik kontrolü haftalık) | 4439 |
+| `genelgeler/<yıl>/` | Cumhurbaşkanlığı Genelgeleri, PDF'ten çıkarılan metin | 162 |
 
 ## Cumhurbaşkanı Kararları dizini (en yeni önce)
 
 | RG tarihi | Sayı | Karar | Dosya |
 |---|---|---|---|
+| 25.12.2026 | 12157 | İSTANBUL İLİ, FATİH İLÇESİ SINIRLARI İÇERİSİNDE BULUNAN VE EKLİ KROKİ İLE LİSTELERDE SINIR, KOORDİNAT İLE ADA NUMARALARI GÖSTERİLEN TAŞINMAZLARIN, BAZI ALANLARI | `kararlar/2026/12157-istanbul-ili-fatih-ilcesi-sinirlari-icerisinde-bulunan-ve-ekli-kroki-i.txt` |
+| 25.12.2026 | 12156 | İZMİR İLİNDE BULUNAN BAZI YERLERDE ARAZİ TOPLULAŞTIRMASI VE TARLA İÇİ GELİŞTİRME HİZMETLERİ YAPILMASI HAKKINDA KARAR (KARAR SAYISI: 12156) | `kararlar/2026/12156-izmir-ilinde-bulunan-bazi-yerlerde-arazi-toplulastirmasi-ve-tarla-ici.txt` |
+| 25.12.2026 | 12155 | 154/33 KV PALANDÖKEN GİS TRANSFORMATÖR MERKEZİ SAHASI PROJESİ KAPSAMINDA BAZI TAŞINMAZLARIN TÜRKİYE ELEKTRİK İLETİM ANONİM ŞİRKETİ GENEL MÜDÜRLÜĞÜ TARAFINDAN AC | `kararlar/2026/12155-154-33-kv-palandoken-gis-transformator-merkezi-sahasi-projesi-kapsamin.txt` |
+| 25.12.2026 | 12154 | KAMULAŞTIRMA BİLGİLERİ VE GÜZERGÂHLARI GÖSTERİLEN ENERJİ NAKİL HATLARININ YAPIMI AMACIYLA BAZI TAŞINMAZLARIN, TÜRKİYE ELEKTRİK DAĞITIM ANONİM ŞİRKETİ GENEL MÜDÜ | `kararlar/2026/12154-kamulastirma-bilgileri-ve-guzergahlari-gosterilen-enerji-nakil-hatlari.txt` |
+| 25.12.2026 | 12153 | 4458 SAYILI GÜMRÜK KANUNUNA GÖRE TASFİYE EDİLECEK BAZI EŞYAYA UYGULANACAK EK MALİ YÜKÜMLÜLÜK ESASLARININ DÜZENLENMESİ HAKKINDA KARAR (KARAR SAYISI: 12153) | `kararlar/2026/12153-4458-sayili-gumruk-kanununa-gore-tasfiye-edilecek-bazi-esyaya-uygulana.txt` |
 | 24.12.2026 | 12146 | 17/4/2006 TARİHLİ VE 2006/10344 SAYILI BAKANLAR KURULU KARARI İLE YÜRÜRLÜĞE KONULAN DEVLET MEMURLARINA ÖDENECEK ZAM VE TAZMİNATLARA İLİŞKİN KARAR VE EKİ CETVELL | `kararlar/2026/12146-17-4-2006-tarihli-ve-2006-10344-sayili-bakanlar-kurulu-karari-ile-yuru.txt` |
 | 24.12.2026 | 12145 | 5510 SAYILI SOSYAL SİGORTALAR VE GENEL SAĞLIK SİGORTASI KANUNUNUN GEÇİCİ 108 İNCİ MADDESİNİN UYGULANMA SÜRESİNİN 31/12/2027 TARİHİNE KADAR UZATILMASI HAKKINDA K | `kararlar/2026/12145-5510-sayili-sosyal-sigortalar-ve-genel-saglik-sigortasi-kanununun-geci.txt` |
 | 24.12.2026 | 12143 | 633 SAYILI SOSYAL HİZMETLER ALANINDA BAZI DÜZENLEMELER HAKKINDA KANUN HÜKMÜNDE KARARNAMENİN EK 4 ÜNCÜ MADDESİNİN BİRİNCİ FIKRASININ (B) BENDİNDE YER ALAN DOĞUM  | `kararlar/2026/12143-633-sayili-sosyal-hizmetler-alaninda-bazi-duzenlemeler-hakkinda-kanun.txt` |

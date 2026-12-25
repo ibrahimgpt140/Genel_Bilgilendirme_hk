@@ -2,6 +2,36 @@
 
 `araclar/mevzuat/mevzuat_tara.py` her çalıştığında değişen ve yeni eklenen kayıtları buraya yazar (en yeni üstte).
 
+## 25.12.2026 (guncelle)
+
+**Yeni (11)**
+
+- Cumhurbaşkanı Kararı 12157 — İSTANBUL İLİ, FATİH İLÇESİ SINIRLARI İÇERİSİNDE BULUNAN VE EKLİ KROKİ İLE LİSTELERDE SINIR, KOORDİNAT İLE ADA NUMARALARI GÖSTERİLEN TAŞINMAZLARIN, BAZI ALANLARIN YENİLEME ALANI OLARAK BELİRLENMESİ HAKKINDAKİ 3/7/2007 TARİHLİ VE 2007/12375 SAYILI BAKANLAR KURULU KARARININ KAPSAMINDAN ÇIKARILMASI HAKKINDA KARAR (KARAR SAYISI: 12157) (RG 25.12.2026) → `cumhurbaskanligi/kararlar/2026/12157-istanbul-ili-fatih-ilcesi-sinirlari-icerisinde-bulunan-ve-ekli-kroki-i.txt`
+- Cumhurbaşkanı Kararı 12156 — İZMİR İLİNDE BULUNAN BAZI YERLERDE ARAZİ TOPLULAŞTIRMASI VE TARLA İÇİ GELİŞTİRME HİZMETLERİ YAPILMASI HAKKINDA KARAR (KARAR SAYISI: 12156) (RG 25.12.2026) → `cumhurbaskanligi/kararlar/2026/12156-izmir-ilinde-bulunan-bazi-yerlerde-arazi-toplulastirmasi-ve-tarla-ici.txt`
+- Cumhurbaşkanı Kararı 12155 — 154/33 KV PALANDÖKEN GİS TRANSFORMATÖR MERKEZİ SAHASI PROJESİ KAPSAMINDA BAZI TAŞINMAZLARIN TÜRKİYE ELEKTRİK İLETİM ANONİM ŞİRKETİ GENEL MÜDÜRLÜĞÜ TARAFINDAN ACELE KAMULAŞTIRILMASI HAKKINDA KARAR (KARAR SAYISI: 12155) (RG 25.12.2026) → `cumhurbaskanligi/kararlar/2026/12155-154-33-kv-palandoken-gis-transformator-merkezi-sahasi-projesi-kapsamin.txt`
+- Cumhurbaşkanı Kararı 12154 — KAMULAŞTIRMA BİLGİLERİ VE GÜZERGÂHLARI GÖSTERİLEN ENERJİ NAKİL HATLARININ YAPIMI AMACIYLA BAZI TAŞINMAZLARIN, TÜRKİYE ELEKTRİK DAĞITIM ANONİM ŞİRKETİ GENEL MÜDÜRLÜĞÜ TARAFINDAN ACELE KAMULAŞTIRILMASI HAKKINDA KARAR (KARAR SAYISI: 12154) (RG 25.12.2026) → `cumhurbaskanligi/kararlar/2026/12154-kamulastirma-bilgileri-ve-guzergahlari-gosterilen-enerji-nakil-hatlari.txt`
+- Cumhurbaşkanı Kararı 12153 — 4458 SAYILI GÜMRÜK KANUNUNA GÖRE TASFİYE EDİLECEK BAZI EŞYAYA UYGULANACAK EK MALİ YÜKÜMLÜLÜK ESASLARININ DÜZENLENMESİ HAKKINDA KARAR (KARAR SAYISI: 12153) (RG 25.12.2026) → `cumhurbaskanligi/kararlar/2026/12153-4458-sayili-gumruk-kanununa-gore-tasfiye-edilecek-bazi-esyaya-uygulana.txt`
+- Cumhurbaşkanlığı Genelgesi 16 — Elektrik ve Doğal Gaz İletim Sistemi Yatırımlarına İlişkin İş ve İşlemler ile İlgili (RG 25/12/2026) → `cumhurbaskanligi/genelgeler/2026/16-elektrik-ve-dogal-gaz-iletim-sistemi-yatirimlarina-iliskin-is-ve-islem.txt`
+- Tebliğ (diğer) 47443 — 4646 SAYILI DOĞAL GAZ PİYASASI KANUNUNUN (ELEKTRİK PİYASASI KANUNUNDA DEĞİŞİKLİK YAPILMASI VE DOĞAL GAZ PİYASASI HAKKINDA KANUN) 9 UNCU MADDESİ UYARINCA 2027 YILINDA UYGULANACAK İDARİ PARA CEZALARI HAKKINDA TEBLİĞ (RG 25.12.2026) → `tebligler/tum/2026/47443-4646-sayili-dogal-gaz-piyasasi-kanununun-elektrik-piyasasi-kanununda-d.txt`
+- Tebliğ (diğer) 47442 — İŞ YERİ DIŞINDA KURULAN SÖZLEŞMELER YÖNETMELİĞİNİN 2 NCİ MADDESİNDE YER ALAN PARASAL SINIRIN ARTIRILMASINA İLİŞKİN TEBLİĞ (RG 25.12.2026) → `tebligler/tum/2026/47442-is-yeri-disinda-kurulan-sozlesmeler-yonetmeliginin-2-nci-maddesinde-ye.txt`
+- Tebliğ (diğer) 47441 — 6502 SAYILI TÜKETİCİNİN KORUNMASI HAKKINDA KANUNUN 77 NCİ MADDESİNE GÖRE 2027 YILINDA UYGULANACAK OLAN İDARİ PARA CEZALARINA İLİŞKİN TEBLİĞ (RG 25.12.2026) → `tebligler/tum/2026/47441-6502-sayili-tuketicinin-korunmasi-hakkinda-kanunun-77-nci-maddesine-go.txt`
+- Tebliğ (diğer) 47440 — 6502 SAYILI TÜKETİCİNİN KORUNMASI HAKKINDA KANUNUN 68 İNCİ VE TÜKETİCİ HAKEM HEYETLERİ YÖNETMELİĞİNİN 6 NCI MADDELERİNDE YER ALAN PARASAL SINIRLARIN ARTIRILMASINA İLİŞKİN TEBLİĞ (RG 25.12.2026) → `tebligler/tum/2026/47440-6502-sayili-tuketicinin-korunmasi-hakkinda-kanunun-68-inci-ve-tuketici.txt`
+- Tebliğ (diğer) 47438 — YURT DIŞI TEBLİGAT VE İSTİNABE TALEPLERİNDE UYULMASI GEREKEN USUL VE ESASLARA DAİR TEBLİĞ (RG 25.12.2026) → `tebligler/tum/2026/47438-yurt-disi-tebligat-ve-istinabe-taleplerinde-uyulmasi-gereken-usul-ve-e.txt`
+
+## 25.12.2026 (değişen metin)
+
+**Değişen (3)**
+
+- `yonetmelikler/tum/kurum/2012/16855-iskollari-yonetmeligi.txt` (Metin, +267 karakter)
+- `yonetmelikler/tum/kurum/2008/13594-binalarda-enerji-performansi-yonetmeligi.txt` (Metin, +453 karakter)
+- `yonetmelikler/tum/kurum/2024/40940-motorlu-kara-tasitlarinin-ticareti-hakkinda-yonetmelik.txt` (Metin, +65 karakter)
+
+## 25.12.2026 (değişen metin)
+
+**Değişen (1)**
+
+- `yonetmelikler/tum/cb-bk/1983/85319-yatakli-tedavi-kurumlari-isletme-yonetmeligi.txt` (Metin, -3614 karakter)
+
 ## 24.12.2026 (değişen metin)
 
 **Değişen (7)**

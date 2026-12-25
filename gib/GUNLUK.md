@@ -1,5 +1,13 @@
 # GİB mevzuat değişiklik günlüğü
 
+## 2026-12-25 taraması (0 yeni/güncellenen)
+
+
+**5 yılı dolan belgeler (2):**
+
+- ⚠ Özelge 2021-12-24 — 27253-tasit-alim-satim-faaliyetinde-bulunan-isletmenin-aktifinde-yer-alan-sa.md
+- ⚠ Özelge 2021-12-24 — 27252-faaliyet-konularindan-biri-insaat-isi-olan-isletmenin-aktifinde-yer-al.md
+
 ## 2026-12-24 taraması (2 yeni/güncellenen)
 
 - **Cumhurbaşkanı Kararı** 2026-12-24 — [8/1/2002 Tarihli ve 4736 Sayılı Kanunun 1 inci Maddesinin Birinci Fıkrası Hükmünden Muaf Tutulacakların Tespitine Dair 28/1/2002 Tarihli ve 2002/3654 Sayılı Bakanlar Kurulu Kararında Değişiklik Yapılması Hakkında Karar (Karar Sayısı: 12142)](cbk/476-8-1-2002-tarihli-ve-4736-sayili-kanunun-1-inci-maddesinin-birinci-fikr.md)

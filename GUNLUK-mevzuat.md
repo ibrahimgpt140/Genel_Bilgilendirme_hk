@@ -4,6 +4,21 @@
 
 ## 25.12.2026 (guncelle)
 
+**Yeni (3)**
+
+- Tebliğ (diğer) 47448 — 6446 SAYILI ELEKTRİK PİYASASI KANUNUNUN 16 NCI MADDESİ UYARINCA 2027 YILINDA UYGULANACAK İDARİ PARA CEZALARI HAKKINDA TEBLİĞ (RG 25.12.2026) → `tebligler/tum/2026/47448-6446-sayili-elektrik-piyasasi-kanununun-16-nci-maddesi-uyarinca-2027-y.txt`
+- Tebliğ (diğer) 47445 — 5307 SAYILI SIVILAŞTIRILMIŞ PETROL GAZLARI (LPG) PİYASASI KANUNU VE ELEKTRİK PİYASASI KANUNUNDA DEĞİŞİKLİK YAPILMASINA DAİR KANUNUN 16 NCI MADDESİ UYARINCA 2027 YILINDA UYGULANACAK İDARİ PARA CEZALARI HAKKINDA TEBLİĞ (RG 25.12.2026) → `tebligler/tum/2026/47445-5307-sayili-sivilastirilmis-petrol-gazlari-lpg-piyasasi-kanunu-ve-elek.txt`
+- Tebliğ (diğer) 47444 — 5015 SAYILI PETROL PİYASASI KANUNUNUN 19 UNCU MADDESİ UYARINCA 2027 YILINDA UYGULANACAK İDARİ PARA CEZALARI HAKKINDA TEBLİĞ (RG 25.12.2026) → `tebligler/tum/2026/47444-5015-sayili-petrol-piyasasi-kanununun-19-uncu-maddesi-uyarinca-2027-yi.txt`
+
+## 25.12.2026 (değişen metin)
+
+**Değişen (2)**
+
+- `tebligler/tum/2021/36216-enerji-kimlik-belgesi-uzmanlarinin-egitim-ve-denetimlerine-dair-teblig.txt` (Metin, +1372 karakter)
+- `tebligler/tum/2010/13969-tehlikeli-maddeler-icin-yaptirilacak-zorunlu-sorumluluk-sigortalarina.txt` (Metin, +2617 karakter)
+
+## 25.12.2026 (guncelle)
+
 **Yeni (11)**
 
 - Cumhurbaşkanı Kararı 12157 — İSTANBUL İLİ, FATİH İLÇESİ SINIRLARI İÇERİSİNDE BULUNAN VE EKLİ KROKİ İLE LİSTELERDE SINIR, KOORDİNAT İLE ADA NUMARALARI GÖSTERİLEN TAŞINMAZLARIN, BAZI ALANLARIN YENİLEME ALANI OLARAK BELİRLENMESİ HAKKINDAKİ 3/7/2007 TARİHLİ VE 2007/12375 SAYILI BAKANLAR KURULU KARARININ KAPSAMINDAN ÇIKARILMASI HAKKINDA KARAR (KARAR SAYISI: 12157) (RG 25.12.2026) → `cumhurbaskanligi/kararlar/2026/12157-istanbul-ili-fatih-ilcesi-sinirlari-icerisinde-bulunan-ve-ekli-kroki-i.txt`

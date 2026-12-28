@@ -19,16 +19,16 @@ nereden alındığı dosyanın `kaynak` alanında yazar.
 | `vddk-bultenleri/` | **VDDK gündem karar bültenleri** (49 bülten, 2019–2026) ve bültenlerde bağlantısı verilen **644 Kurul kararının** tam metni (`vddk-bultenleri/kararlar/`; 2019–2020 kararları dahil). Kaynak: danistay.gov.tr → Yayınlar → Kararlar Bülteni |
 | `../../araclar/danistay/` | Tarama betikleri: `sayim.js` (daire × yıl sayımı), `dizin_tara.js` (künye dizini), `metin_cek.js` (tam metin), `depoya_yaz.py` (depoya yazma), `guncelle.py` (haftalık güncelleme), `ibk_bulten_cek.py` (İBK ve VDDK bültenleri) |
 
-## Kapsam (23.12.2026 itibarıyla, UYAP aktarımı dâhil)
+## Kapsam (28.12.2026 itibarıyla, UYAP aktarımı dâhil)
 
 | Daire | Dizinde (2023 ve öncesi) | Dizinde (2024–2026) | Dizinde toplam | Tam metni olan |
 |---|---|---|---|---|
 | Vergi Dava Daireleri Kurulu | 2.525 | 2.068 | 4.593 | 4.593 |
-| 3. Daire | 12.013 | 11.756 | 23.769 | 21.135 |
+| 3. Daire | 12.013 | 11.759 | 23.772 | 21.138 |
 | 4. Daire | 13.312 | 182 | 13.494 | 13.494 |
 | 7. Daire | 5.129 | 7.627 | 12.756 | 7.643 |
 | 9. Daire | 8.793 | 12.686 | 21.479 | 15.806 |
-| **Toplam** | **41.772** | **34.319** | **76.091** | **62.671** |
+| **Toplam** | **41.772** | **34.322** | **76.094** | **62.674** |
 
 - **Tam metin kuralı:** Bu beş daire ve kurulun, UYAP aramasında "Vergi Usul Kanunu" veya KDV Kanunu geçen tüm yıllardaki 57.800 kararının tamamının metni alındı. Sitedeki ve depodaki sayılar daire bazında karşılaştırıldı.
 - **2023 ve öncesi dizinleri** o yılların tüm kararlarını değil, yalnızca bu kapsamdaki kararları içerir. Dizinde bulunmayan eski bir karar "yok" sayılmaz; resmî siteden aranır.
@@ -137,6 +137,7 @@ Ardından kısa özet ve karar metni gelir.
 - **21.12.2026 – Haftalık güncelleme.** 3. Daire 2025: 3.894 → 3.905 (dizine 11 künye). Konu kelimesi geçen 6 kararın tam metni eklendi (sahte belge 4, vergi ziyaı 3, KDV iadesi 2; bir karar birden çok konuda); doğrulanmayan künye yok. VDDK, 7. ve 9. Daire değişmedi; 3. Daire 2026'da Karar Arama 98 karar gösteriyor, dizinde 97. Kapsam tablosu dizin CSV'lerindeki güncel sayılarla yenilendi.
 - **22.12.2026 – UYAP aktarımı.** mevzuat.adalet.gov.tr'den VDDK, 3., 4., 7. ve 9. Dairenin "Vergi Usul Kanunu" veya KDV Kanunu geçen, tüm yıllardaki kararları alındı; depoda bulunmayanlar eklendi, var olan karar dosyaları değiştirilmedi. Betikler: `araclar/adalet/`. Aynı kaynaktan alınan Yargıtay ve hukuk mahkemesi kararları `kararlar/adli-yargi/` altındadır.
 - **23.12.2026 – Haftalık güncelleme.** 3. Daire 2025: 3.928 → 3.949; 7. Daire 2025: 2.611 → 2.666; 9. Daire 2025: 4.697 → 4.727 (dizine 106 künye). Konu kelimesi geçen 28 kararın tam metni eklendi (3. Daire 2, 7. Daire 5, 9. Daire 21); doğrulanmayan künye yok. VDDK ve 2026 dizinleri değişmedi; bütün sayılar Karar Arama toplamlarıyla eşleşti.
+- **28.12.2026 – Haftalık güncelleme.** 3. Daire 2025: 3.949 → 3.952 (dizine 3 künye). 3 kararın da tam metni eklendi (KDV Kanunu 2, KDV iadesi ve sahte belge 1, vergi ziyaı 1; bir karar birden çok konuda); doğrulanmayan künye yok. VDDK, 7. ve 9. Daire ile 2026 dizinleri değişmedi; bütün sayılar Karar Arama toplamlarıyla eşleşti.
 
 ## İlk aktarımdaki özetli kararlar (44)
 

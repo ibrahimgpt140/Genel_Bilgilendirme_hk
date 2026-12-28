@@ -1,4 +1,4 @@
-# Kamu Gözetimi, Muhasebe ve Denetim Standartları Kurumu (KGK) duyuruları (1132 kayıt)
+# Kamu Gözetimi, Muhasebe ve Denetim Standartları Kurumu (KGK) duyuruları (1133 kayıt)
 
 Bu dizini `araclar/gib/duyuru_tara.py` üretir; elle değiştirmeyiniz. En yeni üsttedir.
 
@@ -6,7 +6,7 @@ Kişi veya mükellef bilgisi içerebilecek 2 satış, ihale ve ilanen tebliğ du
 
 | Yıl | Kayıt |
 |---|---|
-| [2026](#2026) | 69 |
+| [2026](#2026) | 70 |
 | [2025](#2025) | 56 |
 | [2024](#2024) | 137 |
 | [2023](#2023) | 55 |
@@ -27,6 +27,7 @@ Kişi veya mükellef bilgisi içerebilecek 2 satış, ihale ve ilanen tebliğ du
 
 | Tarih | Başlık |
 |---|---|
+| 2026-12-25 | [Rekabet Kurulu Kararlarında Yer Verilen Taahhüt ve Şartların Denetimini Yapmaya Yetkili Bağımsız Denetim Kuruluşları Listesinin Güncellenmesi](2026/2026-12-25-rekabet-kurulu-kararlarinda-yer-verilen-taahhut-ve-sartlarin.md) |
 | 2026-12-22 | [Türkiye Muhasebe Standartlarına İlişkin Sunum ve Diğer Açıklayıcı Materyaller](2026/2026-12-22-turkiye-muhasebe-standartlarina-iliskin-sunum-ve-diger-acikl.md) |
 | 2026-12-22 | [TDS 2022 Seti](2026/2026-12-22-tds-2022-seti.md) |
 | 2026-12-18 | [Bağımsız Denetçilik Elektronik Sınavına Yeni Sınav Konuları Eklenmiştir.](2026/2026-12-18-bagimsiz-denetcilik-elektronik-sinavina-yeni-sinav-konulari.md) |

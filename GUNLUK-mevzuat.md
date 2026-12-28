@@ -2,6 +2,25 @@
 
 `araclar/mevzuat/mevzuat_tara.py` her çalıştığında değişen ve yeni eklenen kayıtları buraya yazar (en yeni üstte).
 
+## 28.12.2026 (değişen metin)
+
+**Değişen (2)**
+
+- `yonetmelikler/tum/kurum/2017/23458-sayistay-denetci-yardimciligi-yonetmeligi.txt` (Metin, +3300 karakter)
+- `yonetmelikler/tum/kurum/2011/15608-sayistay-meslek-mensuplarinin-yabanci-ulkelere-gonderilmesi-hakkinda-y.txt` (Metin, +262 karakter)
+
+## 28.12.2026 (guncelle)
+
+**Yeni (7)**
+
+- Cumhurbaşkanı Kararı 12170 — İZMİR İLİNDE YÜRÜTÜLECEK KENTSEL DÖNÜŞÜM UYGULAMALARI KAPSAMINDA YAPIM İÇİN YARDIM VERİLMESİNE İLİŞKİN KARAR (KARAR SAYISI: 12170) (RG 26.12.2026) → `cumhurbaskanligi/kararlar/2026/12170-izmir-ilinde-yurutulecek-kentsel-donusum-uygulamalari-kapsaminda-yapim.txt`
+- Cumhurbaşkanlığı Genelgesi 17 — IV. Ulusal İş Sağlığı ve Güvenliği Politika Belgesi (2027-2031) ile İlgili (RG 28/12/2026) → `cumhurbaskanligi/genelgeler/2026/17-iv-ulusal-is-sagligi-ve-guvenligi-politika-belgesi-2027-2031-ile-ilgil.txt`
+- Tebliğ (diğer) 47460 — İÇME SUYU ARITMA TESİSLERİNİ İŞLETECEK PERSONELİN EĞİTİMİ VE SERTİFİKALANDIRILMASINA İLİŞKİN TEBLİĞ (RG 26.12.2026) → `tebligler/tum/2026/47460-icme-suyu-aritma-tesislerini-isletecek-personelin-egitimi-ve-sertifika.txt`
+- Tebliğ (diğer) 47459 — HUKUK MUHAKEMELERİ KANUNU TANIK ÜCRET TARİFESİ (RG 26.12.2026) → `tebligler/tum/2026/47459-hukuk-muhakemeleri-kanunu-tanik-ucret-tarifesi.txt`
+- Tebliğ (diğer) 47458 — HUKUK MUHAKEMELERİ KANUNU GİDER AVANSI TARİFESİ (RG 26.12.2026) → `tebligler/tum/2026/47458-hukuk-muhakemeleri-kanunu-gider-avansi-tarifesi.txt`
+- Tebliğ (diğer) 47457 — 2027 YILI BİLİRKİŞİLİK ASGARİ ÜCRET TARİFESİ (RG 26.12.2026) → `tebligler/tum/2026/47457-2027-yili-bilirkisilik-asgari-ucret-tarifesi.txt`
+- Kurum yönetmeliği (diğer) 47449 — 6831 SAYILI ORMAN KANUNUNUN EK 15 İNCİ MADDESİNİN UYGULANMASINA DAİR YÖNETMELİK (RG 26.12.2026) → `yonetmelikler/tum/kurum/2026/47449-6831-sayili-orman-kanununun-ek-15-inci-maddesinin-uygulanmasina-dair-y.txt`
+
 ## 25.12.2026 (guncelle)
 
 **Yeni (3)**

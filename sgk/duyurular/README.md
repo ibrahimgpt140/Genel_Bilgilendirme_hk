@@ -1,4 +1,4 @@
-# Sosyal Güvenlik Kurumu (SGK) duyuruları (2744 kayıt)
+# Sosyal Güvenlik Kurumu (SGK) duyuruları (2746 kayıt)
 
 Bu dizini `araclar/gib/duyuru_tara.py` üretir; elle değiştirmeyiniz. En yeni üsttedir.
 
@@ -6,7 +6,7 @@ Kişi veya mükellef bilgisi içerebilecek 28 satış, ihale ve ilanen tebliğ d
 
 | Yıl | Kayıt |
 |---|---|
-| [2026](#2026) | 160 |
+| [2026](#2026) | 162 |
 | [2025](#2025) | 164 |
 | [2024](#2024) | 211 |
 | [2023](#2023) | 181 |
@@ -27,6 +27,8 @@ Kişi veya mükellef bilgisi içerebilecek 28 satış, ihale ve ilanen tebliğ d
 
 | Tarih | Başlık |
 |---|---|
+| 2026-12-25 | [Sosyal Güvenlik Kurumu ile Resmî Kurumlar/Resmi Sağlık Kurumları Arasında Ismarlama Protez Ve Ortez Temininine İlişkin Sözleşme Hakkında](2026/2026-12-25-sosyal-guvenlik-kurumu-ile-resmi-kurumlar-resmi-saglik-kurum.md) |
+| 2026-12-25 | [Sosyal Güvenlik Kurumu 2027 Yılı Tıbbi Malzeme Sözleşmeleri Hakkında](2026/2026-12-25-sosyal-guvenlik-kurumu-2027-yili-tibbi-malzeme-sozlesmeleri.md) |
 | 2026-12-25 | [2026/2. Dönem Tıbbi Ve Ekonomik Değerlendirme Komisyonu Kararlarına İstinaden Bedeli Ödenecek İlaçlar Listesinde Yapılan Düzenlemeler Hakkında Duyuru](2026/2026-12-25-2026-2-donem-tibbi-ve-ekonomik-degerlendirme-komisyonu-karar.md) |
 | 2026-12-24 | [Sistem Altyapı İyileştirme Çalışması Hakkında](2026/2026-12-24-sistem-altyapi-iyilestirme-calismasi-hakkinda.md) |
 | 2026-12-24 | [2027 Yılı Sosyal Güvenlik Kurumu ile Sağlık Hizmeti Sunucuları Arasında Yapılan Sağlık Hizmeti Satın Alım Sözleşmeleri Hakkında](2026/2026-12-24-2027-yili-sosyal-guvenlik-kurumu-ile-saglik-hizmeti-sunucula.md) |

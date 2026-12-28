@@ -38,7 +38,7 @@ Kişi veya mükellef bilgisi içerebilecek 0 satış, ihale ve ilanen tebliğ du
 | 2026-12-24 | [12144 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı](2026/2026-12-24-12144-sayili-cumhurbaskani-karari-resmi-gazete-de-yayimlandi.md) |
 | 2026-12-23 | [YEMİNLİ MALİ MÜŞAVİRLİK TASDİK RAPORLARINA EKLENECEK KARŞIT İNCELEME TUTANAKLARININ ELEKTRONİK ORTAMDA GÖNDERİLMESİ HAKKINDA DUYURU](2026/2026-12-23-yeminli-mali-musavirlik-tasdik-raporlarina-eklenecek-karsit.md) |
 | 2026-12-23 | [Taksi Mali Cihaz Onaylı Listenin Güncellenmesi Hakkında Duyuru](2026/2026-12-23-taksi-mali-cihaz-onayli-listenin-guncellenmesi-hakkinda-duyu.md) |
-| 2026-12-23 | [Hakkari Defterdarlığı Hakkari Vergi Dairesi Müdürlüğüne Bağlı Çukurca Şubesi Yeni Adresine Taşınmış Bulunmaktadır.](2026/2026-12-23-hakkari-defterdarligi-hakkari-vergi-dairesi-mudurlugune-bagl.md) |
+| 2026-12-23 | [Hakkari Defterdarlığı Hakkari Vergi Dairesi Müdürlüğüne Bağlı Çukurca Şubesi Yeni Adresine Taşınmış Bulunmaktadır](2026/2026-12-23-hakkari-defterdarligi-hakkari-vergi-dairesi-mudurlugune-bagl.md) |
 | 2026-12-21 | [Vergi Usul Kanunu Genel Tebliğ Taslağı Hakkında Duyuru](2026/2026-12-21-vergi-usul-kanunu-genel-teblig-taslagi-hakkinda-duyuru.md) |
 | 2026-12-21 | [Başkanlığımızca Vergi Usul Kanunu Genel Tebliğinde Değişiklik Yapılmasına Dair Tebliğ(Sıra No:507) Taslağı Hazırlanmıştır](2026/2026-12-21-baskanligimizca-vergi-usul-kanunu-genel-tebliginde-degisikli.md) |
 | 2026-12-18 | [Taksi Mali Cihaz Onaylı Listenin Güncellenmesi Hakkında Duyuru](2026/2026-12-18-taksi-mali-cihaz-onayli-listenin-guncellenmesi-hakkinda-duyu.md) |

@@ -1,4 +1,4 @@
-# GİB Tebliğ dizini (2501 kayıt)
+# GİB Tebliğ dizini (2502 kayıt)
 
 Kaynak: gib.gov.tr mevzuat. En yeni üstte.
 
@@ -228,7 +228,7 @@ Kaynak: gib.gov.tr mevzuat. En yeni üstte.
 | 2022-07-26 | 31904 | 2464 BELEDİYE GELİRLERİ KANUNU | [55 SERİ NO'LU BELEDİYE GELİRLERİ KANUNU GENEL TEBLİĞİ](11123-55-seri-no-lu-belediye-gelirleri-kanunu-genel-tebligi.md) |
 | 2022-07-23 | 31901 | 213 VERGİ USUL KANUNU | [540 SIRA NOLU VERGİ USUL KANUNU GENEL TEBLİĞİ (SIRA NO: 459)'NDE DEĞİŞİKLİK YAPILMASINA DAİR TEBLİĞ](7870-540-sira-nolu-vergi-usul-kanunu-genel-tebligi-sira-no-459-nde-degisikl.md) |
 | 2022-07-23 | 31901 | 213 VERGİ USUL KANUNU | [539 SIRA NOLU VERGİ USUL KANUNU GENEL TEBLİĞİ](7871-539-sira-nolu-vergi-usul-kanunu-genel-tebligi.md) |
-| 2022-07-21 | 31899 | 6183 AMME ALACAKLARININ TAHSİL USULÜ HAKKINDA KANUN | [Tahsilat Genel Tebliği (Seri:B Sıra No:14)](10340-tahsilat-genel-tebligi-seri-b-sira-no-14.md) |
+| 2022-07-21 | 31899 | 6183 AMME ALACAKLARININ TAHSİL USULÜ HAKKINDA KANUN | [TAHSİLAT GENEL TEBLİĞİ (SERİ: B SIRA NO: 14)](10340-tahsilat-genel-tebligi-seri-b-sira-no-14.md) |
 | 2022-07-21 | 31899 | 6183 AMME ALACAKLARININ TAHSİL USULÜ HAKKINDA KANUN | [TAHSİLAT GENEL TEBLİĞİ (SERİ:B SIRA NO:13)](10308-tahsilat-genel-tebligi-seri-b-sira-no-13.md) |
 | 2022-07-21 | 31899 | 6183 AMME ALACAKLARININ TAHSİL USULÜ HAKKINDA KANUN | [TAHSİLAT GENEL TEBLİĞİ (SERİ: C SIRA NO: 6)](10309-tahsilat-genel-tebligi-seri-c-sira-no-6.md) |
 | 2022-07-07 | 31889 | 6183 AMME ALACAKLARININ TAHSİL USULÜ HAKKINDA KANUN | [TAHSİLAT GENEL TEBLİĞİ SERİ: A SIRA NO: 1’DE DEĞİŞİKLİK YAPILMASINA DAİR TEBLİĞ (SERİ: A SIRA NO: 14)](10310-tahsilat-genel-tebligi-seri-a-sira-no-1-de-degisiklik-yapilmasina-dair.md) |
@@ -967,6 +967,7 @@ Kaynak: gib.gov.tr mevzuat. En yeni üstte.
 | 2007-04-03 | 26482 | 4962 BAZI KANUNLARDA DEĞİŞİKLİK YAPILMASI VE VAKIFLARA VERGİ MUAFİYETİ TANINMASI HAKKINDA KANUN | [VAKIFLARA VERGİ MUAFİYETİ TANINMASI HAKKINDA GENEL TEBLİĞ (SERİ NO: 1) (Güncel Hali)](11192-vakiflara-vergi-muafiyeti-taninmasi-hakkinda-genel-teblig-seri-no-1-gu.md) |
 | 2007-04-03 | 26482 | 213 VERGİ USUL KANUNU | [369 SIRA NO'LU VERGİ USUL KANUNU GENEL TEBLİĞİ](8030-369-sira-no-lu-vergi-usul-kanunu-genel-tebligi.md) |
 | 2007-04-03 | 26482 | 5520 KURUMLAR VERGİSİ KANUNU | [1 SERİ NO'LU KURUMLAR VERGİSİ GENEL TEBLİĞİ](8551-1-seri-no-lu-kurumlar-vergisi-genel-tebligi.md) |
+| 2007-04-03 | 26482 | 4962 BAZI KANUNLARDA DEĞİŞİKLİK YAPILMASI VE VAKIFLARA VERGİ MUAFİYETİ TANINMASI HAKKINDA KANUN | [VAKIFLARA VERGİ MUAFİYETİ TANINMASI HAKKINDA GENEL TEBLİĞ (SERİ NO: 1)](11960-vakiflara-vergi-muafiyeti-taninmasi-hakkinda-genel-teblig-seri-no-1.md) |
 | 2007-03-30 | 26478 | 5597 YURT DIŞINA ÇIKIŞ HARCI HAKKINDA KANUN İLE ÇEŞİTLİ KANUNLARDA DEĞİŞİKLİK YAPILMASI HAKKINDA KANUN | [1 SERİ NOLU YURT DIŞINA ÇIKIŞ HARCI HAKKINDA KANUNUN UYGULANMASINA DAİR GENEL TEBLİĞ (*)](11195-1-seri-nolu-yurt-disina-cikis-harci-hakkinda-kanunun-uygulanmasina-dai.md) |
 | 2007-03-17 | 26465 | 213 VERGİ USUL KANUNU | [1 SERİ NO'LU TÜTÜN MAMULLERİ VE ALKOLLÜ İÇKİLERDE BANDROLLÜ ÜRÜN İZLEME SİSTEMİ GENEL TEBLİĞİ](8464-1-seri-no-lu-tutun-mamulleri-ve-alkollu-ickilerde-bandrollu-urun-izlem.md) |
 | 2007-03-16 | 26464 | 488 DAMGA VERGİSİ KANUNU | [3 SERİ NO'LU DÖVİZ KAZANDIRICI FAALİYETLERDE DAMGA VERGİSİ VE HARÇ İSTİSNASI UYGULAMASI HAKKINDA TEBLİĞ](9556-3-seri-no-lu-doviz-kazandirici-faaliyetlerde-damga-vergisi-ve-harc-ist.md) |

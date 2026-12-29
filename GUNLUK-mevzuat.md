@@ -2,6 +2,21 @@
 
 `araclar/mevzuat/mevzuat_tara.py` her çalıştığında değişen ve yeni eklenen kayıtları buraya yazar (en yeni üstte).
 
+## 29.12.2026 (değişen metin)
+
+**Değişen (2)**
+
+- `yonetmelikler/tum/kurum/2022/39409-icra-ve-iflas-kanunu-uyarinca-elektronik-ortamda-yapilacak-satislarin.txt` (Metin, +5663 karakter)
+- `yonetmelikler/tum/kurum/2025/42376-uluslararasi-saglik-turizmi-ve-turistin-sagligi-hakkinda-yonetmelik.txt` (Metin, +4260 karakter)
+
+## 29.12.2026 (guncelle)
+
+**Yeni (3)**
+
+- Tebliğ (diğer) 47462 — İTHALATTA KOTA VE TARİFE KONTENJANI İDARESİNE İLİŞKİN TEBLİĞ (TEBLİĞ NO: 2026/11) (RG 29.12.2026) → `tebligler/tum/2026/47462-ithalatta-kota-ve-tarife-kontenjani-idaresine-iliskin-teblig-teblig-no.txt`
+- Tebliğ (diğer) 47461 — 2027 YILI ARABULUCULUK ASGARİ ÜCRET TARİFESİ (RG 29.12.2026) → `tebligler/tum/2026/47461-2027-yili-arabuluculuk-asgari-ucret-tarifesi.txt`
+- Kurum yönetmeliği (diğer) 47464 — SAĞLIK HİZMETLERİNİN DENETİMİNE İLİŞKİN USUL VE ESASLAR HAKKINDA YÖNETMELİK (RG 29.12.2026) → `yonetmelikler/tum/kurum/2026/47464-saglik-hizmetlerinin-denetimine-iliskin-usul-ve-esaslar-hakkinda-yonet.txt`
+
 ## 28.12.2026 (değişen metin)
 
 **Değişen (2)**

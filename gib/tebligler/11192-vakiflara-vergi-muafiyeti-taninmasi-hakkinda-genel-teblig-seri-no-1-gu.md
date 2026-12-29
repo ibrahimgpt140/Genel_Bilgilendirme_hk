@@ -6,15 +6,15 @@ tarih: 2007-04-03
 sayi: "26482"
 kanun: "4962 BAZI KANUNLARDA DEĞİŞİKLİK YAPILMASI VE VAKIFLARA VERGİ MUAFİYETİ TANINMASI HAKKINDA KANUN"
 kaynak: https://gib.gov.tr/mevzuat/kanun/454/teblig/11192
-gib_guncelleme: 2025-12-01T11:45:50
-alindi: 2026-11-23
+gib_guncelleme: 2026-12-28T16:20:20
+alindi: 2026-12-29
 ---
 
 # VAKIFLARA VERGİ MUAFİYETİ TANINMASI HAKKINDA GENEL TEBLİĞ (SERİ NO: 1) (Güncel Hali)
 
 **İlgili maddeler:** Madde 20
 
-(6 Seri Nolu Vakıflara Vergi Muafiyeti Tanınması Hakkında Tebliğ ile Değişen Güncel Hali)
+(2, 3, 4 ve 6 Seri Nolu Vakıflara Vergi Muafiyeti Tanınması Hakkında Tebliğler ile Değişen Güncel Hali)
 
 Kapsam
 
@@ -188,4 +188,4 @@ Tebliğ olunur.
 
 [1] 28/12/2024 tarihli ve 32766 sayılı Resmî Gazete’de yayımlanan değişiklik ile Tebliğe “3.2. Gönderilecek mali tablolar ve raporlar” başlıklı bölümünden sonra gelmek üzere bu bölüm eklenmiş ve sonraki bölüm numarası buna göre teselsül ettirilmiştir.
 
-1 Seri Nolu Vakıflara Vergi Muafiyeti Tanınması Hakkında Genel Tebliğin İlk Haline Ulaşmak İçin Tıklayınız <https://www.gib.gov.tr/node/88885>
+1 Seri Nolu Vakıflara Vergi Muafiyeti Tanınması Hakkında Genel Tebliğin İlk Haline Ulaşmak İçin Tıklayınız. <https://gib.gov.tr/mevzuat/kanun/454/teblig/11960>

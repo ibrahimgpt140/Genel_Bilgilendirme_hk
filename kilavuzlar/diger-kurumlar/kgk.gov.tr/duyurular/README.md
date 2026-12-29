@@ -1,4 +1,4 @@
-# Kamu Gözetimi, Muhasebe ve Denetim Standartları Kurumu (KGK) duyuruları (1133 kayıt)
+# Kamu Gözetimi, Muhasebe ve Denetim Standartları Kurumu (KGK) duyuruları (1134 kayıt)
 
 Bu dizini `araclar/gib/duyuru_tara.py` üretir; elle değiştirmeyiniz. En yeni üsttedir.
 
@@ -6,7 +6,7 @@ Kişi veya mükellef bilgisi içerebilecek 2 satış, ihale ve ilanen tebliğ du
 
 | Yıl | Kayıt |
 |---|---|
-| [2026](#2026) | 70 |
+| [2026](#2026) | 71 |
 | [2025](#2025) | 56 |
 | [2024](#2024) | 137 |
 | [2023](#2023) | 55 |
@@ -30,6 +30,7 @@ Kişi veya mükellef bilgisi içerebilecek 2 satış, ihale ve ilanen tebliğ du
 | 2026-12-25 | [Rekabet Kurulu Kararlarında Yer Verilen Taahhüt ve Şartların Denetimini Yapmaya Yetkili Bağımsız Denetim Kuruluşları Listesinin Güncellenmesi](2026/2026-12-25-rekabet-kurulu-kararlarinda-yer-verilen-taahhut-ve-sartlarin.md) |
 | 2026-12-22 | [Türkiye Muhasebe Standartlarına İlişkin Sunum ve Diğer Açıklayıcı Materyaller](2026/2026-12-22-turkiye-muhasebe-standartlarina-iliskin-sunum-ve-diger-acikl.md) |
 | 2026-12-22 | [TDS 2022 Seti](2026/2026-12-22-tds-2022-seti.md) |
+| 2026-12-18 | [Sermaye Piyasası Mevzuatı ile Sürdürülebilirlik Modülleri Elektronik Sınav Kapsamına Dahil Edilmiştir.](2026/2026-12-18-sermaye-piyasasi-mevzuati-ile-surdurulebilirlik-modulleri-el.md) |
 | 2026-12-18 | [Bağımsız Denetçilik Elektronik Sınavına Yeni Sınav Konuları Eklenmiştir.](2026/2026-12-18-bagimsiz-denetcilik-elektronik-sinavina-yeni-sinav-konulari.md) |
 | 2026-12-03 | [12 Aralık 2026 Tarihli Kurumsal Sürdürülebilirlik Raporlama Uzmanlığı Sınavına Katılacak Adaylara Ait Liste ve Sınav Giriş Yerleri](2026/2026-12-03-12-aralik-2026-tarihli-kurumsal-surdurulebilirlik-raporlama.md) |
 | 2026-12-03 | [12 Aralık 2026 Tarihinde Yapılacak Sürdürülebilirlik İç Denetim Uzmanlığı Sertifika Sınavına Katılacak Adaylara Ait Liste ve Sınav Giriş Yerleri](2026/2026-12-03-12-aralik-2026-tarihinde-yapilacak-surdurulebilirlik-ic-dene.md) |

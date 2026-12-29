@@ -7,7 +7,7 @@ sayi: "62030549-120[18-2021/523]-1175232"
 kanun: "193 GELİR VERGİSİ KANUNU"
 kaynak: https://gib.gov.tr/mevzuat/kanun/433/ozelge/21080
 gib_guncelleme: 2025-03-24T19:28:30
-bes_yil: gecerli
+bes_yil: ASILDI
 alindi: 2026-11-23
 ---
 

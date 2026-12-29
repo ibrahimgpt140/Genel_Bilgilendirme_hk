@@ -1,5 +1,12 @@
 # GİB mevzuat değişiklik günlüğü
 
+## 2026-12-29 taraması (0 yeni/güncellenen)
+
+
+**5 yılı dolan belgeler (1):**
+
+- ⚠ Özelge 2021-12-28 — 21080-tekstil-ve-moda-tasarimi-calismalarindan-canta-ve-cuzdan-kaliplari-dol.md
+
 ## 2026-12-28 taraması (3 yeni/güncellenen)
 
 - **Taslak** 2026-12-21 — [Başkanlığımızca Vergi Usul Kanunu Genel Tebliğinde Değişiklik Yapılmasına Dair Tebliğ(Sıra No:507) Taslağı Hazırlanmıştır](taslaklar/57-baskanligimizca-vergi-usul-kanunu-genel-tebliginde-degisiklik-yapilmas.md)

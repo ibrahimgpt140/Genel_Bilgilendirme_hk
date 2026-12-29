@@ -1,4 +1,4 @@
-# Gelir İdaresi Başkanlığı (GİB) duyuruları (3692 kayıt)
+# Gelir İdaresi Başkanlığı (GİB) duyuruları (3693 kayıt)
 
 Bu dizini `araclar/gib/duyuru_tara.py` üretir; elle değiştirmeyiniz. En yeni üsttedir.
 
@@ -6,7 +6,7 @@ Kişi veya mükellef bilgisi içerebilecek 0 satış, ihale ve ilanen tebliğ du
 
 | Yıl | Kayıt |
 |---|---|
-| [2026](#2026) | 411 |
+| [2026](#2026) | 412 |
 | [2025](#2025) | 589 |
 | [2024](#2024) | 319 |
 | [2023](#2023) | 313 |
@@ -32,6 +32,7 @@ Kişi veya mükellef bilgisi içerebilecek 0 satış, ihale ve ilanen tebliğ du
 
 | Tarih | Başlık |
 |---|---|
+| 2026-12-28 | [GELİR VE KURUM GEÇİCİ VERGİ BEYANNAMELERİNE İLİŞKİN ÖNEMLİ DUYURU](2026/2026-12-28-gelir-ve-kurum-gecici-vergi-beyannamelerine-iliskin-onemli-d.md) |
 | 2026-12-25 | [0001 Vergi Kodlu Yıllık Gelir Vergisi Beyannamesine İlişkin Önemli Duyuru](2026/2026-12-25-0001-vergi-kodlu-yillik-gelir-vergisi-beyannamesine-iliskin.md) |
 | 2026-12-24 | [Özel İletişim Vergisi Beyannamesine İlişkin Önemli Duyuru](2026/2026-12-24-ozel-iletisim-vergisi-beyannamesine-iliskin-onemli-duyuru.md) |
 | 2026-12-24 | [591 Sıra No.lu Vergi Usul Kanunu Genel Tebliğine İlişkin Süre Uzatım Duyurusu](2026/2026-12-24-591-sira-no-lu-vergi-usul-kanunu-genel-tebligine-iliskin-sur.md) |

@@ -4,6 +4,8 @@ yeni ve değişen belgeleri bulur, depoya metin olarak yazar.
 
 Kaynaklar: gib.gov.tr (envanter.py ile bütün sayfalar; duyuru ekleri hariç, onları duyuru_tara.py alır),
 ynokc.gib.gov.tr, ebelge.gib.gov.tr, www.edefter.gov.tr.
+ÖKC sitesinin duyuruları duyuru arşivi sayfasından bulunur; eki olmayan duyurunun metni sayfanın kendisinden alınır.
+gib.gov.tr okunamazsa hata yazılır, öteki sitelerin kontrolü sürer.
 Karşılaştırma: durum/kilavuz-baglantilari.json (adres -> dosya boyutu). Bu kayıt yoksa ilk çalışma, depodaki
 belgeleri kayıtlı boyutlarıyla karşılaştırır, kalan adresleri başlangıç listesine yazar.
 Yazılan yer: KDV iade rehberleri kilavuzlar/kdv-iade-rehberleri/, diğerleri kilavuzlar/gib-site/ (özgün yol + ".md").
@@ -21,12 +23,34 @@ import duyuru_tara as dy, envanter
 
 DURUM = KOK / "durum/kilavuz-baglantilari.json"
 SITE = ("ynokc.gib.gov.tr", "ebelge.gib.gov.tr", "www.edefter.gov.tr")
+ARSIV = "https://ynokc.gib.gov.tr/Home/DuyuruArsiv"
+DUYURU = re.compile(r"^https://ynokc\.gib\.gov\.tr/Home/DuyuruDetay/\d+$")
+SAYFA = re.compile(r"^https://ynokc\.gib\.gov\.tr/Home/(DuyuruDetay/\d+|PdfListeleme\?Id=\d+)$")
+HREF = re.compile(r"""<a\b[^>]*?\shref=(["'])(.*?)\1[^>]*>(.*?)</a>""", re.S | re.I)  # adresin içinde kesme işareti olabilir
 UZ = re.compile(r"\.(pdf|docx?|xlsx?|zip|rar)$", re.I)
 KDV = "arsiv/fileadmin/kdv_iade/"
 
 
 def curl(*a):
-    return subprocess.run(["curl", "-sSL", "-m", "40", "--retry", "3", "-A", dy.UA, *a], capture_output=True).stdout.decode("utf-8", "replace")
+    return subprocess.run(["curl", "-sSL", "-m", "40", "--retry", "3", "--retry-all-errors", "-A", dy.UA, *a], capture_output=True).stdout.decode("utf-8", "replace")
+
+
+def sayfalar(liste):
+    """Sayfaları okur, liste sırasıyla HTML ya da hata kodu (3 haneli metin) verir. GİB siteleri art arda isteklerde
+    bağlantıyı sıfırladığı için okunamayanlar giderek daha seyrek ve daha az koşutlukla yeniden istenir."""
+    def tek(p):
+        r = subprocess.run(["curl", "-sSL", "-m", "40", "-A", dy.UA, "-w", "\n%{http_code}", p], capture_output=True)
+        t = r.stdout.decode("utf-8", "replace")
+        return t[:-4] if r.returncode == 0 and t[-3:] == "200" else "000" if r.returncode else t[-3:]
+    son = {}
+    for bekle, kosut in ((0, 4), (5, 2), (15, 2), (30, 1), (45, 1)):
+        kalan = [p for p in liste if son.get(p, "000") in ("000", "429", "500", "502", "503", "504")]
+        if not kalan:
+            break
+        time.sleep(bekle)
+        with cf.ThreadPoolExecutor(kosut) as ex:
+            son.update(zip(kalan, ex.map(tek, kalan)))
+    return [son[p] for p in liste]
 
 
 def adres(k):
@@ -76,37 +100,73 @@ def depodaki():
     return d
 
 
+def duyuru_metni(s):
+    """ÖKC duyuru sayfasının (başlık, metin) ikilisi; sayfa beklenen yapıda değilse (None, None)."""
+    m = re.search(r'<h4\s[^>]*text-primary[^>]*>(.*?)</h4>(.*?)<div\s+class="container-fluid footer', s, re.S)
+    if not m or "Sayfa Bulunamadı" in s:
+        return None, None
+    g = re.sub(r"(?is)<(script|style)\b.*?</\1>|<!--.*?-->", "", m[2])
+    g = re.sub(r"(?i)<li\b[^>]*>", "\n\n- ", re.sub(r"\s+", " ", g))
+    g = re.sub(r"(?i)</(p|div|h\d|tr|ul|ol|table)>|<br\s*/?>", "\n\n", g)
+    g = html.unescape(re.sub(r"<[^>]+>", " ", g)).replace("\xa0", " ")
+    p = [x.strip() for x in re.sub(r"[ \t]+", " ", g).split("\n")]
+    return dy.temiz(m[1]), "\n\n".join(x for x in p if x and x != "-")
+
+
 def baglantilar(gecici):
-    ad, hata = {}, []
-    with contextlib.redirect_stdout(io.StringIO()):
-        envanter.tara(gecici); bag = envanter.dosyalari_cikar(gecici)
+    ad, hata, metin = {}, [], {}
+    try:
+        with contextlib.redirect_stdout(io.StringIO()):
+            envanter.tara(gecici); bag = envanter.dosyalari_cikar(gecici)
+    except Exception as e:
+        bag = {}; hata.append(["gib.gov.tr", f"site taranamadı: {type(e).__name__}: {e}"[:200]])
     for k, e in bag.items():
         if not UZ.search(k) or k.upper().startswith("DUYURU/") or k.startswith("http") and u.urlparse(k).netloc in SITE:
             continue
         if k.startswith(KDV) or envanter.oncelik(k, e)[0] == "A" and "duyuru" not in " ".join(e["nerede"]):
             ad[k] = [e["baslik"], "https://gib.gov.tr/yardim-ve-kaynaklar/kdv-iadeleri-rehberi" if k.startswith(KDV) else "https://gib.gov.tr"]
-    if len([k for k in ad if k.startswith(KDV)]) < 100:
+    if bag and len([k for k in ad if k.startswith(KDV)]) < 100:
         hata.append(["gib.gov.tr", "KDV iade rehberi sayfası okunamadı (100'den az bağlantı)"])
-    say = {f"https://{s}/" for s in SITE}
+    say = {f"https://{s}/" for s in SITE} | {ARSIV}
     for s in SITE:
         for f in (KOK / "kilavuzlar/gib-site" / s).rglob("*.md"):
             with f.open(encoding="utf-8", errors="replace") as h:
                 m = re.search(r'^gib_sayfa: "?([^"\n]+)', h.read(3000), re.M)
             if m and u.urlparse(m[1]).netloc in SITE:
                 say.add(m[1])
-    with cf.ThreadPoolExecutor(8) as ex:
-        for p, s in zip(sorted(say), ex.map(lambda p: curl("-w", "\n%{http_code}", p), sorted(say))):
-            if s[-3:] != "200":
-                hata.append([p, s[-3:]]); continue
-            for h, t in re.findall(r'<a[^>]+href=["\']([^"\']+)["\'][^>]*>(.*?)</a>', s, re.S | re.I):
+    bakilan = set()
+    while say - bakilan:  # ikinci turda ilk turun bulduğu duyuru ve belge listesi sayfaları okunur
+        tur = sorted(say - bakilan); bakilan |= say
+        for p, s in zip(tur, sayfalar(tur)):
+            if len(s) == 3:
+                hata.append([p, s]); continue
+            baslik, govde = duyuru_metni(s) if DUYURU.match(p) else (None, None)
+            if DUYURU.match(p) and not baslik:
+                hata.append([p, "duyuru metni okunamadı"])
+            ek = False
+            for _, h, t in HREF.findall(s):
                 a = u.unquote(u.urljoin(p, html.unescape(h.strip()))).split("#")[0].replace("http://", "https://")
+                if SAYFA.match(a):
+                    say.add(a)
                 if u.urlparse(a).netloc in SITE and UZ.search(a):
-                    ad.setdefault(a, [dy.temiz(t)[:120], p])
-    return ad, hata
+                    t = dy.temiz(t)[:120]; ek = True
+                    ad.setdefault(a, [baslik if baslik and re.search(r"(?i)dokümanı indirmek|^t[ıi]klay[ıi]n[ıi]z\W*$", t) else t, p])
+            if govde and len(govde) > 100 and not ek:  # kısa olanlar yalnızca "tıklayınız" ve tarihten oluşur
+                metin[p] = govde; ad[p] = [baslik, p]
+    if not any(DUYURU.match(p) for p in bakilan):
+        hata.append([ARSIV, "duyuru bağlantısı bulunamadı"])
+    return ad, hata, metin
 
 
-def al(k, bilgi, eski, bitis):
-    """Belgeyi indirir, metne çevirir, yazar; (yol, not) döndürür."""
+def al(k, bilgi, eski, bitis, sayfa=None):
+    """Belgeyi indirir, metne çevirir, yazar; (yol, not) döndürür. sayfa: eki olmayan duyurunun metni."""
+    if sayfa:
+        if dy.liste_mi(sayfa):
+            return None, dy.LISTE_NOTU
+        yol = eski or hedef(k); yol.parent.mkdir(parents=True, exist_ok=True)
+        yol.write_text(f'---\ntur: "GİB belgesi"\nbaslik: {dy.tj(bilgi[0])}\nkaynak: "{k}"\ngib_sayfa: "{k}"\n'
+                       f'donusturme: "sayfa metni"\nalindi: {dt.date.today()}\n---\n\n# {bilgi[0]}\n\n{dy.maskele(sayfa)}\n', encoding="utf-8")
+        return yol.relative_to(KOK).as_posix(), ""
     v = dy.Ag.getir(adres(k)); uz = dy.uzanti(k); yol = eski or hedef(k)
     if uz in ("xls", "xlsx"):
         from office_md import cevir
@@ -136,14 +196,19 @@ def al(k, bilgi, eski, bitis):
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--ocr", type=float, default=10); ap.add_argument("--gecici")
     a = ap.parse_args()
+    bas = time.time()
     with tempfile.TemporaryDirectory() as g:
-        ad, hata = baglantilar(a.gecici or g)
+        ad, hata, metin = baglantilar(a.gecici or g)
+    tarama = time.time()
     ilk = not DURUM.exists()
     liste = {} if ilk else json.loads(DURUM.read_text(encoding="utf-8"))
     with cf.ThreadPoolExecutor(12) as ex:
-        boy = dict(ex.map(lambda k: boyut(k, bool(liste.get(k)) and not k.startswith(KDV)), ad))
+        boy = dict(ex.map(lambda k: boyut(k, bool(liste.get(k)) and not k.startswith(KDV)), [k for k in ad if k not in metin]))
+    boy.update((k, len(t)) for k, t in metin.items())
+    olcum = time.time()
     dep = depodaki(); bitis = time.time() + a.ocr * 60
     o = {"ilk_calisma": ilk, "baglanti": len(ad), "kdv_rehberi": sum(k.startswith(KDV) for k in ad),
+         "okc_duyurusu_metinli": len(metin),
          "yeni": [], "degisen": [], "yalniz_baglanti": [], "bozuk_baglanti": 0, "hata": hata}
     for k in ad:
         n = boy[k]
@@ -160,9 +225,13 @@ def main():
         if re.search(r"\.(zip|rar)$", k, re.I):
             o["yalniz_baglanti"].append([ad[k][0], adres(k), "paket"]); liste[k] = n; continue
         try:
-            y, notu = al(k, ad[k], yol, bitis)
+            y, notu = al(k, ad[k], yol, bitis, metin.get(k))
         except Exception as e:
-            hata.append([k, str(e)[:150]]); continue
+            if re.search(r"HTTP Error 40[04]", str(e)):  # GİB'de ölü bağlantı
+                o["bozuk_baglanti"] += 1
+            else:
+                hata.append([k, str(e)[:150]])
+            continue
         liste[k] = n
         if y:
             o["yeni" if yeni else "degisen"].append([ad[k][0], y, adres(k), notu])
@@ -170,6 +239,7 @@ def main():
             o["yalniz_baglanti"].append([ad[k][0], adres(k), notu])
     DURUM.parent.mkdir(exist_ok=True)
     DURUM.write_text(json.dumps(liste, ensure_ascii=False, indent=0, sort_keys=True) + "\n", encoding="utf-8")
+    o["sure_sn"] = {"tarama": round(tarama - bas), "boyut": round(olcum - tarama), "belge": round(time.time() - olcum)}
     print(json.dumps(o, ensure_ascii=False))
 
 

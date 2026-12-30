@@ -150,7 +150,7 @@ def baglantilar(gecici):
                     say.add(a)
                 if u.urlparse(a).netloc in SITE and UZ.search(a):
                     t = dy.temiz(t)[:120]; ek = True
-                    ad.setdefault(a, [baslik if baslik and "dokümanı indirmek" in t else t, p])
+                    ad.setdefault(a, [baslik if baslik and re.search(r"(?i)dokümanı indirmek|^t[ıi]klay[ıi]n[ıi]z\W*$", t) else t, p])
             if govde and len(govde) > 100 and not ek:  # kısa olanlar yalnızca "tıklayınız" ve tarihten oluşur
                 metin[p] = govde; ad[p] = [baslik, p]
     if not any(DUYURU.match(p) for p in bakilan):

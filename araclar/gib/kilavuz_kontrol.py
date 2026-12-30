@@ -32,7 +32,25 @@ KDV = "arsiv/fileadmin/kdv_iade/"
 
 
 def curl(*a):
-    return subprocess.run(["curl", "-sSL", "-m", "40", "--retry", "3", "-A", dy.UA, *a], capture_output=True).stdout.decode("utf-8", "replace")
+    return subprocess.run(["curl", "-sSL", "-m", "40", "--retry", "3", "--retry-all-errors", "-A", dy.UA, *a], capture_output=True).stdout.decode("utf-8", "replace")
+
+
+def sayfalar(liste):
+    """Sayfaları okur, liste sırasıyla HTML ya da hata kodu (3 haneli metin) verir. GİB siteleri art arda isteklerde
+    bağlantıyı sıfırladığı için okunamayanlar giderek daha seyrek ve daha az koşutlukla yeniden istenir."""
+    def tek(p):
+        r = subprocess.run(["curl", "-sSL", "-m", "40", "-A", dy.UA, "-w", "\n%{http_code}", p], capture_output=True)
+        t = r.stdout.decode("utf-8", "replace")
+        return t[:-4] if r.returncode == 0 and t[-3:] == "200" else "000" if r.returncode else t[-3:]
+    son = {}
+    for bekle, kosut in ((0, 4), (5, 2), (15, 2), (30, 1), (45, 1)):
+        kalan = [p for p in liste if son.get(p, "000") in ("000", "429", "500", "502", "503", "504")]
+        if not kalan:
+            break
+        time.sleep(bekle)
+        with cf.ThreadPoolExecutor(kosut) as ex:
+            son.update(zip(kalan, ex.map(tek, kalan)))
+    return [son[p] for p in liste]
 
 
 def adres(k):
@@ -117,27 +135,26 @@ def baglantilar(gecici):
             if m and u.urlparse(m[1]).netloc in SITE:
                 say.add(m[1])
     bakilan = set()
-    with cf.ThreadPoolExecutor(8) as ex:
-        while say - bakilan:  # ikinci turda ilk turun bulduğu duyuru ve belge listesi sayfaları okunur
-            tur = sorted(say - bakilan); bakilan |= say
-            for p, s in zip(tur, ex.map(lambda p: curl("-w", "\n%{http_code}", p), tur)):
-                if s[-3:] != "200":
-                    hata.append([p, s[-3:]]); continue
-                baslik, govde = duyuru_metni(s) if DUYURU.match(p) else (None, None)
-                if DUYURU.match(p) and not baslik:
-                    hata.append([p, "duyuru metni okunamadı"])
-                ek = False
-                for _, h, t in HREF.findall(s):
-                    a = u.unquote(u.urljoin(p, html.unescape(h.strip()))).split("#")[0].replace("http://", "https://")
-                    if SAYFA.match(a):
-                        say.add(a)
-                    if u.urlparse(a).netloc in SITE and UZ.search(a):
-                        t = dy.temiz(t)[:120]; ek = True
-                        ad.setdefault(a, [baslik if baslik and "dokümanı indirmek" in t else t, p])
-                if govde and len(govde) > 100 and not ek:  # kısa olanlar yalnızca "tıklayınız" ve tarihten oluşur
-                    metin[p] = govde; ad[p] = [baslik, p]
-        if not any(DUYURU.match(p) for p in bakilan):
-            hata.append([ARSIV, "duyuru bağlantısı bulunamadı"])
+    while say - bakilan:  # ikinci turda ilk turun bulduğu duyuru ve belge listesi sayfaları okunur
+        tur = sorted(say - bakilan); bakilan |= say
+        for p, s in zip(tur, sayfalar(tur)):
+            if len(s) == 3:
+                hata.append([p, s]); continue
+            baslik, govde = duyuru_metni(s) if DUYURU.match(p) else (None, None)
+            if DUYURU.match(p) and not baslik:
+                hata.append([p, "duyuru metni okunamadı"])
+            ek = False
+            for _, h, t in HREF.findall(s):
+                a = u.unquote(u.urljoin(p, html.unescape(h.strip()))).split("#")[0].replace("http://", "https://")
+                if SAYFA.match(a):
+                    say.add(a)
+                if u.urlparse(a).netloc in SITE and UZ.search(a):
+                    t = dy.temiz(t)[:120]; ek = True
+                    ad.setdefault(a, [baslik if baslik and "dokümanı indirmek" in t else t, p])
+            if govde and len(govde) > 100 and not ek:  # kısa olanlar yalnızca "tıklayınız" ve tarihten oluşur
+                metin[p] = govde; ad[p] = [baslik, p]
+    if not any(DUYURU.match(p) for p in bakilan):
+        hata.append([ARSIV, "duyuru bağlantısı bulunamadı"])
     return ad, hata, metin
 
 
@@ -179,13 +196,16 @@ def al(k, bilgi, eski, bitis, sayfa=None):
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--ocr", type=float, default=10); ap.add_argument("--gecici")
     a = ap.parse_args()
+    bas = time.time()
     with tempfile.TemporaryDirectory() as g:
         ad, hata, metin = baglantilar(a.gecici or g)
+    tarama = time.time()
     ilk = not DURUM.exists()
     liste = {} if ilk else json.loads(DURUM.read_text(encoding="utf-8"))
     with cf.ThreadPoolExecutor(12) as ex:
         boy = dict(ex.map(lambda k: boyut(k, bool(liste.get(k)) and not k.startswith(KDV)), [k for k in ad if k not in metin]))
     boy.update((k, len(t)) for k, t in metin.items())
+    olcum = time.time()
     dep = depodaki(); bitis = time.time() + a.ocr * 60
     o = {"ilk_calisma": ilk, "baglanti": len(ad), "kdv_rehberi": sum(k.startswith(KDV) for k in ad),
          "okc_duyurusu_metinli": len(metin),
@@ -207,7 +227,11 @@ def main():
         try:
             y, notu = al(k, ad[k], yol, bitis, metin.get(k))
         except Exception as e:
-            hata.append([k, str(e)[:150]]); continue
+            if re.search(r"HTTP Error 40[04]", str(e)):  # GİB'de ölü bağlantı
+                o["bozuk_baglanti"] += 1
+            else:
+                hata.append([k, str(e)[:150]])
+            continue
         liste[k] = n
         if y:
             o["yeni" if yeni else "degisen"].append([ad[k][0], y, adres(k), notu])
@@ -215,6 +239,7 @@ def main():
             o["yalniz_baglanti"].append([ad[k][0], adres(k), notu])
     DURUM.parent.mkdir(exist_ok=True)
     DURUM.write_text(json.dumps(liste, ensure_ascii=False, indent=0, sort_keys=True) + "\n", encoding="utf-8")
+    o["sure_sn"] = {"tarama": round(tarama - bas), "boyut": round(olcum - tarama), "belge": round(time.time() - olcum)}
     print(json.dumps(o, ensure_ascii=False))
 
 

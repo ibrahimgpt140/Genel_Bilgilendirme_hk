@@ -39,10 +39,12 @@ DUYURU_TURLERI = {1: "mevzuat", 2: "sistem", 3: "sinav-kariyer", 4: "diger"}
 def curl(url, hedef, veri=None):
     if os.path.exists(hedef) and os.path.getsize(hedef) > 0:
         return 200
-    kom = ["curl", "-s", "-L", "--max-time", "90", "-o", hedef, "-w", "%{http_code}"]
+    kom = ["curl", "-s", "-L", "--max-time", "90", "--retry", "4", "--retry-delay", "3", "--retry-all-errors", "-o", hedef, "-w", "%{http_code}"]
     if veri is not None:
         kom += ["-X", "POST", "-H", "Content-Type: application/json", "-d", json.dumps(veri)]
     r = subprocess.run(kom + [url], capture_output=True, text=True)
+    if r.returncode and os.path.exists(hedef):
+        os.remove(hedef)  # yarım inen dosya tam sayılmasın
     try:
         return int(r.stdout)
     except ValueError:

@@ -2,7 +2,7 @@
 
 Kaynak: gib.gov.tr mevzuat. En yeni üstte.
 
-**5 yıl sınırı:** 2021-12-29 tarihinden eski belgeler 5 yılı aşmıştır (⚠ işaretli, 16317 kayıt). GİB'de tarihi girilmemiş özelgeler "? tarihsiz" ile gösterilir.
+**5 yıl sınırı:** 2021-12-30 tarihinden eski belgeler 5 yılı aşmıştır (⚠ işaretli, 16317 kayıt). GİB'de tarihi girilmemiş özelgeler "? tarihsiz" ile gösterilir.
 
 | Tarih | 5 yıl | Sayı | Kanun | Başlık |
 |---|---|---|---|---|

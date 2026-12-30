@@ -2,6 +2,32 @@
 
 `araclar/mevzuat/mevzuat_tara.py` her çalıştığında değişen ve yeni eklenen kayıtları buraya yazar (en yeni üstte).
 
+## 30.12.2026 (değişen metin)
+
+**Değişen (5)**
+
+- `yonetmelikler/tum/kurum/1998/4847-hasta-haklari-yonetmeligi.txt` (Metin, +8698 karakter)
+- `yonetmelikler/tum/kurum/2005/7530-oda-ve-borsa-uyelerine-verilecek-disiplin-ve-para-cezalari-ile-disipli.txt` (Metin, +77 karakter)
+- `yonetmelikler/tum/kurum/2005/8104-turkiye-odalar-ve-borsalar-birligi-ile-odalar-ve-borsalar-organ-seciml.txt` (Metin, +333 karakter)
+- `yonetmelikler/tum/kurum/2005/9410-turkiye-odalar-ve-borsalar-birligi-genel-kurul-calisma-esaslari-yonetm.txt` (Metin, +394 karakter)
+- `tebligler/ilgili/gumruk-ihracat/21333-gumruk-musavirligi-ve-yetkilendirilmis-gumruk-musavirligi-asgari-ucret.txt` (Metin, +70 karakter)
+
+## 30.12.2026 (guncelle)
+
+**Yeni (11)**
+
+- Cumhurbaşkanı Kararı 12173 — KAMU KURUM VE KURULUŞLARININ ÜRETTİKLERİ BAZI MAL VE HİZMETLERDEN ÜCRETSİZ VEYA İNDİRİMLİ OLARAK FAYDALANACAKLARIN TESPİTİNE İLİŞKİN KARAR (KARAR SAYISI: 12173) (RG 30.12.2026) → `cumhurbaskanligi/kararlar/2026/12173-kamu-kurum-ve-kuruluslarinin-urettikleri-bazi-mal-ve-hizmetlerden-ucre.txt`
+- Cumhurbaşkanı Kararı 12172 — 30/5/1985 TARİHLİ VE 3212 SAYILI KANUN KAPSAMINDA 2027 YILINDA ANLAŞMA AKDEDİLMEKSİZİN VERİLEBİLECEK MAL VEYA HİZMETLERİN PARASAL LİMİTİ İLE CİNSİNİN BELİRLENMESİNE İLİŞKİN KARAR (KARAR SAYISI: 12172) (RG 30.12.2026) → `cumhurbaskanligi/kararlar/2026/12172-30-5-1985-tarihli-ve-3212-sayili-kanun-kapsaminda-2027-yilinda-anlasma.txt`
+- Cumhurbaşkanı Kararı 12171 — TİCARİ İTHALAT MAKSADI DIŞINDA YURT DIŞINDAN GETİRİLECEK TELEVİZYON, RADYO, VİDEO VE BİRLEŞİK CİHAZLAR İLE GÖRSEL VE/VEYA İŞİTSEL YAYINLARI ALABİLEN DİĞER CİHAZLARDAN 2027 YILINDA ALINACAK MAKTU ÜCRETLERİN, 23/12/2019 TARİHLİ VE 1841 SAYILI CUMHURBAŞKANI KARARINDA YER ALDIĞI ŞEKİLDE TESPİT EDİLMESİ HAKKINDA KARAR (KARAR SAYISI: 12171) (RG 30.12.2026) → `cumhurbaskanligi/kararlar/2026/12171-ticari-ithalat-maksadi-disinda-yurt-disindan-getirilecek-televizyon-ra.txt`
+- Tebliğ 47472 — 2027 YILI SERBEST MUHASEBECİLİK, SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK VE YEMİNLİ MALİ MÜŞAVİRLİK ASGARİ ÜCRET TARİFESİ (RG 30.12.2026) → `tebligler/ilgili/3568-meslek/47472-2027-yili-serbest-muhasebecilik-serbest-muhasebeci-mali-musavirlik-ve.txt`
+- Tebliğ (diğer) 47471 — 2920 SAYILI TÜRK SİVİL HAVACILIK KANUNU UYARINCA VERİLECEK İDARİ PARA CEZALARINA İLİŞKİN TEBLİĞ (2027/1) (RG 30.12.2026) → `tebligler/tum/2026/47471-2920-sayili-turk-sivil-havacilik-kanunu-uyarinca-verilecek-idari-para.txt`
+- Tebliğ (diğer) 47470 — 5627 SAYILI ENERJİ VERİMLİLİĞİ KANUNUNUN 10 UNCU MADDESİNE GÖRE 2027 YILINDA UYGULANACAK OLAN İDARİ PARA CEZALARINA İLİŞKİN TEBLİĞ (SIRA NUMARASI: 2027/2) (RG 30.12.2026) → `tebligler/tum/2026/47470-5627-sayili-enerji-verimliligi-kanununun-10-uncu-maddesine-gore-2027-y.txt`
+- Tebliğ (diğer) 47469 — YETKİ BELGESİ VE SERTİFİKA BEDELLERİ HAKKINDA TEBLİĞ (SIRA NUMARASI: 2027/1) (RG 30.12.2026) → `tebligler/tum/2026/47469-yetki-belgesi-ve-sertifika-bedelleri-hakkinda-teblig-sira-numarasi-202.txt`
+- Tebliğ (diğer) 47468 — SİVİL HAVACILIK GENEL MÜDÜRLÜĞÜ TARAFINDAN VERİLECEK İDARİ PARA CEZALARI HAKKINDA YÖNETMELİKTE YER ALAN İDARİ PARA CEZALARININ YENİDEN DEĞERLENDİRİLMESİNE İLİŞKİN TEBLİĞ (2027/2) (RG 30.12.2026) → `tebligler/tum/2026/47468-sivil-havacilik-genel-mudurlugu-tarafindan-verilecek-idari-para-cezala.txt`
+- Tebliğ (diğer) 47467 — 7552 SAYILI İKLİM KANUNU UYARINCA UYGULANACAK İDARİ PARA CEZALARINA İLİŞKİN TEBLİĞ (2027/1) (RG 30.12.2026) → `tebligler/tum/2026/47467-7552-sayili-iklim-kanunu-uyarinca-uygulanacak-idari-para-cezalarina-il.txt`
+- Tebliğ (diğer) 47466 — 2027 YILI HELAL AKREDİTASYON KURUMU İDARİ PARA CEZALARININ YENİDEN DEĞERLEMESİNE İLİŞKİN TEBLİĞ (RG 30.12.2026) → `tebligler/tum/2026/47466-2027-yili-helal-akreditasyon-kurumu-idari-para-cezalarinin-yeniden-deg.txt`
+- Kurum yönetmeliği (diğer) 47465 — TAŞINMAZ DEĞERLEME RAPORU VERİLERİNİN TAPU VE KADASTRO GENEL MÜDÜRLÜĞÜNE ELEKTRONİK ORTAMDA GÖNDERİLMESİNE İLİŞKİN YÖNETMELİK (RG 30.12.2026) → `yonetmelikler/tum/kurum/2026/47465-tasinmaz-degerleme-raporu-verilerinin-tapu-ve-kadastro-genel-mudurlugu.txt`
+
 ## 29.12.2026 (değişen metin)
 
 **Değişen (2)**

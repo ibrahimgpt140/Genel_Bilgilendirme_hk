@@ -6,15 +6,13 @@ tarih: 2025-01-03
 sayi: "32771"
 kanun: "3568 SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK VE YEMİNLİ MALİ MÜŞAVİRLİK KANUNU (*)"
 kaynak: https://gib.gov.tr/mevzuat/kanun/444/teblig/10637
-gib_guncelleme: 2025-12-29T09:58:12
-alindi: 2026-11-23
+gib_guncelleme: 2026-12-30T09:29:39
+alindi: 2026-12-30
 ---
 
 # 2025 YILI SERBEST MUHASEBECİLİK, SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK VE YEMİNLİ MALİ MÜŞAVİRLİK ASGARİ ÜCRET TARİFESİ
 
 **İlgili maddeler:** Madde 46 Ücret
-
-**Ekler:** <https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=MEVZUAT_TEBLIGLER/UNIVERSAL/2025/3568_Teblig_2026Tarife_Ek.pdf>
 
 Konu
 

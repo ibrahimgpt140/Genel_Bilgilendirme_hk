@@ -16,6 +16,7 @@ Her klasörde `README.md` (kaynak, yayım tarihi, bilinmesi gerekenler) ve `tam-
 | `3568-gt-41/` | 3568 sayılı Kanun Genel Tebliği (Sıra No: 41) | RG 23.02.2007 |
 | `e-ymm-rapor-gt-1/` | YMM Tasdik Raporlarının Elektronik Ortamda Gönderilmesi Hakkında Genel Tebliğ (Sıra No: 1) | RG 01.06.2019 |
 | `ymm-karsit-inceleme-elektronik/` | YMM Tasdik Raporlarına Eklenen Karşıt İnceleme Tutanaklarının Elektronik Ortamda Gönderilmesi Hakkında Tebliğ | RG 24.12.2025 |
+| `2027-asgari-ucret-tarifesi/` | 2027 Yılı SM, SMMM ve YMM Asgari Ücret Tarifesi (yürürlük 1/1/2027) | RG 30.12.2026 |
 | `2026-asgari-ucret-tarifesi/` | 2026 Yılı SM, SMMM ve YMM Asgari Ücret Tarifesi | RG 17.12.2025 |
 | `ymm-sozlesme-bildirim-elektronik/` | YMM'lerin Tasdik Sözleşmelerine İlişkin Bildirimlerinin ve Sürekli Bilgi Verme Yükümlülüklerinin Elektronik Ortamda Yerine Getirilmesi Hakkında Tebliğ | RG 06.02.2008 |
 | `ihracat-damga-harc-istisnasi/` | İhracat ve Diğer Döviz Kazandırıcı Faaliyetlerde Damga Vergisi ve Harç İstisnası Uygulama Genel Tebliği | RG 18.05.2017 |

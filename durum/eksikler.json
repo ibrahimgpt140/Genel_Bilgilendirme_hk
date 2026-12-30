@@ -1,1 +1,8 @@
-[]
+[
+ {
+  "tarih": "2026-12-30",
+  "kaynak": "kilavuz",
+  "adres": "https://gib.gov.tr/api/gibportal/duyuru/listPublish?page=1&size=1000",
+  "neden": "gib.gov.tr bağlantıyı sıfırladı; araclar/gib/envanter.py duyuru listesini yeniden denemediği için kilavuz_kontrol.py iki kontrolde de durdu"
+ }
+]

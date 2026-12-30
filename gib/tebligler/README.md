@@ -1,9 +1,10 @@
-# GİB Tebliğ dizini (2502 kayıt)
+# GİB Tebliğ dizini (2503 kayıt)
 
 Kaynak: gib.gov.tr mevzuat. En yeni üstte.
 
 | Tarih | Sayı | Kanun | Başlık |
 |---|---|---|---|
+| 2026-12-30 | 33476 | 3568 SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK VE YEMİNLİ MALİ MÜŞAVİRLİK KANUNU (*) | [2027 YILI SERBEST MUHASEBECİLİK, SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK VE YEMİNLİ MALİ MÜŞAVİRLİK ASGARİ ÜCRET TARİFESİ](11961-2027-yili-serbest-muhasebecilik-serbest-muhasebeci-mali-musavirlik-ve.md) |
 | 2026-12-18 | 33464 | 193 GELİR VERGİSİ KANUNU | [336 SERİ NOLU GELİR VERGİSİ GENEL TEBLİĞİ (SERİ NO: 309)’NDE DEĞİŞİKLİK  YAPILMASINA DAİR TEBLİĞ](11926-336-seri-nolu-gelir-vergisi-genel-tebligi-seri-no-309-nde-degisiklik-y.md) |
 | 2026-12-16 | 33462 | 213 VERGİ USUL KANUNU | [601 SIRA NOLU VERGİ USUL KANUNU GENEL TEBLİĞİ (SIRA NO: 465)’NDE DEĞİŞİKLİK YAPILMASINA DAİR TEBLİĞ](11925-601-sira-nolu-vergi-usul-kanunu-genel-tebligi-sira-no-465-nde-degisikl.md) |
 | 2026-12-16 | 33462 | 213 VERGİ USUL KANUNU | [600 SIRA NOLU VERGİ USUL KANUNU GENEL TEBLİĞİ (SIRA NO: 435)’NDE DEĞİŞİKLİK YAPILMASINA DAİR TEBLİĞ](11924-600-sira-nolu-vergi-usul-kanunu-genel-tebligi-sira-no-435-nde-degisikl.md) |

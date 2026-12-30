@@ -1,5 +1,9 @@
 # GİB mevzuat değişiklik günlüğü
 
+## 2026-12-30 taraması (1 yeni/güncellenen)
+
+- **Tebliğ** 2026-12-30 — [2027 YILI SERBEST MUHASEBECİLİK, SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK VE YEMİNLİ MALİ MÜŞAVİRLİK ASGARİ ÜCRET TARİFESİ](tebligler/11961-2027-yili-serbest-muhasebecilik-serbest-muhasebeci-mali-musavirlik-ve.md)
+
 ## 2026-12-29 taraması (0 yeni/güncellenen)
 
 

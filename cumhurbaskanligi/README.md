@@ -7,13 +7,16 @@ kullanmadan önce resmî metinle teyit ediniz.
 | Klasör | İçerik | Dosya |
 |---|---|---|
 | `kararnameler/` | Cumhurbaşkanlığı Kararnameleri, işlenmiş güncel metin (her gün değişiklik kontrolü) | 33 |
-| `kararlar/<yıl>/` | Cumhurbaşkanı Kararları, PDF'ten çıkarılan metin (yeni kararlar her gün, değişiklik kontrolü haftalık) | 4440 |
+| `kararlar/<yıl>/` | Cumhurbaşkanı Kararları, PDF'ten çıkarılan metin (yeni kararlar her gün, değişiklik kontrolü haftalık) | 4443 |
 | `genelgeler/<yıl>/` | Cumhurbaşkanlığı Genelgeleri, PDF'ten çıkarılan metin | 163 |
 
 ## Cumhurbaşkanı Kararları dizini (en yeni önce)
 
 | RG tarihi | Sayı | Karar | Dosya |
 |---|---|---|---|
+| 30.12.2026 | 12173 | KAMU KURUM VE KURULUŞLARININ ÜRETTİKLERİ BAZI MAL VE HİZMETLERDEN ÜCRETSİZ VEYA İNDİRİMLİ OLARAK FAYDALANACAKLARIN TESPİTİNE İLİŞKİN KARAR (KARAR SAYISI: 12173) | `kararlar/2026/12173-kamu-kurum-ve-kuruluslarinin-urettikleri-bazi-mal-ve-hizmetlerden-ucre.txt` |
+| 30.12.2026 | 12172 | 30/5/1985 TARİHLİ VE 3212 SAYILI KANUN KAPSAMINDA 2027 YILINDA ANLAŞMA AKDEDİLMEKSİZİN VERİLEBİLECEK MAL VEYA HİZMETLERİN PARASAL LİMİTİ İLE CİNSİNİN BELİRLENME | `kararlar/2026/12172-30-5-1985-tarihli-ve-3212-sayili-kanun-kapsaminda-2027-yilinda-anlasma.txt` |
+| 30.12.2026 | 12171 | TİCARİ İTHALAT MAKSADI DIŞINDA YURT DIŞINDAN GETİRİLECEK TELEVİZYON, RADYO, VİDEO VE BİRLEŞİK CİHAZLAR İLE GÖRSEL VE/VEYA İŞİTSEL YAYINLARI ALABİLEN DİĞER CİHAZ | `kararlar/2026/12171-ticari-ithalat-maksadi-disinda-yurt-disindan-getirilecek-televizyon-ra.txt` |
 | 26.12.2026 | 12170 | İZMİR İLİNDE YÜRÜTÜLECEK KENTSEL DÖNÜŞÜM UYGULAMALARI KAPSAMINDA YAPIM İÇİN YARDIM VERİLMESİNE İLİŞKİN KARAR (KARAR SAYISI: 12170) | `kararlar/2026/12170-izmir-ilinde-yurutulecek-kentsel-donusum-uygulamalari-kapsaminda-yapim.txt` |
 | 25.12.2026 | 12157 | İSTANBUL İLİ, FATİH İLÇESİ SINIRLARI İÇERİSİNDE BULUNAN VE EKLİ KROKİ İLE LİSTELERDE SINIR, KOORDİNAT İLE ADA NUMARALARI GÖSTERİLEN TAŞINMAZLARIN, BAZI ALANLARI | `kararlar/2026/12157-istanbul-ili-fatih-ilcesi-sinirlari-icerisinde-bulunan-ve-ekli-kroki-i.txt` |
 | 25.12.2026 | 12156 | İZMİR İLİNDE BULUNAN BAZI YERLERDE ARAZİ TOPLULAŞTIRMASI VE TARLA İÇİ GELİŞTİRME HİZMETLERİ YAPILMASI HAKKINDA KARAR (KARAR SAYISI: 12156) | `kararlar/2026/12156-izmir-ilinde-bulunan-bazi-yerlerde-arazi-toplulastirmasi-ve-tarla-ici.txt` |

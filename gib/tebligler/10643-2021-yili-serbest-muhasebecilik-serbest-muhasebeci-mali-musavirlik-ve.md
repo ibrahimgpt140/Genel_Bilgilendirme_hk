@@ -6,15 +6,13 @@ tarih: 2020-12-31
 sayi: "31351 (5. Mükerrer)"
 kanun: "3568 SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK VE YEMİNLİ MALİ MÜŞAVİRLİK KANUNU (*)"
 kaynak: https://gib.gov.tr/mevzuat/kanun/444/teblig/10643
-gib_guncelleme: 2025-12-29T09:55:58
-alindi: 2026-11-23
+gib_guncelleme: 2026-12-30T09:33:23
+alindi: 2026-12-30
 ---
 
 # 2021 YILI SERBEST MUHASEBECİLİK, SERBEST MUHASEBECİ  MALİ MÜŞAVİRLİK VE YEMİNLİ MALİ MÜŞAVİRLİK  ASGARİ ÜCRET TARİFESİ
 
 **İlgili maddeler:** Madde 46 Ücret
-
-**Ekler:** <https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=MEVZUAT_TEBLIGLER/UNIVERSAL/2025/3568_Teblig_2026Tarife_Ek.pdf>
 
 Konu
 

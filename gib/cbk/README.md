@@ -1,9 +1,13 @@
-# GİB Cumhurbaşkanı Kararı dizini (252 kayıt)
+# GİB Cumhurbaşkanı Kararı dizini (256 kayıt)
 
 Kaynak: gib.gov.tr mevzuat. En yeni üstte.
 
 | Tarih | Sayı | Kanun | Başlık |
 |---|---|---|---|
+| 2026-12-31 | 12186 | 4760 ÖZEL TÜKETİM VERGİSİ KANUNU | [4760 Sayılı Özel Tüketim Vergisi Kanununa Ekli (I) Sayılı Listede Yer Alan Mallar İçin Belirlenen Maktu Vergi Tutarları Hakkında Aynı Kanunun 12 nci Maddesinin (5) Numaralı Fıkrası Hükmünün 2027 Yılı Ocak-Haziran Döneminde Uygulanmamasına Dair Karar (Karar Sayısı: 12186)](512-4760-sayili-ozel-tuketim-vergisi-kanununa-ekli-i-sayili-listede-yer-al.md) |
+| 2026-12-31 | 12188 | 5520 KURUMLAR VERGİSİ KANUNU | [5520 Sayılı Kurumlar Vergisi Kanununun 5 inci Maddesinin Birinci Fıkrasının (e) Bendinde Yer Alan İstisna Oranının Değiştirilmesi Hakkında Karar (Karar Sayısı: 12188)](510-5520-sayili-kurumlar-vergisi-kanununun-5-inci-maddesinin-birinci-fikra.md) |
+| 2026-12-31 | 12187 | 193 GELİR VERGİSİ KANUNU | [193 Sayılı Gelir Vergisi Kanununun Geçici 67 nci Maddesinde Yer Alan Tevkifat Oranları Hakkında Karar (Karar Sayısı: 12187)](509-193-sayili-gelir-vergisi-kanununun-gecici-67-nci-maddesinde-yer-alan-t.md) |
+| 2026-12-31 | 12185 | 4760 ÖZEL TÜKETİM VERGİSİ KANUNU | [4760 Sayılı Özel Tüketim Vergisi Kanununa Ekli (III) Sayılı Listenin (B) Cetvelinde Yer Alan Bazı Mallara Uygulanan Özel Tüketim Vergisi Oranları ve Maktu Vergi Tutarlarının Yeniden Belirlenmesi Hakkında Karar (Karar Sayısı: 12185)](511-4760-sayili-ozel-tuketim-vergisi-kanununa-ekli-iii-sayili-listenin-b-c.md) |
 | 2026-12-24 | 12142 | 4736 KAMU KURUM VE KURULUŞLARININ ÜRETTİKLERİ MAL VE HİZMET TARİFELERİ İLE BAZI KANUNLARDA DEĞİŞİKLİK YAPILMASI HAKKINDA KANUN | [8/1/2002 Tarihli ve 4736 Sayılı Kanunun 1 inci Maddesinin Birinci Fıkrası Hükmünden Muaf Tutulacakların Tespitine Dair 28/1/2002 Tarihli ve 2002/3654 Sayılı Bakanlar Kurulu Kararında Değişiklik Yapılması Hakkında Karar (Karar Sayısı: 12142)](476-8-1-2002-tarihli-ve-4736-sayili-kanunun-1-inci-maddesinin-birinci-fikr.md) |
 | 2026-12-24 | 12144 | 3065 KATMA DEĞER VERGİSİ KANUNU | [Hasılat Esaslı Vergilendirme Usulü Uygulanacak Sektör ve Vergi Oranı Hakkında Karar (Karar Sayısı: 12144)](475-hasilat-esasli-vergilendirme-usulu-uygulanacak-sektor-ve-vergi-orani-h.md) |
 | 2026-12-16 | 12131 | 4760 ÖZEL TÜKETİM VERGİSİ KANUNU | [Bazı Mallara Uygulanan Özel Tüketim Vergisi Tutarlarının Yeniden Belirlenmesi Hakkında Karar (Karar Sayısı: 12131)](474-bazi-mallara-uygulanan-ozel-tuketim-vergisi-tutarlarinin-yeniden-belir.md) |

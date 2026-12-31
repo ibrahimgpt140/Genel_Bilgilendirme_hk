@@ -1,4 +1,4 @@
-# Sosyal Güvenlik Kurumu (SGK) duyuruları (2747 kayıt)
+# Sosyal Güvenlik Kurumu (SGK) duyuruları (2749 kayıt)
 
 Bu dizini `araclar/gib/duyuru_tara.py` üretir; elle değiştirmeyiniz. En yeni üsttedir.
 
@@ -6,7 +6,7 @@ Kişi veya mükellef bilgisi içerebilecek 28 satış, ihale ve ilanen tebliğ d
 
 | Yıl | Kayıt |
 |---|---|
-| [2026](#2026) | 163 |
+| [2026](#2026) | 165 |
 | [2025](#2025) | 164 |
 | [2024](#2024) | 211 |
 | [2023](#2023) | 181 |
@@ -27,7 +27,9 @@ Kişi veya mükellef bilgisi içerebilecek 28 satış, ihale ve ilanen tebliğ d
 
 | Tarih | Başlık |
 |---|---|
+| 2026-12-30 | [Kpss-2026/2 Yerleştirme Sonuçlarına Göre Kurumumuza 657 Sayılı Kanun’un 4/B Maddesine Göre Sözleşmeli Olarak Yerleşen Adaylardan İstenen Belgelere İlişkin Duyuru](2026/2026-12-30-kpss-2026-2-yerlestirme-sonuclarina-gore-kurumumuza-657-sayi.md) |
 | 2026-12-30 | [KPSS 2026/2 Yerleştirme Sonuçlarına Göre Kurumumuz Kadrolarına Yerleşen Adaylardan İstenen Belgelere İlişkin Duyuru](2026/2026-12-30-kpss-2026-2-yerlestirme-sonuclarina-gore-kurumumuz-kadrolari.md) |
+| 2026-12-30 | [Bedeli Ödenecek İlaçlar Listesinde Yapılan Düzenlemeler Hakkında Duyuru 2027/01](2026/2026-12-30-bedeli-odenecek-ilaclar-listesinde-yapilan-duzenlemeler-hakk.md) |
 | 2026-12-25 | [Sosyal Güvenlik Kurumu ile Resmî Kurumlar/Resmi Sağlık Kurumları Arasında Ismarlama Protez Ve Ortez Temininine İlişkin Sözleşme Hakkında](2026/2026-12-25-sosyal-guvenlik-kurumu-ile-resmi-kurumlar-resmi-saglik-kurum.md) |
 | 2026-12-25 | [Sosyal Güvenlik Kurumu 2027 Yılı Tıbbi Malzeme Sözleşmeleri Hakkında](2026/2026-12-25-sosyal-guvenlik-kurumu-2027-yili-tibbi-malzeme-sozlesmeleri.md) |
 | 2026-12-25 | [2026/2. Dönem Tıbbi Ve Ekonomik Değerlendirme Komisyonu Kararlarına İstinaden Bedeli Ödenecek İlaçlar Listesinde Yapılan Düzenlemeler Hakkında Duyuru](2026/2026-12-25-2026-2-donem-tibbi-ve-ekonomik-degerlendirme-komisyonu-karar.md) |

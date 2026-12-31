@@ -2,6 +2,37 @@
 
 `araclar/mevzuat/mevzuat_tara.py` her çalıştığında değişen ve yeni eklenen kayıtları buraya yazar (en yeni üstte).
 
+## 31.12.2026 (değişen metin)
+
+**Değişen (5)**
+
+- `yonetmelikler/tum/kurum/2013/18493-isyerlerinde-acil-durumlar-hakkinda-yonetmelik.txt` (Metin, +3544 karakter)
+- `yonetmelikler/tum/kurum/2018/24407-otomotiv-urunlerine-iliskin-piyasa-gozetimi-ve-denetimi-yonetmeligi.txt` (Metin, +598 karakter)
+- `yonetmelikler/ilgili/ttk-ticaret/36119-elektrik-dagitim-sirketlerinin-satin-alma-ve-satis-islemleri-uygulama.txt` (Metin, +3706 karakter)
+- `tebligler/ilgili/ithalat-ticaret-politikasi/39126-ithalatta-gozetim-uygulanmasina-iliskin-teblig-teblig-no-2022-1.txt` (Metin, +17 karakter)
+- `sgk/tebligler/17229-sosyal-guvenlik-kurumu-saglik-uygulama-tebligi.txt` (Metin, +42999 karakter)
+
+## 31.12.2026 (temel vergi kanunları)
+
+**Değişen (1)**
+
+- `kanunlar/kvk-5520` (Metin, -9 karakter, bölündü)
+
+## 31.12.2026 (guncelle)
+
+**Yeni (10)**
+
+- Cumhurbaşkanı Kararı 12196 — KUZEY KIBRIS TÜRK CUMHURİYETİ?NE YAPILACAK YOLCULUKLARDA VERİLECEK GÜNDELİKLERE DAİR KARAR İLE YURTDIŞI GÜNDELİKLERİNE DAİR KARAR (KARAR SAYISI: 12196) (RG 31.12.2026) → `cumhurbaskanligi/kararlar/2026/12196-kuzey-kibris-turk-cumhuriyeti-ne-yapilacak-yolculuklarda-verilecek-gun.txt`
+- Cumhurbaşkanı Kararı 12195 — KIRSAL KALKINMA DESTEKLERİNE İLİŞKİN KARAR (KARAR SAYISI: 12195) (RG 31.12.2026) → `cumhurbaskanligi/kararlar/2026/12195-kirsal-kalkinma-desteklerine-iliskin-karar-karar-sayisi-12195.txt`
+- Cumhurbaşkanı Kararı 12194 — BİRLEŞMİŞ MİLLETLER GÜVENLİK KONSEYİNİN 1267 (1999), 1988 (2011), 1989 (2011) VE 2253 (2015) SAYILI KARARLARIYLA LİSTELENEN KİŞİ, KURULUŞ VEYA ORGANİZASYONLARIN TASARRUFUNDA BULUNAN MALVARLIĞININ DONDURULMASI HAKKINDAKİ 30/9/2013 TARİHLİ VE 2013/5428 SAYILI BAKANLAR KURULU KARARININ EKİ (1) SAYILI LİSTEDE DEĞİŞİKLİK YAPILMASINA İLİŞKİN KARAR (KARAR SAYISI: 12194) (RG 31.12.2026) → `cumhurbaskanligi/kararlar/2026/12194-birlesmis-milletler-guvenlik-konseyinin-1267-1999-1988-2011-1989-2011.txt`
+- Cumhurbaşkanı Kararı 12191 — ZİRAAT KATILIM BANKASI A.Ş. TARAFINDAN TARIMSAL ÜRETİME DAİR HAZİNE KÂR PAYI DESTEKLİ YATIRIM VE İŞLETME FİNANSMANI KULLANDIRILMASINA İLİŞKİN KARAR (KARAR SAYISI: 12191) (RG 31.12.2026) → `cumhurbaskanligi/kararlar/2026/12191-ziraat-katilim-bankasi-a-s-tarafindan-tarimsal-uretime-dair-hazine-kar.txt`
+- Cumhurbaşkanı Kararı 12190 — T.C. ZİRAAT BANKASI A.Ş. VE TARIM KREDİ KOOPERATİFLERİNCE TARIMSAL ÜRETİME DAİR HAZİNE FAİZ DESTEKLİ YATIRIM VE İŞLETME KREDİSİ KULLANDIRILMASINA İLİŞKİN KARAR (KARAR SAYISI: 12190) (RG 31.12.2026) → `cumhurbaskanligi/kararlar/2026/12190-t-c-ziraat-bankasi-a-s-ve-tarim-kredi-kooperatiflerince-tarimsal-ureti.txt`
+- Cumhurbaşkanı Kararı 12189 — TEKNOLOJİ GELİŞTİRME BÖLGELERİ İLE AR-GE VEYA TASARIM MERKEZLERİNDE ÇALIŞAN PERSONELİN GELİR VERGİSİ STOPAJI TEŞVİKİNE KONU EDİLMEK ÜZERE SÖZ KONUSU BÖLGE VE MERKEZLER DIŞINDA GEÇİREBİLECEKLERİ SÜRELER HAKKINDA KARAR (KARAR SAYISI: 12189) (RG 31.12.2026) → `cumhurbaskanligi/kararlar/2026/12189-teknoloji-gelistirme-bolgeleri-ile-ar-ge-veya-tasarim-merkezlerinde-ca.txt`
+- Cumhurbaşkanı Kararı 12188 — 5520 SAYILI KURUMLAR VERGİSİ KANUNUNUN 5 İNCİ MADDESİNİN BİRİNCİ FIKRASININ (E) BENDİNDE YER ALAN İSTİSNA ORANININ DEĞİŞTİRİLMESİ HAKKINDA KARAR (KARAR SAYISI: 12188) (RG 31.12.2026) → `cumhurbaskanligi/kararlar/2026/12188-5520-sayili-kurumlar-vergisi-kanununun-5-inci-maddesinin-birinci-fikra.txt`
+- Cumhurbaşkanı Kararı 12187 — 193 SAYILI GELİR VERGİSİ KANUNUNUN GEÇİCİ 67 NCİ MADDESİNDE YER ALAN TEVKİFAT ORANLARI HAKKINDA KARAR (KARAR SAYISI: 12187) (RG 31.12.2026) → `cumhurbaskanligi/kararlar/2026/12187-193-sayili-gelir-vergisi-kanununun-gecici-67-nci-maddesinde-yer-alan-t.txt`
+- Cumhurbaşkanı Kararı 12174 — İSTATİSTİK POZİSYONLARINA BÖLÜNMÜŞ TÜRK GÜMRÜK TARİFE CETVELİ (KARAR SAYISI: 12174) (RG 30.12.2026) → `cumhurbaskanligi/kararlar/2026/12174-istatistik-pozisyonlarina-bolunmus-turk-gumruk-tarife-cetveli-karar-sa.txt`
+- Tebliğ (diğer) 47473 — HUKUK MUHAKEMELERİ KANUNU HAKEM ÜCRET TARİFESİ (RG 31.12.2026) → `tebligler/tum/2026/47473-hukuk-muhakemeleri-kanunu-hakem-ucret-tarifesi.txt`
+
 ## 30.12.2026 (değişen metin)
 
 **Değişen (5)**

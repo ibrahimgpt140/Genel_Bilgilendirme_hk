@@ -1,4 +1,4 @@
-# Gelir İdaresi Başkanlığı (GİB) duyuruları (3696 kayıt)
+# Gelir İdaresi Başkanlığı (GİB) duyuruları (3710 kayıt)
 
 Bu dizini `araclar/gib/duyuru_tara.py` üretir; elle değiştirmeyiniz. En yeni üsttedir.
 
@@ -6,7 +6,7 @@ Kişi veya mükellef bilgisi içerebilecek 0 satış, ihale ve ilanen tebliğ du
 
 | Yıl | Kayıt |
 |---|---|
-| [2026](#2026) | 415 |
+| [2026](#2026) | 429 |
 | [2025](#2025) | 589 |
 | [2024](#2024) | 319 |
 | [2023](#2023) | 313 |
@@ -32,7 +32,21 @@ Kişi veya mükellef bilgisi içerebilecek 0 satış, ihale ve ilanen tebliğ du
 
 | Tarih | Başlık |
 |---|---|
+| 2026-12-31 | [12188 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı](2026/2026-12-31-12188-sayili-cumhurbaskani-karari-resmi-gazete-de-yayimlandi.md) |
+| 2026-12-31 | [12187 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı](2026/2026-12-31-12187-sayili-cumhurbaskani-karari-resmi-gazete-de-yayimlandi.md) |
+| 2026-12-31 | [12186 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı](2026/2026-12-31-12186-sayili-cumhurbaskani-karari-resmi-gazete-de-yayimlandi.md) |
+| 2026-12-31 | [12185 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı](2026/2026-12-31-12185-sayili-cumhurbaskani-karari-resmi-gazete-de-yayimlandi.md) |
+| 2026-12-30 | [İşletme Hesabı Esasından Bilanço (e-Defter) Esasına Geçiş Yapacak Mükelleflere Yönelik İşlemler](2026/2026-12-30-isletme-hesabi-esasindan-bilanco-e-defter-esasina-gecis-yapa.md) |
+| 2026-12-30 | [İşletme Hesabı Esasından Basit Usul Ticari Kazanç Mükellefiyetine Geçiş Yapacak Mükelleflere Yönelik İşlemler](2026/2026-12-30-isletme-hesabi-esasindan-basit-usul-ticari-kazanc-mukellefiy.md) |
+| 2026-12-30 | [Mükelleflerin Sicil Bilgilerindeki Değişikliklere Yönelik İşlemler](2026/2026-12-30-mukelleflerin-sicil-bilgilerindeki-degisikliklere-yonelik-is.md) |
+| 2026-12-30 | [Entegratör Firmaları Aracılığı İşlem Yapacak Mükelleflere İlişkin Karşılama Ekranına Yönelik İşlemler](2026/2026-12-30-entegrator-firmalari-araciligi-islem-yapacak-mukelleflere-il.md) |
+| 2026-12-30 | [Bilanço Esasından Defter- Beyan Sisteminde İlk Defa İşletme Hesabı Esasına Geçiş Yapacak Mükelleflere Yönelik İşlemler](2026/2026-12-30-bilanco-esasindan-defter-beyan-sisteminde-ilk-defa-isletme-h.md) |
+| 2026-12-30 | [Basit Usul Ticari Kazanç Mükellefiyetinden İşletme Hesabı Esasına Geçiş Yapacak Mükelleflere Yönelik İşlemler](2026/2026-12-30-basit-usul-ticari-kazanc-mukellefiyetinden-isletme-hesabi-es.md) |
+| 2026-12-30 | [2027 Yılından Önce Sistemi Kullanan ve Halen Sistemi Kullanmaya Devam Edecek Mükelleflere Yönelik İşlemler](2026/2026-12-30-2027-yilindan-once-sistemi-kullanan-ve-halen-sistemi-kullanm.md) |
+| 2026-12-30 | [2027 Yılı Takvim Yılına İlişkin Karşılama Ekranına Yönelik İşlemler](2026/2026-12-30-2027-yili-takvim-yilina-iliskin-karsilama-ekranina-yonelik-i.md) |
 | 2026-12-30 | [2027 Yılı Serbest Muhasebecilik, Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Asgari Ücret Tarifesi Resmi Gazete’de Yayımlandı](2026/2026-12-30-2027-yili-serbest-muhasebecilik-serbest-muhasebeci-mali-musa.md) |
+| 2026-12-30 | [2027 Takvim Yılında Defter-Beyan Sistemi Kapsamına Girecek Mükelleflerin Başvuru İşlemleri](2026/2026-12-30-2027-takvim-yilinda-defter-beyan-sistemi-kapsamina-girecek-m.md) |
+| 2026-12-30 | [2027 Takvim Yılı Defter İşlemlerine Yönelik Uygulama ve Bilgilendirme Kılavuzu](2026/2026-12-30-2027-takvim-yili-defter-islemlerine-yonelik-uygulama-ve-bilg.md) |
 | 2026-12-29 | [9 Ocak 2027 Tarihinde Yapılacak Vergi Dairesi Müdür Yardımcılığı Sınavına Katılacak Adaylar ile Sınav Giriş Yerleri Açıklandı](2026/2026-12-29-9-ocak-2027-tarihinde-yapilacak-vergi-dairesi-mudur-yardimci.md) |
 | 2026-12-29 | [2027 Yılı Vergi Takvimi Yayımlandı](2026/2026-12-29-2027-yili-vergi-takvimi-yayimlandi.md) |
 | 2026-12-28 | [GELİR VE KURUM GEÇİCİ VERGİ BEYANNAMELERİNE İLİŞKİN ÖNEMLİ DUYURU](2026/2026-12-28-gelir-ve-kurum-gecici-vergi-beyannamelerine-iliskin-onemli-d.md) |

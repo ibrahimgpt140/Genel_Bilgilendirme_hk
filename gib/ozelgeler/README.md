@@ -2,7 +2,7 @@
 
 Kaynak: gib.gov.tr mevzuat. En yeni üstte.
 
-**5 yıl sınırı:** 2021-12-30 tarihinden eski belgeler 5 yılı aşmıştır (⚠ işaretli, 16317 kayıt). GİB'de tarihi girilmemiş özelgeler "? tarihsiz" ile gösterilir.
+**5 yıl sınırı:** 2021-12-31 tarihinden eski belgeler 5 yılı aşmıştır (⚠ işaretli, 16319 kayıt). GİB'de tarihi girilmemiş özelgeler "? tarihsiz" ile gösterilir.
 
 | Tarih | 5 yıl | Sayı | Kanun | Başlık |
 |---|---|---|---|---|
@@ -2108,8 +2108,8 @@ Kaynak: gib.gov.tr mevzuat. En yeni üstte.
 | 2021-12-31 | ✓ | 64597866-130-24162 | 3065 KATMA DEĞER VERGİSİ KANUNU | [Kargo ve yük taşıma hizmetlerinde KDV tevkifat uygulaması hk.](28918-kargo-ve-yuk-tasima-hizmetlerinde-kdv-tevkifat-uygulamasi-hk.md) |
 | 2021-12-31 | ✓ | 13649056-155[2021-ÖZE-04]-93704 | 488 DAMGA VERGİSİ KANUNU | [Geçici Teminatların Geri Ödemesinde Damga Vergisi Alınıp Alınmayacağı Hakkında.](34285-gecici-teminatlarin-geri-odemesinde-damga-vergisi-alinip-alinmayacagi.md) |
 | 2021-12-31 | ✓ | 21253973-045-22558 | 3065 KATMA DEĞER VERGİSİ KANUNU | [İş Yeri Kiralama İşlemlerinde KDV Tevkifatı](23748-is-yeri-kiralama-islemlerinde-kdv-tevkifati.md) |
-| 2021-12-30 | ✓ | 21152195-130[9-2021/3532]-542079 | 3065 KATMA DEĞER VERGİSİ KANUNU | [Kamu kurumu niteliğindeki meslek kuruluşu tarafından yapılan hizmet alımlarında KDV tevkifatı.](30238-kamu-kurumu-niteligindeki-meslek-kurulusu-tarafindan-yapilan-hizmet-al.md) |
-| 2021-12-30 | ✓ | 27523430-130-61799 | 3065 KATMA DEĞER VERGİSİ KANUNU | [Belediye tarafından düzenlenen tahakkuk fişinin fatura gibi tevsik edici belge olarak kullanılıp kullanılamayacağı](28919-belediye-tarafindan-duzenlenen-tahakkuk-fisinin-fatura-gibi-tevsik-edi.md) |
+| 2021-12-30 | ⚠ aşıldı | 21152195-130[9-2021/3532]-542079 | 3065 KATMA DEĞER VERGİSİ KANUNU | [Kamu kurumu niteliğindeki meslek kuruluşu tarafından yapılan hizmet alımlarında KDV tevkifatı.](30238-kamu-kurumu-niteligindeki-meslek-kurulusu-tarafindan-yapilan-hizmet-al.md) |
+| 2021-12-30 | ⚠ aşıldı | 27523430-130-61799 | 3065 KATMA DEĞER VERGİSİ KANUNU | [Belediye tarafından düzenlenen tahakkuk fişinin fatura gibi tevsik edici belge olarak kullanılıp kullanılamayacağı](28919-belediye-tarafindan-duzenlenen-tahakkuk-fisinin-fatura-gibi-tevsik-edi.md) |
 | 2021-12-28 | ⚠ aşıldı | 62030549-120[18-2021/523]-1175232 | 193 GELİR VERGİSİ KANUNU | [Tekstil ve moda tasarımı çalışmalarından (çanta ve cüzdan kalıpları) dolayı GVK 18 inci maddesindeki istisna hükmünden yararlanılıp yararlanılmayacağı.](21080-tekstil-ve-moda-tasarimi-calismalarindan-canta-ve-cuzdan-kaliplari-dol.md) |
 | 2021-12-27 | ⚠ aşıldı | E-11395140-105[VUK-3-7326-36]-1171359 | 213 VERGİ USUL KANUNU | [Faaliyet konuları arasında gayrimenkul alım satımı da olan işletmenin, Vergi Usul Kanununun geçici 31 inci maddesine, 7326 sayılı Kanunla eklenen yedinci fıkra hükümlerinden yararlanıp yararlanamayacağı hk.](27251-faaliyet-konulari-arasinda-gayrimenkul-alim-satimi-da-olan-isletmenin.md) |
 | 2021-12-24 | ⚠ aşıldı | E-11395140-105[VUK-3-7326-44]-1163068 | 213 VERGİ USUL KANUNU | [Taşıt alım-satım faaliyetinde bulunan işletmenin aktifinde yer alan, satışı yapılana kadar kiralamaya konu edilmiş taşıtların, Vergi Usul Kanununun geçici 31 inci maddesine, 7326 sayılı Kanunla eklenen yedinci fıkra hükümleri kapsamında yeniden değerlemeye tabi tutulup tutulamayacağı hk.](27253-tasit-alim-satim-faaliyetinde-bulunan-isletmenin-aktifinde-yer-alan-sa.md) |

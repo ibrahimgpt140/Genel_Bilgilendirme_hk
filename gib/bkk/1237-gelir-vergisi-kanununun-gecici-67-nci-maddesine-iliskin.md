@@ -6,8 +6,8 @@ tarih: 2006-07-23
 sayi: "2006/10731 "
 kanun: "193 GELİR VERGİSİ KANUNU"
 kaynak: https://gib.gov.tr/mevzuat/kanun/433/bkk/1237
-gib_guncelleme: 2026-09-08T12:59:06
-alindi: 2026-11-23
+gib_guncelleme: 2026-12-31T09:59:35
+alindi: 2026-12-31
 ---
 
 # GELİR VERGİSİ KANUNUNUN GEÇİCİ 67 NCİ MADDESİNE İLİŞKİN
@@ -158,7 +158,7 @@ vi) 1 yıldan fazla süreyle elde tutulanların elden çıkarılmasından doğan
 
 (2) Bu maddenin yürürlüğe girdiği tarih ile 31/10/2024[72] tarihi (bu tarih dâhil) arasında iktisap edilen, (değişken, karma, eurobond, dış borçlanma, yabancı, serbest fonlar ile unvanında ‘’döviz’’ ifadesi geçen yatırım fonları hariç) yatırım fonlarından elde edilen gelir ve kazançlara, bu Kararın 1 inci maddesinin birinci fıkrasının (a) bendinin (1) numaralı alt bendi ile (ç) bendinde yer alan oranlar %7,5[73] uygulanır.
 
-GEÇİCİ MADDE 4–[74] Bu maddenin yürürlüğe girdiği tarih ile 31/12/2026[75] tarihi (bu tarih dâhil) arasında iktisap edilen, Hazine ve Maliye Bakanlığınca ihraç edilen Devlet tahvili ve Hazine bonolarından elde edilen gelir ve kazançlar ile 4749 sayılı Kamu Finansmanı ve Borç Yönetiminin Düzenlenmesi Hakkında Kanun uyarınca kurulan varlık kiralama şirketleri tarafından ihraç edilen kira sertifikalarından elde edilen gelir ve kazançlara, bu Kararın 1 inci maddesinin birinci fıkrasının (a) bendinin (1) ve (3) numaralı alt bentleri ile (ç) bendinde yer alan oranlar %0 uygulanır.
+GEÇİCİ MADDE 4–[74] Bu maddenin yürürlüğe girdiği tarih ile 31/12/2027[75] tarihi (bu tarih dâhil) arasında iktisap edilen, Hazine ve Maliye Bakanlığınca ihraç edilen Devlet tahvili ve Hazine bonolarından elde edilen gelir ve kazançlar ile 4749 sayılı Kamu Finansmanı ve Borç Yönetiminin Düzenlenmesi Hakkında Kanun uyarınca kurulan varlık kiralama şirketleri tarafından ihraç edilen kira sertifikalarından elde edilen gelir ve kazançlara, bu Kararın 1 inci maddesinin birinci fıkrasının (a) bendinin (1) ve (3) numaralı alt bentleri ile (ç) bendinde yer alan oranlar %0 uygulanır.
 
 GEÇİCİ MADDE 5–[76]Bu maddenin yürürlüğe girdiği tarih ile 31/01/2025[77] tarihi (bu tarih dahil) arasında iktisap edilen, 6362 sayılı Kanun kapsamında kurulan ipotek finansmanı kuruluşları (bu şirketlerin kurucusu olduğu varlık finansmanı fonları ve konut finansmanı fonları dahil) tarafından ihraç edilen varlığa dayalı menkul kıymetler, ipoteğe dayalı menkul kıymetler, ipotek teminatlı menkul kıymetler ve varlık teminatlı menkul kıymetlerden elde edilen gelir ve kazançlara 1 inci maddenin birinci fıkrasının (a) bendinin (1) ve (3) numaralı alt bentleri ile (ç) bendinde yer alan oranlar %7,5[78] olarak uygulanır.
 
@@ -310,7 +310,7 @@ GEÇİCİ MADDE 5–[76]Bu maddenin yürürlüğe girdiği tarih ile 31/01/2025[
 
 [74] 21/12/2021 tarihli ve 4937 sayılı Cumhurbaşkanı Kararı ile eklenmiştir.
 
-[75] 19/6/2026 tarihli ve 11444 sayılı Cumhurbaşkanı Kararı ile değiştirilmiştir. (“30/06/2026” ibaresi “31/12/2026” şeklinde değiştirilmiştir.)
+[75] 30/12/2026 tarihli ve 12187 sayılı Cumhurbaşkanı Kararı ile değiştirilmiştir. (“31/12/2026” ibaresi “31/12/2027” şeklinde değiştirilmiştir.)
 
 [76] 27/6/2022 tarihli ve 5752 sayılı Cumhurbaşkanı Kararı ile eklenmiştir.
 

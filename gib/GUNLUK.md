@@ -1,5 +1,17 @@
 # GİB mevzuat değişiklik günlüğü
 
+## 2026-12-31 taraması (4 yeni/güncellenen)
+
+- **Cumhurbaşkanı Kararı** 2026-12-31 — [4760 Sayılı Özel Tüketim Vergisi Kanununa Ekli (I) Sayılı Listede Yer Alan Mallar İçin Belirlenen Maktu Vergi Tutarları Hakkında Aynı Kanunun 12 nci Maddesinin (5) Numaralı Fıkrası Hükmünün 2027 Yılı Ocak-Haziran Döneminde Uygulanmamasına Dair Karar (Karar Sayısı: 12186)](cbk/512-4760-sayili-ozel-tuketim-vergisi-kanununa-ekli-i-sayili-listede-yer-al.md)
+- **Cumhurbaşkanı Kararı** 2026-12-31 — [4760 Sayılı Özel Tüketim Vergisi Kanununa Ekli (III) Sayılı Listenin (B) Cetvelinde Yer Alan Bazı Mallara Uygulanan Özel Tüketim Vergisi Oranları ve Maktu Vergi Tutarlarının Yeniden Belirlenmesi Hakkında Karar (Karar Sayısı: 12185)](cbk/511-4760-sayili-ozel-tuketim-vergisi-kanununa-ekli-iii-sayili-listenin-b-c.md)
+- **Cumhurbaşkanı Kararı** 2026-12-31 — [5520 Sayılı Kurumlar Vergisi Kanununun 5 inci Maddesinin Birinci Fıkrasının (e) Bendinde Yer Alan İstisna Oranının Değiştirilmesi Hakkında Karar (Karar Sayısı: 12188)](cbk/510-5520-sayili-kurumlar-vergisi-kanununun-5-inci-maddesinin-birinci-fikra.md)
+- **Cumhurbaşkanı Kararı** 2026-12-31 — [193 Sayılı Gelir Vergisi Kanununun Geçici 67 nci Maddesinde Yer Alan Tevkifat Oranları Hakkında Karar (Karar Sayısı: 12187)](cbk/509-193-sayili-gelir-vergisi-kanununun-gecici-67-nci-maddesinde-yer-alan-t.md)
+
+**5 yılı dolan belgeler (2):**
+
+- ⚠ Özelge 2021-12-30 — 30238-kamu-kurumu-niteligindeki-meslek-kurulusu-tarafindan-yapilan-hizmet-al.md
+- ⚠ Özelge 2021-12-30 — 28919-belediye-tarafindan-duzenlenen-tahakkuk-fisinin-fatura-gibi-tevsik-edi.md
+
 ## 2026-12-30 taraması (1 yeni/güncellenen)
 
 - **Tebliğ** 2026-12-30 — [2027 YILI SERBEST MUHASEBECİLİK, SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK VE YEMİNLİ MALİ MÜŞAVİRLİK ASGARİ ÜCRET TARİFESİ](tebligler/11961-2027-yili-serbest-muhasebecilik-serbest-muhasebeci-mali-musavirlik-ve.md)

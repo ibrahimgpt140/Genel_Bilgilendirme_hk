@@ -87,7 +87,7 @@ Aşağıdaki iki destek, kendi kanunlarında GVK 89 ve KVK 10 üzerinden indirim
 | 2 | Yurt dışı iştirak hissesi satış kazancı istisnası | KVK 5/1-c | Aynı | Aynı |
 | 3 | Emisyon primi kazancı istisnası | KVK 5/1-ç | Aynı | Aynı |
 | 4 | GYF/GYO kazanç istisnası (gayrimenkul portföyü işletenler hariç) | KVK 5/1-d-4 | Aynı | Aynı |
-| 5 | Taşınmaz, iştirak hissesi, kurucu/intifa senedi, rüçhan hakkı, GSYF katılma payı satış kazancı istisnası | KVK 5/1-e ve geçici 16 | md. 5, [geçici 16](../../gib/kanunlar/5520-kurumlar-vergisi-kanunu/0070-7896-gecici-madde-16-7456-sayili-kanunun-22-nci-maddesi.md) | madde-0005, [gecici-madde-16](../../kanunlar/kvk-5520/gecici-madde-16.txt) |
+| 5 | Taşınmaz, iştirak hissesi, kurucu/intifa senedi, rüçhan hakkı, GSYF katılma payı satış kazancı istisnası (KVK 5/1-e oranı **31.12.2026'dan itibaren %0**, CBK 12188, RG 31.12.2026/33477; önceki oran %50, CBK 9160) | KVK 5/1-e ve geçici 16 | md. 5, [geçici 16](../../gib/kanunlar/5520-kurumlar-vergisi-kanunu/0070-7896-gecici-madde-16-7456-sayili-kanunun-22-nci-maddesi.md) | madde-0005, [gecici-madde-16](../../kanunlar/kvk-5520/gecici-madde-16.txt) |
 | 6 | Yurt dışı inşaat, onarım, montaj ve teknik hizmetler kazanç istisnası | KVK 5/1-h | md. 5 | madde-0005 |
 | 7 | Sınai mülkiyet haklarında istisna | KVK 5/B | [5/B](../../gib/kanunlar/5520-kurumlar-vergisi-kanunu/0007-7853-madde-5-b-6518-sayili-kanunun-82-nci-maddesiyle-ek.md) | [madde-0005-B](../../kanunlar/kvk-5520/madde-0005-B.txt) |
 | 8 | Türk Uluslararası Gemi Sicili kazanç istisnası | 4490 md. 12 | — | [4490 md. 12](../../kanunlar/tum/4490-turk-uluslararasi-gemi-sicili-kanunu-ile-491-sayili-kanun-hu/madde-0012.txt) |

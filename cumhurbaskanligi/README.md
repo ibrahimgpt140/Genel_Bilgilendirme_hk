@@ -7,13 +7,22 @@ kullanmadan önce resmî metinle teyit ediniz.
 | Klasör | İçerik | Dosya |
 |---|---|---|
 | `kararnameler/` | Cumhurbaşkanlığı Kararnameleri, işlenmiş güncel metin (her gün değişiklik kontrolü) | 33 |
-| `kararlar/<yıl>/` | Cumhurbaşkanı Kararları, PDF'ten çıkarılan metin (yeni kararlar her gün, değişiklik kontrolü haftalık) | 4443 |
+| `kararlar/<yıl>/` | Cumhurbaşkanı Kararları, PDF'ten çıkarılan metin (yeni kararlar her gün, değişiklik kontrolü haftalık) | 4452 |
 | `genelgeler/<yıl>/` | Cumhurbaşkanlığı Genelgeleri, PDF'ten çıkarılan metin | 163 |
 
 ## Cumhurbaşkanı Kararları dizini (en yeni önce)
 
 | RG tarihi | Sayı | Karar | Dosya |
 |---|---|---|---|
+| 31.12.2026 | 12196 | KUZEY KIBRIS TÜRK CUMHURİYETİ?NE YAPILACAK YOLCULUKLARDA VERİLECEK GÜNDELİKLERE DAİR KARAR İLE YURTDIŞI GÜNDELİKLERİNE DAİR KARAR (KARAR SAYISI: 12196) | `kararlar/2026/12196-kuzey-kibris-turk-cumhuriyeti-ne-yapilacak-yolculuklarda-verilecek-gun.txt` |
+| 31.12.2026 | 12195 | KIRSAL KALKINMA DESTEKLERİNE İLİŞKİN KARAR (KARAR SAYISI: 12195) | `kararlar/2026/12195-kirsal-kalkinma-desteklerine-iliskin-karar-karar-sayisi-12195.txt` |
+| 31.12.2026 | 12194 | BİRLEŞMİŞ MİLLETLER GÜVENLİK KONSEYİNİN 1267 (1999), 1988 (2011), 1989 (2011) VE 2253 (2015) SAYILI KARARLARIYLA LİSTELENEN KİŞİ, KURULUŞ VEYA ORGANİZASYONLARIN | `kararlar/2026/12194-birlesmis-milletler-guvenlik-konseyinin-1267-1999-1988-2011-1989-2011.txt` |
+| 31.12.2026 | 12191 | ZİRAAT KATILIM BANKASI A.Ş. TARAFINDAN TARIMSAL ÜRETİME DAİR HAZİNE KÂR PAYI DESTEKLİ YATIRIM VE İŞLETME FİNANSMANI KULLANDIRILMASINA İLİŞKİN KARAR (KARAR SAYIS | `kararlar/2026/12191-ziraat-katilim-bankasi-a-s-tarafindan-tarimsal-uretime-dair-hazine-kar.txt` |
+| 31.12.2026 | 12190 | T.C. ZİRAAT BANKASI A.Ş. VE TARIM KREDİ KOOPERATİFLERİNCE TARIMSAL ÜRETİME DAİR HAZİNE FAİZ DESTEKLİ YATIRIM VE İŞLETME KREDİSİ KULLANDIRILMASINA İLİŞKİN KARAR  | `kararlar/2026/12190-t-c-ziraat-bankasi-a-s-ve-tarim-kredi-kooperatiflerince-tarimsal-ureti.txt` |
+| 31.12.2026 | 12189 | TEKNOLOJİ GELİŞTİRME BÖLGELERİ İLE AR-GE VEYA TASARIM MERKEZLERİNDE ÇALIŞAN PERSONELİN GELİR VERGİSİ STOPAJI TEŞVİKİNE KONU EDİLMEK ÜZERE SÖZ KONUSU BÖLGE VE ME | `kararlar/2026/12189-teknoloji-gelistirme-bolgeleri-ile-ar-ge-veya-tasarim-merkezlerinde-ca.txt` |
+| 31.12.2026 | 12188 | 5520 SAYILI KURUMLAR VERGİSİ KANUNUNUN 5 İNCİ MADDESİNİN BİRİNCİ FIKRASININ (E) BENDİNDE YER ALAN İSTİSNA ORANININ DEĞİŞTİRİLMESİ HAKKINDA KARAR (KARAR SAYISI:  | `kararlar/2026/12188-5520-sayili-kurumlar-vergisi-kanununun-5-inci-maddesinin-birinci-fikra.txt` |
+| 31.12.2026 | 12187 | 193 SAYILI GELİR VERGİSİ KANUNUNUN GEÇİCİ 67 NCİ MADDESİNDE YER ALAN TEVKİFAT ORANLARI HAKKINDA KARAR (KARAR SAYISI: 12187) | `kararlar/2026/12187-193-sayili-gelir-vergisi-kanununun-gecici-67-nci-maddesinde-yer-alan-t.txt` |
+| 30.12.2026 | 12174 | İSTATİSTİK POZİSYONLARINA BÖLÜNMÜŞ TÜRK GÜMRÜK TARİFE CETVELİ (KARAR SAYISI: 12174) | `kararlar/2026/12174-istatistik-pozisyonlarina-bolunmus-turk-gumruk-tarife-cetveli-karar-sa.txt` |
 | 30.12.2026 | 12173 | KAMU KURUM VE KURULUŞLARININ ÜRETTİKLERİ BAZI MAL VE HİZMETLERDEN ÜCRETSİZ VEYA İNDİRİMLİ OLARAK FAYDALANACAKLARIN TESPİTİNE İLİŞKİN KARAR (KARAR SAYISI: 12173) | `kararlar/2026/12173-kamu-kurum-ve-kuruluslarinin-urettikleri-bazi-mal-ve-hizmetlerden-ucre.txt` |
 | 30.12.2026 | 12172 | 30/5/1985 TARİHLİ VE 3212 SAYILI KANUN KAPSAMINDA 2027 YILINDA ANLAŞMA AKDEDİLMEKSİZİN VERİLEBİLECEK MAL VEYA HİZMETLERİN PARASAL LİMİTİ İLE CİNSİNİN BELİRLENME | `kararlar/2026/12172-30-5-1985-tarihli-ve-3212-sayili-kanun-kapsaminda-2027-yilinda-anlasma.txt` |
 | 30.12.2026 | 12171 | TİCARİ İTHALAT MAKSADI DIŞINDA YURT DIŞINDAN GETİRİLECEK TELEVİZYON, RADYO, VİDEO VE BİRLEŞİK CİHAZLAR İLE GÖRSEL VE/VEYA İŞİTSEL YAYINLARI ALABİLEN DİĞER CİHAZ | `kararlar/2026/12171-ticari-ithalat-maksadi-disinda-yurt-disindan-getirilecek-televizyon-ra.txt` |
